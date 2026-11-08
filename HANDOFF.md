@@ -77,13 +77,17 @@ zones:
       - { name: Express,  price: 25.0 }                     # 标注货币 SGD
       - { name: Standard, price: 0.0, condition: "满 30" }  # 标注货币 SGD
 
-# ⚠️ 币种标注不一致（2026-11-09 发现，未解决）
-# 店铺币种 = USD，但 6 条运费全部存储为 SGD。实测结账预览：
-#   /cart/shipping_rates.json → Standard = 4.68 USD（≈4.99 × 0.938），不是 4.99
-# 尝试用 deliveryProfileUpdate 把币种改成 USD：API 返回 userErrors=[]，但值不变
-# （同样把 4.99 改 10.00 也不生效）→ 该方法在 2025-07 版本对已存在费率是空操作。
-# 结论：运费需在 Shopify 后台 Settings → Shipping 手动重建，或换 2026-x 版本 API 重试。
-# 影响：客户实际看到 4.68 而非 4.99；满 30 免邮实际按 ≈28.10 触发。
+# ⚠️ 币种标注不一致（2026-11-09 实测，未解决）
+# 店铺币种 = USD，但 6 条运费仍以 SGD 存储，结账时按 ≈0.779 换算成 USD。
+# 实测依据（/cart/shipping_rates.json，地址参数被忽略，实际走 Domestic 新加坡区）：
+#    6.00 SGD → 4.68 USD      15.00 SGD → 11.69 USD
+#    满 110 免邮 → 购物车 119.90 USD 时 Standard 变 0（阈值按 SGD 折算后触发）
+# 同汇率推论：International 4.99 SGD → 约 3.89 USD；满 30 SGD → 约 23.4 USD 即免邮
+#    ⇒ 美国客户实际付 ≈3.89 而不是 4.99，免邮比口径早触发约 6.6 美元。
+# 修复受阻：deliveryProfileUpdate 的 rateDefinition 更新、methodDefinitionsToCreate
+#   都返回 userErrors=[] 但值完全不变（4.99→10.00 无效果、新建 USD 费率也不出现）
+#   ⇒ 判定为静默空操作，不在 API 层解决。
+# 结论：必须在 Shopify 后台 Settings → Shipping 里删掉重加，费率才会按 USD 存储。
 ```
 
 ### 3.3 运营参数
@@ -562,7 +566,7 @@ collection sort    : MANUAL，前 8 个 = 截图顺序
 | 主题 | 5 个：fix-2026-11-08(MAIN) / **fix-2026-11-09(UNPUB, 今日新建)** / 11/6 / Horizon / New Theme | 文档写 3 个 |
 | 市场 | 1 个「新加坡」主市场，含 33 区域 | 文档写 SG+US |
 | 运费 | Intl 30 国：4.99 / 满 30 免 / 25；Domestic SG：6 / 满 110 免 / 15 | ✅ 数值与口径一致，文档"仍是 8/110"过时 |
-| 结账预览 | Standard **4.68 USD**（US/GB/DE/SG 全一致） | ⚠️ 与标价 4.99 差 0.31，见 §3.2 币种标注问题 |
+| 结账预览 | Standard **4.68 USD** / Express **11.69 USD**；满 110 才免邮 | ⚠️ 探测走的是 **Domestic 新加坡区**（6/15 SGD 按 ≈0.779 换算），不是美国区；详见 §3.2 币种问题 |
 
 > 说明：以上全部由本次会话用 Admin API 直接读取，不是转述他人文档。
 
