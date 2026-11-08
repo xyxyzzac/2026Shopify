@@ -1,0 +1,26 @@
+{
+  "data": {
+    "fileCreate": {
+      "files": [
+        {
+          "id": "gid://shopify/MediaImage/46676945436905",
+          "alt": "",
+          "fileStatus": "UPLOADED",
+          "image": null
+        }
+      ],
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 21,
+      "actualQueryCost": 21,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1979,
+        "restoreRate": 100
+      }
+    }
+  }
+}

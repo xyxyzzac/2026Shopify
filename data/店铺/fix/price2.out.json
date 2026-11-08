@@ -1,0 +1,368 @@
+{
+  "data": {
+    "productVariantsBulkUpdate": {
+      "productVariants": [
+        {
+          "id": "gid://shopify/ProductVariant/67879807746281",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879807779049",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879807811817",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879807844585",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879807877353",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879807910121",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879807942889",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879807975657",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808008425",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808041193",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808073961",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808106729",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808139497",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808172265",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808205033",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808237801",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808270569",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808303337",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808336105",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808368873",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808401641",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808434409",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808467177",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808499945",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808532713",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808565481",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808598249",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808631017",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808663785",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808696553",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808729321",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808762089",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808794857",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808827625",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808860393",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808893161",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808925929",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808958697",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879808991465",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809024233",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809057001",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809089769",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809122537",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809155305",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809188073",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809220841",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809253609",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809286377",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809319145",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809351913",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809384681",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809417449",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809450217",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809482985",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809515753",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809548521",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809581289",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809614057",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809646825",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809679593",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809712361",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809745129",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809777897",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809810665",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809843433",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809876201",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809908969",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809941737",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879809974505",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810007273",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810040041",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810072809",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810105577",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810138345",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810171113",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810203881",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810236649",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810269417",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810302185",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810334953",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810367721",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810400489",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810433257",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810466025",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810498793",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810531561",
+          "price": "25.60"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/67879810564329",
+          "price": "25.60"
+        }
+      ],
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 27,
+      "actualQueryCost": 27,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1973,
+        "restoreRate": 100
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+query {
+  collection(id: "gid://shopify/Collection/514509963497") {
+    title sortOrder
+    products(first: 40, sortKey: MANUAL) {
+      nodes { id handle title priceRangeV2 { minVariantPrice { amount } } }
+    }
+  }
+}

@@ -1,0 +1,12 @@
+mutation {
+  stagedUploadsCreate(input: [{
+    resource: IMAGE
+    filename: "wardrobeclear-logo.png"
+    mimeType: "image/png"
+    httpMethod: POST
+    fileSize: "7789"
+  }]) {
+    stagedTargets { url resourceUrl parameters { name value } }
+    userErrors { field message }
+  }
+}

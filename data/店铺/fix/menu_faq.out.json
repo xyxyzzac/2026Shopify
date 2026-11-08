@@ -1,0 +1,53 @@
+{
+  "data": {
+    "menuUpdate": {
+      "menu": {
+        "id": "gid://shopify/Menu/302467055849",
+        "handle": "help",
+        "title": "Help",
+        "items": [
+          {
+            "title": "About Us",
+            "url": "/pages/about-us"
+          },
+          {
+            "title": "FAQ",
+            "url": "/pages/faq"
+          },
+          {
+            "title": "Terms of Service",
+            "url": "/pages/terms-of-service"
+          },
+          {
+            "title": "Contact Us",
+            "url": "/pages/contact"
+          },
+          {
+            "title": "Return Policy",
+            "url": "/pages/return-policy"
+          },
+          {
+            "title": "Shipping Policy",
+            "url": "/pages/shipping-policy"
+          },
+          {
+            "title": "Privacy Policy",
+            "url": "/pages/privacy-policy"
+          }
+        ]
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 11,
+      "actualQueryCost": 11,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1989,
+        "restoreRate": 100
+      }
+    }
+  }
+}

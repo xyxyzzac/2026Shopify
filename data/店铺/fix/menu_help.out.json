@@ -1,0 +1,64 @@
+{
+  "data": {
+    "menu": {
+      "id": "gid://shopify/Menu/302467055849",
+      "handle": "help",
+      "title": "Help",
+      "items": [
+        {
+          "id": "gid://shopify/MenuItem/812482101481",
+          "title": "About Us",
+          "type": "PAGE",
+          "resourceId": "gid://shopify/Page/166767689961",
+          "url": "/pages/about-us"
+        },
+        {
+          "id": "gid://shopify/MenuItem/812482134249",
+          "title": "Terms of Service",
+          "type": "PAGE",
+          "resourceId": "gid://shopify/Page/167011516649",
+          "url": "/pages/terms-of-service"
+        },
+        {
+          "id": "gid://shopify/MenuItem/812482167017",
+          "title": "Contact Us",
+          "type": "PAGE",
+          "resourceId": "gid://shopify/Page/166740033769",
+          "url": "/pages/contact"
+        },
+        {
+          "id": "gid://shopify/MenuItem/812482199785",
+          "title": "Return Policy",
+          "type": "PAGE",
+          "resourceId": "gid://shopify/Page/167011713257",
+          "url": "/pages/return-policy"
+        },
+        {
+          "id": "gid://shopify/MenuItem/812482232553",
+          "title": "Shipping Policy",
+          "type": "PAGE",
+          "resourceId": "gid://shopify/Page/167011746025",
+          "url": "/pages/shipping-policy"
+        },
+        {
+          "id": "gid://shopify/MenuItem/812482265321",
+          "title": "Privacy Policy",
+          "type": "PAGE",
+          "resourceId": "gid://shopify/Page/167011877097",
+          "url": "/pages/privacy-policy"
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 2,
+      "actualQueryCost": 2,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1998,
+        "restoreRate": 100
+      }
+    }
+  }
+}

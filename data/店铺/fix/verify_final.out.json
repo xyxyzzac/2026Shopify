@@ -1,0 +1,703 @@
+{
+  "data": {
+    "product": {
+      "priceRangeV2": {
+        "minVariantPrice": {
+          "amount": "19.99",
+          "currencyCode": "SGD"
+        },
+        "maxVariantPrice": {
+          "amount": "25.6",
+          "currencyCode": "SGD"
+        }
+      },
+      "descriptionHtml": "<spz-accordion animate=\"\" class=\"product-desc-container lg:page-container i-spzhtml-layout-container\" data-full-width=\"true\" i-spzhtml-layout=\"container\" layout=\"container\"><section class=\"relative\" expanded=\"\"><div class=\"product-desc-item-header flex items-center justify-between\"><h3 class=\"m-0 mr-4 font-semibold leading-1.25 body-base lg:body-plus-2\">              Description            </h3></div>\n<div class=\"product-desc-item-content mce-content\">\n<div class=\"expandableSection-AfpLUG\"><div class=\"sectionContent-GpwgDO px-24\"><div class=\"relative rounded-8 mediaContainer-fk0Sf6\"><div class=\"overflow-hidden transition-all duration-300\">\n<img alt=\"4-Pack Fall &amp; Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym\" auto-fit=\"\" class=\"descriptionImage-mNxo82 mb-8 rounded-12 i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" data-aspect-ratio=\"0.95\" height=\"458\" i-spzhtml-layout=\"intrinsic\" layout=\"intrinsic\" loading=\"lazy\" src=\"https://img.staticdj.com/41608f69705551d5f5f9256d3ca4f355.webp\" title=\"4-Pack Fall &amp; Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym\" width=\"481\"><i-spzhtml-sizer class=\"i-spzhtml-sizer\" slot=\"i-spzhtml-svc\"><img alt=\"\" aria-hidden=\"true\" class=\"i-spzhtml-intrinsic-sizer\" role=\"presentation\" src='data:image/svg+xml;charset=utf-8,&lt;svg%20height=\"458px\"%20width=\"481px\"%20xmlns=\"http://www.w3.org/2000/svg\"%20version=\"1.1\"/&gt;'></i-spzhtml-sizer><div class=\"font-sans text-color-UIText1 mb-8 break-words whitespace-normal\"><span>Elevate your athletic style</span></div>\n<div class=\"font-sans text-color-UIText1 mb-8 break-words whitespace-normal\"><span>Upgrade your activewear with our ultra-soft wide-leg sweatpants four-pack for fall/winter. These pants are perfect for basketball, running, and fitness activities, offering unparalleled comfort. You can choose between a 4-pack and a 2-pack depending on your needs. Stay breathable and stylish while working out.</span></div>\n<div class=\"font-sans text-color-UIText1 mb-8 break-words whitespace-normal\"><span>Suitable for various activities ‍️</span></div>\n<div class=\"flex\">\n<span class=\"font-sans text-color-UIText1 mb-8 break-words whitespace-normal flex-shrink-0 mr-4\">·</span><div class=\"font-sans text-color-UIText1 mb-8 break-words whitespace-normal min-w-0\">\n<span>Play basketball:</span><span> Ideal for on-field performance.</span>\n</div>\n</div>\n<div class=\"flex\">\n<span class=\"font-sans text-color-UIText1 mb-8 break-words whitespace-normal flex-shrink-0 mr-4\">·</span><div class=\"font-sans text-color-UIText1 mb-8 break-words whitespace-normal min-w-0\">\n<span>Fitness:</span><span> Perfect for fitness training.</span>\n</div>\n</div>\n<div class=\"flex\">\n<span class=\"font-sans text-color-UIText1 mb-8 break-words whitespace-normal flex-shrink-0 mr-4\">·</span><div class=\"font-sans text-color-UIText1 mb-8 break-words whitespace-normal min-w-0\">\n<span>Running:</span><span> Suitable for long-distance running.</span>\n</div>\n</div>\n<div class=\"font-sans text-color-UIText1 mb-8 break-words whitespace-normal\"><span>These athletic pants are designed for a variety of sports activities to ensure you stay comfortable and focused. Designed for breathability, these pants keep you cool and dry. Ultra-soft material ensures a snug fit, making it an essential part of your sports gear.</span></div>\n<div class=\"font-sans text-color-UIText1 mb-8 break-words whitespace-normal\"><span>Comfort and Performance</span></div>\n<div class=\"font-sans text-color-UIText1 mb-8 break-words whitespace-normal\"><span>Utilize these multifunctional sweatpants to stay comfortable and perform at your best. Ultra-soft material ensures a snug fit, making it an essential part of your sports gear. Utilize these multifunctional sweatpants to stay comfortable and perform at your best.</span></div>\n<img alt=\"4-Pack Fall &amp; Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym\" auto-fit=\"\" class=\"descriptionImage-mNxo82 mb-8 rounded-12 i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" data-aspect-ratio=\"1.00\" height=\"800\" layout=\"intrinsic\" loading=\"lazy\" src=\"https://img.staticdj.com/3a9e243b753d8cd92453132785fa3662.webp\" title=\"4-Pack Fall &amp; Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym\" width=\"800\"><img alt=\"4-Pack Fall &amp; Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym\" auto-fit=\"\" class=\"descriptionImage-mNxo82 mb-8 rounded-12 i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" data-aspect-ratio=\"1.00\" height=\"800\" layout=\"intrinsic\" loading=\"lazy\" src=\"https://img.staticdj.com/1c71e0103363e5cb8b068a5e3fcfec50.webp\" title=\"4-Pack Fall &amp; Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym\" width=\"800\"><img alt=\"4-Pack Fall &amp; Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym\" auto-fit=\"\" class=\"descriptionImage-mNxo82 mb-8 rounded-12 i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" data-aspect-ratio=\"1.00\" height=\"800\" layout=\"intrinsic\" loading=\"lazy\" src=\"https://img.staticdj.com/9a55f50103a44ca72c09c1d6264328c0.webp\" title=\"4-Pack Fall &amp; Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym\" width=\"800\"><img alt=\"4-Pack Fall &amp; Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym\" auto-fit=\"\" class=\"descriptionImage-mNxo82 mb-8 rounded-12 i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" data-aspect-ratio=\"1.00\" height=\"800\" layout=\"intrinsic\" loading=\"lazy\" src=\"https://img.staticdj.com/1e8f60b26807ef1a88e0012af0a5a4b5.webp\" title=\"4-Pack Fall &amp; Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym\" width=\"800\"><img alt=\"4-Pack Fall &amp; Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym\" auto-fit=\"\" class=\"descriptionImage-mNxo82 mb-8 rounded-12 i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" data-aspect-ratio=\"0.95\" height=\"760\" layout=\"intrinsic\" loading=\"lazy\" src=\"https://img.staticdj.com/5b84542c1e16220264cb5e8bd7febf99.webp\" title=\"4-Pack Fall &amp; Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym\" width=\"800\">\n</div></div></div></div>\n<div class=\"expandableSection-AfpLUG\">\n<div class=\"sectionHeader-mTOhOt clickable-Q3abyt\">\n<span class=\"H3-Bold text-color-UIText1Display\">Introduction</span><div class=\"chevronIcon-ckYHO1\"></div>\n</div>\n<div class=\"sectionContent-GpwgDO px-24\"><div class=\"text-color-UIText1 break-words leading-relaxed\">These men’s wide-leg sweatpants are designed for everyday athletic comfort and seasonal wear in autumn and winter. Made from polyester, they feature an ultra-soft feel, a loose-fitting cut, and a straight pants inseam for a relaxed fit during movement. The drawstring closure adds adjustability, while the breathable design supports comfort during activity. Suitable for basketball, running, gym sessions, and casual wear, these pants offer versatile use across different routines. They are available in 2-pack and 4-pack options, with multiple size choices including XS through XXXXL. Color options vary by pack, including combinations such as black, light gray, dark gray, navy blue, coffee, apricot, rose red, white, and concealed blue. Care is simple with machine washable construction.</div></div>\n</div>\n</div></section></spz-accordion>\n<h2>Size Chart</h2>\n<p>Measurements are taken with the garment laid flat and relaxed. Allow 1–3 cm (0.4–1.2 in) variation between pieces.</p>\n<table>\n<thead><tr>\n<th>Size</th>\n<th>Waist</th>\n<th>Hips</th>\n<th>Inseam</th>\n</tr></thead>\n<tbody>\n<tr>\n<td><strong>XXS</strong></td>\n<td>61–66 cm (24–26 in)</td>\n<td>86–91 cm (34–36 in)</td>\n<td>71 cm (28.0 in)</td>\n</tr>\n<tr>\n<td><strong>XS</strong></td>\n<td>66–71 cm (26–28 in)</td>\n<td>91–97 cm (36–38 in)</td>\n<td>71 cm (28.0 in)</td>\n</tr>\n<tr>\n<td><strong>S</strong></td>\n<td>71–76 cm (28–30 in)</td>\n<td>97–102 cm (38–40 in)</td>\n<td>74 cm (29.0 in)</td>\n</tr>\n<tr>\n<td><strong>M</strong></td>\n<td>76–81 cm (30–32 in)</td>\n<td>102–107 cm (40–42 in)</td>\n<td>75 cm (29.5 in)</td>\n</tr>\n<tr>\n<td><strong>L</strong></td>\n<td>81–86 cm (32–34 in)</td>\n<td>107–112 cm (42–44 in)</td>\n<td>76 cm (30.0 in)</td>\n</tr>\n<tr>\n<td><strong>XL</strong></td>\n<td>86–94 cm (34–37 in)</td>\n<td>112–117 cm (44–46 in)</td>\n<td>76 cm (30.0 in)</td>\n</tr>\n<tr>\n<td><strong>XXL</strong></td>\n<td>94–102 cm (37–40 in)</td>\n<td>117–124 cm (46–49 in)</td>\n<td>77 cm (30.5 in)</td>\n</tr>\n<tr>\n<td><strong>XXXL</strong></td>\n<td>102–109 cm (40–43 in)</td>\n<td>124–132 cm (49–52 in)</td>\n<td>77 cm (30.5 in)</td>\n</tr>\n<tr>\n<td><strong>XXXXL</strong></td>\n<td>109–117 cm (43–46 in)</td>\n<td>132–140 cm (52–55 in)</td>\n<td>79 cm (31.0 in)</td>\n</tr>\n</tbody>\n</table>\n<p><strong>How to measure</strong></p>\n<ul>\n<li>\n<strong>Waist</strong> — measure the elastic waistband relaxed, then double it.</li>\n<li>\n<strong>Hips</strong> — measure across the widest part of the seat, then double it.</li>\n<li>\n<strong>Inseam</strong> — measure from the crotch seam down to the hem.</li>\n</ul>\n<p>If you are between two sizes, choose the larger size. Still unsure? Email support@wardrobeclear.com with your waist and hip measurement and we will confirm the right size before you order.</p>",
+      "variants": {
+        "nodes": [
+          {
+            "id": "gid://shopify/ProductVariant/67879803814121",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879803846889",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879803879657",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879803912425",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879803945193",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879803977961",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804010729",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804043497",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804076265",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804109033",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804141801",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804174569",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804207337",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804240105",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804272873",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804305641",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804338409",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804371177",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804403945",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804436713",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804469481",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804502249",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804535017",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804567785",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804600553",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804633321",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804666089",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804698857",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804731625",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804764393",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804797161",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804829929",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804862697",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804895465",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804928233",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804961001",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879804993769",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805026537",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805059305",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805092073",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805124841",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805157609",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805190377",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805223145",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805255913",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805288681",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805321449",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805354217",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805386985",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805419753",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805452521",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805485289",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805518057",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805550825",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805583593",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805616361",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805649129",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805681897",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805714665",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805747433",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805780201",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805812969",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805845737",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805878505",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805911273",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805944041",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879805976809",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806009577",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806042345",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806075113",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806107881",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806140649",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806173417",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806206185",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806238953",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806271721",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806304489",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806337257",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806370025",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806402793",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806435561",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806468329",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806501097",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806533865",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806566633",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806599401",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806632169",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806664937",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806697705",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806730473",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806763241",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806796009",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806828777",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806861545",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806894313",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806927081",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806959849",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879806992617",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807025385",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807058153",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807090921",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807123689",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807156457",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807189225",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807221993",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807254761",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807287529",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807320297",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807353065",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807385833",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807418601",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807451369",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807484137",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807516905",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807549673",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807582441",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807615209",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807647977",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807680745",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807713513",
+            "price": "25.60"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807746281",
+            "price": "19.99"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807779049",
+            "price": "19.99"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807811817",
+            "price": "19.99"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807844585",
+            "price": "19.99"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807877353",
+            "price": "19.99"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807910121",
+            "price": "19.99"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807942889",
+            "price": "19.99"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879807975657",
+            "price": "19.99"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879808008425",
+            "price": "19.99"
+          },
+          {
+            "id": "gid://shopify/ProductVariant/67879808041193",
+            "price": "19.99"
+          }
+        ]
+      }
+    },
+    "currentAppInstallation": {
+      "accessScopes": [
+        {
+          "handle": "write_products"
+        },
+        {
+          "handle": "write_themes"
+        },
+        {
+          "handle": "write_content"
+        },
+        {
+          "handle": "write_online_store_pages"
+        },
+        {
+          "handle": "write_discounts"
+        },
+        {
+          "handle": "write_metaobjects"
+        },
+        {
+          "handle": "write_metaobject_definitions"
+        },
+        {
+          "handle": "read_reports"
+        },
+        {
+          "handle": "read_analytics"
+        },
+        {
+          "handle": "write_orders"
+        },
+        {
+          "handle": "write_draft_orders"
+        },
+        {
+          "handle": "write_customers"
+        },
+        {
+          "handle": "write_inventory"
+        },
+        {
+          "handle": "read_locations"
+        },
+        {
+          "handle": "write_fulfillments"
+        },
+        {
+          "handle": "write_shipping"
+        },
+        {
+          "handle": "write_markets"
+        },
+        {
+          "handle": "write_returns"
+        },
+        {
+          "handle": "write_translations"
+        },
+        {
+          "handle": "write_locales"
+        },
+        {
+          "handle": "write_marketing_events"
+        },
+        {
+          "handle": "write_publications"
+        },
+        {
+          "handle": "write_files"
+        },
+        {
+          "handle": "write_price_rules"
+        },
+        {
+          "handle": "write_product_listings"
+        },
+        {
+          "handle": "write_online_store_navigation"
+        },
+        {
+          "handle": "read_products"
+        },
+        {
+          "handle": "read_themes"
+        },
+        {
+          "handle": "read_content"
+        },
+        {
+          "handle": "read_online_store_pages"
+        },
+        {
+          "handle": "read_discounts"
+        },
+        {
+          "handle": "read_metaobjects"
+        },
+        {
+          "handle": "read_metaobject_definitions"
+        },
+        {
+          "handle": "read_orders"
+        },
+        {
+          "handle": "read_draft_orders"
+        },
+        {
+          "handle": "read_customers"
+        },
+        {
+          "handle": "read_inventory"
+        },
+        {
+          "handle": "read_fulfillments"
+        },
+        {
+          "handle": "read_shipping"
+        },
+        {
+          "handle": "read_markets"
+        },
+        {
+          "handle": "read_returns"
+        },
+        {
+          "handle": "read_translations"
+        },
+        {
+          "handle": "read_locales"
+        },
+        {
+          "handle": "read_marketing_events"
+        },
+        {
+          "handle": "read_publications"
+        },
+        {
+          "handle": "read_files"
+        },
+        {
+          "handle": "read_price_rules"
+        },
+        {
+          "handle": "read_product_listings"
+        },
+        {
+          "handle": "read_online_store_navigation"
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 15,
+      "actualQueryCost": 15,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1985,
+        "restoreRate": 100
+      }
+    }
+  }
+}

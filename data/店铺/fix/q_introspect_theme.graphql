@@ -1,0 +1,3 @@
+query {
+  s: __schema { mutationType { fields { name args { name type { kind name ofType { kind name ofType { kind name } } } } } } }
+}

@@ -1,0 +1,97 @@
+{
+  "data": {
+    "currentAppInstallation": {
+      "accessScopes": [
+        {
+          "handle": "write_products"
+        },
+        {
+          "handle": "read_orders"
+        },
+        {
+          "handle": "read_customers"
+        },
+        {
+          "handle": "write_themes"
+        },
+        {
+          "handle": "write_content"
+        },
+        {
+          "handle": "write_online_store_pages"
+        },
+        {
+          "handle": "read_inventory"
+        },
+        {
+          "handle": "read_fulfillments"
+        },
+        {
+          "handle": "read_shipping"
+        },
+        {
+          "handle": "write_discounts"
+        },
+        {
+          "handle": "write_metaobjects"
+        },
+        {
+          "handle": "write_metaobject_definitions"
+        },
+        {
+          "handle": "read_reports"
+        },
+        {
+          "handle": "read_analytics"
+        },
+        {
+          "handle": "read_translations"
+        },
+        {
+          "handle": "read_locales"
+        },
+        {
+          "handle": "read_marketing_events"
+        },
+        {
+          "handle": "read_returns"
+        },
+        {
+          "handle": "read_publications"
+        },
+        {
+          "handle": "read_products"
+        },
+        {
+          "handle": "read_themes"
+        },
+        {
+          "handle": "read_content"
+        },
+        {
+          "handle": "read_online_store_pages"
+        },
+        {
+          "handle": "read_discounts"
+        },
+        {
+          "handle": "read_metaobjects"
+        },
+        {
+          "handle": "read_metaobject_definitions"
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 2,
+      "actualQueryCost": 2,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1998,
+        "restoreRate": 100
+      }
+    }
+  }
+}

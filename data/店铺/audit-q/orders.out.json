@@ -1,0 +1,22 @@
+﻿{
+  "data": {
+    "orders": {
+      "pageInfo": {
+        "hasNextPage": false,
+        "endCursor": null
+      },
+      "nodes": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 35,
+      "actualQueryCost": 13,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1987,
+        "restoreRate": 100
+      }
+    }
+  }
+}

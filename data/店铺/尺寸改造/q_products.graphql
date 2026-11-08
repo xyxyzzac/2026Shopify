@@ -1,0 +1,12 @@
+query {
+  products(first: 50) {
+    nodes {
+      id
+      handle
+      title
+      status
+      variantsCount { count }
+      updatedAt
+    }
+  }
+}

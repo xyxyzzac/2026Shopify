@@ -1,0 +1,24 @@
+query {
+  shop { shipsToCountries currencyCode }
+  deliveryProfiles(first: 5) {
+    nodes {
+      id
+      default
+      profileLocationGroups {
+        locationGroupZones(first: 10) {
+          nodes {
+            zone { id countries { code { countryCode restOfWorld } } }
+            methodDefinitions(first: 10) {
+              nodes {
+                name
+                active
+                rateProvider { ... on DeliveryRateDefinition { price { amount currencyCode } } }
+                methodConditions { field operator conditionCriteria { ... on MoneyV2 { amount currencyCode } } }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

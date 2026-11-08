@@ -1,0 +1,62 @@
+{
+  "data": {
+    "stagedUploadsCreate": {
+      "stagedTargets": [
+        {
+          "url": "https://shopify-staged-uploads.storage.googleapis.com/",
+          "resourceUrl": "https://shopify-staged-uploads.storage.googleapis.com/tmp/85252604137/files/4b621fbd-dd81-4a7d-8096-4ccadae03ae9/wardrobeclear-logo.png",
+          "parameters": [
+            {
+              "name": "Content-Type",
+              "value": "image/png"
+            },
+            {
+              "name": "success_action_status",
+              "value": "201"
+            },
+            {
+              "name": "acl",
+              "value": "private"
+            },
+            {
+              "name": "key",
+              "value": "tmp/85252604137/files/4b621fbd-dd81-4a7d-8096-4ccadae03ae9/wardrobeclear-logo.png"
+            },
+            {
+              "name": "x-goog-date",
+              "value": "20261108T145402Z"
+            },
+            {
+              "name": "x-goog-credential",
+              "value": "merchant-assets@shopify-tiers.iam.gserviceaccount.com/20261108/auto/storage/goog4_request"
+            },
+            {
+              "name": "x-goog-algorithm",
+              "value": "GOOG4-RSA-SHA256"
+            },
+            {
+              "name": "x-goog-signature",
+              "value": "1827d8b6be6b6ade2ef0bd1f7134a08f78fab48cc9791586a7ea36c7bc2947c1da98c649ba2483298254eb0bbb4ab0decc33a13bbe1e0ea21fb3113e6c1cb78453c796562e8fee9343cde56e6fc899a473d88d4e654502aa2e16eff4195c3411bba0343b014e32dc8633b89d14480c5b9806879e093ab11389e29ecea24344a55efd794a71674e6771a5e76bc51f0a07f0c0b6a63edffe0728203ce9d9f55674b3520230fcfd1a3a82579d68cd979049274d520443ae946bd99c03ed308d47c0f0e6fe94055d4c1d08057b908cf29b7c7691d839fd0a4d015c9ae88c9e2c9a4b2877a60be882ea682b2423361cc1669196d549bdc4703a03a8598456bb894953"
+            },
+            {
+              "name": "policy",
+              "value": "eyJjb25kaXRpb25zIjpbeyJDb250ZW50LVR5cGUiOiJpbWFnZVwvcG5nIn0seyJzdWNjZXNzX2FjdGlvbl9zdGF0dXMiOiIyMDEifSx7ImFjbCI6InByaXZhdGUifSxbImNvbnRlbnQtbGVuZ3RoLXJhbmdlIiwxLDIwOTcxNTIwXSx7ImJ1Y2tldCI6InNob3BpZnktc3RhZ2VkLXVwbG9hZHMifSx7ImtleSI6InRtcFwvODUyNTI2MDQxMzdcL2ZpbGVzXC80YjYyMWZiZC1kZDgxLTRhN2QtODA5Ni00Y2NhZGFlMDNhZTlcL3dhcmRyb2JlY2xlYXItbG9nby5wbmcifSx7IngtZ29vZy1kYXRlIjoiMjAyNjExMDhUMTQ1NDAyWiJ9LHsieC1nb29nLWNyZWRlbnRpYWwiOiJtZXJjaGFudC1hc3NldHNAc2hvcGlmeS10aWVycy5pYW0uZ3NlcnZpY2VhY2NvdW50LmNvbVwvMjAyNjExMDhcL2F1dG9cL3N0b3JhZ2VcL2dvb2c0X3JlcXVlc3QifSx7IngtZ29vZy1hbGdvcml0aG0iOiJHT09HNC1SU0EtU0hBMjU2In1dLCJleHBpcmF0aW9uIjoiMjAyNi0xMS0wOVQxNDo1NDowMloifQ=="
+            }
+          ]
+        }
+      ],
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 11,
+      "actualQueryCost": 11,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1989,
+        "restoreRate": 100
+      }
+    }
+  }
+}

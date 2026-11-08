@@ -1,0 +1,82 @@
+{
+  "data": {
+    "shop": {
+      "name": "wardrobeclear"
+    },
+    "collections": {
+      "nodes": [
+        {
+          "id": "gid://shopify/Collection/514104066281",
+          "handle": "frontpage",
+          "title": "主页",
+          "sortOrder": "MOST_RELEVANT",
+          "productsCount": {
+            "count": 1
+          },
+          "ruleSet": null
+        },
+        {
+          "id": "gid://shopify/Collection/514139914473",
+          "handle": "clothing",
+          "title": "Clothing",
+          "sortOrder": "MOST_RELEVANT",
+          "productsCount": {
+            "count": 0
+          },
+          "ruleSet": null
+        },
+        {
+          "id": "gid://shopify/Collection/514139947241",
+          "handle": "home-living",
+          "title": "Home & Living",
+          "sortOrder": "MOST_RELEVANT",
+          "productsCount": {
+            "count": 0
+          },
+          "ruleSet": null
+        },
+        {
+          "id": "gid://shopify/Collection/514139980009",
+          "handle": "everyday-essentials",
+          "title": "Everyday Essentials",
+          "sortOrder": "MOST_RELEVANT",
+          "productsCount": {
+            "count": 0
+          },
+          "ruleSet": null
+        },
+        {
+          "id": "gid://shopify/Collection/514140012777",
+          "handle": "accessories",
+          "title": "Accessories",
+          "sortOrder": "MOST_RELEVANT",
+          "productsCount": {
+            "count": 0
+          },
+          "ruleSet": null
+        },
+        {
+          "id": "gid://shopify/Collection/514509963497",
+          "handle": "all-products",
+          "title": "All Products",
+          "sortOrder": "MOST_RELEVANT",
+          "productsCount": {
+            "count": 35
+          },
+          "ruleSet": null
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 13,
+      "actualQueryCost": 6,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1994,
+        "restoreRate": 100
+      }
+    }
+  }
+}

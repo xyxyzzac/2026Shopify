@@ -1,0 +1,10 @@
+query {
+  p2: productByHandle(handle: "4-packfall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpantsthickened-version-a0mn") { id handle descriptionHtml }
+  p3: productByHandle(handle: "4-packfall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants-d845") { id handle descriptionHtml }
+  p4: productByHandle(handle: "oversized-thermal-fleece-drawstring-winter-daily-mens-sweatpants") { id handle descriptionHtml }
+  p5: productByHandle(handle: "cotton-linen-wide-leg-pants-for-men-women-summer-comfort-219378434976") { id handle descriptionHtml }
+  p6: productByHandle(handle: "leopard-print-casual-trousers-with-side-pockets-1732456197372351207-nlts") { id handle descriptionHtml }
+  p7: productByHandle(handle: "cotton-2-piece-all-over-leopard-print-streetwear-set") { id handle descriptionHtml }
+  p8: productByHandle(handle: "homug-mens-windproof-warm-tactical-cargo-pants-for-outdoors-1731640525806539670") { id handle descriptionHtml }
+  p9: productByHandle(handle: "homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878") { id handle descriptionHtml }
+}

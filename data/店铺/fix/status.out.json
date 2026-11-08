@@ -1,0 +1,233 @@
+{
+  "data": {
+    "themes": {
+      "nodes": [
+        {
+          "id": "gid://shopify/OnlineStoreTheme/189617275113",
+          "name": "Horizon",
+          "role": "UNPUBLISHED",
+          "updatedAt": "2026-11-06T07:32:27Z"
+        },
+        {
+          "id": "gid://shopify/OnlineStoreTheme/189864935657",
+          "name": "11/6",
+          "role": "MAIN",
+          "updatedAt": "2026-11-08T08:46:52Z"
+        },
+        {
+          "id": "gid://shopify/OnlineStoreTheme/189872472297",
+          "name": "New Theme",
+          "role": "UNPUBLISHED",
+          "updatedAt": "2026-11-06T08:09:33Z"
+        },
+        {
+          "id": "gid://shopify/OnlineStoreTheme/189955801321",
+          "name": "fix-2026-11-08",
+          "role": "UNPUBLISHED",
+          "updatedAt": "2026-11-08T13:48:01Z"
+        }
+      ]
+    },
+    "pages": {
+      "nodes": [
+        {
+          "handle": "contact",
+          "isPublished": true,
+          "updatedAt": "2026-11-08T08:31:09Z",
+          "body": "<p class=\"\" data-start=\"0\" data-end=\"205\">For a prompt response, kindly ensure that your email address is accurate. For any inquiries regarding your order or our services, please contact us at:<span> support@wardrobeclear.com</span>, and include your order number, if applicable.</p>\n<p class=\"\" data-start=\"207\" data-end=\"273\">Our customer service team is here to assist you with any concerns.</p>\n<p class=\"\" data-start=\"275\" data-end=\"357\">For business inquiries, please reach out to:<span> support@wardrobeclear.com</span>, and we will respond promptly.</p>"
+        },
+        {
+          "handle": "about-us",
+          "isPublished": true,
+          "updatedAt": "2026-11-08T08:31:09Z",
+          "body": "<h3 class=\"title np-ui-main-title\">About Us</h3>\n<p class=\"\" data-start=\"0\" data-end=\"250\">Our brand “wardrobeclear” focuses on affordable casual apparel for global customers</p>\n<p class=\"\" data-start=\"252\" data-end=\"488\">Customer satisfaction is our top priority. From browsing our site to receiving your new favorite outfit, we’re here to make your shopping experience smooth and enjoyable. Our focus on great service and detail is what makes us different.</p>\n<p class=\"\" data-start=\"490\" data-end=\"598\">Thank you for choosing us as your fashion destination. We’re excited to help you showcase your unique style!</p>"
+        },
+        {
+          "handle": "faq",
+          "isPublished": true,
+          "updatedAt": "2026-11-08T14:02:22Z",
+          "body": "<h2>Product Information</h2>\n<p>Each product page lists the material and care information we have on file for that item. If a measurement chart is not shown on the page and you need exact measurements before ordering, email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a> with the product link and the size you are considering, and we will confirm the measurements by email.</p>\n\n<h2>Shipping</h2>\n<p>Shipping options and delivery estimates are shown at checkout, based on the delivery address you enter. If your country is not offered at checkout, we are not able to ship there yet. You will receive a shipping confirmation by email once your order has been handed to the carrier.</p>\n\n<h2>Returns</h2>\n<p>You can request a return within 30 days of delivery. If you want to return an item, email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a> with your order number before sending anything back: we will confirm the return address with you and agree who covers the return postage, based on the reason for the return and the condition of the item. Return eligibility is set out in our <a href=\"/pages/return-policy\">Return Policy</a>.</p>\n\n<h2>Order Changes</h2>\n<p>To change your delivery address or cancel an order, email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a> with your order number as soon as possible. We can change the address or cancel the order up until it ships. Once the parcel has been dispatched, it has to be handled under our <a href=\"/pages/return-policy\">Return Policy</a>.</p>\n\n<h2>Contact</h2>\n<p>Email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a> or use our <a href=\"/pages/contact\">Contact page</a>. Please include your order number whenever your question is about an order.</p>"
+        },
+        {
+          "handle": "terms-of-service",
+          "isPublished": true,
+          "updatedAt": "2026-11-08T08:31:09Z",
+          "body": "<p class=\"\" data-start=\"0\" data-end=\"290\">Welcome to wardrobeclear. By using our website, you agree to abide by the following Terms of Service (\"Terms\"). Please review these Terms thoroughly before proceeding with any purchases or using our services. If you do not agree with any part of these Terms, please refrain from using our website.</p>\n<p class=\"\" data-start=\"295\" data-end=\"311\"><strong data-start=\"295\" data-end=\"311\">1.Introduction</strong></p>\n<p class=\"\" data-start=\"313\" data-end=\"517\"><br>These Terms of Service are entered into between you and (“Company”), doing business under the brand name “wardrobeclear”. These Terms outline the conditions under which you may access and use wardrobeclear’s website and purchase our products. They apply to all users, including visitors, customers, vendors, and content contributors.</p>\n<p class=\"\" data-start=\"522\" data-end=\"537\"><strong data-start=\"522\" data-end=\"537\">2.Eligibility</strong></p>\n<p class=\"\" data-start=\"539\" data-end=\"827\">  By using our website, you confirm that you are at least 18 years of age, or the legal age of majority in your jurisdiction, and possess the legal capacity to enter into a contract. If you are under the legal age, you may only use our services with the involvement of a parent or guardian.</p>\n<p class=\"\" data-start=\"832\" data-end=\"856\"><strong data-start=\"832\" data-end=\"856\">3.Account Registration</strong></p>\n<p class=\"\" data-start=\"858\" data-end=\"1163\">  To access specific features of our website, you may need to create an account. By registering, you agree to provide accurate and up-to-date information and to safeguard your account details. You are responsible for maintaining the confidentiality of your account and password, as well as for restricting access to your device.</p>\n<p class=\"\" data-start=\"1168\" data-end=\"1190\"><strong data-start=\"1168\" data-end=\"1190\">4.Orders and Payment</strong></p>\n<ul data-start=\"1192\" data-end=\"1970\">\n<li class=\"\" data-start=\"1192\" data-end=\"1474\">\n<p class=\"\" data-start=\"1194\" data-end=\"1474\"><strong data-start=\"1194\" data-end=\"1215\">Order Acceptance:</strong><span> </span>Orders made through our site are subject to acceptance by wardrobeclear. We reserve the right to refuse or cancel orders at our discretion, including for reasons such as incorrect product availability, pricing errors, or concerns raised by fraud prevention systems.</p>\n</li>\n<li class=\"\" data-start=\"1475\" data-end=\"1697\">\n<p class=\"\" data-start=\"1477\" data-end=\"1697\"><strong data-start=\"1477\" data-end=\"1489\">Pricing:</strong><span> </span>All prices on our website are listed in USD, and include applicable taxes unless otherwise stated. Shipping costs will be calculated during checkout. Prices are subject to change without prior notice.</p>\n</li>\n<li class=\"\" data-start=\"1698\" data-end=\"1970\">\n<p class=\"\" data-start=\"1700\" data-end=\"1970\"><strong data-start=\"1700\" data-end=\"1712\">Payment:</strong><span> </span>We accept a variety of payment methods, including credit/debit cards, PayPal, and other available payment systems. By placing an order, you authorize us to charge your selected payment method for the total purchase amount, including taxes and shipping fees.</p>\n</li>\n</ul>\n<p class=\"\" data-start=\"1975\" data-end=\"2000\"><strong data-start=\"1975\" data-end=\"2000\">5.Shipping and Delivery</strong></p>\n<p class=\"\" data-start=\"2002\" data-end=\"2331\">  Please refer to our Shipping Policy for detailed information about shipping timeframes, costs, and delivery methods. While we aim to fulfill orders within the expected timeframes, please note that delays may occur due to unforeseen circumstances. wardrobeclear is not responsible for delays caused by customs or other regulatory bodies.</p>\n<p class=\"\" data-start=\"2336\" data-end=\"2359\"><strong data-start=\"2336\" data-end=\"2359\">6.Returns and Refunds</strong></p>\n<p class=\"\" data-start=\"2361\" data-end=\"2599\">  Refer to our Return Policy for details on conditions for returns and refunds. Refunds will be processed to the original payment method, and you are responsible for return shipping unless the return is due to a defect or error on our part.</p>\n<p class=\"\" data-start=\"2604\" data-end=\"2629\"><strong data-start=\"2604\" data-end=\"2629\">7.Intellectual Property</strong></p>\n<p class=\"\" data-start=\"2631\" data-end=\"2929\">  The content on our website, including text, graphics, logos, images, and software,i<span>t is the property of wardrobeclear and its content providers and is protected by intellectual property laws.</span> Any use, reproduction, distribution, or creation of derivative works without prior written authorization is strictly prohibited.</p>\n<p class=\"\" data-start=\"2934\" data-end=\"2960\"><strong data-start=\"2934\" data-end=\"2960\">8.User-Generated Content</strong></p>\n<p class=\"\" data-start=\"2962\" data-end=\"3329\">  If you submit content to our site, such as reviews or photos, you grant wardrobeclear non-exclusive, royalty-free, perpetual, worldwide license to use, modify, and display your content in connection with our products and services. You are solely responsible for the content you submit, ensuring it complies with applicable laws and does not infringe on third-party rights.</p>\n<p class=\"\" data-start=\"3334\" data-end=\"3361\"><strong data-start=\"3334\" data-end=\"3361\">9.Limitation of Liability</strong></p>\n<p class=\"\" data-start=\"3363\" data-end=\"3659\"> To the maximum extent permitted by law, wardrobeclear shall not be liable for any direct, indirect, incidental, consequential, or punitive damages arising out of or in connection with your use of our website or the purchase of any products from us. This includes, but is not limited to, loss of profits, data, or other intangible losses.</p>\n<p class=\"\" data-start=\"3665\" data-end=\"3684\"><strong data-start=\"3665\" data-end=\"3684\">10.Indemnification</strong></p>\n<p class=\"\" data-start=\"3686\" data-end=\"3928\"> You agree to indemnify, defend, and hold harmless wardrobeclear, its affiliates, and their respective officers, directors, employees, and agents from any claims, liabilities, damages, costs, and expenses, including reasonable legal fees, that arise from or relate to your use of our website or any breach of these Terms.</p>\n<p class=\"\" data-start=\"3953\" data-end=\"4231\"> </p>\n<p class=\"\" data-start=\"4237\" data-end=\"4263\"><strong data-start=\"4237\" data-end=\"4263\">11.Changes to These Terms</strong></p>\n<p class=\"\" data-start=\"4265\" data-end=\"4525\">  We reserve the right to amend or update these Terms at our sole discretion and without prior notice. Any modifications will be published on this page, and your continued use of our website after such updates signifies your acceptance of the revised Terms. We recommend reviewing these Terms regularly to stay informed of any changes.</p>\n<p class=\"\" data-start=\"4531\" data-end=\"4554\"><strong data-start=\"4531\" data-end=\"4554\">12.Contact Information</strong></p>\n<p class=\"\" data-start=\"4556\" data-end=\"4656\">If you have any questions or need further clarification regarding these Terms, please contact us at:</p>\n<p class=\"\" data-start=\"4658\" data-end=\"4672\">Email:<span> support@wardrobeclear.com</span></p>"
+        },
+        {
+          "handle": "return-policy",
+          "isPublished": true,
+          "updatedAt": "2026-11-08T08:31:09Z",
+          "body": "<p class=\"\" data-start=\"0\" data-end=\"168\">At wardrobeclear, your satisfaction is our priority. If you're not fully satisfied with your purchase, we have a simple refund policy to ensure you have a positive experience.</p>\n<p class=\"\" data-start=\"170\" data-end=\"183\"><strong>Refund Period</strong></p>\n<p class=\"\" data-start=\"185\" data-end=\"306\">You can request a refund within 30 days of receiving your order. After this period, we won't be able to process a refund.</p>\n<p class=\"\" data-start=\"185\" data-end=\"306\">If the return is caused by the consumer, consumer should be responsible for the shipping fee. The specific fee should be based on the express company you choose.</p>\n<p class=\"\" data-start=\"185\" data-end=\"306\">If due to our reasons, the goods received are damaged or not correct, and the consumer is not required to bear the shipping fee for this reason.</p>\n<p class=\"\" data-start=\"308\" data-end=\"326\"><strong>Refund Eligibility</strong></p>\n<p class=\"\" data-start=\"328\" data-end=\"390\">To qualify for a refund, the following conditions must be met:</p>\n<ul data-start=\"392\" data-end=\"618\">\n<li class=\"\" data-start=\"392\" data-end=\"471\">\n<p class=\"\" data-start=\"394\" data-end=\"471\">The item must be unused, unworn, and in the same condition as when it was delivered.</p>\n</li>\n<li class=\"\" data-start=\"472\" data-end=\"547\">\n<p class=\"\" data-start=\"474\" data-end=\"547\">The item must be in its original packaging, with all tags intact.</p>\n</li>\n<li class=\"\" data-start=\"548\" data-end=\"618\">\n<p class=\"\" data-start=\"550\" data-end=\"618\">A receipt or order confirmation is required for all refund requests.</p>\n</li>\n</ul>\n<p class=\"\" data-start=\"620\" data-end=\"649\"><strong>Items Not Eligible for Refund</strong></p>\n<p class=\"\" data-start=\"651\" data-end=\"700\">The following items are not eligible for refunds:</p>\n<ul data-start=\"702\" data-end=\"771\">\n<li class=\"\" data-start=\"702\" data-end=\"714\">\n<p class=\"\" data-start=\"704\" data-end=\"714\">Gift cards</p>\n</li>\n<li class=\"\" data-start=\"715\" data-end=\"733\">\n<p class=\"\" data-start=\"717\" data-end=\"733\">Final sale items</p>\n</li>\n<li class=\"\" data-start=\"734\" data-end=\"771\">\n<p class=\"\" data-start=\"736\" data-end=\"771\">Customized or personalized products</p>\n</li>\n</ul>\n<p class=\"\" data-start=\"773\" data-end=\"789\"><strong>Refund Procedure</strong></p>\n<p class=\"\" data-start=\"791\" data-end=\"998\">Once we receive your return and inspect the item, we'll notify you by email. If approved, your refund will be processed, and the credit will be issued to your original payment method within 10 business days.</p>\n<p class=\"\" data-start=\"1000\" data-end=\"1016\"><strong>Need Assistance?</strong></p>\n<p class=\"\" data-start=\"1018\" data-end=\"1184\">If you have any questions about our refund policy or need help with a return, please reach out to us at<span> support@wardrobeclear.com</span>. We're happy to assist you and ensure a smooth process.</p>"
+        },
+        {
+          "handle": "shipping-policy",
+          "isPublished": true,
+          "updatedAt": "2026-11-08T14:07:50Z",
+          "body": "<p class=\"\" data-start=\"0\" data-end=\"133\">At wardrobeclear, we are committed to ensuring that your orders arrive quickly and efficiently. Below is an overview of our shipping policy.</p>\n<p class=\"\" data-start=\"135\" data-end=\"158\"><strong data-start=\"135\" data-end=\"156\">Shipping Timeline</strong></p>\n<ul data-start=\"159\" data-end=\"420\">\n<li class=\"\" data-start=\"159\" data-end=\"260\">\n<p class=\"\" data-start=\"161\" data-end=\"260\"><strong data-start=\"161\" data-end=\"178\">Delivery Time</strong>: Your order will typically arrive within 7-20 days, depending on your location.</p>\n</li>\n<li class=\"\" data-start=\"261\" data-end=\"420\">\n<p class=\"\" data-start=\"263\" data-end=\"420\"><strong data-start=\"263\" data-end=\"282\">Processing Time</strong>: We process all orders within 1-3 business days. Once processed, you'll receive an email with shipping confirmation and tracking details.</p>\n</li>\n</ul>\n<p><strong>Where We Ship</strong><br>We currently ship to <strong>Singapore</strong> and the <strong>United States</strong>. If your country is not offered at checkout, we are not able to ship there yet. Delivery times may vary due to customs processing and local postal services in the destination country.</p>\n<p class=\"\" data-start=\"645\" data-end=\"876\"><strong data-start=\"645\" data-end=\"664\">Important Notes</strong><br data-start=\"664\" data-end=\"667\">Although we aim to meet our shipping estimates, delays caused by weather, natural disasters, or other factors beyond our control may occur. We kindly ask for your understanding and patience during these times.<br><strong data-start=\"0\" data-end=\"19\"><br>Reach Out to Us<br></strong>If you have any questions or need assistance with your order, feel free to reach out to us at<span> support@wardrobeclear.com,</span>�We're here to assist you.</p>\n<p><strong>Shipping Rates</strong></p>\n<ul>\n<li>\n<strong>Singapore</strong>  Standard S$6.00, Express S$15.00. Free Standard shipping on orders of S$110.00 or more.</li>\n<li>\n<strong>United States</strong>  Standard S$8.00, Express S$25.00. Free Standard shipping on orders of S$110.00 or more.</li>\n</ul>\n<p>All prices and charges are in Singapore dollars (SGD). The exact shipping options available for your address are shown at checkout before you pay.</p>"
+        },
+        {
+          "handle": "privacy-policy",
+          "isPublished": true,
+          "updatedAt": "2026-11-08T08:31:09Z",
+          "body": "<p>Privacy Policy</p>\n<p>PRIVACY STATEMENT</p>\n<p> </p>\n<p>We take your privacy seriously and this privacy statement explains how wardrobeclear(collectively, “we,” “us,” or “our”) collect, use, share and process your information.</p>\n<p>Collection and Use of Personal Data</p>\n<p>Personal data is information that can be used to directly or indirectly identify you. Personal data also includes anonymous data that is linked to information that can be used to directly or indirectly identify you. Personal data does not include data that has been irreversibly anonymized or aggregated so that it can no longer enable us, whether in combination with other information or otherwise, to identify you.</p>\n<p>Promoting safety and security</p>\n<p>We abide by the principles of legality, legitimacy, and transparency, use, and process the least data within a limited scope of purpose, and take technical and administrative measures to protect the security of the data. We use personal data to help verify accounts and user activity, as well as to promote safety and security, such as by monitoring fraud and investigating suspicious or potentially illegal activity or violations of our terms or policies. Such processing is based on our legitimate interest in helping ensure the safety of our products and services.</p>\n<p>Here is a description of the types of personal data we may collect and how we may use it:</p>\n<p>What Personal Data We Collect</p>\n<p>ⅰ. Data you provide: </p>\n<p>We collect the personal data you provide when you use our products and services or otherwise interact with us, such as when you create an account, contact us, participate in an online survey, use our online help or online chat tool. If you make a purchase, we collect personal data in connection with the purchase, and other account and authentication information, as well as billing, shipping, and contact details.</p>\n<p>ⅱ. Data about use of our services and products:</p>\n<p>When you visit our website/application, we may collect data about the type of device you use, your device's unique identifier, the IP address of your device, your operating system, the type of Internet browser that you use, usage information, diagnostic information, and location information from or about the computers, phones, or other devices on which you install or access our products or services. Where available, our services may use GPS, your IP address, and other technologies to determine a device's approximate location to allow us to improve our products and services.</p>\n<p>How We Use Your Personal Data</p>\n<p>Generally speaking, we use personal data to provide, improve, and develop our products and services, to communicate with you, to offer you targeted advertisements and services, and to protect us and our customers.</p>\n<p>ⅰ. Providing, improving, and developing our products and services:</p>\n<p>We use personal data to help us provide, improve, and develop our products, services, and advertising. This includes using personal data for purposes such as data analysis, research, and audits. Such processing is based on our legitimate interest in offering you products and services and for business continuity. If you enter a contest, or other promotion, we may use the personal data you provide to administer those programs. Some of these activities have additional rules, which may contain further data about how we use personal data, so we encourage you to read those rules carefully before participating.</p>\n<p>ⅱ. Communicating with you:</p>\n<p>Subject to your prior express consent, we may use personal data to send you marketing communications in relation to our own products and services, communicate with you about your account or transactions, and inform you about our policies and terms. If you no longer wish to receive email communications for marketing purposes, please contact us to opt-out. We also may use your data to process and respond to your requests when you contact us. Subject to your prior express consent, we may share your personal data with third party partners who may send you marketing communications in relation to their products and services. Subject to your prior express consent, we may use personal data to personalize your experience with our products and services and on third-party websites and applications and to determine the effectiveness of our promotional campaigns.</p>\n<p>NOTE: For any of the uses of your data described above that require your prior express consent, note that you may withdraw your consent by contacting us.</p>\n<p>Definition of \"Cookies\"</p>\n<p>Cookies are small pieces of text used to store information on web browsers. Cookies are widely used to store and receive identifiers and other information on computers, phones, and other devices. We also use other technologies, including data we store on your web browser or device, identifiers associated with your device, and other software, for similar purposes. In this Cookie Statement, we refer to all of these technologies as \"cookies.\"</p>\n<p>Use of Cookies</p>\n<p>We use cookies to provide, protect, and improve our products and services, such as by personalizing content, offering and measuring advertisements, understanding user behavior, and providing a safer experience. Please note that the specific cookies we may use vary depending on the specific websites and services you use.</p>\n<p>Disclosure of Personal Data</p>\n<p>We make certain personal data available to strategic partners that work with us to provide our products and services or help us market to customers. Personal data will only be shared by us with these companies in order to provide or improve our products, services, and advertising; it will not be shared with third parties for their own marketing purposes without your prior express consent.</p>\n<p>Data Disclosure or Storage, Transfer, and Processing</p>\n<p>ⅰ. Fulfilment of legal obligations:</p>\n<p>Due to the mandatory laws of the European Economic Area or the country in which the user lives, certain legal acts exist or have occurred and certain legal obligations need to be fulfilled. Treatment of personal data of EEA residents ---As described below, if you reside within the European Economic Area (EEA), our processing of your personal data will be legitimized: Whenever we require your consent for the processing of your personal data such processing will be justified pursuant to Article 6(1) of the General Data Protection Regulation (EU) (\"GDPR\").</p>\n<p>ⅱ. For the purpose of reasonable implementation or application of this article:</p>\n<p>We may share personal data with all our-affiliated companies. In the event of a merger, reorganization, acquisition, joint venture, assignment, spin-off, transfer, or sale or disposition of all or any portion of our business, including in connection with any bankruptcy or similar proceedings, we may transfer any and all personal data to the relevant third party.  We may also disclose personal data if we determine in good faith that disclosure is reasonably necessary to protect our rights and pursue available remedies, enforce our terms and conditions, investigate fraud, or protect our operations or users.</p>\n<p>ⅲ. Legal Compliance and Security or Protect Other Rights</p>\n<p>It may be necessary—by law, legal process, litigation, and/or requests from public and governmental authorities within or outside your country of residence—for us to disclose personal data. We may also disclose personal data if we determine that for purposes of national security, law enforcement, or other issues of public importance, disclosure is necessary or appropriate.</p>\n<p>Your Rights</p>\n<p>We take reasonable steps to ensure that your personal data is accurate, complete, and up to date. You have the right to access, correct, or delete the personal data that we collect. You are also entitled to restrict or object, at any time, to the further processing of your personal data. You have the right to receive your personal data in a structured and standard format. You may lodge a complaint with the competent data protection authority regarding the processing of your personal data.  To protect the privacy and the security of your personal data, we may request data from you to enable us to confirm your identity and right to access such data, as well as to search for and provide you with the personal data we maintain. There are instances where applicable laws or regulatory requirements allow or require us to refuse to provide or delete some or all of the personal data that we maintain. You may contact us to exercise your rights. We will respond to your request in a reasonable timeframe, and in any event in less than 30 days.</p>\n<p>Third-Party Websites and Services</p>\n<p>When a customer operates a link to a third-party website that has a relationship with us, we do not assume any obligation or responsibility for such policy because of the third party's privacy policy. Our website, products, and services may contain links to or the ability for you to access third-party websites, products, and services. We are not responsible for the privacy practices employed by those third parties, nor are we responsible for the information or content their products and services contain. This Privacy Statement applies solely to data collected by us through our products and services. We encourage you to read the privacy policies of any third party before proceeding to use their websites, products, or services.</p>\n<p>Data Security, Integrity, and Retention</p>\n<p>We use reasonable technical, administrative, and physical security measures designed to safeguard and help prevent unauthorized access to your data, and to correctly use the data we collect. We will retain your personal data for as long as it is necessary to fulfill the purposes outlined in this Privacy Statement, unless a longer retention period is required or permitted by law.</p>\n<p>Changes to this Privacy Statement</p>\n<p>We may periodically change this Privacy Statement to keep pace with new technologies, industry practices, and regulatory requirements, among other reasons. If you do not agree to the revised contact us Privacy Statement, please refrain from using our products or services and contact us to close any account you may have created.</p>\n<p>Storage and Transfer of Your Personal Data</p>\n<p>When you access or use our services, your personal data may be processed or transferred outside your country of residence. The data protection laws of such countries or jurisdictions may differ in certain respects or be less protective than the laws of the jurisdiction in which you reside. If you do not want your information to be transferred, processed or maintained outside the country or jurisdiction in which you reside, you should immediately stop accessing or using the services.</p>"
+        },
+        {
+          "handle": "data-sharing-opt-out",
+          "isPublished": true,
+          "updatedAt": "2026-11-08T14:07:07Z",
+          "body": "<link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdn.shopify.com/shopifycloud/privacy-banner/data-sale-opt-out.css\">\n<meta charset=\"utf-8\"> <p>As described in our Privacy Policy, we collect personal information from your interactions with us and our website, including through cookies and similar technologies. We may also share this personal information with third parties, including advertising partners. We do this in order to show you ads on other websites that are more relevant to your interests and for other reasons outlined in our privacy policy.</p> <p>Sharing of personal information for targeted advertising based on your interaction on different websites may be considered &quot;sales&quot;, &quot;sharing&quot;, or &quot;targeted advertising&quot; under certain U.S. state privacy laws. Depending on where you live, you may have the right to opt out of these activities. If you would like to exercise this opt-out right, please follow the instructions below.</p> <p>If you visit our website with the Global Privacy Control opt-out preference signal enabled, depending on where you are, we will treat this as a request to opt-out of activity that may be considered a “sale” or “sharing” of personal information or other uses that may be considered targeted advertising for the device and browser you used to visit our website.</p>\n<div id=\"pc--optOutFormContainer\" data-not-applicable='To opt out of the &quot;sale&quot; or &quot;sharing&quot; of your personal information collected using cookies and other device-based identifiers as described above, you must be browsing from one of the applicable US states referred to above.' data-description='If you would like to opt out of activity that may be considered a &quot;sale&quot; or &quot;share,&quot; or &quot;targeted advertising&quot;, please submit your email.' data-email-label='Email' data-success='Opted-out successfully' data-error='A problem occurred, try submitting your email again' data-form-description='By clicking “opt out“, the browser on this device will be opted out of sharing personal data. If you select the checkbox and enter an email, the related customer account will also be opted out.' data-form-email-label='Email' data-form-opt-out-account-label=\"Don&#39;t share data from my account (optional)\" data-form-button-text='Opt out' data-form-opted-out='The browser on this device is opted out' data-form-success='You have successfully opted out' data-form-error='A problem occurred, please try again' ></div>\n<script src=\"https://cdn.shopify.com/shopifycloud/privacy-banner/data-sale-opt-out.js\" defer></script> <script src=\"https://js.hcaptcha.com/1/api.js?onload=optOutOnLoad\" defer></script>"
+        }
+      ]
+    },
+    "shop": {
+      "shipsToCountries": [
+        "SG",
+        "US"
+      ],
+      "currencyCode": "SGD"
+    },
+    "markets": {
+      "nodes": [
+        {
+          "id": "gid://shopify/Market/65458405609",
+          "name": "新加坡",
+          "primary": true,
+          "enabled": true,
+          "regions": {
+            "nodes": [
+              {
+                "code": "SG"
+              },
+              {
+                "code": "US"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "deliveryProfiles": {
+      "nodes": [
+        {
+          "name": "通用方案",
+          "profileLocationGroups": [
+            {
+              "locationGroupZones": {
+                "nodes": [
+                  {
+                    "zone": {
+                      "name": "Domestic",
+                      "countries": [
+                        {
+                          "code": {
+                            "countryCode": "SG"
+                          }
+                        }
+                      ]
+                    },
+                    "methodDefinitions": {
+                      "nodes": [
+                        {
+                          "name": "Standard",
+                          "active": true,
+                          "rateProvider": {
+                            "price": {
+                              "amount": "6.0",
+                              "currencyCode": "SGD"
+                            }
+                          }
+                        },
+                        {
+                          "name": "Standard",
+                          "active": true,
+                          "rateProvider": {
+                            "price": {
+                              "amount": "0.0",
+                              "currencyCode": "SGD"
+                            }
+                          }
+                        },
+                        {
+                          "name": "Express",
+                          "active": true,
+                          "rateProvider": {
+                            "price": {
+                              "amount": "15.0",
+                              "currencyCode": "SGD"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "zone": {
+                      "name": "International",
+                      "countries": [
+                        {
+                          "code": {
+                            "countryCode": "US"
+                          }
+                        }
+                      ]
+                    },
+                    "methodDefinitions": {
+                      "nodes": [
+                        {
+                          "name": "Standard",
+                          "active": true,
+                          "rateProvider": {
+                            "price": {
+                              "amount": "8.0",
+                              "currencyCode": "SGD"
+                            }
+                          }
+                        },
+                        {
+                          "name": "Standard",
+                          "active": true,
+                          "rateProvider": {
+                            "price": {
+                              "amount": "0.0",
+                              "currencyCode": "SGD"
+                            }
+                          }
+                        },
+                        {
+                          "name": "Express",
+                          "active": true,
+                          "rateProvider": {
+                            "price": {
+                              "amount": "25.0",
+                              "currencyCode": "SGD"
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "ordersCount": {
+      "count": 0,
+      "precision": "EXACT"
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 180,
+      "actualQueryCost": 32,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1968,
+        "restoreRate": 100
+      }
+    }
+  }
+}

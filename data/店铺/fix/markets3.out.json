@@ -1,0 +1,40 @@
+{
+  "data": {
+    "markets": {
+      "nodes": [
+        {
+          "id": "gid://shopify/Market/65458405609",
+          "name": "新加坡",
+          "handle": "sg",
+          "enabled": true,
+          "primary": true,
+          "currencySettings": null,
+          "regions": {
+            "nodes": [
+              {
+                "name": "新加坡",
+                "code": "SG"
+              },
+              {
+                "name": "美国",
+                "code": "US"
+              }
+            ]
+          },
+          "webPresence": null
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 77,
+      "actualQueryCost": 5,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1995,
+        "restoreRate": 100
+      }
+    }
+  }
+}

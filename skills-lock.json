@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "skills": {
+    "ad-conversion-tracking": {
+      "source": "mbfinotti/advertising-skills",
+      "sourceType": "github",
+      "skillPath": "skills/ad-conversion-tracking/SKILL.md",
+      "computedHash": "9c4188f2c768d442ad8a1fa41fa8ead8c99b727ef5a857e8fe018a514690e48b"
+    },
+    "product-page-conversion-review-ecommerce": {
+      "source": "mardab96/ecommerce-claude-skills",
+      "sourceType": "github",
+      "skillPath": "product-page-conversion-review-ecommerce/SKILL.md",
+      "computedHash": "b3890629583b89547aa4da5143e2c4c59af42c6b8eb2f7c231384c1b29f53bc9"
+    },
+    "refunds-and-disputes": {
+      "source": "dodopayments/skills",
+      "sourceType": "github",
+      "skillPath": "dodo-payments/refunds-and-disputes/SKILL.md",
+      "computedHash": "5cbfcee7c6d16000b61e1dd3b0f55badc2609b2d6f0a5402f4c81d05074daa92"
+    },
+    "shopify": {
+      "source": "shopify/shopify-ai-toolkit",
+      "sourceType": "github",
+      "skillPath": "skills/shopify/SKILL.md",
+      "computedHash": "f97082edd282a04ee503059f4dd0e969ba96c6faabdedaf81912ff74f3a1d757"
+    },
+    "shopify-cro-audit": {
+      "source": "baslefeber/shopify-skills",
+      "sourceType": "github",
+      "skillPath": "skills/shopify-cro-audit/SKILL.md",
+      "computedHash": "ae3e2b2970d4ba336c657baa1e82f01f35d622645c1391c264e5c8e6a83cf7b3"
+    },
+    "support-ticket-triage": {
+      "source": "composio-community/awesome-codex-skills",
+      "sourceType": "github",
+      "skillPath": "support-ticket-triage/SKILL.md",
+      "computedHash": "ce7590fb874a87932485ceb738c80aa506c056f3cc5f12535a401aba5dea6ac5"
+    },
+    "tiktok-ads": {
+      "source": "kostja94/marketing-skills",
+      "sourceType": "github",
+      "skillPath": "skills/paid-ads/platforms/tiktok-ads/SKILL.md",
+      "computedHash": "f44ffc3ac2b68a59907e6f379803630fa8130a9d070843e077242ecb6666f34a"
+    }
+  }
+}

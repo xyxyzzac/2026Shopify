@@ -1,0 +1,19 @@
+mutation {
+  collectionUpdate(input: { id: "gid://shopify/Collection/514509963497", sortOrder: MANUAL }) {
+    collection { id title sortOrder }
+    userErrors { field message }
+  }
+  collectionReorderProducts(id: "gid://shopify/Collection/514509963497", moves: [
+    {id: "gid://shopify/Product/15454997283049", newPosition: "0"}
+    {id: "gid://shopify/Product/15454997479657", newPosition: "1"}
+    {id: "gid://shopify/Product/15454997610729", newPosition: "2"}
+    {id: "gid://shopify/Product/15454997807337", newPosition: "3"}
+    {id: "gid://shopify/Product/15454997905641", newPosition: "4"}
+    {id: "gid://shopify/Product/15454997971177", newPosition: "5"}
+    {id: "gid://shopify/Product/15454998069481", newPosition: "6"}
+    {id: "gid://shopify/Product/15454998200553", newPosition: "7"}
+  ]) {
+    job { id done }
+    userErrors { field message }
+  }
+}

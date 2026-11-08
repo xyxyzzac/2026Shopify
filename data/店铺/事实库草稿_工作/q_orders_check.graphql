@@ -1,0 +1,7 @@
+query {
+  all: ordersCount(limit: null) { count precision }
+  recent: orders(first: 5, sortKey: CREATED_AT, reverse: true) {
+    nodes { name createdAt test cancelledAt displayFinancialStatus }
+  }
+  shop { name currencyCode ianaTimezone createdAt }
+}

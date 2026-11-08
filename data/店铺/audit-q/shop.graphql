@@ -1,0 +1,19 @@
+query {
+  shop {
+    name
+    email
+    contactEmail
+    myshopifyDomain
+    primaryDomain { host url }
+    currencyCode
+    enabledPresentmentCurrencies
+    ianaTimezone
+    billingAddress { country countryCodeV2 city province }
+    shipsToCountries
+    plan { displayName partnerDevelopment shopifyPlus }
+    checkoutApiSupported
+    currencySettings(first: 50) { nodes { currencyCode currencyName enabled rateUpdatedAt manualRate } }
+    paymentSettings { supportedDigitalWallets }
+  }
+}
+

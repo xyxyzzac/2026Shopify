@@ -1,0 +1,24 @@
+{
+  "data": {
+    "pageUpdate": {
+      "page": {
+        "id": "gid://shopify/Page/167011713257",
+        "handle": "return-policy",
+        "title": "Return Policy",
+        "updatedAt": "2026-11-08T17:22:58Z"
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 10,
+      "actualQueryCost": 10,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1990,
+        "restoreRate": 100
+      }
+    }
+  }
+}

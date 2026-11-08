@@ -1,0 +1,9 @@
+query {
+  shopifyqlQuery(query: "FROM sales SHOW net_items_sold, total_sales GROUP BY product_title SINCE -90d ORDER BY net_items_sold DESC LIMIT 40") {
+    tableData {
+      columns { name dataType }
+      rows
+    }
+    parseErrors
+  }
+}

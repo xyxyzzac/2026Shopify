@@ -1,0 +1,23 @@
+{
+  "data": {
+    "productUpdate": {
+      "product": {
+        "id": "gid://shopify/Product/15454997283049",
+        "handle": "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+        "updatedAt": "2026-11-08T14:22:42Z"
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 10,
+      "actualQueryCost": 10,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1990,
+        "restoreRate": 100
+      }
+    }
+  }
+}

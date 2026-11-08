@@ -1,0 +1,23 @@
+{
+  "data": {
+    "pageUpdate": {
+      "page": {
+        "id": "gid://shopify/Page/167011713257",
+        "handle": "return-policy",
+        "updatedAt": "2026-11-08T14:40:51Z"
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 10,
+      "actualQueryCost": 10,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1990,
+        "restoreRate": 100
+      }
+    }
+  }
+}

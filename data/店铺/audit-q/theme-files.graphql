@@ -1,0 +1,1 @@
+query { theme(id: "gid://shopify/OnlineStoreTheme/189864935657") { name role files(first: 250) { pageInfo { hasNextPage endCursor } nodes { filename size } } } }

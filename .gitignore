@@ -1,0 +1,42 @@
+# ---- 依赖 ----
+node_modules/
+.pnpm-store/
+.yarn/cache/
+.yarn/install-state.gz
+
+# ---- 本地环境与密钥（绝不入库） ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.log
+auth*.log
+*credentials*.json
+!package-lock.json
+
+# ---- 运行时 / 缓存 ----
+.cache/
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# ---- 客户数据（PII，按 SOP 只留在本机） ----
+data/售后/inbox/
+data/售后/outbox/
+data/售后/drafts/
+data/售后/disputes/
+data/售后/sent.log
+data/售后/*.log
+

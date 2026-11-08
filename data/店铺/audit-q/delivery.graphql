@@ -1,0 +1,30 @@
+query {
+  deliveryProfiles(first: 10) {
+    nodes {
+      id
+      name
+      default
+      profileLocationGroups {
+        locationGroup { id }
+        locationGroupZones(first: 50) {
+          nodes {
+            zone { name countries { code { countryCode restOfWorld } } }
+            methodDefinitions(first: 30) {
+              nodes {
+                name
+                active
+                description
+                rateProvider {
+                  ... on DeliveryRateDefinition { price { amount currencyCode } }
+                  ... on DeliveryParticipant { id }
+                }
+                methodConditions { field operator conditionCriteria { ... on MoneyV2 { amount currencyCode } ... on Weight { value unit } } }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+

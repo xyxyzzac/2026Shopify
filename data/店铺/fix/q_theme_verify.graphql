@@ -1,0 +1,11 @@
+query {
+  theme(id: "gid://shopify/OnlineStoreTheme/189955801321") {
+    id name role updatedAt
+    files(filenames: ["sections/header-group.json"], first: 1) {
+      nodes {
+        filename
+        body { ... on OnlineStoreThemeFileBodyText { content } }
+      }
+    }
+  }
+}

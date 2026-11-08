@@ -1,0 +1,5 @@
+query {
+  profile: __type(name: "DeliveryProfileInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } }
+  zone: __type(name: "DeliveryZoneInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } }
+  method: __type(name: "DeliveryMethodDefinitionInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } }
+}

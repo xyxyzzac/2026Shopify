@@ -1,0 +1,143 @@
+{
+  "data": {
+    "menus": {
+      "nodes": [
+        {
+          "id": "gid://shopify/Menu/295878623465",
+          "handle": "main-menu",
+          "title": "菜单-1",
+          "items": [
+            {
+              "id": "gid://shopify/MenuItem/782523728105",
+              "title": "Home",
+              "type": "FRONTPAGE",
+              "resourceId": null,
+              "url": "/",
+              "tags": []
+            },
+            {
+              "id": "gid://shopify/MenuItem/782523760873",
+              "title": "All Products",
+              "type": "COLLECTION",
+              "resourceId": "gid://shopify/Collection/514509963497",
+              "url": "/collections/all-products",
+              "tags": []
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/Menu/295878656233",
+          "handle": "footer",
+          "title": "页脚菜单",
+          "items": [
+            {
+              "id": "gid://shopify/MenuItem/782523826409",
+              "title": "搜索",
+              "type": "SEARCH",
+              "resourceId": null,
+              "url": "/search",
+              "tags": []
+            },
+            {
+              "id": "gid://shopify/MenuItem/812888654057",
+              "title": "Your Privacy Choices",
+              "type": "PAGE",
+              "resourceId": "gid://shopify/Page/167103627497",
+              "url": "/pages/data-sharing-opt-out",
+              "tags": []
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/Menu/295878689001",
+          "handle": "customer-account-main-menu",
+          "title": "客户账户主菜单",
+          "items": [
+            {
+              "id": "gid://shopify/MenuItem/782523859177",
+              "title": "订单",
+              "type": "CUSTOMER_ACCOUNT_PAGE",
+              "resourceId": "gid://shopify/CustomerAccountPage/115176866025",
+              "url": "https://shopify.com/85252604137/account/orders",
+              "tags": []
+            },
+            {
+              "id": "gid://shopify/MenuItem/782523891945",
+              "title": "个人资料",
+              "type": "CUSTOMER_ACCOUNT_PAGE",
+              "resourceId": "gid://shopify/CustomerAccountPage/115176898793",
+              "url": "https://shopify.com/85252604137/account/profile",
+              "tags": []
+            }
+          ]
+        },
+        {
+          "id": "gid://shopify/Menu/302467055849",
+          "handle": "help",
+          "title": "Help",
+          "items": [
+            {
+              "id": "gid://shopify/MenuItem/812482101481",
+              "title": "About Us",
+              "type": "PAGE",
+              "resourceId": "gid://shopify/Page/166767689961",
+              "url": "/pages/about-us",
+              "tags": []
+            },
+            {
+              "id": "gid://shopify/MenuItem/812482134249",
+              "title": "Terms of Service",
+              "type": "PAGE",
+              "resourceId": "gid://shopify/Page/167011516649",
+              "url": "/pages/terms-of-service",
+              "tags": []
+            },
+            {
+              "id": "gid://shopify/MenuItem/812482167017",
+              "title": "Contact Us",
+              "type": "PAGE",
+              "resourceId": "gid://shopify/Page/166740033769",
+              "url": "/pages/contact",
+              "tags": []
+            },
+            {
+              "id": "gid://shopify/MenuItem/812482199785",
+              "title": "Return Policy",
+              "type": "PAGE",
+              "resourceId": "gid://shopify/Page/167011713257",
+              "url": "/pages/return-policy",
+              "tags": []
+            },
+            {
+              "id": "gid://shopify/MenuItem/812482232553",
+              "title": "Shipping Policy",
+              "type": "PAGE",
+              "resourceId": "gid://shopify/Page/167011746025",
+              "url": "/pages/shipping-policy",
+              "tags": []
+            },
+            {
+              "id": "gid://shopify/MenuItem/812482265321",
+              "title": "Privacy Policy",
+              "type": "PAGE",
+              "resourceId": "gid://shopify/Page/167011877097",
+              "url": "/pages/privacy-policy",
+              "tags": []
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 12,
+      "actualQueryCost": 4,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1996,
+        "restoreRate": 100
+      }
+    }
+  }
+}
