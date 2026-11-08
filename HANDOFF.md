@@ -43,37 +43,47 @@ myshopify_domain: xhj8pg-ir.myshopify.com
 primary_domain: wardrobeclear.com
 support_email: support@wardrobeclear.com
 products: 35
-currency: SGD            # 现状仍 SGD；2026-11-09 老板决定改 USD（见 §15）
+currency: USD            # ✅ 2026-11-09 21:0x 实测：基础货币已是 USD，presentment 仅 USD
 timezone: Asia/Singapore
 plan: Shopify
 billing_address: { country: CN, province: Guangdong, city: "<异常值>" }
-ships_to_countries: [SG, US]   # 2026-11-08 已加 US；目标市场 30 国待扩（见 §15）
-orders_total: 0          # 2026-11-08 核实：ordersCount(limit:null) = 0, EXACT
-themes:                  # 2026-11-08 第五轮发布后核实，共 3 个
-  main: "fix-2026-11-08" # #189955801321 —— 已 publish 上线
-  previous: "11/6"       # #189864935657 —— UNPUBLISHED，回滚点
-  horizon: "#189617275113 (UNPUBLISHED，主题商店 2481)"
+ships_to_countries: 33   # ✅ 2026-11-09 实测：SG + US CA GB + EU27 + CH NO
+orders_total: 0          # 2026-11-08 核实；2026-11-09 未再新增
+themes:                  # ✅ 2026-11-09 实测，共 5 个
+  main: "fix-2026-11-08" # MAIN
+  newer: "fix-2026-11-09" # UNPUBLISHED，今日新建的副本，未发布
+  previous: "11/6"       # UNPUBLISHED，回滚点
+  horizon: "Horizon"     # UNPUBLISHED（主题商店）
+  other: "New Theme"     # UNPUBLISHED
 
 ```
 
 ### 3.2 配送配置
 
 ```yaml
-# 2026-11-09 口径定稿。改 USD 前数字仍是 SGD，改后同一批数字即美元。
-profiles: 1  # 名称「通用方案」（此前文档误写「通用配送」）
+# ✅ 2026-11-09 实测（Admin API）。数值已符合口径，但见下方 ⚠️ 币种标注问题。
+profiles: 1  # 名称「通用方案」
 zones:
-  - name: Domestic            # 新加坡（注册地，保留）
+  - name: Domestic            # 新加坡
     countries: [SG]
     methods:
-      - { name: Standard, price: 6 }
-      - { name: Standard, price: 0, condition: "订单满 110" }
-      - { name: Express,  price: 15 }
-  - name: International       # 2026-11-08 建 zone，先只含 US；目标扩至 CA / UK / EU27
-    countries: [US]
+      - { name: Standard, price: 6.0 }                     # 标注货币 SGD
+      - { name: Standard, price: 0.0, condition: "满 110" } # 标注货币 SGD
+      - { name: Express,  price: 15.0 }                    # 标注货币 SGD
+  - name: International       # 30 国：US CA GB + EU27
+    countries: [US, CA, GB, AT, BE, BG, CY, CZ, DE, DK, EE, ES, FI, FR, GR, HR, HU, IE, IT, LT, LU, LV, MT, NL, PL, PT, RO, SE, SI, SK]
     methods:
-      - { name: Standard, price: 4.99 }                          # 老板 2026-11-09 定，原 8
-      - { name: Standard, price: 0, condition: "订单满 30" }     # 原 110
-      - { name: Express,  price: 25 }
+      - { name: Standard, price: 4.99 }                     # 标注货币 SGD
+      - { name: Express,  price: 25.0 }                     # 标注货币 SGD
+      - { name: Standard, price: 0.0, condition: "满 30" }  # 标注货币 SGD
+
+# ⚠️ 币种标注不一致（2026-11-09 发现，未解决）
+# 店铺币种 = USD，但 6 条运费全部存储为 SGD。实测结账预览：
+#   /cart/shipping_rates.json → Standard = 4.68 USD（≈4.99 × 0.938），不是 4.99
+# 尝试用 deliveryProfileUpdate 把币种改成 USD：API 返回 userErrors=[]，但值不变
+# （同样把 4.99 改 10.00 也不生效）→ 该方法在 2025-07 版本对已存在费率是空操作。
+# 结论：运费需在 Shopify 后台 Settings → Shipping 手动重建，或换 2026-x 版本 API 重试。
+# 影响：客户实际看到 4.68 而非 4.99；满 30 免邮实际按 ≈28.10 触发。
 ```
 
 ### 3.3 运营参数
@@ -533,14 +543,28 @@ collection sort    : MANUAL，前 8 个 = 截图顺序
 |---|---|---|---|
 | D15 | 内部拒付预警线 DRR | **3%**（观察线 0.8%，卡组织硬线 VAMP / ECM 各 1.5%） | ✅ 文档已统一，~~4%~~ 全文作废 |
 | D16 | 发货仓 | **中国**（更正此前"越南"）；3 个工作日处理；美国妥投 10–17 个工作日 | ✅ 文档已统一 |
-| D17 | 运费 | 美/加/英/欧盟27：Standard **4.99** · **满 30 免** · Express **25**；新加坡 6 · 满 110 免 · 15 | ⏳ 文档已改，**店铺侧待改**（线上仍是 8 / 110 / 25） |
-| D18 | 结账币种 | 基础货币 SGD → **USD，价格数字不变**（等值约 +28%，老板已知并接受） | ⏳ **只能用 Shopify 支持改**，Admin API 无此能力 |
+| D17 | 运费 | 美/加/英/欧盟27：Standard **4.99** · **满 30 免** · Express **25**；新加坡 6 · 满 110 免 · 15 | ✅ 线上数值已是这一组（2026-11-09 实测）；⚠️ 币种标注为 SGD，结账预览 4.68，见 §3.2 |
+| D18 | 结账币种 | 基础货币 SGD → **USD，价格数字不变** | ✅ **已完成**（2026-11-09 实测 `shop.currencyCode = USD`，商品价 25.60/19.99/15.99 数字未变） |
 | D19 | 重复商品 | **暂不下架**，两条 SKU 都保留 | ✅ 已确认，不再提 |
 
 ### 仓库搬家（2026-11-09）
 - 项目根目录由 `D:\tiktok-dtc` 改为 `C:\Users\zachary.liu\Desktop\6\2026shopify`，全库 46 处硬编码路径已批量替换
 - 新机器**没有 git、没有 Shopify CLI**，代码变更通过 GitHub REST API 提交（建 blob → tree → commit → 更新 ref）
 - 大体积中间产物迁到 `data/_archive/`（本地保留、不入库），见 `.gitignore`
+
+### 2026-11-09 实测（Admin API + 结账预览，店铺现状与文档对账）
+
+| 项 | 实测值 | 与文档原本的差异 |
+|---|---|---|
+| 基础货币 | **USD**（presentment 仅 USD） | 文档原先写 SGD / "待改" → 已改，文档落后 |
+| 可售国家 | **33**（SG + US CA GB + EU27 + CH NO） | 文档写 US only |
+| 商品数 | 35 | 一致 |
+| 主题 | 5 个：fix-2026-11-08(MAIN) / **fix-2026-11-09(UNPUB, 今日新建)** / 11/6 / Horizon / New Theme | 文档写 3 个 |
+| 市场 | 1 个「新加坡」主市场，含 33 区域 | 文档写 SG+US |
+| 运费 | Intl 30 国：4.99 / 满 30 免 / 25；Domestic SG：6 / 满 110 免 / 15 | ✅ 数值与口径一致，文档"仍是 8/110"过时 |
+| 结账预览 | Standard **4.68 USD**（US/GB/DE/SG 全一致） | ⚠️ 与标价 4.99 差 0.31，见 §3.2 币种标注问题 |
+
+> 说明：以上全部由本次会话用 Admin API 直接读取，不是转述他人文档。
 
 ### 遗留矛盾（需老板一句话）
 **首页公告 vs 运费规则**：公告写着 `Enjoy Free Express Shipping on orders over $30`，但 D17 里满 30 免的是 **Standard**，Express 仍收 25。
