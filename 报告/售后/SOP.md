@@ -68,7 +68,7 @@ $env:SHAREMAIL_SMTP_HOST="smtp.share-email.com"
 ### 3.3 工具
 
 ```powershell
-cd D:\tiktok-dtc
+cd C:\Users\zachary.liu\Desktop\6\2026shopify
 node tools/mail.mjs check                 # 测 IMAP + SMTP
 node tools/mail.mjs fetch --days 3        # 拉未读 → data\售后\inbox\<日期>.json（不标已读）
 node tools/mail.mjs send <draft.json>     # 发送；每次弹审批

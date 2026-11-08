@@ -1,7 +1,7 @@
 # WardrobeClear AI 团队 · 使用手册
 
 ## 打开方式
-用 OpenCode 打开 `D:\tiktok-dtc` 文件夹，默认进入 **ceo** 代理。直接对 CEO 说目标，它会派活。
+用 OpenCode 打开 `C:\Users\zachary.liu\Desktop\6\2026shopify` 文件夹，默认进入 **ceo** 代理。直接对 CEO 说目标，它会派活。
 也可以手动切换到某个员工（agent 选择器）：
 
 | 员工 | agent ID | 模型 | 典型指令 |

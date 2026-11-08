@@ -40,3 +40,12 @@ data/售后/disputes/
 data/售后/sent.log
 data/售后/*.log
 
+# ---- 中间产物 / 大体积快照（本地保留，不入库）----
+# 2026-11-09：把可重新拉取的 API 转储移到这里，仓库从 28 MB 降到 14 MB
+data/_archive/*
+!data/_archive/README.md
+data/店铺/fix/*.out.json
+data/店铺/fix/*.stdout.json
+data/店铺/尺寸改造/*.out.json
+*.out.json.bak
+.tools/

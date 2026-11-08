@@ -1,7 +1,7 @@
 # HANDOFF — WardrobeClear TikTok 独立站
 
 > 面向接手的 AI agent。读本文即可开工，无需历史对话。
-> 最后更新：2026-11-08
+> 最后更新：2026-11-09（口径定稿：拒付预警线 3% · 发货仓中国 · 运费 4.99 / 满 30 免邮 · 结账币种改 USD）
 
 ---
 
@@ -43,31 +43,37 @@ myshopify_domain: xhj8pg-ir.myshopify.com
 primary_domain: wardrobeclear.com
 support_email: support@wardrobeclear.com
 products: 35
-currency: SGD            # enabledPresentmentCurrencies: [SGD] only
+currency: SGD            # 现状仍 SGD；2026-11-09 老板决定改 USD（见 §15）
 timezone: Asia/Singapore
 plan: Shopify
 billing_address: { country: CN, province: Guangdong, city: "<异常值>" }
-ships_to_countries: [SG] # 仅新加坡
+ships_to_countries: [SG, US]   # 2026-11-08 已加 US；目标市场 30 国待扩（见 §15）
 orders_total: 0          # 2026-11-08 核实：ordersCount(limit:null) = 0, EXACT
-themes:                  # 2026-11-08 核实，共 3 个
-  main: "11/6"           # #189864935657 —— 发布中的就是它，不是 Horizon
+themes:                  # 2026-11-08 第五轮发布后核实，共 3 个
+  main: "fix-2026-11-08" # #189955801321 —— 已 publish 上线
+  previous: "11/6"       # #189864935657 —— UNPUBLISHED，回滚点
   horizon: "#189617275113 (UNPUBLISHED，主题商店 2481)"
-  working_copy: "fix-2026-11-08 #189955801321 (UNPUBLISHED，本轮 P0-3 修复副本)"
 
 ```
 
 ### 3.2 配送配置
 
 ```yaml
-profiles: 1  # 名称「通用配送」
+# 2026-11-09 口径定稿。改 USD 前数字仍是 SGD，改后同一批数字即美元。
+profiles: 1  # 名称「通用方案」（此前文档误写「通用配送」）
 zones:
-  - name: Domestic
+  - name: Domestic            # 新加坡（注册地，保留）
     countries: [SG]
     methods:
-      - { name: Standard, price: 6 SGD }
-      - { name: Standard, price: 0 SGD, condition: "订单满 110 SGD" }
-      - { name: Express,  price: 15 SGD }
-international_zones: []   # 无
+      - { name: Standard, price: 6 }
+      - { name: Standard, price: 0, condition: "订单满 110" }
+      - { name: Express,  price: 15 }
+  - name: International       # 2026-11-08 建 zone，先只含 US；目标扩至 CA / UK / EU27
+    countries: [US]
+    methods:
+      - { name: Standard, price: 4.99 }                          # 老板 2026-11-09 定，原 8
+      - { name: Standard, price: 0, condition: "订单满 30" }     # 原 110
+      - { name: Express,  price: 25 }
 ```
 
 ### 3.3 运营参数
@@ -104,8 +110,8 @@ expected_volume: { orders_per_month: 2000, support_emails_per_month: 1000 }
 
 | 路径 | 作用 | 状态 |
 |---|---|---|
-| `D:\tiktok-dtc\AGENTS.md` | 共享规则、红线、汇报格式 | ✅ |
-| `D:\tiktok-dtc\opencode.jsonc` | 6 agent 定义 + Shopify Dev MCP | ✅ |
+| `C:\Users\zachary.liu\Desktop\6\2026shopify\AGENTS.md` | 共享规则、红线、汇报格式 | ✅ |
+| `C:\Users\zachary.liu\Desktop\6\2026shopify\opencode.jsonc` | 6 agent 定义 + Shopify Dev MCP | ✅ |
 | `.opencode\agents\store-ops.md` | 独立站运营 | ✅ |
 | `.opencode\agents\creative.md` | 广告素材（图→分镜→视频） | ✅ |
 | `.opencode\agents\support.md` | 售后客服 | ✅ |
@@ -119,7 +125,7 @@ expected_volume: { orders_per_month: 2000, support_emails_per_month: 1000 }
 ### 4.2 已安装技能
 
 ```
-D:\tiktok-dtc\.agents\skills\
+C:\Users\zachary.liu\Desktop\6\2026shopify\.agents\skills\
   shopify                                # 官方 AI Toolkit（遥测已关闭）
   shopify-cro-audit
   product-page-conversion-review-ecommerce
@@ -133,10 +139,9 @@ D:\tiktok-dtc\.agents\skills\
 ### 4.3 已拉取的店铺数据
 
 ```
-D:\tiktok-dtc\data\店铺\
-  products.json              35 个产品完整数据（1.3MB）
-  products.clean.json
-  variants_all.json
+C:\Users\zachary.liu\Desktop\6\2026shopify\data\店铺\
+  products.json              35 个产品完整数据（1.3MB）← 唯一保留的全量快照
+  # products.clean.json / variants_all.json 等重复快照已迁 data\_archive\（2026-11-09，不入库）
   audit-q\
     shop.out.json            # 店铺基础信息
     delivery.out.json        # 配送配置
@@ -155,12 +160,12 @@ D:\tiktok-dtc\data\店铺\
       templates__index.json
       templates__product.json
     # desc_audit.txt 不在此目录；实际位置：data\店铺\事实库草稿_工作\desc_audit.txt
-    # 同目录事实库草稿_工作\ 还有上一棒的中间产物（products_full.json / variants_all.json / detail_top10.txt 等 18 个文件）
+    # 事实库草稿_工作\ 里 4 个 >800KB 的中间产物已迁 data\_archive\，其余小文件（desc_audit.txt / detail_top10.txt 等）保留
 ```
 
 ### 4.4 调研报告
 
-`D:\tiktok-dtc\报告\oceanpayment-调研.md` — Oceanpayment 拒付规则、预警产品、数据接入、Shopify 集成全文。
+`C:\Users\zachary.liu\Desktop\6\2026shopify\报告\oceanpayment-调研.md` — Oceanpayment 拒付规则、预警产品、数据接入、Shopify 集成全文。
 
 ---
 
@@ -178,7 +183,7 @@ D:\tiktok-dtc\data\店铺\
 - **✅ 已修复（2026-11-08 第三轮）**：
   - 补授 `write_shipping` / `write_markets`（token 现 47 个 scope）
   - `deliveryProfileUpdate` 在「通用方案」下新建 `International` zone，国家 = US（含全部州）
-  - 美国费率：Standard **8 SGD** / 满 **110 SGD** 免 Standard / Express **25 SGD**
+  - 美国费率：Standard ~~8~~ **4.99** / 满 ~~110~~ **30** 免 Standard / Express **25**（2026-11-09 老板改口径）
   - `marketUpdate` 把 US 加入主市场（原主市场只有 SG）
   - 校验：`shipsToCountries: [SG, US]`、`market.regions: SG, US`、zone 费率逐条核过
   - Shipping Policy 页同步改写（删掉"Worldwide Shipping"与假的 USD 费率表）
@@ -190,6 +195,7 @@ D:\tiktok-dtc\data\店铺\
 - **根因**：Oceanpayment **不支持多币种结账**（仅 Shopify Payments / Adyen 支持）
 - **影响**：美国客户按 SGD 扣款 → "不认识这笔交易"类拒付
 - **修复方向**：结账页、订单确认邮件、账单描述符说明中明确"将以 SGD 结算"；确认 Billing Descriptor 与实际品牌一致
+- **✅ 老板决定（2026-11-09）**：基础货币 SGD → **USD，价格数字不变**（19.99 仍写 19.99，改美元结算后等值约 +28%），老板明确接受。Shopify **基础货币不能用 API 改**，需 Shopify 支持介入，步骤见 §15。
 
 ### P0-3 首页页头是模板假信息
 
@@ -358,7 +364,7 @@ Seedance 模型 ID：`dreamina-seedance-2.5-260628`
 ## 9. 目录约定
 
 ```
-D:\tiktok-dtc\
+C:\Users\zachary.liu\Desktop\6\2026shopify\
   AGENTS.md                  共享规则
   opencode.jsonc             系统配置
   HANDOFF.md                 本文
@@ -394,8 +400,8 @@ D:\tiktok-dtc\
 ### 老板已拍板的决定
 | # | 决定 | 落地位置 |
 |---|---|---|
-| D1 | **内部拒付预警线 = DRR 4%**，唯一口径；0.8% / 0.5% 作废 | `AGENTS.md` 第 11 行、本文 §3.4 |
-| D2 | 美国运费按市面均价定：Standard **8 SGD** / 满 110 SGD 免邮 / Express **25 SGD** | `报告\配送与币种方案.md` |
+| ~~D1~~ | ~~内部拒付预警线 = DRR 4%~~ **已作废（2026-11-09）**，现行 **3%**，以 AGENTS.md 与 §3.4 为准 | — |
+| ~~D2~~ | ~~美国运费 8 / 110 / 25~~ **已作废（2026-11-09）**，现行 **4.99 / 满 30 免 / 25** | §3.2 |
 | D3 | 批准「复制「11/6」→ 只改副本 → 推副本（不发布）」 | 已执行，见下 |
 | D4 | 产品事实库本批只做 **1 个**：`fall-winter-…-sweatpants`（variant 67879803814121 = Rose red + navy blue + light gray + black / XXS） | `产品事实库\fall-winter-…-sweatpants.md` |
 
@@ -506,13 +512,40 @@ collection sort    : MANUAL，前 8 个 = 截图顺序
 ```
 
 ### 待老板注意
-1. **重复商品**：`(4-Pack)Fall Winter Ultra Soft Wide Leg…Sweatpants` 有两条，handle 分别为 `fall-winter-…-sweatpants`（207 变体、25.60 SGD）和 `4-packfall-winter-…-sweatpants-d845`（180,000 库存、19.99 SGD）。两条都 ACTIVE 且在集合里，客户会看到同款两个价。未删除（C2 禁止删商品），需老板决定下架哪条。
+1. **重复商品**：`(4-Pack)Fall Winter Ultra Soft Wide Leg…Sweatpants` 有两条，handle 分别为 `fall-winter-…-sweatpants`（207 变体、25.60 SGD）和 `4-packfall-winter-…-sweatpants-d845`（180,000 库存、19.99 SGD）。两条都 ACTIVE 且在集合里，客户会看到同款两个价。未删除（C2 禁止删商品）。**2026-11-09 老板决定：暂不下架，两条都保留（D19）**，不再重复提报。
 2. logo 是新做的干净衬线词标，不是原图的做旧质感；若要 1:1 复刻需提供设计文件。
 
 ### 2026-11-08 追加（老板明确要求，勿再"修正"）
 老板要求把公告改回 **"Enjoy Free Express Shipping on orders over $30"**，已上线。
 ⚠️ 该承诺与当前费率不符：Express 实为 SG 15 SGD / US 25 SGD，"免运费"只对 **Standard 满 110 SGD** 生效。
 后续任何人不要擅自改回，除非老板改口；但**只要有人问起"为什么客户说免运费没免"，答案就在这里**。
+
+### 2026-11-09 口径复核结果
+见 §15。该公告与 D17/D18 仍然冲突（满 30 免的是 Standard，公告说的是 Express），已在 §15 列为待决。
+
+---
+
+## 15. 变更记录 · 2026-11-09（口径定稿 · 仓库搬家）
+
+老板一次性拍板。**以下五条为唯一口径，与本文任何旧段落冲突时以本节为准。**
+
+| # | 口径 | 值 | 落地状态 |
+|---|---|---|---|
+| D15 | 内部拒付预警线 DRR | **3%**（观察线 0.8%，卡组织硬线 VAMP / ECM 各 1.5%） | ✅ 文档已统一，~~4%~~ 全文作废 |
+| D16 | 发货仓 | **中国**（更正此前"越南"）；3 个工作日处理；美国妥投 10–17 个工作日 | ✅ 文档已统一 |
+| D17 | 运费 | 美/加/英/欧盟27：Standard **4.99** · **满 30 免** · Express **25**；新加坡 6 · 满 110 免 · 15 | ⏳ 文档已改，**店铺侧待改**（线上仍是 8 / 110 / 25） |
+| D18 | 结账币种 | 基础货币 SGD → **USD，价格数字不变**（等值约 +28%，老板已知并接受） | ⏳ **只能用 Shopify 支持改**，Admin API 无此能力 |
+| D19 | 重复商品 | **暂不下架**，两条 SKU 都保留 | ✅ 已确认，不再提 |
+
+### 仓库搬家（2026-11-09）
+- 项目根目录由 `D:\tiktok-dtc` 改为 `C:\Users\zachary.liu\Desktop\6\2026shopify`，全库 46 处硬编码路径已批量替换
+- 新机器**没有 git、没有 Shopify CLI**，代码变更通过 GitHub REST API 提交（建 blob → tree → commit → 更新 ref）
+- 大体积中间产物迁到 `data/_archive/`（本地保留、不入库），见 `.gitignore`
+
+### 遗留矛盾（需老板一句话）
+**首页公告 vs 运费规则**：公告写着 `Enjoy Free Express Shipping on orders over $30`，但 D17 里满 30 免的是 **Standard**，Express 仍收 25。
+两种收口方式：① 公告改成 `Free Standard Shipping on orders over $30`；② 把 Express 也纳入满 30 免。
+→ 第五轮留过"勿再擅自修正"的话，故**未改动**，等老板定。
 
 
 
