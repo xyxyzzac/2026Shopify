@@ -1,0 +1,19 @@
+query {
+  shop {
+    id name email contactEmail myshopifyDomain
+    primaryDomain { host url }
+    currencyCode enabledPresentmentCurrencies shipsToCountries ianaTimezone
+    taxesIncluded taxShipping weightUnit
+    plan { displayName shopifyPlus }
+    billingAddress { countryCodeV2 provinceCode city zip }
+    paymentSettings { supportedDigitalWallets }
+    countriesInShippingZones { countryCodes }
+  }
+  themes(first: 20) { nodes { id name role createdAt updatedAt } }
+  markets(first: 20) { nodes { id name handle status primary type enabled currencySettings { baseCurrency { currencyCode } localCurrencies roundingEnabled } conditions { regionsCondition { applicationLevel regions(first: 250) { nodes { id name ... on MarketRegionCountry { code } } } } } webPresences(first: 5) { nodes { id domain { host } } } } }
+  deliveryProfiles(first: 5) { nodes { id name default zoneCountryCount productVariantsCount { count } originLocationCount profileLocationGroups { locationGroup { id locationsCount { count } } locationGroupZones(first: 30) { nodes { zone { id name countries { code { countryCode } } } methodDefinitionCounts { participantDefinitionsCount rateDefinitionsCount } methodDefinitions(first: 30) { nodes { id name active rateProvider { __typename ... on DeliveryRateDefinition { id price { amount currencyCode } } } methodConditions { field operator conditionCriteria { ... on MoneyV2 { amount currencyCode } } } } } } } } } }
+  productsCount { count }
+  ordersCount { count }
+  shopLocales { locale primary published }
+  currentAppInstallation { accessScopes { handle } }
+}

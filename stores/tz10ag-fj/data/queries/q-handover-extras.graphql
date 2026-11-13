@@ -1,0 +1,6 @@
+query {
+  shop { name metafields(first: 50) { nodes { namespace key value type } } }
+  blogs(first: 10) { nodes { handle title } }
+  collections(first: 20) { nodes { handle title updatedAt } }
+  discountNodes(first: 50) { nodes { id discount { __typename ... on DiscountCodeBasic { title status codes(first: 5) { nodes { code } } startsAt endsAt } ... on DiscountCodeFreeShipping { title status } ... on DiscountAutomaticBasic { title status startsAt endsAt } ... on DiscountAutomaticFreeShipping { title status } } } }
+}

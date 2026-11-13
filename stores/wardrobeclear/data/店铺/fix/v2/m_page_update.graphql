@@ -1,0 +1,13 @@
+mutation UpdatePage($id: ID!, $page: PageUpdateInput!) {
+  pageUpdate(id: $id, page: $page) {
+    page {
+      id
+      handle
+      updatedAt
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+}

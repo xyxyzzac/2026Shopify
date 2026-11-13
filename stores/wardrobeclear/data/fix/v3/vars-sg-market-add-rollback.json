@@ -1,0 +1,16 @@
+{
+  "id": "gid://shopify/Market/65458405609",
+  "input": {
+    "conditions": {
+      "conditionsToAdd": {
+        "regionsCondition": {
+          "regions": [
+            {
+              "countryCode": "SG"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

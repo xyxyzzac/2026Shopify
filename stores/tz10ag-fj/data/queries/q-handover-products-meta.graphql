@@ -1,0 +1,1 @@
+query { products(first: 250) { nodes { id handle title vendor productType status tags publishedAt createdAt updatedAt } } }

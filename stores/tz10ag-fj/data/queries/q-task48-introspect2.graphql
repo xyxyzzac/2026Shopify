@@ -1,0 +1,7 @@
+query {
+  mc: __type(name: "MarketConditions") { fields { name type { name kind ofType { name kind } } } }
+  mrc: __type(name: "MarketRegionCountry") { fields { name } }
+  dlg: __type(name: "DeliveryProfileLocationGroup") { fields { name type { name kind ofType { name kind } } } }
+  dlz: __type(name: "DeliveryLocationGroupZone") { fields { name type { name kind ofType { name kind } } } }
+  dlc: __type(name: "DeliveryCountry") { fields { name } }
+}

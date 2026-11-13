@@ -1,0 +1,52 @@
+{
+ "ipr": {
+  "data": {
+   "pageCreate": {
+    "page": {
+     "id": "gid://shopify/Page/167254360297",
+     "handle": "intellectual-property-rights",
+     "title": "Intellectual Property Rights",
+     "isPublished": true,
+     "updatedAt": "2026-11-11T17:02:24Z"
+    },
+    "userErrors": []
+   }
+  },
+  "extensions": {
+   "cost": {
+    "requestedQueryCost": 10,
+    "actualQueryCost": 10,
+    "throttleStatus": {
+     "maximumAvailable": 2000,
+     "currentlyAvailable": 1990,
+     "restoreRate": 100
+    }
+   }
+  }
+ },
+ "contact": {
+  "data": {
+   "pageCreate": {
+    "page": {
+     "id": "gid://shopify/Page/167254393065",
+     "handle": "contact-information",
+     "title": "Contact Information",
+     "isPublished": true,
+     "updatedAt": "2026-11-11T17:02:25Z"
+    },
+    "userErrors": []
+   }
+  },
+  "extensions": {
+   "cost": {
+    "requestedQueryCost": 10,
+    "actualQueryCost": 10,
+    "throttleStatus": {
+     "maximumAvailable": 2000,
+     "currentlyAvailable": 1990,
+     "restoreRate": 100
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,1 @@
+query { a: __type(name: "DeliveryCountryCodeOrRestOfWorld") { kind fields { name } possibleTypes { name fields { name } } } }

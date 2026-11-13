@@ -1,0 +1,38 @@
+{
+ "rates": [
+  {
+   "country": "US",
+   "status": 200,
+   "rates": []
+  },
+  {
+   "country": "DE",
+   "status": 200,
+   "rates": []
+  },
+  {
+   "country": "GB",
+   "status": 200,
+   "rates": []
+  },
+  {
+   "country": "CH",
+   "status": 200,
+   "rates": []
+  },
+  {
+   "country": "NO",
+   "status": 200,
+   "rates": []
+  },
+  {
+   "country": "AU",
+   "status": 200,
+   "rates": []
+  }
+ ],
+ "cart": {
+  "total": 2898,
+  "currency": "EUR"
+ }
+}

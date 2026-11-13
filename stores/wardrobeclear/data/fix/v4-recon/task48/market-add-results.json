@@ -1,0 +1,147 @@
+[
+ {
+  "batch": 1,
+  "size": 50,
+  "userErrors": [
+   {
+    "field": [
+     "input",
+     "conditions",
+     "conditionsToAdd",
+     "regionsCondition",
+     "regions",
+     "26",
+     "countryCode"
+    ],
+    "message": "BV 不是受支持的国家或地区代码。",
+    "code": "UNSUPPORTED_COUNTRY_REGION"
+   },
+   {
+    "field": [
+     "input",
+     "conditions",
+     "conditionsToAdd",
+     "regionsCondition",
+     "regions",
+     "48",
+     "countryCode"
+    ],
+    "message": "CU 不是受支持的国家或地区代码。",
+    "code": "UNSUPPORTED_COUNTRY_REGION"
+   }
+  ],
+  "throttle": {
+   "maximumAvailable": 2000,
+   "currentlyAvailable": 1990,
+   "restoreRate": 100
+  }
+ },
+ {
+  "batch": 2,
+  "size": 50,
+  "userErrors": [
+   {
+    "field": [
+     "input",
+     "conditions",
+     "conditionsToAdd",
+     "regionsCondition",
+     "regions",
+     "31",
+     "countryCode"
+    ],
+    "message": "HM 不是受支持的国家或地区代码。",
+    "code": "UNSUPPORTED_COUNTRY_REGION"
+   },
+   {
+    "field": [
+     "input",
+     "conditions",
+     "conditionsToAdd",
+     "regionsCondition",
+     "regions",
+     "38",
+     "countryCode"
+    ],
+    "message": "IR 不是受支持的国家或地区代码。",
+    "code": "UNSUPPORTED_COUNTRY_REGION"
+   },
+   {
+    "field": [
+     "input",
+     "conditions",
+     "conditionsToAdd",
+     "regionsCondition",
+     "regions",
+     "49",
+     "countryCode"
+    ],
+    "message": "KP 不是受支持的国家或地区代码。",
+    "code": "UNSUPPORTED_COUNTRY_REGION"
+   }
+  ],
+  "throttle": {
+   "maximumAvailable": 2000,
+   "currentlyAvailable": 1990,
+   "restoreRate": 100
+  }
+ },
+ {
+  "batch": 3,
+  "size": 50,
+  "userErrors": [
+   {
+    "field": [
+     "input",
+     "conditions",
+     "conditionsToAdd",
+     "regionsCondition",
+     "regions",
+     "31",
+     "countryCode"
+    ],
+    "message": "AN 不是受支持的国家或地区代码。",
+    "code": "UNSUPPORTED_COUNTRY_REGION"
+   }
+  ],
+  "throttle": {
+   "maximumAvailable": 2000,
+   "currentlyAvailable": 1990,
+   "restoreRate": 100
+  }
+ },
+ {
+  "batch": 4,
+  "size": 50,
+  "userErrors": [
+   {
+    "field": [
+     "input",
+     "conditions",
+     "conditionsToAdd",
+     "regionsCondition",
+     "regions",
+     "33",
+     "countryCode"
+    ],
+    "message": "SY 不是受支持的国家或地区代码。",
+    "code": "UNSUPPORTED_COUNTRY_REGION"
+   }
+  ],
+  "throttle": {
+   "maximumAvailable": 2000,
+   "currentlyAvailable": 1990,
+   "restoreRate": 100
+  }
+ },
+ {
+  "batch": 5,
+  "size": 14,
+  "userErrors": [],
+  "throttle": {
+   "maximumAvailable": 2000,
+   "currentlyAvailable": 1990,
+   "restoreRate": 100
+  }
+ }
+]

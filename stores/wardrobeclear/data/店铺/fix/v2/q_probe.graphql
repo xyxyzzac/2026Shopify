@@ -1,0 +1,1 @@
+mutation { themeFilesUpsert(themeId: "gid://shopify/OnlineStoreTheme/189961601257", files: [{filename: "snippets/zz-dsh-probe.liquid", content: "probe"}]) { upsertedThemeFiles { filename } userErrors { filename code message } } }

@@ -1,0 +1,41 @@
+mutation {
+  deliveryProfileUpdate(
+    id: "gid://shopify/DeliveryProfile/116452196585"
+    profile: {
+      locationGroupsToUpdate: [
+        {
+          id: "gid://shopify/DeliveryLocationGroup/117920563433"
+          zonesToCreate: [
+            {
+              name: "International"
+              countries: [{ code: US, includeAllProvinces: true }]
+              methodDefinitionsToCreate: [
+                {
+                  name: "Standard"
+                  active: true
+                  rateDefinition: { price: { amount: "8.0", currencyCode: SGD } }
+                }
+                {
+                  name: "Standard"
+                  active: true
+                  rateDefinition: { price: { amount: "0.0", currencyCode: SGD } }
+                  priceConditionsToCreate: [
+                    { criteria: { amount: "110.0", currencyCode: SGD }, operator: GREATER_THAN_OR_EQUAL_TO }
+                  ]
+                }
+                {
+                  name: "Express"
+                  active: true
+                  rateDefinition: { price: { amount: "25.0", currencyCode: SGD } }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ) {
+    profile { id name default }
+    userErrors { field message }
+  }
+}

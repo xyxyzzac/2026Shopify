@@ -1,0 +1,31 @@
+query {
+  codeDiscountNodes(first: 20) {
+    nodes {
+      id
+      codeDiscount {
+        __typename
+        ... on DiscountCodeBasic {
+          title
+          status
+          startsAt
+          endsAt
+          codes(first: 5) { nodes { code } }
+        }
+      }
+    }
+  }
+  automaticDiscountNodes(first: 20) {
+    nodes {
+      id
+      automaticDiscount {
+        __typename
+        ... on DiscountAutomaticBasic {
+          title
+          status
+          startsAt
+          endsAt
+        }
+      }
+    }
+  }
+}

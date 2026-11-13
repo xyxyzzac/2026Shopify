@@ -1,0 +1,14 @@
+mutation UpdateBackupRegion($region: BackupRegionUpdateInput) {
+  backupRegionUpdate(region: $region) {
+    backupRegion {
+      ... on MarketRegionCountry {
+        code
+        name
+      }
+    }
+    userErrors {
+      field
+      message
+    }
+  }
+}

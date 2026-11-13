@@ -1,0 +1,1 @@
+query { files(first: 12) { nodes { id alt fileStatus createdAt ... on MediaImage { image { url width height } } } } }

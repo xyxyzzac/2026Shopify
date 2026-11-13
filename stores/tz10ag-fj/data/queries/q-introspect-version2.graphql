@@ -1,0 +1,1 @@
+query { a: __type(name: "OnlineStoreThemeInput") { inputFields { name type { name kind } } } b: __type(name: "ThemeDuplicatePayload") { fields { name } } c: __type(name: "FileDeletePayload") { fields { name } } }

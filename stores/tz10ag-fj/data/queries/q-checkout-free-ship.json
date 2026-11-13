@@ -1,0 +1,14 @@
+{
+ "cart": {
+  "total": 0,
+  "currency": "EUR"
+ },
+ "de": {
+  "status": 200,
+  "rates": []
+ },
+ "us": {
+  "status": 200,
+  "rates": []
+ }
+}

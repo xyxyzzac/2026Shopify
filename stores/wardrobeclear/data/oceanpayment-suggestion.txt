@@ -1,0 +1,43 @@
+[P0] 网站修改意见
+[P1] 网修内容
+[P2] 267107-wardrobeclear.com 需要修改内容如下，以确保网站符合本网修文件中的【跨境收单网站合规要求】（请确保从移动端设备进入网站时内容与PC端的保持一致）：
+[P3] 针对Shopify建站模式的网站
+[P4] 针对shopify邮件格式修改
+[P5] 请按如下修改手册修改订单确认邮件和退款邮件：
+[P6] 修改手册：https://dev.oceanpayment.com/docs/saas/website/shopify/emails/
+[P7] Shopify建站的网站APP安装手册
+[P8] 请按如下操作手册安装APP，关于APP具体的操作指引请登录进入APP后查看
+[P9] 安装手册：https://dev.oceanpayment.com/docs/saas/order-management/
+[P10] Shopify建站的网站卡logo添加和修改
+[P11] 请根据如上下载的APP，在APP的支付图标页面进行网站底部卡logo的添加和修改，需要添加的LOGO包括：VISA/MASTER/MAESTRO/JCB/AMERICAN EXPRESS/DINERS CLUB/DISCOVER/KLARNA：
+[P15] 网站条款内容修改
+[P16] Terms & Conditions条款修改
+[P17] 页面地址：https://wardrobeclear.com/pages/terms-of-service
+[P18] 请使用以下链接在条款末尾添加公司信息：
+[P19] 文字链接：<object data="https://www.9-bill.com/index/text" style="width:100%"></object>
+[P20] 另外，如果链接打开是黑色的，则属于正常情况，添加到网站之后，可正常展示。链接添加手册请参考该链接：
+[P21] https://saas.oceanpayment.com/category/website/
+[P22] 网站请添加以下条款
+[P23] 知识产权-INTELLECTUAL PROPERTY RIGHTS（必须为独立条款）
+[P24] 该部分需添加以链接形式呈现的正文，源代码中需要添加的链接：
+[P25] 文字链接：
+[P26] <object data="https://www.9-bill.com/index/legal" style="width:100%"></object>
+[P27] 另外，可参考指导手册进行添加或者联系我司技术协助处理，指导手册打开链接如下：
+[P28] https://saas.oceanpayment.com/category/website/
+[P29] 跨境收单网站/APP合规要求（仅作补充，具体修改内容以第1部分为准）
+[P30] 网站/APP合规要求如下，请贵司自查全网站的合规情况：
+[P31] 网站/APP上禁止销售违禁、违规产品（如违禁品美瞳、烟草、野生动物制品等、品牌侵权产品）。
+[P32] 若网站/APP上销售电子产品、美妆、医疗器械等产品时，需要符合目标市场的资质认证。
+[P33] 网站和条款需要符合卡组织Location的审核要求（避免出现与收单区域不匹配的地区法律、主体、相关信息等）。
+[P34] 网站上/APP销售产品类型（行业、模式）需维持一致，不能随意变更销售产品类型（行业、模式）等（如服装行业不能随意变更为电子产品行业、如多页应用模式不能随意变更为单页应用模式等）。
+[P35] 网站建站类型需保持一致，如改变，可能会涉及资料补充或通道调整。
+[P36] 网站/APP底部需展示最新的卡组织Logo（网站/APP其他位置出现的卡logo都需要与网站/APP底部的展示保持一致）。
+[P37] 产品需要有明确的符合目标市场的标价和币种，网站/APP上有完整的支付流程。
+[P38] 店铺名称需要与域名对应一致。
+[P39] 完善的网站/APP条款要求，同时符合以下条款细节：
+[P40] Shipping policy：需写明发货时间、运输时间、运输方式、运费，若包含免邮政策，要写清楚满足条件（比如消费超过多少钱，可以免邮到哪些市场或地区等）；另外，疫情期间强制添加物流可能会因疫情原因而有所延误的描述。
+[P41] contact us：一定要有联系邮箱，同是需避免Location问题（需使用国际化邮箱且邮箱后缀与网站域名/APP名称相一致、网站/APP电话需不能与收单行区域相冲突，需要有本地化特征。
+[P42] Refund/return policy：合理的退换货条件、清晰的退货流程指引。
+[P43] Privacy policy：隐私条款。
+[P44] INTELLECTUAL PROPERTY RIGHTS：知识产权条款。
+[P45] 10.  网站/APP若有因为缺货或还没准备好而进行隐藏（不对外展示）的产品或条款，也需满足以上所有合规要求。

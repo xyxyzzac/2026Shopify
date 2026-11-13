@@ -1,0 +1,41 @@
+query Cond {
+  a: __type(name: "MarketConditionsUpdateInput") {
+    inputFields {
+      name
+      type {
+        kind
+        name
+        ofType {
+          kind
+          name
+          ofType {
+            kind
+            name
+          }
+        }
+      }
+    }
+  }
+  b: __type(name: "MarketConditionsToAddInput") {
+    inputFields {
+      name
+      type {
+        kind
+        name
+        ofType {
+          kind
+          name
+        }
+      }
+    }
+  }
+  c: __type(name: "MarketRegionDeleteInput") {
+    inputFields {
+      name
+      type {
+        kind
+        name
+      }
+    }
+  }
+}

@@ -1,0 +1,156 @@
+{
+ "data": {
+  "markets": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Market/65458405609",
+     "name": "globalexpress",
+     "handle": "sg",
+     "type": "REGION",
+     "status": "ACTIVE",
+     "primary": true,
+     "enabled": true,
+     "conditions": {
+      "__typename": "MarketConditions"
+     },
+     "currencySettings": null,
+     "regions": {
+      "nodes": [
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "US"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "AT"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "BE"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "BG"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "CA"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "CY"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "CZ"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "DE"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "DK"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "EE"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "ES"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "FI"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "FR"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "GB"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "GR"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "HR"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "HU"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "IE"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "IT"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "LT"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "LU"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "LV"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "MT"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "NL"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "PL"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "PT"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "RO"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "SE"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "SI"
+       },
+       {
+        "__typename": "MarketRegionCountry",
+        "code": "SK"
+       }
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "extensions": {
+  "cost": {
+   "requestedQueryCost": 62,
+   "actualQueryCost": 6,
+   "throttleStatus": {
+    "maximumAvailable": 2000,
+    "currentlyAvailable": 1994,
+    "restoreRate": 100
+   }
+  }
+ }
+}

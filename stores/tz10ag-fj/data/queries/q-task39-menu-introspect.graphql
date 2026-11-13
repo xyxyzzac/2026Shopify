@@ -1,0 +1,1 @@
+{ a: __type(name: "Mutation") { fields { name args { name type { name kind ofType { name } } } } } b: __type(name: "MenuItemUpdateInput") { inputFields { name type { name kind ofType { name } } } } c: __type(name: "MenuItemType") { enumValues { name } } }

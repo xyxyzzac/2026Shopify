@@ -1,0 +1,30 @@
+{
+ "/pages/contact-us": {
+  "status": 200,
+  "location": null,
+  "htmlChars": 159997,
+  "markers": {
+   "support@wardrobeclear.com": 7,
+   "Unit 903E, 9/F., Cameron Commercial Centre, 458-468 Hennessy Road, Causeway Bay, Hong Kong": 1,
+   "1 business day": 1
+  }
+ },
+ "/pages/contact-information": {
+  "status": 404,
+  "location": null,
+  "htmlChars": 0,
+  "markers": {}
+ },
+ "/pages/contact": {
+  "status": 200,
+  "location": null,
+  "htmlChars": 159983,
+  "markers": {}
+ },
+ "homepage": {
+  "status": 200,
+  "contactUs": 1,
+  "contactInformation": 0,
+  "oldContact": 2
+ }
+}

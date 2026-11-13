@@ -1,0 +1,47 @@
+{
+  "fetchedAt": "2026-11-13T17:53:57.397Z",
+  "apiVersion": "2025-07",
+  "store": "xhj8pg-ir.myshopify.com",
+  "shopQuery": {
+    "status": 401,
+    "json": {
+      "errors": "[API] Invalid API key or access token (unrecognized login or wrong password)"
+    },
+    "text": "{\"errors\":\"[API] Invalid API key or access token (unrecognized login or wrong password)\"}"
+  },
+  "paymentSettingsType": {
+    "status": 401,
+    "json": {
+      "errors": "[API] Invalid API key or access token (unrecognized login or wrong password)"
+    },
+    "text": "{\"errors\":\"[API] Invalid API key or access token (unrecognized login or wrong password)\"}"
+  },
+  "shopType": {
+    "status": 401,
+    "json": {
+      "errors": "[API] Invalid API key or access token (unrecognized login or wrong password)"
+    },
+    "text": "{\"errors\":\"[API] Invalid API key or access token (unrecognized login or wrong password)\"}"
+  },
+  "marketsQuery": {
+    "status": 401,
+    "json": {
+      "errors": "[API] Invalid API key or access token (unrecognized login or wrong password)"
+    },
+    "text": "{\"errors\":\"[API] Invalid API key or access token (unrecognized login or wrong password)\"}"
+  },
+  "productsQuery": {
+    "status": 401,
+    "json": {
+      "errors": "[API] Invalid API key or access token (unrecognized login or wrong password)"
+    },
+    "text": "{\"errors\":\"[API] Invalid API key or access token (unrecognized login or wrong password)\"}"
+  },
+  "ordersQuery": {
+    "status": 401,
+    "json": {
+      "errors": "[API] Invalid API key or access token (unrecognized login or wrong password)"
+    },
+    "text": "{\"errors\":\"[API] Invalid API key or access token (unrecognized login or wrong password)\"}"
+  }
+}

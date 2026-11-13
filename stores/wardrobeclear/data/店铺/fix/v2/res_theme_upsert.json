@@ -1,0 +1,32 @@
+{
+  "data": {
+    "themeFilesUpsert": {
+      "upsertedThemeFiles": [
+        {
+          "filename": "sections/header-group.json",
+          "size": "5559"
+        },
+        {
+          "filename": "templates/index.json",
+          "size": "72201"
+        },
+        {
+          "filename": "templates/product.json",
+          "size": "35965"
+        }
+      ],
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 10,
+      "actualQueryCost": 10,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1990,
+        "restoreRate": 100
+      }
+    }
+  }
+}

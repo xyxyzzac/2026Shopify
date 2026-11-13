@@ -1,0 +1,13 @@
+query {
+  themes(first: 10) { nodes { id name role updatedAt } }
+  pages(first: 20) { nodes { handle isPublished updatedAt body } }
+  shop { shipsToCountries currencyCode }
+  markets(first: 10) { nodes { id name primary enabled regions(first: 20) { nodes { ... on MarketRegionCountry { code } } } } }
+  deliveryProfiles(first: 3) {
+    nodes { name profileLocationGroups { locationGroupZones(first: 10) { nodes {
+      zone { name countries { code { countryCode } } }
+      methodDefinitions(first: 10) { nodes { name active rateProvider { ... on DeliveryRateDefinition { price { amount currencyCode } } } } }
+    } } } }
+  }
+  ordersCount(limit: null) { count precision }
+}

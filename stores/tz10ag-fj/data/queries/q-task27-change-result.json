@@ -1,0 +1,101 @@
+{
+ "startedAt": "2026-11-10T10:32:09.309Z",
+ "steps": [
+  {
+   "id": "gid://shopify/Product/15521510031448",
+   "old": "bdzuml-e2-84-a2-motor-scent",
+   "next": "glomyx-e2-84-a2-motor-scent",
+   "userErrors": [],
+   "product": {
+    "id": "gid://shopify/Product/15521510031448",
+    "handle": "glomyx-e2-84-a2-motor-scent",
+    "title": "Glomyx™ Motor Scent",
+    "onlineStoreUrl": "https://glomyx.com/products/glomyx-e2-84-a2-motor-scent"
+   },
+   "redirect": {
+    "id": 612605427800,
+    "path": "/products/bdzuml-e2-84-a2-motor-scent",
+    "target": "/products/glomyx-e2-84-a2-motor-scent"
+   },
+   "redirectCount": 1
+  },
+  {
+   "id": "gid://shopify/Product/15521513078872",
+   "old": "bdzuml-app-controlled-led-christmas-curtain-lights",
+   "next": "glomyx-app-controlled-led-christmas-curtain-lights",
+   "userErrors": [],
+   "product": {
+    "id": "gid://shopify/Product/15521513078872",
+    "handle": "glomyx-app-controlled-led-christmas-curtain-lights",
+    "title": "Glomyx Smart LED Balcony Christmas Lights",
+    "onlineStoreUrl": "https://glomyx.com/products/glomyx-app-controlled-led-christmas-curtain-lights"
+   },
+   "redirect": {
+    "id": 612605493336,
+    "path": "/products/bdzuml-app-controlled-led-christmas-curtain-lights",
+    "target": "/products/glomyx-app-controlled-led-christmas-curtain-lights"
+   },
+   "redirectCount": 2
+  },
+  {
+   "id": "gid://shopify/Product/15521515274328",
+   "old": "bdzuml-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "next": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "userErrors": [],
+   "product": {
+    "id": "gid://shopify/Product/15521515274328",
+    "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+    "title": "Glomyx™ Smart Animated Christmas Balcony Lights",
+    "onlineStoreUrl": "https://glomyx.com/products/glomyx-e2-84-a2-smart-animated-christmas-balcony-lights"
+   },
+   "redirect": {
+    "id": 612605526104,
+    "path": "/products/bdzuml-e2-84-a2-smart-animated-christmas-balcony-lights",
+    "target": "/products/glomyx-e2-84-a2-smart-animated-christmas-balcony-lights"
+   },
+   "redirectCount": 3
+  },
+  {
+   "id": "gid://shopify/Product/15521515405400",
+   "old": "bdzuml-e2-84-a2-christmas-light",
+   "next": "glomyx-e2-84-a2-christmas-light",
+   "userErrors": [],
+   "product": {
+    "id": "gid://shopify/Product/15521515405400",
+    "handle": "glomyx-e2-84-a2-christmas-light",
+    "title": "Glomyx™ Christmas Light",
+    "onlineStoreUrl": "https://glomyx.com/products/glomyx-e2-84-a2-christmas-light"
+   },
+   "redirect": {
+    "id": 612605558872,
+    "path": "/products/bdzuml-e2-84-a2-christmas-light",
+    "target": "/products/glomyx-e2-84-a2-christmas-light"
+   },
+   "redirectCount": 4
+  }
+ ],
+ "redirectsBefore": [],
+ "nextHandleConflicts": [],
+ "redirectsAfter": [
+  {
+   "id": 612605427800,
+   "path": "/products/bdzuml-e2-84-a2-motor-scent",
+   "target": "/products/glomyx-e2-84-a2-motor-scent"
+  },
+  {
+   "id": 612605493336,
+   "path": "/products/bdzuml-app-controlled-led-christmas-curtain-lights",
+   "target": "/products/glomyx-app-controlled-led-christmas-curtain-lights"
+  },
+  {
+   "id": 612605526104,
+   "path": "/products/bdzuml-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "target": "/products/glomyx-e2-84-a2-smart-animated-christmas-balcony-lights"
+  },
+  {
+   "id": 612605558872,
+   "path": "/products/bdzuml-e2-84-a2-christmas-light",
+   "target": "/products/glomyx-e2-84-a2-christmas-light"
+  }
+ ]
+}

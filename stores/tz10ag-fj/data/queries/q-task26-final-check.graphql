@@ -1,0 +1,12 @@
+query { p0: product(id: "gid://shopify/Product/15521497448536") { id handle title status updatedAt images(first: 30) { nodes { id url } } variants(first: 100) { nodes { id sku media(first: 3) { nodes { id } } } } }
+p1: product(id: "gid://shopify/Product/15521498398808") { id handle title status updatedAt images(first: 30) { nodes { id url } } variants(first: 100) { nodes { id sku media(first: 3) { nodes { id } } } } }
+p2: product(id: "gid://shopify/Product/15521502953560") { id handle title status updatedAt images(first: 30) { nodes { id url } } variants(first: 100) { nodes { id sku media(first: 3) { nodes { id } } } } }
+p3: product(id: "gid://shopify/Product/15521511571544") { id handle title status updatedAt images(first: 30) { nodes { id url } } variants(first: 100) { nodes { id sku media(first: 3) { nodes { id } } } } }
+p4: product(id: "gid://shopify/Product/15521511768152") { id handle title status updatedAt images(first: 30) { nodes { id url } } variants(first: 100) { nodes { id sku media(first: 3) { nodes { id } } } } }
+p5: product(id: "gid://shopify/Product/15521513078872") { id handle title status updatedAt images(first: 30) { nodes { id url } } variants(first: 100) { nodes { id sku media(first: 3) { nodes { id } } } } }
+p6: product(id: "gid://shopify/Product/15521514160216") { id handle title status updatedAt images(first: 30) { nodes { id url } } variants(first: 100) { nodes { id sku media(first: 3) { nodes { id } } } } }
+p7: product(id: "gid://shopify/Product/15521515274328") { id handle title status updatedAt images(first: 30) { nodes { id url } } variants(first: 100) { nodes { id sku media(first: 3) { nodes { id } } } } }
+p8: product(id: "gid://shopify/Product/15521515405400") { id handle title status updatedAt images(first: 30) { nodes { id url } } variants(first: 100) { nodes { id sku media(first: 3) { nodes { id } } } } }
+p9: product(id: "gid://shopify/Product/15521516126296") { id handle title status updatedAt images(first: 30) { nodes { id url } } variants(first: 100) { nodes { id sku media(first: 3) { nodes { id } } } } }
+p10: product(id: "gid://shopify/Product/15521516421208") { id handle title status updatedAt images(first: 30) { nodes { id url } } variants(first: 100) { nodes { id sku media(first: 3) { nodes { id } } } } }
+p11: product(id: "gid://shopify/Product/15521523171416") { id handle title status updatedAt images(first: 30) { nodes { id url } } variants(first: 100) { nodes { id sku media(first: 3) { nodes { id } } } } } }

@@ -1,0 +1,1 @@
+{ shop { name brand { logo { image { url width height altText } } squareLogo { image { url } } } shopPolicies { type body } shopLocales { locale primary published } } }

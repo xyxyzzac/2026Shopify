@@ -1,0 +1,70 @@
+{
+ "text": "GLOWMYX",
+ "font": "Arial Bold",
+ "font_size": 200,
+ "canvas": [
+  1320,
+  384
+ ],
+ "letters": {
+  "G": 156.0,
+  "L": 122.0,
+  "O": 156.0,
+  "W": 189.0,
+  "M": 167.0,
+  "Y": 133.0,
+  "X": 133.0
+ },
+ "files": [
+  "favicon-512-white.png",
+  "favicon-512.png",
+  "glowmyx-logo-black.png",
+  "glowmyx-logo-black.svg",
+  "glowmyx-logo-black@2x.png",
+  "glowmyx-logo-white.png",
+  "glowmyx-logo-white.svg",
+  "glowmyx-logo-white@2x.png",
+  "glowmyx-logo.png",
+  "glowmyx-logo.svg",
+  "glowmyx-logo@2x.png",
+  "og-1200x630.png"
+ ],
+ "sizes": {
+  "favicon-512-white.png": [
+   512,
+   512
+  ],
+  "favicon-512.png": [
+   512,
+   512
+  ],
+  "glowmyx-logo-black.png": [
+   400,
+   56
+  ],
+  "glowmyx-logo-black@2x.png": [
+   800,
+   111
+  ],
+  "glowmyx-logo-white.png": [
+   400,
+   56
+  ],
+  "glowmyx-logo-white@2x.png": [
+   800,
+   111
+  ],
+  "glowmyx-logo.png": [
+   400,
+   128
+  ],
+  "glowmyx-logo@2x.png": [
+   800,
+   256
+  ],
+  "og-1200x630.png": [
+   1200,
+   630
+  ]
+ }
+}

@@ -1,0 +1,5 @@
+query {
+  a: productByHandle(handle: "mens-zip-up-hoodie-drawstring-sweatpants-set-2-piece-1729468361476706983") { title options { name values } }
+  b: productByHandle(handle: "homug-mens-tactical-cargo-pants-4-pack-1732253266243654550") { title options { name values } }
+  c: productByHandle(handle: "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants") { title options { name values } }
+}

@@ -1,0 +1,95 @@
+{
+ "contactUsUpdate": {
+  "page": {
+   "id": "gid://shopify/Page/167995277400",
+   "handle": "contact-us",
+   "title": "CONTACT US",
+   "isPublished": true
+  },
+  "userErrors": []
+ },
+ "contactInfoDelete": {
+  "deletedPageId": "gid://shopify/Page/168213086296",
+  "userErrors": []
+ },
+ "footerMenu": {
+  "menu": {
+   "id": "gid://shopify/Menu/276753383512",
+   "handle": "footer",
+   "title": "Footer menu",
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/671504891992",
+     "title": "Search",
+     "url": "/search"
+    },
+    {
+     "id": "gid://shopify/MenuItem/671504990296",
+     "title": "Your Privacy Choices",
+     "url": "/pages/data-sharing-opt-out"
+    },
+    {
+     "id": "gid://shopify/MenuItem/672824819800",
+     "title": "Terms & Conditions",
+     "url": "/pages/terms-of-service"
+    },
+    {
+     "id": "gid://shopify/MenuItem/672824852568",
+     "title": "Intellectual Property Rights",
+     "url": "/pages/intellectual-property-rights"
+    },
+    {
+     "id": "gid://shopify/MenuItem/672826097752",
+     "title": "Contact Us",
+     "url": "/pages/contact-us"
+    }
+   ]
+  },
+  "userErrors": []
+ },
+ "infoMenu": {
+  "menu": {
+   "id": "gid://shopify/Menu/276850245720",
+   "handle": "info",
+   "title": "INFO",
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/671802589272",
+     "title": "ABOUT US",
+     "url": "/pages/about-us"
+    },
+    {
+     "id": "gid://shopify/MenuItem/671802622040",
+     "title": "CONTACT US",
+     "url": "/pages/contact-us"
+    },
+    {
+     "id": "gid://shopify/MenuItem/671802654808",
+     "title": "Privacy Policy",
+     "url": "/pages/privacy-policy"
+    },
+    {
+     "id": "gid://shopify/MenuItem/671802687576",
+     "title": "Return Policy",
+     "url": "/pages/return-policy"
+    },
+    {
+     "id": "gid://shopify/MenuItem/671802720344",
+     "title": "SHIPPING & DELIVERY",
+     "url": "/pages/shipping-delivery"
+    },
+    {
+     "id": "gid://shopify/MenuItem/672824885336",
+     "title": "Terms & Conditions",
+     "url": "/pages/terms-of-service"
+    },
+    {
+     "id": "gid://shopify/MenuItem/672824918104",
+     "title": "Intellectual Property Rights",
+     "url": "/pages/intellectual-property-rights"
+    }
+   ]
+  },
+  "userErrors": []
+ }
+}

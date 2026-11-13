@@ -1,0 +1,10 @@
+query {
+  __schema {
+    mutationType {
+      fields(includeDeprecated: false) {
+        name
+        description
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+--- before/sections/header-group.json
++++ after/sections/header-group.json
+@@ -154,8 +154,31 @@
+         "sticky_glass": true
+       }
++    },
++    "top_bar_localization": {
++      "type": "top-bar",
++      "blocks": {
++        "topbar_cur_localization": {
++          "type": "cur",
++          "settings": {
++            "html": "<style>.hdt-top-bar__cur{text-align:right!important}</style>",
++            "show_currency": true,
++            "show_language": true,
++            "hide": false
++          }
++        }
++      },
++      "block_order": [
++        "topbar_cur_localization"
++      ],
++      "settings": {
++        "color_scheme": "scheme-1",
++        "show_line_separator": false,
++        "fullwidth": false
++      }
+     }
+   },
+   "order": [
+     "announcement_bar_eyVba7",
++    "top_bar_localization",
+     "header"
+   ]

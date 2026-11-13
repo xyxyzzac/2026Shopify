@@ -1,0 +1,1 @@
+query { themes(first: 20) { nodes { id name role updatedAt } } }

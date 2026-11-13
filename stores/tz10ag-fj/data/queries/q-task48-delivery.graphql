@@ -1,0 +1,1 @@
+query { deliveryProfiles(first: 10) { nodes { id name default zoneCountryCount profileLocationGroups { countriesInAnyZone { country { code { countryCode restOfWorld } name } zone } locationGroupZones(first: 20) { nodes { zone { id name countries { code { countryCode restOfWorld } name } } } } } } } }

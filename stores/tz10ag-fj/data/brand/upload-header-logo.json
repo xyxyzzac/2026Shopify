@@ -1,0 +1,20 @@
+{
+ "staged": {
+  "url": "https://shopify-staged-uploads.storage.googleapis.com/",
+  "resourceUrl": "https://shopify-staged-uploads.storage.googleapis.com/tmp/86649471064/files/81ff0530-1124-43df-9e9e-607c55a1d646/glowmyx-logo-header-20261110.png"
+ },
+ "uploadStatus": 201,
+ "create": {
+  "fileCreate": {
+   "files": [
+    {
+     "id": "gid://shopify/MediaImage/47024079896664",
+     "alt": "Glowmyx logo",
+     "fileStatus": "UPLOADED",
+     "image": null
+    }
+   ],
+   "userErrors": []
+  }
+ }
+}

@@ -1,0 +1,46 @@
+--- footer.liquid (before)
++++ footer.liquid (after)
+@@ -85,7 +85,7 @@
+                       {%- render 'newsletter', form_id: block.id, btn_fw: block.settings.btn_fw, show_icon: block.settings.show_icon, button_lb: block.settings.button_lb, agree_form: block.settings.agree_form, content: block.settings.content  -%}
+                     </div>
+                     {%- if hdt-cur-lang == true -%}
+-                      {%- if section.settings.show_currency == true or section.settings.show_language == true -%}
++                      {%- if section.settings.show_currency == true -%}
+                         <div class="hdt-footer-cur hdt-flex">
+                           {%- if section.settings.show_currency -%}
+                             {%- unless localization.available_countries.size <= 1 and settings.currency_type == "1" -%}
+@@ -94,11 +94,7 @@
+                             </div>
+                             {%- endunless -%}
+                           {%- endif -%}
+-                          {%- if section.settings.show_language and localization.available_languages.size > 1 -%}
+-                            <div data-locale-wrap="" class="hdt-top-bar__languages hdt-inline-block">
+-                              {%- render 'hdt_language' -%}
+-                            </div>
+-                          {%- endif -%}
++                          
+                         </div>
+                       {%- endif -%}
+                     {%- endif -%}
+@@ -133,7 +129,7 @@
+                 {%- endif -%}
+               </div>
+               {%- if hdt-cur-lang == false -%}
+-                {%- if section.settings.show_currency == true or section.settings.show_language == true -%}
++                {%- if section.settings.show_currency == true -%}
+                   <div class="hdt-footer-cur hdt-flex">
+                     {%- if section.settings.show_currency -%}
+                       {%- unless localization.available_countries.size <= 1 and settings.currency_type == "1" -%}
+@@ -142,11 +138,7 @@
+                       </div>
+                       {%- endunless -%}
+                     {%- endif -%}
+-                    {%- if section.settings.show_language and localization.available_languages.size > 1 -%}
+-                      <div data-locale-wrap="" class="hdt-footer__languages hdt-inline-block">
+-                        {%- render 'hdt_language' -%}
+-                      </div>
+-                    {%- endif -%}
++                    
+                   </div>
+                 {%- endif -%}
+               {%- endif -%}

@@ -1,0 +1,306 @@
+{
+ "langs": [
+  {
+   "file": "blocks/_language.liquid",
+   "line": 2,
+   "text": "{%- render 'hdt_language',id: block.id color_scheme: settings.color_scheme_dialog -%}"
+  },
+  {
+   "file": "sections/footer.liquid",
+   "line": 97,
+   "text": "{%- if section.settings.show_language and localization.available_languages.size > 1 -%}"
+  },
+  {
+   "file": "sections/footer.liquid",
+   "line": 99,
+   "text": "{%- render 'hdt_language' -%}"
+  },
+  {
+   "file": "sections/footer.liquid",
+   "line": 145,
+   "text": "{%- if section.settings.show_language and localization.available_languages.size > 1 -%}"
+  },
+  {
+   "file": "sections/footer.liquid",
+   "line": 147,
+   "text": "{%- render 'hdt_language' -%}"
+  },
+  {
+   "file": "sections/header-menu-bottom.liquid",
+   "line": 85,
+   "text": "{%- if localization.available_countries.size > 1 or localization.available_languages.size > 1 -%}"
+  },
+  {
+   "file": "sections/header-menu-bottom.liquid",
+   "line": 90,
+   "text": "{%- if localization.available_languages.size > 1 -%}"
+  },
+  {
+   "file": "sections/header-menu-bottom.liquid",
+   "line": 91,
+   "text": "{%- render 'hdt_language' -%}"
+  },
+  {
+   "file": "sections/top-bar.liquid",
+   "line": 37,
+   "text": "{%- if block.settings.show_language and localization.available_languages.size > 1 -%}"
+  },
+  {
+   "file": "sections/top-bar.liquid",
+   "line": 38,
+   "text": "{%- render 'hdt_language' -%}"
+  },
+  {
+   "file": "snippets/hdt_language.liquid",
+   "line": 6,
+   "text": "<button aria-controls=\"popover-languages\">"
+  },
+  {
+   "file": "snippets/menu_mobile.liquid",
+   "line": 183,
+   "text": "{%- if localization.available_languages.size > 1 -%}"
+  },
+  {
+   "file": "snippets/menu_mobile.liquid",
+   "line": 184,
+   "text": "{%- render 'hdt_language' -%}"
+  },
+  {
+   "file": "snippets/system-bottom.liquid",
+   "line": 89,
+   "text": "<hdt-popover class=\"hdt-popover-language hdt-popover hdt-dropdown hdt-hidden hdt-text-start hdt-current-scrollbar\" id=\"popover-languages\" placement=\"bottom\" color-scheme=\"{{ settin"
+  },
+  {
+   "file": "snippets/system-bottom.liquid",
+   "line": 93,
+   "text": "{%- for locale in localization.available_languages -%}"
+  },
+  {
+   "file": "snippets/system-bottom.liquid",
+   "line": 94,
+   "text": "<button type=\"submit\" name=\"language_code\" role=\"option\" value=\"{{ locale.iso_code }}\" aria-selected=\"{% if locale.iso_code == current_locale_iso_code %}true{% else %}false{% endif"
+  }
+ ],
+ "delTimes": [
+  {
+   "file": "blocks/ai_gen_block_a4eda67.liquid",
+   "line": 54,
+   "text": "transition: transform 0.3s ease;"
+  },
+  {
+   "file": "blocks/ai_gen_block_a4eda67.liquid",
+   "line": 132,
+   "text": "transition: opacity 0.4s ease, transform 0.5s cubic-bezier(0.2, 1, 0.3, 1);"
+  },
+  {
+   "file": "blocks/ai_gen_block_a4eda67.liquid",
+   "line": 144,
+   "text": "transition: opacity 0.4s ease, transform 0.5s cubic-bezier(0.2, 1, 0.3, 1);"
+  },
+  {
+   "file": "blocks/ai_gen_block_a4eda67.liquid",
+   "line": 242,
+   "text": "transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;"
+  },
+  {
+   "file": "blocks/_compare_color.liquid",
+   "line": 37,
+   "text": "transition-duration: 150ms;"
+  },
+  {
+   "file": "blocks/_compare_color.liquid",
+   "line": 38,
+   "text": "transition-property: color, background-color;"
+  },
+  {
+   "file": "blocks/_compare_color.liquid",
+   "line": 39,
+   "text": "transition-timing-function: cubic-bezier(0.25,0.1,0.25,1);"
+  },
+  {
+   "file": "blocks/_delivery_return.liquid",
+   "line": 168,
+   "text": "\"default\": \"<p>Estimate delivery times:<strong> 12-26 days</strong> (International),<strong> 3-6 days</strong> (United States).</p>\""
+  },
+  {
+   "file": "locales/en.default.schema.json",
+   "line": 4809,
+   "text": "\"name\": \"Delivery time\","
+  },
+  {
+   "file": "sections/back_top.liquid",
+   "line": 8,
+   "text": "{% style %}@media (prefers-reduced-motion:no-preference){:root{scroll-behavior:smooth}}.hdt-back-to-top{right:40px;bottom:var(--backtop-bottom,55px);cursor:pointer;z-index:100;poin"
+  },
+  {
+   "file": "sections/brands.liquid",
+   "line": 2,
+   "text": "{%- style -%}#shopify-section-{{section.id}}{--section-pt:{{section.settings.padding_top}}px;--section-pb:{{section.settings.padding_bottom}}px;--section-prate:{{section.settings.p"
+  },
+  {
+   "file": "sections/brc-nav-product.liquid",
+   "line": 1,
+   "text": "{%- style -%}.hdt-breadcrumb__list{display:inline-flex;align-items:center;flex-wrap:wrap;gap:.6rem}.hdt-breadcrumb__list a{transition:color .3s ease}.hdt-breadcrumb__list svg{heigh"
+  },
+  {
+   "file": "sections/collections-list-tabs.liquid",
+   "line": 44,
+   "text": "<div class=\"hdt-rounded-full\" style=\"background-color:rgb(var(--color-foreground));width:calc(var(--scrollbar-progress) * 100%);height: 100%;transition: width 1s;\"></div>"
+  },
+  {
+   "file": "sections/collections-list-tabs.liquid",
+   "line": 91,
+   "text": "<div class=\"hdt-rounded-full\" style=\"background-color:rgb(var(--color-foreground));width:calc(var(--scrollbar-progress) * 100%);height: 100%;transition: width 1s;\"></div>"
+  },
+  {
+   "file": "sections/color-swatch.liquid",
+   "line": 2,
+   "text": "<style>#shopify-section-color-swatch{margin-bottom:6rem}#color-swatch{display:block;max-width:126rem;margin:6rem auto;padding:0 3rem;text-align:center}.copy-code-swatch{padding:1re"
+  },
+  {
+   "file": "sections/compare-offcanvas.liquid",
+   "line": 2,
+   "text": "<style>#drawerCompare{top:auto;height:auto}#drawerCompare::part(content){max-width:none}#drawerCompare::part(body){padding:var(--spacing-2-8) 0}#drawerCompare::part(close-button){w"
+  },
+  {
+   "file": "sections/featured-product.liquid",
+   "line": 171,
+   "text": "\"content_devivery\": \"<p>Estimate delivery times:<strong> 12-26 days</strong> (International),<strong> 3-6 days</strong> (United States).</p>\","
+  },
+  {
+   "file": "sections/footer.liquid",
+   "line": 202,
+   "text": "{%- style -%}#shopify-section-{{section.id}}{--section-pt:{{section.settings.padding_top}}px;--section-pb:{{section.settings.padding_bottom}}px;--section-prate:{{section.settings.p"
+  },
+  {
+   "file": "sections/image-gallery-manual.liquid",
+   "line": 8,
+   "text": "#shopify-section-{{section.id}}{--masonry-grid-row-height:{{section.settings.row_height}}px;--masonry-grid-row-height-tb:{{section.settings.row_height_tb}}px;--masonry-grid-row-hei"
+  },
+  {
+   "file": "sections/image-gallery-manual.liquid",
+   "line": 25,
+   "text": ".hdt-gallery-product hdt-tooltip {display:inline-flex;}.hdt-gallery-product svg{width:12px;height:12px}.hdt-image-gallery-manual .hdt-grid-cols-10{--cols:10}.hdt-gallery-item .hdt-"
+  },
+  {
+   "file": "sections/image-gallery.liquid",
+   "line": 11,
+   "text": "{%- style -%} #{{ section.id }} .hdt-slider{--slide-spacing:{{section.settings.spacing_items}}px}.hdt-image-gallery :is(wrapp-hdt-open-modal-btn, hdt-tooltip) { display:block;width"
+  },
+  {
+   "file": "sections/instagram-feed-api.liquid",
+   "line": 29,
+   "text": "<style>.hdt-ins-loading,.hdt-ins-loading:after{border-radius:var(--rounded-full);width:5rem;height:5rem}.hdt-ins-loading{margin:0 auto;position:relative;border-top:.3rem solid rgb("
+  },
+  {
+   "file": "sections/main-password-header.liquid",
+   "line": 3,
+   "text": "{%- style -%}.hdt-password-logo { max-width: {{ section.settings.logo_width }}px; } .hdt-password-header { padding: 3rem 0; display: flex; justify-content: space-between; align-ite"
+  },
+  {
+   "file": "sections/main-password.liquid",
+   "line": 2,
+   "text": "{%- style -%}.hdt-main-password .hdt-newsletter-form__message{margin-top:var(--spacing-1)}.hdt-main-password .hdt-newsletter-form__message--success{color:rgba(var(--color-success-t"
+  },
+  {
+   "file": "sections/product-group-media.liquid",
+   "line": 13,
+   "text": "<style>select#select-set-option{max-width:30rem}#hdt-group-media-wrap{display:block;max-width:126rem;margin:6rem auto;padding:0 3rem}#hdt-group-media-option,#hdt-group-media-json{t"
+  },
+  {
+   "file": "sections/store-locator.liquid",
+   "line": 32,
+   "text": "transition: 0.4s ease 0s;"
+  },
+  {
+   "file": "sections/store-locator.liquid",
+   "line": 44,
+   "text": "transition: 0.4s ease 0s;"
+  },
+  {
+   "file": "sections/store-tabs.liquid",
+   "line": 11,
+   "text": "{%- style -%}@media (hover:hover){.hdt-store-list.hdt-6store-item{justify-content:center;flex-wrap:wrap}.hdt-store-tabs .hdt-store-list.hdt-6store-item .hdt-store-item{width:auto;d"
+  },
+  {
+   "file": "sections/toolbar-mobile.liquid",
+   "line": 276,
+   "text": "<style>@media(max-width:1024px){.hdt-sticky-btn-atc{bottom:6.7rem;border-bottom:.1rem solid rgb(var(--color-line-border));-webkit-transform:translate3d(0,calc(100% + 6.7rem),0)!imp"
+  },
+  {
+   "file": "snippets/choose_style.liquid",
+   "line": 51,
+   "text": "<div class=\"hdt-rounded-full\" style=\"background-color:rgb(var(--color-foreground));width:calc(var(--scrollbar-progress) * 100%);height: 100%;transition: width 1s;\"></div>"
+  },
+  {
+   "file": "snippets/compare-color.liquid",
+   "line": 40,
+   "text": "transition-duration: 150ms;"
+  },
+  {
+   "file": "snippets/compare-color.liquid",
+   "line": 41,
+   "text": "transition-property: color, background-color;"
+  },
+  {
+   "file": "snippets/compare-color.liquid",
+   "line": 42,
+   "text": "transition-timing-function: cubic-bezier(0.25,0.1,0.25,1);"
+  },
+  {
+   "file": "snippets/product-form-bundle2.liquid",
+   "line": 43,
+   "text": "<div class=\"hdt-rounded-full\" style=\"background-color:rgb(var(--color-foreground));width:calc(var(--scrollbar-progress) * 100%);height: 100%;transition: width 1s;\"></div>"
+  },
+  {
+   "file": "snippets/s-dom-temp.liquid",
+   "line": 3,
+   "text": ":host * { box-sizing: border-box; transition: none !important; }"
+  },
+  {
+   "file": "snippets/system-bottom.liquid",
+   "line": 84,
+   "text": "{%- style -%} @media(min-width: 768px) {.hdt-popover-language{ box-shadow: 0 0 1.8rem 0 rgb(var(--color-overlay, 0 0 0) / .2); }} .hdt-languages{ vertical-align: middle; line-heigh"
+  },
+  {
+   "file": "templates/index.json",
+   "line": 461,
+   "text": "\"content_devivery\": \"<p>Estimate delivery times:<strong> 12-26 days</strong> (International),<strong> 3-6 days</strong> (United States).</p>\","
+  },
+  {
+   "file": "templates/index.json",
+   "line": 701,
+   "text": "\"content_devivery\": \"<p>Estimate delivery times:<strong> 12-26 days</strong> (International),<strong> 3-6 days</strong> (United States).</p>\","
+  },
+  {
+   "file": "templates/product.json",
+   "line": 40,
+   "text": "\"liquid\": \"<div class=\\\"hdt-product__liveview-content hdt-s-text\\\">\\n  <div class=\\\"hdt-product__liveview-count hdt-inline-flex hdt-align-center hdt-justify-center\\\">\\n    <span cl"
+  },
+  {
+   "file": "templates/product.json",
+   "line": 48,
+   "text": "\"liquid\": \"<div id=\\\"live-activity\\\" style=\\\"display: flex; align-items: center; justify-content: flex-start; gap: 8px; background: transparent; margin: 0; padding: 0; font-family:"
+  },
+  {
+   "file": "templates/product.json",
+   "line": 56,
+   "text": "\"liquid\": \"<div id=\\\"monthly-sales\\\" style=\\\"display: flex; align-items: center; justify-content: flex-start; gap: 8px; background: transparent; margin: 0; padding: 0; font-family:"
+  },
+  {
+   "file": "templates/product.json",
+   "line": 112,
+   "text": "\"liquid\": \"<div class=\\\"hdt-product-info__item\\\" data-type=\\\"custom_liquid\\\">\\n  <div class=\\\"shipping-container\\\">\\n    <!-- 进度条和消息内容 -->\\n    {% assign free_shipping_threshold = "
+  },
+  {
+   "file": "templates/product.json",
+   "line": 131,
+   "text": "\"liquid\": \"<div class=\\\"offer-container\\\">\\n  <style>\\n    .offer-container {\\n      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\\n      max-width: 600px;\\n      m"
+  },
+  {
+   "file": "templates/product.json",
+   "line": 184,
+   "text": "\"content_devivery\": \"<p>Estimate delivery times:<strong> 12-26 days</strong> (International),<strong> 3-6 days</strong> (United States).</p>\","
+  }
+ ]
+}

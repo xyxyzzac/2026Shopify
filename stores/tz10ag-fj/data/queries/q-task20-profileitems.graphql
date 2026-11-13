@@ -1,0 +1,7 @@
+query { deliveryProfile(id: "gid://shopify/DeliveryProfile/118891413592") {
+  id name default productVariantsCount { count }
+  profileItems(first: 250) {
+    nodes { id product { id handle title status } variants(first: 100) { nodes { id sku price } } }
+    pageInfo { hasNextPage endCursor }
+  }
+} }

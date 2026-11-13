@@ -1,0 +1,299 @@
+{
+ "probedAt": "2026-11-10T11:41:53.696Z",
+ "results": [
+  {
+   "country": "AT",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ]
+  },
+  {
+   "country": "BE",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ]
+  },
+  {
+   "country": "BG",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "HR",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "CY",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "CZ",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ]
+  },
+  {
+   "country": "DE",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ]
+  },
+  {
+   "country": "DK",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ]
+  },
+  {
+   "country": "EE",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "ES",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "FI",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ]
+  },
+  {
+   "country": "FR",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ]
+  },
+  {
+   "country": "GR",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "HU",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "IE",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "IT",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "LT",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "LU",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "LV",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "MT",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "NL",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ]
+  },
+  {
+   "country": "PL",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ]
+  },
+  {
+   "country": "PT",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "RO",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "SE",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ]
+  },
+  {
+   "country": "SI",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "SK",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "GB",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ]
+  },
+  {
+   "country": "US",
+   "status": 200,
+   "rates": [
+    {
+     "name": "Standard",
+     "price": "7.18",
+     "days": [
+      3,
+      5
+     ],
+     "currency": "EUR"
+    },
+    {
+     "name": "Express",
+     "price": "13.46",
+     "days": [
+      1,
+      2
+     ],
+     "currency": "EUR"
+    }
+   ]
+  },
+  {
+   "country": "CA",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ]
+  }
+ ],
+ "cart": {
+  "total": 2898,
+  "currency": "EUR",
+  "item_count": 1
+ }
+}

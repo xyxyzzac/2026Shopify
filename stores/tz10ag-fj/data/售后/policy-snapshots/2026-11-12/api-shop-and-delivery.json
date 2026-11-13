@@ -1,0 +1,115 @@
+{
+  "fetchedAt": "2026-11-12T15:34:08.057Z",
+  "endpoint": "https://tz10ag-fj.myshopify.com/admin/api/2025-07/graphql.json",
+  "shop": {
+    "data": {
+      "shop": {
+        "name": "glomyx",
+        "myshopifyDomain": "tz10ag-fj.myshopify.com",
+        "currencyCode": "EUR",
+        "shipsToCountries": [
+          "AT",
+          "BE",
+          "BG",
+          "CH",
+          "CY",
+          "CZ",
+          "DE",
+          "DK",
+          "EE",
+          "ES",
+          "FI",
+          "FR",
+          "GB",
+          "GR",
+          "HR",
+          "HU",
+          "IE",
+          "IT",
+          "LT",
+          "LU",
+          "LV",
+          "MT",
+          "NL",
+          "NO",
+          "PL",
+          "PT",
+          "RO",
+          "SE",
+          "SI",
+          "SK"
+        ]
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 1,
+        "actualQueryCost": 1,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1999,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "delivery": {
+    "data": {
+      "deliveryProfiles": {
+        "nodes": [
+          {
+            "name": "通用方案",
+            "profileLocationGroups": [
+              {
+                "locationGroupZones": {
+                  "nodes": [
+                    {
+                      "zone": {
+                        "name": "Domestic",
+                        "countries": [
+                          {
+                            "code": {
+                              "countryCode": "US",
+                              "restOfWorld": false
+                            }
+                          }
+                        ]
+                      },
+                      "methodDefinitions": {
+                        "nodes": [
+                          {
+                            "name": "Standard",
+                            "active": true
+                          },
+                          {
+                            "name": "Standard",
+                            "active": true
+                          },
+                          {
+                            "name": "Express",
+                            "active": true
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 224,
+        "actualQueryCost": 7,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1993,
+          "restoreRate": 100
+        }
+      }
+    }
+  }
+}

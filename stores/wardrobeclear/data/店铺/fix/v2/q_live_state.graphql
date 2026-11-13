@@ -1,0 +1,71 @@
+query LiveState {
+  shop {
+    name
+    currencyCode
+    enabledPresentmentCurrencies
+    shipsToCountries
+    taxesIncluded
+    taxShipping
+  }
+  deliveryProfiles(first: 5) {
+    nodes {
+      name
+      default
+      profileLocationGroups {
+        locationGroupZones(first: 10) {
+          nodes {
+            zone {
+              name
+              countries {
+                code {
+                  countryCode
+                }
+              }
+            }
+            methodDefinitions(first: 20) {
+              nodes {
+                name
+                active
+                rateProvider {
+                  __typename
+                  ... on DeliveryRateDefinition {
+                    price {
+                      amount
+                      currencyCode
+                    }
+                  }
+                }
+                methodConditions {
+                  field
+                  operator
+                  conditionCriteria {
+                    __typename
+                    ... on MoneyV2 {
+                      amount
+                      currencyCode
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  markets(first: 5) {
+    nodes {
+      handle
+      enabled
+      primary
+      regions(first: 60) {
+        nodes {
+          __typename
+          ... on MarketRegionCountry {
+            code
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+ "probedAt": "2026-11-10T10:37:28.808Z",
+ "cart": {
+  "14.99": 1499,
+  "29.98": 2998,
+  "44.97": 4497
+ },
+ "rates": {
+  "US @14.99": [
+   {
+    "name": "Express",
+    "price": "15.00",
+    "currency": "USD",
+    "delivery_days": [
+     8,
+     20
+    ]
+   }
+  ],
+  "GB @14.99": [
+   {
+    "name": "Express",
+    "price": "15.00",
+    "currency": "USD",
+    "delivery_days": [
+     8,
+     20
+    ]
+   }
+  ],
+  "DE @14.99": [
+   {
+    "name": "Express",
+    "price": "15.00",
+    "currency": "USD",
+    "delivery_days": [
+     8,
+     20
+    ]
+   }
+  ],
+  "AU @14.99": [],
+  "CH @14.99": [],
+  "US @29.98": [],
+  "US @44.97": [
+   {
+    "name": "Express",
+    "price": "0.00",
+    "currency": "USD",
+    "delivery_days": [
+     8,
+     20
+    ]
+   }
+  ]
+ }
+}

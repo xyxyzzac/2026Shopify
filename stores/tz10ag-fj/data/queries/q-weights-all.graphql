@@ -1,0 +1,10 @@
+{
+  products(first: 250) {
+    nodes {
+      id title variantsCount { count }
+      variants(first: 20) {
+        nodes { id sku inventoryItem { measurement { weight { value unit } } } }
+      }
+    }
+  }
+}

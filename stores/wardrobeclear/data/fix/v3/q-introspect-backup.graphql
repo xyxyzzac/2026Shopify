@@ -1,0 +1,6 @@
+query {
+  backupInput: __type(name: "BackupRegionUpdateInput") { name inputFields { name description type { kind name ofType { kind name ofType { kind name } } } } }
+  backupPayload: __type(name: "BackupRegionUpdatePayload") { name fields { name type { kind name ofType { kind name } } } }
+  shopType: __type(name: "Shop") { fields(includeDeprecated: true) { name description isDeprecated deprecationReason type { kind name ofType { kind name ofType { kind name } } } } }
+  backupMutation: __schema { mutationType { fields { name args { name type { kind name ofType { kind name ofType {kind name} } } } } } }
+}

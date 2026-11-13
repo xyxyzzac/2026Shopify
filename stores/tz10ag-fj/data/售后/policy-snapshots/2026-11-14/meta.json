@@ -1,0 +1,38 @@
+{
+ "fetchedAt": "2026-11-13T17:56:16.503Z",
+ "tz": "Asia/Shanghai",
+ "results": [
+  {
+   "name": "policies-shipping",
+   "url": "https://glomyx.com/policies/shipping-policy",
+   "status": 200,
+   "loc": null,
+   "htmlLen": 162728,
+   "txtLen": 4614
+  },
+  {
+   "name": "pages-shipping-delivery",
+   "url": "https://glomyx.com/pages/shipping-delivery",
+   "status": 200,
+   "loc": null,
+   "htmlLen": 163122,
+   "txtLen": 3543
+  },
+  {
+   "name": "pages-contact-us",
+   "url": "https://glomyx.com/pages/contact-us",
+   "status": 200,
+   "loc": null,
+   "htmlLen": 161199,
+   "txtLen": 2020
+  },
+  {
+   "name": "homepage",
+   "url": "https://glomyx.com/",
+   "status": 200,
+   "loc": null,
+   "htmlLen": 229866,
+   "txtLen": 2814
+  }
+ ]
+}

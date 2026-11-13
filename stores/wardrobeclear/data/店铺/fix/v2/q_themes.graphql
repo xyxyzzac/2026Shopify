@@ -1,0 +1,10 @@
+query Themes {
+  themes(first: 10) {
+    nodes {
+      id
+      name
+      role
+      updatedAt
+    }
+  }
+}

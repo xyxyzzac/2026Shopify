@@ -1,0 +1,111 @@
+{
+ "helpMenu": {
+  "menuUpdate": {
+   "menu": {
+    "id": "gid://shopify/Menu/302467055849",
+    "handle": "help",
+    "title": "Help",
+    "items": [
+     {
+      "id": "gid://shopify/MenuItem/812482101481",
+      "title": "About Us",
+      "type": "PAGE",
+      "url": "/pages/about-us",
+      "resourceId": "gid://shopify/Page/166767689961"
+     },
+     {
+      "id": "gid://shopify/MenuItem/812482134249",
+      "title": "Terms of Service",
+      "type": "PAGE",
+      "url": "/pages/terms-of-service",
+      "resourceId": "gid://shopify/Page/167011516649"
+     },
+     {
+      "id": "gid://shopify/MenuItem/812482167017",
+      "title": "Contact Us",
+      "type": "PAGE",
+      "url": "/pages/contact-us",
+      "resourceId": "gid://shopify/Page/167254819049"
+     },
+     {
+      "id": "gid://shopify/MenuItem/812482199785",
+      "title": "Return Policy",
+      "type": "PAGE",
+      "url": "/pages/return-policy",
+      "resourceId": "gid://shopify/Page/167011713257"
+     },
+     {
+      "id": "gid://shopify/MenuItem/812482232553",
+      "title": "Shipping Policy",
+      "type": "PAGE",
+      "url": "/pages/shipping-policy",
+      "resourceId": "gid://shopify/Page/167011746025"
+     },
+     {
+      "id": "gid://shopify/MenuItem/812482265321",
+      "title": "Privacy Policy",
+      "type": "PAGE",
+      "url": "/pages/privacy-policy",
+      "resourceId": "gid://shopify/Page/167011877097"
+     },
+     {
+      "id": "gid://shopify/MenuItem/813610336489",
+      "title": "Intellectual Property Rights",
+      "type": "PAGE",
+      "url": "/pages/intellectual-property-rights",
+      "resourceId": "gid://shopify/Page/167254360297"
+     }
+    ]
+   },
+   "userErrors": []
+  }
+ },
+ "delContact": {
+  "pageDelete": {
+   "deletedPageId": "gid://shopify/Page/166740033769",
+   "userErrors": []
+  }
+ },
+ "redirectContact": {
+  "status": 201,
+  "json": {
+   "redirect": {
+    "id": 611793993961,
+    "path": "/pages/contact",
+    "target": "/pages/contact-us"
+   }
+  },
+  "text": "{\"redirect\":{\"id\":611793993961,\"path\":\"\\/pages\\/contact\",\"target\":\"\\/pages\\/contact-us\"}}"
+ },
+ "delFaq": {
+  "pageDelete": {
+   "deletedPageId": "gid://shopify/Page/166767722729",
+   "userErrors": []
+  }
+ },
+ "redirectFaq": {
+  "status": 201,
+  "json": {
+   "redirect": {
+    "id": 611794026729,
+    "path": "/pages/faq",
+    "target": "/pages/contact-us"
+   }
+  },
+  "text": "{\"redirect\":{\"id\":611794026729,\"path\":\"\\/pages\\/faq\",\"target\":\"\\/pages\\/contact-us\"}}"
+ },
+ "redirectsAfter": {
+  "redirects": [
+   {
+    "id": 611793993961,
+    "path": "/pages/contact",
+    "target": "/pages/contact-us"
+   },
+   {
+    "id": 611794026729,
+    "path": "/pages/faq",
+    "target": "/pages/contact-us"
+   }
+  ]
+ }
+}

@@ -1,0 +1,11 @@
+--- cart.json (before)
++++ cart.json (after)
+@@ -78,7 +78,7 @@
+             "mess": "Guarantee Safe Checkout",
+             "source": "1",
+             "wimg": 350,
+-            "svg": "visa,paypal,master,american_express,amazon_payments",
++            "svg": "visa,master,maestro,jcb,american_express,diners_club,discover,klarna",
+             "height": 25
+           }
+         }

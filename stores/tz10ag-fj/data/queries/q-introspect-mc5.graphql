@@ -1,0 +1,5 @@
+{
+  C: __type(name: "DeliveryConditionCriteria") { name kind possibleTypes { name } }
+  F: __type(name: "DeliveryConditionField") { enumValues { name } }
+  O: __type(name: "DeliveryConditionOperator") { enumValues { name } }
+}

@@ -1,0 +1,11 @@
+--- MAIN/sections/footer-group.json
++++ copyright-copy/sections/footer-group.json
+@@ -77,7 +77,7 @@
+         "text_size": "hdt-text-base",
+         "padding-t-main": 40,
+         "padding-bt-main": 40,
+-        "text_copR": "© [year] <span class=\"\">wardrobeclear</span>. All rights reserved.",
++        "text_copR": "<span class=\"hdt-s-text2 hdt-text-xs\" style=\"display:block;line-height:1.6;\">© 2026 WardrobeClear. Powered by Shopify</span>",
+         "svg": "visa,paypal,master,american_express,diners_club",
+         "height": 30,
+         "width-image_list": 200,

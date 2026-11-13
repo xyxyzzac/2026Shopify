@@ -1,0 +1,300 @@
+{
+ "data": {
+  "deliveryProfiles": {
+   "nodes": [
+    {
+     "id": "gid://shopify/DeliveryProfile/116452196585",
+     "name": "通用方案",
+     "default": true,
+     "zoneCountryCount": 31,
+     "profileLocationGroups": [
+      {
+       "locationGroupZones": {
+        "nodes": [
+         {
+          "zone": {
+           "name": "Domestic",
+           "countries": [
+            {
+             "code": {
+              "countryCode": "SG"
+             }
+            }
+           ]
+          },
+          "methodDefinitions": {
+           "nodes": [
+            {
+             "name": "Standard",
+             "active": true,
+             "description": null,
+             "rateProvider": {
+              "price": {
+               "amount": "6.0",
+               "currencyCode": "SGD"
+              }
+             },
+             "methodConditions": []
+            },
+            {
+             "name": "Standard",
+             "active": true,
+             "description": null,
+             "rateProvider": {
+              "price": {
+               "amount": "0.0",
+               "currencyCode": "SGD"
+              }
+             },
+             "methodConditions": [
+              {
+               "field": "TOTAL_PRICE",
+               "operator": "GREATER_THAN_OR_EQUAL_TO",
+               "conditionCriteria": {
+                "amount": "110.0",
+                "currencyCode": "SGD"
+               }
+              }
+             ]
+            },
+            {
+             "name": "Express",
+             "active": true,
+             "description": null,
+             "rateProvider": {
+              "price": {
+               "amount": "15.0",
+               "currencyCode": "SGD"
+              }
+             },
+             "methodConditions": []
+            }
+           ]
+          }
+         },
+         {
+          "zone": {
+           "name": "International",
+           "countries": [
+            {
+             "code": {
+              "countryCode": "US"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "AT"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "BE"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "BG"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "CA"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "CY"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "CZ"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "DE"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "DK"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "EE"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "ES"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "FI"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "FR"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "GB"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "GR"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "HR"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "HU"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "IE"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "IT"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "LT"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "LU"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "LV"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "MT"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "NL"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "PL"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "PT"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "RO"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "SE"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "SI"
+             }
+            },
+            {
+             "code": {
+              "countryCode": "SK"
+             }
+            }
+           ]
+          },
+          "methodDefinitions": {
+           "nodes": [
+            {
+             "name": "Standard",
+             "active": true,
+             "description": null,
+             "rateProvider": {
+              "price": {
+               "amount": "4.99",
+               "currencyCode": "SGD"
+              }
+             },
+             "methodConditions": []
+            },
+            {
+             "name": "Express",
+             "active": true,
+             "description": null,
+             "rateProvider": {
+              "price": {
+               "amount": "25.0",
+               "currencyCode": "SGD"
+              }
+             },
+             "methodConditions": []
+            },
+            {
+             "name": "Standard",
+             "active": true,
+             "description": null,
+             "rateProvider": {
+              "price": {
+               "amount": "0.0",
+               "currencyCode": "SGD"
+              }
+             },
+             "methodConditions": [
+              {
+               "field": "TOTAL_PRICE",
+               "operator": "GREATER_THAN_OR_EQUAL_TO",
+               "conditionCriteria": {
+                "amount": "30.0",
+                "currencyCode": "SGD"
+               }
+              }
+             ]
+            }
+           ]
+          }
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "extensions": {
+  "cost": {
+   "requestedQueryCost": 404,
+   "actualQueryCost": 9,
+   "throttleStatus": {
+    "maximumAvailable": 2000,
+    "currentlyAvailable": 1991,
+    "restoreRate": 100
+   }
+  }
+ }
+}

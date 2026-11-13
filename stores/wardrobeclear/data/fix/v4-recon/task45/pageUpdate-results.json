@@ -1,0 +1,32 @@
+[
+ {
+  "handle": "terms-of-service",
+  "userErrors": [],
+  "updatedAt": "2026-11-11T17:47:26Z"
+ },
+ {
+  "handle": "intellectual-property-rights",
+  "userErrors": [],
+  "updatedAt": "2026-11-11T17:47:27Z"
+ },
+ {
+  "handle": "return-policy",
+  "userErrors": [],
+  "updatedAt": "2026-11-11T17:47:27Z"
+ },
+ {
+  "handle": "shipping-policy",
+  "userErrors": [],
+  "updatedAt": "2026-11-11T17:47:27Z"
+ },
+ {
+  "handle": "privacy-policy",
+  "userErrors": [],
+  "updatedAt": "2026-11-11T17:47:28Z"
+ },
+ {
+  "handle": "contact-us",
+  "userErrors": [],
+  "updatedAt": "2026-11-11T17:47:28Z"
+ }
+]

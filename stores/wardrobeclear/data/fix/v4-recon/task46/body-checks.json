@@ -1,0 +1,91 @@
+{
+ "chars": {
+  "terms-of-service": {
+   "before": 5617,
+   "after": 4431
+  },
+  "intellectual-property-rights": {
+   "before": 4149,
+   "after": 3984
+  },
+  "return-policy": {
+   "before": 2427,
+   "after": 2667
+  },
+  "shipping-policy": {
+   "before": 2316,
+   "after": 2463
+  },
+  "privacy-policy": {
+   "before": 10550,
+   "after": 3745
+  },
+  "contact-us": {
+   "before": 453,
+   "after": 666
+  }
+ },
+ "checks": {
+  "terms": {
+   "price699": 0,
+   "delivery820": 1,
+   "returnFlow": 0,
+   "refundTiming": 0
+  },
+  "refund": {
+   "price699": 0,
+   "express": 0,
+   "delivery820": 0
+  },
+  "shipping": {
+   "thirtyDays": 0,
+   "returnEligibility": 0,
+   "refund": 0
+  },
+  "privacy": {
+   "thirtyDays": 1,
+   "returnShipping": 0,
+   "refund": 1
+  },
+  "ipr": {
+   "limitation": 0,
+   "governing": 0,
+   "thirtyDays": 0,
+   "userContent": 0
+  },
+  "contact": {
+   "returnEligibility": 0,
+   "price699": 0,
+   "limitation": 0
+  }
+ },
+ "dups": [
+  {
+   "pages": [
+    "terms-of-service",
+    "intellectual-property-rights",
+    "return-policy",
+    "privacy-policy"
+   ],
+   "sentence": "WardrobeClear is a brand operated by Winway International Trade Co., Limited."
+  },
+  {
+   "pages": [
+    "terms-of-service",
+    "intellectual-property-rights",
+    "return-policy",
+    "privacy-policy"
+   ],
+   "sentence": "In this policy, \"we\", \"us\" and \"our\" refer to WardrobeClear as operated by Winway International Trade Co., Limited."
+  },
+  {
+   "pages": [
+    "terms-of-service",
+    "intellectual-property-rights",
+    "return-policy",
+    "privacy-policy"
+   ],
+   "sentence": "This policy applies to all orders placed on this website."
+  }
+ ]
+}

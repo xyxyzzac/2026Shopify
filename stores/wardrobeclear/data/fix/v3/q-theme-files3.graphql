@@ -1,0 +1,9 @@
+query ThemeFiles($id: ID!, $filenames: [String!]!) {
+  theme(id: $id) {
+    id updatedAt
+    files(filenames: $filenames) {
+      nodes { filename size body { __typename ... on OnlineStoreThemeFileBodyText { content } } }
+      userErrors { filename code }
+    }
+  }
+}

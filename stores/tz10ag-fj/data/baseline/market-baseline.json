@@ -1,0 +1,171 @@
+{
+ "fetchedAt": "2026-11-09T13:31:23.656Z",
+ "apiVersion": "2025-07",
+ "shop": {
+  "name": "Bdzuml",
+  "myshopifyDomain": "tz10ag-fj.myshopify.com",
+  "primaryDomain": {
+   "host": "tz10ag-fj.myshopify.com"
+  },
+  "currencyCode": "USD",
+  "enabledPresentmentCurrencies": [
+   "USD"
+  ],
+  "shipsToCountries": [
+   "US"
+  ],
+  "taxesIncluded": false,
+  "taxShipping": false,
+  "checkoutApiSupported": false,
+  "ianaTimezone": "America/Chicago",
+  "contactEmail": "xyxyzzac@gmail.com",
+  "plan": {
+   "displayName": "Shopify"
+  },
+  "billingAddress": {
+   "provinceCode": "CA",
+   "zip": "90001",
+   "countryCodeV2": "US",
+   "address1": null,
+   "city": null
+  },
+  "countriesInShippingZones": {
+   "countryCodes": [
+    "US"
+   ]
+  },
+  "currencySettings": {
+   "nodes": []
+  },
+  "paymentSettings": {
+   "supportedDigitalWallets": []
+  }
+ },
+ "markets": [
+  {
+   "id": "gid://shopify/Market/65471905880",
+   "name": "United States",
+   "handle": "us",
+   "status": "ACTIVE",
+   "type": "REGION",
+   "enabled": true,
+   "primary": true,
+   "currencySettings": null,
+   "priceInclusions": null,
+   "conditions": {
+    "regionsCondition": {
+     "applicationLevel": "SPECIFIED",
+     "regions": {
+      "nodes": [
+       {
+        "id": "gid://shopify/MarketRegionCountry/3739316289624",
+        "name": "美国",
+        "code": "US"
+       }
+      ]
+     }
+    }
+   },
+   "webPresences": {
+    "nodes": []
+   }
+  }
+ ],
+ "deliveryProfiles": [
+  {
+   "id": "gid://shopify/DeliveryProfile/118891413592",
+   "name": "通用方案",
+   "default": true,
+   "activeMethodDefinitionsCount": 3,
+   "originLocationCount": 1,
+   "zoneCountryCount": 1,
+   "productVariantsCount": {
+    "count": 500
+   },
+   "profileLocationGroups": [
+    {
+     "locationGroup": {
+      "id": "gid://shopify/DeliveryLocationGroup/120416600152",
+      "locationsCount": {
+       "count": 1
+      }
+     },
+     "locationGroupZones": {
+      "nodes": [
+       {
+        "zone": {
+         "id": "gid://shopify/DeliveryZone/517470715992",
+         "name": "Domestic",
+         "countries": [
+          {
+           "code": {
+            "countryCode": "US"
+           }
+          }
+         ]
+        },
+        "methodDefinitionCounts": {
+         "participantDefinitionsCount": 0,
+         "rateDefinitionsCount": 3
+        },
+        "methodDefinitions": {
+         "nodes": [
+          {
+           "id": "gid://shopify/DeliveryMethodDefinition/972107317336",
+           "name": "Standard",
+           "active": true,
+           "rateProvider": {
+            "__typename": "DeliveryRateDefinition",
+            "price": {
+             "amount": "8.0",
+             "currencyCode": "USD"
+            }
+           },
+           "methodConditions": []
+          },
+          {
+           "id": "gid://shopify/DeliveryMethodDefinition/972107317336?source=RateRangeCondition&source_id=316063973464",
+           "name": "Standard",
+           "active": true,
+           "rateProvider": {
+            "__typename": "DeliveryRateDefinition",
+            "price": {
+             "amount": "0.0",
+             "currencyCode": "USD"
+            }
+           },
+           "methodConditions": [
+            {
+             "id": "gid://shopify/DeliveryCondition/316063973464?operator=greater_than_or_equal_to",
+             "field": "TOTAL_PRICE",
+             "operator": "GREATER_THAN_OR_EQUAL_TO",
+             "conditionCriteria": {
+              "amount": "70.0",
+              "currencyCode": "USD"
+             }
+            }
+           ]
+          },
+          {
+           "id": "gid://shopify/DeliveryMethodDefinition/972107350104",
+           "name": "Express",
+           "active": true,
+           "rateProvider": {
+            "__typename": "DeliveryRateDefinition",
+            "price": {
+             "amount": "15.0",
+             "currencyCode": "USD"
+            }
+           },
+           "methodConditions": []
+          }
+         ]
+        }
+       }
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+﻿{
+  "data": {
+    "deliveryProfiles": {
+      "nodes": [
+        {
+          "id": "gid://shopify/DeliveryProfile/116452196585",
+          "name": "通用方案",
+          "default": true,
+          "profileLocationGroups": [
+            {
+              "locationGroup": {
+                "id": "gid://shopify/DeliveryLocationGroup/117920563433"
+              },
+              "locationGroupZones": {
+                "nodes": [
+                  {
+                    "zone": {
+                      "name": "Domestic",
+                      "countries": [
+                        {
+                          "code": {
+                            "countryCode": "SG",
+                            "restOfWorld": false
+                          }
+                        }
+                      ]
+                    },
+                    "methodDefinitions": {
+                      "nodes": [
+                        {
+                          "name": "Standard",
+                          "active": true,
+                          "description": null,
+                          "rateProvider": {
+                            "price": {
+                              "amount": "6.0",
+                              "currencyCode": "SGD"
+                            }
+                          },
+                          "methodConditions": []
+                        },
+                        {
+                          "name": "Standard",
+                          "active": true,
+                          "description": null,
+                          "rateProvider": {
+                            "price": {
+                              "amount": "0.0",
+                              "currencyCode": "SGD"
+                            }
+                          },
+                          "methodConditions": [
+                            {
+                              "field": "TOTAL_PRICE",
+                              "operator": "GREATER_THAN_OR_EQUAL_TO",
+                              "conditionCriteria": {
+                                "amount": "110.0",
+                                "currencyCode": "SGD"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "name": "Express",
+                          "active": true,
+                          "description": null,
+                          "rateProvider": {
+                            "price": {
+                              "amount": "15.0",
+                              "currencyCode": "SGD"
+                            }
+                          },
+                          "methodConditions": []
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 862,
+      "actualQueryCost": 6,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1994,
+        "restoreRate": 100
+      }
+    }
+  }
+}

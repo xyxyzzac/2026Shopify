@@ -1,0 +1,38 @@
+[
+ {
+  "type": "TERMS_OF_SERVICE",
+  "page": "terms-of-service",
+  "sourceChars": 8360,
+  "sourceSha": "d6b2d7ca21516143f0950350f8e4a4c94676d08b6b234380b3b372ddf65b0d1c",
+  "userErrors": [],
+  "after": {
+   "id": "gid://shopify/ShopPolicy/48470720745",
+   "chars": 8360,
+   "sha": "d6b2d7ca21516143f0950350f8e4a4c94676d08b6b234380b3b372ddf65b0d1c"
+  }
+ },
+ {
+  "type": "REFUND_POLICY",
+  "page": "return-policy",
+  "sourceChars": 2932,
+  "sourceSha": "6ea0ad04eff63f4281cde2a7500f2233dc5d5d4b969c23d9f9fad73277847f1e",
+  "userErrors": [],
+  "after": {
+   "id": "gid://shopify/ShopPolicy/48470753513",
+   "chars": 2932,
+   "sha": "6ea0ad04eff63f4281cde2a7500f2233dc5d5d4b969c23d9f9fad73277847f1e"
+  }
+ },
+ {
+  "type": "SHIPPING_POLICY",
+  "page": "shipping-policy",
+  "sourceChars": 2981,
+  "sourceSha": "44b17f91fc8a93fd73f4ae6ca60e94613a1b1980362773606153b68bb67af74c",
+  "userErrors": [],
+  "after": {
+   "id": "gid://shopify/ShopPolicy/48470786281",
+   "chars": 2981,
+   "sha": "44b17f91fc8a93fd73f4ae6ca60e94613a1b1980362773606153b68bb67af74c"
+  }
+ }
+]

@@ -1,0 +1,38 @@
+[
+ {
+  "product": {
+   "id": "gid://shopify/Product/15521497251928",
+   "handle": "starbucks-bearista-surprise-box-1",
+   "title": "Starbucks Glass Bearista Cold Cup Surprise Box",
+   "status": "DRAFT"
+  },
+  "userErrors": []
+ },
+ {
+  "product": {
+   "id": "gid://shopify/Product/15521497514072",
+   "handle": "starbucks-bearista-surprise-box",
+   "title": "Starbucks Bearista Glass Cold Cup Surprise Box",
+   "status": "DRAFT"
+  },
+  "userErrors": []
+ },
+ {
+  "product": {
+   "id": "gid://shopify/Product/15521497743448",
+   "handle": "starbucks-pink-bearista-cup",
+   "title": "Starbucks Pink Bearista Glass Cold Cup",
+   "status": "DRAFT"
+  },
+  "userErrors": []
+ },
+ {
+  "product": {
+   "id": "gid://shopify/Product/15521497841752",
+   "handle": "starbucks-bearista-cup",
+   "title": "Starbucks Bearista Glass Cold Cup",
+   "status": "DRAFT"
+  },
+  "userErrors": []
+ }
+]

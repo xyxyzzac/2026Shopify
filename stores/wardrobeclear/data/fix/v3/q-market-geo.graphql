@@ -1,0 +1,18 @@
+query MarketGeo {
+  shop {
+    name
+    currencyCode
+    shipsToCountries
+    shopAddress { countryCodeV2 city province }
+    billingAddress { countryCodeV2 city }
+  }
+  backupRegion { __typename ... on MarketRegionCountry { code name } }
+  availableBackupRegions { __typename ... on MarketRegionCountry { code name } }
+  primaryMarket { id name handle }
+  sg: marketByGeography(countryCode: SG) { id name handle primary status }
+  us: marketByGeography(countryCode: US) { id name handle primary status }
+  au: marketByGeography(countryCode: AU) { id name handle primary status }
+  jp: marketByGeography(countryCode: JP) { id name handle primary status }
+  cn: marketByGeography(countryCode: CN) { id name handle primary status }
+  my: marketByGeography(countryCode: MY) { id name handle primary status }
+}

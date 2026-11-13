@@ -1,0 +1,290 @@
+{
+ "rp": {
+  "id": "gid://shopify/Page/167011713257",
+  "handle": "return-policy",
+  "title": "Return Policy",
+  "isPublished": true,
+  "updatedAt": "2026-11-09T01:22:42Z",
+  "body": "<h2>Refund Policy</h2>\n<p>We want every order to work out. If it doesn't, we fix it with a refund — and you never need to ship anything back to us.</p>\n\n<h3>Refund Window</h3>\n<p>You can request a refund within <strong>30 days</strong> of receiving your order. If something is wrong with your item — damaged, defective, or not what you ordered — email us even after 30 days and we will review it.</p>\n\n<h3>How to Request a Refund</h3>\n<p>Email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a> with your order number and a short description of the issue. We reply within <strong>1 business day</strong>, Monday to Friday.</p>\n\n<h3>No Returns Needed</h3>\n<p>You do not need to return the item. We do not ask you to ship anything back, and we never charge return shipping.</p>\n<p>For damaged, defective, or incorrect items, we may ask for one or two photos so we can check it quickly. A photo is all we need — there is nothing to send back.</p>\n\n<h3>Refund Timeline</h3>\n<ul>\n<li>We process approved refunds within <strong>5–7 business days</strong>. For orders you have received, this starts from your delivery date. For orders you have not received, it starts from the date we approve the refund.</li>\n<li>Your bank or card issuer may need another <strong>3–5 business days</strong> to post the credit to your statement.</li>\n<li>Refunds are issued to the original payment method only.</li>\n</ul>\n\n<h3>Items Not Eligible for Refund</h3>\n<ul>\n<li>Gift cards</li>\n<li>Final sale items</li>\n<li>Customized or personalized products</li>\n</ul>\n\n<h3>Partial Refunds</h3>\n<p>If you would rather keep the item, we may offer a partial refund instead. You can always choose a full refund.</p>\n\n<h3>Late or Missing Refunds</h3>\n<p>If your refund has not appeared after the times above, first check your bank account, then contact your card issuer — posting times vary. If it still has not appeared, email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a> and we will investigate.</p>\n\n<h3>Duties and Taxes</h3>\n<p>All prices include applicable duties and taxes. You will not be asked to pay any additional fees on delivery.</p>\n\n<h3>Contact</h3>\n<p>Questions about a refund? Email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a>. We reply within 1 business day, Monday to Friday.</p>\n"
+ },
+ "sp": {
+  "id": "gid://shopify/Page/167011746025",
+  "handle": "shipping-policy",
+  "title": "Shipping Policy",
+  "isPublished": true,
+  "updatedAt": "2026-11-10T08:12:30Z",
+  "body": "<p>At WardrobeClear, we ship from our warehouse in China to 30 destinations. Below is everything you need to know about processing, delivery, rates, and duties.</p>\n<h2>Processing Time</h2>\n<p>Orders are processed within <strong>3 business days</strong> of being placed. Once your order leaves our warehouse, you will receive a shipping confirmation email.</p>\n<h2>Where We Ship</h2>\n<p>We ship to <strong>30 destinations</strong>: the United States, Canada, the United Kingdom, and the 27 EU member states — Austria, Belgium, Bulgaria, Croatia, Cyprus, Czechia, Denmark, Estonia, Finland, France, Germany, Greece, Hungary, Ireland, Italy, Latvia, Lithuania, Luxembourg, Malta, the Netherlands, Poland, Portugal, Romania, Slovakia, Slovenia, Spain and Sweden. If your country is not offered at checkout, we are not able to ship there yet.</p>\n<h2>Shipping Rates</h2>\n<p>We offer <strong>one shipping service: Express</strong>. The rate is based on your order total.</p>\n<table style=\"width:100%\">\n<tbody>\n<tr>\n<th>Order total</th>\n<th>Express shipping</th>\n</tr>\n<tr>\n<td>Under $30.00</td>\n<td>$15.00</td>\n</tr>\n<tr>\n<td>$30.00 and over</td>\n<td><strong>Free</strong></td>\n</tr>\n</tbody>\n</table>\n<p>All prices and charges are in US dollars (USD). The exact rate for your address is shown at checkout before you pay.</p>\n<h2>Delivery Time</h2>\n<p>Delivery times are counted in business days after your order has been dispatched: <strong>8–20 business days</strong> to the United States, Canada, the United Kingdom and the European Union.</p>\n<p>Delivery times may vary due to customs processing and local postal services in the destination country.</p>\n<h2>Duties and Import Taxes</h2>\n<p>All prices include applicable duties and taxes. You will not be asked to pay any additional fees on delivery. If a carrier ever asks you for such a charge, pay it and email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a> — we will reimburse it.</p>\n<h2>Tracking</h2>\n<p>Once your order has been dispatched, you will receive a shipping confirmation email. If your tracking information has not updated for more than 7 business days, email us and we will check with the carrier.</p>\n<h2>Delays</h2>\n<p>Although we aim to meet our delivery estimates, delays caused by weather, natural disasters, customs or other factors beyond our control may occur. We ask for your understanding during these times, and you can always email us for a status update.</p>\n<h2>Reach Out to Us</h2>\n<p>If you have any questions about your order or our shipping policy, email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a>. We reply within 1 business day, Monday to Friday.</p>"
+ },
+ "faq": {
+  "id": "gid://shopify/Page/166767722729",
+  "handle": "faq",
+  "title": "FAQ",
+  "isPublished": true,
+  "updatedAt": "2026-11-10T08:12:31Z",
+  "body": "<h2>Product Information</h2>\n<p>Each product page lists the material, colours, and available sizes we have verified with our supplier. Our detailed size charts are currently being confirmed with our factory. If you need exact measurements for a specific item before ordering, email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a> with the product name and size, and we will send you the measurements.</p>\n\n<h2>Shipping</h2>\n<p>We ship from our warehouse in China to <strong>30 destinations</strong>: the United States, Canada, the United Kingdom, and the 27 EU member states.</p>\n<ul>\n  <li>\n<strong>Processing:</strong> 3 business days</li>\n  <li>\n<strong>Delivery:</strong> 8–20 business days after dispatch</li>\n</ul>\n<p>We offer <strong>Express shipping only</strong> to the United States, Canada, the United Kingdom and the 27 EU member states. All charges are in <strong>USD</strong>: <strong>$15.00</strong> for orders under $30.00, and <strong>free</strong> for orders of $30.00 or more. For full details, see our <a href=\"/pages/shipping-policy\">Shipping Policy</a>.</p>\n\n<h2>Returns</h2>\n<p>You can request a refund within 30 days of receiving your order, and you never need to send anything back. Email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a> with your order number and a short description of the issue; we reply within 1 business day. For damaged, defective, or incorrect items we may ask for a photo. We process approved refunds within 5–7 business days (from your delivery date, or from approval for orders you have not received), and your bank may take another 3–5 business days to post the credit.</p>\n<p>For full details, see our <a href=\"/pages/return-policy\">Refund Policy</a>.</p>\n\n<h2>Order Changes</h2>\n<p>You can change your shipping address or cancel your order any time before it ships. Email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a> with your order number. Once an order has shipped, it cannot be changed or cancelled.</p>\n\n<h2>Duties and Taxes</h2>\n<p>All prices include applicable duties and taxes. You will not be asked to pay any additional fees on delivery.</p>\n\n<h2>Contact</h2>\n<p>Email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a>. We reply within 1 business day, Monday to Friday.</p>\n"
+ },
+ "tos": {
+  "id": "gid://shopify/Page/167011516649",
+  "handle": "terms-of-service",
+  "title": "Terms of Service",
+  "isPublished": true,
+  "updatedAt": "2026-11-09T01:22:57Z",
+  "body": "<p class=\"\" data-start=\"0\" data-end=\"290\">Welcome to wardrobeclear. By using our website, you agree to abide by the following Terms of Service (\"Terms\"). Please review these Terms thoroughly before proceeding with any purchases or using our services. If you do not agree with any part of these Terms, please refrain from using our website.</p>\n<p class=\"\" data-start=\"295\" data-end=\"311\"><strong data-start=\"295\" data-end=\"311\">1.Introduction</strong></p>\n<p class=\"\" data-start=\"313\" data-end=\"517\"><br>These Terms of Service are entered into between you and WardrobeClear (\"we\", \"us\", \"our\"), doing business under the brand name wardrobeclear. These Terms outline the conditions under which you may access and use wardrobeclear’s website and purchase our products. They apply to all users, including visitors, customers, vendors, and content contributors.</p>\n<p class=\"\" data-start=\"522\" data-end=\"537\"><strong data-start=\"522\" data-end=\"537\">2.Eligibility</strong></p>\n<p class=\"\" data-start=\"539\" data-end=\"827\">  By using our website, you confirm that you are at least 18 years of age, or the legal age of majority in your jurisdiction, and possess the legal capacity to enter into a contract. If you are under the legal age, you may only use our services with the involvement of a parent or guardian.</p>\n<p class=\"\" data-start=\"832\" data-end=\"856\"><strong data-start=\"832\" data-end=\"856\">3.Account Registration</strong></p>\n<p class=\"\" data-start=\"858\" data-end=\"1163\">  To access specific features of our website, you may need to create an account. By registering, you agree to provide accurate and up-to-date information and to safeguard your account details. You are responsible for maintaining the confidentiality of your account and password, as well as for restricting access to your device.</p>\n<p class=\"\" data-start=\"1168\" data-end=\"1190\"><strong data-start=\"1168\" data-end=\"1190\">4.Orders and Payment</strong></p>\n<ul data-start=\"1192\" data-end=\"1970\">\n<li class=\"\" data-start=\"1192\" data-end=\"1474\">\n<p class=\"\" data-start=\"1194\" data-end=\"1474\"><strong data-start=\"1194\" data-end=\"1215\">Order Acceptance:</strong><span> </span>Orders made through our site are subject to acceptance by wardrobeclear. We reserve the right to refuse or cancel orders at our discretion, including for reasons such as incorrect product availability, pricing errors, or concerns raised by fraud prevention systems.</p>\n</li>\n<li class=\"\" data-start=\"1475\" data-end=\"1697\">\n<p class=\"\" data-start=\"1477\" data-end=\"1697\"><strong data-start=\"1477\" data-end=\"1489\">Pricing:</strong><span> </span>All prices on our website are listed in US dollars (USD), and include applicable duties and taxes unless otherwise stated. Shipping costs are calculated at checkout. Prices are subject to change without prior notice.</p>\n</li>\n<li class=\"\" data-start=\"1698\" data-end=\"1970\">\n<p class=\"\" data-start=\"1700\" data-end=\"1970\"><strong data-start=\"1700\" data-end=\"1712\">Payment:</strong><span> </span>The payment methods available to you are shown at checkout. By placing an order, you authorize us to charge your selected payment method for the total purchase amount, including taxes and shipping fees.</p>\n</li>\n</ul>\n<p class=\"\" data-start=\"1975\" data-end=\"2000\"><strong data-start=\"1975\" data-end=\"2000\">5.Shipping and Delivery</strong></p>\n<p class=\"\" data-start=\"2002\" data-end=\"2331\">  Please refer to our Shipping Policy for detailed information about shipping timeframes, costs, and delivery methods. While we aim to fulfill orders within the expected timeframes, please note that delays may occur due to unforeseen circumstances. wardrobeclear is not responsible for delays caused by customs or other regulatory bodies.</p>\n<p class=\"\" data-start=\"2336\" data-end=\"2359\"><strong data-start=\"2336\" data-end=\"2359\">6.Returns and Refunds</strong></p>\n<p class=\"\" data-start=\"2361\" data-end=\"2599\">  Refer to our Refund Policy for details on how refunds work. We do not require you to ship anything back, and we do not charge return shipping. Approved refunds are processed to the original payment method within 5–7 business days, plus 3–5 business days for your bank to post the credit.</p>\n<p class=\"\" data-start=\"2604\" data-end=\"2629\"><strong data-start=\"2604\" data-end=\"2629\">7.Intellectual Property</strong></p>\n<p class=\"\" data-start=\"2631\" data-end=\"2929\">  The content on our website, including text, graphics, logos, images, and software,i<span>t is the property of wardrobeclear and its content providers and is protected by intellectual property laws.</span> Any use, reproduction, distribution, or creation of derivative works without prior written authorization is strictly prohibited.</p>\n<p class=\"\" data-start=\"2934\" data-end=\"2960\"><strong data-start=\"2934\" data-end=\"2960\">8.User-Generated Content</strong></p>\n<p class=\"\" data-start=\"2962\" data-end=\"3329\">  If you submit content to our site, such as reviews or photos, you grant wardrobeclear non-exclusive, royalty-free, perpetual, worldwide license to use, modify, and display your content in connection with our products and services. You are solely responsible for the content you submit, ensuring it complies with applicable laws and does not infringe on third-party rights.</p>\n<p class=\"\" data-start=\"3334\" data-end=\"3361\"><strong data-start=\"3334\" data-end=\"3361\">9.Limitation of Liability</strong></p>\n<p class=\"\" data-start=\"3363\" data-end=\"3659\"> To the maximum extent permitted by law, wardrobeclear shall not be liable for any direct, indirect, incidental, consequential, or punitive damages arising out of or in connection with your use of our website or the purchase of any products from us. This includes, but is not limited to, loss of profits, data, or other intangible losses.</p>\n<p class=\"\" data-start=\"3665\" data-end=\"3684\"><strong data-start=\"3665\" data-end=\"3684\">10.Indemnification</strong></p>\n<p class=\"\" data-start=\"3686\" data-end=\"3928\"> You agree to indemnify, defend, and hold harmless wardrobeclear, its affiliates, and their respective officers, directors, employees, and agents from any claims, liabilities, damages, costs, and expenses, including reasonable legal fees, that arise from or relate to your use of our website or any breach of these Terms.</p>\n<p class=\"\" data-start=\"3953\" data-end=\"4231\"> </p>\n<p class=\"\" data-start=\"4237\" data-end=\"4263\"><strong data-start=\"4237\" data-end=\"4263\">11.Changes to These Terms</strong></p>\n<p class=\"\" data-start=\"4265\" data-end=\"4525\">  We reserve the right to amend or update these Terms at our sole discretion and without prior notice. Any modifications will be published on this page, and your continued use of our website after such updates signifies your acceptance of the revised Terms. We recommend reviewing these Terms regularly to stay informed of any changes.</p>\n<p class=\"\" data-start=\"4531\" data-end=\"4554\"><strong data-start=\"4531\" data-end=\"4554\">12.Contact Information</strong></p>\n<p class=\"\" data-start=\"4556\" data-end=\"4656\">If you have any questions or need further clarification regarding these Terms, please contact us at:</p>\n<p class=\"\" data-start=\"4658\" data-end=\"4672\">Email:<span> support@wardrobeclear.com</span></p>"
+ },
+ "shop": {
+  "shipsToCountries": [
+   "AT",
+   "BE",
+   "BG",
+   "CA",
+   "CY",
+   "CZ",
+   "DE",
+   "DK",
+   "EE",
+   "ES",
+   "FI",
+   "FR",
+   "GB",
+   "GR",
+   "HR",
+   "HU",
+   "IE",
+   "IT",
+   "LT",
+   "LU",
+   "LV",
+   "MT",
+   "NL",
+   "PL",
+   "PT",
+   "RO",
+   "SE",
+   "SI",
+   "SK",
+   "US"
+  ],
+  "currencyCode": "USD"
+ },
+ "markets": {
+  "nodes": [
+   {
+    "name": "globalexpress",
+    "handle": "sg",
+    "primary": true,
+    "enabled": true,
+    "regions": {
+     "nodes": [
+      {
+       "name": "美国"
+      },
+      {
+       "name": "奥地利"
+      },
+      {
+       "name": "比利时"
+      },
+      {
+       "name": "保加利亚"
+      },
+      {
+       "name": "加拿大"
+      },
+      {
+       "name": "塞浦路斯"
+      },
+      {
+       "name": "捷克"
+      },
+      {
+       "name": "德国"
+      },
+      {
+       "name": "丹麦"
+      },
+      {
+       "name": "爱沙尼亚"
+      },
+      {
+       "name": "西班牙"
+      },
+      {
+       "name": "芬兰"
+      },
+      {
+       "name": "法国"
+      },
+      {
+       "name": "英国"
+      },
+      {
+       "name": "希腊"
+      },
+      {
+       "name": "克罗地亚"
+      },
+      {
+       "name": "匈牙利"
+      },
+      {
+       "name": "爱尔兰"
+      },
+      {
+       "name": "意大利"
+      },
+      {
+       "name": "立陶宛"
+      },
+      {
+       "name": "卢森堡"
+      },
+      {
+       "name": "拉脱维亚"
+      },
+      {
+       "name": "马耳他"
+      },
+      {
+       "name": "荷兰"
+      },
+      {
+       "name": "波兰"
+      },
+      {
+       "name": "葡萄牙"
+      },
+      {
+       "name": "罗马尼亚"
+      },
+      {
+       "name": "瑞典"
+      },
+      {
+       "name": "斯洛文尼亚"
+      },
+      {
+       "name": "斯洛伐克"
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "deliveryProfiles": {
+  "nodes": [
+   {
+    "name": "通用方案",
+    "profileLocationGroups": [
+     {
+      "locationGroupZones": {
+       "nodes": [
+        {
+         "zone": {
+          "name": "Domestic"
+         },
+         "methodDefinitions": {
+          "nodes": [
+           {
+            "name": "Standard",
+            "active": true,
+            "methodConditions": [],
+            "rateProvider": {
+             "price": {
+              "amount": "6.0",
+              "currencyCode": "SGD"
+             }
+            }
+           },
+           {
+            "name": "Standard",
+            "active": true,
+            "methodConditions": [
+             {
+              "field": "TOTAL_PRICE",
+              "operator": "GREATER_THAN_OR_EQUAL_TO",
+              "conditionCriteria": {
+               "amount": "110.0",
+               "currencyCode": "SGD"
+              }
+             }
+            ],
+            "rateProvider": {
+             "price": {
+              "amount": "0.0",
+              "currencyCode": "SGD"
+             }
+            }
+           },
+           {
+            "name": "Express",
+            "active": true,
+            "methodConditions": [],
+            "rateProvider": {
+             "price": {
+              "amount": "15.0",
+              "currencyCode": "SGD"
+             }
+            }
+           }
+          ]
+         }
+        },
+        {
+         "zone": {
+          "name": "International"
+         },
+         "methodDefinitions": {
+          "nodes": [
+           {
+            "name": "Standard",
+            "active": true,
+            "methodConditions": [],
+            "rateProvider": {
+             "price": {
+              "amount": "4.99",
+              "currencyCode": "SGD"
+             }
+            }
+           },
+           {
+            "name": "Express",
+            "active": true,
+            "methodConditions": [],
+            "rateProvider": {
+             "price": {
+              "amount": "25.0",
+              "currencyCode": "SGD"
+             }
+            }
+           },
+           {
+            "name": "Standard",
+            "active": true,
+            "methodConditions": [
+             {
+              "field": "TOTAL_PRICE",
+              "operator": "GREATER_THAN_OR_EQUAL_TO",
+              "conditionCriteria": {
+               "amount": "30.0",
+               "currencyCode": "SGD"
+              }
+             }
+            ],
+            "rateProvider": {
+             "price": {
+              "amount": "0.0",
+              "currencyCode": "SGD"
+             }
+            }
+           }
+          ]
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

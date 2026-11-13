@@ -1,0 +1,44 @@
+[
+ {
+  "handle": "terms-of-service",
+  "title": "Terms of Service",
+  "bodyLen": 2142,
+  "textLen": 1641,
+  "hasObjectOnly": false
+ },
+ {
+  "handle": "intellectual-property-rights",
+  "title": "Intellectual Property Rights",
+  "bodyLen": 4513,
+  "textLen": 4087,
+  "hasObjectOnly": false
+ },
+ {
+  "handle": "privacy-policy",
+  "title": "Privacy Policy",
+  "bodyLen": 11359,
+  "textLen": 10692,
+  "hasObjectOnly": false
+ },
+ {
+  "handle": "return-policy",
+  "title": "Return Policy",
+  "bodyLen": 4659,
+  "textLen": 4035,
+  "hasObjectOnly": false
+ },
+ {
+  "handle": "shipping-delivery",
+  "title": "SHIPPING & DELIVERY",
+  "bodyLen": 3695,
+  "textLen": 2583,
+  "hasObjectOnly": false
+ },
+ {
+  "handle": "contact",
+  "title": "Contact",
+  "bodyLen": 371,
+  "textLen": 266,
+  "hasObjectOnly": false
+ }
+]

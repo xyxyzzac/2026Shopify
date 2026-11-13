@@ -1,0 +1,1 @@
+query { deliveryProfile(id: "gid://shopify/DeliveryProfile/118891413592") { id name default productVariantsCount { count } locationsWithoutRatesCount activeMethodDefinitionsCount zoneCountryCount originLocationCount } }

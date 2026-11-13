@@ -1,0 +1,5 @@
+query {
+  q: __type(name: "QueryRoot") { fields(includeDeprecated: true) { name description } }
+  sa: __type(name: "ShopAddress") { name fields { name type { kind name ofType { kind name } } } }
+  shopApi: __type(name: "Shop") { fields(includeDeprecated: true) { name } }
+}

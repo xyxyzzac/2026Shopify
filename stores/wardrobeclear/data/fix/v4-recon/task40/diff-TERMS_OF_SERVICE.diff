@@ -1,0 +1,12 @@
+--- shopPolicy TERMS_OF_SERVICE (before)
++++ shopPolicy TERMS_OF_SERVICE (after)
+@@ -37,6 +37,9 @@
+ <p class="" data-start="4658" data-end="4672">Email:<span> support@wardrobeclear.com</span></p>
+ 
+ <p class="" data-start="4674" data-end="4705"><strong>13.INTELLECTUAL PROPERTY RIGHTS</strong></p>
++<p>All content published on this website — including but not limited to text, images, logos, product photographs, page layouts and software — is the property of Winway International Trade Co., Limited or its licensors and is protected by applicable copyright, trademark and intellectual property laws.</p>
++<p>You may not reproduce, distribute, modify, publicly display, or create derivative works from any part of this website without our prior written permission. Any unauthorised use may result in civil and/or criminal liability.</p>
++<p>Trademarks, service marks and trade names appearing on this site that are not owned by us are the property of their respective owners. For our full Intellectual Property Rights policy, see <a href="/pages/terms-of-service">this page</a>.</p>
+ <p class=""> <object data="https://www.9-bill.com/index/legal" style="width:100%"></object></p>
+ <h3>Company Information</h3>
+ <p><strong>Winway International Trade Co., Limited</strong><br>

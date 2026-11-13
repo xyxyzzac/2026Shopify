@@ -1,0 +1,53 @@
+--- copy-before/hdt_currency.liquid
++++ copy-after/hdt_currency.liquid
+@@ -1,15 +1,42 @@
+-
+ {%- assign flag_currency = true -%}
+-<div class="hdt-currencies hdt-inline-block hdt-flag-size-sm" data-type="{{ settings.currency_type }}">
+-  {%- if settings.currency_type == "1" -%}
+-    <button aria-controls="popover-currencies">
++{%- if settings.currency_type == "1" -%}
++  {%- liquid
++    assign current_country = localization.country.iso_code
++    assign eu_codes = "AT,BE,BG,HR,CY,CZ,DK,EE,FI,FR,DE,GR,HU,IE,IT,LV,LT,LU,MT,NL,PL,PT,RO,SK,SI,ES,SE" | split: ","
++    assign is_eu = false
++    if eu_codes contains current_country
++      assign is_eu = true
++    endif
++  -%}
++  <div class="hdt-loc-group" data-type="1">
++    <button class="hdt-loc-btn" aria-controls="popover-countries" aria-haspopup="dialog" aria-label="Country/region">
+       <span class="hdt-inline-flex hdt-align-center">
+-        {%- if flag_currency %}{{ localization.country | image_url: width: 16 | image_tag: loading: 'lazy', class: 'hdt-flag hdt-inline-block hdt-relative', data-flag-current: '' }}{%- endif -%}
+-        <span data-name-current>{{- localization.country.iso_code }} · {{- localization.country.currency.iso_code }}</span>
+-      </span>  
++        {%- if flag_currency -%}
++          {%- if is_eu -%}
++            <img src="//cdn.shopify.com/static/images/flags/eu.svg" alt="Europe (EU27)" loading="lazy" class="hdt-flag hdt-inline-block" data-flag-current>
++          {%- else -%}
++            {{ localization.country | image_url: width: 16 | image_tag: loading: 'lazy', class: 'hdt-flag hdt-inline-block', data-flag-current: '' }}
++          {%- endif -%}
++        {%- endif -%}
++        <span data-name-current>{% if is_eu %}EU{% else %}{{ current_country }}{% endif %}</span>
++      </span>
+       <svg class="hdt-icon-select-arrow hdt-inline-block" role="presentation" viewBox="0 0 19 12" width="10"><polyline fill="none" stroke="currentColor" points="17 2 9.5 10 2 2" fill-rule="evenodd" stroke-width="2" stroke-linecap="square"></polyline></svg>
+     </button>
+-  {%- else -%}
++    <button class="hdt-loc-btn hdt-loc-btn--currency" aria-controls="popover-currency" aria-haspopup="dialog" aria-label="Currency" title="Currency">
++      <span data-name-current-currency>{{ localization.country.currency.iso_code }}</span>
++      <svg class="hdt-icon-select-arrow hdt-inline-block" role="presentation" viewBox="0 0 19 12" width="10"><polyline fill="none" stroke="currentColor" points="17 2 9.5 10 2 2" fill-rule="evenodd" stroke-width="2" stroke-linecap="square"></polyline></svg>
++    </button>
++  </div>
++  <style>
++    .hdt-top-bar__cur .hdt-loc-group{display:inline-flex;align-items:center;vertical-align:middle;gap:0}
++    .hdt-top-bar__cur .hdt-loc-group .hdt-loc-btn{display:inline-flex;align-items:center;gap:.5rem;background:transparent;border:0;padding:0;color:rgb(var(--color-foreground));font-size:var(--text-base);line-height:normal;white-space:nowrap;cursor:pointer}
++    .hdt-top-bar__cur .hdt-loc-group .hdt-loc-btn+.hdt-loc-btn{margin-inline-start:1.2rem;padding-inline-start:1.2rem;border-inline-start:.1rem solid rgb(var(--color-line-border))}
++    .hdt-top-bar__cur .hdt-loc-group .hdt-loc-btn svg{width:1rem;height:auto;margin-inline-start:.4rem}
++    .hdt-top-bar__cur .hdt-loc-group .hdt-loc-btn img{width:1.6rem;height:auto;display:inline-block}
++    .hdt-top-bar__cur .hdt-loc-group .hdt-loc-btn--currency{letter-spacing:.02em}
++    @media (max-width:767px){.hdt-top-bar__cur .hdt-loc-group .hdt-loc-btn{font-size:1.2rem}.hdt-top-bar__cur .hdt-loc-group .hdt-loc-btn+.hdt-loc-btn{margin-inline-start:.8rem;padding-inline-start:.8rem}}
++  </style>
++{%- else -%}
+     {% comment %} dkjsldlsadjl: {{  cart.currency.iso_code }}  {% endcomment %}
+     {%- assign supported_codes = settings.supported_currencies | newline_to_br | split: '<br />' -%}
+     {%- # theme-check-disable RemoteAsset -%}

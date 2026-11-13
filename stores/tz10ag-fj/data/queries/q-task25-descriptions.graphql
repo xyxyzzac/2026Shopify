@@ -1,0 +1,5 @@
+query {
+  pu: __type(name: "ProductUpdateInput") { inputFields { name description } }
+  urlRedirectCreate: __type(name: "Mutation") { fields { name description args { name description type { name kind ofType { name } } } } }
+  urlRedirect: __type(name: "UrlRedirect") { fields { name description } }
+}

@@ -1,0 +1,23 @@
+{
+ "mainTheme": "gid://shopify/OnlineStoreTheme/190024319209",
+ "newTheme": "gid://shopify/OnlineStoreTheme/190029922537",
+ "totalMain": 459,
+ "totalNew": 459,
+ "common": 459,
+ "identical": 458,
+ "differing": [
+  {
+   "filename": "sections/footer-group.json",
+   "main": {
+    "size": 3635,
+    "sha256": "655cfddae1892591a4b1f5c75921de2f4cce3415aa761fb404c9f400419ff7cf"
+   },
+   "now": {
+    "size": 3695,
+    "sha256": "d1928795feb63294088a42cf6ac33cb1b568993d4a519500ec1ca066cad1e413"
+   }
+  }
+ ],
+ "onlyInMain": [],
+ "onlyInNew": []
+}

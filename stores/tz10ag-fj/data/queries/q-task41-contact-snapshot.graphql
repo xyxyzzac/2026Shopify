@@ -1,0 +1,5 @@
+query {
+  cu: page(id: "gid://shopify/Page/167995277400") { id handle title isPublished body updatedAt }
+  ci: page(id: "gid://shopify/Page/168213086296") { id handle title isPublished }
+  menus(first: 20) { nodes { id handle title items { id title type resourceId url } } }
+}

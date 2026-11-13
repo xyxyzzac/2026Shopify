@@ -1,0 +1,1 @@
+query { products(first: 20, query: "handle:bdzuml-e2-84-a2-motor-scent OR handle:bdzuml-app-controlled-led-christmas-curtain-lights OR handle:bdzuml-e2-84-a2-smart-animated-christmas-balcony-lights OR handle:bdzuml-e2-84-a2-christmas-light") { nodes { id handle title onlineStoreUrl variantsCount { count } } } }

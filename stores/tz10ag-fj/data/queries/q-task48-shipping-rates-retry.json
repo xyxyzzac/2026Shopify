@@ -1,0 +1,22 @@
+[
+ {
+  "country": "DE",
+  "status": 200,
+  "rates": []
+ },
+ {
+  "country": "GB",
+  "status": 200,
+  "rates": []
+ },
+ {
+  "country": "CH",
+  "status": 200,
+  "rates": []
+ },
+ {
+  "country": "FR",
+  "status": 200,
+  "rates": []
+ }
+]

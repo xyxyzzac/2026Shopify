@@ -1,0 +1,1 @@
+{ locations(first: 3) { nodes { id name } } }

@@ -1,0 +1,1 @@
+{ deliveryProfiles(first: 20) { nodes { id name default isDefault productVariantsCount { count } profileLocationGroups { locationGroupZones(first: 20) { nodes { zone { id name countries { code { countryCode } } } methodDefinitions(first: 20) { nodes { id name active rateProvider { ... on DeliveryRateDefinition { price { amount currencyCode } } } } } } } } } } }

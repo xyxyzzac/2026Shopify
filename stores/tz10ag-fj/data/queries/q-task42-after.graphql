@@ -1,0 +1,1 @@
+{ pages(first: 50) { nodes { id handle title } } menus(first: 20) { nodes { handle items { id title url } } } }

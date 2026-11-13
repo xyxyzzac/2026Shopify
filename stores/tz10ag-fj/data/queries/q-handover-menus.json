@@ -1,0 +1,1 @@
+{"errors":[{"message":"Access denied for menus field.","locations":[{"line":1,"column":3}],"extensions":{"code":"ACCESS_DENIED","documentation":"https://shopify.dev/api/usage/access-scopes"},"path":["menus"]}],"data":null,"extensions":{"cost":{"requestedQueryCost":14,"actualQueryCost":2,"throttleStatus":{"maximumAvailable":2000.0,"currentlyAvailable":1998,"restoreRate":100.0}}}}

@@ -1,0 +1,6 @@
+query {
+  menu(id: "gid://shopify/Menu/302467055849") {
+    id handle title
+    items { id title type resourceId url }
+  }
+}

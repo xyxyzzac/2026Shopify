@@ -1,0 +1,1328 @@
+[
+ {
+  "handle": "console",
+  "title": "RetrotvPixel™ – 60,000 Classic Games Console",
+  "productId": "gid://shopify/Product/15521497448536",
+  "images": [
+   {
+    "pos": 1,
+    "id": "gid://shopify/ProductImage/53522595315800",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-console-hero.png?v=1794036873",
+    "alt": ""
+   },
+   {
+    "pos": 2,
+    "id": "gid://shopify/ProductImage/53522595348568",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/RetroNineties-53-1.png?v=1794036873",
+    "alt": ""
+   },
+   {
+    "pos": 3,
+    "id": "gid://shopify/ProductImage/53522595381336",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/02-Share-the-Next-Round-9x16.gif?v=1794036872",
+    "alt": ""
+   },
+   {
+    "pos": 4,
+    "id": "gid://shopify/ProductImage/53522595414104",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/03-Make-Time-for-Game-Night-9x16.gif?v=1794036872",
+    "alt": ""
+   },
+   {
+    "pos": 5,
+    "id": "gid://shopify/ProductImage/53522595446872",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/04-Rediscover-the-Classics-9x16.gif?v=1794036872",
+    "alt": ""
+   }
+  ],
+  "media": [
+   {
+    "id": "gid://shopify/MediaImage/46961256071256",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-console-hero.png?v=1794036873",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961256104024",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/RetroNineties-53-1.png?v=1794036873",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961256136792",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/02-Share-the-Next-Round-9x16.gif?v=1794036872",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961256169560",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/03-Make-Time-for-Game-Night-9x16.gif?v=1794036872",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961256202328",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/04-Rediscover-the-Classics-9x16.gif?v=1794036872",
+    "alt": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123620245592",
+    "sku": "RETRO-REF-40K",
+    "title": "Classic – 40,000 Games",
+    "imageId": "gid://shopify/ProductImage/53522595315800"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123620278360",
+    "sku": "RETRO-REF-50K",
+    "title": "Legendary – 50,000 Games",
+    "imageId": "gid://shopify/ProductImage/53522595315800"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123620311128",
+    "sku": "RETRO-REF-60K",
+    "title": "Ultimate – 60,000 Games",
+    "imageId": "gid://shopify/ProductImage/53522595315800"
+   }
+  ]
+ },
+ {
+  "handle": "jdm-advent-calendar",
+  "title": "JDM Advent Calendar",
+  "productId": "gid://shopify/Product/15521498398808",
+  "images": [
+   {
+    "pos": 1,
+    "id": "gid://shopify/ProductImage/53522603114584",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-jdm-giftbox-branded-20261104.png?v=1794036890",
+    "alt": ""
+   },
+   {
+    "pos": 2,
+    "id": "gid://shopify/ProductImage/53522603147352",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/c5e05257ea73433d80c08da542aa5021.png?v=1794036890",
+    "alt": ""
+   },
+   {
+    "pos": 3,
+    "id": "gid://shopify/ProductImage/53522603180120",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-logo-clean-20261103-p2-03.png?v=1794036890",
+    "alt": ""
+   },
+   {
+    "pos": 4,
+    "id": "gid://shopify/ProductImage/53522603212888",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/1d988ed5-ad30-4345-8adf-e00d4d6b696d.png?v=1794036890",
+    "alt": ""
+   },
+   {
+    "pos": 5,
+    "id": "gid://shopify/ProductImage/53522603245656",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/46478393-2cea-42b9-a096-899034a5874a.png?v=1794036890",
+    "alt": ""
+   },
+   {
+    "pos": 6,
+    "id": "gid://shopify/ProductImage/53522603278424",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/53154166-7695-4457-9c14-2ec3d31c886c.png?v=1794036890",
+    "alt": ""
+   }
+  ],
+  "media": [
+   {
+    "id": "gid://shopify/MediaImage/46961263673432",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-jdm-giftbox-branded-20261104.png?v=1794036890",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961263706200",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/c5e05257ea73433d80c08da542aa5021.png?v=1794036890",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961263738968",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-logo-clean-20261103-p2-03.png?v=1794036890",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961263771736",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/1d988ed5-ad30-4345-8adf-e00d4d6b696d.png?v=1794036890",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961263804504",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/46478393-2cea-42b9-a096-899034a5874a.png?v=1794036890",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961263837272",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/53154166-7695-4457-9c14-2ec3d31c886c.png?v=1794036890",
+    "alt": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123623653464",
+    "sku": "JDM-ADVENT-2026-01",
+    "title": "Default Title",
+    "imageId": "gid://shopify/ProductImage/53522603114584"
+   }
+  ]
+ },
+ {
+  "handle": "festilume-e2-84-a2-smart-animated-christmas-balcony-lights",
+  "title": "Glomyx™ Smart Animated Christmas Balcony Lights",
+  "productId": "gid://shopify/Product/15521502953560",
+  "images": [
+   {
+    "pos": 1,
+    "id": "gid://shopify/ProductImage/53522630180952",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-28-25.png?v=1794036939",
+    "alt": ""
+   },
+   {
+    "pos": 2,
+    "id": "gid://shopify/ProductImage/53522630213720",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM.png?v=1794036940",
+    "alt": ""
+   },
+   {
+    "pos": 3,
+    "id": "gid://shopify/ProductImage/53522630246488",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-58.png?v=1794036940",
+    "alt": ""
+   },
+   {
+    "pos": 4,
+    "id": "gid://shopify/ProductImage/53522630279256",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-43.png?v=1794036939",
+    "alt": ""
+   },
+   {
+    "pos": 5,
+    "id": "gid://shopify/ProductImage/53522630312024",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM.png?v=1794036940",
+    "alt": ""
+   },
+   {
+    "pos": 6,
+    "id": "gid://shopify/ProductImage/53522630344792",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM.png?v=1794036940",
+    "alt": ""
+   }
+  ],
+  "media": [
+   {
+    "id": "gid://shopify/MediaImage/46961290641496",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-28-25.png?v=1794036939",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961290674264",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM.png?v=1794036940",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961290707032",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-58.png?v=1794036940",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961290739800",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-43.png?v=1794036939",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961290772568",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM.png?v=1794036940",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961290805336",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM.png?v=1794036940",
+    "alt": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123629486168",
+    "sku": null,
+    "title": "4 Metres(XL)",
+    "imageId": "gid://shopify/ProductImage/53522630180952"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123629518936",
+    "sku": null,
+    "title": "3 Metres(L)",
+    "imageId": "gid://shopify/ProductImage/53522630180952"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123629551704",
+    "sku": null,
+    "title": "2 Metres (M)",
+    "imageId": "gid://shopify/ProductImage/53522630180952"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123629584472",
+    "sku": null,
+    "title": "1 Metres (S)",
+    "imageId": "gid://shopify/ProductImage/53522630180952"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123629617240",
+    "sku": null,
+    "title": "5 Metres(2XL)",
+    "imageId": "gid://shopify/ProductImage/53522630180952"
+   }
+  ]
+ },
+ {
+  "handle": "smart-animated-christmas-balcony-lights-1",
+  "title": "Smart Animated Christmas Balcony Lights",
+  "productId": "gid://shopify/Product/15521511571544",
+  "images": [
+   {
+    "pos": 1,
+    "id": "gid://shopify/ProductImage/53522680905816",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-28-25_5c0d2d46-e981-47cc-9be8-61743ed0faa3.png?v=1794037025",
+    "alt": ""
+   },
+   {
+    "pos": 2,
+    "id": "gid://shopify/ProductImage/53522680938584",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM_d26957e2-993a-4e2a-8156-cc8f03bc8424.png?v=1794037026",
+    "alt": ""
+   },
+   {
+    "pos": 3,
+    "id": "gid://shopify/ProductImage/53522680971352",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-58_b32a84e9-392a-4553-8d25-aa5442fa13d2.png?v=1794037025",
+    "alt": ""
+   },
+   {
+    "pos": 4,
+    "id": "gid://shopify/ProductImage/53522681004120",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-43_06ea8f60-59a3-4e62-96ee-dc29dc9f9443.png?v=1794037025",
+    "alt": ""
+   },
+   {
+    "pos": 5,
+    "id": "gid://shopify/ProductImage/53522681036888",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM_5f628a82-6f74-408b-8b01-3b8385fb0a2b.png?v=1794037026",
+    "alt": ""
+   },
+   {
+    "pos": 6,
+    "id": "gid://shopify/ProductImage/53522681069656",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM_28de5ed5-5d0c-4e9c-9842-e827e60e1ed9.png?v=1794037026",
+    "alt": ""
+   }
+  ],
+  "media": [
+   {
+    "id": "gid://shopify/MediaImage/46961339170904",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-28-25_5c0d2d46-e981-47cc-9be8-61743ed0faa3.png?v=1794037025",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961339203672",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM_d26957e2-993a-4e2a-8156-cc8f03bc8424.png?v=1794037026",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961339236440",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-58_b32a84e9-392a-4553-8d25-aa5442fa13d2.png?v=1794037025",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961339269208",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-43_06ea8f60-59a3-4e62-96ee-dc29dc9f9443.png?v=1794037025",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961339301976",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM_5f628a82-6f74-408b-8b01-3b8385fb0a2b.png?v=1794037026",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961339334744",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM_28de5ed5-5d0c-4e9c-9842-e827e60e1ed9.png?v=1794037026",
+    "alt": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123644723288",
+    "sku": null,
+    "title": "4 Metres(XL)",
+    "imageId": "gid://shopify/ProductImage/53522680905816"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123644756056",
+    "sku": null,
+    "title": "3 Metres(L)",
+    "imageId": "gid://shopify/ProductImage/53522680905816"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123644788824",
+    "sku": null,
+    "title": "2 Metres (M)",
+    "imageId": "gid://shopify/ProductImage/53522680905816"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123644821592",
+    "sku": null,
+    "title": "1 Metres (S)",
+    "imageId": "gid://shopify/ProductImage/53522680905816"
+   }
+  ]
+ },
+ {
+  "handle": "ninja-fireside360-outdoor-heater-fire-pit-top-cover",
+  "title": "360° Outdoor Patio Heater & Fire Pit Combo with Protective Top Cover",
+  "productId": "gid://shopify/Product/15521511768152",
+  "images": [
+   {
+    "pos": 1,
+    "id": "gid://shopify/ProductImage/53522681987160",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-heater-1.png?v=1794037027",
+    "alt": ""
+   },
+   {
+    "pos": 2,
+    "id": "gid://shopify/ProductImage/53522682019928",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/3-0.png?v=1794037027",
+    "alt": ""
+   },
+   {
+    "pos": 3,
+    "id": "gid://shopify/ProductImage/53522682052696",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2.png?v=1794037027",
+    "alt": ""
+   },
+   {
+    "pos": 4,
+    "id": "gid://shopify/ProductImage/53522682085464",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/6.png?v=1794037027",
+    "alt": ""
+   },
+   {
+    "pos": 5,
+    "id": "gid://shopify/ProductImage/53522682118232",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/5.png?v=1794037027",
+    "alt": ""
+   },
+   {
+    "pos": 6,
+    "id": "gid://shopify/ProductImage/53522682151000",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/1755234eb67b4433aba3c26cef48b606.png?v=1794037027",
+    "alt": ""
+   },
+   {
+    "pos": 7,
+    "id": "gid://shopify/ProductImage/53522682183768",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-heater-7.png?v=1794037027",
+    "alt": ""
+   }
+  ],
+  "media": [
+   {
+    "id": "gid://shopify/MediaImage/46961339990104",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-heater-1.png?v=1794037027",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961340022872",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/3-0.png?v=1794037027",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961340055640",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2.png?v=1794037027",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961340088408",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/6.png?v=1794037027",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961340121176",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/5.png?v=1794037027",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961340153944",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/1755234eb67b4433aba3c26cef48b606.png?v=1794037027",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961340186712",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-heater-7.png?v=1794037027",
+    "alt": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123645509720",
+    "sku": "NF360-1940345",
+    "title": "Default Title",
+    "imageId": "gid://shopify/ProductImage/53522681987160"
+   }
+  ]
+ },
+ {
+  "handle": "bdzuml-app-controlled-led-christmas-curtain-lights",
+  "title": "Glomyx Smart LED Balcony Christmas Lights",
+  "productId": "gid://shopify/Product/15521513078872",
+  "images": [
+   {
+    "pos": 1,
+    "id": "gid://shopify/ProductImage/53522692178008",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-led-curtain-package-20261017.png?v=1794037042",
+    "alt": ""
+   },
+   {
+    "pos": 2,
+    "id": "gid://shopify/ProductImage/53522692210776",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-oruva-reference-02-b1bda2e7-f337-45c7-a27d-f25a695ae4f5.png?v=1794037042",
+    "alt": ""
+   },
+   {
+    "pos": 3,
+    "id": "gid://shopify/ProductImage/53522692243544",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-led-logo-free-3.png?v=1794037043",
+    "alt": ""
+   },
+   {
+    "pos": 4,
+    "id": "gid://shopify/ProductImage/53522692276312",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-oruva-reference-04-60af639b-7b82-4fd1-90f0-170a72b361ef.png?v=1794037042",
+    "alt": ""
+   },
+   {
+    "pos": 5,
+    "id": "gid://shopify/ProductImage/53522692309080",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-oruva-reference-05-29c56c19-4491-4be5-a0ed-d265c29464d0.png?v=1794037042",
+    "alt": ""
+   },
+   {
+    "pos": 6,
+    "id": "gid://shopify/ProductImage/53522692341848",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM_665b3794-a014-45a2-8124-5139bf90426a.png?v=1794037043",
+    "alt": ""
+   },
+   {
+    "pos": 7,
+    "id": "gid://shopify/ProductImage/53522692374616",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-led-logo-free-7.png?v=1794037042",
+    "alt": ""
+   },
+   {
+    "pos": 8,
+    "id": "gid://shopify/ProductImage/53522692407384",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM_19433bc6-d646-4299-8052-14fc5fd795d9.png?v=1794037042",
+    "alt": ""
+   },
+   {
+    "pos": 9,
+    "id": "gid://shopify/ProductImage/53522692440152",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM_30517b8d-7c46-4a0f-bc0e-4dd9a4a37892.png?v=1794037043",
+    "alt": ""
+   },
+   {
+    "pos": 10,
+    "id": "gid://shopify/ProductImage/53522692472920",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-oruva-app-control-demo-c80ef3d2-d64b-4eba-aef7-c9f3c5639216.gif?v=1794037042",
+    "alt": ""
+   },
+   {
+    "pos": 11,
+    "id": "gid://shopify/ProductImage/53522692505688",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-oruva-installation-demo-e54fd1eb-1e2b-4985-b5aa-6652c000c816.gif?v=1794037042",
+    "alt": ""
+   },
+   {
+    "pos": 12,
+    "id": "gid://shopify/ProductImage/53522692538456",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/a8de91f9e163472bada9c58c1cbce1ad.gif?v=1794037042",
+    "alt": ""
+   },
+   {
+    "pos": 13,
+    "id": "gid://shopify/ProductImage/53522692571224",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/549f1f5f07104e12a5022a4a4fd92f34.png?v=1794037042",
+    "alt": ""
+   }
+  ],
+  "media": [
+   {
+    "id": "gid://shopify/MediaImage/46961349918808",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-led-curtain-package-20261017.png?v=1794037042",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961349951576",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-oruva-reference-02-b1bda2e7-f337-45c7-a27d-f25a695ae4f5.png?v=1794037042",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961349984344",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-led-logo-free-3.png?v=1794037043",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961350017112",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-oruva-reference-04-60af639b-7b82-4fd1-90f0-170a72b361ef.png?v=1794037042",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961350049880",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-oruva-reference-05-29c56c19-4491-4be5-a0ed-d265c29464d0.png?v=1794037042",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961350082648",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM_665b3794-a014-45a2-8124-5139bf90426a.png?v=1794037043",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961350115416",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-led-logo-free-7.png?v=1794037042",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961350148184",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM_19433bc6-d646-4299-8052-14fc5fd795d9.png?v=1794037042",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961350180952",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM_30517b8d-7c46-4a0f-bc0e-4dd9a4a37892.png?v=1794037043",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961350213720",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-oruva-app-control-demo-c80ef3d2-d64b-4eba-aef7-c9f3c5639216.gif?v=1794037042",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961350246488",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-oruva-installation-demo-e54fd1eb-1e2b-4985-b5aa-6652c000c816.gif?v=1794037042",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961350279256",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/a8de91f9e163472bada9c58c1cbce1ad.gif?v=1794037042",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961350312024",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/549f1f5f07104e12a5022a4a4fd92f34.png?v=1794037042",
+    "alt": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123651702872",
+    "sku": "BAL-LED-100X150",
+    "title": "1 m × 1.5 m",
+    "imageId": "gid://shopify/ProductImage/53522692178008"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123651735640",
+    "sku": "BAL-LED-200X150",
+    "title": "2 m × 1.5 m",
+    "imageId": "gid://shopify/ProductImage/53522692178008"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123651768408",
+    "sku": "BAL-LED-300X150",
+    "title": "3 m × 1.5 m",
+    "imageId": "gid://shopify/ProductImage/53522692178008"
+   }
+  ]
+ },
+ {
+  "handle": "glowlume-lights",
+  "title": "Glomyx™ — Christmas Tree LED Lights",
+  "productId": "gid://shopify/Product/15521514160216",
+  "images": [
+   {
+    "pos": 1,
+    "id": "gid://shopify/ProductImage/53522699845720",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/01-7.png?v=1794037054",
+    "alt": ""
+   },
+   {
+    "pos": 2,
+    "id": "gid://shopify/ProductImage/53522699878488",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/02-8.png?v=1794037054",
+    "alt": ""
+   },
+   {
+    "pos": 3,
+    "id": "gid://shopify/ProductImage/53522699911256",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/03-7.png?v=1794037054",
+    "alt": ""
+   },
+   {
+    "pos": 4,
+    "id": "gid://shopify/ProductImage/53522699944024",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/04-5.png?v=1794037054",
+    "alt": ""
+   },
+   {
+    "pos": 5,
+    "id": "gid://shopify/ProductImage/53522699976792",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/05.png?v=1794037054",
+    "alt": ""
+   }
+  ],
+  "media": [
+   {
+    "id": "gid://shopify/MediaImage/46961357553752",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/01-7.png?v=1794037054",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961357586520",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/02-8.png?v=1794037054",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961357619288",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/03-7.png?v=1794037054",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961357652056",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/04-5.png?v=1794037054",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961357684824",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/05.png?v=1794037054",
+    "alt": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123657338968",
+    "sku": null,
+    "title": "2.1m-400leds",
+    "imageId": "gid://shopify/ProductImage/53522699845720"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123657371736",
+    "sku": null,
+    "title": "1.8m-400leds",
+    "imageId": "gid://shopify/ProductImage/53522699845720"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123657404504",
+    "sku": null,
+    "title": "1.5m-400leds",
+    "imageId": "gid://shopify/ProductImage/53522699845720"
+   }
+  ]
+ },
+ {
+  "handle": "bdzuml-e2-84-a2-smart-animated-christmas-balcony-lights",
+  "title": "Glomyx™ Smart Animated Christmas Balcony Lights",
+  "productId": "gid://shopify/Product/15521515274328",
+  "images": [
+   {
+    "pos": 1,
+    "id": "gid://shopify/ProductImage/53522707251288",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-28-25_d535d7b0-8e91-4569-a8ba-10e401bad861.png?v=1794037068",
+    "alt": ""
+   },
+   {
+    "pos": 2,
+    "id": "gid://shopify/ProductImage/53522707284056",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM_167c63d6-a938-48df-83a3-bd2f72650743.png?v=1794037069",
+    "alt": ""
+   },
+   {
+    "pos": 3,
+    "id": "gid://shopify/ProductImage/53522707316824",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-58_afd10544-179f-44a4-a956-21f60c359862.png?v=1794037068",
+    "alt": ""
+   },
+   {
+    "pos": 4,
+    "id": "gid://shopify/ProductImage/53522707349592",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-43_923d560c-7758-49fd-92fe-c762865d2de9.png?v=1794037068",
+    "alt": ""
+   },
+   {
+    "pos": 5,
+    "id": "gid://shopify/ProductImage/53522707382360",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM_4d2c1aaa-1a07-4711-bd4b-d20f73e0b7ca.png?v=1794037069",
+    "alt": ""
+   },
+   {
+    "pos": 6,
+    "id": "gid://shopify/ProductImage/53522707415128",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM_84198b4e-8619-4bf3-a9d0-7adc450d1132.png?v=1794037068",
+    "alt": ""
+   }
+  ],
+  "media": [
+   {
+    "id": "gid://shopify/MediaImage/46961364959320",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-28-25_d535d7b0-8e91-4569-a8ba-10e401bad861.png?v=1794037068",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961364992088",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM_167c63d6-a938-48df-83a3-bd2f72650743.png?v=1794037069",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961365024856",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-58_afd10544-179f-44a4-a956-21f60c359862.png?v=1794037068",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961365057624",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-43_923d560c-7758-49fd-92fe-c762865d2de9.png?v=1794037068",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961365090392",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM_4d2c1aaa-1a07-4711-bd4b-d20f73e0b7ca.png?v=1794037069",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961365123160",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM_84198b4e-8619-4bf3-a9d0-7adc450d1132.png?v=1794037068",
+    "alt": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123665825880",
+    "sku": null,
+    "title": "1 Metres (S)",
+    "imageId": "gid://shopify/ProductImage/53522707251288"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123665858648",
+    "sku": null,
+    "title": "2 Metres (M)",
+    "imageId": "gid://shopify/ProductImage/53522707251288"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123665891416",
+    "sku": null,
+    "title": "3 Metres(L)",
+    "imageId": "gid://shopify/ProductImage/53522707251288"
+   }
+  ]
+ },
+ {
+  "handle": "bdzuml-e2-84-a2-christmas-light",
+  "title": "Glomyx™ Christmas Light",
+  "productId": "gid://shopify/Product/15521515405400",
+  "images": [
+   {
+    "pos": 1,
+    "id": "gid://shopify/ProductImage/53522708037720",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/8cb38c7c-2cd4-4b29-9bbe-3d5fc5dec55a.png?v=1794037069",
+    "alt": ""
+   },
+   {
+    "pos": 2,
+    "id": "gid://shopify/ProductImage/53522708070488",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/27bf4f11-c871-4f1d-a55b-ffd03b304119.png?v=1794037070",
+    "alt": ""
+   },
+   {
+    "pos": 3,
+    "id": "gid://shopify/ProductImage/53522708103256",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/030ae9bd-d393-4de2-aefa-bb7c9629d88e.png?v=1794037070",
+    "alt": ""
+   },
+   {
+    "pos": 4,
+    "id": "gid://shopify/ProductImage/53522708136024",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/05-hf-20260916-213740-8b5f0ae5-9131-4ae3-b40d-5a8b19c08c55.png?v=1794037070",
+    "alt": ""
+   }
+  ],
+  "media": [
+   {
+    "id": "gid://shopify/MediaImage/46961365745752",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/8cb38c7c-2cd4-4b29-9bbe-3d5fc5dec55a.png?v=1794037069",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961365778520",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/27bf4f11-c871-4f1d-a55b-ffd03b304119.png?v=1794037070",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961365811288",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/030ae9bd-d393-4de2-aefa-bb7c9629d88e.png?v=1794037070",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961365844056",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/05-hf-20260916-213740-8b5f0ae5-9131-4ae3-b40d-5a8b19c08c55.png?v=1794037070",
+    "alt": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123666120792",
+    "sku": null,
+    "title": "BUY 3 + Mystery Gift",
+    "imageId": "gid://shopify/ProductImage/53522708037720"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123666153560",
+    "sku": null,
+    "title": "BUY 1",
+    "imageId": "gid://shopify/ProductImage/53522708037720"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123666186328",
+    "sku": null,
+    "title": "BUY 2",
+    "imageId": "gid://shopify/ProductImage/53522708037720"
+   }
+  ]
+ },
+ {
+  "handle": "diy-led-pixel-curtain-lights",
+  "title": "DIY LED Pixel Curtain Lights – App-Controlled Animated Christmas Display Screen",
+  "productId": "gid://shopify/Product/15521516126296",
+  "images": [
+   {
+    "pos": 1,
+    "id": "gid://shopify/ProductImage/53522712821848",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/6fb8cada-784b-4689-92a3-9cc9dd1639ba.png?v=1794037079",
+    "alt": ""
+   },
+   {
+    "pos": 2,
+    "id": "gid://shopify/ProductImage/53522712854616",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/imgi-86-ChatGPT-Image-Sep-7-2026-04-35-36-PM.png?v=1794037079",
+    "alt": ""
+   },
+   {
+    "pos": 3,
+    "id": "gid://shopify/ProductImage/53522712887384",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/78a4db7d-1757-40f8-b560-dbf23c53246d-931313bad588f74b10a53427efea17f6.avif?v=1794037078",
+    "alt": ""
+   },
+   {
+    "pos": 4,
+    "id": "gid://shopify/ProductImage/53522712920152",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/e20dfe4c-927b-41a5-953b-9c02be682e2e-e0509101b0e32e494e55d2497053bfb4.avif?v=1794037078",
+    "alt": ""
+   },
+   {
+    "pos": 5,
+    "id": "gid://shopify/ProductImage/53522712952920",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/7d6f1228-18cd-46e6-8d1c-744af6fba407-411b4db249c0508bdde69bd2d5dd2d0e.avif?v=1794037078",
+    "alt": ""
+   },
+   {
+    "pos": 6,
+    "id": "gid://shopify/ProductImage/53522712985688",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/d7ce1978-2965-4ee5-9994-87338669365a-f8658beb7bb0d408e671ea39a0ea054c.avif?v=1794037078",
+    "alt": ""
+   },
+   {
+    "pos": 7,
+    "id": "gid://shopify/ProductImage/53522713018456",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/00f64712-f8d8-4167-9aa3-c67f161a7322-44f58d0e3360311988af43d245ff7767.avif?v=1794037078",
+    "alt": ""
+   },
+   {
+    "pos": 8,
+    "id": "gid://shopify/ProductImage/53522713051224",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9b56b60b-6eb3-4193-bab6-5262e8f667d6-22e561058e4c9183be152266ea547efa.avif?v=1794037078",
+    "alt": ""
+   },
+   {
+    "pos": 9,
+    "id": "gid://shopify/ProductImage/53522713083992",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/00746b7c-602a-4ad0-bbf2-2e328e18ea84-f7b19c9bbc6925784a5b302a1f6dc619.avif?v=1794037078",
+    "alt": ""
+   },
+   {
+    "pos": 10,
+    "id": "gid://shopify/ProductImage/53522713116760",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/4RDPzZ7IzE4grj44.png?v=1794037083",
+    "alt": ""
+   }
+  ],
+  "media": [
+   {
+    "id": "gid://shopify/MediaImage/46961370562648",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/6fb8cada-784b-4689-92a3-9cc9dd1639ba.png?v=1794037079",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961370595416",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/imgi-86-ChatGPT-Image-Sep-7-2026-04-35-36-PM.png?v=1794037079",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961370628184",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/78a4db7d-1757-40f8-b560-dbf23c53246d-931313bad588f74b10a53427efea17f6.avif?v=1794037078",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961370660952",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/e20dfe4c-927b-41a5-953b-9c02be682e2e-e0509101b0e32e494e55d2497053bfb4.avif?v=1794037078",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961370693720",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/7d6f1228-18cd-46e6-8d1c-744af6fba407-411b4db249c0508bdde69bd2d5dd2d0e.avif?v=1794037078",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961370726488",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/d7ce1978-2965-4ee5-9994-87338669365a-f8658beb7bb0d408e671ea39a0ea054c.avif?v=1794037078",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961370759256",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/00f64712-f8d8-4167-9aa3-c67f161a7322-44f58d0e3360311988af43d245ff7767.avif?v=1794037078",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961370792024",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9b56b60b-6eb3-4193-bab6-5262e8f667d6-22e561058e4c9183be152266ea547efa.avif?v=1794037078",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961370824792",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/00746b7c-602a-4ad0-bbf2-2e328e18ea84-f7b19c9bbc6925784a5b302a1f6dc619.avif?v=1794037078",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961370857560",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/4RDPzZ7IzE4grj44.png?v=1794037083",
+    "alt": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123669692504",
+    "sku": "BOE100153-AB",
+    "title": "3.3 ft x 3.3 ft (1m x 1m)",
+    "imageId": "gid://shopify/ProductImage/53522712821848"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123669725272",
+    "sku": "BOE100153-AC",
+    "title": "5.5 ft x 5.5 ft (2m x 2m)",
+    "imageId": "gid://shopify/ProductImage/53522712821848"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123669758040",
+    "sku": "BOE100153-AC-1",
+    "title": "9.8 ft x 9.8 ft (3m x 3m)",
+    "imageId": "gid://shopify/ProductImage/53522712821848"
+   }
+  ]
+ },
+ {
+  "handle": "brightmas-smart-balcony-lights",
+  "title": "Glomyx™ Smart Balcony Lights",
+  "productId": "gid://shopify/Product/15521516421208",
+  "images": [
+   {
+    "pos": 1,
+    "id": "gid://shopify/ProductImage/53522715148376",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-2026-10-5-20-25-31.png?v=1794037083",
+    "alt": ""
+   },
+   {
+    "pos": 2,
+    "id": "gid://shopify/ProductImage/53522715181144",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM-1254x.webp?v=1794037083",
+    "alt": ""
+   },
+   {
+    "pos": 3,
+    "id": "gid://shopify/ProductImage/53522715213912",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/a4ce3e89-ab85-4764-9f47-d9c069a5e143.png?v=1794037084",
+    "alt": ""
+   },
+   {
+    "pos": 4,
+    "id": "gid://shopify/ProductImage/53522715246680",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-43-1254x.webp?v=1794037083",
+    "alt": ""
+   },
+   {
+    "pos": 5,
+    "id": "gid://shopify/ProductImage/53522715279448",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM-1254x.webp?v=1794037083",
+    "alt": ""
+   },
+   {
+    "pos": 6,
+    "id": "gid://shopify/ProductImage/53522715312216",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-balcony-cozy-v3.png?v=1794037084",
+    "alt": ""
+   },
+   {
+    "pos": 7,
+    "id": "gid://shopify/ProductImage/53522715344984",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM-1254x.webp?v=1794037083",
+    "alt": ""
+   }
+  ],
+  "media": [
+   {
+    "id": "gid://shopify/MediaImage/46961372823640",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-2026-10-5-20-25-31.png?v=1794037083",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961372856408",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM-1254x.webp?v=1794037083",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961372889176",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/a4ce3e89-ab85-4764-9f47-d9c069a5e143.png?v=1794037084",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961372921944",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-43-1254x.webp?v=1794037083",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961372954712",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM-1254x.webp?v=1794037083",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961372987480",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-balcony-cozy-v3.png?v=1794037084",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961373020248",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM-1254x.webp?v=1794037083",
+    "alt": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123671887960",
+    "sku": null,
+    "title": "1x1m (3'3\"x3'3\")",
+    "imageId": "gid://shopify/ProductImage/53522715148376"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123671920728",
+    "sku": null,
+    "title": "2x2m (6'7x6'7\")",
+    "imageId": "gid://shopify/ProductImage/53522715148376"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123671953496",
+    "sku": null,
+    "title": "3x3m (9'10\"x9'10\")",
+    "imageId": "gid://shopify/ProductImage/53522715148376"
+   }
+  ]
+ },
+ {
+  "handle": "larex-electric-baby-swing-with-mesh-seat-1729731650716799878",
+  "title": "Electric Baby Swing with Mesh Seat",
+  "productId": "gid://shopify/Product/15521523171416",
+  "images": [
+   {
+    "pos": 1,
+    "id": "gid://shopify/ProductImage/53522767413336",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/gallery-02.jpg?v=1794037163",
+    "alt": ""
+   },
+   {
+    "pos": 2,
+    "id": "gid://shopify/ProductImage/53522767446104",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/4ece3c30c3614dbe8c245309fbb1e2d5-tplv-fhlh96nyum-crop-webp_1500_1500.webp?v=1794037163",
+    "alt": ""
+   },
+   {
+    "pos": 3,
+    "id": "gid://shopify/ProductImage/53522767478872",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/gallery-04.jpg?v=1794037163",
+    "alt": ""
+   },
+   {
+    "pos": 4,
+    "id": "gid://shopify/ProductImage/53522767511640",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/gallery-05.jpg?v=1794037163",
+    "alt": ""
+   },
+   {
+    "pos": 5,
+    "id": "gid://shopify/ProductImage/53522767544408",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/gallery-06.jpg?v=1794037163",
+    "alt": ""
+   },
+   {
+    "pos": 6,
+    "id": "gid://shopify/ProductImage/53522767577176",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/gallery-07.jpg?v=1794037164",
+    "alt": ""
+   },
+   {
+    "pos": 7,
+    "id": "gid://shopify/ProductImage/53522767609944",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/537e539c148a41eab9fd99ea8a25679f-tplv-fhlh96nyum-crop-webp_1300_1600.webp?v=1794037163",
+    "alt": ""
+   },
+   {
+    "pos": 8,
+    "id": "gid://shopify/ProductImage/53522767642712",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/gallery-01.jpg?v=1794037163",
+    "alt": ""
+   }
+  ],
+  "media": [
+   {
+    "id": "gid://shopify/MediaImage/46961425023064",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/gallery-02.jpg?v=1794037163",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961425055832",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/4ece3c30c3614dbe8c245309fbb1e2d5-tplv-fhlh96nyum-crop-webp_1500_1500.webp?v=1794037163",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961425088600",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/gallery-04.jpg?v=1794037163",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961425121368",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/gallery-05.jpg?v=1794037163",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961425154136",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/gallery-06.jpg?v=1794037163",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961425186904",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/gallery-07.jpg?v=1794037164",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961425219672",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/537e539c148a41eab9fd99ea8a25679f-tplv-fhlh96nyum-crop-webp_1300_1600.webp?v=1794037163",
+    "alt": ""
+   },
+   {
+    "id": "gid://shopify/MediaImage/46961425252440",
+    "type": "IMAGE",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/gallery-01.jpg?v=1794037163",
+    "alt": ""
+   }
+  ],
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123705606232",
+    "sku": "1729731650716799879",
+    "title": "Black",
+    "imageId": "gid://shopify/ProductImage/53522767642712"
+   }
+  ]
+ }
+]

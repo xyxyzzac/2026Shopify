@@ -1,0 +1,164 @@
+﻿{
+  "data": {
+    "markets": {
+      "nodes": [
+        {
+          "id": "gid://shopify/Market/65458405609",
+          "name": "鏂板姞鍧?,
+          "handle": "sg",
+          "enabled": true,
+          "primary": true,
+          "currencySettings": null,
+          "regions": {
+            "nodes": [
+              {
+                "name": "鏂板姞鍧?,
+                "code": "SG"
+              },
+              {
+                "name": "缇庡浗",
+                "code": "US"
+              },
+              {
+                "name": "濂ュ湴鍒?,
+                "code": "AT"
+              },
+              {
+                "name": "姣斿埄鏃?,
+                "code": "BE"
+              },
+              {
+                "name": "淇濆姞鍒╀簹",
+                "code": "BG"
+              },
+              {
+                "name": "鍔犳嬁澶?,
+                "code": "CA"
+              },
+              {
+                "name": "鐟炲＋",
+                "code": "CH"
+              },
+              {
+                "name": "濉炴郸璺柉",
+                "code": "CY"
+              },
+              {
+                "name": "鎹峰厠",
+                "code": "CZ"
+              },
+              {
+                "name": "寰峰浗",
+                "code": "DE"
+              },
+              {
+                "name": "涓归害",
+                "code": "DK"
+              },
+              {
+                "name": "鐖辨矙灏间簹",
+                "code": "EE"
+              },
+              {
+                "name": "瑗跨彮鐗?,
+                "code": "ES"
+              },
+              {
+                "name": "鑺叞",
+                "code": "FI"
+              },
+              {
+                "name": "娉曞浗",
+                "code": "FR"
+              },
+              {
+                "name": "鑻卞浗",
+                "code": "GB"
+              },
+              {
+                "name": "甯岃厞",
+                "code": "GR"
+              },
+              {
+                "name": "鍏嬬綏鍦颁簹",
+                "code": "HR"
+              },
+              {
+                "name": "鍖堢墮鍒?,
+                "code": "HU"
+              },
+              {
+                "name": "鐖卞皵鍏?,
+                "code": "IE"
+              },
+              {
+                "name": "鎰忓ぇ鍒?,
+                "code": "IT"
+              },
+              {
+                "name": "绔嬮櫠瀹?,
+                "code": "LT"
+              },
+              {
+                "name": "鍗㈡．鍫?,
+                "code": "LU"
+              },
+              {
+                "name": "鎷夎劚缁翠簹",
+                "code": "LV"
+              },
+              {
+                "name": "椹€充粬",
+                "code": "MT"
+              },
+              {
+                "name": "鑽峰叞",
+                "code": "NL"
+              },
+              {
+                "name": "鎸▉",
+                "code": "NO"
+              },
+              {
+                "name": "娉㈠叞",
+                "code": "PL"
+              },
+              {
+                "name": "钁¤悇鐗?,
+                "code": "PT"
+              },
+              {
+                "name": "缃楅┈灏间簹",
+                "code": "RO"
+              },
+              {
+                "name": "鐟炲吀",
+                "code": "SE"
+              },
+              {
+                "name": "鏂礇鏂囧凹浜?,
+                "code": "SI"
+              },
+              {
+                "name": "鏂礇浼愬厠",
+                "code": "SK"
+              }
+            ]
+          },
+          "webPresence": null
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 77,
+      "actualQueryCost": 5,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1995,
+        "restoreRate": 100
+      }
+    }
+  }
+}

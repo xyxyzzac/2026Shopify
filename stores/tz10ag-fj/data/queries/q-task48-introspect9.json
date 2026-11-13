@@ -1,0 +1,1 @@
+{"data":{"a":{"inputFields":[{"name":"countryCode","type":{"name":null,"kind":"NON_NULL","ofType":{"name":"CountryCode","kind":"ENUM"}}}]}},"extensions":{"cost":{"requestedQueryCost":4,"actualQueryCost":4,"throttleStatus":{"maximumAvailable":2000.0,"currentlyAvailable":1996,"restoreRate":100.0}}}}

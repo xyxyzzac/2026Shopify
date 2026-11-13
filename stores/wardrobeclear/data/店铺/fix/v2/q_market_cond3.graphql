@@ -1,0 +1,41 @@
+query Cond3 {
+  a: __type(name: "MarketConditionsRegionsInput") {
+    inputFields {
+      name
+      type {
+        kind
+        name
+        ofType {
+          kind
+          name
+          ofType {
+            kind
+            name
+          }
+        }
+      }
+    }
+  }
+  b: __type(name: "MarketRegionInput") {
+    inputFields {
+      name
+      type {
+        kind
+        name
+        ofType {
+          kind
+          name
+        }
+      }
+    }
+  }
+  c: __type(name: "MarketRegionsDeleteInput") {
+    inputFields {
+      name
+      type {
+        kind
+        name
+      }
+    }
+  }
+}

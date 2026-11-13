@@ -1,0 +1,16 @@
+{
+ "capturedAt": "before writes (2026-11-12 ~00:50 +08)",
+ "state": "shopPolicies 只有 PRIVACY_POLICY；TERMS_OF_SERVICE / REFUND_POLICY / SHIPPING_POLICY 未设置（对应 /policies/* 实测 404）",
+ "policies": {
+  "PRIVACY_POLICY": {
+   "id": "gid://shopify/ShopPolicy/48014557417",
+   "chars": 17985,
+   "sha256": "294350cfb556b9f9adec6c0e2414ed80f364132f64433bf016c4d95bfff64f48"
+  }
+ },
+ "notSet": [
+  "TERMS_OF_SERVICE",
+  "REFUND_POLICY",
+  "SHIPPING_POLICY"
+ ]
+}

@@ -1,0 +1,411 @@
+[
+ {
+  "file": "assets/hdt-currencies.js",
+  "line": 215,
+  "hits": [
+   "SGD",
+   "D30_SG"
+  ],
+  "text": "SG: \"SGD\","
+ },
+ {
+  "file": "assets/hdt-currencies.js",
+  "line": 322,
+  "hits": [
+   "SGD"
+  ],
+  "text": "\"money_format\": \"BS${{amount}}\","
+ },
+ {
+  "file": "assets/hdt-currencies.js",
+  "line": 323,
+  "hits": [
+   "SGD"
+  ],
+  "text": "\"money_with_currency_format\": \"BS${{amount}} BSD\""
+ },
+ {
+  "file": "assets/hdt-currencies.js",
+  "line": 642,
+  "hits": [
+   "SGD"
+  ],
+  "text": "\"money_format\": \"WS$ {{amount}}\","
+ },
+ {
+  "file": "assets/hdt-currencies.js",
+  "line": 643,
+  "hits": [
+   "SGD"
+  ],
+  "text": "\"money_with_currency_format\": \"WS$ {{amount}} WST\""
+ },
+ {
+  "file": "assets/hdt-currencies.js",
+  "line": 661,
+  "hits": [
+   "SGD"
+  ],
+  "text": "\"SGD\": {"
+ },
+ {
+  "file": "assets/hdt-currencies.js",
+  "line": 663,
+  "hits": [
+   "SGD"
+  ],
+  "text": "\"money_with_currency_format\": \"${{amount}} SGD\""
+ },
+ {
+  "file": "blocks/_delivery_return.liquid",
+  "line": 168,
+  "hits": [
+   "D26_1226",
+   "D26_36days"
+  ],
+  "text": "\"default\": \"<p>Estimate delivery times:<strong> 12-26 days</strong> (International),<strong> 3-6 days</strong> (United States).</p>\""
+ },
+ {
+  "file": "blocks/_delivery_return.liquid",
+  "line": 310,
+  "hits": [
+   "D20_return"
+  ],
+  "text": "\"default\": \"<p>Return within <strong>30 days</strong> of purchase. Duties &amp; taxes are non-refundable.</p>\""
+ },
+ {
+  "file": "blocks/_img_trust.liquid",
+  "line": 48,
+  "hits": [
+   "paypal"
+  ],
+  "text": "\"default\": \"visa,paypal,master,american_express,amazon_payments\","
+ },
+ {
+  "file": "blocks/_pin-product.liquid",
+  "line": 202,
+  "hits": [
+   "D26_59"
+  ],
+  "text": "\"default\": \"$59\""
+ },
+ {
+  "file": "blocks/_pin-text.liquid",
+  "line": 164,
+  "hits": [
+   "D26_59"
+  ],
+  "text": "\"default\": \"$59\""
+ },
+ {
+  "file": "blocks/_pin_product_2.liquid",
+  "line": 115,
+  "hits": [
+   "D26_59"
+  ],
+  "text": "\"default\": \"$59\""
+ },
+ {
+  "file": "blocks/_product-trust-badge.liquid",
+  "line": 86,
+  "hits": [
+   "paypal"
+  ],
+  "text": "\"default\": \"amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa\","
+ },
+ {
+  "file": "config/settings_schema.json",
+  "line": 917,
+  "hits": [
+   "D26_59"
+  ],
+  "text": "\"label\": \"$39.00 – $59.00\""
+ },
+ {
+  "file": "locales/en.default.schema.json",
+  "line": 2156,
+  "hits": [
+   "paypal"
+  ],
+  "text": "\"info\": \"amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa\""
+ },
+ {
+  "file": "locales/en.default.schema.json",
+  "line": 4347,
+  "hits": [
+   "paypal"
+  ],
+  "text": "\"info\": \"Using the payment methods available on your store, customers see their preferred option, like PayPal or Apple Pay. [Learn more](https:\\/\\/help.shopify.com\\/manual\\/using-themes\\/change-the-layout\\/dynamic-checkout)\""
+ },
+ {
+  "file": "sections/cart-drawer.liquid",
+  "line": 557,
+  "hits": [
+   "paypal"
+  ],
+  "text": "\"default\": \"visa,paypal,master,american_express,amazon_payments\","
+ },
+ {
+  "file": "sections/cart-drawer.liquid",
+  "line": 558,
+  "hits": [
+   "paypal"
+  ],
+  "text": "\"info\": \"amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa\""
+ },
+ {
+  "file": "sections/featured-product.liquid",
+  "line": 171,
+  "hits": [
+   "D26_1226",
+   "D26_36days"
+  ],
+  "text": "\"content_devivery\": \"<p>Estimate delivery times:<strong> 12-26 days</strong> (International),<strong> 3-6 days</strong> (United States).</p>\","
+ },
+ {
+  "file": "sections/featured-product.liquid",
+  "line": 173,
+  "hits": [
+   "D20_return"
+  ],
+  "text": "\"content_return\": \"<p>Return within <strong>30 days</strong> of purchase. Duties & taxes are non-refundable.</p>\""
+ },
+ {
+  "file": "sections/featured-product.liquid",
+  "line": 183,
+  "hits": [
+   "paypal"
+  ],
+  "text": "\"svg\": \"amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa\","
+ },
+ {
+  "file": "sections/header-group.json",
+  "line": 25,
+  "hits": [
+   "D26_freestandard"
+  ],
+  "text": "\"text\": \"&nbsp;Free standard shipping over $30 to US, CA, UK & EU\""
+ },
+ {
+  "file": "sections/main-cart.liquid",
+  "line": 776,
+  "hits": [
+   "paypal"
+  ],
+  "text": "\"default\": \"visa,paypal,master,american_express,amazon_payments\","
+ },
+ {
+  "file": "snippets/icons.liquid",
+  "line": 29,
+  "hits": [
+   "D26_812"
+  ],
+  "text": "<svg class=\"{{ class }} hdt-icon-hammer\" viewBox=\"0 0 29 32\" width=\"29\" height=\"32\"><path d=\"M28.48 14.56l-0.747 0.8-12.48-12.48 0.8-0.747-0.747-0.747-0.8 0.747-8.053 8.107 0.747 0.747 0.533-0.533 5.867 5.867-13.6 13.547 0.747 0.747 13.6-13.6 5.867 5.867-0.533 0.533 0.747 0.747 8.853-8.853-0.8-0.747zM20.907 22.133l-1.867-1.867 6.027-6.080 1.867 1.867-6.027 6.080zM18.293 19.467l-7.147-7.147 6.027-6"
+ },
+ {
+  "file": "snippets/icons.liquid",
+  "line": 49,
+  "hits": [
+   "D26_812"
+  ],
+  "text": "<svg class=\"{{ class }} hdt-icon-smile\" viewBox=\"0 0 26 32\" width=\"26\" height=\"32\"><path d=\"M12.8 3.2c-7.093 0-12.8 5.707-12.8 12.8s5.707 12.8 12.8 12.8c7.093 0 12.8-5.707 12.8-12.8s-5.707-12.8-12.8-12.8zM12.8 27.733c-6.453 0-11.733-5.28-11.733-11.733s5.28-11.733 11.733-11.733c6.453 0 11.733 5.28 11.733 11.733s-5.28 11.733-11.733 11.733z\"></path><path d=\"M19.467 19.040c-0.267-0.107-0.587-0.053-0.6"
+ },
+ {
+  "file": "snippets/icon_socials.liquid",
+  "line": 9,
+  "hits": [
+   "D26_1226",
+   "D26_812"
+  ],
+  "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 448 512\"><path d=\"M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67."
+ },
+ {
+  "file": "snippets/icon_socials.liquid",
+  "line": 23,
+  "hits": [
+   "D26_812"
+  ],
+  "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><path d=\"M496.926,366.6c-3.373-9.176-9.8-14.086-17.112-18.153-1.376-.806-2.641-1.451-3.72-1.947-2.182-1.128-4.414-2.22-6.634-3.373-22.8-12.09-40.609-27.341-52.959-45.42a102.889,102.889,0,0,1-9.089-16.12c-1.054-3.013-1-4.724-.248-6.287a10.221,10.221,0,0,1,2.914-3.038c3.918-2.591,7.96-5.22,10.7-6.993,4.885-3.162,8.754-5.667,11.246-7.44,9."
+ },
+ {
+  "file": "snippets/icon_socials.liquid",
+  "line": 25,
+  "hits": [
+   "D26_812"
+  ],
+  "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 448 512\"><path d=\"M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 "
+ },
+ {
+  "file": "snippets/icon_socials.liquid",
+  "line": 31,
+  "hits": [
+   "D26_913"
+  ],
+  "text": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 512 512\"><path d=\"M201.5 305.5c-13.8 0-24.9-11.1-24.9-24.6 0-13.8 11.1-24.9 24.9-24.9 13.6 0 24.6 11.1 24.6 24.9 0 13.6-11.1 24.6-24.6 24.6zM504 256c0 137-111 248-248 248S8 393 8 256 119 8 256 8s248 111 248 248zm-132.3-41.2c-9.4 0-17.7 3.9-23.8 10-22.4-15.5-52.6-25.5-86.1-26.6l17.4-78.3 55.4 12.5c0 13.6 11.1 24.6 24.6 24.6 13.8 0 24.9-11.3 24.9-"
+ },
+ {
+  "file": "snippets/var_adm.liquid",
+  "line": 32,
+  "hits": [
+   "D26_Standard"
+  ],
+  "text": "<p style=\"font-size: 12px;margin-bottom: 0; line-height: 16px;\">🔥 Special offer: Install EComposer <a href=\"https://apps.shopify.com/ecomposer?utm_medium=ecomus&utm_source=the4-intheme&utm_content=recommend-app\" target=\"_blank\">HERE</a>. Then open chatbox icon in EComposer and leave a message with subject \"{{ Name }}+EComposer\" to upgrade EComposer Standard Plan for Free 6 months (Save $114)</p>"
+ },
+ {
+  "file": "templates/cart.json",
+  "line": 81,
+  "hits": [
+   "paypal"
+  ],
+  "text": "\"svg\": \"visa,paypal,master,american_express,amazon_payments\","
+ },
+ {
+  "file": "templates/index.json",
+  "line": 460,
+  "hits": [
+   "D26_1226",
+   "D26_36days"
+  ],
+  "text": "\"content_devivery\": \"<p>Estimate delivery times:<strong> 12-26 days</strong> (International),<strong> 3-6 days</strong> (United States).</p>\","
+ },
+ {
+  "file": "templates/index.json",
+  "line": 462,
+  "hits": [
+   "D20_return"
+  ],
+  "text": "\"content_return\": \"<p>Return within <strong>30 days</strong> of purchase. Duties & taxes are non-refundable.</p>\""
+ },
+ {
+  "file": "templates/index.json",
+  "line": 474,
+  "hits": [
+   "paypal"
+  ],
+  "text": "\"svg\": \"amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa\","
+ },
+ {
+  "file": "templates/index.json",
+  "line": 700,
+  "hits": [
+   "D26_1226",
+   "D26_36days"
+  ],
+  "text": "\"content_devivery\": \"<p>Estimate delivery times:<strong> 12-26 days</strong> (International),<strong> 3-6 days</strong> (United States).</p>\","
+ },
+ {
+  "file": "templates/index.json",
+  "line": 702,
+  "hits": [
+   "D20_return"
+  ],
+  "text": "\"content_return\": \"<p>Return within <strong>30 days</strong> of purchase. Duties & taxes are non-refundable.</p>\""
+ },
+ {
+  "file": "templates/index.json",
+  "line": 714,
+  "hits": [
+   "paypal"
+  ],
+  "text": "\"svg\": \"amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa\","
+ },
+ {
+  "file": "templates/index.json",
+  "line": 1426,
+  "hits": [
+   "D26_freestandard"
+  ],
+  "text": "\"text\": \"<p>Free standard shipping over $30</p>\","
+ },
+ {
+  "file": "templates/page.kids.json",
+  "line": 1124,
+  "hits": [
+   "D26_59"
+  ],
+  "text": "\"text\": \"$59\","
+ },
+ {
+  "file": "templates/page.kids.json",
+  "line": 1139,
+  "hits": [
+   "D26_59"
+  ],
+  "text": "\"text\": \"$59\","
+ },
+ {
+  "file": "templates/page.kids.json",
+  "line": 1154,
+  "hits": [
+   "D26_59"
+  ],
+  "text": "\"text\": \"$59\","
+ },
+ {
+  "file": "templates/page.men.json",
+  "line": 42,
+  "hits": [
+   "D26_59"
+  ],
+  "text": "\"text\": \"$59\","
+ },
+ {
+  "file": "templates/page.men.json",
+  "line": 57,
+  "hits": [
+   "D26_59"
+  ],
+  "text": "\"text\": \"$59\","
+ },
+ {
+  "file": "templates/page.men.json",
+  "line": 86,
+  "hits": [
+   "D26_59"
+  ],
+  "text": "\"text\": \"$59\","
+ },
+ {
+  "file": "templates/page.men.json",
+  "line": 101,
+  "hits": [
+   "D26_59"
+  ],
+  "text": "\"text\": \"$59\","
+ },
+ {
+  "file": "templates/product.json",
+  "line": 111,
+  "hits": [
+   "D26_freestandard",
+   "D26_threshold"
+  ],
+  "text": "\"liquid\": \"<div class=\\\"hdt-product-info__item\\\" data-type=\\\"custom_liquid\\\">\\n  <div class=\\\"shipping-container\\\">\\n    <!-- 进度条和消息内容 -->\\n    {% assign free_shipping_threshold = 3000 %}\\n    {% assign amount_remaining = free_shipping_threshold | minus: cart.total_price %}\\n    {% assign progress_percentage = cart.total_price | times: 100.0 | divided_by: free_shipping_threshold | at_most: 100 %}\\"
+ },
+ {
+  "file": "templates/product.json",
+  "line": 183,
+  "hits": [
+   "D26_1017",
+   "D26_812",
+   "D26_913"
+  ],
+  "text": "\"content_devivery\": \"<p>Estimated delivery: <strong>10–17 business days</strong> (US), <strong>12–20</strong> (Canada), <strong>8–12</strong> (UK), <strong>9–17</strong> (EU).</p>\","
+ },
+ {
+  "file": "templates/product.json",
+  "line": 185,
+  "hits": [
+   "D20_return"
+  ],
+  "text": "\"content_return\": \"<p>Refund within <strong>30 days</strong> of delivery — no need to ship anything back. Duties and import taxes are covered by us.</p>\""
+ },
+ {
+  "file": "templates/product.json",
+  "line": 196,
+  "hits": [
+   "paypal"
+  ],
+  "text": "\"svg\": \"visa,paypal,master,american_express\","
+ }
+]

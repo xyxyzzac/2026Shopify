@@ -1,0 +1,25 @@
+query Intro2 {
+  a: __type(name: "OnlineStoreThemeFileBodyInput") {
+    kind
+    name
+    inputFields {
+      name
+      type {
+        kind
+        name
+        ofType {
+          kind
+          name
+        }
+      }
+    }
+  }
+  b: __type(name: "OnlineStoreThemeFileInput") {
+    kind
+    name
+  }
+  c: __type(name: "OnlineStoreThemeFileOperationResult") {
+    kind
+    name
+  }
+}

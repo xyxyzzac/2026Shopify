@@ -1,0 +1,74 @@
+{
+ "testedAt": "2026-11-10T11:00:40.451Z",
+ "steps": [
+  {
+   "step": "root",
+   "status": 200
+  },
+  {
+   "step": "cart-add",
+   "status": 200
+  }
+ ],
+ "cart": {
+  "total": 2898,
+  "currency": "EUR",
+  "items": [
+   {
+    "title": "Glomyx™ Christmas Light - BUY 1",
+    "price": 2898
+   }
+  ]
+ },
+ "us": {
+  "status": 200,
+  "rates": [
+   {
+    "name": "Standard",
+    "price": "7.18",
+    "days": [
+     3,
+     5
+    ],
+    "currency": "EUR"
+   },
+   {
+    "name": "Express",
+    "price": "13.46",
+    "days": [
+     1,
+     2
+    ],
+    "currency": "EUR"
+   }
+  ]
+ },
+ "de": {
+  "status": 200,
+  "rates": [
+   {
+    "name": "EURO",
+    "price": "3.99",
+    "days": [
+     10,
+     17
+    ],
+    "currency": "EUR"
+   }
+  ]
+ },
+ "checkout": {
+  "status": 302,
+  "location": "https://glomyx.com/checkouts/cn/hWNIz1Wvjjz5tNfr3HTPWnZM/en-sg?_r=AQABmEn6CqjX6iNRYVRbnoVyTTP8c14FABJkjKVGPKUD4cvL2grv"
+ },
+ "checkoutPage": {
+  "status": 403,
+  "len": 51,
+  "bodyHead": "<!DOCTYPE html><html><body>Request Forbidden</body>"
+ },
+ "checkoutPageGooglebot": {
+  "status": 403,
+  "len": 51,
+  "bodyHead": "<!DOCTYPE html><html><body>Request Forbidden</body>"
+ }
+}

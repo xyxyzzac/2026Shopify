@@ -1,0 +1,37 @@
+query IntrospectThemeWrite {
+  t: __type(name: "OnlineStoreThemeFileInput") {
+    kind
+    name
+    inputFields {
+      name
+      type {
+        kind
+        name
+        ofType {
+          kind
+          name
+        }
+      }
+    }
+  }
+  m: __type(name: "Mutation") {
+    fields {
+      name
+      args {
+        name
+        type {
+          kind
+          name
+          ofType {
+            kind
+            name
+            ofType {
+              kind
+              name
+            }
+          }
+        }
+      }
+    }
+  }
+}

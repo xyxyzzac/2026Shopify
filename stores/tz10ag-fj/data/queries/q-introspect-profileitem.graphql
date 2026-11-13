@@ -1,0 +1,5 @@
+query { 
+  item: __type(name: "DeliveryProfileItem") { fields { name type { name kind ofType { name kind ofType { name } } } } }
+  conn: __type(name: "DeliveryProfileItemConnection") { fields { name } }
+  args: __type(name: "DeliveryProfile") { fields { name args { name type { name kind ofType { name } } } } }
+}

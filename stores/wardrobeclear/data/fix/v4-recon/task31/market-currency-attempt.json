@@ -1,0 +1,53 @@
+{
+ "before": {
+  "shop": {
+   "currencyCode": "USD",
+   "enabledPresentmentCurrencies": [
+    "USD"
+   ]
+  }
+ },
+ "attempt1": {
+  "status": 200,
+  "json": {
+   "data": {
+    "marketUpdate": {
+     "market": null,
+     "userErrors": [
+      {
+       "field": [
+        "input",
+        "currencySettings",
+        "localCurrencies"
+       ],
+       "message": "商店的支付网关不支持启用多种货币。",
+       "code": "MULTIPLE_CURRENCIES_NOT_SUPPORTED"
+      }
+     ]
+    }
+   },
+   "extensions": {
+    "cost": {
+     "requestedQueryCost": 12,
+     "actualQueryCost": 10,
+     "throttleStatus": {
+      "maximumAvailable": 2000,
+      "currentlyAvailable": 1990,
+      "restoreRate": 100
+     }
+    }
+   }
+  }
+ },
+ "after": {
+  "shop": {
+   "currencyCode": "USD",
+   "enabledPresentmentCurrencies": [
+    "USD"
+   ]
+  },
+  "market": {
+   "currencySettings": null
+  }
+ }
+}

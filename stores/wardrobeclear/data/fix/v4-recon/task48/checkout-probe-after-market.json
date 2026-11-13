@@ -1,0 +1,34 @@
+{
+ "US": {
+  "status": 429,
+  "rates": []
+ },
+ "DE": {
+  "status": 429,
+  "rates": []
+ },
+ "AU": {
+  "status": 429,
+  "rates": []
+ },
+ "JP": {
+  "status": 429,
+  "rates": []
+ },
+ "BR": {
+  "status": 429,
+  "rates": []
+ },
+ "ZA": {
+  "status": 429,
+  "rates": []
+ },
+ "SG": {
+  "status": 429,
+  "rates": []
+ },
+ "CA": {
+  "status": 429,
+  "rates": []
+ }
+}

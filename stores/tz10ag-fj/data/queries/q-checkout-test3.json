@@ -1,0 +1,82 @@
+{
+ "testedAt": "2026-11-10T10:48:59.706Z",
+ "note": "second cart: higher priced item to test free-shipping threshold",
+ "cart": {
+  "total": 4995,
+  "currency": "EUR",
+  "items": [
+   {
+    "title": "Glomyx Desktop Humidifier",
+    "price": 4995
+   }
+  ]
+ },
+ "rates": [
+  {
+   "country": "US",
+   "status": 200,
+   "rates": []
+  },
+  {
+   "country": "DE",
+   "status": 429,
+   "rates": null,
+   "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Ver"
+  },
+  {
+   "country": "GB",
+   "status": 200,
+   "rates": []
+  },
+  {
+   "country": "NL",
+   "status": 200,
+   "rates": []
+  },
+  {
+   "country": "AU",
+   "status": 200,
+   "rates": []
+  },
+  {
+   "country": "JP",
+   "status": 200,
+   "rates": []
+  },
+  {
+   "country": "BR",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "ZA",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "CH",
+   "status": 200,
+   "rates": []
+  },
+  {
+   "country": "CA",
+   "status": 200,
+   "rates": []
+  },
+  {
+   "country": "SG",
+   "status": 200,
+   "rates": []
+  }
+ ],
+ "checkout": {
+  "status": 302,
+  "location": "https://glomyx.com/checkouts/cn/hWNIz0mNBaxI1kBnT6JPTsn6/en-sg?_r=AQABXUWodNATMe_q4OQFc9CGcu1wKpkqxO13WloA9WDiuRZnryeg",
+  "bodyHead": ""
+ },
+ "checkout2": {
+  "status": 403,
+  "len": 51,
+  "bodyHead": "<!DOCTYPE html><html><body>Request Forbidden</body>"
+ }
+}

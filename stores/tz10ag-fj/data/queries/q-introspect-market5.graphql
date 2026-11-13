@@ -1,0 +1,11 @@
+{
+  MR: __type(name: "MarketRegion") { name kind possibleTypes { name } }
+  MCRI: __type(name: "MarketConditionsRegionInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } }
+  MCSU: __type(name: "MarketCurrencySettingsUpdateInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } }
+  MCI: __type(name: "MarketConditionsInput") { inputFields { name type { kind name ofType { kind name } } } }
+  DCI: __type(name: "DeliveryCountryInput") { inputFields { name type { kind name ofType { kind name } } } }
+  DPUI: __type(name: "DeliveryProfileUpdatePayload") { fields { name } }
+  MUP: __type(name: "MarketUpdatePayload") { fields { name } }
+  MCP: __type(name: "MarketCreatePayload") { fields { name } }
+  CS: __type(name: "CurrencySetting") { fields { name type { kind name } } }
+}

@@ -1,0 +1,12 @@
+{
+  shop {
+    name email contactEmail myshopifyDomain
+    primaryDomain { host url }
+    currencyCode ianaTimezone
+    plan { displayName }
+    billingAddress { address1 address2 city province provinceCode zip countryCodeV2 phone }
+    shipsToCountries
+  }
+  themes(first: 20) { nodes { id name role createdAt updatedAt } }
+  pages(first: 50) { nodes { id handle title isPublished createdAt updatedAt } }
+}

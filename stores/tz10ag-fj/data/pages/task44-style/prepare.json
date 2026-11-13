@@ -1,0 +1,62 @@
+[
+ {
+  "tag": "terms",
+  "gid": "gid://shopify/Page/168211415128",
+  "handle": "terms-of-service",
+  "beforeLen": 2142,
+  "afterLen": 2796,
+  "shaBefore": "ae1ed58cd2148ff4137d001f53283d3bdd5838f2cb0f4e763797212916853ab9",
+  "shaAfter": "ae1ed58cd2148ff4137d001f53283d3bdd5838f2cb0f4e763797212916853ab9",
+  "sameText": true
+ },
+ {
+  "tag": "ipr",
+  "gid": "gid://shopify/Page/168213053528",
+  "handle": "intellectual-property-rights",
+  "beforeLen": 4513,
+  "afterLen": 5167,
+  "shaBefore": "faa9a4befa9f055d219bd5b56caa64721d04059c5d949dbcabf1520033c0b938",
+  "shaAfter": "faa9a4befa9f055d219bd5b56caa64721d04059c5d949dbcabf1520033c0b938",
+  "sameText": true
+ },
+ {
+  "tag": "refund",
+  "gid": "gid://shopify/Page/167995441240",
+  "handle": "return-policy",
+  "beforeLen": 4659,
+  "afterLen": 5313,
+  "shaBefore": "78974dc334a0544f71bc6585807ea5181cb3bad63df13b417b500af16bf61dcd",
+  "shaAfter": "78974dc334a0544f71bc6585807ea5181cb3bad63df13b417b500af16bf61dcd",
+  "sameText": true
+ },
+ {
+  "tag": "shipping",
+  "gid": "gid://shopify/Page/167995703384",
+  "handle": "shipping-delivery",
+  "beforeLen": 3695,
+  "afterLen": 4349,
+  "shaBefore": "4899a7f56f5878167fbdb0d46a36493035b470966b1cccd6ecc51130defb668a",
+  "shaAfter": "4899a7f56f5878167fbdb0d46a36493035b470966b1cccd6ecc51130defb668a",
+  "sameText": true
+ },
+ {
+  "tag": "privacy",
+  "gid": "gid://shopify/Page/167995408472",
+  "handle": "privacy-policy",
+  "beforeLen": 11359,
+  "afterLen": 12013,
+  "shaBefore": "8c5d52c9e5f986040c53c88139695944f353f78c4dbd32dc436afdee9fbbf25c",
+  "shaAfter": "8c5d52c9e5f986040c53c88139695944f353f78c4dbd32dc436afdee9fbbf25c",
+  "sameText": true
+ },
+ {
+  "tag": "contact",
+  "gid": "gid://shopify/Page/167995277400",
+  "handle": "contact-us",
+  "beforeLen": 812,
+  "afterLen": 1466,
+  "shaBefore": "2061304ebe9d09cb4e8a2150eb71be3e90a2fb696b9849b1787b74d3862f9dbe",
+  "shaAfter": "2061304ebe9d09cb4e8a2150eb71be3e90a2fb696b9849b1787b74d3862f9dbe",
+  "sameText": true
+ }
+]

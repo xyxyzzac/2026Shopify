@@ -1,0 +1,24 @@
+query MarketApi {
+  u: __type(name: "MarketUpdateInput") {
+    inputFields {
+      name
+      type {
+        kind
+        name
+        ofType {
+          kind
+          name
+          ofType {
+            kind
+            name
+          }
+        }
+      }
+    }
+  }
+  m: __type(name: "Mutation") {
+    fields {
+      name
+    }
+  }
+}

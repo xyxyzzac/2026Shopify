@@ -1,0 +1,6 @@
+query {
+  a: __type(name: "Mutation") { fields { name args { name type { name kind ofType { name kind } } } } }
+  b: __type(name: "ShopLocaleInput") { inputFields { name } }
+  c: __type(name: "MarketUpdateInput") { inputFields { name } }
+  d: __type(name: "MarketCurrencySettingsUpdateInput") { inputFields { name } }
+}

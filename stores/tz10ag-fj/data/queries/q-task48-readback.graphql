@@ -1,0 +1,5 @@
+query {
+  markets(first: 20) { nodes { id name handle primary status conditions { regionsCondition { regions(first: 100) { nodes { __typename ... on MarketRegionCountry { code } } } } } } }
+  shop { shipsToCountries }
+  pages(first: 50) { nodes { id handle title body } }
+}

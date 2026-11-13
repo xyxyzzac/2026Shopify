@@ -1,0 +1,1 @@
+query { products(first: 250) { nodes { handle images(first: 100) { nodes { id url } } } } }

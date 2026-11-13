@@ -1,0 +1,1 @@
+query { shopLocales { locale name primary published } a: __type(name: "Mutation") { fields { name } } }

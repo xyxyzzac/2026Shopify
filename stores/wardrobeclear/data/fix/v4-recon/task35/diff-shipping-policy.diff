@@ -1,0 +1,19 @@
+--- shipping-policy (before)
++++ shipping-policy (after)
+@@ -22,6 +22,8 @@
+ </tbody>
+ </table>
+ <p>All prices and charges are in US dollars (USD). The exact rate for your address is shown at checkout before you pay.</p>
++<h2>Shipping Method</h2>
++<p>All orders are dispatched from our warehouse in China by <strong>international air express</strong>. We offer one shipping service: Express.</p>
+ <h2>Delivery Time</h2>
+ <p>Delivery times are counted in business days after your order has been dispatched:</p>
+ <table style="width:100%">
+@@ -50,6 +52,6 @@
+ <h2>Tracking</h2>
+ <p>Once your order has been dispatched, you will receive a shipping confirmation email. If your tracking information has not updated for more than 7 business days, email us and we will check with the carrier.</p>
+ <h2>Delays</h2>
+-<p>Although we aim to meet our delivery estimates, delays caused by weather, natural disasters, customs or other factors beyond our control may occur. We ask for your understanding during these times, and you can always email us for a status update.</p>
++<p>Although we aim to meet our delivery estimates, delays caused by weather, natural disasters, customs, public health emergencies (such as the COVID-19 pandemic), or other factors beyond our control may occur. We ask for your understanding during these times, and you can always email us for a status update.</p>
+ <h2>Reach Out to Us</h2>
+ <p>If you have any questions about your order or our shipping policy, email <a href="mailto:support@wardrobeclear.com">support@wardrobeclear.com</a>. We reply within 1 business day, Monday to Friday.</p>

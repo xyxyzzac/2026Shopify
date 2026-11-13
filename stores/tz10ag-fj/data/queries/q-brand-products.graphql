@@ -1,0 +1,4 @@
+{
+  productsCount { count }
+  products(first: 250, query: "Bdzuml") { nodes { id handle title status updatedAt } }
+}

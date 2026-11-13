@@ -1,0 +1,36 @@
+{
+ "/pages/contact": {
+  "status": 301,
+  "location": "/pages/contact-us"
+ },
+ "/pages/faq": {
+  "status": 301,
+  "location": "/pages/contact-us"
+ },
+ "/pages/contact-us": {
+  "status": 200,
+  "location": null,
+  "htmlChars": 159910
+ },
+ "homepage": {
+  "status": 200,
+  "oldContact": 0,
+  "contactUs": 3,
+  "faq": 0
+ },
+ "checks": {
+  "pageFaq": 0,
+  "pageContact": 0,
+  "menuFaq": 0,
+  "menuOldContact": 0,
+  "menuContactUs": [
+   "Contact Us",
+   "Contact Us"
+  ],
+  "themeFaq": 0,
+  "themeOldContact": 0,
+  "themeHitFiles": [],
+  "polRefs": 0,
+  "prodRefs": []
+ }
+}

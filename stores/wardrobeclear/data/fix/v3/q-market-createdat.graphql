@@ -1,0 +1,1 @@
+query { market(id: "gid://shopify/Market/65458405609") { id name handle primary status type createdAt } }

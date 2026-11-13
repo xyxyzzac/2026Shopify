@@ -1,0 +1,21 @@
+{
+ "intlUpdate": {
+  "error": "Error: [{\"message\":\"Variable `$input` of type `MarketUpdateInput!` was provided invalid value for `conditions.regionsCondition` (Field `regionsCondition` is not defined by type `MarketConditionsUpdateInput`)\",\"locations\":[{\"line\":1,\"column\":20}],\"extensions\":{\"code\":\"INVALID_VARIABLE\",\"value\":{\"conditions\":{\"regionsCondition\":{\"regions\":[{\"countryCode\":\"AT\"},{\"countryCode\":\"BE\"},{\"countryCode\":\"BG\"},{\"countryCode\":\"HR\"},{\"countryCode\":\"CY\"},{\"countryCode\":\"CZ\"},{\"countryCode\":\"DE\"},{\"countryCode\":\"DK\"},{\"countryCode\":\"EE\"},{\"countryCode\":\"ES\"},{\"countryCode\":\"FI\"},{\"countryCode\":\"FR\"},{\"countryCode\":\"GR\"},{\"countryCode\":\"HU\"},{\"countryCode\":\"IE\"},{\"countryCode\":\"IT\"},{\"countryCode\":\"LT\"},{\"countryC"
+ },
+ "usDelete": {
+  "deletedId": "gid://shopify/Market/65471905880",
+  "userErrors": []
+ },
+ "usDraft": {
+  "market": null,
+  "userErrors": [
+   {
+    "field": [
+     "id"
+    ],
+    "message": "市场不存在",
+    "code": "MARKET_NOT_FOUND"
+   }
+  ]
+ }
+}

@@ -1,0 +1,62 @@
+[
+ {
+  "handle": "terms-of-service",
+  "chars": 8344,
+  "bytes": 8363,
+  "textChars": 5617,
+  "paragraphs": 32,
+  "headings": 1,
+  "onlyObject": false,
+  "updatedAt": "2026-11-11T17:02:25Z"
+ },
+ {
+  "handle": "privacy-policy",
+  "chars": 10863,
+  "bytes": 10897,
+  "textChars": 10550,
+  "paragraphs": 44,
+  "headings": 0,
+  "onlyObject": false,
+  "updatedAt": "2026-11-08T08:31:09Z"
+ },
+ {
+  "handle": "return-policy",
+  "chars": 2932,
+  "bytes": 2938,
+  "textChars": 2431,
+  "paragraphs": 9,
+  "headings": 11,
+  "onlyObject": false,
+  "updatedAt": "2026-11-10T10:39:17Z"
+ },
+ {
+  "handle": "shipping-policy",
+  "chars": 2981,
+  "bytes": 2991,
+  "textChars": 2316,
+  "paragraphs": 12,
+  "headings": 9,
+  "onlyObject": false,
+  "updatedAt": "2026-11-11T16:12:07Z"
+ },
+ {
+  "handle": "contact",
+  "chars": 561,
+  "bytes": 561,
+  "textChars": 395,
+  "paragraphs": 3,
+  "headings": 0,
+  "onlyObject": false,
+  "updatedAt": "2026-11-08T08:31:09Z"
+ },
+ {
+  "handle": "intellectual-property-rights",
+  "chars": 4590,
+  "bytes": 4594,
+  "textChars": 4149,
+  "paragraphs": 12,
+  "headings": 11,
+  "onlyObject": false,
+  "updatedAt": "2026-11-11T17:10:49Z"
+ }
+]

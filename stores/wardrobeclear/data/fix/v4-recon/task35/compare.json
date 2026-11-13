@@ -1,0 +1,16 @@
+{
+ "main": "gid://shopify/OnlineStoreTheme/190034870505",
+ "copy": "gid://shopify/OnlineStoreTheme/190090936553",
+ "totalMain": 457,
+ "totalCopy": 457,
+ "common": 457,
+ "identical": 453,
+ "differing": [
+  "sections/footer-group.json",
+  "templates/cart.json",
+  "templates/index.json",
+  "templates/product.json"
+ ],
+ "onlyMain": [],
+ "onlyCopy": []
+}

@@ -1,0 +1,1 @@
+query { products(first: 250) { nodes { id handle title status productType vendor tags totalInventory priceRangeV2 { minVariantPrice { amount currencyCode } } } } }

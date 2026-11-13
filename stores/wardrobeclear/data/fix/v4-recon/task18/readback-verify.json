@@ -1,0 +1,49 @@
+{
+ "checkedAt": "2026-11-10T08:12:36.892Z",
+ "pages": {
+  "shipping-policy": {
+   "updatedAt": "2026-11-10T08:12:30Z",
+   "isPublished": true,
+   "len": 2692,
+   "sha256": "9c01bb8dc899ba1038171410ba8b9a124ee22b4802ba191f1269855c6650b22f",
+   "identical": true,
+   "forbiddenHits": [],
+   "required": [
+    [
+     "$15.00",
+     true
+    ],
+    [
+     "$30.00",
+     true
+    ],
+    [
+     "8–20 business days",
+     true
+    ]
+   ]
+  },
+  "faq": {
+   "updatedAt": "2026-11-10T08:12:31Z",
+   "isPublished": true,
+   "len": 2338,
+   "sha256": "d4b8c140f2bf663e069ba3fffafc9a0b3fe6b409a6a7cf8382d521183a199b4e",
+   "identical": true,
+   "forbiddenHits": [],
+   "required": [
+    [
+     "$15.00",
+     true
+    ],
+    [
+     "$30.00",
+     true
+    ],
+    [
+     "8–20 business days",
+     true
+    ]
+   ]
+  }
+ }
+}

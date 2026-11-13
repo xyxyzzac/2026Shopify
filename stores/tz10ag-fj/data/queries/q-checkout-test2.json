@@ -1,0 +1,305 @@
+{
+ "testedAt": "2026-11-10T10:47:17.778Z",
+ "results": [
+  {
+   "label": "US full",
+   "status": 200,
+   "rates": [
+    {
+     "name": "Standard",
+     "presentment_name": "Standard",
+     "code": "Standard",
+     "price": "7.18",
+     "markup": "0.00",
+     "source": "shopify",
+     "delivery_date": null,
+     "delivery_range": null,
+     "delivery_days": [
+      3,
+      5
+     ],
+     "compare_price": null,
+     "phone_required": false,
+     "currency": "EUR",
+     "carrier_identifier": null,
+     "delivery_category": null,
+     "using_merchant_account": null,
+     "carrier_service_id": null,
+     "description": null,
+     "additional_data": null,
+     "incoterm": null,
+     "api_client_id": null,
+     "requested_fulfillment_service_id": null,
+     "shipment_options": null,
+     "charge_items": null,
+     "has_restrictions": null,
+     "rating_classification": null,
+     "accepts_instructions": false,
+     "metafields": null
+    },
+    {
+     "name": "Express",
+     "presentment_name": "Express",
+     "code": "Express",
+     "price": "13.46",
+     "markup": "0.00",
+     "source": "shopify",
+     "delivery_date": null,
+     "delivery_range": null,
+     "delivery_days": [
+      1,
+      2
+     ],
+     "compare_price": null,
+     "phone_required": false,
+     "currency": "EUR",
+     "carrier_identifier": null,
+     "delivery_category": null,
+     "using_merchant_account": null,
+     "carrier_service_id": null,
+     "description": null,
+     "additional_data": null,
+     "incoterm": null,
+     "api_client_id": null,
+     "requested_fulfillment_service_id": null,
+     "shipment_options": null,
+     "charge_items": null,
+     "has_restrictions": null,
+     "rating_classification": null,
+     "accepts_instructions": false,
+     "metafields": null
+    }
+   ]
+  },
+  {
+   "label": "US country+zip",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "label": "DE full",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "presentment_name": "EURO",
+     "code": "EURO",
+     "price": "3.99",
+     "markup": "0.00",
+     "source": "shopify",
+     "delivery_date": null,
+     "delivery_range": null,
+     "delivery_days": [
+      10,
+      17
+     ],
+     "compare_price": null,
+     "phone_required": false,
+     "currency": "EUR",
+     "carrier_identifier": null,
+     "delivery_category": null,
+     "using_merchant_account": null,
+     "carrier_service_id": null,
+     "description": "",
+     "additional_data": null,
+     "incoterm": null,
+     "api_client_id": null,
+     "requested_fulfillment_service_id": null,
+     "shipment_options": null,
+     "charge_items": null,
+     "has_restrictions": null,
+     "rating_classification": null,
+     "accepts_instructions": false,
+     "metafields": null
+    }
+   ]
+  },
+  {
+   "label": "CA",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "presentment_name": "EURO",
+     "code": "EURO",
+     "price": "3.99",
+     "markup": "0.00",
+     "source": "shopify",
+     "delivery_date": null,
+     "delivery_range": null,
+     "delivery_days": [
+      10,
+      17
+     ],
+     "compare_price": null,
+     "phone_required": false,
+     "currency": "EUR",
+     "carrier_identifier": null,
+     "delivery_category": null,
+     "using_merchant_account": null,
+     "carrier_service_id": null,
+     "description": "",
+     "additional_data": null,
+     "incoterm": null,
+     "api_client_id": null,
+     "requested_fulfillment_service_id": null,
+     "shipment_options": null,
+     "charge_items": null,
+     "has_restrictions": null,
+     "rating_classification": null,
+     "accepts_instructions": false,
+     "metafields": null
+    }
+   ]
+  },
+  {
+   "label": "FR",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "presentment_name": "EURO",
+     "code": "EURO",
+     "price": "3.99",
+     "markup": "0.00",
+     "source": "shopify",
+     "delivery_date": null,
+     "delivery_range": null,
+     "delivery_days": [
+      10,
+      17
+     ],
+     "compare_price": null,
+     "phone_required": false,
+     "currency": "EUR",
+     "carrier_identifier": null,
+     "delivery_category": null,
+     "using_merchant_account": null,
+     "carrier_service_id": null,
+     "description": "",
+     "additional_data": null,
+     "incoterm": null,
+     "api_client_id": null,
+     "requested_fulfillment_service_id": null,
+     "shipment_options": null,
+     "charge_items": null,
+     "has_restrictions": null,
+     "rating_classification": null,
+     "accepts_instructions": false,
+     "metafields": null
+    }
+   ]
+  },
+  {
+   "label": "NL",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "label": "AU",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "label": "JP",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "label": "SG",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "presentment_name": "EURO",
+     "code": "EURO",
+     "price": "3.99",
+     "markup": "0.00",
+     "source": "shopify",
+     "delivery_date": null,
+     "delivery_range": null,
+     "delivery_days": [
+      10,
+      17
+     ],
+     "compare_price": null,
+     "phone_required": false,
+     "currency": "EUR",
+     "carrier_identifier": null,
+     "delivery_category": null,
+     "using_merchant_account": null,
+     "carrier_service_id": null,
+     "description": "",
+     "additional_data": null,
+     "incoterm": null,
+     "api_client_id": null,
+     "requested_fulfillment_service_id": null,
+     "shipment_options": null,
+     "charge_items": null,
+     "has_restrictions": null,
+     "rating_classification": null,
+     "accepts_instructions": false,
+     "metafields": null
+    }
+   ]
+  },
+  {
+   "label": "NO",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "presentment_name": "EURO",
+     "code": "EURO",
+     "price": "3.99",
+     "markup": "0.00",
+     "source": "shopify",
+     "delivery_date": null,
+     "delivery_range": null,
+     "delivery_days": [
+      10,
+      17
+     ],
+     "compare_price": null,
+     "phone_required": false,
+     "currency": "EUR",
+     "carrier_identifier": null,
+     "delivery_category": null,
+     "using_merchant_account": null,
+     "carrier_service_id": null,
+     "description": "",
+     "additional_data": null,
+     "incoterm": null,
+     "api_client_id": null,
+     "requested_fulfillment_service_id": null,
+     "shipment_options": null,
+     "charge_items": null,
+     "has_restrictions": null,
+     "rating_classification": null,
+     "accepts_instructions": false,
+     "metafields": null
+    }
+   ]
+  },
+  {
+   "label": "XX invalid",
+   "status": 422,
+   "rates": null
+  }
+ ],
+ "cart": {
+  "total": 2898,
+  "currency": "EUR",
+  "requires_shipping": true,
+  "item_count": 1
+ },
+ "checkout": {
+  "status": 302,
+  "location": "https://glomyx.com/checkouts/cn/hWNIz0AmMXUjsS07ILGjspK0/en-sg?_r=AQABVRmHVUyFhFaH_-o1thKqnYwUBzJPeQRHof0pIAVvEPcivkdS",
+  "bodyHead": ""
+ },
+ "checkout2": {
+  "status": 403,
+  "bodyHead": "<!DOCTYPE html><html><body>Request Forbidden</body>"
+ }
+}

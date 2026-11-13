@@ -1,0 +1,144 @@
+{
+ "at": "2026-11-10T11:45:41.798Z",
+ "tests": [
+  {
+   "country": "ES",
+   "zip": "28001",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "ES",
+   "zip": "08001",
+   "status": 200,
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "country": "IE",
+   "zip": "D01 F5P2",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "IE",
+   "zip": "D02 X285",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "IT",
+   "zip": "00100",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "IT",
+   "zip": "20121",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "PT",
+   "zip": "1000-001",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "PT",
+   "zip": "4000-001",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "BG",
+   "zip": "1000",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "HR",
+   "zip": "10000",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "CY",
+   "zip": "1010",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "EE",
+   "zip": "10111",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "GR",
+   "zip": "10558",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "HU",
+   "zip": "1011",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "LT",
+   "zip": "01100",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "LU",
+   "zip": "1011",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "LV",
+   "zip": "1010",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "MT",
+   "zip": "1000",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "RO",
+   "zip": "010011",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "SI",
+   "zip": "1000",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "SK",
+   "zip": "811 01",
+   "status": 422,
+   "rates": null
+  }
+ ],
+ "cart": {
+  "total": 2898,
+  "item_count": 1
+ }
+}

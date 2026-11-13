@@ -1,0 +1,97 @@
+{
+ "testedAt": "2026-11-10T10:46:11.337Z",
+ "variant": {
+  "numericId": 68123666153560,
+  "gid": "gid://shopify/ProductVariant/68123666153560",
+  "title": "Glomyx Christmas Light (BUY 1)",
+  "expectedPrice": 28.98
+ },
+ "steps": [
+  {
+   "step": "root",
+   "status": 200,
+   "len": 224633,
+   "cookie": "_shopify_essential=:AaHFEL9tAAEAV5NVqXvp0ipHWx8tvvsYze9xyTP-ZmOeHEyUQrhbrz4BrYua"
+  },
+  {
+   "step": "product-page",
+   "finalStatus": 200,
+   "chain": [
+    {
+     "url": "https://glomyx.com/products/glomyx-e2-84-a2-christmas-light",
+     "status": 200,
+     "location": null
+    }
+   ],
+   "hasPrice2898": true,
+   "hasEuro": true
+  },
+  {
+   "step": "cart-add",
+   "status": 200,
+   "bodyHead": "{\"id\":68123666153560,\"properties\":{},\"quantity\":1,\"variant_id\":68123666153560,\"key\":\"68123666153560:355dd6542b423647247d456f4b05765d\",\"title\":\"Glomyx™ Christmas Light - BUY 1\",\"product_title\":\"Glomyx™ Christmas Light\",\"variant_title\":\"BUY 1\",\"price\":2898,\"original_price\":2898,\"discounted_price\":2898,\"line_price\":2898,\"original_line_price\":2898,\"presentment_price\":28.98,\"total_discount\":0,\"discount"
+  }
+ ],
+ "cart": {
+  "item_count": 1,
+  "total_price": 2898,
+  "currency": "EUR",
+  "items": [
+   {
+    "title": "Glomyx™ Christmas Light - BUY 1",
+    "price": 2898,
+    "quantity": 1
+   }
+  ]
+ },
+ "shippingRates": [
+  {
+   "country": "US",
+   "status": 200,
+   "rates": []
+  },
+  {
+   "country": "DE",
+   "status": 200,
+   "rates": []
+  },
+  {
+   "country": "GB",
+   "status": 200,
+   "rates": []
+  },
+  {
+   "country": "AU",
+   "status": 422,
+   "rates": null
+  },
+  {
+   "country": "JP",
+   "status": 422,
+   "rates": null
+  }
+ ],
+ "checkout": {
+  "finalUrl": "https://glomyx.com/checkouts/cn/hWNIz08KU6SqsGg3k23cqeV2/en-sg?_r=AQABqZ_-yM669pAtlfMltq2I24WQqsl5UsigRF3F1XcKFeMxdclN",
+  "finalStatus": 403,
+  "chain": [
+   {
+    "url": "https://glomyx.com/checkout",
+    "status": 302,
+    "location": "https://glomyx.com/checkouts/cn/hWNIz08KU6SqsGg3k23cqeV2/en-sg?_r=AQABqZ_-yM669pAtlfMltq2I24WQqsl5UsigRF3F1XcKFeMxdclN"
+   },
+   {
+    "url": "https://glomyx.com/checkouts/cn/hWNIz08KU6SqsGg3k23cqeV2/en-sg?_r=AQABqZ_-yM669pAtlfMltq2I24WQqsl5UsigRF3F1XcKFeMxdclN",
+    "status": 403,
+    "location": null
+   }
+  ],
+  "hasPaymentSection": false,
+  "noPaymentWarning": false,
+  "hasCountrySelector": false,
+  "countryOptionsSample": [],
+  "hasEuro": false,
+  "price2898Seen": false,
+  "htmlLen": 51
+ }
+}

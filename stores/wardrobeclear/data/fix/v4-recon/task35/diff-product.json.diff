@@ -1,0 +1,11 @@
+--- product.json (before)
++++ product.json (after)
+@@ -194,7 +194,7 @@
+                 "mess": "Guaranteed Safe Checkout",
+                 "source": "1",
+                 "wimg": 350,
+-                "svg": "visa,paypal,master,american_express",
++                "svg": "visa,master,maestro,jcb,american_express,diners_club,discover,klarna",
+                 "height": 30
+               },
+               "blocks": {}

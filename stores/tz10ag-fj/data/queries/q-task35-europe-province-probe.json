@@ -1,0 +1,42 @@
+[
+ {
+  "country": "ES",
+  "status": 200,
+  "rates": [
+   {
+    "name": "EURO",
+    "price": "3.99",
+    "days": [
+     10,
+     17
+    ],
+    "currency": "EUR"
+   }
+  ]
+ },
+ {
+  "country": "IT",
+  "status": 422,
+  "rates": "{\"province\":[\"Province is not a valid province in Italy\"]}"
+ },
+ {
+  "country": "IE",
+  "status": 200,
+  "rates": [
+   {
+    "name": "EURO",
+    "price": "3.99",
+    "days": [
+     10,
+     17
+    ],
+    "currency": "EUR"
+   }
+  ]
+ },
+ {
+  "country": "PT",
+  "status": 422,
+  "rates": "{\"province\":[\"Region is not a valid region in Portugal\"]}"
+ }
+]

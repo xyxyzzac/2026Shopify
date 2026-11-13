@@ -1,0 +1,9 @@
+--- before/sections/header-group.json
++++ after/sections/header-group.json
+@@ -23,5 +23,5 @@
+           "type": "announcement",
+           "settings": {
+-            "text": "&nbsp;Free standard shipping over $30 to US, CA, UK & EU"
++            "text": "&nbsp;Free shipping on qualifying orders"
+           }
+         }

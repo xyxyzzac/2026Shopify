@@ -1,0 +1,148 @@
+{
+ "enabledAt": "2026-11-10T11:27:43.730Z",
+ "steps": [
+  {
+   "locale": "de",
+   "enable": {
+    "shopLocale": {
+     "locale": "de",
+     "name": "德语",
+     "primary": false,
+     "published": false
+    },
+    "userErrors": []
+   },
+   "update": {
+    "shopLocale": {
+     "locale": "de",
+     "name": "德语",
+     "primary": false,
+     "published": true
+    },
+    "userErrors": []
+   }
+  },
+  {
+   "locale": "fr",
+   "enable": {
+    "shopLocale": {
+     "locale": "fr",
+     "name": "法语",
+     "primary": false,
+     "published": false
+    },
+    "userErrors": []
+   },
+   "update": {
+    "shopLocale": {
+     "locale": "fr",
+     "name": "法语",
+     "primary": false,
+     "published": true
+    },
+    "userErrors": []
+   }
+  },
+  {
+   "locale": "es",
+   "enable": {
+    "shopLocale": {
+     "locale": "es",
+     "name": "西班牙语",
+     "primary": false,
+     "published": false
+    },
+    "userErrors": []
+   },
+   "update": {
+    "shopLocale": {
+     "locale": "es",
+     "name": "西班牙语",
+     "primary": false,
+     "published": true
+    },
+    "userErrors": []
+   }
+  },
+  {
+   "locale": "it",
+   "enable": {
+    "shopLocale": {
+     "locale": "it",
+     "name": "意大利语",
+     "primary": false,
+     "published": false
+    },
+    "userErrors": []
+   },
+   "update": {
+    "shopLocale": {
+     "locale": "it",
+     "name": "意大利语",
+     "primary": false,
+     "published": true
+    },
+    "userErrors": []
+   }
+  },
+  {
+   "locale": "nl",
+   "enable": {
+    "shopLocale": {
+     "locale": "nl",
+     "name": "荷兰语",
+     "primary": false,
+     "published": false
+    },
+    "userErrors": []
+   },
+   "update": {
+    "shopLocale": {
+     "locale": "nl",
+     "name": "荷兰语",
+     "primary": false,
+     "published": true
+    },
+    "userErrors": []
+   }
+  }
+ ],
+ "after": [
+  {
+   "locale": "de",
+   "name": "德语",
+   "primary": false,
+   "published": true
+  },
+  {
+   "locale": "en",
+   "name": "英语",
+   "primary": true,
+   "published": true
+  },
+  {
+   "locale": "es",
+   "name": "西班牙语",
+   "primary": false,
+   "published": true
+  },
+  {
+   "locale": "fr",
+   "name": "法语",
+   "primary": false,
+   "published": true
+  },
+  {
+   "locale": "it",
+   "name": "意大利语",
+   "primary": false,
+   "published": true
+  },
+  {
+   "locale": "nl",
+   "name": "荷兰语",
+   "primary": false,
+   "published": true
+  }
+ ]
+}

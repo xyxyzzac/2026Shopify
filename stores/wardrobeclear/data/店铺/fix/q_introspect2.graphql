@@ -1,0 +1,8 @@
+query {
+  q: __schema { mutationType { fields { name args { name type { kind name ofType { kind name } } } } } }
+  a: __type(name: "DeliveryLocationGroupInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } }
+  b: __type(name: "DeliveryLocationGroupZoneInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } }
+  c: __type(name: "DeliveryCountryInput") { inputFields { name type { kind name ofType { kind name } } } }
+  d: __type(name: "DeliveryRateDefinitionInput") { inputFields { name type { kind name ofType { kind name } } } }
+  e: __type(name: "DeliveryPriceConditionInput") { inputFields { name type { kind name ofType { kind name } } } }
+}

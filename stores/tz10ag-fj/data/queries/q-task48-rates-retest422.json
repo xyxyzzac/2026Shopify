@@ -1,0 +1,64 @@
+[
+ {
+  "country": "IE",
+  "province": "Dublin",
+  "zip": "D02 X285",
+  "status": 200,
+  "rates": [
+   {
+    "name": "EURO",
+    "price": "3.99",
+    "days": [
+     10,
+     17
+    ],
+    "currency": "EUR"
+   }
+  ],
+  "raw": null
+ },
+ {
+  "country": "MT",
+  "province": "",
+  "zip": "VLT 1117",
+  "status": 200,
+  "rates": [
+   {
+    "name": "EURO",
+    "price": "3.99",
+    "days": [
+     10,
+     17
+    ],
+    "currency": "EUR"
+   }
+  ],
+  "raw": null
+ },
+ {
+  "country": "NL",
+  "province": "",
+  "zip": "1012 AB",
+  "status": 200,
+  "rates": [
+   {
+    "name": "EURO",
+    "price": "3.99",
+    "days": [
+     10,
+     17
+    ],
+    "currency": "EUR"
+   }
+  ],
+  "raw": null
+ },
+ {
+  "country": "RO",
+  "province": "Bucharest",
+  "zip": "010011",
+  "status": 422,
+  "rates": [],
+  "raw": null
+ }
+]

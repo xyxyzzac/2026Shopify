@@ -1,0 +1,20 @@
+{
+ "ipr": {
+  "page": {
+   "id": "gid://shopify/Page/168213053528",
+   "handle": "intellectual-property-rights",
+   "title": "Intellectual Property Rights",
+   "isPublished": true
+  },
+  "userErrors": []
+ },
+ "contact": {
+  "page": {
+   "id": "gid://shopify/Page/167941177432",
+   "handle": "contact",
+   "title": "Contact",
+   "isPublished": true
+  },
+  "userErrors": []
+ }
+}

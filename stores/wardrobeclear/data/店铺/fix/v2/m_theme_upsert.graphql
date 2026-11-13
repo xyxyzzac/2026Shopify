@@ -1,0 +1,13 @@
+mutation UpsertThemeFiles($themeId: ID!, $files: [OnlineStoreThemeFilesUpsertFileInput!]!) {
+  themeFilesUpsert(themeId: $themeId, files: $files) {
+    upsertedThemeFiles {
+      filename
+      size
+    }
+    userErrors {
+      filename
+      code
+      message
+    }
+  }
+}

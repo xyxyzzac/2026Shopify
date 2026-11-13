@@ -1,0 +1,282 @@
+[
+ {
+  "file": "assets/global.min.js",
+  "len": 157766,
+  "found": [
+   {
+    "line": 1,
+    "text": "const html=document.documentElement,getDir=html.getAttribute(\"dir\"),isRTL=\"rtl\"==getDir,adnmEvts={select:\"shopify:block:select\",deselect:\"shopify:block:deselect\",seSelect:\"shopify:section:select\",seDeselect:\"shopify:sect"
+   }
+  ]
+ },
+ {
+  "file": "blocks/_img_trust.liquid",
+  "len": 2805,
+  "found": [
+   {
+    "line": 48,
+    "text": "\"default\": \"visa,paypal,master,american_express,amazon_payments\","
+   },
+   {
+    "line": 49,
+    "text": "\"info\": \"Review the [list of available values](https:\\/\\/github.com\\/activemerchant\\/payment_icons\\/tree\\/master\\/app\\/assets\\/images\\/payment_icons) and copy the name of each icon that you need from that list, without t"
+   }
+  ]
+ },
+ {
+  "file": "blocks/_payment_icons.liquid",
+  "len": 1653,
+  "found": [
+   {
+    "line": 9,
+    "text": "<img loading=\"lazy\" class=\"lazyloadhdt\" src=\"https://cdn.shopify.com/s/assets/payment_icons/generic-dfdcaf09b6731ca14dd7441354c0ad8bc934184eb15ae1fda6a6b9e307675485.svg\" data-src=\"{{ image | image_url: width: 100 }}\" wid"
+   },
+   {
+    "line": 11,
+    "text": "<img loading=\"lazy\" class=\"lazyloadhdt\" src=\"{{ img | payment_type_img_url }}\" width=\"{{ img.width }}\" height=\"{{ img.height }}\"  alt=\"{{ img | replace: '_', ' ' }}\" />"
+   },
+   {
+    "line": 30,
+    "text": "\"default\": \"amazon_payments,american_express,apple_pay,bitcoin\","
+   }
+  ]
+ },
+ {
+  "file": "blocks/_product-trust-badge.liquid",
+  "len": 5232,
+  "found": [
+   {
+    "line": 86,
+    "text": "\"default\": \"amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sof"
+   },
+   {
+    "line": 87,
+    "text": "\"info\": \"Review the [list of available values](https:\\/\\/github.com\\/activemerchant\\/payment_icons\\/tree\\/master\\/app\\/assets\\/images\\/payment_icons) and copy the name of each icon that you need from that list, without t"
+   }
+  ]
+ },
+ {
+  "file": "blocks/_product_bundle.liquid",
+  "len": 12052,
+  "found": [
+   {
+    "line": 14,
+    "text": "assign complementary_products = product.metafields.shopify--discovery--product_recommendation.complementary_products.value | default: block.settings.product_list"
+   }
+  ]
+ },
+ {
+  "file": "blocks/_product_complimentary.liquid",
+  "len": 1521,
+  "found": [
+   {
+    "line": 5,
+    "text": "assign products = product.metafields.shopify--discovery--product_recommendation.complementary_products.value"
+   },
+   {
+    "line": 15,
+    "text": "{%- for product in product.metafields.shopify--discovery--product_recommendation.complementary_products.value -%}"
+   }
+  ]
+ },
+ {
+  "file": "locales/en.default.schema.json",
+  "len": 176765,
+  "found": [
+   {
+    "line": 2156,
+    "text": "\"info\": \"amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort"
+   },
+   {
+    "line": 2513,
+    "text": "\"info\": \"Customize filters with the Search & Discovery app. [Learn more](https:\\/\\/help.shopify.com\\/manual\\/online-store\\/search-and-discovery\\/filters)\""
+   },
+   {
+    "line": 2771,
+    "text": "\"info\": \"Customize filters with the Search & Discovery app. [Learn more](https:\\/\\/help.shopify.com\\/manual\\/online-store\\/search-and-discovery\\/filters)\""
+   },
+   {
+    "line": 4347,
+    "text": "\"info\": \"Using the payment methods available on your store, customers see their preferred option, like PayPal or Apple Pay. [Learn more](https:\\/\\/help.shopify.com\\/manual\\/using-themes\\/change-the-layout\\/dynamic-checko"
+   }
+  ]
+ },
+ {
+  "file": "sections/accordion.liquid",
+  "len": 15781,
+  "found": [
+   {
+    "line": 243,
+    "text": "\"default\": \"Discovery all new items\""
+   },
+   {
+    "line": 317,
+    "text": "\"title\": \"Discovery all new items\""
+   }
+  ]
+ },
+ {
+  "file": "sections/accordion_inline.liquid",
+  "len": 11411,
+  "found": [
+   {
+    "line": 75,
+    "text": "\"default\": \"Discovery all new items\""
+   }
+  ]
+ },
+ {
+  "file": "sections/cart-drawer.liquid",
+  "len": 42846,
+  "found": [
+   {
+    "line": 557,
+    "text": "\"default\": \"visa,paypal,master,american_express,amazon_payments\","
+   },
+   {
+    "line": 558,
+    "text": "\"info\": \"amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort"
+   }
+  ]
+ },
+ {
+  "file": "sections/categories-section.liquid",
+  "len": 7440,
+  "found": [
+   {
+    "line": 69,
+    "text": "\"default\": \"Discovery all new items\","
+   },
+   {
+    "line": 149,
+    "text": "\"title\": \"Discovery all new items\","
+   }
+  ]
+ },
+ {
+  "file": "sections/collections-list.liquid",
+  "len": 27894,
+  "found": [
+   {
+    "line": 784,
+    "text": "\"default\": \"Discovery all new items\""
+   }
+  ]
+ },
+ {
+  "file": "sections/featured-product.liquid",
+  "len": 8525,
+  "found": [
+   {
+    "line": 183,
+    "text": "\"svg\": \"amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,"
+   }
+  ]
+ },
+ {
+  "file": "sections/footer-group.json",
+  "len": 3942,
+  "found": [
+   {
+    "line": 81,
+    "text": "\"svg\": \"visa,paypal,master,american_express,diners_club\","
+   }
+  ]
+ },
+ {
+  "file": "sections/footer.liquid",
+  "len": 33221,
+  "found": [
+   {
+    "line": 156,
+    "text": "<img loading=\"lazy\" class=\"lazyloadhdt\" src=\"https://cdn.shopify.com/s/assets/payment_icons/generic-dfdcaf09b6731ca14dd7441354c0ad8bc934184eb15ae1fda6a6b9e307675485.svg\" data-src=\"{{ image | image_url: width: 100 }}\" wid"
+   },
+   {
+    "line": 158,
+    "text": "<img loading=\"lazy\" class=\"lazyloadhdt\" src=\"{{ img | payment_type_img_url }}\" width=\"{{ img.width }}\" height=\"{{ img.height }}\"  alt=\"{{ img | replace: '_', ' ' }}\" />"
+   },
+   {
+    "line": 365,
+    "text": "\"default\": \"amazon_payments,american_express,apple_pay,bitcoin\","
+   }
+  ]
+ },
+ {
+  "file": "sections/main-cart.liquid",
+  "len": 39913,
+  "found": [
+   {
+    "line": 776,
+    "text": "\"default\": \"visa,paypal,master,american_express,amazon_payments\","
+   },
+   {
+    "line": 777,
+    "text": "\"info\": \"Review the [list of available values](https:\\/\\/github.com\\/activemerchant\\/payment_icons\\/tree\\/master\\/app\\/assets\\/images\\/payment_icons) and copy the name of each icon that you need from that list, without t"
+   }
+  ]
+ },
+ {
+  "file": "snippets/cart-complementary.liquid",
+  "len": 5835,
+  "found": [
+   {
+    "line": 49,
+    "text": "assign shopify_product_recommendation = cart.items.first.product.metafields.shopify--discovery--product_recommendation.complementary_products.value | where: \"available\", true"
+   }
+  ]
+ },
+ {
+  "file": "snippets/product-form-bundle.liquid",
+  "len": 9730,
+  "found": [
+   {
+    "line": 33,
+    "text": "assign complementary_products = product.metafields.shopify--discovery--product_recommendation.complementary_products.value | default: section.settings.product_list"
+   }
+  ]
+ },
+ {
+  "file": "templates/cart.json",
+  "len": 8576,
+  "found": [
+   {
+    "line": 81,
+    "text": "\"svg\": \"visa,paypal,master,american_express,amazon_payments\","
+   }
+  ]
+ },
+ {
+  "file": "templates/index.json",
+  "len": 72200,
+  "found": [
+   {
+    "line": 475,
+    "text": "\"svg\": \"amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,"
+   },
+   {
+    "line": 715,
+    "text": "\"svg\": \"amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,"
+   }
+  ]
+ },
+ {
+  "file": "templates/page.men.json",
+  "len": 44748,
+  "found": [
+   {
+    "line": 1214,
+    "text": "\"text\": \"<p><strong>BUY NOW, PAY LATER WITH KLARNA</strong></p>\","
+   }
+  ]
+ },
+ {
+  "file": "templates/product.json",
+  "len": 35418,
+  "found": [
+   {
+    "line": 197,
+    "text": "\"svg\": \"visa,paypal,master,american_express\","
+   }
+  ]
+ }
+]

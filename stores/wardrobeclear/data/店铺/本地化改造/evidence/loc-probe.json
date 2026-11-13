@@ -1,0 +1,43 @@
+{
+  "fetchedAt": "2026-11-13T18:16:08.857Z",
+  "steps": {
+    "home": {
+      "status": 200,
+      "challenged": false,
+      "cookie": "_shopify_essential=:AaHWH8ZHAAEA1WPlmOri6b81LyH7eTFfJyJRJBIVbePU8a2m3OSEc0H3L98eC6lbf2hzarIWQOqeC3KwFFCTRjVQEqI:; _shopify_analytics=:AaHWH8ZUAAEAqtS8ViQp3yhO13HF0C7jyTKicxrUD5EqFBkNqKD1Yr770-zxp2lAyQhgZXjlDMPwZC_0PQ0X72mc5FQ:; _shopify_marketing=:AaHWH8ZUAAEAQbZMLug1l1-90eOfpDICd0jk0M8pvk_tdJSIcYD7aKvSKswr_Kjp5krv__VpYFfUow3zqO4QfkzFDQQ:; localization=HK; _shopify_cmp=3.AMPS_HK_f_f_90wBCRHoROC9NOwH3XeLSg%232ef63db2-1ead-4982-9f4a-3cf0d406e14b-1794593768",
+      "htmlLang": "en",
+      "hreflangs": [],
+      "shopifyLocale": "en",
+      "shopifyCurrency": "USD",
+      "hasLocalizationForm": false,
+      "hasCountryButtons": 0,
+      "hasLanguageButtons": 0,
+      "hasCurrencyInput": 0,
+      "topBar": true,
+      "footerSelector": false,
+      "shopifyRoutes": null,
+      "countriesJson": 0,
+      "bytes": 230362
+    },
+    "localeDe": {
+      "status": 200,
+      "location": null,
+      "htmlLang": "en",
+      "challenged": false
+    },
+    "countryDeCurrencyEur": {
+      "status": 200,
+      "location": null,
+      "challenged": false,
+      "cookie": "_shopify_essential=:AaHWICWbAAEAIPweGjK5EFqUX7cjfUXx0xDoVUu6IQaK7E4WLol8jh0l0diLPfNLeDU8n6QDF1Ru5ZbivFx1K5o2uM8:; _shopify_analytics=:AaHWICW8AAEAhnP3gBpMIZlL1k_c37M6P5h2gD05MaOF3i9KfL3jh-xwiB2xl2Y8Qid4lvtMXuZs5gsDwG5qhPpEw4M:; _shopify_marketing=:AaHWICW8AAEAnmRzfTuTPJP6UxMI7yAoLUlqe_zcQKnaiDUbKc4iPuWY-k8VW8FJGr8jJQIyI3YBO4fx_bPov5R83hs:; localization=DE; _shopify_cmp=3.AMPS_HK_f_f_efxkJjm8TSKWZU5jpEZuXg%23a4f3c698-6a05-435d-9da1-634a03c04654-1794593793",
+      "currency": "USD",
+      "htmlLang": "en"
+    },
+    "cartJsAfterCountryCookie": {
+      "status": 200,
+      "challenged": false,
+      "currency": "USD",
+      "total_price": 0
+    }
+  }
+}

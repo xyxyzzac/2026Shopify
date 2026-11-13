@@ -1,0 +1,63 @@
+# ---- 依赖 ----
+node_modules/
+.pnpm-store/
+.yarn/cache/
+.yarn/install-state.gz
+
+# ---- 本地环境与密钥（绝不入库） ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.jks
+*.log
+auth*.log
+*credentials*.json
+!package-lock.json
+
+# ---- 运行时 / 缓存 ----
+.cache/
+tmp/
+temp/
+*.tmp
+*.bak
+*.orig
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# ---- 客户数据（PII，按 SOP 只留在本机） ----
+stores/*/data/售后/inbox/
+stores/*/data/售后/outbox/
+stores/*/data/售后/drafts/
+stores/*/data/售后/disputes/
+stores/*/data/售后/sent.log
+stores/*/data/售后/*.log
+
+# ---- 中间产物 / 大体积快照（本地保留，不入库）----
+# 2026-11-09：把可重新拉取的 API 转储移到这里，仓库从 28 MB 降到 14 MB
+stores/*/data/_archive/*
+!data/_archive/README.md
+stores/*/data/店铺/fix/*.out.json
+stores/*/data/店铺/fix/*.stdout.json
+stores/*/data/店铺/尺寸改造/*.out.json
+*.out.json.bak
+.tools/
+# 各店密钥（绝不上库）
+stores/*/.secrets/
+
+
+# ---- 2026-11-14：大体积素材 / 主题副本 / CLI 运行时（不入库）----
+stores/*/data/images/
+stores/*/data/img-samples/
+stores/*/data/img-test/
+stores/*/data/theme/
+tools/cli/
+# Shopify CLI 本地会话（含 accessToken，绝不入库）
+**/_appdata/

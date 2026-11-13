@@ -1,0 +1,43 @@
+--- shipping-policy (before)
++++ shipping-policy (after)
+@@ -1,8 +1,8 @@
+-<p>At WardrobeClear, we ship from our warehouse in China to customers <strong>worldwide</strong>. Below is everything you need to know about processing, delivery, rates, and duties.</p>
++<p>At WardrobeClear, we ship from our warehouse in China to <strong>30 destinations</strong>: the 27 EU member states, the United Kingdom, the United States and Canada. Below is everything you need to know about processing, delivery, rates, and duties.</p>
+ <h2>Processing Time</h2>
+ <p>Orders are processed within <strong>3 business days</strong> of being placed. Once your order leaves our warehouse, you will receive a shipping confirmation email.</p>
+ <h2>Where We Ship</h2>
+-<p>We ship <strong>worldwide</strong>. Our delivery partners cover Europe, North America, Oceania, Latin America and the rest of the world. If your country or region is not offered at checkout, email <a href="mailto:support@wardrobeclear.com">support@wardrobeclear.com</a> and we will confirm availability.</p>
++<p>We ship to <strong>30 destinations</strong>: the 27 EU member states, the United Kingdom, the United States and Canada. If your country is not offered at checkout, we are not able to ship there yet.</p>
+ <h2>Shipping Rates</h2>
+ <p>We offer <strong>one shipping service: Express</strong>. The rate is based on your order total.</p>
+ <table style="width:100%">
+@@ -33,28 +33,13 @@
+ </tr>
+ <tr>
+ <td>Europe</td>
+-<td>United Kingdom, EU member states, Switzerland, Norway</td>
++<td>United Kingdom and the 27 EU member states</td>
+ <td>10–17 business days</td>
+ </tr>
+ <tr>
+ <td>North America</td>
+ <td>United States, Canada</td>
+ <td>10–15 business days</td>
+-</tr>
+-<tr>
+-<td>Oceania</td>
+-<td>Australia, New Zealand</td>
+-<td>12–20 business days</td>
+-</tr>
+-<tr>
+-<td>Latin America</td>
+-<td>Mexico, Central and South America</td>
+-<td>15–30 business days</td>
+-</tr>
+-<tr>
+-<td>Rest of the world</td>
+-<td>Asia, the Middle East, Africa and other regions</td>
+-<td>15–30 business days</td>
+ </tr>
+ </tbody>
+ </table>

@@ -1,0 +1,90 @@
+{
+ "collectedAt": "2026-11-10T08:1x:xxZ (16:1x +08)",
+ "method": "storefront public endpoints (read-only): POST /cart/add.js -> GET /cart.js -> GET /cart/shipping_rates.json?shipping_address[...]; GET / homepage",
+ "environment": "UA Chrome/131; no login; live theme MAIN=copyright-2026-11-10",
+ "checkoutRates": [
+  {
+   "cartTotalUsd": 14.99,
+   "shipping_rates": [
+    {
+     "name": "Express",
+     "price": "15.00",
+     "currency": "USD",
+     "delivery_days": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "cartTotalUsd": 29.98,
+   "shipping_rates": [
+    {
+     "name": "Express",
+     "price": "15.00",
+     "currency": "USD",
+     "delivery_days": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "cartTotalUsd": 30,
+   "shipping_rates": [
+    {
+     "name": "Express",
+     "price": "0.00",
+     "currency": "USD",
+     "delivery_days": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  {
+   "cartTotalUsd": 44.97,
+   "shipping_rates": [
+    {
+     "name": "Express",
+     "price": "0.00",
+     "currency": "USD",
+     "delivery_days": [
+      8,
+      20
+     ]
+    }
+   ]
+  }
+ ],
+ "otherCountries": {
+  "US": "Express 15.00 USD, days [8,20] (cart 14.99)",
+  "CA": "Express 15.00 USD, days [8,20] (cart 14.99)",
+  "GB": "Express 15.00 USD, days [8,20] (cart 14.99)",
+  "DE": "Express 15.00 USD, days [8,20] (cart 14.99)",
+  "SG": "[] no rates (not sellable)",
+  "CH": "[] no rates (not sellable)"
+ },
+ "interpretation": "结账实际 = 只发 Express、USD、8–20 个工作日；<$30 一律 $15.00；≥$30 免（$30.00 实测恰好免；$29.98 仍收 $15.00）。无 Standard、无 SGD、无 D27 的 $9.99/$6.99 档。",
+ "homepage200Checks": {
+  "© 2026 WardrobeClear": 1,
+  "Powered by Shopify": 1,
+  "Enjoy Free Express Shipping on orders over $30": 1,
+  "Hassle-free returns within 30 days": 1,
+  "Free shipping over order $30": 1,
+  "hdt-top-bar__cur": 2,
+  "show_currency": 0,
+  "paypal icon img alt=paypal (footer)": 1,
+  "Standard": 0
+ },
+ "blocked": "PDP 与 /products/*.json 在 16:0x–16:2x 被 Shopify 429 local_rate_limited（bot protection），未能做 PDP 前台快照；PDP 结论以已发布主题文件（Admin API 快照）为准。",
+ "rawSnapshots": {
+  "mainThemeFiles": "data/fix/v4-recon/main_*.json (published theme at time of takeover, i.e. selector-only content)",
+  "copyrightThemeFiles": "data/fix/v4-recon/copyright_*.json (published MAIN after 16:01:34 publish; identical except footer-group)",
+  "adminApiAll": "data/fix/v4-recon/recon-2026-11-10.json",
+  "pagesBodies": "data/fix/v4-recon/pages-all.json"
+ }
+}

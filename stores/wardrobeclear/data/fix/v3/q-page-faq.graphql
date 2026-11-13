@@ -1,0 +1,12 @@
+query {
+  node(id: "gid://shopify/Page/166767722729") {
+    ... on Page {
+      id
+      handle
+      title
+      isPublished
+      updatedAt
+      body
+    }
+  }
+}

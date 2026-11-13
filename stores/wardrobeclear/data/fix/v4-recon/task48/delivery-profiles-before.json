@@ -1,0 +1,330 @@
+{
+ "deliveryProfiles": {
+  "nodes": [
+   {
+    "id": "gid://shopify/DeliveryProfile/116452196585",
+    "name": "通用方案",
+    "default": true,
+    "zoneCountryCount": 31,
+    "profileLocationGroups": [
+     {
+      "locationGroup": {
+       "id": "gid://shopify/DeliveryLocationGroup/117920563433"
+      },
+      "locationGroupZones": {
+       "nodes": [
+        {
+         "zone": {
+          "id": "gid://shopify/DeliveryZone/514957082857",
+          "name": "Domestic",
+          "countries": [
+           {
+            "code": {
+             "countryCode": "SG",
+             "restOfWorld": false
+            },
+            "name": "Singapore"
+           }
+          ]
+         },
+         "methodDefinitions": {
+          "nodes": [
+           {
+            "name": "Standard",
+            "active": true,
+            "rateProvider": {
+             "__typename": "DeliveryRateDefinition",
+             "price": {
+              "amount": "6.0",
+              "currencyCode": "SGD"
+             }
+            }
+           },
+           {
+            "name": "Standard",
+            "active": true,
+            "rateProvider": {
+             "__typename": "DeliveryRateDefinition",
+             "price": {
+              "amount": "0.0",
+              "currencyCode": "SGD"
+             }
+            }
+           },
+           {
+            "name": "Express",
+            "active": true,
+            "rateProvider": {
+             "__typename": "DeliveryRateDefinition",
+             "price": {
+              "amount": "15.0",
+              "currencyCode": "SGD"
+             }
+            }
+           }
+          ]
+         }
+        },
+        {
+         "zone": {
+          "id": "gid://shopify/DeliveryZone/515371008233",
+          "name": "International",
+          "countries": [
+           {
+            "code": {
+             "countryCode": "US",
+             "restOfWorld": false
+            },
+            "name": "United States"
+           },
+           {
+            "code": {
+             "countryCode": "AT",
+             "restOfWorld": false
+            },
+            "name": "Austria"
+           },
+           {
+            "code": {
+             "countryCode": "BE",
+             "restOfWorld": false
+            },
+            "name": "Belgium"
+           },
+           {
+            "code": {
+             "countryCode": "BG",
+             "restOfWorld": false
+            },
+            "name": "Bulgaria"
+           },
+           {
+            "code": {
+             "countryCode": "CA",
+             "restOfWorld": false
+            },
+            "name": "Canada"
+           },
+           {
+            "code": {
+             "countryCode": "CY",
+             "restOfWorld": false
+            },
+            "name": "Cyprus"
+           },
+           {
+            "code": {
+             "countryCode": "CZ",
+             "restOfWorld": false
+            },
+            "name": "Czech Republic"
+           },
+           {
+            "code": {
+             "countryCode": "DE",
+             "restOfWorld": false
+            },
+            "name": "Germany"
+           },
+           {
+            "code": {
+             "countryCode": "DK",
+             "restOfWorld": false
+            },
+            "name": "Denmark"
+           },
+           {
+            "code": {
+             "countryCode": "EE",
+             "restOfWorld": false
+            },
+            "name": "Estonia"
+           },
+           {
+            "code": {
+             "countryCode": "ES",
+             "restOfWorld": false
+            },
+            "name": "Spain"
+           },
+           {
+            "code": {
+             "countryCode": "FI",
+             "restOfWorld": false
+            },
+            "name": "Finland"
+           },
+           {
+            "code": {
+             "countryCode": "FR",
+             "restOfWorld": false
+            },
+            "name": "France"
+           },
+           {
+            "code": {
+             "countryCode": "GB",
+             "restOfWorld": false
+            },
+            "name": "United Kingdom"
+           },
+           {
+            "code": {
+             "countryCode": "GR",
+             "restOfWorld": false
+            },
+            "name": "Greece"
+           },
+           {
+            "code": {
+             "countryCode": "HR",
+             "restOfWorld": false
+            },
+            "name": "Croatia"
+           },
+           {
+            "code": {
+             "countryCode": "HU",
+             "restOfWorld": false
+            },
+            "name": "Hungary"
+           },
+           {
+            "code": {
+             "countryCode": "IE",
+             "restOfWorld": false
+            },
+            "name": "Ireland"
+           },
+           {
+            "code": {
+             "countryCode": "IT",
+             "restOfWorld": false
+            },
+            "name": "Italy"
+           },
+           {
+            "code": {
+             "countryCode": "LT",
+             "restOfWorld": false
+            },
+            "name": "Lithuania"
+           },
+           {
+            "code": {
+             "countryCode": "LU",
+             "restOfWorld": false
+            },
+            "name": "Luxembourg"
+           },
+           {
+            "code": {
+             "countryCode": "LV",
+             "restOfWorld": false
+            },
+            "name": "Latvia"
+           },
+           {
+            "code": {
+             "countryCode": "MT",
+             "restOfWorld": false
+            },
+            "name": "Malta"
+           },
+           {
+            "code": {
+             "countryCode": "NL",
+             "restOfWorld": false
+            },
+            "name": "Netherlands"
+           },
+           {
+            "code": {
+             "countryCode": "PL",
+             "restOfWorld": false
+            },
+            "name": "Poland"
+           },
+           {
+            "code": {
+             "countryCode": "PT",
+             "restOfWorld": false
+            },
+            "name": "Portugal"
+           },
+           {
+            "code": {
+             "countryCode": "RO",
+             "restOfWorld": false
+            },
+            "name": "Romania"
+           },
+           {
+            "code": {
+             "countryCode": "SE",
+             "restOfWorld": false
+            },
+            "name": "Sweden"
+           },
+           {
+            "code": {
+             "countryCode": "SI",
+             "restOfWorld": false
+            },
+            "name": "Slovenia"
+           },
+           {
+            "code": {
+             "countryCode": "SK",
+             "restOfWorld": false
+            },
+            "name": "Slovakia"
+           }
+          ]
+         },
+         "methodDefinitions": {
+          "nodes": [
+           {
+            "name": "Standard",
+            "active": true,
+            "rateProvider": {
+             "__typename": "DeliveryRateDefinition",
+             "price": {
+              "amount": "4.99",
+              "currencyCode": "SGD"
+             }
+            }
+           },
+           {
+            "name": "Express",
+            "active": true,
+            "rateProvider": {
+             "__typename": "DeliveryRateDefinition",
+             "price": {
+              "amount": "25.0",
+              "currencyCode": "SGD"
+             }
+            }
+           },
+           {
+            "name": "Standard",
+            "active": true,
+            "rateProvider": {
+             "__typename": "DeliveryRateDefinition",
+             "price": {
+              "amount": "0.0",
+              "currencyCode": "SGD"
+             }
+            }
+           }
+          ]
+         }
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ }
+}

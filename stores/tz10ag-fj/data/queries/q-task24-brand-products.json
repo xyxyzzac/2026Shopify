@@ -1,0 +1,290 @@
+[
+ {
+  "id": "gid://shopify/Product/15521498267736",
+  "handle": "amberloom-curtain",
+  "title": "Glowmyx Curtain Lights",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379146862680",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx Curtain Lights",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521502953560",
+  "handle": "festilume-e2-84-a2-smart-animated-christmas-balcony-lights",
+  "title": "Glowmyx™ Smart Animated Christmas Balcony Lights",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379174158424",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx™ Smart Animated Christmas Balcony Lights",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521503084632",
+  "handle": "gastlyhumidifier-1",
+  "title": "Glowmyx Desktop Humidifier",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379175272536",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx Desktop Humidifier",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521503215704",
+  "handle": "gastlyhumidifier",
+  "title": "Glowmyx Humidifier",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379176058968",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx Humidifier",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521506558040",
+  "handle": "the-coldstart-supercar-humidifier-1",
+  "title": "Glowmyx Supercar Portable Car Air Humidifier",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379194933336",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx Supercar Portable Car Air Humidifier",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521506689112",
+  "handle": "the-coldstart-supercar-humidifier",
+  "title": "The Glowmyx Supercar Humidifier",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379195719768",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "The Glowmyx Supercar Humidifier",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521506885720",
+  "handle": "mistwyrm-the-dragon-that-guards-your-shelf",
+  "title": "Glowmyx™ - Dragon Diffuser",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379196637272",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx™ - Dragon Diffuser",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521507016792",
+  "handle": "motor-scent-1",
+  "title": "Glowmyx™ Motor Scent",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379197685848",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx™ Motor Scent",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521510031448",
+  "handle": "bdzuml-e2-84-a2-motor-scent",
+  "title": "Glowmyx™ Motor Scent",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379214168152",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx™ Motor Scent",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521510260824",
+  "handle": "tailagate-mist-scented-trucks-1",
+  "title": "Glowmyx™ Motor Scent",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379216298072",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx™ Motor Scent",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521511440472",
+  "handle": "led",
+  "title": "Glowmyx| Luces LED Inteligentes",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379223015512",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx| Luces LED Inteligentes",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521512259672",
+  "handle": "luces-navidad",
+  "title": "Glowmyx™: cortina LED de 400 luces Navideña",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379226423384",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx™: cortina LED de 400 luces Navideña",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521513078872",
+  "handle": "bdzuml-app-controlled-led-christmas-curtain-lights",
+  "title": "Glowmyx Smart LED Balcony Christmas Lights",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379230322776",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx Smart LED Balcony Christmas Lights",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521514160216",
+  "handle": "glowlume-lights",
+  "title": "Glowmyx™ — Christmas Tree LED Lights",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379234418776",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx™ — Christmas Tree LED Lights",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521515274328",
+  "handle": "bdzuml-e2-84-a2-smart-animated-christmas-balcony-lights",
+  "title": "Glowmyx™ Smart Animated Christmas Balcony Lights",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379238973528",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx™ Smart Animated Christmas Balcony Lights",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521515405400",
+  "handle": "bdzuml-e2-84-a2-christmas-light",
+  "title": "Glowmyx™ Christmas Light",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379239301208",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx™ Christmas Light",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521515536472",
+  "handle": "merryglow-christmas-sky-projector-220307684601",
+  "title": "Glowmyx™️ Christmas Sky Projector",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379239923800",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx™️ Christmas Sky Projector",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Product/15521516421208",
+  "handle": "brightmas-smart-balcony-lights",
+  "title": "Glowmyx™ Smart Balcony Lights",
+  "titleHit": true,
+  "mfs": [
+   {
+    "id": "gid://shopify/Metafield/192379243298904",
+    "ns": "global",
+    "key": "description_tag",
+    "value": "Glowmyx™ Smart Balcony Lights",
+    "type": "string",
+    "hit": true
+   }
+  ]
+ }
+]

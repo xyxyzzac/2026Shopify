@@ -1,0 +1,21 @@
+mutation AddSGToMarketRollback($id: ID!, $input: MarketUpdateInput!) {
+  marketUpdate(id: $id, input: $input) {
+    market {
+      id
+      name
+      handle
+      regions(first: 60) {
+        nodes {
+          ... on MarketRegionCountry {
+            code
+          }
+        }
+      }
+    }
+    userErrors {
+      field
+      message
+      code
+    }
+  }
+}

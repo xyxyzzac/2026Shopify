@@ -1,0 +1,79 @@
+
+{%- assign flag_currency = true -%}
+{%- if settings.currency_type == "1" -%}
+  <hdt-popover class="hdt-popover-currencies hdt-popover hdt-dropdown hdt-hidden hdt-text-start hdt-current-scrollbar hdt-flag-size-sm" id="popover-countries" placement="bottom" color-scheme="{{ settings.color_scheme_dialog }}" config='{ "closeRichlistSelect": true }'>
+    <style>
+      .hdt-fixed-localization{min-width:208px;padding:8px 0}
+      .hdt-fixed-localization a{display:flex;align-items:center;gap:8px;padding:8px 16px;font-size:13px;line-height:1.4;color:inherit;text-decoration:none;white-space:nowrap}
+      .hdt-fixed-localization a:hover{background:rgb(var(--color-foreground) / .06)}
+      .hdt-fixed-localization a[aria-current="true"]{font-weight:600}
+      .hdt-fixed-localization a img{width:18px;height:auto;flex:none}
+      .hdt-fixed-localization--currency{min-width:184px}
+      @media (max-width:767px){.hdt-fixed-localization{min-width:200px}.hdt-fixed-localization a{padding:10px 16px;font-size:13px}}
+    </style>
+    {%- liquid
+      assign current_country = localization.country.iso_code
+      assign eu_codes = "AT,BE,BG,HR,CY,CZ,DK,EE,FI,FR,DE,GR,HU,IE,IT,LV,LT,LU,MT,NL,PL,PT,RO,SK,SI,ES,SE" | split: ","
+      assign is_eu = false
+      if eu_codes contains current_country
+        assign is_eu = true
+      endif
+    -%}
+    <div class="hdt-fixed-localization" role="listbox" aria-label="Country/region">
+      <a href="{{ request.path }}?country=US" role="option" aria-current="{% if current_country == 'US' %}true{% else %}false{% endif %}">
+        <img src="//cdn.shopify.com/static/images/flags/us.svg" alt="United States" loading="lazy"><span>United States</span>
+      </a>
+      <a href="{{ request.path }}?country=CA" role="option" aria-current="{% if current_country == 'CA' %}true{% else %}false{% endif %}">
+        <img src="//cdn.shopify.com/static/images/flags/ca.svg" alt="Canada" loading="lazy"><span>Canada</span>
+      </a>
+      <a href="{{ request.path }}?country=GB" role="option" aria-current="{% if current_country == 'GB' %}true{% else %}false{% endif %}">
+        <img src="//cdn.shopify.com/static/images/flags/gb.svg" alt="United Kingdom" loading="lazy"><span>United Kingdom</span>
+      </a>
+      <a href="{{ request.path }}?country=DE" role="option" aria-current="{% if is_eu %}true{% else %}false{% endif %}">
+        <img src="//cdn.shopify.com/static/images/flags/eu.svg" alt="Europe (EU27)" loading="lazy"><span>Europe (EU27)</span>
+      </a>
+    </div>
+  </hdt-popover>
+
+  <hdt-popover class="hdt-popover-currency hdt-popover hdt-dropdown hdt-hidden hdt-text-start hdt-current-scrollbar" id="popover-currency" placement="bottom" color-scheme="{{ settings.color_scheme_dialog }}" config='{ "closeRichlistSelect": true }'>
+    {%- assign current_currency = localization.country.currency.iso_code -%}
+    <div class="hdt-fixed-localization hdt-fixed-localization--currency" role="listbox" aria-label="Currency">
+      <a href="{{ request.path }}?country=US" role="option" aria-current="{% if current_currency == 'USD' %}true{% else %}false{% endif %}"><span>USD · US Dollar</span></a>
+      <a href="{{ request.path }}?country=DE" role="option" aria-current="{% if current_currency == 'EUR' %}true{% else %}false{% endif %}"><span>EUR · Euro</span></a>
+      <a href="{{ request.path }}?country=CA" role="option" aria-current="{% if current_currency == 'CAD' %}true{% else %}false{% endif %}"><span>CAD · Canadian Dollar</span></a>
+      <a href="{{ request.path }}?country=GB" role="option" aria-current="{% if current_currency == 'GBP' %}true{% else %}false{% endif %}"><span>GBP · British Pound</span></a>
+    </div>
+  </hdt-popover>
+{%- else -%}
+  {%- assign supported_codes = settings.supported_currencies | newline_to_br | split: '<br />' -%}
+  {%- capture dropdown -%}
+    {%- for code in supported_codes -%}
+      {%- liquid
+        assign array_money = code | split: '-'
+        assign data_currency = array_money | first | upcase | strip | remove: ' '
+        assign name_money = array_money | last | strip
+      -%}
+      {%- if settings.auto_currency and forloop.first -%}
+        <button class="hdt-item-auto wait" name="country_code" data-name="{{ data_currency }}" role="option" value="{{ data_currency }}" aria-selected="">
+          {%- if flag_currency %}<img width="30" height="22.5" class="hdt-flag hdt-relative" src="//cdn.shopify.com/static/images/flags/{{ name_money | slice: 0, 2 | downcase }}.svg" alt="{{ name_money }}" loading="lazy">{%- endif -%}
+          <span>{{ name_money }}</span>
+        </button>
+      {%- endif -%}
+      <button role="option" name="country_code" data-name="{{ data_currency }}" value="{{ data_currency }}" aria-selected="{% if data_currency == cart.currency.iso_code %}true{% else %}false{% endif %}">
+        {%- if flag_currency %}<img width="30" height="22.5" class="hdt-flag hdt-relative" src="//cdn.shopify.com/static/images/flags/{{ name_money | slice: 0, 2 | downcase }}.svg" alt="{{ name_money }}" loading="lazy">{%- endif -%}
+        <span>{{ name_money }}</span>
+      </button>
+    {%- endfor -%}
+  {%- endcapture -%}
+  <hdt-popover class="hdt-popover-currencies hdt-popover hdt-dropdown hdt-hidden hdt-text-start hdt-current-scrollbar hdt-flag-size-sm" id="popover-currencies" placement="bottom" color-scheme="{{ settings.color_scheme_dialog }}" config='{ "closeRichlistSelect": true }'>
+    {%- if supported_codes.size > 9 -%}
+    <country-filter>
+      <input type="search" class="hdt-country_filter hdt-input" value placeholder="Search" name="country_filter">
+    </country-filter>
+  {%- endif -%}
+    <hdt-richlist role="listbox" selected="">
+      {{- dropdown -}}
+    </hdt-richlist>
+  </hdt-popover>
+{%- endif -%}
+{% comment %} end popover currencies {% endcomment %}

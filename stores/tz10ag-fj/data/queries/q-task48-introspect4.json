@@ -1,0 +1,1 @@
+{"data":{"a":{"kind":"OBJECT","fields":[{"name":"countryCode"},{"name":"restOfWorld"}],"possibleTypes":null}},"extensions":{"cost":{"requestedQueryCost":4,"actualQueryCost":2,"throttleStatus":{"maximumAvailable":2000.0,"currentlyAvailable":1998,"restoreRate":100.0}}}}

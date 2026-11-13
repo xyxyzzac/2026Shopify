@@ -1,0 +1,53 @@
+{
+  "data": {
+    "a": {
+      "inputFields": [
+        {
+          "name": "companyLocationsCondition",
+          "type": {
+            "kind": "INPUT_OBJECT",
+            "name": "MarketConditionsCompanyLocationsInput",
+            "ofType": null
+          }
+        },
+        {
+          "name": "locationsCondition",
+          "type": {
+            "kind": "INPUT_OBJECT",
+            "name": "MarketConditionsLocationsInput",
+            "ofType": null
+          }
+        },
+        {
+          "name": "regionsCondition",
+          "type": {
+            "kind": "INPUT_OBJECT",
+            "name": "MarketConditionsRegionsInput",
+            "ofType": null
+          }
+        },
+        {
+          "name": "channelsCondition",
+          "type": {
+            "kind": "INPUT_OBJECT",
+            "name": "MarketConditionsChannelsInput",
+            "ofType": null
+          }
+        }
+      ]
+    },
+    "b": null,
+    "c": null
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 10,
+      "actualQueryCost": 3,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1997,
+        "restoreRate": 100
+      }
+    }
+  }
+}

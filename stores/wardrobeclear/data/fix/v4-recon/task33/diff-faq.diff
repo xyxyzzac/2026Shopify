@@ -1,0 +1,17 @@
+--- faq (before)
++++ faq (after)
+@@ -2,12 +2,12 @@
+ <p>Each product page lists the material, colours, and available sizes we have verified with our supplier. Our detailed size charts are currently being confirmed with our factory. If you need exact measurements for a specific item before ordering, email <a href="mailto:support@wardrobeclear.com">support@wardrobeclear.com</a> with the product name and size, and we will send you the measurements.</p>
+ 
+ <h2>Shipping</h2>
+-<p>We ship from our warehouse in China to customers <strong>worldwide</strong>.</p>
++<p>We ship from our warehouse in China to <strong>30 destinations</strong>: the 27 EU member states, the United Kingdom, the United States and Canada.</p>
+ <ul>
+   <li>
+ <strong>Processing:</strong> 3 business days</li>
+   <li>
+-<strong>Delivery:</strong> Europe 10–17, North America 10–15, Oceania 12–20, Latin America 15–30, and the rest of the world 15–30 business days after dispatch</li>
++<strong>Delivery:</strong> Europe (UK and the EU 27) 10–17 business days; North America (US, Canada) 10–15 business days after dispatch</li>
+ </ul>
+ <p>We offer <strong>Express shipping only</strong>. All charges are in <strong>USD</strong>: <strong>$6.99</strong> for orders of $0.01–$29.99, and <strong>free</strong> for orders of $30.00 or more. For full details, see our <a href="/pages/shipping-policy">Shipping Policy</a>.</p>
+ 

@@ -1,0 +1,29 @@
+{
+ "total": 194,
+ "median": 29.99,
+ "changed": 34,
+ "curSum": 3784.1499999999983,
+ "aSum": 3785.6599999999944,
+ "bSum": 3800.6599999999944,
+ "aDelta": 1.5099999999961256,
+ "bDelta": 16.509999999996126,
+ "maxChgA": 5.889281507656065,
+ "maxChgAHandle": "qingsong1-amz-b0bjzs9nmv",
+ "flagged": [
+  {
+   "handle": "indian-shelf-teardrop-glass-ornaments-clear-crystals-hanging-table-centerpieces-3-b0b525fvyp",
+   "price": 1681,
+   "flags": "HIGH_PRICE_CHECK"
+  },
+  {
+   "handle": "lot-de-6-grandes-d-c3-a9corations-de-no-c3-abl-en-verre-mercure-de-10-2-cm-avec-n-c5-93ud-en-velours-c3-a0-suspendre-d-c3-a9coration-vintage-pour-sapin-de-no-c3-abl-vert-b0fjm1fc13",
+   "price": 0,
+   "flags": "ZERO_PRICE"
+  },
+  {
+   "handle": "mini-jerry-can-diffuser-remote-control-aroma-oil-bundle-2",
+   "price": 0,
+   "flags": "ZERO_PRICE"
+  }
+ ]
+}

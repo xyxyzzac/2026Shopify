@@ -1,0 +1,4 @@
+query {
+  markets(first: 20) { nodes { id name handle primary status conditions { regionsCondition { regions(first: 100) { nodes { __typename ... on MarketRegionCountry { code name } } } } } } }
+  deliveryProfiles(first: 10) { nodes { id name default zoneCountryCount profileLocationGroups { countriesInAnyZone { country { code { countryCode restOfWorld } name } zone } locationGroupZones(first: 20) { nodes { zone { id name countries { code { countryCode restOfWorld } name } } } } } } }
+}

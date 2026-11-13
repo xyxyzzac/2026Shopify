@@ -1,0 +1,10 @@
+query {
+  products(first: 50) {
+    nodes {
+      handle
+      priceRangeV2 { minVariantPrice { amount } maxVariantPrice { amount } }
+      variantsCount { count }
+      options { name values }
+    }
+  }
+}

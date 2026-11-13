@@ -1,0 +1,12 @@
+query ThemeFileList($id: ID!) {
+  theme(id: $id) {
+    id
+    name
+    role
+    updatedAt
+    files(first: 250) {
+      nodes { filename size }
+      userErrors { filename code }
+    }
+  }
+}

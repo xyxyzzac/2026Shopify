@@ -1,0 +1,40 @@
+{
+ "data": {
+  "themeFilesUpsert": {
+   "upsertedThemeFiles": [
+    {
+     "filename": "sections/header-group.json",
+     "size": "6143"
+    },
+    {
+     "filename": "templates/index.json",
+     "size": "72010"
+    },
+    {
+     "filename": "templates/product.json",
+     "size": "17303"
+    },
+    {
+     "filename": "templates/cart.json",
+     "size": "4997"
+    },
+    {
+     "filename": "templates/product.only_config.json",
+     "size": "6375"
+    }
+   ],
+   "userErrors": []
+  }
+ },
+ "extensions": {
+  "cost": {
+   "requestedQueryCost": 10,
+   "actualQueryCost": 10,
+   "throttleStatus": {
+    "maximumAvailable": 2000,
+    "currentlyAvailable": 1990,
+    "restoreRate": 100
+   }
+  }
+ }
+}

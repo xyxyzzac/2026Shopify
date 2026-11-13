@@ -1,0 +1,29 @@
+{%- comment -%}
+  wc-ops draft 2026-11-14 | task-7 | 语言选择器（原生 localization 表单）
+  放置：header top-bar 的 html 区 / 或 footer；与 03 的国家-货币按钮同一 .hdt-loc-group。
+  前置：后台 Settings > Languages 已发布 >=2 种语言（Translate & Adapt），否则不渲染。
+  验收：切换后 URL 变 /de，<html lang> 变 de；手动选择后 04 的 JS 不再抢回。
+{%- endcomment -%}
+{%- if localization.available_languages.size > 1 -%}
+  <div class="wc-loc-lang" data-wc-loc="lang">
+    <form method="post" action="/localization" id="wc-locale-form" accept-charset="UTF-8">
+      <input type="hidden" name="form_type" value="localization">
+      <input type="hidden" name="utf8" value="&#x2713;">
+      <input type="hidden" name="_method" value="put">
+      <input type="hidden" name="return_to" value="{{ request.path }}">
+      {%- for language in localization.available_languages -%}
+        <button type="submit" name="locale_code" value="{{ language.iso_code }}"
+          class="wc-loc-lang__btn{% if language.iso_code == localization.language.iso_code %} is-current{% endif %}"
+          {% if language.iso_code == localization.language.iso_code %}aria-current="true"{% endif %}>
+          {{ language.endonym_name | capitalize }}
+        </button>
+      {%- endfor -%}
+    </form>
+  </div>
+  <style>
+    .wc-loc-lang form{display:inline-flex;align-items:center;gap:.4rem}
+    .wc-loc-lang__btn{background:transparent;border:0;padding:0;cursor:pointer;font-size:var(--text-base);white-space:nowrap}
+    .wc-loc-lang__btn+.wc-loc-lang__btn{margin-inline-start:1.2rem;padding-inline-start:1.2rem;border-inline-start:.1rem solid rgb(var(--color-line-border))}
+    .wc-loc-lang__btn.is-current{font-weight:600}
+  </style>
+{%- endif -%}

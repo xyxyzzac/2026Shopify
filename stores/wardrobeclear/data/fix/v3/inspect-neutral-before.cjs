@@ -1,0 +1,31 @@
+const fs=require('fs');const path=require('path');
+const dir='stores/wardrobeclear/data/fix/v3/theme-neutral-before/';
+function load(fn){const t=fs.readFileSync(dir+fn,'utf8');const i=t.indexOf('*/');const s=t.indexOf('{',i);return {prefix:t.slice(0,s),json:JSON.parse(t.slice(s))};}
+const h=load('sections__header-group.json');
+console.log('announcements:',JSON.stringify(Object.entries(h.json.sections.announcement_bar_eyVba7.blocks).map(([k,v])=>[k,v.settings.text])));
+console.log('header group order:',JSON.stringify(h.json.order),'| sections:',Object.keys(h.json.sections).join(','));
+const idx=load('templates__index.json');
+const ib=idx.json.sections.icon_box_dcE8bR;
+console.log('icon_box disabled?',ib.disabled||false,'| blocks:',Object.keys(ib.blocks).join(','));
+console.log('icon heading:',JSON.stringify(ib.blocks.heading_V6rFfg.settings.heading));
+console.log('icon text:',JSON.stringify(ib.blocks.text_bHiXMW.settings.text));
+const p=load('templates__product.json');
+const g=p.json.sections['main-product'].blocks.group_product_rjwCiM;
+console.log('\nPDP block keys:',Object.keys(g.blocks).join(','));
+for(const k of ['custom_liquid_WpKrUN','delivery_return_jwgTaG','product_trust_badge_V8a7Hy'])console.log(k,'exists',!!g.blocks[k]);
+console.log('progress liquid startswith:',JSON.stringify((g.blocks.custom_liquid_WpKrUN.settings.liquid||'').slice(0,120)));
+console.log('progress liquid contains standard:',(g.blocks.custom_liquid_WpKrUN.settings.liquid.match(/standard/gi)||[]).length,'| contains amount:',(g.blocks.custom_liquid_WpKrUN.settings.liquid.match(/amount_remaining|\$\{\{/g)||[]).length);
+console.log('delivery:',JSON.stringify(g.blocks.delivery_return_jwgTaG.settings.content_devivery));
+console.log('trust svg:',JSON.stringify(g.blocks.product_trust_badge_V8a7Hy.settings.svg));
+const extra=g.blocks.product_extra_link_n7Vykn;
+console.log('extra link blocks:',Object.keys(extra?extra.blocks||{}:{}).join(','));
+if(extra&&extra.blocks.product_delivery_return_YGMXYQ)console.log('delivery_return page_delivery:',JSON.stringify(extra.blocks.product_delivery_return_YGMXYQ.settings.page_delivery));
+const c=load('templates__cart.json');
+console.log('\ncart sections:',Object.keys(c.json.sections).join(','),'| order:',JSON.stringify(c.json.order));
+console.log('cart use_countdown_cart:',c.json.sections.main.settings.use_countdown_cart);
+console.log('cart main blocks:',Object.keys(c.json.sections.main.blocks).join(','));
+for(const [k,v] of Object.entries(c.json.sections.main.blocks)){if(v.type==='img_trust')console.log('img_trust',k,'svg',JSON.stringify(v.settings.svg));}
+const q=load('templates__product.only_config.json');
+const qc=q.json.sections['main-quick-view'].blocks.quickview_content_NrghkX;
+console.log('\nquickview blocks:',Object.keys(qc.blocks).join(','));
+console.log('quickview order:',JSON.stringify(qc.block_order));

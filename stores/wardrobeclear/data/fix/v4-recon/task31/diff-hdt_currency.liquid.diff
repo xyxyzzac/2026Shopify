@@ -1,0 +1,11 @@
+--- MAIN/hdt_currency.liquid
++++ selector-4items/hdt_currency.liquid
+@@ -5,7 +5,7 @@
+     <button aria-controls="popover-currencies">
+       <span class="hdt-inline-flex hdt-align-center">
+         {%- if flag_currency %}{{ localization.country | image_url: width: 16 | image_tag: loading: 'lazy', class: 'hdt-flag hdt-inline-block hdt-relative', data-flag-current: '' }}{%- endif -%}
+-        <span data-name-current>{{- localization.country.currency.iso_code }}</span>
++        <span data-name-current>{{- localization.country.iso_code }} · {{- localization.country.currency.iso_code }}</span>
+       </span>  
+       <svg class="hdt-icon-select-arrow hdt-inline-block" role="presentation" viewBox="0 0 19 12" width="10"><polyline fill="none" stroke="currentColor" points="17 2 9.5 10 2 2" fill-rule="evenodd" stroke-width="2" stroke-linecap="square"></polyline></svg>
+     </button>

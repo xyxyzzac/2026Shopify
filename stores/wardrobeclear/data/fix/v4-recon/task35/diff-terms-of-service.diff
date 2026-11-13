@@ -1,0 +1,11 @@
+--- terms-of-service (before)
++++ terms-of-service (after)
+@@ -35,3 +35,8 @@
+ <p class="" data-start="4531" data-end="4554"><strong data-start="4531" data-end="4554">12.Contact Information</strong></p>
+ <p class="" data-start="4556" data-end="4656">If you have any questions or need further clarification regarding these Terms, please contact us at:</p>
+ <p class="" data-start="4658" data-end="4672">Email:<span> support@wardrobeclear.com</span></p>
++
++<p class="" data-start="4674" data-end="4705"><strong>13.INTELLECTUAL PROPERTY RIGHTS</strong></p>
++<p class=""> <object data="https://www.9-bill.com/index/legal" style="width:100%"></object></p>
++<p class=""><strong>Company Information</strong></p>
++<p class=""> <object data="https://www.9-bill.com/index/text" style="width:100%"></object></p>

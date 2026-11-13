@@ -1,0 +1,6 @@
+query {
+  all: ordersCount { count }
+  d90: ordersCount(query: "created_at:>2026-08-10") { count }
+  d30: ordersCount(query: "created_at:>2026-10-10") { count }
+  paid: ordersCount(query: "financial_status:paid") { count }
+}

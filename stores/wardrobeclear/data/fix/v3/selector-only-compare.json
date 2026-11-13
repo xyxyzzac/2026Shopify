@@ -1,0 +1,39 @@
+{
+ "mainTheme": {
+  "id": "gid://shopify/OnlineStoreTheme/189955801321",
+  "name": "fix-2026-11-08",
+  "role": "MAIN",
+  "updatedAt": "2026-11-08T15:01:09Z"
+ },
+ "newThemeId": "gid://shopify/OnlineStoreTheme/190024319209",
+ "totalMain": 459,
+ "totalNew": 459,
+ "common": 459,
+ "identical": 457,
+ "differing": [
+  {
+   "filename": "sections/footer-group.json",
+   "main": {
+    "size": 3633,
+    "sha256": "49252369861cac542c0afa859b843bab3b1fe848f12e57495f88263bd61e02a8"
+   },
+   "now": {
+    "size": 3635,
+    "sha256": "655cfddae1892591a4b1f5c75921de2f4cce3415aa761fb404c9f400419ff7cf"
+   }
+  },
+  {
+   "filename": "sections/header-group.json",
+   "main": {
+    "size": 5498,
+    "sha256": "66351489017dff069f6ba4957eb1e5b370b82dc0d0f08ad560cf7233adbcd8f4"
+   },
+   "now": {
+    "size": 6098,
+    "sha256": "77b254df9ef19f67bbe39c57df56f9a2b55e153ab08f68dacd4610fec36cbf51"
+   }
+  }
+ ],
+ "onlyInMain": [],
+ "onlyInNew": []
+}

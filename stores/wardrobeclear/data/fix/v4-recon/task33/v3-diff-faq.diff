@@ -1,0 +1,11 @@
+--- faq (before)
++++ faq (after)
+@@ -7,7 +7,7 @@
+   <li>
+ <strong>Processing:</strong> 3 business days</li>
+   <li>
+-<strong>Delivery:</strong> Europe (UK and the EU 27) 10–17 business days; North America (US, Canada) 10–15 business days after dispatch</li>
++<strong>Delivery:</strong> United States 8–20, Canada 8–20, Europe (UK and the EU 27) 8–20 business days after dispatch</li>
+ </ul>
+ <p>We offer <strong>Express shipping only</strong>. All charges are in <strong>USD</strong>: <strong>$6.99</strong> for orders of $0.01–$29.99, and <strong>free</strong> for orders of $30.00 or more. For full details, see our <a href="/pages/shipping-policy">Shipping Policy</a>.</p>
+ 

@@ -1,0 +1,14 @@
+{
+ "product": {
+  "status": 200,
+  "len": 246384,
+  "title": "\n      Glomyx™ Christmas Light\n &ndash; glomyx",
+  "hreflang": [],
+  "langLinks": [
+   "https://shopify.com/86649471064/account?locale=en&region_country=SG&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ0ejEwYWctZmoubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk0OTE1MTc4LCJuYmYiOjE3OTQzMTAzNzh9.c8f3otYEWvXh-Sj20sojiOEbGFmY9ikp8LlQPvgGo9c",
+   "https://glomyx.com/customer_authentication/redirect?locale=en&region_country=SG"
+  ],
+  "hasLanguageWrap": true,
+  "deStrings": []
+ }
+}

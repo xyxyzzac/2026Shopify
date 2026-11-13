@@ -1,0 +1,5 @@
+query {
+  m: __type(name: "MarketUserErrorCode") { enumValues(includeDeprecated: true) { name description } }
+  h: __type(name: "MarketStatus") { enumValues { name description } }
+  mt: __type(name: "MarketType") { enumValues { name description } }
+}

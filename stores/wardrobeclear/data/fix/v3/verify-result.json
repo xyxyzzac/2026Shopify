@@ -1,0 +1,14 @@
+{
+  "ftp": {
+    "bannedHits": {},
+    "requiredMiss": [],
+    "changedSections": [
+      "Shipping",
+      "Contact"
+    ],
+    "missingSections": [],
+    "addedSections": [],
+    "beforeLen": 2581,
+    "afterLen": 2385
+  }
+}

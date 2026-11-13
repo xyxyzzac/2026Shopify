@@ -1,0 +1,7 @@
+query {
+  product(id: "gid://shopify/Product/15454997283049") {
+    priceRangeV2 { minVariantPrice { amount currencyCode } maxVariantPrice { amount } }
+    variantsCount { count }
+    variants(first: 250) { nodes { price selectedOptions { name value } } }
+  }
+}

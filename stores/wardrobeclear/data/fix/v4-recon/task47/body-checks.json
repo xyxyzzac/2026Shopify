@@ -1,0 +1,26 @@
+{
+ "terms": {
+  "contract": true,
+  "governing": true,
+  "oldEligibility": 0,
+  "oldAccount": 0,
+  "price699": 0,
+  "entityAsUs": 0
+ },
+ "refund": {
+  "window30": 3,
+  "refund10": 1,
+  "price699": 0,
+  "express": 0,
+  "oldDuties": 0
+ },
+ "shipping": {
+  "usd": true,
+  "threshold": true,
+  "eur": true,
+  "gbp": true,
+  "cad": true,
+  "approx": true,
+  "express": true
+ }
+}

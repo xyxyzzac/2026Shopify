@@ -1,0 +1,1 @@
+{ shop { currencyCode enabledPresentmentCurrencies shipsToCountries countriesInShippingZones { countryCodes } } markets(first: 20) { nodes { id name handle status primary } } deliveryProfiles(first: 5) { nodes { id name default zoneCountryCount productVariantsCount { count } } } }

@@ -1,0 +1,1 @@
+{ products(first: 3) { nodes { id title variants(first: 2) { nodes { id sku price weight { value unit } } } } } }

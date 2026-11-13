@@ -1,0 +1,26 @@
+{
+ "data": {
+  "themeFilesUpsert": {
+   "upsertedThemeFiles": [
+    {
+     "filename": "snippets/popover-currencies.liquid"
+    },
+    {
+     "filename": "snippets/hdt_currency.liquid"
+    }
+   ],
+   "userErrors": []
+  }
+ },
+ "extensions": {
+  "cost": {
+   "requestedQueryCost": 10,
+   "actualQueryCost": 10,
+   "throttleStatus": {
+    "maximumAvailable": 2000,
+    "currentlyAvailable": 1990,
+    "restoreRate": 100
+   }
+  }
+ }
+}

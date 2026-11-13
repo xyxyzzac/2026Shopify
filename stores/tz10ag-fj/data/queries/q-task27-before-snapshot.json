@@ -1,0 +1,215 @@
+{
+ "createdAt": "2026-11-10T10:44:38.001Z",
+ "note": "handle 改前快照（来源：18:29 q-task27-baseline.json oldSnapshot，当时 handle 仍为 bdzuml；change-result 记录改后）",
+ "products": [
+  {
+   "id": "gid://shopify/Product/15521510031448",
+   "oldHandle": "bdzuml-e2-84-a2-motor-scent",
+   "newHandle": "glomyx-e2-84-a2-motor-scent",
+   "title": "Glomyx™ Motor Scent",
+   "status": "ACTIVE",
+   "oldOnlineStoreUrl": "https://glomyx.com/products/bdzuml-e2-84-a2-motor-scent",
+   "variantsCount": 51,
+   "media": [
+    {
+     "id": "gid://shopify/ProductImage/53522668781656",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/hf-20261016-162023-146ac201-ab77-4067-b595-3ef6933ea4ca-1296x.webp?v=1794037009",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522668814424",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Red-Bull-F1.webp?v=1794037009",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522668847192",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/hf-20261016-162024-aa248474-5fcc-4174-822d-0b0379d8928f-1296x.webp?v=1794037009",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522668879960",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/hf-20261016-162019-392ed11d-3888-4eab-96fc-b6afde7b9a99-1296x.webp?v=1794037009",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522668912728",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/hf-20261018-123240-62915093-3f70-4d93-8796-4b485c5392ff-1296x.webp?v=1794037009",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522668945496",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/hf-20261018-123240-4a1d9a23-99ad-4e52-b3a7-f03c6931d11d-1296x.webp?v=1794037009",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522668978264",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/hf-20261016-162024-a7c70ba5-27f4-4c69-9687-c070786bce5c-1296x.webp?v=1794037009",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522669011032",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/hf-20261016-162019-d8ec1b6a-a220-441e-8c75-090fbdbdd1b5-1296x.webp?v=1794037009",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522669043800",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/hf-20261016-162022-17a0748e-30e3-49ba-9ad9-0a1689609a64-1296x.webp?v=1794037009",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522669076568",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/hf-20261016-162025-226d1805-d97f-4f52-994e-7d72fc42ff10-1296x.webp?v=1794037009",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522669109336",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/hf-20261019-200741-16277950-07e4-4c3d-9f77-9abdb34a8176-1296x.webp?v=1794037009",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522669142104",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/hf-20261016-162023-2295f7fd-7665-45af-af4b-7079bd8c655e-1296x.webp?v=1794037009",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522669174872",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/hf-20261016-162019-c3c0eaaf-fbe8-478e-9a1b-0549a0701fda-1296x.webp?v=1794037009",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522669207640",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/hf-20261016-174822-26dccdc2-845e-40ff-9880-c645494c670f-1296x.webp?v=1794037009",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522669240408",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/hf-20261016-174822-be454b19-5340-4762-9ef9-8aab3c93723e-1296x.webp?v=1794037009",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522669273176",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/hf-20261016-162020-49ffa73e-e32f-4874-996d-37422d7c4925-1296x.webp?v=1794037009",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522669305944",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ms-b-pink-gt3-6c99e6ee-a04d-45cd-bf29-94880ca8b1de-1296x.webp?v=1794037009",
+     "altText": ""
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/15521513078872",
+   "oldHandle": "bdzuml-app-controlled-led-christmas-curtain-lights",
+   "newHandle": "glomyx-app-controlled-led-christmas-curtain-lights",
+   "title": "Glomyx Smart LED Balcony Christmas Lights",
+   "status": "ACTIVE",
+   "oldOnlineStoreUrl": "https://glomyx.com/products/bdzuml-app-controlled-led-christmas-curtain-lights",
+   "variantsCount": 3,
+   "media": [
+    {
+     "id": "gid://shopify/ProductImage/53522692210776",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-oruva-reference-02-b1bda2e7-f337-45c7-a27d-f25a695ae4f5.png?v=1794037042",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522692243544",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-led-logo-free-3.png?v=1794037043",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522692276312",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-oruva-reference-04-60af639b-7b82-4fd1-90f0-170a72b361ef.png?v=1794037042",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522692309080",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-oruva-reference-05-29c56c19-4491-4be5-a0ed-d265c29464d0.png?v=1794037042",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522692341848",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM_665b3794-a014-45a2-8124-5139bf90426a.png?v=1794037043",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522692374616",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-led-logo-free-7.png?v=1794037042",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522692407384",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM_19433bc6-d646-4299-8052-14fc5fd795d9.png?v=1794037042",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522692440152",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM_30517b8d-7c46-4a0f-bc0e-4dd9a4a37892.png?v=1794037043",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522692472920",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-oruva-app-control-demo-c80ef3d2-d64b-4eba-aef7-c9f3c5639216.gif?v=1794037042",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522692505688",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/cxacxc-oruva-installation-demo-e54fd1eb-1e2b-4985-b5aa-6652c000c816.gif?v=1794037042",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522692538456",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/a8de91f9e163472bada9c58c1cbce1ad.gif?v=1794037042",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522692571224",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/549f1f5f07104e12a5022a4a4fd92f34.png?v=1794037042",
+     "altText": ""
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/15521515274328",
+   "oldHandle": "bdzuml-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "newHandle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "title": "Glomyx™ Smart Animated Christmas Balcony Lights",
+   "status": "ACTIVE",
+   "oldOnlineStoreUrl": "https://glomyx.com/products/bdzuml-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "variantsCount": 3,
+   "media": [
+    {
+     "id": "gid://shopify/ProductImage/53522707284056",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM_167c63d6-a938-48df-83a3-bd2f72650743.png?v=1794037069",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522707382360",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM_4d2c1aaa-1a07-4711-bd4b-d20f73e0b7ca.png?v=1794037069",
+     "altText": ""
+    },
+    {
+     "id": "gid://shopify/ProductImage/53522707415128",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM_84198b4e-8619-4bf3-a9d0-7adc450d1132.png?v=1794037068",
+     "altText": ""
+    }
+   ]
+  },
+  {
+   "id": "gid://shopify/Product/15521515405400",
+   "oldHandle": "bdzuml-e2-84-a2-christmas-light",
+   "newHandle": "glomyx-e2-84-a2-christmas-light",
+   "title": "Glomyx™ Christmas Light",
+   "status": "ACTIVE",
+   "oldOnlineStoreUrl": "https://glomyx.com/products/bdzuml-e2-84-a2-christmas-light",
+   "variantsCount": 3,
+   "media": [
+    {
+     "id": "gid://shopify/ProductImage/53522708136024",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/05-hf-20260916-213740-8b5f0ae5-9131-4ae3-b40d-5a8b19c08c55.png?v=1794037070",
+     "altText": ""
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "staged": {
+  "url": "https://shopify-staged-uploads.storage.googleapis.com/",
+  "resourceUrl": "https://shopify-staged-uploads.storage.googleapis.com/tmp/86649471064/files/1bd55adc-e7ef-44c4-ab97-bb9d9a886663/glomyx-favicon-20261110.png"
+ },
+ "uploadStatus": 201,
+ "create": {
+  "fileCreate": {
+   "files": [
+    {
+     "id": "gid://shopify/MediaImage/47024401842264",
+     "alt": "Glomyx favicon",
+     "fileStatus": "UPLOADED",
+     "image": null
+    }
+   ],
+   "userErrors": []
+  }
+ }
+}

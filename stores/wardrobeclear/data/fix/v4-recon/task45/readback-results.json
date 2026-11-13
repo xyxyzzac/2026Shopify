@@ -1,0 +1,86 @@
+[
+ {
+  "handle": "terms-of-service",
+  "userErrors": [],
+  "updatedAt": "2026-11-11T17:47:26Z",
+  "readback": {
+   "identical": true,
+   "startsStyle": true,
+   "hasOpPage": true,
+   "endsDiv": true,
+   "chars": 8998,
+   "sha": "53c116e7bc5e4f3c",
+   "updatedAt": "2026-11-11T17:47:26Z"
+  }
+ },
+ {
+  "handle": "intellectual-property-rights",
+  "userErrors": [],
+  "updatedAt": "2026-11-11T17:47:27Z",
+  "readback": {
+   "identical": true,
+   "startsStyle": true,
+   "hasOpPage": true,
+   "endsDiv": true,
+   "chars": 5244,
+   "sha": "13e6f8e101b867b9",
+   "updatedAt": "2026-11-11T17:47:27Z"
+  }
+ },
+ {
+  "handle": "return-policy",
+  "userErrors": [],
+  "updatedAt": "2026-11-11T17:47:27Z",
+  "readback": {
+   "identical": true,
+   "startsStyle": true,
+   "hasOpPage": true,
+   "endsDiv": true,
+   "chars": 3586,
+   "sha": "caaedbb979c56568",
+   "updatedAt": "2026-11-11T17:47:27Z"
+  }
+ },
+ {
+  "handle": "shipping-policy",
+  "userErrors": [],
+  "updatedAt": "2026-11-11T17:47:27Z",
+  "readback": {
+   "identical": true,
+   "startsStyle": true,
+   "hasOpPage": true,
+   "endsDiv": true,
+   "chars": 3635,
+   "sha": "bbdbd4839501635b",
+   "updatedAt": "2026-11-11T17:47:27Z"
+  }
+ },
+ {
+  "handle": "privacy-policy",
+  "userErrors": [],
+  "updatedAt": "2026-11-11T17:47:28Z",
+  "readback": {
+   "identical": true,
+   "startsStyle": true,
+   "hasOpPage": true,
+   "endsDiv": true,
+   "chars": 11517,
+   "sha": "64e73c4613edc5f6",
+   "updatedAt": "2026-11-11T17:47:28Z"
+  }
+ },
+ {
+  "handle": "contact-us",
+  "userErrors": [],
+  "updatedAt": "2026-11-11T17:47:28Z",
+  "readback": {
+   "identical": true,
+   "startsStyle": true,
+   "hasOpPage": true,
+   "endsDiv": true,
+   "chars": 1214,
+   "sha": "195862e6eaad42d3",
+   "updatedAt": "2026-11-11T17:47:28Z"
+  }
+ }
+]

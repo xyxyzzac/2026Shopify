@@ -1,0 +1,5 @@
+query {
+  themes(first: 20) { nodes { id name role createdAt updatedAt } }
+  t1: theme(id: "gid://shopify/OnlineStoreTheme/188122333272") { id name role updatedAt files(first: 250) { nodes { filename size checksum updatedAt } pageInfo { hasNextPage endCursor } } }
+  t2: theme(id: "gid://shopify/OnlineStoreTheme/188211855448") { id name role updatedAt files(first: 250) { nodes { filename size checksum updatedAt } pageInfo { hasNextPage endCursor } } }
+}

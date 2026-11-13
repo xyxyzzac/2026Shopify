@@ -1,0 +1,12 @@
+{
+  productsCount { count }
+  ordersCount(limit: null) { count precision }
+  products(first: 250) {
+    nodes {
+      id handle title status vendor productType
+      totalInventory
+      priceRangeV2 { minVariantPrice { amount currencyCode } maxVariantPrice { amount currencyCode } }
+      variantsCount { count }
+    }
+  }
+}

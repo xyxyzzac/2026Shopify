@@ -1,0 +1,68 @@
+[
+ {
+  "handle": "terms-of-service",
+  "id": "gid://shopify/Page/167011516649",
+  "beforeChars": 8344,
+  "afterChars": 8998,
+  "beforePlainChars": 5617,
+  "afterPlainChars": 5617,
+  "beforePlainSha": "a84829f8ae8efa8d08d317e0d0792454cff95d258d279626864f75a93a319fe5",
+  "afterPlainSha": "a84829f8ae8efa8d08d317e0d0792454cff95d258d279626864f75a93a319fe5",
+  "same": true
+ },
+ {
+  "handle": "intellectual-property-rights",
+  "id": "gid://shopify/Page/167254360297",
+  "beforeChars": 4590,
+  "afterChars": 5244,
+  "beforePlainChars": 4149,
+  "afterPlainChars": 4149,
+  "beforePlainSha": "aaaa27598a4cf1b8da0964350871acac3e4a4a36172f0cb5ea2d3b651a76d072",
+  "afterPlainSha": "aaaa27598a4cf1b8da0964350871acac3e4a4a36172f0cb5ea2d3b651a76d072",
+  "same": true
+ },
+ {
+  "handle": "return-policy",
+  "id": "gid://shopify/Page/167011713257",
+  "beforeChars": 2932,
+  "afterChars": 3586,
+  "beforePlainChars": 2427,
+  "afterPlainChars": 2427,
+  "beforePlainSha": "1276223dde447a27b6e606e3b38b12551d4c8d844db8a55d5c392f5e4584368c",
+  "afterPlainSha": "1276223dde447a27b6e606e3b38b12551d4c8d844db8a55d5c392f5e4584368c",
+  "same": true
+ },
+ {
+  "handle": "shipping-policy",
+  "id": "gid://shopify/Page/167011746025",
+  "beforeChars": 2981,
+  "afterChars": 3635,
+  "beforePlainChars": 2316,
+  "afterPlainChars": 2316,
+  "beforePlainSha": "8dea89b0355d6049c4a1d0b7d5058217e553d7862b083861cb79c05293b9c7ce",
+  "afterPlainSha": "8dea89b0355d6049c4a1d0b7d5058217e553d7862b083861cb79c05293b9c7ce",
+  "same": true
+ },
+ {
+  "handle": "privacy-policy",
+  "id": "gid://shopify/Page/167011877097",
+  "beforeChars": 10863,
+  "afterChars": 11517,
+  "beforePlainChars": 10550,
+  "afterPlainChars": 10550,
+  "beforePlainSha": "134c644773ecfd9da308fad6e7451b4b00d2898a1a66fc4fc1d4a96d01bf9d8e",
+  "afterPlainSha": "134c644773ecfd9da308fad6e7451b4b00d2898a1a66fc4fc1d4a96d01bf9d8e",
+  "same": true
+ },
+ {
+  "handle": "contact-us",
+  "id": "gid://shopify/Page/167254819049",
+  "beforeChars": 560,
+  "afterChars": 1214,
+  "beforePlainChars": 453,
+  "afterPlainChars": 453,
+  "beforePlainSha": "86a36d6050cb35469bc5c6f938a94cc7b71144a88e99e772e5886ed3293804ca",
+  "afterPlainSha": "86a36d6050cb35469bc5c6f938a94cc7b71144a88e99e772e5886ed3293804ca",
+  "same": true
+ }
+]

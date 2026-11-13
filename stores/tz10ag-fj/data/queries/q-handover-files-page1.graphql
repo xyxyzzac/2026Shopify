@@ -1,0 +1,1 @@
+{ files(first: 250) { nodes { __typename id alt createdAt ... on MediaImage { image { url width height } } ... on GenericFile { url originalFileSize mimeType } } pageInfo { hasNextPage endCursor } } }

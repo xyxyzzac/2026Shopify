@@ -1,0 +1,1 @@
+query { products(first: 250) { nodes { id handle title status descriptionHtml images(first: 30) { nodes { id url } } variants(first: 100) { nodes { id sku } } } } }

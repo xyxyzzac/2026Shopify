@@ -1,0 +1,3 @@
+query { f0: node(id: "gid://shopify/MediaImage/47024079896664") { ... on MediaImage { id alt fileStatus image { url width height } } }
+f1: node(id: "gid://shopify/MediaImage/47024083763288") { ... on MediaImage { id alt fileStatus image { url width height } } }
+f2: node(id: "gid://shopify/MediaImage/47024084779096") { ... on MediaImage { id alt fileStatus image { url width height } } } }

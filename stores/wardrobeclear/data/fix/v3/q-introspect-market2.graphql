@@ -1,0 +1,26 @@
+query {
+  market: __type(name: "Market") {
+    fields(includeDeprecated: true) {
+      name
+      isDeprecated
+      deprecationReason
+      type { kind name ofType { kind name ofType { kind name } } }
+    }
+  }
+  marketUpdateInput: __type(name: "MarketUpdateInput") {
+    inputFields {
+      name
+      isDeprecated
+      deprecationReason
+      type { kind name ofType { kind name ofType { kind name } } }
+    }
+  }
+  marketConditions: __type(name: "MarketConditions") {
+    name
+    fields(includeDeprecated: true) { name description type { kind name ofType { kind name ofType { kind name } } } }
+  }
+  marketConditionsInput: __type(name: "MarketConditionsUpdateInput") {
+    name
+    inputFields { name description type { kind name ofType { kind name ofType { kind name } } } }
+  }
+}

@@ -1,0 +1,6 @@
+query {
+  a: __type(name: "TranslatableResource") { fields { name type { name kind ofType { name kind } } } }
+  b: __type(name: "TranslatableResourceType") { enumValues { name } }
+  c: __type(name: "QueryRoot") { fields { name args { name type { name kind ofType { name } } } } }
+  d: __type(name: "TranslatableContent") { fields { name } }
+}

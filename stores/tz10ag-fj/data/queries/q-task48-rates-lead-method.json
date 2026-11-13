@@ -1,0 +1,74 @@
+{
+ "testedAt": "2026-11-12T15:33:11.232Z",
+ "cart": {
+  "total": null,
+  "currency": null,
+  "item_count": null
+ },
+ "results": [
+  {
+   "country": "DE",
+   "province": "",
+   "status": 429,
+   "rateCount": 0,
+   "rates": [],
+   "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Verifying your connection...</title>\n\n    <"
+  },
+  {
+   "country": "FR",
+   "province": "",
+   "status": 429,
+   "rateCount": 0,
+   "rates": [],
+   "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Verifying your connection...</title>\n\n    <"
+  },
+  {
+   "country": "CH",
+   "province": "ZH",
+   "status": 429,
+   "rateCount": 0,
+   "rates": [],
+   "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Verifying your connection...</title>\n\n    <"
+  },
+  {
+   "country": "AT",
+   "province": "",
+   "status": 429,
+   "rateCount": 0,
+   "rates": [],
+   "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Verifying your connection...</title>\n\n    <"
+  },
+  {
+   "country": "GB",
+   "province": "England",
+   "status": 200,
+   "rateCount": 0,
+   "rates": [],
+   "raw": null
+  },
+  {
+   "country": "SE",
+   "province": "",
+   "status": 200,
+   "rateCount": 0,
+   "rates": [],
+   "raw": null
+  },
+  {
+   "country": "NO",
+   "province": "",
+   "status": 200,
+   "rateCount": 0,
+   "rates": [],
+   "raw": null
+  },
+  {
+   "country": "ES",
+   "province": "Madrid",
+   "status": 200,
+   "rateCount": 0,
+   "rates": [],
+   "raw": null
+  }
+ ]
+}

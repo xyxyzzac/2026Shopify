@@ -1,0 +1,39 @@
+query {
+  productsCount { count }
+  products(first: 100) {
+    pageInfo { hasNextPage endCursor }
+    nodes {
+      id
+      handle
+      title
+      status
+      productType
+      vendor
+      tags
+      createdAt
+      updatedAt
+      onlineStoreUrl
+      totalInventory
+      tracksInventory
+      descriptionHtml
+      seo { title description }
+      options { name values }
+      priceRangeV2 { minVariantPrice { amount currencyCode } maxVariantPrice { amount currencyCode } }
+      mediaCount { count }
+      variants(first: 100) {
+        nodes {
+          sku
+          title
+          price
+          compareAtPrice
+          inventoryQuantity
+          inventoryPolicy
+          availableForSale
+          selectedOptions { name value }
+        }
+      }
+      images(first: 50) { nodes { url altText } }
+      metafields(first: 30) { nodes { namespace key type value } }
+    }
+  }
+}

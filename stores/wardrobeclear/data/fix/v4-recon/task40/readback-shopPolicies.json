@@ -1,0 +1,26 @@
+[
+ {
+  "type": "PRIVACY_POLICY",
+  "id": "gid://shopify/ShopPolicy/48014557417",
+  "chars": 17985,
+  "sha": "294350cfb556b9f9adec6c0e2414ed80f364132f64433bf016c4d95bfff64f48"
+ },
+ {
+  "type": "REFUND_POLICY",
+  "id": "gid://shopify/ShopPolicy/48470753513",
+  "chars": 2932,
+  "sha": "6ea0ad04eff63f4281cde2a7500f2233dc5d5d4b969c23d9f9fad73277847f1e"
+ },
+ {
+  "type": "SHIPPING_POLICY",
+  "id": "gid://shopify/ShopPolicy/48470786281",
+  "chars": 2981,
+  "sha": "44b17f91fc8a93fd73f4ae6ca60e94613a1b1980362773606153b68bb67af74c"
+ },
+ {
+  "type": "TERMS_OF_SERVICE",
+  "id": "gid://shopify/ShopPolicy/48470720745",
+  "chars": 9142,
+  "sha": "0b0b6fdf2599831a14395999e1233d781493ab2ea9687909955a7e6f3de7210e"
+ }
+]

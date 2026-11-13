@@ -1,0 +1,1 @@
+query { products(first: 10) { nodes { handle metafield(namespace: "theme", key: "countdown") { value } } } }

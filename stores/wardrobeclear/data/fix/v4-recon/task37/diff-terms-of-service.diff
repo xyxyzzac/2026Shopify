@@ -1,0 +1,11 @@
+--- terms-of-service (before)
++++ terms-of-service (after)
+@@ -38,5 +38,7 @@
+ 
+ <p class="" data-start="4674" data-end="4705"><strong>13.INTELLECTUAL PROPERTY RIGHTS</strong></p>
+ <p class=""> <object data="https://www.9-bill.com/index/legal" style="width:100%"></object></p>
+-<p class=""><strong>Company Information</strong></p>
++<h3>Company Information</h3>
++<p><strong>Winway International Trade Co., Limited</strong><br>
++Unit 903E, 9/F., Cameron Commercial Centre, 458-468 Hennessy Road, Causeway Bay, Hong Kong</p>
+ <p class=""> <object data="https://www.9-bill.com/index/text" style="width:100%"></object></p>

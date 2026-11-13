@@ -1,0 +1,7 @@
+query {
+  theme(id: "gid://shopify/OnlineStoreTheme/189864935657") {
+    files(first: 250) {
+      nodes { filename body { ... on OnlineStoreThemeFileBodyText { content } } }
+    }
+  }
+}

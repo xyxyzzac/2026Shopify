@@ -1,0 +1,115 @@
+{
+ "live": {
+  "terms-of-service": {
+   "status": 200,
+   "htmlChars": 166220
+  },
+  "intellectual-property-rights": {
+   "status": 200,
+   "htmlChars": 165281
+  },
+  "return-policy": {
+   "status": 200,
+   "htmlChars": 163869
+  },
+  "shipping-policy": {
+   "status": 200,
+   "htmlChars": 163759,
+   "currencyRows": {
+    "usd": true,
+    "eur": true,
+    "gbp": true,
+    "cad": true,
+    "approx": true,
+    "express": true,
+    "tableCount": 2
+   }
+  },
+  "privacy-policy": {
+   "status": 200,
+   "htmlChars": 165150
+  },
+  "contact-us": {
+   "status": 200,
+   "htmlChars": 161217
+  }
+ },
+ "checks": {
+  "terms-no-rate-table": {
+   "price699": 0,
+   "delivery820": 1,
+   "returnFlow": 0,
+   "refundTiming": 0,
+   "hasLinks": {
+    "shipping": 2,
+    "refund": 2,
+    "ipr": 2
+   }
+  },
+  "refund-no-rate-table": {
+   "price699": 0,
+   "express": 1,
+   "delivery820": 0,
+   "shippingLink": 2
+  },
+  "shipping-no-returns": {
+   "thirtyDays": 1,
+   "returnEligibility": 0,
+   "refundWord": 0
+  },
+  "privacy-no-order-terms": {
+   "thirtyDays": 2,
+   "returnShipping": 0,
+   "refund": 1
+  },
+  "ipr-no-generic-terms": {
+   "limitation": 0,
+   "governing": 0,
+   "thirtyDays": 1,
+   "userContent": 0
+  },
+  "contact-no-policy": {
+   "returnEligibility": 0,
+   "price699": 0,
+   "limitation": 0
+  }
+ },
+ "stats": [
+  {
+   "handle": "terms-of-service",
+   "beforeTextChars": 5617,
+   "afterTextChars": 5824,
+   "readbackTextEqual": false
+  },
+  {
+   "handle": "intellectual-property-rights",
+   "beforeTextChars": 4149,
+   "afterTextChars": 5401,
+   "readbackTextEqual": false
+  },
+  {
+   "handle": "return-policy",
+   "beforeTextChars": 2427,
+   "afterTextChars": 4054,
+   "readbackTextEqual": false
+  },
+  {
+   "handle": "shipping-policy",
+   "beforeTextChars": 2316,
+   "afterTextChars": 3854,
+   "readbackTextEqual": false
+  },
+  {
+   "handle": "privacy-policy",
+   "beforeTextChars": 10550,
+   "afterTextChars": 5134,
+   "readbackTextEqual": false
+  },
+  {
+   "handle": "contact-us",
+   "beforeTextChars": 453,
+   "afterTextChars": 2047,
+   "readbackTextEqual": false
+  }
+ ]
+}

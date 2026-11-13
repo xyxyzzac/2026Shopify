@@ -1,0 +1,540 @@
+{
+ "testedAt": "2026-11-12T15:50:00.155Z",
+ "cart": {
+  "total": 2898,
+  "currency": "EUR",
+  "item_count": 1
+ },
+ "results": [
+  {
+   "country": "AT",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "BE",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "BG",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "HR",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "CY",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "CZ",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "DE",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "DK",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "EE",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "ES",
+   "province": "Madrid",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "FI",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "FR",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "GR",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "HU",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "IE",
+   "province": "",
+   "status": 422,
+   "rateCount": 0,
+   "verdict": "未验证(422)",
+   "rates": [],
+   "raw": null
+  },
+  {
+   "country": "IT",
+   "province": "Roma",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "LT",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "LU",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "LV",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "MT",
+   "province": "",
+   "status": 422,
+   "rateCount": 0,
+   "verdict": "未验证(422)",
+   "rates": [],
+   "raw": null
+  },
+  {
+   "country": "NL",
+   "province": "",
+   "status": 422,
+   "rateCount": 0,
+   "verdict": "未验证(422)",
+   "rates": [],
+   "raw": null
+  },
+  {
+   "country": "PL",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "PT",
+   "province": "Lisboa",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "RO",
+   "province": "",
+   "status": 422,
+   "rateCount": 0,
+   "verdict": "未验证(422)",
+   "rates": [],
+   "raw": null
+  },
+  {
+   "country": "SE",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "SI",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "SK",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "GB",
+   "province": "England",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "CH",
+   "province": "ZH",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  },
+  {
+   "country": "NO",
+   "province": "",
+   "status": 200,
+   "rateCount": 1,
+   "verdict": "有费率",
+   "rates": [
+    {
+     "name": "EURO",
+     "price": "3.99",
+     "days": [
+      10,
+      17
+     ],
+     "currency": "EUR"
+    }
+   ],
+   "raw": null
+  }
+ ]
+}

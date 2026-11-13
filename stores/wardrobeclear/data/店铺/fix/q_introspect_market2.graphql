@@ -1,0 +1,5 @@
+query {
+  a: __type(name: "MarketConditionsUpdateInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } }
+  b: __type(name: "MarketConditionsRegionsUpdateInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } }
+  c: __type(name: "MarketRegionCreateInput") { inputFields { name type { kind name ofType { kind name } } } }
+}

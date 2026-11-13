@@ -1,0 +1,58 @@
+{
+  "data": {
+    "a": {
+      "inputFields": [
+        {
+          "name": "criteria",
+          "type": {
+            "name": "MoneyInput",
+            "kind": "INPUT_OBJECT",
+            "ofType": null
+          }
+        },
+        {
+          "name": "operator",
+          "type": {
+            "name": "DeliveryConditionOperator",
+            "kind": "ENUM",
+            "ofType": null
+          }
+        }
+      ]
+    },
+    "b": {
+      "inputFields": [
+        {
+          "name": "id",
+          "type": {
+            "name": "ID",
+            "kind": "SCALAR",
+            "ofType": null
+          }
+        },
+        {
+          "name": "price",
+          "type": {
+            "name": null,
+            "kind": "NON_NULL",
+            "ofType": {
+              "name": "MoneyInput",
+              "kind": "INPUT_OBJECT"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 9,
+      "actualQueryCost": 8,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1992,
+        "restoreRate": 100
+      }
+    }
+  }
+}

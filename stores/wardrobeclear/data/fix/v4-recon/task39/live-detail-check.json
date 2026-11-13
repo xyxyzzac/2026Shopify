@@ -1,0 +1,38 @@
+{
+ "/policies/terms-of-service": {
+  "status": 200,
+  "htmlChars": 165647,
+  "markers": {
+   "<h3>Company Information</h3>": 1,
+   "Winway International Trade Co., Limited": 2,
+   "Unit 903E, 9/F., Cameron Commercial Centre, 458-468 Hennessy Road, Causeway Bay, Hong Kong": 1,
+   "9-bill.com/index/text": 0,
+   "9-bill.com/index/legal": 0,
+   "INTELLECTUAL PROPERTY RIGHTS": 1,
+   "support@wardrobeclear.com": 5
+  }
+ },
+ "/policies/refund-policy": {
+  "status": 200,
+  "htmlChars": 161958,
+  "markers": {
+   "Return &amp; Refund Policy": 1,
+   "30 days": 4,
+   "10 business days": 1,
+   "statutory rights": 1,
+   "support@wardrobeclear.com": 8
+  }
+ },
+ "/policies/shipping-policy": {
+  "status": 200,
+  "htmlChars": 162027,
+  "markers": {
+   "Shipping Method": 1,
+   "international air express": 1,
+   "8–20 business days": 3,
+   "$6.99": 1,
+   "$30.00 and over": 1,
+   "COVID-19": 1
+  }
+ }
+}

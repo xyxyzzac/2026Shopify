@@ -1,0 +1,15 @@
+{
+  markets(first: 10) {
+    nodes {
+      id name handle status type enabled primary
+      currencySettings { baseCurrency { currencyCode currencyName } localCurrencies roundingEnabled }
+      priceInclusions { inclusiveDutiesPricingStrategy inclusiveTaxPricingStrategy }
+      conditions { regionsCondition { applicationLevel regions(first: 250) { nodes { id name } } } }
+      webPresences(first: 5) { nodes { id defaultLocale { locale } alternateLocales { locale } subfolderSuffix domain { host } rootUrls { locale url } } }
+    }
+  }
+  shop { currencyCode enabledPresentmentCurrencies shipsToCountries taxesIncluded taxShipping
+    countriesInShippingZones { countryCodes }
+    currencySettings(first: 20) { nodes { currencyCode enabled manualRate } }
+  }
+}

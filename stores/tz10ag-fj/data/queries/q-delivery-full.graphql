@@ -1,0 +1,22 @@
+{
+  deliveryProfiles(first: 10) {
+    nodes {
+      id name default activeMethodDefinitionsCount originLocationCount zoneCountryCount
+      productVariantsCount { count }
+      profileLocationGroups {
+        locationGroup { id locationsCount { count } }
+        locationGroupZones(first: 30) {
+          nodes {
+            zone { id name countries { code { countryCode } } }
+            methodDefinitionCounts { participantDefinitionsCount rateDefinitionsCount }
+            methodDefinitions(first: 30) {
+              nodes { id name active description rateProvider { __typename ... on DeliveryRateDefinition { id price { amount currencyCode } } } }
+            }
+          }
+        }
+      }
+    }
+  }
+  productsCount { count }
+  products(first: 3) { nodes { id title status priceRangeV2 { minVariantPrice { amount currencyCode } maxVariantPrice { amount currencyCode } } } }
+}

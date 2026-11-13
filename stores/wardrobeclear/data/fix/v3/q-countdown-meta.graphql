@@ -1,0 +1,5 @@
+query {
+  metaobjectDefinitions(first: 20) { nodes { id name type } }
+  metaobjects(type: "theme_countdown", first: 5) { nodes { id handle fields { key value } } }
+  products(first: 5) { nodes { id handle metafield(namespace: "theme", key: "countdown") { value } } }
+}

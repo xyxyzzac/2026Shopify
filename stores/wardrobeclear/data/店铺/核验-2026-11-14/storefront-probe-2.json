@@ -1,0 +1,32 @@
+{
+  "fetchedAt": "2026-11-13T17:57:52.022Z",
+  "note": "paced retry after Cloudflare challenge",
+  "steps": {
+    "cartAddQty2": {
+      "status": 429,
+      "bytes": 8990,
+      "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Verifying your connection...</title>\n\n    <"
+    },
+    "cartOver30": {
+      "status": 429,
+      "item_count": null,
+      "total_price": null,
+      "currency": null
+    },
+    "ratesUS_over30": {
+      "status": 429,
+      "rates": null
+    },
+    "ratesDE_over30": {
+      "status": 429,
+      "rates": null,
+      "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-wid"
+    },
+    "platformShippingPolicy": {
+      "status": 429,
+      "title": "Verifying your connection...",
+      "textLen": 0,
+      "text": ""
+    }
+  }
+}

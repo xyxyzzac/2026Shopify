@@ -1,0 +1,18 @@
+{
+  "data": {
+    "orders": {
+      "nodes": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 79,
+      "actualQueryCost": 13,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1987,
+        "restoreRate": 100
+      }
+    }
+  }
+}

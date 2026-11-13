@@ -1,0 +1,17 @@
+[
+ {
+  "variant": "none",
+  "status": 422,
+  "body": "{\"province\":[\"Select a county\"]}"
+ },
+ {
+  "variant": "București",
+  "status": 200,
+  "body": "{\"shipping_rates\":[{\"name\":\"EURO\",\"presentment_name\":\"EURO\",\"code\":\"EURO\",\"price\":\"3.99\",\"markup\":\"0.00\",\"source\":\"shopify\",\"delivery_date\":null,\"delivery_range\":null,\"delivery_days\":[10,17],\"compare_price\":null,\"phone_required\":false,\"currency\":\"EUR\",\"carrier_identifier\":null,\"delivery_category\":nu"
+ },
+ {
+  "variant": "Bucureşti",
+  "status": 422,
+  "body": "{\"province\":[\"County is not a valid region in Romania\"]}"
+ }
+]

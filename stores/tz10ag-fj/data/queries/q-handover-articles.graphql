@@ -1,0 +1,1 @@
+query { blogs(first: 10) { nodes { handle title articles(first: 20) { nodes { handle title isPublished body updatedAt } } } } }

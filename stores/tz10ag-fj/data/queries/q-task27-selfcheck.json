@@ -1,0 +1,57 @@
+{
+ "themeHits": [],
+ "themeFiles": 459,
+ "pageHits": [],
+ "handles": {
+  "total": 194,
+  "bdzumlHandles": [],
+  "removed": [
+   "bdzuml-e2-84-a2-motor-scent",
+   "bdzuml-app-controlled-led-christmas-curtain-lights",
+   "bdzuml-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "bdzuml-e2-84-a2-christmas-light"
+  ],
+  "added": [
+   "glomyx-e2-84-a2-motor-scent",
+   "glomyx-app-controlled-led-christmas-curtain-lights",
+   "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "glomyx-e2-84-a2-christmas-light"
+  ]
+ },
+ "descHits": [],
+ "collections": {
+  "count": 3,
+  "handles": [
+   "all-products",
+   "christmas-promotion",
+   "hot-sale"
+  ],
+  "hits": []
+ },
+ "targets": [
+  {
+   "handle": "glomyx-e2-84-a2-motor-scent",
+   "status": "ACTIVE",
+   "images": 17,
+   "variants": 51
+  },
+  {
+   "handle": "glomyx-app-controlled-led-christmas-curtain-lights",
+   "status": "ACTIVE",
+   "images": 12,
+   "variants": 3
+  },
+  {
+   "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "status": "ACTIVE",
+   "images": 3,
+   "variants": 3
+  },
+  {
+   "handle": "glomyx-e2-84-a2-christmas-light",
+   "status": "ACTIVE",
+   "images": 1,
+   "variants": 3
+  }
+ ]
+}

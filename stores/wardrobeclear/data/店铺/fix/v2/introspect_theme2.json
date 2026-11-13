@@ -1,0 +1,48 @@
+{
+  "data": {
+    "a": {
+      "kind": "INPUT_OBJECT",
+      "name": "OnlineStoreThemeFileBodyInput",
+      "inputFields": [
+        {
+          "name": "type",
+          "type": {
+            "kind": "NON_NULL",
+            "name": null,
+            "ofType": {
+              "kind": "ENUM",
+              "name": "OnlineStoreThemeFileBodyInputType"
+            }
+          }
+        },
+        {
+          "name": "value",
+          "type": {
+            "kind": "NON_NULL",
+            "name": null,
+            "ofType": {
+              "kind": "SCALAR",
+              "name": "String"
+            }
+          }
+        }
+      ]
+    },
+    "b": null,
+    "c": {
+      "kind": "OBJECT",
+      "name": "OnlineStoreThemeFileOperationResult"
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 6,
+      "actualQueryCost": 6,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1994,
+        "restoreRate": 100
+      }
+    }
+  }
+}

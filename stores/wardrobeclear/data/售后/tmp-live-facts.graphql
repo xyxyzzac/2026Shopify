@@ -1,0 +1,11 @@
+query LiveFacts {
+  pages(first: 5, query: "handle:shipping-policy") {
+    nodes { handle title updatedAt body }
+  }
+  shop {
+    name
+    currencyCode
+    paymentSettings { supportedDigitalWallets }
+    shopPolicies { type body }
+  }
+}

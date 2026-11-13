@@ -1,0 +1,5 @@
+{ theme(id: "gid://shopify/OnlineStoreTheme/188122333272") {
+  file(filename: "sections/header-group.json") { filename size updatedAt body { ... on OnlineStoreThemeFileBodyText { content } } }
+  footer: file(filename: "sections/footer-group.json") { filename size updatedAt body { ... on OnlineStoreThemeFileBodyText { content } } }
+  templates: files(first: 100, filenames: ["templates/index.json","templates/page.contact.json","templates/page.json","config/settings_data.json","sections/header-group.json"]) { nodes { filename size } }
+} }

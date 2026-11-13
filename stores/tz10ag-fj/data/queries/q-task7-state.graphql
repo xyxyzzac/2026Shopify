@@ -1,0 +1,19 @@
+{
+  shop {
+    name myshopifyDomain primaryDomain { host }
+    currencyCode enabledPresentmentCurrencies shipsToCountries taxesIncluded taxShipping checkoutApiSupported
+    ianaTimezone plan { displayName }
+    currencySettings(first: 30) { nodes { currencyCode enabled manualRate rateUpdatedAt } }
+    paymentSettings { supportedDigitalWallets }
+    countriesInShippingZones { countryCodes }
+  }
+  markets(first: 20) {
+    nodes {
+      id name handle status type enabled primary
+      currencySettings { baseCurrency { currencyCode } localCurrencies roundingEnabled }
+      conditions { regionsCondition { applicationLevel regions(first: 250) { nodes { id name ... on MarketRegionCountry { code } } } } }
+      webPresences(first: 5) { nodes { id defaultLocale { locale } alternateLocales { locale } domain { host } rootUrls { locale url } } }
+    }
+  }
+  deliveryProfiles(first: 5) { nodes { id name default zoneCountryCount productVariantsCount { count } profileLocationGroups { locationGroupZones(first: 30) { nodes { zone { id name countries { code { countryCode } } } } } } } }
+}

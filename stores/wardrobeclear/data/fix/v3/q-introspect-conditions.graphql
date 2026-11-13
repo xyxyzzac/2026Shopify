@@ -1,0 +1,9 @@
+query {
+  a: __type(name: "MarketConditionsInput") { name inputFields { name description type { kind name ofType { kind name ofType { kind name } } } } }
+  b: __type(name: "MarketConditionsRegionsInput") { name inputFields { name description type { kind name ofType { kind name ofType { kind name } } } } }
+  c: __type(name: "MarketConditionsRegionInput") { name inputFields { name description type { kind name ofType { kind name ofType { kind name } } } } }
+  d: __type(name: "RegionsCondition") { name fields(includeDeprecated: true) { name description isDeprecated deprecationReason type { kind name ofType { kind name ofType { kind name } } } } }
+  e: __type(name: "MarketRegionCreateInput") { name inputFields { name description type { kind name ofType { kind name ofType { kind name } } } } }
+  f: __type(name: "MarketUserErrorCode") { name enumValues { name } }
+  g: __type(name: "MarketUpdatePayload") { name fields { name type { kind name ofType { kind name } } } }
+}

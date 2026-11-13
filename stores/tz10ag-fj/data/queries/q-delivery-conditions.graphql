@@ -1,0 +1,21 @@
+{
+  deliveryProfiles(first: 5) {
+    nodes {
+      id name
+      profileLocationGroups {
+        locationGroupZones(first: 30) {
+          nodes {
+            zone { id name countries { code { countryCode } } }
+            methodDefinitions(first: 30) {
+              nodes {
+                id name active
+                rateProvider { __typename ... on DeliveryRateDefinition { price { amount currencyCode } } }
+                methodConditions { id field operator conditionCriteria { ... on MoneyV2 { amount currencyCode } ... on Weight { value unit } } }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

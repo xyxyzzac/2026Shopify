@@ -1,0 +1,38 @@
+[
+ {
+  "type": "TERMS_OF_SERVICE",
+  "bodyLen": 2070,
+  "result": {
+   "shopPolicy": {
+    "id": "gid://shopify/ShopPolicy/49182441560",
+    "type": "TERMS_OF_SERVICE",
+    "title": "服务条款"
+   },
+   "userErrors": []
+  }
+ },
+ {
+  "type": "REFUND_POLICY",
+  "bodyLen": 4659,
+  "result": {
+   "shopPolicy": {
+    "id": "gid://shopify/ShopPolicy/49182474328",
+    "type": "REFUND_POLICY",
+    "title": "退款政策"
+   },
+   "userErrors": []
+  }
+ },
+ {
+  "type": "SHIPPING_POLICY",
+  "bodyLen": 3695,
+  "result": {
+   "shopPolicy": {
+    "id": "gid://shopify/ShopPolicy/49182507096",
+    "type": "SHIPPING_POLICY",
+    "title": "发货"
+   },
+   "userErrors": []
+  }
+ }
+]

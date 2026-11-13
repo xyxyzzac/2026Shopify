@@ -1,0 +1,9 @@
+query {
+  q: __type(name: "QueryRoot") {
+    fields(includeDeprecated: true) {
+      name
+      args { name type { kind name ofType { kind name ofType { kind name } } } }
+      type { kind name ofType { kind name ofType { kind name ofType { kind name } } } }
+    }
+  }
+}

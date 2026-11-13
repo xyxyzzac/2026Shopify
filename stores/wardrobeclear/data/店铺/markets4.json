@@ -1,0 +1,110 @@
+{
+  "data": {
+    "shop": {
+      "shipsToCountries": [
+        "AT",
+        "BE",
+        "BG",
+        "CH",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SG",
+        "SI",
+        "SK",
+        "US"
+      ],
+      "currencyCode": "SGD",
+      "enabledPresentmentCurrencies": [
+        "SGD"
+      ]
+    },
+    "markets": {
+      "nodes": [
+        {
+          "id": "gid://shopify/Market/65458405609",
+          "name": "新加坡",
+          "enabled": true,
+          "primary": true,
+          "regions": {
+            "nodes": [
+              {
+                "code": "SG",
+                "name": "新加坡"
+              },
+              {
+                "code": "US",
+                "name": "美国"
+              },
+              {
+                "code": "AT",
+                "name": "奥地利"
+              },
+              {
+                "code": "BE",
+                "name": "比利时"
+              },
+              {
+                "code": "BG",
+                "name": "保加利亚"
+              },
+              {
+                "code": "CH",
+                "name": "瑞士"
+              },
+              {
+                "code": "CY",
+                "name": "塞浦路斯"
+              },
+              {
+                "code": "CZ",
+                "name": "捷克"
+              },
+              {
+                "code": "DE",
+                "name": "德国"
+              },
+              {
+                "code": "DK",
+                "name": "丹麦"
+              }
+            ]
+          },
+          "currencySettings": null
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 39,
+      "actualQueryCost": 6,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1994,
+        "restoreRate": 100
+      }
+    }
+  }
+}

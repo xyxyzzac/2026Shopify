@@ -1,0 +1,62 @@
+{
+ "terms-of-service": {
+  "status": 200,
+  "htmlChars": 168455,
+  "divOpPage": 1,
+  "styleRule": 1,
+  "font16": 1,
+  "h3_19": 1,
+  "h2_24": 1,
+  "mobile": 1
+ },
+ "intellectual-property-rights": {
+  "status": 200,
+  "htmlChars": 164881,
+  "divOpPage": 1,
+  "styleRule": 1,
+  "font16": 1,
+  "h3_19": 1,
+  "h2_24": 1,
+  "mobile": 1
+ },
+ "return-policy": {
+  "status": 200,
+  "htmlChars": 163007,
+  "divOpPage": 1,
+  "styleRule": 1,
+  "font16": 1,
+  "h3_19": 1,
+  "h2_24": 1,
+  "mobile": 1
+ },
+ "shipping-policy": {
+  "status": 200,
+  "htmlChars": 163052,
+  "divOpPage": 1,
+  "styleRule": 1,
+  "font16": 1,
+  "h3_19": 1,
+  "h2_24": 1,
+  "mobile": 1
+ },
+ "privacy-policy": {
+  "status": 200,
+  "htmlChars": 170924,
+  "divOpPage": 1,
+  "styleRule": 1,
+  "font16": 1,
+  "h3_19": 1,
+  "h2_24": 1,
+  "mobile": 1
+ },
+ "contact-us": {
+  "status": 200,
+  "htmlChars": 160581,
+  "divOpPage": 1,
+  "styleRule": 1,
+  "font16": 1,
+  "h3_19": 1,
+  "h2_24": 1,
+  "mobile": 1
+ }
+}

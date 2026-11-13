@@ -1,0 +1,1 @@
+{ shop { name myshopifyDomain primaryDomain { host } } themes(first: 20) { nodes { id name role createdAt updatedAt } } }

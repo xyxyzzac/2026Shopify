@@ -1,0 +1,1 @@
+query { products(first: 250) { nodes { id handle title status variants(first: 100) { nodes { id sku price } } } pageInfo { hasNextPage endCursor } } }

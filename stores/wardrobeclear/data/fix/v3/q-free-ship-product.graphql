@@ -1,0 +1,1 @@
+query { shop { currencyCode } products(first: 5, query: "handle:cotton-jersey-top") { nodes { id title handle status priceRangeV2 { minVariantPrice { amount currencyCode } } } } }

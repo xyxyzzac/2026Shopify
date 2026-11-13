@@ -1,0 +1,4 @@
+{
+  D: __type(name: "DeliveryMethodDefinition") { fields { name type { kind name ofType { kind name ofType { kind name } } } } }
+  M: __type(name: "Mutation") { fields { name } }
+}

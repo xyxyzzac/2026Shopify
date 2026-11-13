@@ -1,0 +1,2 @@
+const fs=require('fs');
+(async()=>{ const r=await fetch("https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-led-curtain-package-20261017.png?v=1794037042"); const b=Buffer.from(await r.arrayBuffer()); fs.mkdirSync('stores/tz10ag-fj/data/img-brand',{recursive:true}); fs.writeFileSync('stores/tz10ag-fj/data/img-brand/test-full.png', b); console.log('ok', b.length); })();

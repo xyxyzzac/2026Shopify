@@ -1,0 +1,298 @@
+{
+  "capturedAt": "2026-11-09T13:30:30.945Z",
+  "source": "Admin API GraphQL 2025-07 (read-only)",
+  "shop": {
+    "name": "wardrobeclear",
+    "domain": "xhj8pg-ir.myshopify.com",
+    "currency": "USD",
+    "shipsToCountries": [
+      "AT",
+      "BE",
+      "BG",
+      "CA",
+      "CY",
+      "CZ",
+      "DE",
+      "DK",
+      "EE",
+      "ES",
+      "FI",
+      "FR",
+      "GB",
+      "GR",
+      "HR",
+      "HU",
+      "IE",
+      "IT",
+      "LT",
+      "LU",
+      "LV",
+      "MT",
+      "NL",
+      "PL",
+      "PT",
+      "RO",
+      "SE",
+      "SG",
+      "SI",
+      "SK",
+      "US"
+    ],
+    "shipsToCountriesCount": 31,
+    "shopAddress": {
+      "countryCodeV2": "CN",
+      "city": "新加坡",
+      "province": "Guangdong"
+    },
+    "billingAddress": {
+      "countryCodeV2": "CN",
+      "city": "新加坡"
+    }
+  },
+  "backupRegion": {
+    "__typename": "MarketRegionCountry",
+    "code": "SG",
+    "name": "新加坡"
+  },
+  "availableBackupRegions": [
+    "SG",
+    "US",
+    "AT",
+    "BE",
+    "BG",
+    "CA",
+    "CY",
+    "CZ",
+    "DE",
+    "DK",
+    "EE",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "GR",
+    "HR",
+    "HU",
+    "IE",
+    "IT",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "NL",
+    "PL",
+    "PT",
+    "RO",
+    "SE",
+    "SI",
+    "SK"
+  ],
+  "primaryMarket": {
+    "id": "gid://shopify/Market/65458405609",
+    "name": "globalexpress",
+    "handle": "sg"
+  },
+  "markets": [
+    {
+      "id": "gid://shopify/Market/65458405609",
+      "name": "globalexpress",
+      "handle": "sg",
+      "primary": true,
+      "status": "ACTIVE",
+      "enabled": true,
+      "type": "REGION",
+      "currencySettings": null,
+      "conditionTypes": [
+        "REGION"
+      ],
+      "regionsConditionApplicationLevel": "SPECIFIED",
+      "regions": [
+        "AT",
+        "BE",
+        "BG",
+        "CA",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SG",
+        "SI",
+        "SK",
+        "US"
+      ],
+      "regionsCount": 31,
+      "webPresences": []
+    }
+  ],
+  "marketByGeography": {
+    "sg": {
+      "id": "gid://shopify/Market/65458405609",
+      "name": "globalexpress",
+      "handle": "sg",
+      "primary": true,
+      "status": "ACTIVE"
+    },
+    "us": {
+      "id": "gid://shopify/Market/65458405609",
+      "name": "globalexpress",
+      "handle": "sg",
+      "primary": true,
+      "status": "ACTIVE"
+    },
+    "au": {
+      "id": "gid://shopify/Market/65458405609",
+      "name": "globalexpress",
+      "handle": "sg",
+      "primary": true,
+      "status": "ACTIVE"
+    },
+    "jp": {
+      "id": "gid://shopify/Market/65458405609",
+      "name": "globalexpress",
+      "handle": "sg",
+      "primary": true,
+      "status": "ACTIVE"
+    },
+    "cn": {
+      "id": "gid://shopify/Market/65458405609",
+      "name": "globalexpress",
+      "handle": "sg",
+      "primary": true,
+      "status": "ACTIVE"
+    },
+    "my": {
+      "id": "gid://shopify/Market/65458405609",
+      "name": "globalexpress",
+      "handle": "sg",
+      "primary": true,
+      "status": "ACTIVE"
+    }
+  },
+  "deliveryProfiles": [
+    {
+      "id": "gid://shopify/DeliveryProfile/116452196585",
+      "name": "通用方案",
+      "default": true,
+      "zones": [
+        {
+          "zone": "Domestic",
+          "countries": [
+            "SG"
+          ],
+          "methods": [
+            {
+              "name": "Standard",
+              "active": true,
+              "price": "6.0",
+              "currency": "SGD",
+              "conditions": []
+            },
+            {
+              "name": "Standard",
+              "active": true,
+              "price": "0.0",
+              "currency": "SGD",
+              "conditions": [
+                {
+                  "field": "TOTAL_PRICE",
+                  "operator": "GREATER_THAN_OR_EQUAL_TO",
+                  "value": "110.0"
+                }
+              ]
+            },
+            {
+              "name": "Express",
+              "active": true,
+              "price": "15.0",
+              "currency": "SGD",
+              "conditions": []
+            }
+          ]
+        },
+        {
+          "zone": "International",
+          "countries": [
+            "US",
+            "AT",
+            "BE",
+            "BG",
+            "CA",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IT",
+            "LT",
+            "LU",
+            "LV",
+            "MT",
+            "NL",
+            "PL",
+            "PT",
+            "RO",
+            "SE",
+            "SI",
+            "SK"
+          ],
+          "methods": [
+            {
+              "name": "Standard",
+              "active": true,
+              "price": "4.99",
+              "currency": "SGD",
+              "conditions": []
+            },
+            {
+              "name": "Express",
+              "active": true,
+              "price": "25.0",
+              "currency": "SGD",
+              "conditions": []
+            },
+            {
+              "name": "Standard",
+              "active": true,
+              "price": "0.0",
+              "currency": "SGD",
+              "conditions": [
+                {
+                  "field": "TOTAL_PRICE",
+                  "operator": "GREATER_THAN_OR_EQUAL_TO",
+                  "value": "30.0"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

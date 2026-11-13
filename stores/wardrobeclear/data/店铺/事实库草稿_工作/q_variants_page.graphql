@@ -1,0 +1,14 @@
+query($after: String) {
+  productVariants(first: 250, after: $after) {
+    pageInfo { hasNextPage endCursor }
+    nodes {
+      product { handle }
+      sku
+      title
+      price
+      compareAtPrice
+      inventoryQuantity
+      selectedOptions { name value }
+    }
+  }
+}

@@ -1,0 +1,1 @@
+{ markets(first: 3) { nodes { id name conditions { regionsCondition { regions(first: 250) { nodes { id name ... on MarketRegionCountry { code } } } } } } } }

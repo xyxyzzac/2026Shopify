@@ -1,0 +1,1 @@
+query { products(first: 250) { nodes { id handle title metafields(first: 10) { nodes { id namespace key value type } } } } }

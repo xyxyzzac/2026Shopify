@@ -1,0 +1,28 @@
+query {
+  market: __type(name: "Market") {
+    name
+    description
+    fields {
+      name
+      description
+      type { kind name ofType { kind name ofType { kind name } } }
+    }
+  }
+  marketUpdateInput: __type(name: "MarketUpdateInput") {
+    name
+    inputFields {
+      name
+      description
+      type { kind name ofType { kind name ofType { kind name } } }
+    }
+  }
+  marketRegion: __type(name: "MarketRegion") {
+    kind
+    name
+    possibleTypes { name }
+  }
+  marketRegionCountry: __type(name: "MarketRegionCountry") {
+    name
+    fields { name type { kind name } }
+  }
+}

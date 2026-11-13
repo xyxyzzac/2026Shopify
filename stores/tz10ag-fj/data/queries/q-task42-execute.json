@@ -1,0 +1,34 @@
+{
+ "mainMenu": {
+  "menu": {
+   "id": "gid://shopify/Menu/276753350744",
+   "handle": "main-menu",
+   "title": "Main menu",
+   "items": [
+    {
+     "id": "gid://shopify/MenuItem/671504793688",
+     "title": "Home",
+     "type": "FRONTPAGE",
+     "url": "/"
+    },
+    {
+     "id": "gid://shopify/MenuItem/671504826456",
+     "title": "Catalog",
+     "type": "CATALOG",
+     "url": "/collections/all"
+    },
+    {
+     "id": "gid://shopify/MenuItem/671504859224",
+     "title": "Contact Us",
+     "type": "PAGE",
+     "url": "/pages/contact-us"
+    }
+   ]
+  },
+  "userErrors": []
+ },
+ "pageDelete": {
+  "deletedPageId": "gid://shopify/Page/167941177432",
+  "userErrors": []
+ }
+}

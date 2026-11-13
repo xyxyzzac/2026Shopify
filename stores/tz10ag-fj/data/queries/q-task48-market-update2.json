@@ -1,0 +1,8 @@
+{
+ "update": {
+  "error": "Error: [{\"message\":\"Variable `$input` of type `MarketUpdateInput!` was provided invalid value for `conditions.conditionsToAdd.regionsCondition` (Exactly one key must be specified for @oneOf type `MarketConditionsRegionsInput`), `conditions.conditionsToDelete.regionsCondition` (Exactly one key must be specified for @oneOf type `MarketConditionsRegionsInput`)\",\"locations\":[{\"line\":1,\"column\":20}],\"extensions\":{\"code\":\"INVALID_VARIABLE\",\"value\":{\"conditions\":{\"conditionsToDelete\":{\"regionsCondition\":{\"regions\":[{\"countryCode\":\"AE\"},{\"countryCode\":\"AT\"},{\"countryCode\":\"AU\"},{\"countryCode\":\"BE\"},{\"countryCode\":\"CA\"},{\"countryCode\":\"CH\"},{\"countryCode\":\"CZ\"},{\"countryCode\":\"DE\"},{\"countryCode\":\"DK\"},{\"countryCode\":\"ES\"},{\"countryCode\":\"FI\"},{\"countryCode\":\"FR\"},{\"countryCode\":\"GB\"},{\"countryCode\":\"HK\"},{\"countryCode\":\"IE\"},{\"countryCode\":\"IL\"},{\"countryCode\":\"IT\"},{\"countryCode\":\"JP\"},{\"countryCode\":"
+ },
+ "after": {
+  "error": "Error: [{\"message\":\"syntax error, unexpected end of file at [1, 213]\",\"locations\":[{\"line\":1,\"column\":213}],\"extensions\":{\"code\":\"PARSE_ERROR\"}}]"
+ }
+}

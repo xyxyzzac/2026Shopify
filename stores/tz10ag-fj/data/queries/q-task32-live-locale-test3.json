@@ -1,0 +1,41 @@
+{
+ "langCtx": "/hdt-modal><hdt-tmp-quick hidden></hdt-tmp-quick><script type=\"module\" src=\"//glomyx.com/cdn/shop/t/3/assets/global.min.js?v=32489699233509058441794230357\" fetchpriority=\"high\"></script> <script type=\"module\" src=\"//glomyx.com/cdn/shop/t/3/assets/custom.js?v=96071092326208126061794230357\"></script><hdt-lazy-html section-id=\"popover-currencies\"> </hdt-lazy-html><style data-shopify>@media(min-width: 768px) {.hdt-popover-language{ box-shadow: 0 0 1.8rem 0 rgb(var(--color-overlay, 0 0 0) / .2); }} .hdt-languages{ vertical-align: middle; line-height: normal; } .hdt-languages>button { background: transparent; color: rgb(var(--color-foreground)); transition: all .3s ease; } .hdt-languages>button svg { width: 1rem; height: auto; margin-inline-start: 1rem; ; position: relative; top: -0.1rem } :where(.hdt-popover-language)::part(content) { padding: 1.5rem 2rem } :where(.hdt-popover-language)::part(body) { padding: 0; } .hdt-popover-language button { line-height:2.6rem; background: transparent; color: rgb(var(--color-foreground)); transition: all .3s ease; } .hdt-popover-language button[aria-selected=\"true\"] { color: rgb(var(--color-accent)) !important; } @media(max-width:767px){ .hdt-popover-language button {line-height:3rem;} } @media (-moz-touch-enabled: 0), (hover: hover) and (min-width: 1150px) { .hdt-languages>button:hover, .hdt-popover-language button:hover { background: transparent; color: rgb(var(--color-foreground) / .8); } }</style><hdt-popover class=\"hdt-popover-language hdt-popover hdt-dropdown hdt-hidden hdt-text-start hdt-current-scrollbar\" id=\"popover-languages\" placement=\"bottom\" color-scheme=\"scheme-1\" config='{ \"closeRichlistSelect\": true }'><form method=\"post\" action=\"/localization\" id=\"localization_form_language\" accept-charset=\"UTF-8\" class=\"shopify-localization-form\" enctype=\"multipart/form-data\"><input type=\"hidden\" name=\"form_type\" value=\"localization\" /><input type=\"hidden\" name=\"utf8\" value=\"✓\" /><input type=\"hidden\" name=\"_method\" value=\"put\" /><inp",
+ "popoverCtx": "er: hover) and (min-width: 1150px) { .hdt-languages>button:hover, .hdt-popover-language button:hover { background: transparent; color: rgb(var(--color-foreground) / .8); } }</style><hdt-popover class=\"hdt-popover-language hdt-popover hdt-dropdown hdt-hidden hdt-text-start hdt-current-scrollbar\" id=\"popover-languages\" placement=\"bottom\" color-scheme=\"scheme-1\" config='{ \"closeRichlistSelect\": true }'><form method=\"post\" action=\"/localization\" id=\"localization_form_language\" accept-charset=\"UTF-8\" class=\"shopify-localization-form\" enctype=\"multipart/form-data\"><input type=\"hidden\" name=\"form_type\" value=\"localization\" /><input type=\"hidden\" name=\"utf8\" value=\"✓\" /><input type=\"hidden\" name=\"_method\" value=\"put\" /><input type=\"hidden\" name=\"return_to\" value=\"/products/glomyx-e2-84-a2-christmas-light\" /><hdt-richlist role=\"listbox\" selected=\"en\"><button type=\"submit\" name=\"language_code\" role=\"option\" value=\"en\" aria-selected=\"true\">English</button></hdt-richlist></form></hdt-popover><script type=\"application/ld+json\">{\"@context\": \"https://schema.org\",\"@type\": \"BreadcrumbList\",\"itemListE",
+ "localeConfig": "Shopify.locale = \"en\"",
+ "langDataMatches": [
+  "\"locale\":\"en\""
+ ],
+ "demo": null,
+ "urlTests": [
+  {
+   "path": "/de",
+   "status": 404,
+   "loc": null,
+   "len": 152250
+  },
+  {
+   "path": "/de-de",
+   "status": 404,
+   "loc": null,
+   "len": 152250
+  },
+  {
+   "path": "/de-de/products/glomyx-e2-84-a2-christmas-light",
+   "status": 429,
+   "loc": null,
+   "len": 1568
+  },
+  {
+   "path": "/products/glomyx-e2-84-a2-christmas-light?locale=de",
+   "status": 429,
+   "loc": null,
+   "len": 1568
+  },
+  {
+   "path": "/en-de",
+   "status": 404,
+   "loc": null,
+   "len": 152250
+  }
+ ]
+}

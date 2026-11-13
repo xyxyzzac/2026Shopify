@@ -1,0 +1,11 @@
+--- header-group.json (before)
++++ header-group.json (after)
+@@ -57,7 +57,7 @@
+           "settings": {
+             "html": "<style>.hdt-top-bar__cur{text-align:right!important}</style>",
+             "show_currency": true,
+-            "show_language": true,
++            "show_language": false,
+             "hide": false
+           }
+         }

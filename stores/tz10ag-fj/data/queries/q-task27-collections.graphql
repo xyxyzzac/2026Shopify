@@ -1,0 +1,1 @@
+{ collections(first: 50) { nodes { handle title descriptionHtml ruleSet { appliedDisjunctively rules { column relation condition } } } } }

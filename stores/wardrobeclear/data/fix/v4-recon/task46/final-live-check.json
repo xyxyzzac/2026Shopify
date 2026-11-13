@@ -1,0 +1,92 @@
+{
+ "terms-of-service": {
+  "status": 200,
+  "htmlChars": 166220,
+  "opPage": 1,
+  "cssTable": 1,
+  "cssH2": 1,
+  "cssLi": 1,
+  "cssTd": 1,
+  "newDef": 1,
+  "entityAsUs": 0,
+  "toc": 1,
+  "shippingLink": 2,
+  "refundLink": 2,
+  "iprLink": 2,
+  "expressTable": 0
+ },
+ "intellectual-property-rights": {
+  "status": 200,
+  "htmlChars": 165281,
+  "opPage": 1,
+  "cssTable": 1,
+  "cssH2": 1,
+  "cssLi": 1,
+  "cssTd": 1,
+  "newDef": 1,
+  "entityAsUs": 0,
+  "reporting": 1,
+  "counter": 1,
+  "ugc": 0
+ },
+ "return-policy": {
+  "status": 200,
+  "htmlChars": 163869,
+  "opPage": 1,
+  "cssTable": 1,
+  "cssH2": 1,
+  "cssLi": 1,
+  "cssTd": 1,
+  "newDef": 1,
+  "entityAsUs": 0,
+  "window": 4,
+  "refundTime": 1,
+  "shippingLink": 2
+ },
+ "shipping-policy": {
+  "status": 200,
+  "htmlChars": 163759,
+  "opPage": 1,
+  "cssTable": 1,
+  "cssH2": 1,
+  "cssLi": 1,
+  "cssTd": 1,
+  "newDef": 0,
+  "entityAsUs": 0,
+  "rows": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "approx": 1,
+  "tableCount": 2
+ },
+ "privacy-policy": {
+  "status": 200,
+  "htmlChars": 165150,
+  "opPage": 1,
+  "cssTable": 1,
+  "cssH2": 1,
+  "cssLi": 1,
+  "cssTd": 1,
+  "newDef": 1,
+  "entityAsUs": 0,
+  "toc": 1
+ },
+ "contact-us": {
+  "status": 200,
+  "htmlChars": 161217,
+  "opPage": 1,
+  "cssTable": 1,
+  "cssH2": 1,
+  "cssLi": 1,
+  "cssTd": 1,
+  "newDef": 0,
+  "entityAsUs": 0,
+  "email": 7,
+  "address": 1,
+  "response": 4,
+  "hours": 4
+ }
+}

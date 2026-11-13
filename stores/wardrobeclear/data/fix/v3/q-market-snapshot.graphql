@@ -1,0 +1,32 @@
+query MarketSnapshot {
+  shop {
+    name
+    myshopifyDomain
+    currencyCode
+    shipsToCountries
+    billingAddress { countryCodeV2 }
+    primaryDomain { url }
+  }
+  markets(first: 20) {
+    nodes {
+      id
+      name
+      handle
+      primary
+      status
+      enabled
+      type
+      currencySettings { baseCurrency { currencyCode } }
+      conditions {
+        conditionTypes
+        regionsCondition {
+          applicationLevel
+          regions(first: 60) {
+            nodes { __typename ... on MarketRegionCountry { code name } }
+          }
+        }
+      }
+      webPresences(first: 5) { nodes { id } }
+    }
+  }
+}

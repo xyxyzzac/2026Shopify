@@ -1,0 +1,1 @@
+query { nodes(ids: ["gid://shopify/Product/15521497251928","gid://shopify/Product/15521497514072","gid://shopify/Product/15521497743448","gid://shopify/Product/15521497841752"]) { ... on Product { id handle title status } } }

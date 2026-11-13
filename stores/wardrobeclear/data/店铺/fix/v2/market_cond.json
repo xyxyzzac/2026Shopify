@@ -1,0 +1,37 @@
+{
+  "data": {
+    "a": {
+      "inputFields": [
+        {
+          "name": "conditionsToAdd",
+          "type": {
+            "kind": "INPUT_OBJECT",
+            "name": "MarketConditionsInput",
+            "ofType": null
+          }
+        },
+        {
+          "name": "conditionsToDelete",
+          "type": {
+            "kind": "INPUT_OBJECT",
+            "name": "MarketConditionsInput",
+            "ofType": null
+          }
+        }
+      ]
+    },
+    "b": null,
+    "c": null
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 12,
+      "actualQueryCost": 3,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1997,
+        "restoreRate": 100
+      }
+    }
+  }
+}

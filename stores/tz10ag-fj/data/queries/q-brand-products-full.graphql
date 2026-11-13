@@ -1,0 +1,1 @@
+{ products(first: 250) { nodes { id handle title status updatedAt tags descriptionHtml seo { title description } images(first: 20) { nodes { id url altText width height } } variantsCount { count } } } }

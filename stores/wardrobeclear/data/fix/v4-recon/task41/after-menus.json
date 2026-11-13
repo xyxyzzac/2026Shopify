@@ -1,0 +1,142 @@
+[
+ {
+  "id": "gid://shopify/Menu/295878623465",
+  "handle": "main-menu",
+  "title": "菜单-1",
+  "items": [
+   {
+    "id": "gid://shopify/MenuItem/782523728105",
+    "title": "Home",
+    "type": "FRONTPAGE",
+    "url": "/",
+    "resourceId": null
+   },
+   {
+    "id": "gid://shopify/MenuItem/782523760873",
+    "title": "All Products",
+    "type": "COLLECTION",
+    "url": "/collections/all-products",
+    "resourceId": "gid://shopify/Collection/514509963497"
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Menu/295878656233",
+  "handle": "footer",
+  "title": "页脚菜单",
+  "items": [
+   {
+    "id": "gid://shopify/MenuItem/782523826409",
+    "title": "搜索",
+    "type": "SEARCH",
+    "url": "/search",
+    "resourceId": null
+   },
+   {
+    "id": "gid://shopify/MenuItem/812888654057",
+    "title": "Your Privacy Choices",
+    "type": "PAGE",
+    "url": "/pages/data-sharing-opt-out",
+    "resourceId": "gid://shopify/Page/167103627497"
+   },
+   {
+    "id": "gid://shopify/MenuItem/813610270953",
+    "title": "Terms & Conditions",
+    "type": "PAGE",
+    "url": "/pages/terms-of-service",
+    "resourceId": "gid://shopify/Page/167011516649"
+   },
+   {
+    "id": "gid://shopify/MenuItem/813610303721",
+    "title": "Intellectual Property Rights",
+    "type": "PAGE",
+    "url": "/pages/intellectual-property-rights",
+    "resourceId": "gid://shopify/Page/167254360297"
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Menu/295878689001",
+  "handle": "customer-account-main-menu",
+  "title": "客户账户主菜单",
+  "items": [
+   {
+    "id": "gid://shopify/MenuItem/782523859177",
+    "title": "订单",
+    "type": "CUSTOMER_ACCOUNT_PAGE",
+    "url": "https://shopify.com/85252604137/account/orders",
+    "resourceId": "gid://shopify/CustomerAccountPage/115176866025"
+   },
+   {
+    "id": "gid://shopify/MenuItem/782523891945",
+    "title": "个人资料",
+    "type": "CUSTOMER_ACCOUNT_PAGE",
+    "url": "https://shopify.com/85252604137/account/profile",
+    "resourceId": "gid://shopify/CustomerAccountPage/115176898793"
+   }
+  ]
+ },
+ {
+  "id": "gid://shopify/Menu/302467055849",
+  "handle": "help",
+  "title": "Help",
+  "items": [
+   {
+    "id": "gid://shopify/MenuItem/812482101481",
+    "title": "About Us",
+    "type": "PAGE",
+    "url": "/pages/about-us",
+    "resourceId": "gid://shopify/Page/166767689961"
+   },
+   {
+    "id": "gid://shopify/MenuItem/812892913897",
+    "title": "FAQ",
+    "type": "PAGE",
+    "url": "/pages/faq",
+    "resourceId": "gid://shopify/Page/166767722729"
+   },
+   {
+    "id": "gid://shopify/MenuItem/812482134249",
+    "title": "Terms of Service",
+    "type": "PAGE",
+    "url": "/pages/terms-of-service",
+    "resourceId": "gid://shopify/Page/167011516649"
+   },
+   {
+    "id": "gid://shopify/MenuItem/812482167017",
+    "title": "Contact Us",
+    "type": "PAGE",
+    "url": "/pages/contact",
+    "resourceId": "gid://shopify/Page/166740033769"
+   },
+   {
+    "id": "gid://shopify/MenuItem/812482199785",
+    "title": "Return Policy",
+    "type": "PAGE",
+    "url": "/pages/return-policy",
+    "resourceId": "gid://shopify/Page/167011713257"
+   },
+   {
+    "id": "gid://shopify/MenuItem/812482232553",
+    "title": "Shipping Policy",
+    "type": "PAGE",
+    "url": "/pages/shipping-policy",
+    "resourceId": "gid://shopify/Page/167011746025"
+   },
+   {
+    "id": "gid://shopify/MenuItem/812482265321",
+    "title": "Privacy Policy",
+    "type": "PAGE",
+    "url": "/pages/privacy-policy",
+    "resourceId": "gid://shopify/Page/167011877097"
+   },
+   {
+    "id": "gid://shopify/MenuItem/813610336489",
+    "title": "Intellectual Property Rights",
+    "type": "PAGE",
+    "url": "/pages/intellectual-property-rights",
+    "resourceId": "gid://shopify/Page/167254360297"
+   }
+  ]
+ }
+]

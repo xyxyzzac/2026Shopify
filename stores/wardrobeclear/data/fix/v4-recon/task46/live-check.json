@@ -1,0 +1,74 @@
+{
+ "terms-of-service": {
+  "status": 200,
+  "htmlChars": 168455,
+  "divOpPage": 1,
+  "css_table": 0,
+  "css_h2_24": 0,
+  "css_h3_19": 1,
+  "css_li_04": 0,
+  "def": 0,
+  "toc": 0,
+  "tocLinks": 7,
+  "h2ids": 0
+ },
+ "intellectual-property-rights": {
+  "status": 200,
+  "htmlChars": 164881,
+  "divOpPage": 1,
+  "css_table": 0,
+  "css_h2_24": 0,
+  "css_h3_19": 1,
+  "css_li_04": 0,
+  "def": 0
+ },
+ "return-policy": {
+  "status": 200,
+  "htmlChars": 163007,
+  "divOpPage": 1,
+  "css_table": 0,
+  "css_h2_24": 0,
+  "css_h3_19": 1,
+  "css_li_04": 0,
+  "def": 0
+ },
+ "shipping-policy": {
+  "status": 200,
+  "htmlChars": 163052,
+  "divOpPage": 1,
+  "css_table": 0,
+  "css_h2_24": 0,
+  "css_h3_19": 1,
+  "css_li_04": 0,
+  "def": 0,
+  "usd": 0,
+  "eur": 0,
+  "gbp": 0,
+  "cad": 0,
+  "approx": 0,
+  "tables": 2
+ },
+ "privacy-policy": {
+  "status": 200,
+  "htmlChars": 170924,
+  "divOpPage": 1,
+  "css_table": 0,
+  "css_h2_24": 0,
+  "css_h3_19": 1,
+  "css_li_04": 0,
+  "def": 0,
+  "toc": 0,
+  "tocLinks": 7,
+  "h2ids": 0
+ },
+ "contact-us": {
+  "status": 200,
+  "htmlChars": 160581,
+  "divOpPage": 1,
+  "css_table": 0,
+  "css_h2_24": 0,
+  "css_h3_19": 1,
+  "css_li_04": 0,
+  "def": 0
+ }
+}

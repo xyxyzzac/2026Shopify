@@ -1,0 +1,11 @@
+--- STORES.md (before)
++++ STORES.md (after)
+@@ -5,7 +5,7 @@
+ | 店铺域名 | `xhj8pg-ir.myshopify.com` | `tz10ag-fj.myshopify.com` |
+ | 对外域名 | wardrobeclear.com | 待确认 |
+ | 品类 | 男装 / 女装（服装） | **普货（非服装）** |
+-| 主市场 | 美国、加拿大、英国、欧盟 27 国（可售 **30 国**，无 SG，D30） | **欧洲** |
++| 主市场 | **全球 237 国**（Shopify 支持的全部国家；7 国不支持 BV/CU/HM/IR/KP/AN/SY；2026-11-13 起全球配送） | **欧洲** |
+ | 币种 | USD | 待确认 |
+ | 状态 | 已上线，0 单，待投放 | 已搭建，未开业（密码页） |
+ | 目录 | `stores/wardrobeclear/` | `stores/tz10ag-fj/` |

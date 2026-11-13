@@ -1,0 +1,46 @@
+{
+ "/pages/shipping-policy": {
+  "status": 200,
+  "worldwide": true,
+  "fiveRegions": true,
+  "usd": 1,
+  "usd30": 1,
+  "eur": 1,
+  "gbp": 1,
+  "cad": 1,
+  "old30": 0
+ },
+ "/policies/shipping-policy": {
+  "status": 200,
+  "worldwide": true,
+  "fiveRegions": true,
+  "usd": 1,
+  "usd30": 1,
+  "eur": 1,
+  "gbp": 1,
+  "cad": 1,
+  "old30": 0
+ },
+ "/pages/terms-of-service": {
+  "status": 200,
+  "worldwide": false,
+  "fiveRegions": false,
+  "usd": 0,
+  "usd30": 0,
+  "eur": 0,
+  "gbp": 0,
+  "cad": 0,
+  "old30": 0
+ },
+ "/policies/terms-of-service": {
+  "status": 200,
+  "worldwide": false,
+  "fiveRegions": false,
+  "usd": 0,
+  "usd30": 0,
+  "eur": 0,
+  "gbp": 0,
+  "cad": 0,
+  "old30": 0
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "maxB": 6.995003568879375,
+ "maxBHandle": "wettarn-30-pcs-3cm-clear-acrylic-crystal-christmas-baubles-christmas-decorations-raindrop-shape-with-silver-wire-for-christmas-hanging-decorations-b0ddb62rv2",
+ "examples": [
+  {
+   "cur": 149,
+   "A": 148.99,
+   "B": 149.99
+  },
+  {
+   "cur": 149,
+   "A": 148.99,
+   "B": 149.99
+  },
+  {
+   "cur": 149,
+   "A": 148.99,
+   "B": 149.99
+  },
+  {
+   "cur": 149,
+   "A": 148.99,
+   "B": 149.99
+  },
+  {
+   "cur": 40.11,
+   "A": 39.99,
+   "B": 40.99
+  },
+  {
+   "cur": 8.49,
+   "A": 8.99,
+   "B": 8.99
+  },
+  {
+   "cur": 7.59,
+   "A": 7.99,
+   "B": 7.99
+  },
+  {
+   "cur": 7.59,
+   "A": 7.99,
+   "B": 7.99
+  },
+  {
+   "cur": 1681,
+   "A": 1680.99,
+   "B": 1681.99
+  },
+  {
+   "cur": 72.93,
+   "A": 72.99,
+   "B": 72.99
+  },
+  {
+   "cur": 57.12,
+   "A": 56.99,
+   "B": 57.99
+  },
+  {
+   "cur": 14.01,
+   "A": 13.99,
+   "B": 14.99
+  }
+ ],
+ "option2": [
+  {
+   "old": 9.99,
+   "fx": 10.86,
+   "rounded": 10.99
+  },
+  {
+   "old": 29.99,
+   "fx": 32.6,
+   "rounded": 32.99
+  },
+  {
+   "old": 26,
+   "fx": 28.26,
+   "rounded": 27.99
+  },
+  {
+   "old": 40.11,
+   "fx": 43.6,
+   "rounded": 43.99
+  },
+  {
+   "old": 72.93,
+   "fx": 79.27,
+   "rounded": 78.99
+  },
+  {
+   "old": 149,
+   "fx": 161.96,
+   "rounded": 161.99
+  }
+ ],
+ "fx": 1.0869565217391304,
+ "end99": 158,
+ "changedA": 34,
+ "sums": {
+  "cur": 3784.1499999999983,
+  "a": 3785.6599999999944,
+  "b": 3800.6599999999944
+ },
+ "criteria": {
+  "fractionalNot99": 36,
+  "lastDigitNot9": 32,
+  "fracNot90or99": 36,
+  "fracNot9or99_or_endsWith9": 32
+ }
+}

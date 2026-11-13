@@ -1,0 +1,59 @@
+{
+  "data": {
+    "a": {
+      "inputFields": [
+        {
+          "name": "regionIds",
+          "type": {
+            "kind": "LIST",
+            "name": null,
+            "ofType": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "ID"
+              }
+            }
+          }
+        },
+        {
+          "name": "regions",
+          "type": {
+            "kind": "LIST",
+            "name": null,
+            "ofType": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "INPUT_OBJECT",
+                "name": "MarketConditionsRegionInput"
+              }
+            }
+          }
+        },
+        {
+          "name": "applicationLevel",
+          "type": {
+            "kind": "ENUM",
+            "name": "MarketConditionApplicationType",
+            "ofType": null
+          }
+        }
+      ]
+    },
+    "b": null,
+    "c": null
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 12,
+      "actualQueryCost": 7,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1993,
+        "restoreRate": 100
+      }
+    }
+  }
+}

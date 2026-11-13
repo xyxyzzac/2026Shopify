@@ -1,0 +1,6 @@
+query {
+  a: __type(name: "StagedUploadInput") { inputFields { name } }
+  b: __type(name: "OnlineStoreThemeFileBodyInput") { inputFields { name } }
+  c: __type(name: "OnlineStoreThemeFileBodyInputType") { enumValues { name } }
+  d: __type(name: "FileCreateInput") { inputFields { name } }
+}

@@ -1,0 +1,155 @@
+{
+  "title": "wardrobeclear 支付开通后可下单性核验（只读）",
+  "fetchedAt": "2026-11-13T18:03:20.984Z",
+  "scope": "只读：Admin API GraphQL + 公开前台 GET/POST(cart only)；未付款、未下单、未改店、未发信",
+  "adminApi": {
+    "endpoint": "https://xhj8pg-ir.myshopify.com/admin/api/2025-07/graphql.json",
+    "tokenFile": ".tools/secrets/store-token.json",
+    "result": "HTTP 401",
+    "error": "[API] Invalid API key or access token (unrecognized login or wrong password)",
+    "notReadable": [
+      "shop.name",
+      "shop.currencyCode",
+      "shop.checkoutApiSupported",
+      "shop.paymentSettings{supportedDigitalWallets,currencyCode,countryCode}",
+      "shop.plan{displayName}",
+      "markets",
+      "deliveryProfiles",
+      "productsCount",
+      "ordersCount"
+    ],
+    "evidence": "admin-api-raw.json (2025-07，4 个查询全部 401)"
+  },
+  "storefront": {
+    "root": {
+      "status": 200,
+      "title": "wardrobeclear",
+      "isPasswordPage": false,
+      "passwordPath": {
+        "status": 302
+      },
+      "server": "cloudflare",
+      "ms": 278
+    },
+    "productsJson": {
+      "status": 200,
+      "products": 35,
+      "variants": 2301
+    },
+    "chosenVariant": {
+      "product": "4-Packs Men's Tactical Sport Pants Soft Shell Fleece Cargo Trousers",
+      "variantId": 67879905067241,
+      "price": "23.98",
+      "available": true
+    },
+    "cartAdd": {
+      "status": 200
+    },
+    "cartJs": {
+      "status": 200,
+      "item_count": 1,
+      "total_price": 2398,
+      "currency": "USD"
+    },
+    "shippingRateUS_under30": {
+      "status": 200,
+      "name": "Express",
+      "price": "6.99",
+      "currency": "USD",
+      "delivery_days": [
+        10,
+        17
+      ]
+    },
+    "checkout": {
+      "storefrontCheckout": {
+        "status": 302,
+        "location": "https://wardrobeclear.com/checkouts/cn/<cart_token>/en-hk"
+      },
+      "finalCheckoutUrl": {
+        "status": 403,
+        "body": "Request Forbidden",
+        "bytes": 51,
+        "cause": "Cloudflare 机器人防护（非店不可用）"
+      }
+    },
+    "waf": {
+      "status": 429,
+      "challengeTitle": "Verifying your connection...",
+      "note": "后续所有前台请求被 Cloudflare 托管挑战拦截；20–90s 间隔重试仍 429"
+    }
+  },
+  "policies": {
+    "/pages/shipping-policy": {
+      "status": 200,
+      "measuredFullText": true,
+      "express_usd": "6.99",
+      "free_threshold_usd": "30.00",
+      "other_currencies": {
+        "EUR": {
+          "express": "6.49",
+          "free": "27.49"
+        },
+        "GBP": {
+          "express": "5.49",
+          "free": "23.49"
+        },
+        "CAD": {
+          "express": "9.49",
+          "free": "40.99"
+        }
+      },
+      "delivery": "10–17 business days after dispatch",
+      "processing": "3 business days",
+      "duties_claim": "All prices include applicable duties and taxes. You will not be asked to pay any additional fees on delivery.",
+      "countries": "We ship worldwide; exact list shown at checkout（未列 237 国/7 国排除）"
+    },
+    "/policies/refund-policy": {
+      "status": 200,
+      "return_window": "30 days of receiving",
+      "refund_timing": "10 business days",
+      "return_shipping": "customer pays unless damaged/defective/incorrect"
+    },
+    "/policies/terms-of-service": {
+      "status": 200,
+      "currency": "USD",
+      "payment": "processed by our payment providers；available methods shown at checkout",
+      "governing_law": "Hong Kong SAR"
+    },
+    "/policies/shipping-policy": {
+      "status_myRun": 429,
+      "leadMeasurement": "200，含 10–17 与 $30（Lead 实测，本人未复现）"
+    },
+    "/pages/contact": {
+      "status": 301,
+      "location": "/pages/contact-us"
+    },
+    "/pages/faq": {
+      "status": 301,
+      "location": "/pages/contact-us"
+    },
+    "/pages/refund-policy": {
+      "status": 404
+    }
+  },
+  "blockedOrUnverified": [
+    "支付网关是否在结账可用（checkout 页 403 WAF，看不到 payment methods）",
+    "Admin API paymentSettings / plan / markets（token 401 过期）",
+    "满 $30 免运费是否实际生效（cart 改为 2 件时被 429 拦，未测到 $30+ 的 0.00 运费）",
+    "DE/GB/CA 运费与 delivery_days（429）",
+    "/policies/shipping-policy 本人实测（429；引用 Lead 实测）",
+    "结账页实际币种（USD 或按市场 presentment）、税费/DDP 实际表现"
+  ],
+  "conclusion": "C：支付/结账可用性无法从 API 或公开 HTTP 证据核实；需老板后台 Payments 页 + 真人浏览器走到支付方式一步确认后才能对外宣称 A。前台前置链路（公开访问/加购/运费/政策）本人已实测通过。",
+  "evidenceFiles": [
+    "data/店铺/核验-2026-11-14/admin-api-raw.json",
+    "data/店铺/核验-2026-11-14/storefront-probe.json",
+    "data/店铺/核验-2026-11-14/storefront-probe-2.json (仅错误/挑战记录见 probe-2 error)",
+    "data/店铺/核验-2026-11-14/storefront-probe-3-error.json",
+    "data/店铺/核验-2026-11-14/page_pages_shipping-policy.html",
+    "data/店铺/核验-2026-11-14/page_policies_refund-policy.html",
+    "data/店铺/核验-2026-11-14/page_policies_terms-of-service.html",
+    "data/店铺/核验-2026-11-14/checkout-page.html（403 原文）",
+    "data/店铺/核验-2026-11-14/probe-*.cjs（可复现脚本）"
+  ]
+}

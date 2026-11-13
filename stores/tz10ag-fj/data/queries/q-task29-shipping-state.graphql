@@ -1,0 +1,5 @@
+query {
+  shop { currencyCode enabledPresentmentCurrencies shipsToCountries countriesInShippingZones { countryCodes } }
+  markets(first: 20) { nodes { id name handle status primary type conditions { regionsCondition { regions(first: 250) { nodes { ... on MarketRegionCountry { code name } } } } } } }
+  deliveryProfiles(first: 10) { nodes { id name default zoneCountryCount productVariantsCount { count } profileLocationGroups { locationGroupZones(first: 20) { nodes { zone { id name countries { code { countryCode } } } methodDefinitionCounts { rateDefinitionsCount } methodDefinitions(first: 20) { nodes { id name active rateProvider { ... on DeliveryRateDefinition { price { amount currencyCode } } } methodConditions { field operator conditionCriteria { ... on MoneyV2 { amount currencyCode } } } } } } } } } }
+}

@@ -1,0 +1,433 @@
+{
+ "testedAt": "2026-11-09T15:02:29.946Z",
+ "base": {
+  "profileName": "通用方案",
+  "zoneName": "Domestic",
+  "countries": [
+   "US"
+  ],
+  "methods": [
+   {
+    "id": "gid://shopify/DeliveryMethodDefinition/972107317336",
+    "name": "Standard",
+    "rateId": "gid://shopify/DeliveryRateDefinition/900012474456",
+    "price": "8.0"
+   },
+   {
+    "id": "gid://shopify/DeliveryMethodDefinition/972107317336?source=RateRangeCondition&source_id=316063973464",
+    "name": "Standard",
+    "rateId": "gid://shopify/DeliveryRateDefinition/0?source=RateRangeCondition&source_id=316063973464",
+    "price": "0.0"
+   },
+   {
+    "id": "gid://shopify/DeliveryMethodDefinition/972107350104",
+    "name": "Express",
+    "rateId": "gid://shopify/DeliveryRateDefinition/900012507224",
+    "price": "15.0"
+   }
+  ]
+ },
+ "log": [
+  {
+   "label": "V2 zonesToUpdate(id,name,countries)",
+   "profile": {
+    "profileLocationGroups": [
+     {
+      "id": "gid://shopify/DeliveryLocationGroup/120416600152",
+      "zonesToUpdate": [
+       {
+        "id": "gid://shopify/DeliveryZone/517470715992",
+        "name": "Domestic QA-probe",
+        "countries": [
+         {
+          "code": "US"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "response": {
+    "deliveryProfileUpdate": {
+     "profile": {
+      "id": "gid://shopify/DeliveryProfile/118891413592",
+      "name": "通用方案"
+     },
+     "userErrors": []
+    }
+   },
+   "readback": {
+    "profileName": "通用方案",
+    "zoneName": "Domestic",
+    "countries": [
+     "US"
+    ],
+    "methods": [
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107317336",
+      "name": "Standard",
+      "rateId": "gid://shopify/DeliveryRateDefinition/900012474456",
+      "price": "8.0"
+     },
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107317336?source=RateRangeCondition&source_id=316063973464",
+      "name": "Standard",
+      "rateId": "gid://shopify/DeliveryRateDefinition/0?source=RateRangeCondition&source_id=316063973464",
+      "price": "0.0"
+     },
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107350104",
+      "name": "Express",
+      "rateId": "gid://shopify/DeliveryRateDefinition/900012507224",
+      "price": "15.0"
+     }
+    ]
+   }
+  },
+  {
+   "label": "V2 revert",
+   "profile": {
+    "profileLocationGroups": [
+     {
+      "id": "gid://shopify/DeliveryLocationGroup/120416600152",
+      "zonesToUpdate": [
+       {
+        "id": "gid://shopify/DeliveryZone/517470715992",
+        "name": "Domestic",
+        "countries": [
+         {
+          "code": "US"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "response": {
+    "deliveryProfileUpdate": {
+     "profile": {
+      "id": "gid://shopify/DeliveryProfile/118891413592",
+      "name": "通用方案"
+     },
+     "userErrors": []
+    }
+   },
+   "readback": {
+    "profileName": "通用方案",
+    "zoneName": "Domestic",
+    "countries": [
+     "US"
+    ],
+    "methods": [
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107317336",
+      "name": "Standard",
+      "rateId": "gid://shopify/DeliveryRateDefinition/900012474456",
+      "price": "8.0"
+     },
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107317336?source=RateRangeCondition&source_id=316063973464",
+      "name": "Standard",
+      "rateId": "gid://shopify/DeliveryRateDefinition/0?source=RateRangeCondition&source_id=316063973464",
+      "price": "0.0"
+     },
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107350104",
+      "name": "Express",
+      "rateId": "gid://shopify/DeliveryRateDefinition/900012507224",
+      "price": "15.0"
+     }
+    ]
+   }
+  },
+  {
+   "label": "V3 +profile.name",
+   "profile": {
+    "name": "通用方案",
+    "profileLocationGroups": [
+     {
+      "id": "gid://shopify/DeliveryLocationGroup/120416600152",
+      "zonesToUpdate": [
+       {
+        "id": "gid://shopify/DeliveryZone/517470715992",
+        "name": "Domestic QA-probe",
+        "countries": [
+         {
+          "code": "US"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "response": {
+    "deliveryProfileUpdate": {
+     "profile": {
+      "id": "gid://shopify/DeliveryProfile/118891413592",
+      "name": "通用方案"
+     },
+     "userErrors": []
+    }
+   },
+   "readback": {
+    "profileName": "通用方案",
+    "zoneName": "Domestic",
+    "countries": [
+     "US"
+    ],
+    "methods": [
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107317336",
+      "name": "Standard",
+      "rateId": "gid://shopify/DeliveryRateDefinition/900012474456",
+      "price": "8.0"
+     },
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107317336?source=RateRangeCondition&source_id=316063973464",
+      "name": "Standard",
+      "rateId": "gid://shopify/DeliveryRateDefinition/0?source=RateRangeCondition&source_id=316063973464",
+      "price": "0.0"
+     },
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107350104",
+      "name": "Express",
+      "rateId": "gid://shopify/DeliveryRateDefinition/900012507224",
+      "price": "15.0"
+     }
+    ]
+   }
+  },
+  {
+   "label": "V3 revert",
+   "profile": {
+    "name": "通用方案",
+    "profileLocationGroups": [
+     {
+      "id": "gid://shopify/DeliveryLocationGroup/120416600152",
+      "zonesToUpdate": [
+       {
+        "id": "gid://shopify/DeliveryZone/517470715992",
+        "name": "Domestic",
+        "countries": [
+         {
+          "code": "US"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "response": {
+    "deliveryProfileUpdate": {
+     "profile": {
+      "id": "gid://shopify/DeliveryProfile/118891413592",
+      "name": "通用方案"
+     },
+     "userErrors": []
+    }
+   },
+   "readback": {
+    "profileName": "通用方案",
+    "zoneName": "Domestic",
+    "countries": [
+     "US"
+    ],
+    "methods": [
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107317336",
+      "name": "Standard",
+      "rateId": "gid://shopify/DeliveryRateDefinition/900012474456",
+      "price": "8.0"
+     },
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107317336?source=RateRangeCondition&source_id=316063973464",
+      "name": "Standard",
+      "rateId": "gid://shopify/DeliveryRateDefinition/0?source=RateRangeCondition&source_id=316063973464",
+      "price": "0.0"
+     },
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107350104",
+      "name": "Express",
+      "rateId": "gid://shopify/DeliveryRateDefinition/900012507224",
+      "price": "15.0"
+     }
+    ]
+   }
+  },
+  {
+   "label": "V4 methodDefinitionsToUpdate(name=Express QA)",
+   "profile": {
+    "profileLocationGroups": [
+     {
+      "id": "gid://shopify/DeliveryLocationGroup/120416600152",
+      "zonesToUpdate": [
+       {
+        "id": "gid://shopify/DeliveryZone/517470715992",
+        "name": "Domestic",
+        "countries": [
+         {
+          "code": "US"
+         }
+        ],
+        "methodDefinitionsToUpdate": [
+         {
+          "id": "gid://shopify/DeliveryMethodDefinition/972107350104",
+          "name": "Express QA",
+          "active": true,
+          "rateDefinition": {
+           "id": "gid://shopify/DeliveryRateDefinition/900012507224",
+           "price": {
+            "amount": "15.0",
+            "currencyCode": "USD"
+           }
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "response": {
+    "deliveryProfileUpdate": {
+     "profile": {
+      "id": "gid://shopify/DeliveryProfile/118891413592",
+      "name": "通用方案"
+     },
+     "userErrors": []
+    }
+   },
+   "readback": {
+    "profileName": "通用方案",
+    "zoneName": "Domestic",
+    "countries": [
+     "US"
+    ],
+    "methods": [
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107317336",
+      "name": "Standard",
+      "rateId": "gid://shopify/DeliveryRateDefinition/900012474456",
+      "price": "8.0"
+     },
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107317336?source=RateRangeCondition&source_id=316063973464",
+      "name": "Standard",
+      "rateId": "gid://shopify/DeliveryRateDefinition/0?source=RateRangeCondition&source_id=316063973464",
+      "price": "0.0"
+     },
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107350104",
+      "name": "Express",
+      "rateId": "gid://shopify/DeliveryRateDefinition/900012507224",
+      "price": "15.0"
+     }
+    ]
+   }
+  },
+  {
+   "label": "V4 revert",
+   "profile": {
+    "profileLocationGroups": [
+     {
+      "id": "gid://shopify/DeliveryLocationGroup/120416600152",
+      "zonesToUpdate": [
+       {
+        "id": "gid://shopify/DeliveryZone/517470715992",
+        "name": "Domestic",
+        "countries": [
+         {
+          "code": "US"
+         }
+        ],
+        "methodDefinitionsToUpdate": [
+         {
+          "id": "gid://shopify/DeliveryMethodDefinition/972107350104",
+          "name": "Express",
+          "active": true,
+          "rateDefinition": {
+           "id": "gid://shopify/DeliveryRateDefinition/900012507224",
+           "price": {
+            "amount": "15.0",
+            "currencyCode": "USD"
+           }
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "response": {
+    "deliveryProfileUpdate": {
+     "profile": {
+      "id": "gid://shopify/DeliveryProfile/118891413592",
+      "name": "通用方案"
+     },
+     "userErrors": []
+    }
+   },
+   "readback": {
+    "profileName": "通用方案",
+    "zoneName": "Domestic",
+    "countries": [
+     "US"
+    ],
+    "methods": [
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107317336",
+      "name": "Standard",
+      "rateId": "gid://shopify/DeliveryRateDefinition/900012474456",
+      "price": "8.0"
+     },
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107317336?source=RateRangeCondition&source_id=316063973464",
+      "name": "Standard",
+      "rateId": "gid://shopify/DeliveryRateDefinition/0?source=RateRangeCondition&source_id=316063973464",
+      "price": "0.0"
+     },
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107350104",
+      "name": "Express",
+      "rateId": "gid://shopify/DeliveryRateDefinition/900012507224",
+      "price": "15.0"
+     }
+    ]
+   }
+  }
+ ],
+ "final": {
+  "profileName": "通用方案",
+  "zoneName": "Domestic",
+  "countries": [
+   "US"
+  ],
+  "methods": [
+   {
+    "id": "gid://shopify/DeliveryMethodDefinition/972107317336",
+    "name": "Standard",
+    "rateId": "gid://shopify/DeliveryRateDefinition/900012474456",
+    "price": "8.0"
+   },
+   {
+    "id": "gid://shopify/DeliveryMethodDefinition/972107317336?source=RateRangeCondition&source_id=316063973464",
+    "name": "Standard",
+    "rateId": "gid://shopify/DeliveryRateDefinition/0?source=RateRangeCondition&source_id=316063973464",
+    "price": "0.0"
+   },
+   {
+    "id": "gid://shopify/DeliveryMethodDefinition/972107350104",
+    "name": "Express",
+    "rateId": "gid://shopify/DeliveryRateDefinition/900012507224",
+    "price": "15.0"
+   }
+  ]
+ },
+ "writable": false,
+ "restored": true
+}

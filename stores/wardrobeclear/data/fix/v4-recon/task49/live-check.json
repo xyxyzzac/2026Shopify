@@ -1,0 +1,28 @@
+{
+ "/pages/shipping-policy": {
+  "status": 200,
+  "d1017": 1,
+  "d1220": 0,
+  "d1530": 0,
+  "d1015": 0,
+  "d820": 0,
+  "usd": 1,
+  "eur": 1,
+  "gbp": 1,
+  "cad": 1,
+  "worldwide": true
+ },
+ "/policies/shipping-policy": {
+  "status": 200,
+  "d1017": 1,
+  "d1220": 0,
+  "d1530": 0,
+  "d1015": 0,
+  "d820": 0,
+  "usd": 1,
+  "eur": 1,
+  "gbp": 1,
+  "cad": 1,
+  "worldwide": true
+ }
+}

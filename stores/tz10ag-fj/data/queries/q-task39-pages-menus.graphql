@@ -1,0 +1,4 @@
+query {
+  pages(first: 50) { nodes { id handle title isPublished } }
+  menus(first: 20) { nodes { id handle title items { id title url items { id title url } } } }
+}

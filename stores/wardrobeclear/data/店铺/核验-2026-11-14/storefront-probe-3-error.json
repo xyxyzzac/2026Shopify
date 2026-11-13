@@ -1,0 +1,16 @@
+{
+  "error": "ReferenceError: challenged is not defined\n    at C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\核验-2026-11-14\\probe-storefront3.cjs:20:3\n    at process.processTicksAndRejections (node:internal/process/task_queues:104:5)",
+  "ev": {
+    "startedAt": "2026-11-13T18:01:13.943Z",
+    "steps": {
+      "cartChange2": {
+        "status": 429,
+        "total_price": null,
+        "item_count": null,
+        "currency": null,
+        "challenged": true,
+        "head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-wid"
+      }
+    }
+  }
+}

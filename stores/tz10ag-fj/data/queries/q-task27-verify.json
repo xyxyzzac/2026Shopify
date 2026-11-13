@@ -1,0 +1,73 @@
+{
+ "verifiedAt": "2026-11-10T10:37:09.992Z",
+ "domain": "glomyx.com",
+ "steps": [
+  {
+   "old": "bdzuml-e2-84-a2-motor-scent",
+   "next": "glomyx-e2-84-a2-motor-scent",
+   "oldUrl": "https://glomyx.com/products/bdzuml-e2-84-a2-motor-scent",
+   "oldStatus": 301,
+   "oldLocation": "/products/glomyx-e2-84-a2-motor-scent",
+   "newStatus": 200,
+   "newTitle": "\n      Glomyx™ Motor Scent\n &ndash; glomyx",
+   "newLen": 372394,
+   "is301": true,
+   "redirectsToNew": true,
+   "newIs200": true
+  },
+  {
+   "old": "bdzuml-app-controlled-led-christmas-curtain-lights",
+   "next": "glomyx-app-controlled-led-christmas-curtain-lights",
+   "oldUrl": "https://glomyx.com/products/bdzuml-app-controlled-led-christmas-curtain-lights",
+   "oldStatus": 301,
+   "oldLocation": "/products/glomyx-app-controlled-led-christmas-curtain-lights",
+   "newStatus": 200,
+   "newTitle": "\n      Glomyx Smart LED Balcony Christmas Lights\n &ndash; glomyx",
+   "newLen": 269683,
+   "is301": true,
+   "redirectsToNew": true,
+   "newIs200": true
+  },
+  {
+   "old": "bdzuml-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "next": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "oldUrl": "https://glomyx.com/products/bdzuml-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "oldStatus": 301,
+   "oldLocation": "/products/glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "newStatus": 200,
+   "newTitle": "\n      Glomyx™ Smart Animated Christmas Balcony Lights\n &ndash; glomyx",
+   "newLen": 255744,
+   "is301": true,
+   "redirectsToNew": true,
+   "newIs200": true
+  },
+  {
+   "old": "bdzuml-e2-84-a2-christmas-light",
+   "next": "glomyx-e2-84-a2-christmas-light",
+   "oldUrl": "https://glomyx.com/products/bdzuml-e2-84-a2-christmas-light",
+   "oldStatus": 301,
+   "oldLocation": "/products/glomyx-e2-84-a2-christmas-light",
+   "newStatus": 200,
+   "newTitle": "\n      Glomyx™ Christmas Light\n &ndash; glomyx",
+   "newLen": 245161,
+   "is301": true,
+   "redirectsToNew": true,
+   "newIs200": true
+  }
+ ],
+ "cookieObtained": true,
+ "control404": {
+  "url": "https://glomyx.com/products/__no_such_product_xyz__",
+  "status": 404,
+  "location": null,
+  "len": 152250,
+  "title": "\n      404 Not Found\n &ndash; glomyx",
+  "bodyHead": "<!doctype html><html class=\"no-js hdt-pr-img__effect-zoom hdt-badge__shape-round dir--ltr hdt-minima"
+ },
+ "myshopifyChain": {
+  "status": 301,
+  "location": "https://glomyx.com/products/bdzuml-e2-84-a2-motor-scent"
+ },
+ "allPass": true,
+ "recheckAt": "2026-11-10T10:43:19.390Z"
+}

@@ -1,0 +1,70 @@
+{
+ "checkedAt": "2026-11-10T10:39:19.039Z",
+ "pages": {
+  "return-policy": {
+   "identical": true,
+   "updatedAt": "2026-11-10T10:39:17Z",
+   "isPublished": true,
+   "len": 2932,
+   "sha": "6ea0ad04eff63f4281cde2a7500f2233dc5d5d4b969c23d9f9fad73277847f1e",
+   "oldTerms": [],
+   "newTerms": [
+    "10 business days",
+    "statutory rights",
+    "1 business day"
+   ]
+  },
+  "shipping-policy": {
+   "identical": true,
+   "updatedAt": "2026-11-10T10:39:17Z",
+   "isPublished": true,
+   "len": 3119,
+   "sha": "2c317cafb5a69f1f33c936601780a06420b3f061e3abc9e6bb43ea9246a540bf",
+   "oldTerms": [],
+   "newTerms": [
+    "$6.99",
+    "$30.00",
+    "worldwide",
+    "10–17",
+    "10–15",
+    "12–20",
+    "15–30",
+    "1 business day"
+   ]
+  },
+  "faq": {
+   "identical": true,
+   "updatedAt": "2026-11-10T10:39:17Z",
+   "isPublished": true,
+   "len": 2688,
+   "sha": "f59b665b88e049296a43ae981b947cd8a53ac0101f99b0bd01bdd2b8be3291a6",
+   "oldTerms": [],
+   "newTerms": [
+    "$6.99",
+    "$30.00",
+    "worldwide",
+    "10–17",
+    "10–15",
+    "12–20",
+    "15–30",
+    "10 business days",
+    "statutory rights",
+    "1 business day"
+   ]
+  },
+  "terms-of-service": {
+   "identical": true,
+   "updatedAt": "2026-11-10T10:39:18Z",
+   "isPublished": true,
+   "len": 7880,
+   "sha": "6e8c6a4299c1044be85bbfe330fff235c478ec0398378e834b7f14302d5af6c9",
+   "oldTerms": [],
+   "newTerms": [
+    "worldwide",
+    "10 business days",
+    "statutory rights",
+    "1 business day"
+   ]
+  }
+ }
+}

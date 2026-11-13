@@ -1,0 +1,73 @@
+{
+ "terms": {
+  "status": 200,
+  "htmlChars": 164784,
+  "contract": true,
+  "governing": true,
+  "shippingLink": 2,
+  "refundLink": 2,
+  "oldEligibility": 0,
+  "oldAccount": 0,
+  "entityAsUs": 0,
+  "brandAsUs": 0,
+  "objectFiltered": 0,
+  "price699": 0
+ },
+ "refund": {
+  "status": 200,
+  "htmlChars": 162544,
+  "window30": 4,
+  "refund10": 1,
+  "price699": 0,
+  "express": 1,
+  "shippingLink": 2,
+  "oldDuties": 0
+ },
+ "shipping": {
+  "status": 200,
+  "htmlChars": 162522,
+  "usd": true,
+  "eur": true,
+  "gbp": true,
+  "cad": true,
+  "approx": true,
+  "express": true,
+  "tableCount": 2,
+  "price699": 1,
+  "threshold30": 1
+ },
+ "parity": {
+  "$6.99": {
+   "page": 1,
+   "policy": 1
+  },
+  "$30.00": {
+   "page": 1,
+   "policy": 1
+  },
+  "€6.49": {
+   "page": 1,
+   "policy": 1
+  },
+  "€27.49": {
+   "page": 1,
+   "policy": 1
+  },
+  "£5.49": {
+   "page": 1,
+   "policy": 1
+  },
+  "£23.49": {
+   "page": 1,
+   "policy": 1
+  },
+  "C$9.49": {
+   "page": 1,
+   "policy": 1
+  },
+  "C$40.99": {
+   "page": 1,
+   "policy": 1
+  }
+ }
+}

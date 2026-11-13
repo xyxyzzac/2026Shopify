@@ -1,0 +1,1 @@
+query { a: __type(name: "ProductVariantsBulkUpdatePayload") { fields { name } } b: __type(name: "ProductVariantsBulkInput") { inputFields { name } } }

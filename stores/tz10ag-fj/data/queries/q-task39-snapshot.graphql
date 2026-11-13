@@ -1,0 +1,4 @@
+query {
+  terms: page(id: "gid://shopify/Page/168211415128") { id handle title isPublished body updatedAt }
+  menus(first: 20) { nodes { id handle title items { id title url } } }
+}

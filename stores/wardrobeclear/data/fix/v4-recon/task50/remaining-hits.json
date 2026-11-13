@@ -1,0 +1,199 @@
+[
+ {
+  "file": "stores\\wardrobeclear\\产品事实库\\_全局事实.md",
+  "hits": [
+   {
+    "line": 22,
+    "text": "> **可配送范围（2026-11-13 老板最终口径：全球配送）**：**全球 237 国** = Shopify 支持的全部国家（CountryCode 244 个中 7 个不支持：BV / CU / HM / IR / KP / AN / SY）。页面写 worldwide；结账可选国家以结账页为准。"
+   },
+   {
+    "line": 24,
+    "text": "**写文案时必须用 \"business days\"，不能写 \"days\"。** 旧口径（D27 统一区间、五分区表、30 国等）**全部作废**，不得再出现在任何页面。"
+   },
+   {
+    "line": 26,
+    "text": "> 历史沿革：21 个工作日（越南假设，作废）→ 分国家表（11-08，作废）→ D27 统一区间（作废）→ 五分区表 + worldwide（11-10 上午，作废）→ 30 国去全球化（11-10 晚，作废）→ **全球 237 国 + 统一 10–17（2026-11-13 老板最终口径，现行）**。"
+   },
+   {
+    "line": 89,
+    "text": "- **配送范围 = 全球 237 国**（Shopify 支持全部；7 国不支持：BV/CU/HM/IR/KP/AN/SY）；页面写 worldwide，可选国家以结账页为准；2026-11-13 实测 `shipsToCountries` = 237。"
+   },
+   {
+    "line": 127,
+    "text": "| 老板口径（2026-11-13，最终） | **全球 237 国**（Shopify 支持的全部国家；7 个不支持：BV/CU/HM/IR/KP/AN/SY）；页面写 worldwide |"
+   },
+   {
+    "line": 129,
+    "text": "| 页面/主题 | Shipping Policy + 平台 SHIPPING_POLICY 已改 worldwide + 统一 10–17；页脚无「30 国」表述（2026-11-13 验证） |"
+   },
+   {
+    "line": 130,
+    "text": "| 历史排除 | 旧口径 30 国（EU27+UK+US+CA）已于 2026-11-13 作废；SG/CH/NO/AU/NZ 现均已纳入全球市场 |"
+   }
+  ]
+ },
+ {
+  "file": "stores\\wardrobeclear\\HANDOFF.md",
+  "hits": [
+   {
+    "line": 73,
+    "text": "- name: International       # 30 国：US CA GB + EU27"
+   },
+   {
+    "line": 93,
+    "text": "> **D30（2026-11-09 21:34）补充**：SG 已从 Market 移除，可售 **30 国**；上表 **Domestic SG 的 3 条费率在数据库里仍然存在**（刻意保留作回滚保险），但 SG 不在活跃市场 → **无法结账**，费率不对外生效。"
+   },
+   {
+    "line": 195,
+    "text": "- **冲突**：Shipping Policy 页写 \"Worldwide Shipping… available to customers worldwide\""
+   },
+   {
+    "line": 205,
+    "text": "- Shipping Policy 页同步改写（删掉\"Worldwide Shipping\"与假的 USD 费率表）"
+   },
+   {
+    "line": 462,
+    "text": "| `pageUpdate` Shipping Policy | 删\"Worldwide Shipping\"、删假的 USD 费率表（9.99/6.99/满 30 免邮），改为 SG/US 的 SGD 真实费率 |"
+   },
+   {
+    "line": 607,
+    "text": "| 运费 | Intl 30 国：4.99 / 满 30 免 / 25；Domestic SG：6 / 满 110 免 / 15 | ✅ 数值与口径一致，文档\"仍是 8/110\"过时 |"
+   },
+   {
+    "line": 625,
+    "text": "| D26 | 运费（全新重建，USD） | 国际 30 国：Standard **$4.99** · 满 **$30.00** 免 · Express **$25.00**；新加坡：**$6.00** / 满 **$110** 免 / **$15.00**。**Express 永不参与免邮** | ❌ **未落地**：6 条费率仍以 SGD 存储、结账按 ≈0.779 折算（4.99→≈$3.89、25→≈$19.48）。API 改不"
+   },
+   {
+    "line": 636,
+    "text": "| `/pages/shipping-policy` | ✅ 改写为 30 国 + USD 4.99/30/25 + 分区域时效表。**原正文是错的**：写着\"All orders ship with Express\"和 $9.99/$6.99 档位，后台根本没有这两档 |"
+   },
+   {
+    "line": 661,
+    "text": "- 配送时效统一 **8–20 个工作日**（美国 / 加拿大 / 英国 / 欧盟），不再分国家。"
+   },
+   {
+    "line": 688,
+    "text": "- 现状：可售 **30 国** = US + CA + GB + EU27（无 SG）。Domestic SG zone 的 3 条费率**刻意保留**作回滚保险（SG 不在活跃市场 → checkout 已阻断，费率下不了单）。"
+   },
+   {
+    "line": 694,
+    "text": "## 20. 2026-11-10（D31 退货制反转 + 当时 30 国/区域时效口径；**时效与配送范围已由 §21 覆盖**）"
+   },
+   {
+    "line": 702,
+    "text": "| **D32**（暂记） | 区域时效 | 美国 / 加拿大 / 欧洲（UK+EU27）**统一 8–20** 个工作日（结账实测全国家 [8,20]，无东西欧差异，不拆分） | ✅ 页面已写；与结账一致 |"
+   },
+   {
+    "line": 703,
+    "text": "| **D32**（暂记） | 配送范围 | **30 国** = 欧盟 27 国 + 英国、美国、加拿大；**不写 worldwide**；**澳新暂缓**（后台无费率，配置后可加回） | ✅ 页面/FAQ/选择器已改（2026-11-10 19:38）；与 Shopify `shipsToCountries` 30 国一致 |"
+   },
+   {
+    "line": 706,
+    "text": "| 页面 | 5 页已改 | return-policy（退货制重写）/ terms-of-service §6（18:39）；shipping-policy + faq（19:38 去全球化：30 国、2 区域表、$6.99） | ✅ |"
+   },
+   {
+    "line": 711,
+    "text": "2. ~~**时效**：页面区域表 / 结账 [8,20]~~ ✅ 已解决：页面统一 8–20，与结账 [8,20] 一致。"
+   },
+   {
+    "line": 712,
+    "text": "3. **范围**：页面已改 30 国（EU27+UK+US+CA），与结账 `shipsToCountries` 30 国**一致**；AU/NZ 暂缓、不在页面承诺；CH/NO/SG 亦不可售。"
+   },
+   {
+    "line": 734,
+    "text": "| D33 | 页面/平台政策 | `/pages/shipping-policy` + 平台 `SHIPPING_POLICY` 改 worldwide + 统一 10–17 + 四币种；Terms 交付句指向 Shipping Policy | ✅ 2026-11-13（task-48 / task-49） |"
+   },
+   {
+    "line": 735,
+    "text": "| D33 | 作废 | 旧口径：30 国、五分区时效（欧洲/北美/大洋洲/拉美/其他分档）、D27 统一区间、结账窗口期说明 —— **全部作废** | ✅ |"
+   },
+   {
+    "line": 737,
+    "text": "- **§20 GAP #2（时效）/ #3（范围）已解决**：页面与结账一致（[10,17]）；市场 237 国、页面 worldwide。"
+   }
+  ]
+ },
+ {
+  "file": "STORES.md",
+  "hits": []
+ },
+ {
+  "file": "stores\\wardrobeclear\\data\\售后\\triage-rules.md",
+  "hits": []
+ },
+ {
+  "file": "stores\\wardrobeclear\\data\\售后\\退货退款-口径.md",
+  "hits": [
+   {
+    "line": 98,
+    "text": "3. **费率/时效/范围已同步（2026-11-13）**：页面与平台政策统一 **Express $6.99 / 满 $30 免**、**10–17 个工作日**、**全球 237 国**；Lead 实测 US/DE delivery_days=[10,17]；市场覆盖 237 国（7 国 Shopify 不支持：BV/CU/HM/IR/KP/AN/SY）；Admin API 旧 zone/费率/30 国值不可信，以后台/结账实测为"
+   }
+  ]
+ },
+ {
+  "file": "stores\\wardrobeclear\\data\\售后\\templates\\00-模板使用说明.md",
+  "hits": [
+   {
+    "line": 208,
+    "text": "| v1.7 | 2026-11-13 | 清理残留旧口径：配送国家 237 国、结账已同步 $6.99/[10,17]、检查清单与待办项更新；删除「30 国 / 结账仍 $15」表述 | wardrobeclear-ops |"
+   }
+  ]
+ },
+ {
+  "file": "stores\\wardrobeclear\\data\\售后\\templates\\01-物流查询与催单.md",
+  "hits": []
+ },
+ {
+  "file": "stores\\wardrobeclear\\data\\售后\\templates\\02-已发货未收到.md",
+  "hits": []
+ },
+ {
+  "file": "stores\\wardrobeclear\\data\\售后\\templates\\03-物流停滞.md",
+  "hits": []
+ },
+ {
+  "file": "stores\\wardrobeclear\\data\\售后\\templates\\04-尺码不合.md",
+  "hits": []
+ },
+ {
+  "file": "stores\\wardrobeclear\\data\\售后\\templates\\inquiry\\01-shipping-time.md",
+  "hits": []
+ },
+ {
+  "file": "stores\\wardrobeclear\\data\\售后\\templates\\inquiry\\02-size-recommendation.md",
+  "hits": []
+ },
+ {
+  "file": "stores\\wardrobeclear\\data\\售后\\templates\\inquiry\\03-return-exchange.md",
+  "hits": []
+ },
+ {
+  "file": "stores\\wardrobeclear\\data\\售后\\templates\\inquiry\\04-shipping-rates-duties.md",
+  "hits": []
+ },
+ {
+  "file": "stores\\wardrobeclear\\data\\售后\\templates\\inquiry\\05-order-status-address.md",
+  "hits": []
+ },
+ {
+  "file": "stores\\wardrobeclear\\data\\售后\\templates\\inquiry\\06-general-opening-closing.md",
+  "hits": []
+ },
+ {
+  "file": "stores\\wardrobeclear\\报告\\售后\\SOP.md",
+  "hits": [
+   {
+    "line": 532,
+    "text": "| K11 | ~~配送范围~~ **已解决（2026-11-13）**：市场 237 国全球；页面 worldwide；结账可选国家以结账页为准（7 国 Shopify 不支持） | — | ✅ 已解决 |"
+   },
+   {
+    "line": 597,
+    "text": "> 2026-11-13 老板/Lead 最终口径：全球配送 **237 国**；运费 **$6.99（$0.01–29.99）/ $30+ 免**；发货后 **10–17 个工作日**（页面=结账 [10,17]）；处理时效 3 个工作日；币种 USD。旧区域时效（欧 10–17 / 北美 10–15 / 大洋 12–20 / 拉美与其他 15–30）与 30 国/五区域口径**全部作废**。"
+   }
+  ]
+ },
+ {
+  "file": "stores\\wardrobeclear\\prompts\\1-店铺运营.md",
+  "hits": []
+ }
+]

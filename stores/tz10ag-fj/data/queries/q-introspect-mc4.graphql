@@ -1,0 +1,1 @@
+{ T: __type(name: "DeliveryCondition") { name kind fields { name type { kind name ofType { kind name ofType { kind name ofType { kind name } } } } } } }

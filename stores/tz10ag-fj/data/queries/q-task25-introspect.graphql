@@ -1,0 +1,1 @@
+query { a: __type(name: "ShopFeatures") { fields { name } } b: __type(name: "UrlRedirectInput") { inputFields { name type { name kind } } } c: __type(name: "OnlineStoreUrlRedirectInput") { inputFields { name type { name kind } } } }

@@ -1,0 +1,23 @@
+{
+ "main": "gid://shopify/OnlineStoreTheme/190030381289",
+ "copy": "gid://shopify/OnlineStoreTheme/190034870505",
+ "totalMain": 459,
+ "totalCopy": 457,
+ "common": 457,
+ "identical": 449,
+ "differing": [
+  "sections/footer.liquid",
+  "sections/header-group.json",
+  "sections/header-menu-bottom.liquid",
+  "sections/top-bar.liquid",
+  "snippets/hdt_currency.liquid",
+  "snippets/menu_mobile.liquid",
+  "snippets/popover-currencies.liquid",
+  "snippets/system-bottom.liquid"
+ ],
+ "onlyMain": [
+  "blocks/_language.liquid",
+  "snippets/hdt_language.liquid"
+ ],
+ "onlyCopy": []
+}

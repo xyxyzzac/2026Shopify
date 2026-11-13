@@ -1,0 +1,21 @@
+mutation RemoveChNo($id: ID!, $input: MarketUpdateInput!) {
+  marketUpdate(id: $id, input: $input) {
+    market {
+      id
+      handle
+      regions(first: 60) {
+        nodes {
+          __typename
+          ... on MarketRegionCountry {
+            code
+          }
+        }
+      }
+    }
+    userErrors {
+      field
+      message
+      code
+    }
+  }
+}

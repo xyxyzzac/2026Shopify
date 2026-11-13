@@ -1,0 +1,1 @@
+query { a: __type(name: "ProductUpdateMediaInput") { inputFields { name } } b: __type(name: "ProductImageInput") { inputFields { name } } c: __type(name: "FileSetInput") { inputFields { name } } d: __type(name: "ProductSetInput") { inputFields { name } } }

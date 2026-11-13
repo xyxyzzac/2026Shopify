@@ -1,0 +1,46 @@
+﻿{
+  "data": {
+    "themes": {
+      "nodes": [
+        {
+          "id": "gid://shopify/OnlineStoreTheme/189617275113",
+          "name": "Horizon",
+          "role": "UNPUBLISHED",
+          "createdAt": "2026-11-01T14:46:33Z",
+          "updatedAt": "2026-11-06T07:32:27Z",
+          "themeStoreId": 2481,
+          "processing": false
+        },
+        {
+          "id": "gid://shopify/OnlineStoreTheme/189864935657",
+          "name": "11/6",
+          "role": "MAIN",
+          "createdAt": "2026-11-06T03:59:03Z",
+          "updatedAt": "2026-11-08T08:46:52Z",
+          "themeStoreId": null,
+          "processing": false
+        },
+        {
+          "id": "gid://shopify/OnlineStoreTheme/189872472297",
+          "name": "New Theme",
+          "role": "UNPUBLISHED",
+          "createdAt": "2026-11-06T08:09:29Z",
+          "updatedAt": "2026-11-06T08:09:33Z",
+          "themeStoreId": null,
+          "processing": false
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 7,
+      "actualQueryCost": 3,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1997,
+        "restoreRate": 100
+      }
+    }
+  }
+}

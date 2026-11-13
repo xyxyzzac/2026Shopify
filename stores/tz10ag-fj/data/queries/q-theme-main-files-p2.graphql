@@ -1,0 +1,1 @@
+{ theme(id: "gid://shopify/OnlineStoreTheme/188122333272") { files(first: 250, after: "InNlY3Rpb25zXC9tYWluLWNvbGxlY3Rpb24ubGlxdWlkIg==") { nodes { filename size } pageInfo { hasNextPage endCursor } } } }

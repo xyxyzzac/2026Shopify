@@ -1,0 +1,31 @@
+--- shipping-policy (before)
++++ shipping-policy (after)
+@@ -27,19 +27,20 @@
+ <table style="width:100%">
+ <tbody>
+ <tr>
+-<th>Region</th>
+-<th>Countries covered</th>
++<th>Destination</th>
+ <th>Delivery time</th>
+ </tr>
+ <tr>
+-<td>Europe</td>
+-<td>United Kingdom and the 27 EU member states</td>
+-<td>10–17 business days</td>
++<td>United States</td>
++<td>8–20 business days</td>
+ </tr>
+ <tr>
+-<td>North America</td>
+-<td>United States, Canada</td>
+-<td>10–15 business days</td>
++<td>Canada</td>
++<td>8–20 business days</td>
++</tr>
++<tr>
++<td>Europe (United Kingdom and the 27 EU member states)</td>
++<td>8–20 business days</td>
+ </tr>
+ </tbody>
+ </table>

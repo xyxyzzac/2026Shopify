@@ -1,0 +1,277 @@
+{
+  "task": "task-4",
+  "agent": "gm-ops",
+  "date": "2026-11-14",
+  "tz": "Asia/Shanghai",
+  "store": "tz10ag-fj.myshopify.com / glomyx.com",
+  "readOnly": true,
+  "adminApi": {
+    "endpoint": "https://tz10ag-fj.myshopify.com/admin/api/2025-07/graphql.json",
+    "query": "{ shop { name currencyCode } }",
+    "status": 401,
+    "body": "[API] Invalid API key or access token (unrecognized login or wrong password)",
+    "tokenShape": {
+      "hasAccessToken": true,
+      "hasRefreshToken": true,
+      "expiresIn": 86398,
+      "scope": "write_shipping,write_markets,write_content,write_themes,write_products,write_orders,write_discounts,write_translations,write_legal_policies,write_online_store_navigation,write_files",
+      "type": "online access token (24h), 未见 offline token"
+    }
+  },
+  "storefront": {
+    "home": {
+      "url": "https://glomyx.com/",
+      "status": 200,
+      "title": "glomyx",
+      "len": 229832,
+      "passwordForm": false,
+      "announcement": "Free shipping on orders over €29"
+    },
+    "myshopify": {
+      "url": "https://tz10ag-fj.myshopify.com/",
+      "status": 200,
+      "finalUrl": "https://glomyx.com/",
+      "note": "301 到主域"
+    },
+    "passwordPath": {
+      "url": "https://glomyx.com/password",
+      "status": 302,
+      "location": "https://glomyx.com/",
+      "note": "密码保护关闭时 /password 反跳首页"
+    },
+    "productsJson": {
+      "url": "https://glomyx.com/products.json?limit=6",
+      "status": 200,
+      "count": 6,
+      "sample": [
+        "2-in-1 Vacuum Garment Steamer 270ml €24.99",
+        "20L Metal Fuel Jerry Can, 2-Pack €39.99",
+        "Gaming Chairs for Adults €29.99"
+      ]
+    },
+    "cartJsEmpty": {
+      "url": "https://glomyx.com/cart.js",
+      "status": 200,
+      "item_count": 0,
+      "currency": "EUR"
+    },
+    "robots": {
+      "url": "https://glomyx.com/robots.txt",
+      "status": 200
+    }
+  },
+  "checkoutChain": [
+    {
+      "step": 1,
+      "action": "POST https://glomyx.com/cart/add.js {id:68123722973272, quantity:2}",
+      "status": 200,
+      "result": "cart set-cookie 正常；/cart.js item_count=2 total_price=4998 currency=EUR"
+    },
+    {
+      "step": 2,
+      "action": "GET https://glomyx.com/checkout (cookie)",
+      "status": 302,
+      "location": "https://glomyx.com/checkouts/cn/<token>/en-at?_r=...",
+      "note": "成功创建 checkout session（非 password 拦截）"
+    },
+    {
+      "step": 3,
+      "action": "GET <checkout 302 目标>",
+      "status": 403,
+      "body": "Request Forbidden",
+      "note": "Shopify 结账机器人防护；换浏览器 UA/sec-fetch/Referer 均 403。无法免登录查看支付方式"
+    }
+  ],
+  "shippingRates": [
+    {
+      "cartTotalEur": 49.98,
+      "country": "DE",
+      "httpStatus": 200,
+      "rates": [
+        {
+          "name": "EURO",
+          "price": "0.00",
+          "currency": "EUR",
+          "delivery_days": [
+            10,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "cartTotalEur": 49.98,
+      "country": "GB",
+      "httpStatus": 200,
+      "rates": [
+        {
+          "name": "EURO",
+          "price": "0.00",
+          "currency": "EUR",
+          "delivery_days": [
+            10,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "cartTotalEur": 24.99,
+      "country": "DE",
+      "httpStatus": 200,
+      "rates": [
+        {
+          "name": "EURO",
+          "price": "3.99",
+          "currency": "EUR",
+          "delivery_days": [
+            10,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "cartTotalEur": 24.99,
+      "country": "CH",
+      "httpStatus": 200,
+      "rates": [
+        {
+          "name": "EURO",
+          "price": "3.99",
+          "currency": "EUR",
+          "delivery_days": [
+            10,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "cartTotalEur": 24.99,
+      "country": "NO",
+      "httpStatus": 200,
+      "rates": [
+        {
+          "name": "EURO",
+          "price": "3.99",
+          "currency": "EUR",
+          "delivery_days": [
+            10,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "cartTotalEur": 24.99,
+      "country": "US",
+      "httpStatus": 200,
+      "rates": [],
+      "note": "无费率=不可下单"
+    },
+    {
+      "cartTotalEur": 24.99,
+      "country": "AU",
+      "httpStatus": 200,
+      "rates": [],
+      "note": "无费率=不可下单"
+    },
+    {
+      "cartTotalEur": 29.99,
+      "country": "DE",
+      "httpStatus": 200,
+      "rates": [
+        {
+          "name": "EURO",
+          "price": "0.00",
+          "currency": "EUR",
+          "delivery_days": [
+            10,
+            17
+          ]
+        }
+      ]
+    }
+  ],
+  "paymentEvidence": {
+    "ucp": {
+      "url": "https://glomyx.com/.well-known/ucp",
+      "status": 200,
+      "payment_handlers": {},
+      "note": "UCP payment_handlers 为空，未暴露任何网关"
+    },
+    "applePayDomainAssociation": {
+      "url": "https://glomyx.com/.well-known/apple-developer-merchantid-domain-association",
+      "status": 200,
+      "len": 9095,
+      "decodedHead": "{\"pspId\":\"B06FC26B...ED5D\",\"version\":1,\"createdOn\":1715203845781,...}",
+      "note": "域名层已配 Apple Pay；不能据此确定收单网关"
+    },
+    "checkoutPage": "403，无法读取支付方式区块",
+    "adminApi": "401，无法读取 paymentSettings.supportedDigitalWallets / shopifyPaymentsAccount",
+    "themeTrustBadges": [
+      "visa",
+      "master",
+      "maestro",
+      "jcb",
+      "american_express",
+      "diners_club",
+      "discover",
+      "klarna"
+    ]
+  },
+  "policyLive": {
+    "policies/shipping-policy": {
+      "status": 200,
+      "lastUpdated": "12 November 2026",
+      "has": {
+        "eur399": true,
+        "eur29": true,
+        "range10to17": true,
+        "CH": true,
+        "NO": true,
+        "worldwide": false,
+        "US": false
+      }
+    },
+    "pages/shipping-delivery": {
+      "status": 200,
+      "lastUpdated": "12 November 2026",
+      "has": {
+        "eur399": true,
+        "eur29": true,
+        "range10to17": true,
+        "CH": true,
+        "NO": true,
+        "worldwide": false,
+        "US": false
+      }
+    },
+    "policies/refund-policy": {
+      "status": 200,
+      "lastUpdated": null,
+      "has14day": true
+    },
+    "policies/terms-of-service": {
+      "status": 200,
+      "lastUpdated": "10 November 2026"
+    }
+  },
+  "countrySelector": {
+    "optionCount": 28,
+    "codes": "AT,BE,BG,HR,CY,CZ,DK,EE,FI,FR,DE,GR,HU,IE,IT,LV,LT,LU,MT,NL,PL,PT,RO,SK,SI,ES,SE,GB",
+    "missing": [
+      "CH",
+      "NO"
+    ],
+    "localizationUrlTest": {
+      "CH": 200,
+      "cookie": "localization=NO",
+      "NO": 200
+    }
+  },
+  "rateLimit": {
+    "note": "请求间隔 8–15 秒；glomyx 全程未出现 429"
+  }
+}

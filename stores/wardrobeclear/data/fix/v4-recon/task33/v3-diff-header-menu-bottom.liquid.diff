@@ -1,0 +1,19 @@
+--- header-menu-bottom.liquid (before)
++++ header-menu-bottom.liquid (after)
+@@ -82,14 +82,12 @@
+ 			   	</div>
+ 				{%- else -%}
+ 			   	<div class="lg:hdt-custom-col-5 lg:hdt-block hdt-hidden">
+-            {%- if localization.available_countries.size > 1 or localization.available_languages.size > 1 -%}
++            {%- if localization.available_countries.size > 1 -%}
+               <div class="hdt-header-language_currencies hdt-flex hdt-align-center">
+                 {%- if localization.available_countries.size > 1 -%}
+                   {%- render 'hdt_currency' -%}
+                 {%- endif -%}
+-                {%- if localization.available_languages.size > 1 -%}
+-                  {%- render 'hdt_language' -%}
+-                {%- endif -%}
++                
+               </div>
+             {%- endif -%}
+ 			   	</div>

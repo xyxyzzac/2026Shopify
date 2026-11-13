@@ -1,0 +1,26 @@
+{
+ "/policies/terms-of-service": {
+  "status": 200,
+  "chars": 165647,
+  "marker": "Company Information",
+  "markerFound": true
+ },
+ "/policies/refund-policy": {
+  "status": 200,
+  "chars": 161958,
+  "marker": "10 business days",
+  "markerFound": true
+ },
+ "/policies/shipping-policy": {
+  "status": 200,
+  "chars": 162027,
+  "marker": "Shipping Method",
+  "markerFound": true
+ },
+ "/policies/privacy-policy": {
+  "status": 200,
+  "chars": 177042,
+  "marker": "Privacy",
+  "markerFound": true
+ }
+}

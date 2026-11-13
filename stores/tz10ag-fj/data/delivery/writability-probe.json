@@ -1,0 +1,88 @@
+{
+ "testedAt": "2026-11-09T15:02:08.947Z",
+ "baseline": {
+  "zones": [
+   {
+    "id": "gid://shopify/DeliveryZone/517470715992",
+    "name": "Domestic",
+    "countries": [
+     "US"
+    ],
+    "methods": [
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107317336",
+      "name": "Standard",
+      "active": true,
+      "price": "8.0 USD",
+      "conditions": []
+     },
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107317336?source=RateRangeCondition&source_id=316063973464",
+      "name": "Standard",
+      "active": true,
+      "price": "0.0 USD",
+      "conditions": [
+       {
+        "field": "TOTAL_PRICE",
+        "operator": "GREATER_THAN_OR_EQUAL_TO",
+        "amount": "70.0",
+        "currency": "USD"
+       }
+      ]
+     },
+     {
+      "id": "gid://shopify/DeliveryMethodDefinition/972107350104",
+      "name": "Express",
+      "active": true,
+      "price": "15.0 USD",
+      "conditions": []
+     }
+    ]
+   }
+  ]
+ },
+ "experiment": {
+  "method": "deliveryProfileUpdate -> zonesToUpdate(zone.name = \"Domestic QA-probe\") -> 回读 -> 改回 \"Domestic\" -> 回读",
+  "v1": {
+   "request": {
+    "profileLocationGroups": [
+     {
+      "id": "gid://shopify/DeliveryLocationGroup/120416600152",
+      "zonesToUpdate": [
+       {
+        "id": "gid://shopify/DeliveryZone/517470715992",
+        "name": "Domestic QA-probe"
+       }
+      ]
+     }
+    ]
+   },
+   "response": {
+    "deliveryProfileUpdate": {
+     "profile": {
+      "id": "gid://shopify/DeliveryProfile/118891413592",
+      "name": "通用方案"
+     },
+     "userErrors": []
+    }
+   },
+   "readbackZoneName": "Domestic",
+   "readbackRates": "[[\"Standard@8.0 USD\",\"Standard@0.0 USD\",\"Express@15.0 USD\"]]"
+  },
+  "revert": {
+   "response": {
+    "deliveryProfileUpdate": {
+     "profile": {
+      "id": "gid://shopify/DeliveryProfile/118891413592",
+      "name": "通用方案"
+     },
+     "userErrors": []
+    }
+   },
+   "readbackZoneName": "Domestic",
+   "readbackRates": "[[\"Standard@8.0 USD\",\"Standard@0.0 USD\",\"Express@15.0 USD\"]]"
+  }
+ },
+ "writable": false,
+ "restored": true
+}

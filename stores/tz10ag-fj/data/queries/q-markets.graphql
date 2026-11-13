@@ -1,0 +1,1 @@
+{ markets(first: 20) { nodes { id name handle enabled primary } } }

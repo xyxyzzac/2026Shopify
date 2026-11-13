@@ -1,0 +1,13 @@
+--- MAIN/sections/footer-group.json
++++ selector-only/sections/footer-group.json
+@@ -82,8 +82,8 @@
+         "height": 30,
+         "width-image_list": 200,
+         "enable_follow_on_shop": false,
+-        "show_currency": true,
+-        "show_language": true,
++        "show_currency": false,
++        "show_language": false,
+         "show_policy": false,
+         "section_fullwidth": false,
+         "color_scheme": "scheme-1",

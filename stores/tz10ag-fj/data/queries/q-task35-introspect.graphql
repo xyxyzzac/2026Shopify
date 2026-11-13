@@ -1,0 +1,4 @@
+query {
+  m: __type(name: "Market") { fields { name } }
+  q: __type(name: "QueryRoot") { fields { name } }
+}

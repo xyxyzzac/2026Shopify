@@ -1,0 +1,1 @@
+{ files(first: 250, after: "eyJsYXN0X2lkIjo0Njk2MTMxMjcyNzEyOCwibGFzdF92YWx1ZSI6IjIwMjYtMTEtMDcgMDc6MzY6MTkuMTk0Mzk4In0=") { nodes { __typename id alt createdAt ... on MediaImage { image { url width height } } ... on GenericFile { url originalFileSize mimeType } } pageInfo { hasNextPage endCursor } } }

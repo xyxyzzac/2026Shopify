@@ -1,0 +1,5 @@
+{
+  m: __type(name: "Mutation") { fields { name args { name type { kind name ofType { kind name ofType { kind name } } } } } }
+  E: __type(name: "OnlineStoreThemeFileBodyInputType") { enumValues { name } }
+  F: __type(name: "OnlineStoreThemeFileBodyInputType") { name }
+}

@@ -1,0 +1,15 @@
+﻿node.exe : {"type":"progress","timestamp":"2026-11-08T11:34:42Z","status":"started","operation":"b3e15d76-1188-4477-a48
+f-5aab99812a64","message":"Loading stored store auth"}
+所在位置 C:\Users\Administrator\AppData\Roaming\npm\shopify.ps1:24 字符: 5
++     & "node$exe"  "$basedir/node_modules/@shopify/cli/bin/run.js" $ar ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ({"type":"progre...ed store auth"}:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+{"type":"progress","timestamp":"2026-11-08T11:34:44Z","status":"completed","operation":"b3e15d76-1188-4477-a48f-5aab998
+12a64","message":"Loading stored store auth","current":1,"total":1}
+{"type":"progress","timestamp":"2026-11-08T11:34:44Z","status":"started","operation":"6ee78cda-7cb7-4314-8b77-564186c77
+fbd","message":"Executing GraphQL operation"}
+{"type":"progress","timestamp":"2026-11-08T11:34:45Z","status":"failed","operation":"6ee78cda-7cb7-4314-8b77-564186c77f
+bd","message":"Executing GraphQL operation"}
+{"error":{"type":"abort","message":"GraphQL operation failed.","tryMessage":"{\n  \"errors\": [\n    {\n      \"message\": \"Access denied for markets field. Required access: `read_markets` for queries and both `read_markets` as well as `write_markets` for mutations.\",\n      \"locations\": [\n        {\n          \"line\": 2,\n          \"column\": 3\n        }\n      ],\n      \"extensions\": {\n        \"code\": \"ACCESS_DENIED\",\n        \"documentation\": \"https://shopify.dev/api/usage/access-scopes\",\n        \"requiredAccess\": \"`read_markets` for queries and both `read_markets` as well as `write_markets` for mutations.\"\n      },\n      \"path\": [\n        \"markets\"\n      ]\n    }\n  ]\n}","details":{"errors":[{"message":"Access denied for markets field. Required access: `read_markets` for queries and both `read_markets` as well as `write_markets` for mutations.","locations":[{"line":2,"column":3}],"extensions":{"code":"ACCESS_DENIED","documentation":"https://shopify.dev/api/usage/access-scopes","requiredAccess":"`read_markets` for queries and both `read_markets` as well as `write_markets` for mutations."},"path":["markets"]}],"extensions":{"cost":{"requestedQueryCost":212,"actualQueryCost":2,"throttleStatus":{"maximumAvailable":2000,"currentlyAvailable":1998,"restoreRate":100}}},"data":null}}}

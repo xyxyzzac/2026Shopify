@@ -1,0 +1,25 @@
+--- faq (before)
++++ faq (after)
+@@ -2,18 +2,17 @@
+ <p>Each product page lists the material, colours, and available sizes we have verified with our supplier. Our detailed size charts are currently being confirmed with our factory. If you need exact measurements for a specific item before ordering, email <a href="mailto:support@wardrobeclear.com">support@wardrobeclear.com</a> with the product name and size, and we will send you the measurements.</p>
+ 
+ <h2>Shipping</h2>
+-<p>We ship from our warehouse in China to <strong>30 destinations</strong>: the United States, Canada, the United Kingdom, and the 27 EU member states.</p>
++<p>We ship from our warehouse in China to customers <strong>worldwide</strong>.</p>
+ <ul>
+   <li>
+ <strong>Processing:</strong> 3 business days</li>
+   <li>
+-<strong>Delivery:</strong> 8–20 business days after dispatch</li>
++<strong>Delivery:</strong> Europe 10–17, North America 10–15, Oceania 12–20, Latin America 15–30, and the rest of the world 15–30 business days after dispatch</li>
+ </ul>
+-<p>We offer <strong>Express shipping only</strong> to the United States, Canada, the United Kingdom and the 27 EU member states. All charges are in <strong>USD</strong>: <strong>$15.00</strong> for orders under $30.00, and <strong>free</strong> for orders of $30.00 or more. For full details, see our <a href="/pages/shipping-policy">Shipping Policy</a>.</p>
++<p>We offer <strong>Express shipping only</strong>. All charges are in <strong>USD</strong>: <strong>$6.99</strong> for orders of $0.01–$29.99, and <strong>free</strong> for orders of $30.00 or more. For full details, see our <a href="/pages/shipping-policy">Shipping Policy</a>.</p>
+ 
+ <h2>Returns</h2>
+-<p>You can request a refund within 30 days of receiving your order, and you never need to send anything back. Email <a href="mailto:support@wardrobeclear.com">support@wardrobeclear.com</a> with your order number and a short description of the issue; we reply within 1 business day. For damaged, defective, or incorrect items we may ask for a photo. We process approved refunds within 5–7 business days (from your delivery date, or from approval for orders you have not received), and your bank may take another 3–5 business days to post the credit.</p>
+-<p>For full details, see our <a href="/pages/return-policy">Refund Policy</a>.</p>
++<p>You can return eligible items for a refund within <strong>30 days</strong> of receiving your order. Items must be unused and unworn, in the same condition you received them, with the original packaging and tags. Email <a href="mailto:support@wardrobeclear.com">support@wardrobeclear.com</a> with your order number and the reason for your return; we reply within 1 business day with the return address and instructions. Please do not ship items back before receiving our confirmation. If the return is due to a reason on your side, you are responsible for the return shipping cost; if the item arrived damaged, defective or incorrect, we cover return shipping and will arrange a replacement or refund (in these cases we may not require the item to be returned). Once we receive your returned item, we issue your refund within 10 business days; your bank may need another 3–5 business days to post the credit. This does not affect your statutory rights. For full details, see our <a href="/pages/return-policy">Return Policy</a>.</p>
+ 
+ <h2>Order Changes</h2>
+ <p>You can change your shipping address or cancel your order any time before it ships. Email <a href="mailto:support@wardrobeclear.com">support@wardrobeclear.com</a> with your order number. Once an order has shipped, it cannot be changed or cancelled.</p>

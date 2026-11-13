@@ -1,0 +1,20 @@
+--- index.json (before)
++++ index.json (after)
+@@ -472,7 +472,7 @@
+                 "mess": "Guaranteed Safe Checkout",
+                 "source": "1",
+                 "wimg": 350,
+-                "svg": "amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa",
++                "svg": "visa,master,maestro,jcb,american_express,diners_club,discover,klarna",
+                 "height": 30
+               },
+               "blocks": {}
+@@ -712,7 +712,7 @@
+                 "mess": "Guaranteed Safe Checkout",
+                 "source": "1",
+                 "wimg": 350,
+-                "svg": "amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa",
++                "svg": "visa,master,maestro,jcb,american_express,diners_club,discover,klarna",
+                 "height": 30
+               },
+               "blocks": {}

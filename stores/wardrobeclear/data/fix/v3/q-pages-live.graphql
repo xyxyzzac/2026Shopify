@@ -1,0 +1,12 @@
+query {
+  pages(first: 30) {
+    nodes {
+      id
+      title
+      handle
+      isPublished
+      updatedAt
+      body
+    }
+  }
+}

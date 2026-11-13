@@ -1,0 +1,103 @@
+{
+  "auditDate": "2026-11-09",
+  "themeCopy": {
+    "id": "gid://shopify/OnlineStoreTheme/189961601257",
+    "name": "fix-2026-11-09",
+    "role": "UNPUBLISHED"
+  },
+  "publishBlockers": [
+    {
+      "id": "B1",
+      "file": "sections/header-group.json",
+      "line": 25,
+      "type": "announcement bar (all pages)",
+      "current": "&nbsp;Free standard shipping over $30 to US, CA, UK & EU",
+      "target": "&nbsp;Enjoy Free Express Shipping to US, CA, UK & EU on orders of $30.00 or more",
+      "source": "D27 / 变更单 #4"
+    },
+    {
+      "id": "B2",
+      "file": "templates/index.json",
+      "line": 1426,
+      "type": "homepage icon_box text block (block text_bHiXMW)",
+      "current": "<p>Free standard shipping over $30</p>",
+      "target": "<p>Free Express shipping to US, CA, UK & EU on orders of $30.00 or more</p>",
+      "source": "D27 / 变更单 #5"
+    },
+    {
+      "id": "B3",
+      "file": "templates/product.json",
+      "line": 111,
+      "type": "PDP free-shipping progress bar (block custom_liquid_WpKrUN)",
+      "current": "threshold 3000 (keep) + 4x 'free standard shipping' wording",
+      "target": "threshold 3000 keep + 'free Express shipping' x4 + 'Free Express shipping on orders of $30.00 or more!'",
+      "source": "D27 / 变更单 #6"
+    },
+    {
+      "id": "B4",
+      "file": "templates/product.json",
+      "line": 183,
+      "type": "PDP delivery text (block delivery_return_jwgTaG.content_devivery)",
+      "current": "Estimated delivery: 10–17 (US), 12–20 (Canada), 8–12 (UK), 9–17 (EU) business days",
+      "target": "Estimated delivery: 8–20 business days after dispatch.",
+      "source": "D27 / 变更单 #7"
+    }
+  ],
+  "nonThemePrerequisites": [
+    {
+      "item": "后台国际运费 D27 三档",
+      "current": "Standard 4.99 SGD / Express 25 SGD / Standard 满 30 SGD 免（SGD 存储，结账按汇率折算）",
+      "target": "只发 Express：9.99 / 6.99 / 满 30 免（USD），老板后台手工重建"
+    },
+    {
+      "item": "FAQ 页 D27 文案",
+      "current": "仍是 D26（Standard $4.99 / Express $25.00 / 分国家时效）",
+      "target": "批准并执行 task-3 patch（FAQ-D27-patch.md）"
+    }
+  ],
+  "sameBatchRecommended": [
+    {
+      "id": "P1a",
+      "file": "templates/product.json",
+      "line": 196,
+      "type": "PDP trust badge icons",
+      "current": "visa,paypal,master,american_express",
+      "target": "visa,master,american_express（PayPal 未接入，页脚已删）"
+    },
+    {
+      "id": "P1b",
+      "file": "templates/cart.json",
+      "line": 81,
+      "type": "cart payment icons (img_trust)",
+      "current": "visa,paypal,master,american_express,amazon_payments",
+      "target": "visa,master,american_express"
+    },
+    {
+      "id": "P1c",
+      "file": "templates/product.json",
+      "line": 159,
+      "type": "Delivery & Return extra-link block",
+      "current": "page_delivery = shipping-delivery（该 page 不存在）",
+      "target": "指向 shipping-policy 页或移除该 block"
+    }
+  ],
+  "visibleD26Confirmation": {
+    "12-26": "4 处均在默认值/disabled block：blocks/_delivery_return.liquid:168（block default）、sections/featured-product.liquid:171（preset default）、templates/index.json:460 & 700（disabled:true）→ 当前不渲染",
+    "3-6 days": "同 12-26",
+    "10-17/12-20/8-12/9-17": "仅 templates/product.json:183（渲染，阻塞 B4）",
+    "$4.99": "主题副本 0 处（仅 FAQ 页 body 有，属页面不属主题）",
+    "25.00": "主题副本 0 处（仅 SVG path 坐标误命中）",
+    "$25": "0",
+    "$70": "0",
+    "$59": "仅 templates/page.kids.json:1124/1139/1154、templates/page.men.json:42/57/86/101（pin 标签；这些 page 模板未挂任何页面，实测 templateSuffix 只有 contact/page/null）+ blocks/_pin_product*.liquid / _pin-text.liquid / _pin-product.liquid 默认值 + config/settings_schema.json:917（编辑器标签）→ 不渲染",
+    "Singapore": "0（D30 后副本无 SG 文案）",
+    "Standard 可见处": "sections/header-group.json:25、templates/index.json:1426、templates/product.json:111（共 3 处文件/6 处串），其余 'Standard' 仅在 snippets/var_adm.liquid（design mode 广告，非客户可见）"
+  },
+  "statusQuo": {
+    "themeCopy": "D26 半成品（本审计确认 4 处阻塞）+ selector 改动",
+    "themeMainPublished": "fix-2026-11-08（旧版，未动）",
+    "shippingPolicyPage": "D27 已上线",
+    "faqPage": "D26 未更新",
+    "checkoutRates": "D26/SGD 配置，D27 三档未落地"
+  }
+}

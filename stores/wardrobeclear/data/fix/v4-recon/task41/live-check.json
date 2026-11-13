@@ -1,0 +1,41 @@
+{
+ "/pages/intellectual-property-rights": {
+  "status": 200,
+  "htmlChars": 158776,
+  "markers": {
+   "type=\"text/x-scriptlet\"": 1,
+   "data=\"https://www.9-bill.com/index/legal\"": 1,
+   "width=\"100%\"": 1
+  },
+  "forbidden": {}
+ },
+ "/pages/terms-of-service": {
+  "status": 200,
+  "htmlChars": 167868,
+  "markers": {
+   "href=\"/pages/intellectual-property-rights\"": 2,
+   "type=\"text/x-scriptlet\"": 1,
+   "data=\"https://www.9-bill.com/index/text\"": 1,
+   "height=\"300\"": 1,
+   "Winway International Trade Co., Limited": 2,
+   "Unit 903E": 1
+  },
+  "forbidden": {
+   "13.INTELLECTUAL PROPERTY RIGHTS": 0,
+   "index/legal": 0
+  }
+ },
+ "/pages/contact-information": {
+  "status": 200,
+  "htmlChars": 159302,
+  "markers": {
+   "support@wardrobeclear.com": 7
+  },
+  "forbidden": {}
+ },
+ "homepage": {
+  "status": 200,
+  "iprLinks": 1,
+  "termsLinks": 1
+ }
+}

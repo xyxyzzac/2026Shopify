@@ -1,0 +1,3402 @@
+{
+ "criteria": {
+  "fractionalNot99": 36,
+  "lastDigitNot9": 32,
+  "fracNot90or99": 36,
+  "fracNot9or99_or_endsWith9": 32
+ },
+ "changedA": 34,
+ "sums": {
+  "cur": 3784.1499999999983,
+  "a": 3785.6599999999944,
+  "b": 3800.6599999999944
+ },
+ "rows": [
+  {
+   "handle": "starbucks-bearista-surprise-box-1",
+   "title": "Starbucks Glass Bearista Cold Cup Surprise Box",
+   "min": 149,
+   "max": 149,
+   "variants": 1,
+   "ends99": false,
+   "a": 148.99,
+   "b": 149.99,
+   "chgA": -0.006711409395967051,
+   "chgB": 0.6644295302013484,
+   "variantPrices": [
+    149
+   ]
+  },
+  {
+   "handle": "hanging-santa",
+   "title": "The Hanging Santa",
+   "min": 29.99,
+   "max": 39.99,
+   "variants": 2,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    39.99
+   ]
+  },
+  {
+   "handle": "console",
+   "title": "RetrotvPixel™ – 60,000 Classic Games Console",
+   "min": 29.99,
+   "max": 49.99,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    39.99,
+    49.99
+   ]
+  },
+  {
+   "handle": "starbucks-bearista-surprise-box",
+   "title": "Starbucks Bearista Glass Cold Cup Surprise Box",
+   "min": 149,
+   "max": 349,
+   "variants": 3,
+   "ends99": false,
+   "a": 148.99,
+   "b": 149.99,
+   "chgA": -0.006711409395967051,
+   "chgB": 0.6644295302013484,
+   "variantPrices": [
+    149,
+    235,
+    349
+   ]
+  },
+  {
+   "handle": "drawstring-push-up-bra",
+   "title": "Drawstring Push-Up Bra",
+   "min": 32.99,
+   "max": 32.99,
+   "variants": 35,
+   "ends99": true,
+   "a": 32.99,
+   "b": 32.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99,
+    32.99
+   ]
+  },
+  {
+   "handle": "starbucks-pink-bearista-cup",
+   "title": "Starbucks Pink Bearista Glass Cold Cup",
+   "min": 149,
+   "max": 349,
+   "variants": 3,
+   "ends99": false,
+   "a": 148.99,
+   "b": 149.99,
+   "chgA": -0.006711409395967051,
+   "chgB": 0.6644295302013484,
+   "variantPrices": [
+    149,
+    235,
+    349
+   ]
+  },
+  {
+   "handle": "starbucks-bearista-cup",
+   "title": "Starbucks Bearista Glass Cold Cup",
+   "min": 149,
+   "max": 349,
+   "variants": 6,
+   "ends99": false,
+   "a": 148.99,
+   "b": 149.99,
+   "chgA": -0.006711409395967051,
+   "chgB": 0.6644295302013484,
+   "variantPrices": [
+    149,
+    149,
+    235,
+    235,
+    349,
+    349
+   ]
+  },
+  {
+   "handle": "mr-crimbo-6ft-pop-up-pre-lit-christmas-tree-baubles-flocked-holly-leaf",
+   "title": "Mr Crimbo 6ft Pop Up Pre-Lit Christmas Tree Baubles Flocked Holly Leaf",
+   "min": 59.99,
+   "max": 59.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 59.99,
+   "b": 59.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    59.99
+   ]
+  },
+  {
+   "handle": "retro-lowrider-car-shaped-velvet-lounger",
+   "title": "Retro Lowrider Car-Shaped Velvet Lounger",
+   "min": 69.99,
+   "max": 69.99,
+   "variants": 15,
+   "ends99": true,
+   "a": 69.99,
+   "b": 69.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    69.99,
+    69.99,
+    69.99,
+    69.99,
+    69.99,
+    69.99,
+    69.99,
+    69.99,
+    69.99,
+    69.99,
+    69.99,
+    69.99,
+    69.99,
+    69.99,
+    69.99
+   ]
+  },
+  {
+   "handle": "retrotvpixel-retro-tv-game-console",
+   "title": "RetrotvPixel™ Retro TV Game Console",
+   "min": 29.99,
+   "max": 60,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    39.99,
+    60
+   ]
+  },
+  {
+   "handle": "amberloom-curtain",
+   "title": "Glomyx Curtain Lights",
+   "min": 17.99,
+   "max": 20.99,
+   "variants": 15,
+   "ends99": true,
+   "a": 17.99,
+   "b": 17.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    17.99,
+    17.99,
+    17.99,
+    18.99,
+    18.99,
+    18.99,
+    18.99,
+    18.99,
+    18.99,
+    19.99,
+    19.99,
+    19.99,
+    20.99,
+    20.99,
+    20.99
+   ]
+  },
+  {
+   "handle": "jdm-advent-calendar",
+   "title": "JDM Advent Calendar",
+   "min": 59.99,
+   "max": 59.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 59.99,
+   "b": 59.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    59.99
+   ]
+  },
+  {
+   "handle": "car-head-up-display-hud",
+   "title": "M2 GPS Head-Up Display – USB Windshield Speedometer (KM/H)",
+   "min": 40.11,
+   "max": 40.11,
+   "variants": 2,
+   "ends99": false,
+   "a": 39.99,
+   "b": 40.99,
+   "chgA": -0.2991772625280415,
+   "chgB": 2.1939665918723574,
+   "variantPrices": [
+    40.11,
+    40.11
+   ]
+  },
+  {
+   "handle": "rod-glow-neon-fishing-rod",
+   "title": "Rod Glow - Neon Fishing Rod",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "star-wars-inspired-spaceship-shower-head",
+   "title": "Star Wars Inspired Spaceship Shower Head for Sci Fi Fans",
+   "min": 69.99,
+   "max": 389.99,
+   "variants": 5,
+   "ends99": true,
+   "a": 69.99,
+   "b": 69.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    69.99,
+    157.99,
+    236.99,
+    317.99,
+    389.99
+   ]
+  },
+  {
+   "handle": "turf-glow-tractor-led-shower-head",
+   "title": "Turf Glow™ Tractor LED Shower Head",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 3,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99,
+    34.99,
+    34.99
+   ]
+  },
+  {
+   "handle": "multiple-colors300leds-fairy-curtain-lights-silver-copper-wire",
+   "title": "300 LED Fairy Curtain Lights",
+   "min": 10.99,
+   "max": 11.99,
+   "variants": 6,
+   "ends99": true,
+   "a": 10.99,
+   "b": 10.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    10.99,
+    10.99,
+    11.99,
+    11.99,
+    11.99,
+    11.99
+   ]
+  },
+  {
+   "handle": "toothless-dragon-shower-head",
+   "title": "Toothless Dragon Shower Head",
+   "min": 39.99,
+   "max": 39.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 39.99,
+   "b": 39.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    39.99
+   ]
+  },
+  {
+   "handle": "body-pillow-for-car-travel",
+   "title": "Car Body Pillow for Sleeping – J-Shaped Passenger Seat Pillow for Road Trips",
+   "min": 64.99,
+   "max": 64.99,
+   "variants": 4,
+   "ends99": true,
+   "a": 64.99,
+   "b": 64.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    64.99,
+    64.99,
+    64.99,
+    64.99
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b0bjzs9nmv",
+   "title": "DULEFUN Clear Acrylic Icicle Ornaments, 24 Pieces in 4 Designs",
+   "min": 8.49,
+   "max": 8.49,
+   "variants": 1,
+   "ends99": false,
+   "a": 8.99,
+   "b": 8.99,
+   "chgA": 5.889281507656065,
+   "chgB": 5.889281507656065,
+   "variantPrices": [
+    8.49
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b09ph8zhmk",
+   "title": "Jishi Clear Acrylic Hanging Ornaments, 30-Piece Waterdrop Set",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b0b525fvyp",
+   "title": "IndianShelf Clear Glass Teardrop Ornaments, 20 Pieces",
+   "min": 16.99,
+   "max": 16.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 16.99,
+   "b": 16.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    16.99
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b0d8t5clnt",
+   "title": "LOYIM Clear Glass Raindrop Ornaments, 22 Pieces in 4 Medium Sizes",
+   "min": 17.99,
+   "max": 17.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 17.99,
+   "b": 17.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    17.99
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b07jp25dww",
+   "title": "ToBeIT Clear Acrylic Icicle Ornaments, 25 Pieces",
+   "min": 7.99,
+   "max": 7.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 7.99,
+   "b": 7.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    7.99
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b0f8ql3nbg",
+   "title": "Obralitic Silver Starburst Tree Topper, 15 Inches with 150 LEDs",
+   "min": 31.99,
+   "max": 31.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 31.99,
+   "b": 31.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    31.99
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b0fm3vvyc3",
+   "title": "LOULIQIGIFT Clear Glass Icicle Ornaments, 12 Pieces",
+   "min": 19.99,
+   "max": 19.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 19.99,
+   "b": 19.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    19.99
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b0dp75s2pm",
+   "title": "LOYIM 44-Piece Clear Glass Raindrop Christmas Ornaments, Four Assorted Sizes",
+   "min": 28.99,
+   "max": 28.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 28.99,
+   "b": 28.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    28.99
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b0f8qjgv1b",
+   "title": "Obralitic 15-Inch Gold Starburst Christmas Tree Topper with 150 LEDs and Remote",
+   "min": 32.99,
+   "max": 32.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 32.99,
+   "b": 32.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    32.99
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b09phhm83p",
+   "title": "Jishi 30-Pack Clear Acrylic Icicle Christmas Ornaments",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b09phfzm94",
+   "title": "Jishi 30-Pack Clear Acrylic Teardrop Christmas Ornaments",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b0brzybmh7",
+   "title": "Jishi 30-Pack Clear Acrylic Snowflake Christmas Ornaments",
+   "min": 14.99,
+   "max": 14.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 14.99,
+   "b": 14.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    14.99
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b08dh7f9c4",
+   "title": "ToBeIT Clear Acrylic Icicle Ornaments, 50 Pieces, 5.25 Inches",
+   "min": 7.59,
+   "max": 7.59,
+   "variants": 1,
+   "ends99": false,
+   "a": 7.99,
+   "b": 7.99,
+   "chgA": 5.27009222661397,
+   "chgB": 5.27009222661397,
+   "variantPrices": [
+    7.59
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b0fh47hjcl",
+   "title": "Deerher Woven Christmas Tree Collars",
+   "min": 32.99,
+   "max": 32.99,
+   "variants": 3,
+   "ends99": true,
+   "a": 32.99,
+   "b": 32.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    32.99,
+    32.99,
+    32.99
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b0dpqp2xgb",
+   "title": "Ninehaoou Clear Glass Icicle Ornaments",
+   "min": 19.99,
+   "max": 40.99,
+   "variants": 8,
+   "ends99": true,
+   "a": 19.99,
+   "b": 19.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    19.99,
+    26.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    30.99,
+    40.99
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b08fzz6sl9",
+   "title": "ToBeIT 6.1-Inch Clear Acrylic Icicle Ornaments",
+   "min": 7.59,
+   "max": 7.59,
+   "variants": 1,
+   "ends99": false,
+   "a": 7.99,
+   "b": 7.99,
+   "chgA": 5.27009222661397,
+   "chgB": 5.27009222661397,
+   "variantPrices": [
+    7.59
+   ]
+  },
+  {
+   "handle": "qingsong1-amz-b0d9lc978j",
+   "title": "Whaline Clear Crystal Droplet Decorations, 60-Piece Set, 3 Inches",
+   "min": 32.99,
+   "max": 32.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 32.99,
+   "b": 32.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    32.99
+   ]
+  },
+  {
+   "handle": "indian-shelf-teardrop-glass-ornaments-clear-crystals-hanging-table-centerpieces-3-b0b525fvyp",
+   "title": "Indian Shelf Teardrop Glass Ornaments - Clear Crystals Hanging Table Centerpieces, 3\"",
+   "min": 1681,
+   "max": 1681,
+   "variants": 3,
+   "ends99": false,
+   "a": 1680.99,
+   "b": 1681.99,
+   "chgA": -0.0005948839976199229,
+   "chgB": 0.05889351576442648,
+   "variantPrices": [
+    1681,
+    1681,
+    1681
+   ]
+  },
+  {
+   "handle": "whimsical-christmas-elf-tree-decor",
+   "title": "🎉Whimsical Christmas Elf Tree Decor",
+   "min": 29.99,
+   "max": 60.28,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    36.99,
+    60.28
+   ]
+  },
+  {
+   "handle": "lot-de-6-grandes-d-c3-a9corations-de-no-c3-abl-en-verre-mercure-de-10-2-cm-avec-n-c5-93ud-en-velours-c3-a0-suspendre-d-c3-a9coration-vintage-pour-sapin-de-no-c3-abl-vert-b0fjm1fc13",
+   "title": "Lot de 6 grandes décorations de Noël en verre mercure de 10,2 cm avec nœud en velours à suspendre - Décoration vintage pour sapin de Noël - Vert",
+   "min": 0,
+   "max": 0,
+   "variants": 1,
+   "ends99": false,
+   "a": 0.99,
+   "b": 0.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    0
+   ]
+  },
+  {
+   "handle": "mercury-led-crackle-glass-globe-lamp-b0994nhnlg",
+   "title": "Mercury LED Crackle Glass Globe Lamp",
+   "min": 72.93,
+   "max": 72.93,
+   "variants": 1,
+   "ends99": false,
+   "a": 72.99,
+   "b": 72.99,
+   "chgA": 0.08227067050594825,
+   "chgB": 0.08227067050594825,
+   "variantPrices": [
+    72.93
+   ]
+  },
+  {
+   "handle": "liliful-15-x-burgundy-velvet-christmas-baubles-b0cltjw3ns",
+   "title": "Liliful 15 x Burgundy Velvet Christmas Baubles",
+   "min": 57.12,
+   "max": 57.12,
+   "variants": 12,
+   "ends99": false,
+   "a": 56.99,
+   "b": 57.99,
+   "chgA": -0.22759103641455786,
+   "chgB": 1.523109243697487,
+   "variantPrices": [
+    57.12,
+    57.12,
+    57.12,
+    57.12,
+    57.12,
+    57.12,
+    57.12,
+    57.12,
+    57.12,
+    57.12,
+    57.12,
+    57.12
+   ]
+  },
+  {
+   "handle": "wettarn-30-pcs-3cm-clear-acrylic-crystal-christmas-baubles-christmas-decorations-raindrop-shape-with-silver-wire-for-christmas-hanging-decorations-b0ddb62rv2",
+   "title": "Wettarn 30 Pcs 3cm Clear Acrylic Crystal Christmas Baubles Christmas Decorations Raindrop Shape with Silver Wire for Christmas Hanging Decorations",
+   "min": 14.01,
+   "max": 14.01,
+   "variants": 1,
+   "ends99": false,
+   "a": 13.99,
+   "b": 14.99,
+   "chgA": -0.14275517487508618,
+   "chgB": 6.995003568879375,
+   "variantPrices": [
+    14.01
+   ]
+  },
+  {
+   "handle": "festilume-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "title": "Glomyx™ Smart Animated Christmas Balcony Lights",
+   "min": 29.99,
+   "max": 60,
+   "variants": 5,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    36.99,
+    39.99,
+    45,
+    60
+   ]
+  },
+  {
+   "handle": "gastlyhumidifier-1",
+   "title": "Glomyx Desktop Humidifier",
+   "min": 49.95,
+   "max": 49.95,
+   "variants": 1,
+   "ends99": false,
+   "a": 49.99,
+   "b": 49.99,
+   "chgA": 0.08008008008007837,
+   "chgB": 0.08008008008007837,
+   "variantPrices": [
+    49.95
+   ]
+  },
+  {
+   "handle": "gastlyhumidifier",
+   "title": "Glomyx Humidifier",
+   "min": 49.95,
+   "max": 49.95,
+   "variants": 1,
+   "ends99": false,
+   "a": 49.99,
+   "b": 49.99,
+   "chgA": 0.08008008008007837,
+   "chgB": 0.08008008008007837,
+   "variantPrices": [
+    49.95
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-66547",
+   "title": "Jovrel™ Red Raptor Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-1-1",
+   "title": "Jovrel™ Red Bull F1 Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-2-1",
+   "title": "Jovrel™ Green M4 Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 2,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-3-1",
+   "title": "Jovrel™ Orange Raptor Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-4-1",
+   "title": "Jovrel™ Black C63 AMG Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-5-1",
+   "title": "Jovrel™ Green Aventador SVJ Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 2,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-7-1",
+   "title": "Jovrel™ Black C63 AMG Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-90174-1",
+   "title": "Jovrel™ Grey Shelby GT500 Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-49429-1",
+   "title": "Jovrel™ Black 911 GT3 RS Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-6-1",
+   "title": "Jovrel™ Orange Aventador SVJ Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 2,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-9-1",
+   "title": "Jovrel™ Silver AMG GT Black Series Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 5,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-8-1",
+   "title": "Jovrel™ Black G-Wagon Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-10-1",
+   "title": "Jovrel™ Black Corvette Z06 Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier-2",
+   "title": "The jovrel Supercar Humidifier",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-91698-1",
+   "title": "Jovrel™ Black Ram TRX Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-84547-1",
+   "title": "Jovrel™ Black RS6 Avant Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-43525-1",
+   "title": "Jovrel™ Purple Hellcat Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "motor-scent-1-1",
+   "title": "Jovrel™ X6 M Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 4,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-37638-1",
+   "title": "Jovrel™ 911 GT3 RS Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrel-motor-scent-sport-model-mist-diffuser",
+   "title": "Jovrel Motor Scent | Sport Model Mist Diffuser",
+   "min": 8.99,
+   "max": 8.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 8.99,
+   "b": 8.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    8.99
+   ]
+  },
+  {
+   "handle": "mini-jerry-can-diffuser-remote-control-aroma-oil-bundle-2",
+   "title": "Mini Jerry Can Diffuser + Remote Control + Aroma Oil Bundle",
+   "min": 0,
+   "max": 0,
+   "variants": 1,
+   "ends99": false,
+   "a": 0.99,
+   "b": 0.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    0
+   ]
+  },
+  {
+   "handle": "mini-jerry-can-diffuser-remote-control-aroma-oil-bundle-1",
+   "title": "Mini Jerry Can Diffuser + Remote Control + Aroma Oil Bundle",
+   "min": 6.99,
+   "max": 6.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 6.99,
+   "b": 6.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    6.99
+   ]
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier-1",
+   "title": "Glomyx Supercar Portable Car Air Humidifier",
+   "min": 115.95,
+   "max": 115.95,
+   "variants": 3,
+   "ends99": false,
+   "a": 115.99,
+   "b": 115.99,
+   "chgA": 0.03449762828804834,
+   "chgB": 0.03449762828804834,
+   "variantPrices": [
+    115.95,
+    115.95,
+    115.95
+   ]
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier",
+   "title": "The Glomyx Supercar Humidifier",
+   "min": 115.95,
+   "max": 115.95,
+   "variants": 3,
+   "ends99": false,
+   "a": 115.99,
+   "b": 115.99,
+   "chgA": 0.03449762828804834,
+   "chgB": 0.03449762828804834,
+   "variantPrices": [
+    115.95,
+    115.95,
+    115.95
+   ]
+  },
+  {
+   "handle": "mistwyrm-the-dragon-that-guards-your-shelf",
+   "title": "Glomyx™ - Dragon Diffuser",
+   "min": 59.99,
+   "max": 59.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 59.99,
+   "b": 59.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    59.99
+   ]
+  },
+  {
+   "handle": "motor-scent-1",
+   "title": "Glomyx™ Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 16,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "jovrelmist-blade-1",
+   "title": "JovrelMist Blade - LED Light-Up Sword with Mist Effect",
+   "min": 56.95,
+   "max": 56.95,
+   "variants": 1,
+   "ends99": false,
+   "a": 56.99,
+   "b": 56.99,
+   "chgA": 0.07023705004389666,
+   "chgB": 0.07023705004389666,
+   "variantPrices": [
+    56.95
+   ]
+  },
+  {
+   "handle": "jovrelmist-blade",
+   "title": "JovrelMist Blade - LED Mist Prop Sword",
+   "min": 56.95,
+   "max": 56.95,
+   "variants": 1,
+   "ends99": false,
+   "a": 56.99,
+   "b": 56.99,
+   "chgA": 0.07023705004389666,
+   "chgB": 0.07023705004389666,
+   "variantPrices": [
+    56.95
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-7",
+   "title": "Jovrel™ Black C63 AMG Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-8",
+   "title": "Jovrel™ Black G-Wagon Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-9",
+   "title": "Jovrel™ Silver AMG GT Black Series Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-10",
+   "title": "Jovrel™ Black Corvette Z06 Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-90174",
+   "title": "Jovrel™ Grey Shelby GT500 Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-91698",
+   "title": "Jovrel™ Black Ram TRX Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-84547",
+   "title": "Jovrel™ Black RS6 Avant Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-43525",
+   "title": "Jovrel™ Purple Hellcat Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-49429",
+   "title": "Jovrel™ Black 911 GT3 RS Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-6",
+   "title": "Jovrel™ Orange Aventador SVJ Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-5",
+   "title": "Jovrel™ Green Aventador SVJ Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-4",
+   "title": "Jovrel™ Black C63 AMG Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-3",
+   "title": "Jovrel™ Orange Raptor Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-2",
+   "title": "Jovrel™ Green M4 Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-1",
+   "title": "Jovrel™ Red Bull F1 Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent",
+   "title": "Jovrel™ Red Raptor Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "motor-scent",
+   "title": "Jovrel™ X6 M Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "jovrel-e2-84-a2motor-scent-37638",
+   "title": "Jovrel™ 911 GT3 RS Motor Scent",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "lighted-musical-4-tier-rotating-christmas-tree",
+   "title": "18.5-in Lighted Musical Merry Christmas Figurine",
+   "min": 44.99,
+   "max": 44.99,
+   "variants": 4,
+   "ends99": true,
+   "a": 44.99,
+   "b": 44.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    44.99,
+    44.99,
+    44.99,
+    44.99
+   ]
+  },
+  {
+   "handle": "glomyx-e2-84-a2-motor-scent",
+   "title": "Glomyx™ Motor Scent",
+   "min": 29.99,
+   "max": 45,
+   "variants": 51,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45
+   ]
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1",
+   "title": "Glomyx™ Motor Scent",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 17,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "title": "Truck Cabin Scent Diffuser for Long Drives",
+   "min": 45,
+   "max": 45,
+   "variants": 7,
+   "ends99": false,
+   "a": 44.99,
+   "b": 45.99,
+   "chgA": -0.0222222222222178,
+   "chgB": 2.200000000000004,
+   "variantPrices": [
+    45,
+    45,
+    45,
+    45,
+    45,
+    45,
+    45
+   ]
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks",
+   "title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 7,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "squish-advent-calendar",
+   "title": "🎅Christmas Squishy Dumpling Mystery Countdown Box🎁",
+   "min": 29.99,
+   "max": 45,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    36.99,
+    45
+   ]
+  },
+  {
+   "handle": "xlaeta-adventskalender-2026",
+   "title": "🎄🎁2026 Christmas Beauty Advent Calendar✨",
+   "min": 29.99,
+   "max": 45,
+   "variants": 2,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    45
+   ]
+  },
+  {
+   "handle": "cozythrone",
+   "title": "Pro Portable Heated Stadium Seat",
+   "min": 29.99,
+   "max": 45,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    39.99,
+    45
+   ]
+  },
+  {
+   "handle": "merrymist-diffuser",
+   "title": "Diffuser l A little fire that makes your whole house feel and smell like Christmas",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 2,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "led",
+   "title": "Glomyx| Luces LED Inteligentes",
+   "min": 59.95,
+   "max": 59.95,
+   "variants": 1,
+   "ends99": false,
+   "a": 59.99,
+   "b": 59.99,
+   "chgA": 0.06672226855712951,
+   "chgB": 0.06672226855712951,
+   "variantPrices": [
+    59.95
+   ]
+  },
+  {
+   "handle": "smart-animated-christmas-balcony-lights-1",
+   "title": "Smart Animated Christmas Balcony Lights",
+   "min": 29.99,
+   "max": 45,
+   "variants": 4,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    36.99,
+    39.99,
+    45
+   ]
+  },
+  {
+   "handle": "ninja-fireside360-outdoor-heater-fire-pit-top-cover",
+   "title": "360° Outdoor Patio Heater & Fire Pit Combo with Protective Top Cover",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "title": "Christmas Bluetooth Label & Ribbon Printer",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 6,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "motocross-advent-calendar-black-red",
+   "title": "24 Window Christmas Advent Calendar Motocross Surprise Gift Set for Motorcycle Enthusiasts",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "stuck-santa-christmas-led-wall-light",
+   "title": "Stuck Santa Christmas LED Wall Light",
+   "min": 29.99,
+   "max": 45.99,
+   "variants": 4,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    36.99,
+    39.99,
+    45.99
+   ]
+  },
+  {
+   "handle": "luces-navidad",
+   "title": "Glomyx™: cortina LED de 400 luces Navideña",
+   "min": 29.99,
+   "max": 45,
+   "variants": 4,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    36.99,
+    39.99,
+    45
+   ]
+  },
+  {
+   "handle": "mistletoe-lane-diffuser",
+   "title": "Mistletoe Lane - Diffuser",
+   "min": 9.99,
+   "max": 45,
+   "variants": 4,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99,
+    29.99,
+    39.99,
+    45
+   ]
+  },
+  {
+   "handle": "mistletoe-lane-diffuser-1",
+   "title": "Christmas House Aroma Diffuser",
+   "min": 9.99,
+   "max": 39.99,
+   "variants": 2,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99,
+    39.99
+   ]
+  },
+  {
+   "handle": "mistletoe-lane-diffuser-2",
+   "title": "Christmas House Aroma Diffuser",
+   "min": 9.99,
+   "max": 29.99,
+   "variants": 2,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "essential-oils-mistletoelane",
+   "title": "Essential Oils - MistletoeLane",
+   "min": 9.99,
+   "max": 9.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 9.99,
+   "b": 9.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    9.99
+   ]
+  },
+  {
+   "handle": "cortina-led-navidena-400-luces",
+   "title": "400-LED RGB Christmas Curtain Lights",
+   "min": 57.95,
+   "max": 106,
+   "variants": 6,
+   "ends99": false,
+   "a": 57.99,
+   "b": 57.99,
+   "chgA": 0.06902502157031777,
+   "chgB": 0.06902502157031777,
+   "variantPrices": [
+    57.95,
+    62.95,
+    67.95,
+    90.4,
+    98.2,
+    106
+   ]
+  },
+  {
+   "handle": "glomyx-app-controlled-led-christmas-curtain-lights",
+   "title": "Glomyx Smart LED Balcony Christmas Lights",
+   "min": 26,
+   "max": 42,
+   "variants": 3,
+   "ends99": false,
+   "a": 25.99,
+   "b": 26.99,
+   "chgA": -0.03846153846154447,
+   "chgB": 3.8076923076923017,
+   "variantPrices": [
+    26,
+    36,
+    42
+   ]
+  },
+  {
+   "handle": "latte-art-camera-import-20261016",
+   "title": "3D Printed Latte Art Camera",
+   "min": 28.98,
+   "max": 45,
+   "variants": 3,
+   "ends99": false,
+   "a": 28.99,
+   "b": 28.99,
+   "chgA": 0.03450655624567981,
+   "chgB": 0.03450655624567981,
+   "variantPrices": [
+    28.98,
+    39.99,
+    45
+   ]
+  },
+  {
+   "handle": "cordless-electric-snow-shovel-1",
+   "title": "13-Inch Cordless Electric Snow Shovel – Powerful & Portable Winter Snow Remover",
+   "min": 29.99,
+   "max": 39.99,
+   "variants": 2,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    39.99
+   ]
+  },
+  {
+   "handle": "24-day-mini-brick-christmas-ornament-advent-calendar",
+   "title": "24-Day Mini Brick Christmas Ornament Advent Calendar",
+   "min": 44.99,
+   "max": 44.99,
+   "variants": 3,
+   "ends99": true,
+   "a": 44.99,
+   "b": 44.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    44.99,
+    44.99,
+    44.99
+   ]
+  },
+  {
+   "handle": "christmas",
+   "title": "Custom LED Car Display",
+   "min": 29.99,
+   "max": 45,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    39.99,
+    45
+   ]
+  },
+  {
+   "handle": "cordiess",
+   "title": "🎉𝗧𝗼𝗱𝗮𝘆'𝘀 𝗦𝗽𝗲𝗰𝗶𝗮𝗹𝘀💝Buy 1 Get 1 Free ✨Snow Joe 13.5\" Cordless Directional Snow Thrower Kit w/ Charger",
+   "min": 34.95,
+   "max": 39.95,
+   "variants": 8,
+   "ends99": false,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0.11444921316165707,
+   "chgB": 0.11444921316165707,
+   "variantPrices": [
+    34.95,
+    34.95,
+    34.95,
+    34.95,
+    39.95,
+    39.95,
+    39.95,
+    39.95
+   ]
+  },
+  {
+   "handle": "smart-led-christmas-tree-lights",
+   "title": "Smart LED Christmas Tree Lights",
+   "min": 89,
+   "max": 119.99,
+   "variants": 12,
+   "ends99": false,
+   "a": 88.99,
+   "b": 89.99,
+   "chgA": -0.011235955056185524,
+   "chgB": 1.112359550561792,
+   "variantPrices": [
+    89,
+    89,
+    89,
+    89.99,
+    89.99,
+    89.99,
+    99,
+    99.99,
+    99.99,
+    99.99,
+    99.99,
+    119.99
+   ]
+  },
+  {
+   "handle": "glowlume-lights",
+   "title": "Glomyx™ — Christmas Tree LED Lights",
+   "min": 29.99,
+   "max": 45,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    45
+   ]
+  },
+  {
+   "handle": "santa-magic-pour-flowing-led-christmas-garden-light",
+   "title": "🎅 Santa’s Magic Pour – Flowing LED Christmas Garden Light🎁",
+   "min": 39.99,
+   "max": 39.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 39.99,
+   "b": 39.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    39.99
+   ]
+  },
+  {
+   "handle": "treetrack-train",
+   "title": "TreeTrack Train – Elevated Christmas Tree Train Set",
+   "min": 29.99,
+   "max": 39.99,
+   "variants": 2,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    39.99
+   ]
+  },
+  {
+   "handle": "yitahome-pre-lit-artificial-christmas-tree-11-light-modes",
+   "title": "Pre-Lit Artificial Christmas Tree",
+   "min": 29.99,
+   "max": 39.99,
+   "variants": 30,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99,
+    39.99
+   ]
+  },
+  {
+   "handle": "hoodink-900led-295ft-christmas-fairy-string-lights",
+   "title": "300/900 LED Christmas String Lights – 8 Modes, Remote & Timer",
+   "min": 29.99,
+   "max": 39.99,
+   "variants": 6,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    39.99,
+    39.99,
+    39.99
+   ]
+  },
+  {
+   "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "title": "Glomyx™ Smart Animated Christmas Balcony Lights",
+   "min": 29.99,
+   "max": 39.99,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    36.99,
+    39.99
+   ]
+  },
+  {
+   "handle": "glomyx-e2-84-a2-christmas-light",
+   "title": "Glomyx™ Christmas Light",
+   "min": 28.98,
+   "max": 45,
+   "variants": 3,
+   "ends99": false,
+   "a": 28.99,
+   "b": 28.99,
+   "chgA": 0.03450655624567981,
+   "chgB": 0.03450655624567981,
+   "variantPrices": [
+    28.98,
+    39.99,
+    45
+   ]
+  },
+  {
+   "handle": "merryglow-christmas-sky-projector-220307684601",
+   "title": "Glomyx™️ Christmas Sky Projector",
+   "min": 36.99,
+   "max": 44.99,
+   "variants": 3,
+   "ends99": true,
+   "a": 36.99,
+   "b": 36.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    36.99,
+    39.99,
+    44.99
+   ]
+  },
+  {
+   "handle": "swaying-firefly-garden-light-7-color-outdoor-landscape",
+   "title": "Swaying Firefly Garden Light – 7-Color Kinetic Outdoor Landscape Light",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "animated-moving-witch-broom-light-sound",
+   "title": "Animated Moving Witch Broom with Light & Sound",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "solar-tree-lights",
+   "title": "🎄Solar Christmas Trees Lights Outdoor Decoration Waterproof",
+   "min": 24.99,
+   "max": 45,
+   "variants": 3,
+   "ends99": true,
+   "a": 24.99,
+   "b": 24.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    24.99,
+    39.99,
+    45
+   ]
+  },
+  {
+   "handle": "cordless-electric-snow-shovel",
+   "title": "Cordless Electric Snow Shovel – 33 cm Snow Clearing Tool",
+   "min": 39.99,
+   "max": 45,
+   "variants": 2,
+   "ends99": true,
+   "a": 39.99,
+   "b": 39.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    39.99,
+    45
+   ]
+  },
+  {
+   "handle": "diy-led-pixel-curtain-lights",
+   "title": "DIY LED Pixel Curtain Lights – App-Controlled Animated Christmas Display Screen",
+   "min": 29.98,
+   "max": 44.98,
+   "variants": 3,
+   "ends99": false,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0.03335557038024686,
+   "chgB": 0.03335557038024686,
+   "variantPrices": [
+    29.98,
+    36.98,
+    44.98
+   ]
+  },
+  {
+   "handle": "ubesgoo-12ft-giant-spooky-pumpkin-reaper-inflatable",
+   "title": "Ubesgoo 12FT Giant Spooky Ribbed Pumpkin Reaper Inflatable Halloween Decoration",
+   "min": 68.89,
+   "max": 68.89,
+   "variants": 7,
+   "ends99": false,
+   "a": 68.99,
+   "b": 68.99,
+   "chgA": 0.14515894904920063,
+   "chgB": 0.14515894904920063,
+   "variantPrices": [
+    68.89,
+    68.89,
+    68.89,
+    68.89,
+    68.89,
+    68.89,
+    68.89
+   ]
+  },
+  {
+   "handle": "smart-christmas-tree-lights",
+   "title": "Smart Christmas Tree Lights",
+   "min": 29.99,
+   "max": 39.99,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    36.99,
+    39.99
+   ]
+  },
+  {
+   "handle": "brightmas-smart-balcony-lights",
+   "title": "Glomyx™ Smart Balcony Lights",
+   "min": 29.99,
+   "max": 39.99,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    34.99,
+    39.99
+   ]
+  },
+  {
+   "handle": "pine-berry-tree-in-woven-pot-220307683125",
+   "title": "Pine & Berry Tree In Woven Pot",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99
+   ]
+  },
+  {
+   "handle": "echosari-smart-curtain-lights-800-rgbic-led",
+   "title": "echosari Smart Curtain Lights 800 RGBIC LED",
+   "min": 79.99,
+   "max": 79.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 79.99,
+   "b": 79.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    79.99
+   ]
+  },
+  {
+   "handle": "echosari-smart-curtain-lights-with-app-control",
+   "title": "echosari Smart Curtain Lights",
+   "min": 46.99,
+   "max": 46.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 46.99,
+   "b": 46.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    46.99
+   ]
+  },
+  {
+   "handle": "thepanefright",
+   "title": "The PaneFright Projector",
+   "min": 69.99,
+   "max": 69.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 69.99,
+   "b": 69.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    69.99
+   ]
+  },
+  {
+   "handle": "baked-with-love-advent-calendar-220307684355",
+   "title": "baked with love advent calendar",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 4,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "shareconn-halloween-giant-10ft-inflatable-pumpkin",
+   "title": "Halloween Giant 10FT Tall PVC Spooky Blow Up Pumpkin Decor, LED-Lit Holiday Decoration, Indoor/Outdoor Halloween Front Porch Lawn Garden Decor, Festive",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "brightmas-smart-balcony-lights-1",
+   "title": "Brightmas Smart Balcony Lights",
+   "min": 34.99,
+   "max": 45.99,
+   "variants": 3,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99,
+    39.99,
+    45.99
+   ]
+  },
+  {
+   "handle": "gleehill-10-in-1-steam-mop-with-handheld-steamer-1732416886755398431",
+   "title": "10-in-1 Electric Rotating Steam Mop - Eco-Friendly Antibacterial Cleaning Supplies, 3 Adjustable Steam Levels, 5m Cord, Fast Heat-Up, Attachments for Floors, Kitchen, Tiles, Grease & Grime Remover",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "no-chemicals-vm6-10-in-1-electric-rotating-steam-mop-for-floors-tiles-walls",
+   "title": "🔥No chemicals🔥VM6 8-in-1 Electric Rotating Steam Mop✨for floors, tiles & walls!",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 2,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "devoac-vm6-electric-rotating-steam-mop-1731391728885535262",
+   "title": "VM6 Electric Rotating Steam Mop - 8-in-1 Eco-Friendly Antibacterial Cleaning Supplies, 3 Adjustable Steam Levels, 5m Cord, Fast Heat-Up, Attachments for Floors, Kitchen, Tiles, Grease & Grime Remover,sohochic",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 2,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "jack-rose-garment-steamer-iron-2-in-1-1729423973358736126",
+   "title": "2-in-1 Handheld Fabric Steamer, Portable Travel Iron",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "cincom-portable-cordless-hand-massager-026h-white-heating-1729674451578163426",
+   "title": "Portable Cordless Hand Massager 026H White Heating",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "cosybay-7-piece-microfiber-comforter-set-1731681474021920848",
+   "title": "7-Piece Microfiber Comforter Set",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "best-choice-products-41in-full-size-beginner-acoustic-guitar-kit-with-case-and-accessories-1730592961784550058",
+   "title": "41\" Acoustic Guitar Starter Bundle with All Accessories",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "sirena-twister-black-water-air-purifier-1729389453329862915",
+   "title": "Water Air Purifier & Aroma Diffuser with 7-Color LED Night Light",
+   "min": 59,
+   "max": 59,
+   "variants": 1,
+   "ends99": false,
+   "a": 58.99,
+   "b": 59.99,
+   "chgA": -0.01694915254236951,
+   "chgB": 1.6779661016949186,
+   "variantPrices": [
+    59
+   ]
+  },
+  {
+   "handle": "baby-trend-c2-ae-simply-smart-e2-84-a2-whisper-grey-portable-nursery-center-playard-1731607247253705571",
+   "title": "Portable Baby Playard with Bassinet & Changing Table",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 2,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "baby-trend-hybrid-si-3-in-1-booster-car-seat-1730763897643701091",
+   "title": "3-in-1 Booster Car Seat, Side Impact Protection",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99
+   ]
+  },
+  {
+   "handle": "tolife-tz-k2-air-purifier-for-large-rooms-hepa-filter-1729418122293055820",
+   "title": "TZ-K2 H13 Air Purifier, For Large Rooms",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 4,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99,
+    34.99,
+    34.99,
+    34.99
+   ]
+  },
+  {
+   "handle": "vevor-pressure-garden-hose-reel-wall-mounted-100ft-1731656978035938269",
+   "title": "Wall Mount Retractable Garden Hose Reel, Heavy Duty 600PSI, 9 Spray Patterns, Slow Rewind",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 4,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99,
+    34.99,
+    34.99,
+    34.99
+   ]
+  },
+  {
+   "handle": "vevor-walk-in-tunnel-greenhouse-20x10x7-ft-with-galvanized-steel-frame-1729483159625962548",
+   "title": "Walk-in Tunnel Greenhouse, Portable PE Hot House with Galvanized Steel Frame, Zippered Doors & Mesh Windows",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 4,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99,
+    34.99,
+    34.99,
+    34.99
+   ]
+  },
+  {
+   "handle": "o-cedar-h2pro-flat-mop-system-1731078571892511512",
+   "title": "H2prO Flat Spray Mop System, Dual Clean & Dirty Water Tank, Reusable Mop Pad",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99
+   ]
+  },
+  {
+   "handle": "tehanld-portable-sauna-box-home-steam-heater-3-0l-1200w-foldable-tent-1729731342134973087",
+   "title": "Portable Home Steam Sauna Box, Foldable Full Body Sauna Tent with 1200W 3L Steamer",
+   "min": 29.99,
+   "max": 34.99,
+   "variants": 2,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    34.99
+   ]
+  },
+  {
+   "handle": "aboron-xxl-oversized-rocking-camping-chair-1731259047488361303",
+   "title": "XXL Heated Folding Rocking Camping Chair, Dual-Zone Heating, Built-in Cooler, 400lb Capacity",
+   "min": 29.99,
+   "max": 34.99,
+   "variants": 2,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    34.99
+   ]
+  },
+  {
+   "handle": "devoac-n3p-cordless-stick-vacuum-cleaner-1729411427801010718",
+   "title": "8-in-1 Cordless Stick Vacuum Cleaner, 26kPa Strong Suction Handheld Vacuum",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99
+   ]
+  },
+  {
+   "handle": "dovety-bc-02-electric-spin-scrubber-for-household-cordless-1729422730210742304-1",
+   "title": "9-in-1 Cordless Electric Spin Scrubber, Power Cleaning Brush with 8 Brush Heads",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99
+   ]
+  },
+  {
+   "handle": "dovety-bc-02-electric-spin-scrubber-for-household-cordless-1729422730210742304",
+   "title": "Dovety BC-02 Electric Spin Scrubber for Household - Cordless",
+   "min": 84,
+   "max": 84,
+   "variants": 3,
+   "ends99": false,
+   "a": 83.99,
+   "b": 84.99,
+   "chgA": -0.011904761904767995,
+   "chgB": 1.1785714285714224,
+   "variantPrices": [
+    84,
+    84,
+    84
+   ]
+  },
+  {
+   "handle": "f0-9f-94-a5back-to-school-sale-f0-9f-94-a5foldable-lazy-sofa-bed-floor-chair",
+   "title": "🔥Back to School Sale🔥Foldable Lazy Sofa Bed Floor Chair",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 6,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "cozy-xl-dog-bed-orthopedic-68x35x14-dark-gray-with-pillow-1731513588373885084",
+   "title": "68\" XL Human Dog Bed for Adults & Pets, Orthopedic Faux Fur Lounge with Pillow & Blanket",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "merach-bluetooth-dance-mat-for-kids-3-12-years-play-learning-1729696919048524479",
+   "title": "Bluetooth Light-up Dance Mat for Kids, 8-Button Electronic Dance Game Pad",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 2,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "useluck-22-piece-ceramic-nonstick-cookware-set-with-glass-lids-white-granite-1732026584044245329",
+   "title": "22-Piece Ceramic Nonstick Cookware Set with Glass Lids",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "baby-trend-protect-2-in-1-folding-booster-seat-1731425786136662883",
+   "title": "Baby Trend PROtect 2-in-1 Folding Booster Seat",
+   "min": 99,
+   "max": 99,
+   "variants": 5,
+   "ends99": false,
+   "a": 98.99,
+   "b": 99.99,
+   "chgA": -0.010101010101015268,
+   "chgB": 0.9999999999999948,
+   "variantPrices": [
+    99,
+    99,
+    99,
+    99,
+    99
+   ]
+  },
+  {
+   "handle": "sweetcrispy-3-wheel-pet-stroller-for-dogs-cats-1732216015456866491",
+   "title": "🐱🐶3-Wheel Pet Stroller, Foldable Breathable Pet Carrier for Small & Medium Dogs Cats",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 4,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "baby-bassinet-bedside-sleeper-with-storage-basket-1729442374290609057",
+   "title": "Baby Bassinet Bedside Sleeper with Storage Basket",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "feppo-food-warming-mat-35in-x-16in-silicone-buffet-warmer-1730343862044300001",
+   "title": "Food Warming Mat, 19 Temp Levels, 6H Timer, Rollable Design",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 6,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "fwti-deal-6-feet-foldable-table-with-carrying-handle-tablecloth-set-white-1729435284165464301",
+   "title": "6 Feet Foldable Table with Carrying Handle & Tablecloth Set",
+   "min": 29.99,
+   "max": 34.99,
+   "variants": 2,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    34.99
+   ]
+  },
+  {
+   "handle": "baby-walker-5-in-1-adjustable-heights-foldable-1732384870408164256",
+   "title": "5-in-1 Foldable Baby Walker, Adjustable Height, Music & Bouncer",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 4,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99,
+    34.99,
+    34.99,
+    34.99
+   ]
+  },
+  {
+   "handle": "friggitrice-ad-aria-23l-a-doppia-zona-doppia-porta-con-finestra-15-programmi-touch-led-parete-rimovibile-2200-w",
+   "title": "23L Dual Zone Air Fryer, 15 Presets, LED Touch Screen, 2200W",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99
+   ]
+  },
+  {
+   "handle": "ukliss-lissvapor-hair-straightener",
+   "title": "Steam Hair Straightener & Curling Tool, Infrared Protection, Frizz Smoothing for All Hair Types",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99
+   ]
+  },
+  {
+   "handle": "telescopic-aluminum-ladder-20-3-23ft-heavy-duty-extension-ladder-with-stabilizers-1730837826450395243",
+   "title": "Aluminum Telescopic Ladder, 330lbs Capacity, With Stabilizers",
+   "min": 29.99,
+   "max": 39.99,
+   "variants": 3,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    34.99,
+    39.99
+   ]
+  },
+  {
+   "handle": "vevor-telescoping-aluminum-ladder-16-7ft-portable-extension-ladder-1729416278401650862",
+   "title": "Sturdy Aluminum Telescoping Ladder, 400 LBS Capacity, Non-Slip Feet",
+   "min": 29.98,
+   "max": 33.99,
+   "variants": 2,
+   "ends99": false,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0.03335557038024686,
+   "chgB": 0.03335557038024686,
+   "variantPrices": [
+    29.98,
+    33.99
+   ]
+  },
+  {
+   "handle": "folding-steel-ladder-3-4-5-step-non-slip-compact-home-improvement-step-stool-1732391068337344726",
+   "title": "Folding Steel Step Ladder, Non-Slip Pedal, 330lb Capacity",
+   "min": 29.99,
+   "max": 44.99,
+   "variants": 4,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    34.99,
+    43.99,
+    44.99
+   ]
+  },
+  {
+   "handle": "kitchenaid-artisan-5-qt-tilt-head-stand-mixer-1730947478927217607",
+   "title": "Artisan Stand Mixer w/ Pastry Beater and Flex Edge",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 9,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99,
+    34.99,
+    34.99,
+    34.99,
+    34.99,
+    34.99,
+    34.99,
+    34.99,
+    34.99
+   ]
+  },
+  {
+   "handle": "shark-flexstyle-ioncurl-hair-styler-lilac-hd840-1732482870530904992",
+   "title": "FlexStyle IonCurl Hair Styler in Lilac - HD840",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "overbed-bedside-table-adjustable-with-wheels-1730956645222159074",
+   "title": "Overbed Bedside Table Adjustable with Wheels, Mobile Standing Stand Up Rolling Laptop PC Desks with Tilting Top Height Tray Side Computer Workstation",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 9,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "automatic-bread-maker-machine-12-in-1-2lb-1729637843976163883",
+   "title": "Bread Maker Machine, 12-in-1 Automatic Bread Maker with Auto Fruit Nut Dispenser, 2 LB Large Capacity, Gluten-Free, 13H Delay Timer, 1H Keep Warm, 3 Crust Colors",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 8,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99,
+    34.99,
+    34.99,
+    34.99,
+    34.99,
+    34.99,
+    34.99,
+    34.99
+   ]
+  },
+  {
+   "handle": "tuumlist-6-5-cold-press-juicer-1729758319342948688",
+   "title": "Cold Pressed Juicer - 6.5 in Extra Large Feed Chute Kitchen Accessories, Knob Control Adjustable Speed, Whole Fruit & Vegetable Compatible, Easy to Clean, High Juice Yield, BPA Free, Ideal for Fitness Routines & Gifting, Meal Prep & Family Meals",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99
+   ]
+  },
+  {
+   "handle": "larex-electric-baby-swing-with-mesh-seat-1729731650716799878",
+   "title": "Electric Baby Swing with Mesh Seat",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99
+   ]
+  },
+  {
+   "handle": "3000-psi-high-pressure-stand-airless-paint-sprayer-650w-efficient-electric-model-with-extended-spray-range-for-home-interior-ceiling-outdoor-furniture-fences-handheld-design-for-fine-even-coats",
+   "title": "3000 PSI High-Pressure Stand Airless Paint Sprayer, 650W Efficient Electric Model with Extended Spray Range, for Home Interior Ceiling, Outdoor Furniture & Fences, Handheld Design for Fine Even Coats",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "spraymaster-pro-pistola-pulverizadora-inalambrica",
+   "title": "SprayMaster PRO™ - Pistola Pulverizadora Inalámbrica Profesional",
+   "min": 69.95,
+   "max": 69.95,
+   "variants": 1,
+   "ends99": false,
+   "a": 69.99,
+   "b": 69.99,
+   "chgA": 0.05718370264473487,
+   "chgB": 0.05718370264473487,
+   "variantPrices": [
+    69.95
+   ]
+  },
+  {
+   "handle": "shark-flexstyle-4-in-1-air-styling-drying-system-220092077409",
+   "title": "Shark FlexStyle® 4-in-1 Air Styling & Drying System",
+   "min": 349.99,
+   "max": 349.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 349.99,
+   "b": 349.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    349.99
+   ]
+  },
+  {
+   "handle": "vevor-stand-airless-paint-sprayer-650w-for-home-interior-1730870280227623086",
+   "title": "3000 PSI High-Pressure Stand Airless Paint Sprayer, 650W Efficient Electric Model with Extended Spray Range, for Home Interior Ceiling, Outdoor Furniture & Fences, Handheld Design for Fine Even Coats",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99
+   ]
+  },
+  {
+   "handle": "dolonx-cloud-sofa-2",
+   "title": "DOLONX Cloud Sofa",
+   "min": 27.99,
+   "max": 27.99,
+   "variants": 20,
+   "ends99": true,
+   "a": 27.99,
+   "b": 27.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99,
+    27.99
+   ]
+  },
+  {
+   "handle": "yoleo-gravity-inversion-table-back-stretcher-1729466056466075914",
+   "title": "Gravity Inversion Table Back Stretcher",
+   "min": 34.99,
+   "max": 34.99,
+   "variants": 5,
+   "ends99": true,
+   "a": 34.99,
+   "b": 34.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    34.99,
+    34.99,
+    34.99,
+    34.99,
+    34.99
+   ]
+  },
+  {
+   "handle": "ask-echo-golf-bag-t-lock-grey",
+   "title": "T-LOCK 2.0 Cart Bag",
+   "min": 39.99,
+   "max": 39.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 39.99,
+   "b": 39.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    39.99
+   ]
+  },
+  {
+   "handle": "shopping-cart-cover-for-baby-high-chair-grocery-use",
+   "title": "Shopping Cart Cover for Baby, High Chair Cover, Grocery Cart Cover, Cart Seat Cover for Baby, Shopping Cart Seat, Shopping Cart Cover for Baby Girl, Shopping Cart Cover for Baby Boy, Cozy, Cart Cover for Babies",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 7,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "pukami-ergonomic-big-tall-gaming-chair-w-footrest-pu-leather-1729566794934948413",
+   "title": "Gaming Chairs for Adults,Ergonomic Video Game Chairs with footrest,Big and Tall Gaming Chair 400lb Weight Capacity, Racing Style Computer Gamer Chair with Headrest and Lumbar Support",
+   "min": 29.99,
+   "max": 29.99,
+   "variants": 7,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99,
+    29.99
+   ]
+  },
+  {
+   "handle": "kabaqoo-diaper-bag-backpack-for-baby-large-capacity-lightweight-waterproof-1730799695638401469",
+   "title": "Kabaqoo Diaper Bag Backpack for Baby - Large Capacity, Lightweight, Waterproof",
+   "min": 42,
+   "max": 42,
+   "variants": 9,
+   "ends99": false,
+   "a": 41.99,
+   "b": 42.99,
+   "chgA": -0.023809523809519072,
+   "chgB": 2.3571428571428616,
+   "variantPrices": [
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42,
+    42
+   ]
+  },
+  {
+   "handle": "vevor-20l-metal-fuel-jerry-can-2-pack-1729503825602384046",
+   "title": "20L Metal Fuel Jerry Can, 2-Pack",
+   "min": 29.99,
+   "max": 39.99,
+   "variants": 6,
+   "ends99": true,
+   "a": 29.99,
+   "b": 29.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    29.99,
+    29.99,
+    29.99,
+    39.99,
+    39.99,
+    39.99
+   ]
+  },
+  {
+   "handle": "dr-flash-2-in-1-vacuum-garment-steamer-270ml-1732262590629843061",
+   "title": "2-in-1 Vacuum Garment Steamer 270ml",
+   "min": 24.99,
+   "max": 24.99,
+   "variants": 1,
+   "ends99": true,
+   "a": 24.99,
+   "b": 24.99,
+   "chgA": 0,
+   "chgB": 0,
+   "variantPrices": [
+    24.99
+   ]
+  }
+ ]
+}

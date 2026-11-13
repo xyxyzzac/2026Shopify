@@ -1,0 +1,229 @@
+{
+  "data": {
+    "markets": {
+      "nodes": [
+        {
+          "id": "gid://shopify/Market/65584988248",
+          "name": "International",
+          "handle": "international",
+          "status": "ACTIVE",
+          "primary": true,
+          "regions": {
+            "nodes": [
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "AT",
+                "name": "奥地利"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "BE",
+                "name": "比利时"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "CH",
+                "name": "瑞士"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "CZ",
+                "name": "捷克"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "DE",
+                "name": "德国"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "DK",
+                "name": "丹麦"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "ES",
+                "name": "西班牙"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "FI",
+                "name": "芬兰"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "FR",
+                "name": "法国"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "GB",
+                "name": "英国"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "IE",
+                "name": "爱尔兰"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "IT",
+                "name": "意大利"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "NL",
+                "name": "荷兰"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "NO",
+                "name": "挪威"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "PL",
+                "name": "波兰"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "PT",
+                "name": "葡萄牙"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "SE",
+                "name": "瑞典"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "BG",
+                "name": "保加利亚"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "HR",
+                "name": "克罗地亚"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "CY",
+                "name": "塞浦路斯"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "EE",
+                "name": "爱沙尼亚"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "GR",
+                "name": "希腊"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "HU",
+                "name": "匈牙利"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "LT",
+                "name": "立陶宛"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "LU",
+                "name": "卢森堡"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "LV",
+                "name": "拉脱维亚"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "MT",
+                "name": "马耳他"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "RO",
+                "name": "罗马尼亚"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "SI",
+                "name": "斯洛文尼亚"
+              },
+              {
+                "__typename": "MarketRegionCountry",
+                "code": "SK",
+                "name": "斯洛伐克"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "deliveryProfiles": {
+      "nodes": [
+        {
+          "id": "gid://shopify/DeliveryProfile/118891413592",
+          "name": "通用方案",
+          "default": true,
+          "profileLocationGroups": [
+            {
+              "locationGroupZones": {
+                "nodes": [
+                  {
+                    "zone": {
+                      "name": "Domestic",
+                      "countries": [
+                        {
+                          "code": {
+                            "countryCode": "US",
+                            "restOfWorld": false
+                          }
+                        }
+                      ]
+                    },
+                    "methodDefinitions": {
+                      "nodes": [
+                        {
+                          "id": "gid://shopify/DeliveryMethodDefinition/972107317336",
+                          "name": "Standard",
+                          "active": true
+                        },
+                        {
+                          "id": "gid://shopify/DeliveryMethodDefinition/972107317336?source=RateRangeCondition&source_id=316063973464",
+                          "name": "Standard",
+                          "active": true
+                        },
+                        {
+                          "id": "gid://shopify/DeliveryMethodDefinition/972107350104",
+                          "name": "Express",
+                          "active": true
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 427,
+      "actualQueryCost": 11,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1989,
+        "restoreRate": 100
+      }
+    }
+  }
+}

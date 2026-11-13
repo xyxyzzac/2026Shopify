@@ -1,0 +1,68 @@
+[
+ {
+  "handle": "terms-of-service",
+  "bodyLen": 4362,
+  "updatedAt": "2026-11-11T19:58:44Z",
+  "opPage": true,
+  "h2": 9,
+  "toc": true,
+  "entityUs": false,
+  "brandRefersGlomyx": true,
+  "tableRows": 0
+ },
+ {
+  "handle": "intellectual-property-rights",
+  "bodyLen": 4955,
+  "updatedAt": "2026-11-11T19:58:45Z",
+  "opPage": true,
+  "h2": 8,
+  "toc": false,
+  "entityUs": false,
+  "brandRefersGlomyx": true,
+  "tableRows": 0
+ },
+ {
+  "handle": "return-policy",
+  "bodyLen": 5830,
+  "updatedAt": "2026-11-11T19:58:45Z",
+  "opPage": true,
+  "h2": 9,
+  "toc": false,
+  "entityUs": false,
+  "brandRefersGlomyx": true,
+  "tableRows": 0
+ },
+ {
+  "handle": "shipping-delivery",
+  "bodyLen": 3943,
+  "updatedAt": "2026-11-11T19:57:20Z",
+  "opPage": true,
+  "h2": 8,
+  "toc": false,
+  "entityUs": false,
+  "brandRefersGlomyx": false,
+  "tableRows": 9
+ },
+ {
+  "handle": "privacy-policy",
+  "bodyLen": 4820,
+  "updatedAt": "2026-11-11T19:58:53Z",
+  "opPage": true,
+  "h2": 8,
+  "toc": true,
+  "entityUs": false,
+  "brandRefersGlomyx": true,
+  "tableRows": 0
+ },
+ {
+  "handle": "contact-us",
+  "bodyLen": 1767,
+  "updatedAt": "2026-11-11T19:57:21Z",
+  "opPage": true,
+  "h2": 4,
+  "toc": false,
+  "entityUs": false,
+  "brandRefersGlomyx": false,
+  "tableRows": 0
+ }
+]

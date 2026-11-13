@@ -1,0 +1,70 @@
+{
+ "text": "GLOMYX",
+ "font": "Arial Bold",
+ "font_size": 200,
+ "canvas": [
+  1117,
+  384
+ ],
+ "letters": {
+  "G": 156.0,
+  "L": 122.0,
+  "O": 156.0,
+  "M": 167.0,
+  "Y": 133.0,
+  "X": 133.0
+ },
+ "files": [
+  "README.md",
+  "favicon-512-white.png",
+  "favicon-512.png",
+  "glomyx-logo-black.png",
+  "glomyx-logo-black.svg",
+  "glomyx-logo-black@2x.png",
+  "glomyx-logo-white.png",
+  "glomyx-logo-white.svg",
+  "glomyx-logo-white@2x.png",
+  "glomyx-logo.png",
+  "glomyx-logo.svg",
+  "glomyx-logo@2x.png",
+  "og-1200x630.png"
+ ],
+ "sizes": {
+  "favicon-512-white.png": [
+   512,
+   512
+  ],
+  "favicon-512.png": [
+   512,
+   512
+  ],
+  "glomyx-logo-black.png": [
+   400,
+   68
+  ],
+  "glomyx-logo-black@2x.png": [
+   800,
+   135
+  ],
+  "glomyx-logo-white.png": [
+   400,
+   68
+  ],
+  "glomyx-logo-white@2x.png": [
+   800,
+   135
+  ],
+  "glomyx-logo.png": [
+   400,
+   154
+  ],
+  "glomyx-logo@2x.png": [
+   800,
+   308
+  ],
+  "og-1200x630.png": [
+   1200,
+   630
+  ]
+ }
+}

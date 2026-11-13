@@ -1,0 +1,34 @@
+{
+ "mainTheme": "gid://shopify/OnlineStoreTheme/190030381289",
+ "newTheme": "gid://shopify/OnlineStoreTheme/190034870505",
+ "totalMain": 459,
+ "totalNew": 459,
+ "common": 459,
+ "identical": 457,
+ "differing": [
+  {
+   "filename": "snippets/hdt_currency.liquid",
+   "main": {
+    "size": 2679,
+    "sha": "eb5e9d1db3c702cfd63b6da765ba7b950333a1fa754dbfd31c57251d1df8cc69"
+   },
+   "new": {
+    "size": 2719,
+    "sha": "e3dd3a598788b73d33b36dcbb1324061595634b5de53ba2ce9b2993c0ee44c98"
+   }
+  },
+  {
+   "filename": "snippets/popover-currencies.liquid",
+   "main": {
+    "size": 3556,
+    "sha": "e914b9e4a1fe1e78454298e5d49c4a437f5ee308eaaac979547331afec86fdb3"
+   },
+   "new": {
+    "size": 4646,
+    "sha": "652bd706a5572b843c1123f4b315d45306c6fbaa25e91625b03f039d4fb0d7cf"
+   }
+  }
+ ],
+ "onlyInMain": [],
+ "onlyInNew": []
+}

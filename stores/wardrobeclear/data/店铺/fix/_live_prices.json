@@ -1,0 +1,89 @@
+﻿{
+  "data": {
+    "products": {
+      "nodes": [
+        {
+          "handle": "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+          "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+          "priceRangeV2": {
+            "minVariantPrice": {
+              "amount": "25.6",
+              "currencyCode": "USD"
+            },
+            "maxVariantPrice": {
+              "amount": "25.6",
+              "currencyCode": "USD"
+            }
+          }
+        },
+        {
+          "handle": "4-pack-men-s-casual-sweat-shorts-stretchable-breathable-knee-length-shorts-with-elastic-waist-219080791335-1",
+          "title": "(4-pack)Men鈥檚 Casual Sweat Stretchable Breathable Knee-Length Shorts",
+          "priceRangeV2": {
+            "minVariantPrice": {
+              "amount": "19.99",
+              "currencyCode": "USD"
+            },
+            "maxVariantPrice": {
+              "amount": "19.99",
+              "currencyCode": "USD"
+            }
+          }
+        },
+        {
+          "handle": "oversized-thermal-fleece-drawstring-winter-daily-mens-sweatpants",
+          "title": "Oversized Thermal Fleece Drawstring Winter Daily Mens Sweatpants",
+          "priceRangeV2": {
+            "minVariantPrice": {
+              "amount": "14.99",
+              "currencyCode": "USD"
+            },
+            "maxVariantPrice": {
+              "amount": "19.99",
+              "currencyCode": "USD"
+            }
+          }
+        },
+        {
+          "handle": "5-packoversized-unisex-vintage-heavyweight-cotton-t-shirts-2196492748344",
+          "title": "Oversized Unisex Vintage Heavyweight Cotton T-Shirts",
+          "priceRangeV2": {
+            "minVariantPrice": {
+              "amount": "19.99",
+              "currencyCode": "USD"
+            },
+            "maxVariantPrice": {
+              "amount": "19.99",
+              "currencyCode": "USD"
+            }
+          }
+        },
+        {
+          "handle": "4-packmens-solid-pocket-lightweight-breathable-casual-workout-shorts-2196492761918",
+          "title": "Men's Solid Pocket Lightweight Breathable Casual Workout Shorts",
+          "priceRangeV2": {
+            "minVariantPrice": {
+              "amount": "19.99",
+              "currencyCode": "USD"
+            },
+            "maxVariantPrice": {
+              "amount": "19.99",
+              "currencyCode": "USD"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 8,
+      "actualQueryCost": 8,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1992,
+        "restoreRate": 100
+      }
+    }
+  }
+}

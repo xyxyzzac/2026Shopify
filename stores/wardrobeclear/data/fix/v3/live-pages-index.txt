@@ -1,0 +1,8 @@
+contact | Contact Us | gid://shopify/Page/166740033769 | updated 2026-11-08T08:31:09Z | published true | bodyLen 561
+about-us | About Us | gid://shopify/Page/166767689961 | updated 2026-11-08T08:31:09Z | published true | bodyLen 620
+faq | FAQ | gid://shopify/Page/166767722729 | updated 2026-11-09T01:22:52Z | published true | bodyLen 2581
+terms-of-service | Terms of Service | gid://shopify/Page/167011516649 | updated 2026-11-09T01:22:57Z | published true | bodyLen 7185
+return-policy | Return Policy | gid://shopify/Page/167011713257 | updated 2026-11-09T01:22:42Z | published true | bodyLen 2344
+shipping-policy | Shipping Policy | gid://shopify/Page/167011746025 | updated 2026-11-09T06:07:43Z | published true | bodyLen 2744
+privacy-policy | Privacy Policy | gid://shopify/Page/167011877097 | updated 2026-11-08T08:31:09Z | published true | bodyLen 10863
+data-sharing-opt-out | Your Privacy Choices | gid://shopify/Page/167103627497 | updated 2026-11-08T14:07:07Z | published true | bodyLen 2686

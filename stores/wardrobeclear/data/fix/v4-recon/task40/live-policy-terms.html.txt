@@ -1,0 +1,28 @@
+indemnify, defend, and hold harmless wardrobeclear, its affiliates, and their respective officers, directors, employees, and agents from any claims, liabilities, damages, costs, and expenses, including reasonable legal fees, that arise from or relate to your use of our website or any breach of these Terms.</p>
+<p class=""> </p>
+<p class=""><strong>11.Changes to These Terms</strong></p>
+<p class="">  We reserve the right to amend or update these Terms at our sole discretion and without prior notice. Any modifications will be published on this page, and your continued use of our website after such updates signifies your acceptance of the revised Terms. We recommend reviewing these Terms regularly to stay informed of any changes.</p>
+<p class=""><strong>12.Contact Information</strong></p>
+<p class="">If you have any questions or need further clarification regarding these Terms, please contact us at:</p>
+<p class="">Email:<span> support@wardrobeclear.com</span></p>
+
+<p class=""><strong>13.INTELLECTUAL PROPERTY RIGHTS</strong></p>
+<p>All content published on this website — including but not limited to text, images, logos, product photographs, page layouts and software — is the property of Winway International Trade Co., Limited or its licensors and is protected by applicable copyright, trademark and intellectual property laws.</p>
+<p>You may not reproduce, distribute, modify, publicly display, or create derivative works from any part of this website without our prior written permission. Any unauthorised use may result in civil and/or criminal liability.</p>
+<p>Trademarks, service marks and trade names appearing on this site that are not owned by us are the property of their respective owners. For our full Intellectual Property Rights policy, see <a href="/pages/terms-of-service">this page</a>.</p>
+<p class=""> </p>
+<h3>Company Information</h3>
+<p><strong>Winway International Trade Co., Limited</strong><br>
+Unit 903E, 9/F., Cameron Commercial Centre, 458-468 Hennessy Road, Causeway Bay, Hong Kong</p>
+<p class=""> </p>
+
+    </div>
+  </div>
+</div>
+
+    </main><!-- BEGIN sections: footer-group -->
+<div id="shopify-section-sections--28394468180201__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43" class="shopify-section shopify-section-group-footer-group hdt-section-group hdt-footer-section"><!-- sections/footer.liquid -->
+
+<div class="hdt-section-inner hdt-section-sections--28394468180201__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43 hdt-footer hdt-s-gradient hdt-section-spacing" color-scheme="scheme-1" style="--spacing_top:0px;" timeline hdt-reveal="fade-in">
+  <div class="hdt-footer-main hdt-border_top-bottom hdt-border_container hdt-relative" style="--padding-t-main:40px; --padding-bt-main:40px;">
+    <div class="hdt-container"><div class="hdt-row-flex lg:hdt-flex-cols-3 hdt-custom_width hdt-footer-collapse-true md:hdt-flex-cols-2 hdt-grid-cols-1 hdt-footer-column hdt-justify-center" style="--spacing-y:0px;--spacing-x:0px;"><div class="hdt-social-media hdt-border-column-f

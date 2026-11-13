@@ -1,0 +1,46 @@
+﻿{
+  "total": 35,
+  "byStatus": {
+    "ACTIVE": 35
+  },
+  "byType": {
+    "all-products": 35
+  },
+  "price": {
+    "min": 9.9,
+    "max": 23.99,
+    "avg": 18.84,
+    "buckets": {
+      "<20": 31,
+      "20-30": 4
+    }
+  },
+  "variants": {
+    "total": 1782,
+    "missingSku": 1430,
+    "over60": 13
+  },
+  "images": {
+    "total": 540,
+    "missingAlt": 540
+  },
+  "desc": {
+    "empty": 2,
+    "short": 1,
+    "aiGenerated": 10,
+    "avgLen": 1644,
+    "withSizes": 19
+  },
+  "discount": {
+    "none": 26,
+    "has": 9
+  },
+  "inventory": {
+    "total": 2301000,
+    "policyContinue": 35
+  },
+  "seo": {
+    "dupTitle": 34
+  },
+  "products": 35
+}

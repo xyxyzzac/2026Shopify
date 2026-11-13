@@ -1,0 +1,11 @@
+--- MAIN copyright-2026-11-10 (before)
++++ company-copyright-2026-11-10 (after)
+@@ -77,7 +77,7 @@
+         "text_size": "hdt-text-base",
+         "padding-t-main": 40,
+         "padding-bt-main": 40,
+-        "text_copR": "<span class=\"hdt-s-text2 hdt-text-xs\" style=\"display:block;line-height:1.6;white-space:nowrap;font-size:clamp(9px,2.55vw,12px);\">© 2026 WardrobeClear. All rights reserved. Powered by Shopify</span>",
++        "text_copR": "<span class=\"hdt-s-text2 hdt-text-xs\" style=\"display:block;line-height:1.6;white-space:nowrap;font-size:clamp(9px,2.55vw,12px);\">© 2026 WardrobeClear. All rights reserved. Powered by Shopify.</span><span class=\"hdt-s-text2 hdt-text-xs\" style=\"display:block;line-height:1.5;white-space:nowrap;font-size:clamp(8px,2.2vw,11px);\">Winway International Trade Co., Limited</span>",
+         "svg": "visa,paypal,master,american_express,diners_club",
+         "height": 30,
+         "width-image_list": 200,

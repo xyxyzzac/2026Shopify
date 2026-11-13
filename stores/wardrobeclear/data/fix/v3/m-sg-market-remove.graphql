@@ -1,0 +1,27 @@
+mutation RemoveSGFromMarket($id: ID!, $input: MarketUpdateInput!) {
+  marketUpdate(id: $id, input: $input) {
+    market {
+      id
+      name
+      handle
+      conditions {
+        regionConditions: regionsCondition {
+          applicationLevel
+          regions(first: 60) {
+            nodes {
+              ... on MarketRegionCountry {
+                code
+                name
+              }
+            }
+          }
+        }
+      }
+    }
+    userErrors {
+      field
+      message
+      code
+    }
+  }
+}

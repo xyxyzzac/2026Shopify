@@ -1,0 +1,8 @@
+query {
+  pages(first: 30) { nodes { handle body } }
+  theme(id: "gid://shopify/OnlineStoreTheme/189955801321") {
+    files(first: 250) { nodes { filename body { ... on OnlineStoreThemeFileBodyText { content } } } }
+  }
+  shop { shipsToCountries }
+  markets(first: 5) { nodes { name primary regions(first: 20) { nodes { ... on MarketRegionCountry { code } } } } }
+}

@@ -1,0 +1,1 @@
+query { products(first: 10, query: "handle:gastlyhumidifier-1 OR handle:glomyx-e2-84-a2-christmas-light OR handle:glomyx-app-controlled-led-christmas-curtain-lights") { nodes { id handle title status onlineStoreUrl variants(first: 10) { nodes { id price sku title availableForSale } } } } }

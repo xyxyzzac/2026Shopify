@@ -1,0 +1,36 @@
+[
+ {
+  "file": "sections/footer-group.json",
+  "pageRefs": [
+   "shopify://pages/contact"
+  ],
+  "shopifyRefs": [
+   "shopify://pages/contact"
+  ]
+ },
+ {
+  "file": "sections/header-group.json",
+  "pageRefs": [
+   "/pages/contact\\"
+  ],
+  "shopifyRefs": []
+ },
+ {
+  "file": "templates/page.faq-01.json",
+  "pageRefs": [
+   "shopify://pages/contact"
+  ],
+  "shopifyRefs": [
+   "shopify://pages/contact"
+  ]
+ },
+ {
+  "file": "templates/page.faq-02.json",
+  "pageRefs": [
+   "shopify://pages/contact"
+  ],
+  "shopifyRefs": [
+   "shopify://pages/contact"
+  ]
+ }
+]

@@ -1,0 +1,6 @@
+{
+  shop {
+    paymentSettings { supportedDigitalWallets }
+    navigationSettings { id }
+  }
+}

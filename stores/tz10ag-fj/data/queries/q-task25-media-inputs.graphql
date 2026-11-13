@@ -1,0 +1,7 @@
+query {
+  a: __type(name: "ProductVariantInput") { inputFields { name } }
+  b: __type(name: "ProductVariantsBulkInput") { inputFields { name } }
+  c: __type(name: "ProductMediaInput") { inputFields { name } }
+  d: __type(name: "MediaUpdateInput") { inputFields { name } }
+  e: __type(name: "UrlRedirectInput") { inputFields { name } }
+}

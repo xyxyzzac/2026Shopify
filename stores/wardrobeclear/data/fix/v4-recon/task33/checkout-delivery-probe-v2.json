@@ -1,0 +1,205 @@
+{
+ "probedAt": "2026-11-10T11:42:05.651Z",
+ "cartTotal": "14.99",
+ "results": {
+  "US": {
+   "status": 422,
+   "rates": [],
+   "raw": "{\"province\":[\"Select a state\"]}"
+  },
+  "CA": {
+   "status": 200,
+   "rates": [
+    {
+     "name": "Express",
+     "price": "6.99",
+     "currency": "USD",
+     "delivery_days": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  "GB": {
+   "status": 200,
+   "rates": [
+    {
+     "name": "Express",
+     "price": "6.99",
+     "currency": "USD",
+     "delivery_days": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  "DE": {
+   "status": 200,
+   "rates": [
+    {
+     "name": "Express",
+     "price": "6.99",
+     "currency": "USD",
+     "delivery_days": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  "FR": {
+   "status": 200,
+   "rates": [
+    {
+     "name": "Express",
+     "price": "6.99",
+     "currency": "USD",
+     "delivery_days": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  "ES": {
+   "status": 422,
+   "rates": [],
+   "raw": "{\"province\":[\"Select a province\"]}"
+  },
+  "IT": {
+   "status": 422,
+   "rates": [],
+   "raw": "{\"province\":[\"Select a province\"]}"
+  },
+  "PL": {
+   "status": 200,
+   "rates": [
+    {
+     "name": "Express",
+     "price": "6.99",
+     "currency": "USD",
+     "delivery_days": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  "SE": {
+   "status": 200,
+   "rates": [
+    {
+     "name": "Express",
+     "price": "6.99",
+     "currency": "USD",
+     "delivery_days": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  "NL": {
+   "status": 422,
+   "rates": [],
+   "raw": "{\"zip\":[\"Enter a valid postal code for Netherlands\"]}"
+  },
+  "AT": {
+   "status": 200,
+   "rates": [
+    {
+     "name": "Express",
+     "price": "6.99",
+     "currency": "USD",
+     "delivery_days": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  "PT": {
+   "status": 422,
+   "rates": [],
+   "raw": "{\"province\":[\"Select a region\"]}"
+  },
+  "IE": {
+   "status": 422,
+   "rates": [],
+   "raw": "{\"zip\":[\"Enter a valid postal code for Ireland\"],\"province\":[\"Select a county\"]}"
+  },
+  "BE": {
+   "status": 200,
+   "rates": [
+    {
+     "name": "Express",
+     "price": "6.99",
+     "currency": "USD",
+     "delivery_days": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  "DK": {
+   "status": 200,
+   "rates": [
+    {
+     "name": "Express",
+     "price": "6.99",
+     "currency": "USD",
+     "delivery_days": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  "FI": {
+   "status": 200,
+   "rates": [
+    {
+     "name": "Express",
+     "price": "6.99",
+     "currency": "USD",
+     "delivery_days": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  "CZ": {
+   "status": 200,
+   "rates": [
+    {
+     "name": "Express",
+     "price": "6.99",
+     "currency": "USD",
+     "delivery_days": [
+      8,
+      20
+     ]
+    }
+   ]
+  },
+  "AU": {
+   "status": 422,
+   "rates": [],
+   "raw": "{\"country\":[\"Country/region not supported\"],\"province\":[\"Select a state/territory\"]}"
+  },
+  "NZ": {
+   "status": 422,
+   "rates": [],
+   "raw": "{\"country\":[\"Country/region not supported\"]}"
+  },
+  "CH": {
+   "status": 200,
+   "rates": [],
+   "raw": "{\"shipping_rates\":[]}"
+  }
+ }
+}

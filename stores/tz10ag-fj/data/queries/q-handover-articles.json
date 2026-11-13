@@ -1,0 +1,1 @@
+{"data":{"blogs":{"nodes":[{"handle":"news","title":"News","articles":{"nodes":[]}}]}},"extensions":{"cost":{"requestedQueryCost":34,"actualQueryCost":6,"throttleStatus":{"maximumAvailable":2000.0,"currentlyAvailable":1994,"restoreRate":100.0}}}}

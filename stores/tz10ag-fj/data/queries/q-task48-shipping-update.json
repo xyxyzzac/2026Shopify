@@ -1,0 +1,19 @@
+{
+ "page": {
+  "page": {
+   "id": "gid://shopify/Page/167995703384",
+   "handle": "shipping-delivery",
+   "title": "SHIPPING & DELIVERY",
+   "isPublished": true
+  },
+  "userErrors": []
+ },
+ "policy": {
+  "shopPolicy": {
+   "id": "gid://shopify/ShopPolicy/49182507096",
+   "type": "SHIPPING_POLICY",
+   "title": "发货"
+  },
+  "userErrors": []
+ }
+}

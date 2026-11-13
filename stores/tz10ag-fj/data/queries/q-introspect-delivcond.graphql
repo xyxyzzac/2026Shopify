@@ -1,0 +1,6 @@
+{
+  DPC: __type(name: "DeliveryPriceConditionInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } }
+  DWC: __type(name: "DeliveryWeightConditionInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } }
+  DUC: __type(name: "DeliveryUpdateConditionInput") { inputFields { name type { kind name ofType { kind name } } } }
+  MCRI: __type(name: "MarketConditionsRegionInput") { inputFields { name type { kind name ofType { kind name } } } }
+}

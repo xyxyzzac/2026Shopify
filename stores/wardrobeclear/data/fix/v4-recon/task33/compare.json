@@ -1,0 +1,14 @@
+{
+ "main": "gid://shopify/OnlineStoreTheme/190030381289",
+ "copy": "gid://shopify/OnlineStoreTheme/190034870505",
+ "totalMain": 459,
+ "totalCopy": 459,
+ "common": 459,
+ "identical": 457,
+ "differing": [
+  "snippets/hdt_currency.liquid",
+  "snippets/popover-currencies.liquid"
+ ],
+ "onlyMain": [],
+ "onlyCopy": []
+}

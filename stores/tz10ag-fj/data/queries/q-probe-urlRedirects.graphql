@@ -1,0 +1,1 @@
+{ urlRedirects(first: 5) { nodes { id path target } } }

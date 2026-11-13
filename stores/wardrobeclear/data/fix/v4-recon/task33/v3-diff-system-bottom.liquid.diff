@@ -1,0 +1,25 @@
+--- system-bottom.liquid (before)
++++ system-bottom.liquid (after)
+@@ -80,21 +80,5 @@
+   endif
+   -%}
+ {%- comment -%} end popover currencies {%- endcomment -%}
+-{%- comment -%} begin popover language {%- endcomment -%}
+-{%- style -%} @media(min-width: 768px) {.hdt-popover-language{ box-shadow: 0 0 1.8rem 0 rgb(var(--color-overlay, 0 0 0) / .2); }} .hdt-languages{ vertical-align: middle; line-height: normal; } .hdt-languages>button { background: transparent; color: rgb(var(--color-foreground)); transition: all .3s ease; } .hdt-languages>button svg { width: 1rem; height: auto; margin-inline-start: 1rem; ; position: relative; top: -0.1rem } :where(.hdt-popover-language)::part(content) { padding: 1.5rem 2rem } :where(.hdt-popover-language)::part(body) { padding: 0; } .hdt-popover-language button { line-height:2.6rem; background: transparent; color: rgb(var(--color-foreground)); transition: all .3s ease; } .hdt-popover-language button[aria-selected="true"] { color: rgb(var(--color-accent)) !important; } @media(max-width:767px){ .hdt-popover-language button {line-height:3rem;} } @media (-moz-touch-enabled: 0), (hover: hover) and (min-width: 1150px) { .hdt-languages>button:hover, .hdt-popover-language button:hover { background: transparent; color: rgb(var(--color-foreground) / .8); } }{%- endstyle -%}
+-{%- liquid
+-  assign current_locale = request.locale
+-  assign current_locale_iso_code = current_locale.iso_code 
+--%}
+-<hdt-popover class="hdt-popover-language hdt-popover hdt-dropdown hdt-hidden hdt-text-start hdt-current-scrollbar" id="popover-languages" placement="bottom" color-scheme="{{ settings.color_scheme_dialog }}" config='{ "closeRichlistSelect": true }'>
+-  {%- assign formID = 'localization_form_language' -%}
+-  {%- form 'localization', id: formID -%}
+-    <hdt-richlist role="listbox" selected="{{ current_locale_iso_code }}">
+-      {%- for locale in localization.available_languages -%}
+-        <button type="submit" name="language_code" role="option" value="{{ locale.iso_code }}" aria-selected="{% if locale.iso_code == current_locale_iso_code %}true{% else %}false{% endif %}">{{ locale.endonym_name | escape }}</button>
+-      {%- endfor -%}
+-    </hdt-richlist>
+-  {%- endform -%}
+-</hdt-popover>
+-{%- comment -%}  end opover language {%- endcomment -%}
++
+ {%- endunless -%}

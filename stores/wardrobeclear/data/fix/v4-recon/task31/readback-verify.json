@@ -1,0 +1,18 @@
+{
+ "theme": "gid://shopify/OnlineStoreTheme/190034870505",
+ "name": "selector-4items-2026-11-10",
+ "role": "UNPUBLISHED",
+ "updatedAt": "2026-11-10T11:28:22Z",
+ "files": {
+  "snippets/hdt_currency.liquid": {
+   "identical": true,
+   "len": 2718,
+   "sha": "e3dd3a598788b73d33b36dcbb1324061595634b5de53ba2ce9b2993c0ee44c98"
+  },
+  "snippets/popover-currencies.liquid": {
+   "identical": true,
+   "len": 4344,
+   "sha": "ce8b2acfd4f6de7ad5be8672b09776a83567e80f922afdedf5cb943f7f1569c1"
+  }
+ }
+}

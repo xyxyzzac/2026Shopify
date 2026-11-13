@@ -1,0 +1,38 @@
+{
+  "probedAt": "2026-11-13T17:56:41.628Z",
+  "shop": "https://glomyx.com",
+  "results": {
+    "ucp": {
+      "url": "https://glomyx.com/.well-known/ucp",
+      "status": 200,
+      "finalUrl": "https://glomyx.com/.well-known/ucp",
+      "contentType": "application/json; charset=utf-8",
+      "len": 4593,
+      "savedAs": "ucp.well-known.json"
+    },
+    "applepay_assoc": {
+      "url": "https://glomyx.com/.well-known/apple-developer-merchantid-domain-association",
+      "status": 200,
+      "finalUrl": "https://glomyx.com/.well-known/apple-developer-merchantid-domain-association",
+      "contentType": "text/plain; charset=utf-8",
+      "len": 9095,
+      "savedAs": null
+    },
+    "policies_shipping": {
+      "url": "https://glomyx.com/policies/shipping-policy",
+      "status": 200,
+      "finalUrl": "https://glomyx.com/policies/shipping-policy",
+      "contentType": "text/html; charset=utf-8",
+      "len": 162694,
+      "savedAs": "policies-shipping-policy.html"
+    },
+    "page_shipping": {
+      "url": "https://glomyx.com/pages/shipping-delivery",
+      "status": 200,
+      "finalUrl": "https://glomyx.com/pages/shipping-delivery",
+      "contentType": "text/html; charset=utf-8",
+      "len": 163088,
+      "savedAs": "page-shipping-delivery.html"
+    }
+  }
+}

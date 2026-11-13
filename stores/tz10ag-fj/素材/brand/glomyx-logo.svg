@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Glomyx wordmark. Hand-authored SVG geometry (no external assets). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1117 384" width="1117" height="384" role="img" aria-label="Glomyx">
+<title>Glomyx</title>
+<defs>
+  <radialGradient id="halo" cx="474.0" cy="212.5" r="235" gradientUnits="userSpaceOnUse">
+    <stop offset="0%" stop-color="#FFB84D" stop-opacity="0.55"/>
+    <stop offset="45%" stop-color="#FFB84D" stop-opacity="0.22"/>
+    <stop offset="100%" stop-color="#FFB84D" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="16"/>
+  </filter>
+  <style>
+    .glyph { font-family: Arial, Helvetica, "Helvetica Neue", sans-serif; font-weight: 700; font-size: 200px; }
+  </style>
+</defs>
+<rect x="0" y="0" width="1117" height="384" fill="none"/>
+<circle cx="474.0" cy="212.5" r="235" fill="url(#halo)"/>
+<text class="glyph" x="396.0" y="284" fill="#FFB84D" opacity="0.85" filter="url(#softGlow)">O</text>
+<text class="glyph" x="90.0" y="284" fill="#101418">G</text>
+<text class="glyph" x="260.0" y="284" fill="#101418">L</text>
+<text class="glyph" x="396.0" y="284" fill="#101418">O</text>
+<text class="glyph" x="566.0" y="284" fill="#101418">M</text>
+<text class="glyph" x="747.0" y="284" fill="#101418">Y</text>
+<text class="glyph" x="894.0" y="284" fill="#101418">X</text>
+</svg>

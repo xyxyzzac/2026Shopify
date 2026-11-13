@@ -1,0 +1,128 @@
+﻿{
+  "data": {
+    "markets": {
+      "nodes": [
+        {
+          "id": "gid://shopify/Market/65458405609",
+          "handle": "sg",
+          "enabled": true,
+          "primary": true,
+          "regions": {
+            "nodes": [
+              {
+                "code": "SG"
+              },
+              {
+                "code": "US"
+              },
+              {
+                "code": "AT"
+              },
+              {
+                "code": "BE"
+              },
+              {
+                "code": "BG"
+              },
+              {
+                "code": "CA"
+              },
+              {
+                "code": "CH"
+              },
+              {
+                "code": "CY"
+              },
+              {
+                "code": "CZ"
+              },
+              {
+                "code": "DE"
+              },
+              {
+                "code": "DK"
+              },
+              {
+                "code": "EE"
+              },
+              {
+                "code": "ES"
+              },
+              {
+                "code": "FI"
+              },
+              {
+                "code": "FR"
+              },
+              {
+                "code": "GB"
+              },
+              {
+                "code": "GR"
+              },
+              {
+                "code": "HR"
+              },
+              {
+                "code": "HU"
+              },
+              {
+                "code": "IE"
+              },
+              {
+                "code": "IT"
+              },
+              {
+                "code": "LT"
+              },
+              {
+                "code": "LU"
+              },
+              {
+                "code": "LV"
+              },
+              {
+                "code": "MT"
+              },
+              {
+                "code": "NL"
+              },
+              {
+                "code": "NO"
+              },
+              {
+                "code": "PL"
+              },
+              {
+                "code": "PT"
+              },
+              {
+                "code": "RO"
+              },
+              {
+                "code": "SE"
+              },
+              {
+                "code": "SI"
+              },
+              {
+                "code": "SK"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 57,
+      "actualQueryCost": 4,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1996,
+        "restoreRate": 100
+      }
+    }
+  }
+}

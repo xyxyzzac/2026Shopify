@@ -1,0 +1,11 @@
+--- before/sections/footer-group.json
++++ after/sections/footer-group.json
+@@ -82,6 +82,6 @@
+         "width-image_list": 200,
+         "enable_follow_on_shop": false,
+-        "show_currency": true,
+-        "show_language": true,
++        "show_currency": false,
++        "show_language": false,
+         "show_policy": false,
+         "section_fullwidth": false,

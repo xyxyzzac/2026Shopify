@@ -1,0 +1,24 @@
+{
+ "data": {
+  "themeDuplicate": {
+   "newTheme": {
+    "id": "gid://shopify/OnlineStoreTheme/190030381289",
+    "name": "company-copyright-2026-11-10",
+    "role": "UNPUBLISHED",
+    "updatedAt": "2026-11-10T08:14:32Z"
+   },
+   "userErrors": []
+  }
+ },
+ "extensions": {
+  "cost": {
+   "requestedQueryCost": 10,
+   "actualQueryCost": 10,
+   "throttleStatus": {
+    "maximumAvailable": 2000,
+    "currentlyAvailable": 1990,
+    "restoreRate": 100
+   }
+  }
+ }
+}

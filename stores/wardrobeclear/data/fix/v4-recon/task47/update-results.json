@@ -1,0 +1,29 @@
+[
+ {
+  "type": "TERMS_OF_SERVICE",
+  "page": "terms-of-service",
+  "userErrors": [],
+  "id": "gid://shopify/ShopPolicy/48470720745",
+  "chars": 5755,
+  "builtChars": 5755,
+  "sha": "3fe96f92fdada4f3613f8936af8f63f9a1c62f31f791a6753327bcce25de3f9c"
+ },
+ {
+  "type": "REFUND_POLICY",
+  "page": "return-policy",
+  "userErrors": [],
+  "id": "gid://shopify/ShopPolicy/48470753513",
+  "chars": 3434,
+  "builtChars": 3434,
+  "sha": "df02cd66c6dee08a543e2d902ff2b778219cc5a6d19cd85fc10b9011d4f9b9d4"
+ },
+ {
+  "type": "SHIPPING_POLICY",
+  "page": "shipping-policy",
+  "userErrors": [],
+  "id": "gid://shopify/ShopPolicy/48470786281",
+  "chars": 3394,
+  "builtChars": 3394,
+  "sha": "ef4742f1aada55ebe13c1ded97fe0f731ea81e51348f9f8c7e7ed88a25490528"
+ }
+]

@@ -1,0 +1,1 @@
+{ e: __type(name: "ShopPolicyType") { enumValues { name } } }

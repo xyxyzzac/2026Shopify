@@ -1,0 +1,9 @@
+query {
+  files(first: 3, query: "filename:wardrobeclear-logo") {
+    nodes { ... on MediaImage { id fileStatus image { url width height } } }
+  }
+  collection(id: "gid://shopify/Collection/514509963497") {
+    sortOrder
+    products(first: 12, sortKey: MANUAL) { nodes { handle } }
+  }
+}

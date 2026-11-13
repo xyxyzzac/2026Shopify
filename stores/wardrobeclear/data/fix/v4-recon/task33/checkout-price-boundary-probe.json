@@ -1,0 +1,15 @@
+{
+ "probedAt": "2026-11-10T11:43:18.646Z",
+ "items": [
+  {
+   "total": "29.98",
+   "status": 200,
+   "rates": "{\"shipping_rates\":[{\"name\":\"Express\",\"presentment_name\":\"Express\",\"code\":\"Express\",\"price\":\"6.99\",\"markup\":\"0.00\",\"source\":\"shopify\",\"delivery_date\":null,\"delivery_range\":null,\"delivery_days\":[8,20],\"compare_price\":null,\"phone_required\":false,\"currency\":\"USD\",\"carrier_identifier\":null,\"delivery_cate"
+  },
+  {
+   "total": "44.97",
+   "status": 200,
+   "rates": "{\"shipping_rates\":[{\"name\":\"Express\",\"presentment_name\":\"Express\",\"code\":\"Express\",\"price\":\"0.00\",\"markup\":\"0.00\",\"source\":\"shopify\",\"delivery_date\":null,\"delivery_range\":null,\"delivery_days\":[8,20],\"compare_price\":null,\"phone_required\":false,\"currency\":\"USD\",\"carrier_identifier\":null,\"delivery_cate"
+  }
+ ]
+}

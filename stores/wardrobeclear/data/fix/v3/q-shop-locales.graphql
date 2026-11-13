@@ -1,0 +1,1 @@
+query { shopLocales { locale published primary name } }

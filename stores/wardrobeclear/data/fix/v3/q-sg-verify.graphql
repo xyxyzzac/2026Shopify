@@ -1,0 +1,88 @@
+query SGRemovalVerify {
+  shop {
+    name
+    currencyCode
+    shipsToCountries
+  }
+  backupRegion {
+    ... on MarketRegionCountry {
+      code
+      name
+    }
+  }
+  availableBackupRegions {
+    ... on MarketRegionCountry {
+      code
+      name
+    }
+  }
+  markets(first: 5) {
+    nodes {
+      id
+      name
+      handle
+      primary
+      status
+      type
+      conditions {
+        conditionTypes
+        regionsCondition {
+          applicationLevel
+          regions(first: 60) {
+            nodes {
+              ... on MarketRegionCountry {
+                code
+                name
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+  deliveryProfiles(first: 5) {
+    nodes {
+      id
+      name
+      default
+      profileLocationGroups {
+        locationGroupZones(first: 20) {
+          nodes {
+            zone {
+              name
+              countries {
+                code {
+                  countryCode
+                }
+              }
+            }
+            methodDefinitions(first: 20) {
+              nodes {
+                name
+                active
+                rateProvider {
+                  ... on DeliveryRateDefinition {
+                    price {
+                      amount
+                      currencyCode
+                    }
+                  }
+                }
+                methodConditions {
+                  field
+                  operator
+                  conditionCriteria {
+                    ... on MoneyV2 {
+                      amount
+                      currencyCode
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

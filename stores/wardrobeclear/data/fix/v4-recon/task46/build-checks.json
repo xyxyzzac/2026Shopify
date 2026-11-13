@@ -1,0 +1,96 @@
+{
+ "checks": [
+  {
+   "handle": "terms-of-service",
+   "innerChars": 5665,
+   "bodyChars": 6613,
+   "defSentence": true,
+   "companyAsUs": true,
+   "h2": 12,
+   "h3": 1,
+   "table": 0,
+   "tocLinks": 11
+  },
+  {
+   "handle": "intellectual-property-rights",
+   "innerChars": 4606,
+   "bodyChars": 5554,
+   "defSentence": true,
+   "companyAsUs": true,
+   "h2": 10,
+   "h3": 0,
+   "table": 0,
+   "tocLinks": 0
+  },
+  {
+   "handle": "return-policy",
+   "innerChars": 3338,
+   "bodyChars": 4286,
+   "defSentence": true,
+   "companyAsUs": true,
+   "h2": 10,
+   "h3": 0,
+   "table": 0,
+   "tocLinks": 0
+  },
+  {
+   "handle": "shipping-policy",
+   "innerChars": 3362,
+   "bodyChars": 4310,
+   "defSentence": false,
+   "companyAsUs": false,
+   "h2": 9,
+   "h3": 0,
+   "table": 2,
+   "tocLinks": 0
+  },
+  {
+   "handle": "privacy-policy",
+   "innerChars": 4612,
+   "bodyChars": 5560,
+   "defSentence": true,
+   "companyAsUs": true,
+   "h2": 8,
+   "h3": 0,
+   "table": 0,
+   "tocLinks": 7
+  },
+  {
+   "handle": "contact-us",
+   "innerChars": 902,
+   "bodyChars": 1850,
+   "defSentence": false,
+   "companyAsUs": false,
+   "h2": 4,
+   "h3": 0,
+   "table": 0,
+   "tocLinks": 0
+  }
+ ],
+ "pages": [
+  {
+   "handle": "terms-of-service",
+   "innerChars": 5665
+  },
+  {
+   "handle": "intellectual-property-rights",
+   "innerChars": 4606
+  },
+  {
+   "handle": "return-policy",
+   "innerChars": 3338
+  },
+  {
+   "handle": "shipping-policy",
+   "innerChars": 3362
+  },
+  {
+   "handle": "privacy-policy",
+   "innerChars": 4612
+  },
+  {
+   "handle": "contact-us",
+   "innerChars": 902
+  }
+ ]
+}

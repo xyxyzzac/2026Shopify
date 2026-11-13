@@ -1,0 +1,61 @@
+{%- comment -%}
+  wc-ops draft 2026-11-14 | task-7 | 国家/货币选择器（替换 11-10 硬编码 4 项版本）
+  现状问题：live 弹层只有 US/CA/GB/Europe(EU27) 4 项，但市场已 237 国、页面写 worldwide；
+           货币弹层列 USD/EUR/CAD/GBP，但 Oceanpayment 下结账永远 USD -> 假选项，必须去掉。
+  做法：国家走原生 localization.country_code（自动 = 结账可售国全集，不再手写）；
+        货币仅在 settings 真支持多币种（localization.available_currencies.size > 1）时渲染。
+  放置：snippets/popover-currencies.liquid（两个 hdt-popover 的 body 替换）。
+{%- endcomment -%}
+{%- liquid
+  assign cur_count = localization.available_currencies | size
+  assign country_count = localization.available_countries | size
+-%}
+
+<hdt-popover class="hdt-popover-currencies hdt-popover hdt-dropdown hdt-hidden hdt-text-start hdt-current-scrollbar hdt-flag-size-sm"
+  id="popover-countries" placement="bottom" color-scheme="{{ settings.color_scheme_dialog }}"
+  config='{ "closeRichlistSelect": true }'>
+  <div class="hdt-fixed-localization" role="listbox" aria-label="Country/region">
+    <form method="post" action="/localization" id="wc-country-form" accept-charset="UTF-8">
+      <input type="hidden" name="form_type" value="localization">
+      <input type="hidden" name="utf8" value="&#x2713;">
+      <input type="hidden" name="_method" value="put">
+      <input type="hidden" name="return_to" value="{{ request.path }}">
+      {%- comment -%} 237 国用 listbox 会很长：保留搜索筛选 {%- endcomment -%}
+      {%- if country_count > 9 -%}
+        <country-filter>
+          <input type="search" class="hdt-country_filter hdt-input" value placeholder="Search" name="country_filter">
+        </country-filter>
+      {%- endif -%}
+      <hdt-richlist role="listbox" selected="{{ localization.country.iso_code }}">
+        {%- for country in localization.available_countries -%}
+          <button type="submit" name="country_code" value="{{ country.iso_code }}" role="option"
+            aria-selected="{% if country.iso_code == localization.country.iso_code %}true{% else %}false{% endif %}">
+            <img src="//cdn.shopify.com/static/images/flags/{{ country.iso_code | downcase }}.svg" alt="" loading="lazy">
+            <span>{{ country.name }}</span>
+          </button>
+        {%- endfor -%}
+      </hdt-richlist>
+    </form>
+  </div>
+</hdt-popover>
+
+{%- if cur_count > 1 -%}
+  <hdt-popover class="hdt-popover-currency hdt-popover hdt-dropdown hdt-hidden hdt-text-start hdt-current-scrollbar"
+    id="popover-currency" placement="bottom" color-scheme="{{ settings.color_scheme_dialog }}"
+    config='{ "closeRichlistSelect": true }'>
+    <div class="hdt-fixed-localization hdt-fixed-localization--currency" role="listbox" aria-label="Currency">
+      <form method="post" action="/localization" id="wc-currency-form" accept-charset="UTF-8">
+        <input type="hidden" name="form_type" value="localization">
+        <input type="hidden" name="utf8" value="&#x2713;">
+        <input type="hidden" name="_method" value="put">
+        <input type="hidden" name="return_to" value="{{ request.path }}">
+        {%- for currency in localization.available_currencies -%}
+          <button type="submit" name="currency_code" value="{{ currency.iso_code }}" role="option"
+            aria-selected="{% if currency.iso_code == cart.currency.iso_code %}true{% else %}false{% endif %}">
+            <span>{{ currency.iso_code }} · {{ currency.name }}</span>
+          </button>
+        {%- endfor -%}
+      </form>
+    </div>
+  </hdt-popover>
+{%- endif -%}

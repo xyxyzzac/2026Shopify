@@ -1,0 +1,14 @@
+{
+  m: __type(name: "Mutation") { fields { name args { name type { kind name ofType { kind name ofType { kind name } } } } } }
+  Shop: __type(name: "Shop") { fields { name } }
+  MC: __type(name: "MarketConditions") { fields { name type { kind name ofType { kind name } } } }
+  MCI: __type(name: "MarketConditionsInput") { inputFields { name type { kind name ofType { kind name } } } }
+  DMC: __type(name: "DeliveryMethodConditions") { fields { name } }
+  DPCI: __type(name: "DeliveryPriceConditionsInput") { inputFields { name type { kind name ofType { kind name } } } }
+  DWCI: __type(name: "DeliveryWeightConditionsInput") { inputFields { name } }
+  DLI: __type(name: "DeliveryLocationGroupZoneInput") { inputFields { name type { kind name ofType { kind name } } } }
+  MStatus: __type(name: "MarketStatus") { enumValues { name } }
+  MType: __type(name: "MarketType") { enumValues { name } }
+  PriceInclusions: __type(name: "MarketPriceInclusions") { fields { name } }
+  CurrencyLocal: __type(name: "MarketLocalCurrency") { fields { name } }
+}

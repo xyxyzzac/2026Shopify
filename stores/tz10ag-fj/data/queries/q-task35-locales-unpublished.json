@@ -1,0 +1,103 @@
+{
+ "at": "2026-11-10T11:41:01.682Z",
+ "steps": [
+  {
+   "locale": "de",
+   "result": {
+    "shopLocale": {
+     "locale": "de",
+     "name": "德语",
+     "published": false,
+     "primary": false
+    },
+    "userErrors": []
+   }
+  },
+  {
+   "locale": "fr",
+   "result": {
+    "shopLocale": {
+     "locale": "fr",
+     "name": "法语",
+     "published": false,
+     "primary": false
+    },
+    "userErrors": []
+   }
+  },
+  {
+   "locale": "es",
+   "result": {
+    "shopLocale": {
+     "locale": "es",
+     "name": "西班牙语",
+     "published": false,
+     "primary": false
+    },
+    "userErrors": []
+   }
+  },
+  {
+   "locale": "it",
+   "result": {
+    "shopLocale": {
+     "locale": "it",
+     "name": "意大利语",
+     "published": false,
+     "primary": false
+    },
+    "userErrors": []
+   }
+  },
+  {
+   "locale": "nl",
+   "result": {
+    "shopLocale": {
+     "locale": "nl",
+     "name": "荷兰语",
+     "published": false,
+     "primary": false
+    },
+    "userErrors": []
+   }
+  }
+ ],
+ "after": [
+  {
+   "locale": "de",
+   "name": "德语",
+   "primary": false,
+   "published": false
+  },
+  {
+   "locale": "en",
+   "name": "英语",
+   "primary": true,
+   "published": true
+  },
+  {
+   "locale": "es",
+   "name": "西班牙语",
+   "primary": false,
+   "published": false
+  },
+  {
+   "locale": "fr",
+   "name": "法语",
+   "primary": false,
+   "published": false
+  },
+  {
+   "locale": "it",
+   "name": "意大利语",
+   "primary": false,
+   "published": false
+  },
+  {
+   "locale": "nl",
+   "name": "荷兰语",
+   "primary": false,
+   "published": false
+  }
+ ]
+}

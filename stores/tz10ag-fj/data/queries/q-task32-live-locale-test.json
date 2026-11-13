@@ -1,0 +1,29 @@
+{
+ "testedAt": "2026-11-10T11:31:08.405Z",
+ "root": {
+  "status": 200,
+  "len": 224633
+ },
+ "de": {
+  "status": 404,
+  "len": 152546,
+  "title": "\n      404 Not Found\n &ndash; glomyx",
+  "htmlLang": "en",
+  "productTitleEnglish": false,
+  "germanHints": [],
+  "frenchHints": [],
+  "languageSelector": true,
+  "eurPrice": true
+ },
+ "fr": {
+  "status": 429,
+  "len": 1568,
+  "title": "Too many requests",
+  "htmlLang": "en",
+  "productTitleEnglish": false,
+  "germanHints": [],
+  "frenchHints": [],
+  "languageSelector": false,
+  "eurPrice": false
+ }
+}

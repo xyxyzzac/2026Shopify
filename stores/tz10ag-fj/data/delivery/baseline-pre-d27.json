@@ -1,0 +1,131 @@
+{
+ "profileId": "gid://shopify/DeliveryProfile/118891413592",
+ "locationGroups": [
+  "gid://shopify/DeliveryLocationGroup/120416600152"
+ ],
+ "zones": [
+  {
+   "zoneId": "gid://shopify/DeliveryZone/517470715992",
+   "zoneName": "Domestic",
+   "countries": [
+    "US"
+   ],
+   "methods": [
+    {
+     "id": "gid://shopify/DeliveryMethodDefinition/972107317336",
+     "name": "Standard",
+     "active": true,
+     "price": "8.0 USD",
+     "conditions": []
+    },
+    {
+     "id": "gid://shopify/DeliveryMethodDefinition/972107317336?source=RateRangeCondition&source_id=316063973464",
+     "name": "Standard",
+     "active": true,
+     "price": "0.0 USD",
+     "conditions": [
+      {
+       "field": "TOTAL_PRICE",
+       "operator": "GREATER_THAN_OR_EQUAL_TO",
+       "amount": "70.0",
+       "currency": "USD"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/DeliveryMethodDefinition/972107350104",
+     "name": "Express",
+     "active": true,
+     "price": "15.0 USD",
+     "conditions": []
+    }
+   ]
+  }
+ ],
+ "raw": {
+  "id": "gid://shopify/DeliveryProfile/118891413592",
+  "name": "通用方案",
+  "default": true,
+  "profileLocationGroups": [
+   {
+    "locationGroup": {
+     "id": "gid://shopify/DeliveryLocationGroup/120416600152"
+    },
+    "locationGroupZones": {
+     "nodes": [
+      {
+       "zone": {
+        "id": "gid://shopify/DeliveryZone/517470715992",
+        "name": "Domestic",
+        "countries": [
+         {
+          "code": {
+           "countryCode": "US"
+          }
+         }
+        ]
+       },
+       "methodDefinitionCounts": {
+        "rateDefinitionsCount": 3,
+        "participantDefinitionsCount": 0
+       },
+       "methodDefinitions": {
+        "nodes": [
+         {
+          "id": "gid://shopify/DeliveryMethodDefinition/972107317336",
+          "name": "Standard",
+          "active": true,
+          "rateProvider": {
+           "__typename": "DeliveryRateDefinition",
+           "price": {
+            "amount": "8.0",
+            "currencyCode": "USD"
+           }
+          },
+          "methodConditions": []
+         },
+         {
+          "id": "gid://shopify/DeliveryMethodDefinition/972107317336?source=RateRangeCondition&source_id=316063973464",
+          "name": "Standard",
+          "active": true,
+          "rateProvider": {
+           "__typename": "DeliveryRateDefinition",
+           "price": {
+            "amount": "0.0",
+            "currencyCode": "USD"
+           }
+          },
+          "methodConditions": [
+           {
+            "id": "gid://shopify/DeliveryCondition/316063973464?operator=greater_than_or_equal_to",
+            "field": "TOTAL_PRICE",
+            "operator": "GREATER_THAN_OR_EQUAL_TO",
+            "conditionCriteria": {
+             "amount": "70.0",
+             "currencyCode": "USD"
+            }
+           }
+          ]
+         },
+         {
+          "id": "gid://shopify/DeliveryMethodDefinition/972107350104",
+          "name": "Express",
+          "active": true,
+          "rateProvider": {
+           "__typename": "DeliveryRateDefinition",
+           "price": {
+            "amount": "15.0",
+            "currencyCode": "USD"
+           }
+          },
+          "methodConditions": []
+         }
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ }
+}

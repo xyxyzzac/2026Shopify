@@ -1,0 +1,5 @@
+query {
+  t1: theme(id: "gid://shopify/OnlineStoreTheme/188122333272") { id name role updatedAt files(first: 250) { nodes { filename size updatedAt } pageInfo { hasNextPage endCursor } } }
+  t2: theme(id: "gid://shopify/OnlineStoreTheme/188211855448") { id name role updatedAt files(first: 250) { nodes { filename size updatedAt } pageInfo { hasNextPage endCursor } } }
+  t3: theme(id: "gid://shopify/OnlineStoreTheme/188078620760") { id name role updatedAt files(first: 250) { nodes { filename size } pageInfo { hasNextPage endCursor } } }
+}

@@ -1,0 +1,1306 @@
+{
+ "generatedAt": "2026-11-10T08:13:35.190Z",
+ "ocrImages": 1571,
+ "totalImages": 1571,
+ "totalProducts": 194,
+ "brandedImages": 28,
+ "brandedProducts": 12,
+ "firstImageBrandedProducts": 12,
+ "suspectFilenameOnly": 95,
+ "canReplaceProducts": 12,
+ "cannotReplaceProducts": 0,
+ "rows": [
+  {
+   "handle": "console",
+   "product_title": "RetrotvPixel™ – 60,000 Classic Games Console",
+   "image_position": 1,
+   "is_first_image": "是",
+   "image_id": "gid://shopify/ProductImage/53522595315800",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-console-hero.png?v=1794036873",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": "Device in seconds PIug & PIay MARIOKART BDZUM& ON 吖 TO 以 丫 FREE GIFTS EXCLUSIVE RETRO GAM ES PACK [ ",
+   "same_sku_images": 5,
+   "same_sku_clean_images": 4,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "bdzuml-console-hero.png"
+  },
+  {
+   "handle": "jdm-advent-calendar",
+   "product_title": "JDM Advent Calendar",
+   "image_position": 1,
+   "is_first_image": "是",
+   "image_id": "gid://shopify/ProductImage/53522603114584",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-jdm-giftbox-branded-20261104.png?v=1794036890",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " BDZUML A D V E N T C A L E N D A R 2 0 2 6",
+   "same_sku_images": 6,
+   "same_sku_clean_images": 5,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "bdzuml-jdm-giftbox-branded-20261104.png"
+  },
+  {
+   "handle": "festilume-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "product_title": "Glowmyx™ Smart Animated Christmas Balcony Lights",
+   "image_position": 1,
+   "is_first_image": "是",
+   "image_id": "gid://shopify/ProductImage/53522630180952",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-28-25.png?v=1794036939",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " BdzumI T U R N Y 0 U R H 0 M E 1 N T 0 A C H R 《 S T M A S M",
+   "same_sku_images": 6,
+   "same_sku_clean_images": 3,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "Codex-2026-10-4-00-28-25.png"
+  },
+  {
+   "handle": "festilume-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "product_title": "Glowmyx™ Smart Animated Christmas Balcony Lights",
+   "image_position": 3,
+   "is_first_image": "否",
+   "image_id": "gid://shopify/ProductImage/53522630246488",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-58.png?v=1794036940",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " Bdzuml stunn;ng Make Your Home + + A Little More M agical",
+   "same_sku_images": 6,
+   "same_sku_clean_images": 3,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "Codex-2026-10-4-00-52-58.png"
+  },
+  {
+   "handle": "festilume-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "product_title": "Glowmyx™ Smart Animated Christmas Balcony Lights",
+   "image_position": 4,
+   "is_first_image": "否",
+   "image_id": "gid://shopify/ProductImage/53522630279256",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-43.png?v=1794036939",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": "nd schedules from your phone or remote. Bdzuml 4V 、 Timers & ScheduIes S et it and forget it. Your h",
+   "same_sku_images": 6,
+   "same_sku_clean_images": 3,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "Codex-2026-10-4-00-52-43.png"
+  },
+  {
+   "handle": "smart-animated-christmas-balcony-lights-1",
+   "product_title": "Smart Animated Christmas Balcony Lights",
+   "image_position": 1,
+   "is_first_image": "是",
+   "image_id": "gid://shopify/ProductImage/53522680905816",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-28-25_5c0d2d46-e981-47cc-9be8-61743ed0faa3.png?v=1794037025",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " BdzumI T U R N Y 0 U R H 0 M E 1 N T 0 A C H R 《 S T M A S M",
+   "same_sku_images": 6,
+   "same_sku_clean_images": 3,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "Codex-2026-10-4-00-28-25_5c0d2d46-e981-47cc-9be8-61743ed0faa3.png"
+  },
+  {
+   "handle": "smart-animated-christmas-balcony-lights-1",
+   "product_title": "Smart Animated Christmas Balcony Lights",
+   "image_position": 3,
+   "is_first_image": "否",
+   "image_id": "gid://shopify/ProductImage/53522680971352",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-58_b32a84e9-392a-4553-8d25-aa5442fa13d2.png?v=1794037025",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " Bdzuml stunn;ng Make Your Home + + A Little More M agical",
+   "same_sku_images": 6,
+   "same_sku_clean_images": 3,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "Codex-2026-10-4-00-52-58_b32a84e9-392a-4553-8d25-aa5442fa13d2.png"
+  },
+  {
+   "handle": "smart-animated-christmas-balcony-lights-1",
+   "product_title": "Smart Animated Christmas Balcony Lights",
+   "image_position": 4,
+   "is_first_image": "否",
+   "image_id": "gid://shopify/ProductImage/53522681004120",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-43_06ea8f60-59a3-4e62-96ee-dc29dc9f9443.png?v=1794037025",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": "nd schedules from your phone or remote. Bdzuml 4V 、 Timers & ScheduIes S et it and forget it. Your h",
+   "same_sku_images": 6,
+   "same_sku_clean_images": 3,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "Codex-2026-10-4-00-52-43_06ea8f60-59a3-4e62-96ee-dc29dc9f9443.png"
+  },
+  {
+   "handle": "ninja-fireside360-outdoor-heater-fire-pit-top-cover",
+   "product_title": "360° Outdoor Patio Heater & Fire Pit Combo with Protective Top Cover",
+   "image_position": 1,
+   "is_first_image": "是",
+   "image_id": "gid://shopify/ProductImage/53522681987160",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-heater-1.png?v=1794037027",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " 0 ， BDZUML",
+   "same_sku_images": 7,
+   "same_sku_clean_images": 5,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "bdzuml-heater-1.png"
+  },
+  {
+   "handle": "ninja-fireside360-outdoor-heater-fire-pit-top-cover",
+   "product_title": "360° Outdoor Patio Heater & Fire Pit Combo with Protective Top Cover",
+   "image_position": 7,
+   "is_first_image": "否",
+   "image_id": "gid://shopify/ProductImage/53522682183768",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-heater-7.png?v=1794037027",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " LOW FO R A SO FT GLOW BDZUML HIGH FO R FULL FLAMES BDZUML 》 A",
+   "same_sku_images": 7,
+   "same_sku_clean_images": 5,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "bdzuml-heater-7.png"
+  },
+  {
+   "handle": "bdzuml-app-controlled-led-christmas-curtain-lights",
+   "product_title": "Glowmyx Smart LED Balcony Christmas Lights",
+   "image_position": 1,
+   "is_first_image": "是",
+   "image_id": "gid://shopify/ProductImage/53522692178008",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-led-curtain-package-20261017.png?v=1794037042",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " ℃ Ht 吣 ， OE $ BDZUML LED curtain Lights Brighter spaces• Happier Moments• ",
+   "same_sku_images": 13,
+   "same_sku_clean_images": 12,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "bdzuml-led-curtain-package-20261017.png"
+  },
+  {
+   "handle": "glowlume-lights",
+   "product_title": "Glowmyx™ — Christmas Tree LED Lights",
+   "image_position": 1,
+   "is_first_image": "是",
+   "image_id": "gid://shopify/ProductImage/53522699845720",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/01-7.png?v=1794037054",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": "到 Mystery LE D Gift Millions of Colours Bdzu Music Sync App Control Timer Function 0姹00@ 。 000 的 的 的",
+   "same_sku_images": 5,
+   "same_sku_clean_images": 1,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "01-7.png"
+  },
+  {
+   "handle": "glowlume-lights",
+   "product_title": "Glowmyx™ — Christmas Tree LED Lights",
+   "image_position": 2,
+   "is_first_image": "否",
+   "image_id": "gid://shopify/ProductImage/53522699878488",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/02-8.png?v=1794037054",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " Before A beautiful tree in the day.. Bdzuml Bdzuml Stunning Light Designs Bdzuml One Tree. Endles",
+   "same_sku_images": 5,
+   "same_sku_clean_images": 1,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "02-8.png"
+  },
+  {
+   "handle": "glowlume-lights",
+   "product_title": "Glowmyx™ — Christmas Tree LED Lights",
+   "image_position": 3,
+   "is_first_image": "否",
+   "image_id": "gid://shopify/ProductImage/53522699911256",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/03-7.png?v=1794037054",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": "Power PIug in the controller a nd power Bdzuml Open th e App Download the Bdzuml app a nd con nect t",
+   "same_sku_images": 5,
+   "same_sku_clean_images": 1,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "03-7.png"
+  },
+  {
+   "handle": "glowlume-lights",
+   "product_title": "Glowmyx™ — Christmas Tree LED Lights",
+   "image_position": 5,
+   "is_first_image": "否",
+   "image_id": "gid://shopify/ProductImage/53522699976792",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/05.png?v=1794037054",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " BdzumF One Tree. Endless Magic. Santa Claus Teddy Bear Snowf",
+   "same_sku_images": 5,
+   "same_sku_clean_images": 1,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "05.png"
+  },
+  {
+   "handle": "bdzuml-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "product_title": "Glowmyx™ Smart Animated Christmas Balcony Lights",
+   "image_position": 1,
+   "is_first_image": "是",
+   "image_id": "gid://shopify/ProductImage/53522707251288",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-28-25_d535d7b0-8e91-4569-a8ba-10e401bad861.png?v=1794037068",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " BdzumI T U R N Y 0 U R H 0 M E 1 N T 0 A C H R 《 S T M A S M",
+   "same_sku_images": 6,
+   "same_sku_clean_images": 3,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "Codex-2026-10-4-00-28-25_d535d7b0-8e91-4569-a8ba-10e401bad861.png"
+  },
+  {
+   "handle": "bdzuml-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "product_title": "Glowmyx™ Smart Animated Christmas Balcony Lights",
+   "image_position": 3,
+   "is_first_image": "否",
+   "image_id": "gid://shopify/ProductImage/53522707316824",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-58_afd10544-179f-44a4-a956-21f60c359862.png?v=1794037068",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " Bdzuml stunn;ng Make Your Home + + A Little More M agical",
+   "same_sku_images": 6,
+   "same_sku_clean_images": 3,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "Codex-2026-10-4-00-52-58_afd10544-179f-44a4-a956-21f60c359862.png"
+  },
+  {
+   "handle": "bdzuml-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "product_title": "Glowmyx™ Smart Animated Christmas Balcony Lights",
+   "image_position": 4,
+   "is_first_image": "否",
+   "image_id": "gid://shopify/ProductImage/53522707349592",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-43_923d560c-7758-49fd-92fe-c762865d2de9.png?v=1794037068",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": "nd schedules from your phone or remote. Bdzuml 4V 、 Timers & ScheduIes S et it and forget it. Your h",
+   "same_sku_images": 6,
+   "same_sku_clean_images": 3,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "Codex-2026-10-4-00-52-43_923d560c-7758-49fd-92fe-c762865d2de9.png"
+  },
+  {
+   "handle": "bdzuml-e2-84-a2-christmas-light",
+   "product_title": "Glowmyx™ Christmas Light",
+   "image_position": 1,
+   "is_first_image": "是",
+   "image_id": "gid://shopify/ProductImage/53522708037720",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/8cb38c7c-2cd4-4b29-9bbe-3d5fc5dec55a.png?v=1794037069",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": "bIe Base Bring the Christmas s ky home. Bdzuml 360 。 AdjustabIe Ba se USB Power Cable User Manual 36",
+   "same_sku_images": 4,
+   "same_sku_clean_images": 1,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "8cb38c7c-2cd4-4b29-9bbe-3d5fc5dec55a.png"
+  },
+  {
+   "handle": "bdzuml-e2-84-a2-christmas-light",
+   "product_title": "Glowmyx™ Christmas Light",
+   "image_position": 2,
+   "is_first_image": "否",
+   "image_id": "gid://shopify/ProductImage/53522708070488",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/27bf4f11-c871-4f1d-a55b-ffd03b304119.png?v=1794037070",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " CHRISTMAS MAG ℃ ． EVE RY NIGHT. BdzumI Christmas S ky Projector 360 。 AdjustabIe Viewing USB",
+   "same_sku_images": 4,
+   "same_sku_clean_images": 1,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "27bf4f11-c871-4f1d-a55b-ffd03b304119.png"
+  },
+  {
+   "handle": "bdzuml-e2-84-a2-christmas-light",
+   "product_title": "Glowmyx™ Christmas Light",
+   "image_position": 3,
+   "is_first_image": "否",
+   "image_id": "gid://shopify/ProductImage/53522708103256",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/030ae9bd-d393-4de2-aefa-bb7c9629d88e.png?v=1794037070",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " Bdzuml MAGIC THAT MOVES WITH YOLI Bring the wonder 0f Christ",
+   "same_sku_images": 4,
+   "same_sku_clean_images": 1,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "030ae9bd-d393-4de2-aefa-bb7c9629d88e.png"
+  },
+  {
+   "handle": "diy-led-pixel-curtain-lights",
+   "product_title": "DIY LED Pixel Curtain Lights – App-Controlled Animated Christmas Display Screen",
+   "image_position": 1,
+   "is_first_image": "是",
+   "image_id": "gid://shopify/ProductImage/53522712821848",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/6fb8cada-784b-4689-92a3-9cc9dd1639ba.png?v=1794037079",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " BdzumI TM T U R N Y 0 IJ R H 0 M E 《 N T 0 · ， 、 A C H R 丨 S",
+   "same_sku_images": 10,
+   "same_sku_clean_images": 9,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "6fb8cada-784b-4689-92a3-9cc9dd1639ba.png"
+  },
+  {
+   "handle": "brightmas-smart-balcony-lights",
+   "product_title": "Glowmyx™ Smart Balcony Lights",
+   "image_position": 1,
+   "is_first_image": "是",
+   "image_id": "gid://shopify/ProductImage/53522715148376",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-2026-10-5-20-25-31.png?v=1794037083",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " TM BdzumI MAKE CHRISTMAS S H 《 N E 0 APP CONTROL APP CONTROLLED",
+   "same_sku_images": 7,
+   "same_sku_clean_images": 4,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "ChatGPT-2026-10-5-20-25-31.png"
+  },
+  {
+   "handle": "brightmas-smart-balcony-lights",
+   "product_title": "Glowmyx™ Smart Balcony Lights",
+   "image_position": 3,
+   "is_first_image": "否",
+   "image_id": "gid://shopify/ProductImage/53522715213912",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/a4ce3e89-ab85-4764-9f47-d9c069a5e143.png?v=1794037084",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " 一 your Magical ChristmaS 一 Bdzuml LEO OISPLAY LIGHTS User Manual 0 艹 0",
+   "same_sku_images": 7,
+   "same_sku_clean_images": 4,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "a4ce3e89-ab85-4764-9f47-d9c069a5e143.png"
+  },
+  {
+   "handle": "brightmas-smart-balcony-lights",
+   "product_title": "Glowmyx™ Smart Balcony Lights",
+   "image_position": 4,
+   "is_first_image": "否",
+   "image_id": "gid://shopify/ProductImage/53522715246680",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/Codex-2026-10-4-00-52-43-1254x.webp?v=1794037083",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": "nd schedules from your phone or remote. Bdzuml Timers & ScheduIes S et it and forget it ． Your home ",
+   "same_sku_images": 7,
+   "same_sku_clean_images": 4,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "Codex-2026-10-4-00-52-43-1254x.webp"
+  },
+  {
+   "handle": "larex-electric-baby-swing-with-mesh-seat-1729731650716799878",
+   "product_title": "Electric Baby Swing with Mesh Seat",
+   "image_position": 1,
+   "is_first_image": "是",
+   "image_id": "gid://shopify/ProductImage/53522767413336",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/gallery-02.jpg?v=1794037163",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": "n up t0 unlock 众 before usingthe swing. BDZUML ／ UptO UnIock Down to Loc k This product is not fO r ",
+   "same_sku_images": 8,
+   "same_sku_clean_images": 5,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "gallery-02.jpg"
+  },
+  {
+   "handle": "larex-electric-baby-swing-with-mesh-seat-1729731650716799878",
+   "product_title": "Electric Baby Swing with Mesh Seat",
+   "image_position": 3,
+   "is_first_image": "否",
+   "image_id": "gid://shopify/ProductImage/53522767478872",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/gallery-04.jpg?v=1794037163",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": "'s Arms a Rest 0 · 6 20 ， MONTHS POUNDS BDZUML This product is not fO r sleep or unsupersied use.",
+   "same_sku_images": 8,
+   "same_sku_clean_images": 5,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "gallery-04.jpg"
+  },
+  {
+   "handle": "larex-electric-baby-swing-with-mesh-seat-1729731650716799878",
+   "product_title": "Electric Baby Swing with Mesh Seat",
+   "image_position": 8,
+   "is_first_image": "否",
+   "image_id": "gid://shopify/ProductImage/53522767642712",
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/gallery-01.jpg?v=1794037163",
+   "ocr_hit": "bdzum",
+   "ocr_excerpt": " BDZUML",
+   "same_sku_images": 8,
+   "same_sku_clean_images": 5,
+   "can_replace_with_clean_image": "是",
+   "advice": "优先用同 SKU 干净图替换/排序",
+   "source_filename": "gallery-01.jpg"
+  }
+ ],
+ "products": [
+  {
+   "handle": "console",
+   "product_title": "RetrotvPixel™ – 60,000 Classic Games Console",
+   "image_count": 5,
+   "branded_images": 1,
+   "first_image_branded": "是",
+   "clean_images": 4,
+   "can_replace": "是"
+  },
+  {
+   "handle": "jdm-advent-calendar",
+   "product_title": "JDM Advent Calendar",
+   "image_count": 6,
+   "branded_images": 1,
+   "first_image_branded": "是",
+   "clean_images": 5,
+   "can_replace": "是"
+  },
+  {
+   "handle": "festilume-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "product_title": "Glowmyx™ Smart Animated Christmas Balcony Lights",
+   "image_count": 6,
+   "branded_images": 3,
+   "first_image_branded": "是",
+   "clean_images": 3,
+   "can_replace": "是"
+  },
+  {
+   "handle": "smart-animated-christmas-balcony-lights-1",
+   "product_title": "Smart Animated Christmas Balcony Lights",
+   "image_count": 6,
+   "branded_images": 3,
+   "first_image_branded": "是",
+   "clean_images": 3,
+   "can_replace": "是"
+  },
+  {
+   "handle": "ninja-fireside360-outdoor-heater-fire-pit-top-cover",
+   "product_title": "360° Outdoor Patio Heater & Fire Pit Combo with Protective Top Cover",
+   "image_count": 7,
+   "branded_images": 2,
+   "first_image_branded": "是",
+   "clean_images": 5,
+   "can_replace": "是"
+  },
+  {
+   "handle": "bdzuml-app-controlled-led-christmas-curtain-lights",
+   "product_title": "Glowmyx Smart LED Balcony Christmas Lights",
+   "image_count": 13,
+   "branded_images": 1,
+   "first_image_branded": "是",
+   "clean_images": 12,
+   "can_replace": "是"
+  },
+  {
+   "handle": "glowlume-lights",
+   "product_title": "Glowmyx™ — Christmas Tree LED Lights",
+   "image_count": 5,
+   "branded_images": 4,
+   "first_image_branded": "是",
+   "clean_images": 1,
+   "can_replace": "是"
+  },
+  {
+   "handle": "bdzuml-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "product_title": "Glowmyx™ Smart Animated Christmas Balcony Lights",
+   "image_count": 6,
+   "branded_images": 3,
+   "first_image_branded": "是",
+   "clean_images": 3,
+   "can_replace": "是"
+  },
+  {
+   "handle": "bdzuml-e2-84-a2-christmas-light",
+   "product_title": "Glowmyx™ Christmas Light",
+   "image_count": 4,
+   "branded_images": 3,
+   "first_image_branded": "是",
+   "clean_images": 1,
+   "can_replace": "是"
+  },
+  {
+   "handle": "diy-led-pixel-curtain-lights",
+   "product_title": "DIY LED Pixel Curtain Lights – App-Controlled Animated Christmas Display Screen",
+   "image_count": 10,
+   "branded_images": 1,
+   "first_image_branded": "是",
+   "clean_images": 9,
+   "can_replace": "是"
+  },
+  {
+   "handle": "brightmas-smart-balcony-lights",
+   "product_title": "Glowmyx™ Smart Balcony Lights",
+   "image_count": 7,
+   "branded_images": 3,
+   "first_image_branded": "是",
+   "clean_images": 4,
+   "can_replace": "是"
+  },
+  {
+   "handle": "larex-electric-baby-swing-with-mesh-seat-1729731650716799878",
+   "product_title": "Electric Baby Swing with Mesh Seat",
+   "image_count": 8,
+   "branded_images": 3,
+   "first_image_branded": "是",
+   "clean_images": 5,
+   "can_replace": "是"
+  }
+ ],
+ "suspects": [
+  {
+   "handle": "hanging-santa",
+   "product_title": "The Hanging Santa",
+   "image_position": 5,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-logo-clean-20261103-p6-05.png?v=1794036871",
+   "source_filename": "bdzuml-logo-clean-20261103-p6-05.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "jdm-advent-calendar",
+   "product_title": "JDM Advent Calendar",
+   "image_position": 3,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-logo-clean-20261103-p2-03.png?v=1794036890",
+   "source_filename": "bdzuml-logo-clean-20261103-p2-03.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "rod-glow-neon-fishing-rod",
+   "product_title": "Rod Glow - Neon Fishing Rod",
+   "image_position": 4,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-logo-clean-20261103-p5-04.png?v=1794036893",
+   "source_filename": "bdzuml-logo-clean-20261103-p5-04.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "star-wars-inspired-spaceship-shower-head",
+   "product_title": "Star Wars Inspired Spaceship Shower Head for Sci Fi Fans",
+   "image_position": 1,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-logo-clean-20261103-p4-01.png?v=1794036895",
+   "source_filename": "bdzuml-logo-clean-20261103-p4-01.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "star-wars-inspired-spaceship-shower-head",
+   "product_title": "Star Wars Inspired Spaceship Shower Head for Sci Fi Fans",
+   "image_position": 2,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-logo-clean-20261103-p4-02.png?v=1794036894",
+   "source_filename": "bdzuml-logo-clean-20261103-p4-02.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "star-wars-inspired-spaceship-shower-head",
+   "product_title": "Star Wars Inspired Spaceship Shower Head for Sci Fi Fans",
+   "image_position": 3,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-logo-clean-20261103-p4-03.png?v=1794036895",
+   "source_filename": "bdzuml-logo-clean-20261103-p4-03.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "star-wars-inspired-spaceship-shower-head",
+   "product_title": "Star Wars Inspired Spaceship Shower Head for Sci Fi Fans",
+   "image_position": 4,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-logo-clean-20261103-p4-04.png?v=1794036894",
+   "source_filename": "bdzuml-logo-clean-20261103-p4-04.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "turf-glow-tractor-led-shower-head",
+   "product_title": "Turf Glow™ Tractor LED Shower Head",
+   "image_position": 1,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-logo-clean-20261103-p3-01.png?v=1794036896",
+   "source_filename": "bdzuml-logo-clean-20261103-p3-01.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "turf-glow-tractor-led-shower-head",
+   "product_title": "Turf Glow™ Tractor LED Shower Head",
+   "image_position": 3,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-logo-clean-20261103-p3-03.png?v=1794036896",
+   "source_filename": "bdzuml-logo-clean-20261103-p3-03.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "qingsong1-amz-b0bjzs9nmv",
+   "product_title": "DULEFUN Clear Acrylic Icicle Ornaments, 24 Pieces in 4 Designs",
+   "image_position": 2,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-dulefun-size-unbranded-20261102.png?v=1794036903",
+   "source_filename": "bdzuml-dulefun-size-unbranded-20261102.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "qingsong1-amz-b0bjzs9nmv",
+   "product_title": "DULEFUN Clear Acrylic Icicle Ornaments, 24 Pieces in 4 Designs",
+   "image_position": 3,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-dulefun-material-clean-20261102.png?v=1794036902",
+   "source_filename": "bdzuml-dulefun-material-clean-20261102.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "gastlyhumidifier-1",
+   "product_title": "Glowmyx Desktop Humidifier",
+   "image_position": 2,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-humidifier-retouched-20261029-1.png?v=1794036941",
+   "source_filename": "bdzuml-humidifier-retouched-20261029-1.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "gastlyhumidifier-1",
+   "product_title": "Glowmyx Desktop Humidifier",
+   "image_position": 4,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-humidifier-retouched-20261029-3.png?v=1794036941",
+   "source_filename": "bdzuml-humidifier-retouched-20261029-3.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "gastlyhumidifier-1",
+   "product_title": "Glowmyx Desktop Humidifier",
+   "image_position": 5,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-humidifier-retouched-20261029-4.png?v=1794036940",
+   "source_filename": "bdzuml-humidifier-retouched-20261029-4.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "gastlyhumidifier",
+   "product_title": "Glowmyx Humidifier",
+   "image_position": 2,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-humidifier-retouched-20261029-1_77ea4dc7-65f2-4dea-8cc3-f3e9d0584ec7.png?v=1794036942",
+   "source_filename": "bdzuml-humidifier-retouched-20261029-1_77ea4dc7-65f2-4dea-8cc3-f3e9d0584ec7.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "gastlyhumidifier",
+   "product_title": "Glowmyx Humidifier",
+   "image_position": 4,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-humidifier-retouched-20261029-3_af7d3941-2706-4751-adbf-9e99ae76ff8c.png?v=1794036943",
+   "source_filename": "bdzuml-humidifier-retouched-20261029-3_af7d3941-2706-4751-adbf-9e99ae76ff8c.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "gastlyhumidifier",
+   "product_title": "Glowmyx Humidifier",
+   "image_position": 5,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-humidifier-retouched-20261029-4_cb553ece-f23d-4227-a17d-0de583fc7a25.png?v=1794036942",
+   "source_filename": "bdzuml-humidifier-retouched-20261029-4_cb553ece-f23d-4227-a17d-0de583fc7a25.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier-2",
+   "product_title": "The jovrel Supercar Humidifier",
+   "image_position": 1,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-supercar-unbranded-1-20261027.png?v=1794036963",
+   "source_filename": "bdzuml-supercar-unbranded-1-20261027.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier-2",
+   "product_title": "The jovrel Supercar Humidifier",
+   "image_position": 2,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-supercar-unbranded-2-20261027.png?v=1794036962",
+   "source_filename": "bdzuml-supercar-unbranded-2-20261027.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier-2",
+   "product_title": "The jovrel Supercar Humidifier",
+   "image_position": 3,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-supercar-unbranded-3-20261027.png?v=1794036962",
+   "source_filename": "bdzuml-supercar-unbranded-3-20261027.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier-2",
+   "product_title": "The jovrel Supercar Humidifier",
+   "image_position": 4,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-supercar-unbranded-4-20261027.png?v=1794036963",
+   "source_filename": "bdzuml-supercar-unbranded-4-20261027.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier-2",
+   "product_title": "The jovrel Supercar Humidifier",
+   "image_position": 6,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-supercar-unbranded-6-20261027.png?v=1794036963",
+   "source_filename": "bdzuml-supercar-unbranded-6-20261027.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier-1",
+   "product_title": "Glowmyx Supercar Portable Car Air Humidifier",
+   "image_position": 1,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-supercar-unbranded-1-20261027_8b33ffe7-83c3-4786-b31f-a04e071d7b64.png?v=1794036974",
+   "source_filename": "bdzuml-supercar-unbranded-1-20261027_8b33ffe7-83c3-4786-b31f-a04e071d7b64.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier-1",
+   "product_title": "Glowmyx Supercar Portable Car Air Humidifier",
+   "image_position": 2,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-supercar-unbranded-2-20261027_f708359b-6141-44b5-ad4e-79c1d84f0cab.png?v=1794036975",
+   "source_filename": "bdzuml-supercar-unbranded-2-20261027_f708359b-6141-44b5-ad4e-79c1d84f0cab.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier-1",
+   "product_title": "Glowmyx Supercar Portable Car Air Humidifier",
+   "image_position": 3,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-supercar-unbranded-3-20261027_8263d0c7-49d4-4ae6-8099-bfee10f343ec.png?v=1794036974",
+   "source_filename": "bdzuml-supercar-unbranded-3-20261027_8263d0c7-49d4-4ae6-8099-bfee10f343ec.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier-1",
+   "product_title": "Glowmyx Supercar Portable Car Air Humidifier",
+   "image_position": 4,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-supercar-unbranded-4-20261027_bd3b6977-769f-44b7-8a19-d5242857b99b.png?v=1794036975",
+   "source_filename": "bdzuml-supercar-unbranded-4-20261027_bd3b6977-769f-44b7-8a19-d5242857b99b.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier-1",
+   "product_title": "Glowmyx Supercar Portable Car Air Humidifier",
+   "image_position": 6,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-supercar-unbranded-6-20261027_34abfa0f-4c47-44fe-a28a-936b22dde33a.png?v=1794036974",
+   "source_filename": "bdzuml-supercar-unbranded-6-20261027_34abfa0f-4c47-44fe-a28a-936b22dde33a.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier",
+   "product_title": "The Glowmyx Supercar Humidifier",
+   "image_position": 1,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-supercar-unbranded-1-20261027_a08757f2-4072-4c8f-bae8-d430cd433a56.png?v=1794036976",
+   "source_filename": "bdzuml-supercar-unbranded-1-20261027_a08757f2-4072-4c8f-bae8-d430cd433a56.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier",
+   "product_title": "The Glowmyx Supercar Humidifier",
+   "image_position": 2,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-supercar-unbranded-2-20261027_0a2d6351-111b-4d12-8d83-0e6fd1264c84.png?v=1794036976",
+   "source_filename": "bdzuml-supercar-unbranded-2-20261027_0a2d6351-111b-4d12-8d83-0e6fd1264c84.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier",
+   "product_title": "The Glowmyx Supercar Humidifier",
+   "image_position": 3,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-supercar-unbranded-3-20261027_9d693b9d-0a23-4cb3-b7c2-3c7be1eb286e.png?v=1794036976",
+   "source_filename": "bdzuml-supercar-unbranded-3-20261027_9d693b9d-0a23-4cb3-b7c2-3c7be1eb286e.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier",
+   "product_title": "The Glowmyx Supercar Humidifier",
+   "image_position": 4,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-supercar-unbranded-4-20261027_48138c23-df5b-4b48-ba32-9f7c8ed079e7.png?v=1794036976",
+   "source_filename": "bdzuml-supercar-unbranded-4-20261027_48138c23-df5b-4b48-ba32-9f7c8ed079e7.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "the-coldstart-supercar-humidifier",
+   "product_title": "The Glowmyx Supercar Humidifier",
+   "image_position": 6,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-supercar-unbranded-6-20261027_216de9e4-17c4-4162-979a-8df5dd2596e7.png?v=1794036976",
+   "source_filename": "bdzuml-supercar-unbranded-6-20261027_216de9e4-17c4-4162-979a-8df5dd2596e7.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "product_title": "Truck Cabin Scent Diffuser for Long Drives",
+   "image_position": 1,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-1-20261020.png?v=1794037014",
+   "source_filename": "bdzuml-unbranded-1-20261020.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "product_title": "Truck Cabin Scent Diffuser for Long Drives",
+   "image_position": 6,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-6-20261020.png?v=1794037014",
+   "source_filename": "bdzuml-unbranded-6-20261020.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "product_title": "Truck Cabin Scent Diffuser for Long Drives",
+   "image_position": 7,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-7-20261020.png?v=1794037014",
+   "source_filename": "bdzuml-unbranded-7-20261020.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "product_title": "Truck Cabin Scent Diffuser for Long Drives",
+   "image_position": 8,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-8-20261020.png?v=1794037014",
+   "source_filename": "bdzuml-unbranded-8-20261020.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "product_title": "Truck Cabin Scent Diffuser for Long Drives",
+   "image_position": 9,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-9-20261020.png?v=1794037014",
+   "source_filename": "bdzuml-unbranded-9-20261020.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "product_title": "Truck Cabin Scent Diffuser for Long Drives",
+   "image_position": 10,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-10-20261020.png?v=1794037014",
+   "source_filename": "bdzuml-unbranded-10-20261020.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "product_title": "Truck Cabin Scent Diffuser for Long Drives",
+   "image_position": 11,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-11-20261020.png?v=1794037014",
+   "source_filename": "bdzuml-unbranded-11-20261020.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "product_title": "Truck Cabin Scent Diffuser for Long Drives",
+   "image_position": 12,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-12-20261020.png?v=1794037014",
+   "source_filename": "bdzuml-unbranded-12-20261020.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "product_title": "Truck Cabin Scent Diffuser for Long Drives",
+   "image_position": 13,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-13-20261020.png?v=1794037014",
+   "source_filename": "bdzuml-unbranded-13-20261020.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "product_title": "Truck Cabin Scent Diffuser for Long Drives",
+   "image_position": 14,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-14-20261020.png?v=1794037014",
+   "source_filename": "bdzuml-unbranded-14-20261020.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "product_title": "Truck Cabin Scent Diffuser for Long Drives",
+   "image_position": 15,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-15-20261020.png?v=1794037014",
+   "source_filename": "bdzuml-unbranded-15-20261020.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "product_title": "Truck Cabin Scent Diffuser for Long Drives",
+   "image_position": 16,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-16-20261020.png?v=1794037014",
+   "source_filename": "bdzuml-unbranded-16-20261020.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "product_title": "Truck Cabin Scent Diffuser for Long Drives",
+   "image_position": 17,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-17-20261020.png?v=1794037014",
+   "source_filename": "bdzuml-unbranded-17-20261020.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "product_title": "Truck Cabin Scent Diffuser for Long Drives",
+   "image_position": 18,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-18-20261020.png?v=1794037014",
+   "source_filename": "bdzuml-unbranded-18-20261020.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "product_title": "Truck Cabin Scent Diffuser for Long Drives",
+   "image_position": 19,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-19-20261020.png?v=1794037014",
+   "source_filename": "bdzuml-unbranded-19-20261020.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks",
+   "product_title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "image_position": 1,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-1-20261020_adc5dcdc-13c3-4c62-985a-3b05bc7e0f62.png?v=1794037016",
+   "source_filename": "bdzuml-unbranded-1-20261020_adc5dcdc-13c3-4c62-985a-3b05bc7e0f62.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks",
+   "product_title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "image_position": 6,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-6-20261020_920820ff-ca08-434e-8c13-1e40c3bcbfcb.png?v=1794037016",
+   "source_filename": "bdzuml-unbranded-6-20261020_920820ff-ca08-434e-8c13-1e40c3bcbfcb.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks",
+   "product_title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "image_position": 7,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-7-20261020_1288bec0-3480-4578-8a7b-81542946ff4f.png?v=1794037016",
+   "source_filename": "bdzuml-unbranded-7-20261020_1288bec0-3480-4578-8a7b-81542946ff4f.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks",
+   "product_title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "image_position": 8,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-8-20261020_8109dd63-b0b3-4f29-b8c5-c62c6dd786f8.png?v=1794037016",
+   "source_filename": "bdzuml-unbranded-8-20261020_8109dd63-b0b3-4f29-b8c5-c62c6dd786f8.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks",
+   "product_title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "image_position": 9,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-9-20261020_0f061705-3969-4cec-a8bc-b5e9e8887fde.png?v=1794037016",
+   "source_filename": "bdzuml-unbranded-9-20261020_0f061705-3969-4cec-a8bc-b5e9e8887fde.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks",
+   "product_title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "image_position": 10,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-10-20261020_bdfa8085-17ea-4743-8d23-4a8d0d80add9.png?v=1794037016",
+   "source_filename": "bdzuml-unbranded-10-20261020_bdfa8085-17ea-4743-8d23-4a8d0d80add9.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks",
+   "product_title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "image_position": 11,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-11-20261020_f3242a64-84b4-4049-bc1d-bb12d4f61447.png?v=1794037016",
+   "source_filename": "bdzuml-unbranded-11-20261020_f3242a64-84b4-4049-bc1d-bb12d4f61447.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks",
+   "product_title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "image_position": 12,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-12-20261020_1fe5b80c-83c1-4881-80a9-9421204d95b9.png?v=1794037016",
+   "source_filename": "bdzuml-unbranded-12-20261020_1fe5b80c-83c1-4881-80a9-9421204d95b9.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks",
+   "product_title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "image_position": 13,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-13-20261020_8763a89d-7084-4701-9b95-b9c2597932f7.png?v=1794037015",
+   "source_filename": "bdzuml-unbranded-13-20261020_8763a89d-7084-4701-9b95-b9c2597932f7.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks",
+   "product_title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "image_position": 14,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-14-20261020_284dbc69-1d67-4e45-a7d3-40f9d8d16b4a.png?v=1794037016",
+   "source_filename": "bdzuml-unbranded-14-20261020_284dbc69-1d67-4e45-a7d3-40f9d8d16b4a.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks",
+   "product_title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "image_position": 15,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-15-20261020_01576926-3a56-4875-b7f1-6bbab2e2b22f.png?v=1794037016",
+   "source_filename": "bdzuml-unbranded-15-20261020_01576926-3a56-4875-b7f1-6bbab2e2b22f.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks",
+   "product_title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "image_position": 16,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-16-20261020_bd96c249-8599-456e-bb2b-99e3d2a0488c.png?v=1794037016",
+   "source_filename": "bdzuml-unbranded-16-20261020_bd96c249-8599-456e-bb2b-99e3d2a0488c.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks",
+   "product_title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "image_position": 17,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-17-20261020_319f685a-8a30-4715-a80b-f9935b25e29e.png?v=1794037016",
+   "source_filename": "bdzuml-unbranded-17-20261020_319f685a-8a30-4715-a80b-f9935b25e29e.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks",
+   "product_title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "image_position": 18,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-18-20261020_4b1b457a-f044-40d3-9257-267ba5da3b7d.png?v=1794037016",
+   "source_filename": "bdzuml-unbranded-18-20261020_4b1b457a-f044-40d3-9257-267ba5da3b7d.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "tailagate-mist-scented-trucks",
+   "product_title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "image_position": 19,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-unbranded-19-20261020_e51c56f6-eac2-448f-8d03-e5e70aff3bc8.png?v=1794037016",
+   "source_filename": "bdzuml-unbranded-19-20261020_e51c56f6-eac2-448f-8d03-e5e70aff3bc8.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "xlaeta-adventskalender-2026",
+   "product_title": "🎄🎁2026 Christmas Beauty Advent Calendar✨",
+   "image_position": 2,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-xlaeta-nologo-3-20261023-1.png?v=1794037020",
+   "source_filename": "bdzuml-xlaeta-nologo-3-20261023-1.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "xlaeta-adventskalender-2026",
+   "product_title": "🎄🎁2026 Christmas Beauty Advent Calendar✨",
+   "image_position": 3,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-xlaeta-nologo-4-20261023.png?v=1794037019",
+   "source_filename": "bdzuml-xlaeta-nologo-4-20261023.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "xlaeta-adventskalender-2026",
+   "product_title": "🎄🎁2026 Christmas Beauty Advent Calendar✨",
+   "image_position": 4,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-xlaeta-nologo-5-20261023-1.png?v=1794037020",
+   "source_filename": "bdzuml-xlaeta-nologo-5-20261023-1.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "xlaeta-adventskalender-2026",
+   "product_title": "🎄🎁2026 Christmas Beauty Advent Calendar✨",
+   "image_position": 5,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-xlaeta-nologo-6-20261023-1.png?v=1794037019",
+   "source_filename": "bdzuml-xlaeta-nologo-6-20261023-1.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "xlaeta-adventskalender-2026",
+   "product_title": "🎄🎁2026 Christmas Beauty Advent Calendar✨",
+   "image_position": 6,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-xlaeta-nologo-7-20261023.png?v=1794037019",
+   "source_filename": "bdzuml-xlaeta-nologo-7-20261023.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "xlaeta-adventskalender-2026",
+   "product_title": "🎄🎁2026 Christmas Beauty Advent Calendar✨",
+   "image_position": 14,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-xlaeta-nologo-1-20261023.png?v=1794037019",
+   "source_filename": "bdzuml-xlaeta-nologo-1-20261023.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "led",
+   "product_title": "Glowmyx| Luces LED Inteligentes",
+   "image_position": 1,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/BDZUML-led-es-0-20261022.png?v=1794037024",
+   "source_filename": "BDZUML-led-es-0-20261022.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "led",
+   "product_title": "Glowmyx| Luces LED Inteligentes",
+   "image_position": 2,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/BDZUML-led-es-1-20261022.png?v=1794037024",
+   "source_filename": "BDZUML-led-es-1-20261022.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "led",
+   "product_title": "Glowmyx| Luces LED Inteligentes",
+   "image_position": 4,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/BDZUML-led-es-3-20261022.png?v=1794037025",
+   "source_filename": "BDZUML-led-es-3-20261022.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 1,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-01.png?v=1794037028",
+   "source_filename": "bdzuml-p15-unbranded-20261019-01.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 2,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-07.png?v=1794037029",
+   "source_filename": "bdzuml-p15-unbranded-20261019-07.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 3,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-08.png?v=1794037030",
+   "source_filename": "bdzuml-p15-unbranded-20261019-08.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 4,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-09.png?v=1794037029",
+   "source_filename": "bdzuml-p15-unbranded-20261019-09.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 6,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-11.png?v=1794037029",
+   "source_filename": "bdzuml-p15-unbranded-20261019-11.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 7,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-12.png?v=1794037029",
+   "source_filename": "bdzuml-p15-unbranded-20261019-12.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 8,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-13.png?v=1794037029",
+   "source_filename": "bdzuml-p15-unbranded-20261019-13.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 9,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-14.png?v=1794037029",
+   "source_filename": "bdzuml-p15-unbranded-20261019-14.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 10,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-15.png?v=1794037029",
+   "source_filename": "bdzuml-p15-unbranded-20261019-15.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 11,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-16.png?v=1794037029",
+   "source_filename": "bdzuml-p15-unbranded-20261019-16.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 12,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-17.png?v=1794037029",
+   "source_filename": "bdzuml-p15-unbranded-20261019-17.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 13,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-18.png?v=1794037029",
+   "source_filename": "bdzuml-p15-unbranded-20261019-18.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 14,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-19.png?v=1794037029",
+   "source_filename": "bdzuml-p15-unbranded-20261019-19.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 16,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-21.png?v=1794037029",
+   "source_filename": "bdzuml-p15-unbranded-20261019-21.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 17,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-22.png?v=1794037029",
+   "source_filename": "bdzuml-p15-unbranded-20261019-22.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 18,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-23.png?v=1794037029",
+   "source_filename": "bdzuml-p15-unbranded-20261019-23.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "product_title": "Christmas Bluetooth Label & Ribbon Printer",
+   "image_position": 19,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-p15-unbranded-20261019-24.png?v=1794037029",
+   "source_filename": "bdzuml-p15-unbranded-20261019-24.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "cortina-led-navidena-400-luces",
+   "product_title": "400-LED RGB Christmas Curtain Lights",
+   "image_position": 2,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-curtain-english-1-20261019.png?v=1794037041",
+   "source_filename": "bdzuml-curtain-english-1-20261019.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "cortina-led-navidena-400-luces",
+   "product_title": "400-LED RGB Christmas Curtain Lights",
+   "image_position": 3,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-curtain-english-2-20261019.png?v=1794037041",
+   "source_filename": "bdzuml-curtain-english-2-20261019.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "cortina-led-navidena-400-luces",
+   "product_title": "400-LED RGB Christmas Curtain Lights",
+   "image_position": 4,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-curtain-english-3-20261019.png?v=1794037041",
+   "source_filename": "bdzuml-curtain-english-3-20261019.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "cortina-led-navidena-400-luces",
+   "product_title": "400-LED RGB Christmas Curtain Lights",
+   "image_position": 5,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-curtain-english-4-20261019.png?v=1794037041",
+   "source_filename": "bdzuml-curtain-english-4-20261019.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "cortina-led-navidena-400-luces",
+   "product_title": "400-LED RGB Christmas Curtain Lights",
+   "image_position": 6,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-curtain-english-5-20261019.png?v=1794037041",
+   "source_filename": "bdzuml-curtain-english-5-20261019.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "cortina-led-navidena-400-luces",
+   "product_title": "400-LED RGB Christmas Curtain Lights",
+   "image_position": 7,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-curtain-english-6-20261019.png?v=1794037041",
+   "source_filename": "bdzuml-curtain-english-6-20261019.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  },
+  {
+   "handle": "cortina-led-navidena-400-luces",
+   "product_title": "400-LED RGB Christmas Curtain Lights",
+   "image_position": 8,
+   "image_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bdzuml-curtain-english-7-20261019.png?v=1794037041",
+   "source_filename": "bdzuml-curtain-english-7-20261019.png",
+   "note": "文件名含bdzuml但OCR未命中，请人工复核"
+  }
+ ]
+}

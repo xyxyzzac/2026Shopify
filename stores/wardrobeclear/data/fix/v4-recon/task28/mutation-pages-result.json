@@ -1,0 +1,54 @@
+[
+ {
+  "handle": "return-policy",
+  "page": {
+   "id": "gid://shopify/Page/167011713257",
+   "handle": "return-policy",
+   "title": "Return Policy",
+   "isPublished": true,
+   "updatedAt": "2026-11-10T10:39:17Z"
+  },
+  "userErrors": [],
+  "expectedSha": "6ea0ad04eff63f4281cde2a7500f2233dc5d5d4b969c23d9f9fad73277847f1e",
+  "expectedLen": 2932
+ },
+ {
+  "handle": "shipping-policy",
+  "page": {
+   "id": "gid://shopify/Page/167011746025",
+   "handle": "shipping-policy",
+   "title": "Shipping Policy",
+   "isPublished": true,
+   "updatedAt": "2026-11-10T10:39:17Z"
+  },
+  "userErrors": [],
+  "expectedSha": "2c317cafb5a69f1f33c936601780a06420b3f061e3abc9e6bb43ea9246a540bf",
+  "expectedLen": 3119
+ },
+ {
+  "handle": "faq",
+  "page": {
+   "id": "gid://shopify/Page/166767722729",
+   "handle": "faq",
+   "title": "FAQ",
+   "isPublished": true,
+   "updatedAt": "2026-11-10T10:39:17Z"
+  },
+  "userErrors": [],
+  "expectedSha": "f59b665b88e049296a43ae981b947cd8a53ac0101f99b0bd01bdd2b8be3291a6",
+  "expectedLen": 2688
+ },
+ {
+  "handle": "terms-of-service",
+  "page": {
+   "id": "gid://shopify/Page/167011516649",
+   "handle": "terms-of-service",
+   "title": "Terms of Service",
+   "isPublished": true,
+   "updatedAt": "2026-11-10T10:39:18Z"
+  },
+  "userErrors": [],
+  "expectedSha": "6e8c6a4299c1044be85bbfe330fff235c478ec0398378e834b7f14302d5af6c9",
+  "expectedLen": 7880
+ }
+]

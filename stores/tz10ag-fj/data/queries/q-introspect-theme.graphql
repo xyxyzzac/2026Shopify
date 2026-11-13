@@ -1,0 +1,7 @@
+{
+  m: __type(name: "Mutation") { fields { name } }
+  A: __type(name: "OnlineStoreThemeFilesUpsertFileInput") { inputFields { name type { kind name ofType { kind name } } } }
+  B: __type(name: "OnlineStoreThemeFileBodyInput") { inputFields { name type { kind name ofType { kind name } } } }
+  C: __type(name: "OnlineStoreThemeFilesUpsertPayload") { fields { name type { kind name ofType { kind name } } } }
+  D: __type(name: "ThemeDuplicatePayload") { fields { name type { kind name ofType { kind name } } } }
+}

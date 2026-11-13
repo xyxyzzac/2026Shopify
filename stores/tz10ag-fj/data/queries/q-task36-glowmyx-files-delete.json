@@ -1,0 +1,41 @@
+{
+ "ids": [
+  "gid://shopify/MediaImage/47024079896664",
+  "gid://shopify/MediaImage/47024083763288",
+  "gid://shopify/MediaImage/47024084779096"
+ ],
+ "before": {
+  "nodes": [
+   {
+    "id": "gid://shopify/MediaImage/47024079896664",
+    "fileStatus": "READY",
+    "alt": "Glowmyx logo"
+   },
+   {
+    "id": "gid://shopify/MediaImage/47024083763288",
+    "fileStatus": "READY",
+    "alt": "Glowmyx favicon"
+   },
+   {
+    "id": "gid://shopify/MediaImage/47024084779096",
+    "fileStatus": "READY",
+    "alt": "Glowmyx logo (black)"
+   }
+  ]
+ },
+ "mutation": {
+  "deletedFileIds": [
+   "gid://shopify/MediaImage/47024079896664",
+   "gid://shopify/MediaImage/47024083763288",
+   "gid://shopify/MediaImage/47024084779096"
+  ],
+  "userErrors": []
+ },
+ "after": {
+  "nodes": [
+   null,
+   null,
+   null
+  ]
+ }
+}

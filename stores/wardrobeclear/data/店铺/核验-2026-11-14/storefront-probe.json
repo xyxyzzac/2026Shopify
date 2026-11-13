@@ -1,0 +1,328 @@
+{
+  "fetchedAt": "2026-11-13T17:54:17.295Z",
+  "base": "https://wardrobeclear.com",
+  "steps": {
+    "root": {
+      "status": 200,
+      "location": null,
+      "finalHost": "https://wardrobeclear.com/?cb=1794592457296",
+      "title": "\n      wardrobeclear\n",
+      "isPasswordPage": false,
+      "hasAddToCart": false,
+      "server": "cloudflare",
+      "ms": 278
+    },
+    "passwordPage": {
+      "status": 302,
+      "title": null
+    },
+    "productsJson": {
+      "status": 200,
+      "count": 35,
+      "titles": [
+        "4-Packs Men's Tactical Sport Pants Soft Shell Fleece Cargo Trousers",
+        "4-Packs Men's Windproof & Warm Tactical Cargo Pants for Outdoors",
+        "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+        "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants(Thickened version)",
+        "Men’s leopard-print casual trousers with side pockets, lightweight and breathable soft fabric, loose comfortable casual sweatpants",
+        "Lifestyle Beater True to Size Soft Fit Everyday",
+        "Men's Tactical Cargo Pants 4-Pack",
+        "Men's Cotton Waffle-Knit Henley Thermal Shirt",
+        "Men's Solid Polo Shirt & Drawstring Waist Shorts Set",
+        "Men's Knitted Half-Zip Fitted Polo Neck Sweater",
+        "Oversized Vintage Washed Cotton Tees & Sleeveless Vests",
+        "Men's Dry Fit Moisture-Wicking Fabric Polo Collar Shirt Menswear Stylish Ribbed Sleeve",
+        "Men's Zip-Up Hoodie & Drawstring Sweatpants Set, 2-Piece",
+        "Premium Crew Neck T‐Shirt",
+        "Slim Fit Crewneck Tees 3 Pack",
+        "(3-Pack)Vintage Acid Wash Cotton Elastic Drawstring Pocket Casual Athletic Unisex Shorts",
+        "Slim Fit White and Black Tees Crewneck",
+        "(4-Pack)Summer Casual Elastic Waist Drawstring Wide Leg Breathable Pants",
+        "Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits",
+        "athletic shorts lightweight moisture wicking with zipper pockets",
+        "Premium Ultra-Soft Cotton Fitted Tank",
+        "Summervibes Men's Cotton Crew Neck T-Shirt Set - 5 Pack",
+        "Men's Crew Neck Cotton Short Sleeve Tees",
+        "Womens Strapless Front Closure Bra Push Up Padded Add Cup Non Slip Wireless Supportive  Seamless Comfortable Tube Jelly Bra A B C Cup#SummerVibe",
+        "Men's 5-Pack Quick-Dry Athletic Shorts",
+        "Enchante Floral Lace Plus Size Minimizer Bra",
+        "Men's Cotton Blend Hoodie Long Sleeve Regular Fit",
+        "(3-pack)Unisex Acid Wash Tank Top - Vintage Cotton Tee",
+        "4-Pack Oversized Cotton T-Shirts, Unisex",
+        "Cotton 2-Piece All-Over Leopard Print Streetwear Set",
+        "Men's Solid Pocket Lightweight Breathable Casual Workout Shorts",
+        "Oversized Unisex Vintage Heavyweight Cotton T-Shirts",
+        "Oversized Thermal Fleece Drawstring Winter Daily Mens Sweatpants",
+        "(4-pack)Men’s Casual Sweat Stretchable Breathable Knee-Length Shorts",
+        "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants"
+      ],
+      "variantsTotal": 2301
+    },
+    "chosenVariant": {
+      "product": "4-Packs Men's Tactical Sport Pants Soft Shell Fleece Cargo Trousers",
+      "handle": "homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878",
+      "id": 67879905067241,
+      "title": "Default Title",
+      "price": "23.98",
+      "sku": null,
+      "available": true
+    },
+    "cartAdd": {
+      "status": 200,
+      "cookie": "_shopify_essential=:AaHWC8ouAAEADsptBZ_U3skhgPVeSNNGyJ85k-aE38dVeOKWqFHSEYsgjDtH19inSM14V5cA1F2nYkYKVRuChLu_beI:; _shopify_analytics=:AaHWC8o0AAEAdVK6CJhyUoxMBsFjH7K9RbKs4j9xa7lHbx-Dg4QCuuzRNy5-RJUMQUzuDtjV5eJgZWpgduDAsHh7_vI:; _shopify_marketing=:AaHWC8o0AAEAYZqbE399lBFZQo1Cwzqytje_wFwGCT_4Enom6Jg78qK1e3ajNKU2-fY3FKLccgrByUwk2_qSH0CJcxw:; _shopify_cmp=3.AMPS_HK_f_f_asyz72CJRVGYoPKqArpuTA; cart=hWNJ6lBXAMNUDbPdjQB15TCW%3Fkey%3D8e56669b10fe141fe66ae7e072a68897; cart_currency=USD",
+      "body": "{\"items\":[{\"id\":67879905067241,\"properties\":{},\"quantity\":1,\"variant_id\":67879905067241,\"key\":\"67879905067241:2162755bb89df89937c25967fdec6aae\",\"title\":\"4-Packs Men's Tactical Sport Pants Soft Shell Fleece Cargo Trousers\",\"product_title\":\"4-Packs Men's Tactical Sport Pants Soft Shell Fleece Cargo Trousers\",\"variant_title\":null,\"price\":2398,\"original_price\":2398,\"discounted_price\":2398,\"line_price\":2398,\"original_line_price\":2398,\"presentment_price\":23.98,\"total_discount\":0,\"discounts\":[],\"sku\":null,\"grams\":0,\"vendor\":\"mysite\",\"taxable\":true,\"product_id\":15455001444585,\"product_has_only_default_variant\":true,\"gift_card\":false,\"final_price\":2398,\"final_line_price\":2398,\"url\":\"/products/homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878?variant=67879905067241\",\"featured_image\":{\"alt\":\"4-Packs Men's Tactical Sport Pants Soft Shell Fleece Cargo Trousers\",\"aspect_ratio\":1.0,\"height\":800,\"url\":\"https://cdn.shopify.com/s/files/1/0852/5260/4137/files/13a90fa72dd3091c7644d63399c382b4.webp?v=1793938046\",\"width\":800},\"image\":\"https://cdn.shopify.com/s/files/1/0852/5260/4137/files/13a90fa72dd3091c7644d63399c382b4.webp?v=1793938046\",\"handle\":\"homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878\",\"requires_shipping\":true,\"product_type\":\"all-products\",\"untranslated_product_title\":\"4-Packs Men's Tactical Sport Pants Soft Shell Fleece Cargo Trousers\",\"product_description\":\"\",\"untranslated_variant_title\":null,\"variant_options\":[\""
+    },
+    "cartJs": {
+      "status": 200,
+      "json": {
+        "token": "hWNJ6lBXAMNUDbPdjQB15TCW?key=8e56669b10fe141fe66ae7e072a68897",
+        "note": "",
+        "attributes": {},
+        "original_total_price": 2398,
+        "total_price": 2398,
+        "total_discount": 0,
+        "total_weight": 0,
+        "item_count": 1,
+        "items": [
+          {
+            "id": 67879905067241,
+            "properties": {},
+            "quantity": 1,
+            "variant_id": 67879905067241,
+            "key": "67879905067241:2162755bb89df89937c25967fdec6aae",
+            "title": "4-Packs Men&#39;s Tactical Sport Pants Soft Shell Fleece Cargo Trousers",
+            "price": 2398,
+            "original_price": 2398,
+            "presentment_price": 23.98,
+            "discounted_price": 2398,
+            "line_price": 2398,
+            "original_line_price": 2398,
+            "total_discount": 0,
+            "discounts": [],
+            "sku": null,
+            "grams": 0,
+            "vendor": "mysite",
+            "taxable": true,
+            "product_id": 15455001444585,
+            "product_has_only_default_variant": true,
+            "gift_card": false,
+            "final_price": 2398,
+            "final_line_price": 2398,
+            "url": "/products/homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878?variant=67879905067241",
+            "featured_image": {
+              "aspect_ratio": 1,
+              "alt": "4-Packs Men's Tactical Sport Pants Soft Shell Fleece Cargo Trousers",
+              "height": 800,
+              "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/13a90fa72dd3091c7644d63399c382b4.webp?v=1793938046",
+              "width": 800
+            },
+            "image": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/13a90fa72dd3091c7644d63399c382b4.webp?v=1793938046",
+            "handle": "homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878",
+            "requires_shipping": true,
+            "product_type": "all-products",
+            "product_title": "4-Packs Men's Tactical Sport Pants Soft Shell Fleece Cargo Trousers",
+            "product_description": "",
+            "variant_title": null,
+            "variant_options": [
+              "Default Title"
+            ],
+            "options_with_values": [
+              {
+                "name": "Title",
+                "value": "Default Title"
+              }
+            ],
+            "line_level_discount_allocations": [],
+            "line_level_total_discount": 0,
+            "quantity_rule": {
+              "min": 1,
+              "max": null,
+              "increment": 1
+            },
+            "has_components": false
+          }
+        ],
+        "requires_shipping": true,
+        "currency": "USD",
+        "items_subtotal_price": 2398,
+        "cart_level_discount_applications": [],
+        "discount_codes": []
+      }
+    },
+    "shippingRatesUnder30": {
+      "US-under30": {
+        "status": 200,
+        "json": {
+          "shipping_rates": [
+            {
+              "name": "Express",
+              "presentment_name": "Express",
+              "code": "Express",
+              "price": "6.99",
+              "markup": "0.00",
+              "source": "shopify",
+              "delivery_date": null,
+              "delivery_range": null,
+              "delivery_days": [
+                10,
+                17
+              ],
+              "compare_price": null,
+              "phone_required": false,
+              "currency": "USD",
+              "carrier_identifier": null,
+              "delivery_category": null,
+              "using_merchant_account": null,
+              "carrier_service_id": null,
+              "description": "",
+              "additional_data": null,
+              "incoterm": null,
+              "api_client_id": null,
+              "requested_fulfillment_service_id": null,
+              "shipment_options": null,
+              "charge_items": null,
+              "has_restrictions": null,
+              "rating_classification": null,
+              "accepts_instructions": false,
+              "metafields": null
+            }
+          ]
+        }
+      },
+      "DE-under30": {
+        "status": 429,
+        "json": null,
+        "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Verifying your connection...</title>\n\n    <style type=\"text/css\">\n        *{box-sizing:border-box;margin:0;padding:0}html{font-family:\"Helvetic"
+      },
+      "GB-under30": {
+        "status": 429,
+        "json": null,
+        "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Verifying your connection...</title>\n\n    <style type=\"text/css\">\n        *{box-sizing:border-box;margin:0;padding:0}html{font-family:\"Helvetic"
+      },
+      "CA-under30": {
+        "status": 429,
+        "json": null,
+        "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Verifying your connection...</title>\n\n    <style type=\"text/css\">\n        *{box-sizing:border-box;margin:0;padding:0}html{font-family:\"Helvetic"
+      }
+    },
+    "cartJsOver30": {
+      "quantitySet": 2,
+      "status": 429,
+      "json": null
+    },
+    "shippingRatesOver30_US-under30": {
+      "status": 200,
+      "json": {
+        "shipping_rates": [
+          {
+            "name": "Express",
+            "presentment_name": "Express",
+            "code": "Express",
+            "price": "6.99",
+            "markup": "0.00",
+            "source": "shopify",
+            "delivery_date": null,
+            "delivery_range": null,
+            "delivery_days": [
+              10,
+              17
+            ],
+            "compare_price": null,
+            "phone_required": false,
+            "currency": "USD",
+            "carrier_identifier": null,
+            "delivery_category": null,
+            "using_merchant_account": null,
+            "carrier_service_id": null,
+            "description": "",
+            "additional_data": null,
+            "incoterm": null,
+            "api_client_id": null,
+            "requested_fulfillment_service_id": null,
+            "shipment_options": null,
+            "charge_items": null,
+            "has_restrictions": null,
+            "rating_classification": null,
+            "accepts_instructions": false,
+            "metafields": null
+          }
+        ]
+      }
+    },
+    "shippingRatesOver30_DE-under30": {
+      "status": 429,
+      "json": null
+    },
+    "checkoutRedirect": {
+      "status": 302,
+      "location": "https://wardrobeclear.com/checkouts/cn/hWNJ6lBXAMNUDbPdjQB15TCW/en-hk?_r=AQABPYw_HK4nWa32nozpsuX1eOIcF2ZyKGzoVhs983P_868Ph7Xv",
+      "ms": 148
+    },
+    "checkoutPage": {
+      "url": "https://wardrobeclear.com/checkouts/cn/hWNJ6lBXAMNUDbPdjQB15TCW/en-hk?_r=AQABPYw_HK4nWa32nozpsuX1eOIcF2ZyKGzoVhs983P_868Ph7Xv",
+      "status": 403,
+      "finalLocation": null,
+      "title": null,
+      "bytes": 51,
+      "paymentHints": []
+    },
+    "pages": {
+      "/policies/shipping-policy": {
+        "status": 429,
+        "location": null,
+        "textLen": 0,
+        "text": "",
+        "title": "Verifying your connection..."
+      },
+      "/policies/refund-policy": {
+        "status": 200,
+        "location": null,
+        "textLen": 2714,
+        "text": "Mix and Match Home Refund policy Refund policy WardrobeClear is a brand operated by Winway International Trade Co., Limited. In this policy, \"we\", \"us\" and \"our\" refer to WardrobeClear as operated by Winway International Trade Co., Limited. This policy applies to all orders placed on this website. We want every order to work out. If it does not, you may return eligible items for a refund within 30 days of receiving your order. 1. Return Window You can request a return and refund within 30 days of receiving your order. Requests received more than 30 days after delivery cannot be accepted. This does not affect your statutory rights. 2. Return Eligibility To be eligible for a refund, items must be: unused and unworn, in the same condition that you received them; in their original packaging, with all tags still attached; returned with your order number or order confirmation. 3. How to Start a Return Email support@wardrobeclear.com with your order number and the reason for your return. We reply within 1 business day , Monday to Friday, with the return address and instructions. Please do not ship items back before receiving our confirmation. 4. Return Shipping If the return is due to a reason on your side (for example, you changed your mind or ordered the wrong size), you are responsible for the return shipping cost. The cost is the actual amount charged by the carrier you choose. If the item arrived damaged, defective or incorrect, we cover the return shipping cost. Email us a photo of the item and we will arrange a replacement or a full refund — in these cases we may not require the item to be returned. 5. Refund Timing Once we receive your returned item, we will issue your refund within 10 business days . Refunds are issued to the original payment method only. Your bank or card issuer may need another 3–5 business days to post the credit to your statement. 6. Partial Refunds If you ordered multiple items and only part of your order is damaged or defective, we may issue a partial refund for the affected item(s). You can always choose to return the item(s) for a full refund instead. 7. Items Not Eligible for Refund Gift cards Final sale items Customized or personalized products 8. Late or Missing Refunds If your refund has not appeared after the times above, first check your bank account, then contact your card issuer — posting times vary. If it still has not appeared, email support@wardrobeclear.com and we will investigate. 9. Shipping Costs and Duties Shipping rates, free shipping thresholds and duties are set out in our Shipping Policy . 10. Contact Questions about a return or refund? Email support@wardrobeclear.com and we will reply within 1 business day on weekdays.",
+        "title": "\n      Refund policy\n &ndash; wardrobeclear"
+      },
+      "/policies/terms-of-service": {
+        "status": 200,
+        "location": null,
+        "textLen": 4417,
+        "text": "Mix and Match Home Terms of service Terms of service WardrobeClear is a brand operated by Winway International Trade Co., Limited. In this policy, \"we\", \"us\" and \"our\" refer to WardrobeClear as operated by Winway International Trade Co., Limited. This policy applies to all orders placed on this website. These Terms and Conditions govern your access to this website and every order you place with us. By using this website or placing an order, you accept these Terms. If you do not agree with any part of them, please do not use the website or place an order. Contents 1. About These Terms 2. Contract and Order Acceptance 3. Pricing and Payment 4. Delivery 5. Returns and Refunds 6. Intellectual Property 7. Limitation of Liability 8. Indemnification 9. Governing Law 10. Changes to These Terms 11. Contact Information 1. About These Terms These Terms and Conditions (\"Terms\") apply to your use of this website and to all orders placed through it. They form a legal agreement between you and us. Please read them carefully before placing an order. 2. Contract and Order Acceptance Orders placed through this website are offers to purchase. A contract is formed only when we send you an order confirmation email (or dispatch your order, if earlier). We may refuse or cancel an order before dispatch — for example where the product is unavailable, the price or description contains an error, or our payment or fraud checks raise concerns. If we cancel an order after payment has been taken, we will refund the amount paid in full. 3. Pricing and Payment All prices on this website are shown in US dollars (USD) and include applicable duties and taxes unless stated otherwise. The total price, including shipping, is displayed at checkout before you pay. We may change prices at any time, but changes do not affect orders we have already confirmed. Payment is processed by our payment providers. By placing an order, you authorise us to charge your selected payment method for the total amount. The payment methods available to you are shown at checkout. 4. Delivery Orders are processed within 3 business days. Delivery times, shipping rates, destinations, tracking and duties are set out in our Shipping Policy . 5. Returns and Refunds You may return eligible items within 30 days of delivery for a refund. Eligibility, return shipping, refund timing and exceptions are set out in our Return & Refund Policy . This does not affect your statutory rights. 6. Intellectual Property All content on this website is owned by us or used under licence and is protected by copyright, trademark and other intellectual property laws. You may not use our trademarks or content without our prior written permission. For full details, see our Intellectual Property Rights Policy . 7. Limitation of Liability To the maximum extent permitted by law, we shall not be liable for any direct, indirect, incidental, consequential or punitive damages arising out of or in connection with your use of our website or the purchase of products from us, including loss of profits, data or other intangible losses. Nothing in these Terms limits any liability that cannot be limited under applicable law, or any statutory rights you have as a consumer. 8. Indemnification You agree to indemnify, defend and hold harmless WardrobeClear, Winway International Trade Co., Limited, their affiliates and their respective officers, directors, employees and agents from any claims, liabilities, damages, costs and expenses, including reasonable legal fees, arising from your use of this website or your breach of these Terms. 9. Governing Law These Terms and any dispute or claim arising out of or in connection with them are governed by the laws of the Hong Kong Special Administrative Region. Nothing in this section affects any mandatory consumer protection rights available to you under the law of your country of residence. 10. Changes to These Terms We reserve the right to amend or update these Terms at any time. Any changes will be published on this page and apply to orders placed after publication. We recommend reviewing these Terms regularly. 11. Contact Information If you have any questions about these Terms, email support@wardrobeclear.com . We reply within 1 business day on weekdays. Company Information Winway International Trade Co., Limited Unit 903E, 9/F., Cameron Commercial Centre, 458-468 Hennessy Road, Causeway Bay, Hong Kong",
+        "title": "\n      Terms of service\n &ndash; wardrobeclear"
+      },
+      "/policies/privacy-policy": {
+        "status": 200,
+        "location": null,
+        "textLen": 16345,
+        "text": "Mix and Match Home Privacy policy Privacy policy Last updated: November 9, 2026 wardrobeclear operates this store and website, including all related information, content, features, tools, products and services, in order to provide you, the customer, with a curated shopping experience (the \"Services\"). wardrobeclear is powered by Shopify, which enables us to provide the Services to you. This Privacy Policy describes how we collect, use, and disclose your personal information when you visit, use, or make a purchase or other transaction using the Services or otherwise communicate with us. If there is a conflict between our Terms of Service and this Privacy Policy, this Privacy Policy controls with respect to the collection, processing, and disclosure of your personal information. Please read this Privacy Policy carefully. By using and accessing any of the Services, you acknowledge that you have read this Privacy Policy and understand the collection, use, and disclosure of your information as described in this Privacy Policy. Personal Information We Collect or Process When we use the term \"personal information,\" we are referring to information that identifies or can reasonably be linked to you or another person. Personal information does not include information that is collected anonymously or that has been de-identified, so that it cannot identify or be reasonably linked to you. We may collect or process the following categories of personal information, including inferences drawn from this personal information, depending on how you interact with the Services, where you live, and as permitted or required by applicable law: Contact details including your name, address, billing address, shipping address, phone number, and email address. Financial information including credit card, debit card, and financial account numbers, payment card information, financial account information, transaction details, form of payment, payment confirmation and other payment details. Account information including your username, password, security questions, preferences and settings. Transaction information including the items you view, put in your cart, add to your wishlist, or purchase, return, exchange or cancel and your past transactions. Communications with us including the information you include in communications with us, for example, when sending a customer support inquiry. Device information including information about your device, browser, or network connection, your IP address, and other unique identifiers. Usage information including information regarding your interaction with the Services, including how and when you interact with or navigate the Services. Personal Information Sources We may collect personal information from the following sources: Directly from you including when you create an account, visit or use the Services, communicate with us, or otherwise provide us with your personal information; Automatically through the Services including from your device when you use our products or services or visit our websites, and through the use of cookies and similar technologies; From our service providers including when we engage them to enable certain technology and when they collect or process your personal information on our behalf; From our partners or other third parties. How We Use Your Personal Information Depending on how you interact with us or which of the Services you use, we may use personal information for the following purposes: Provide, Tailor, and Improve the Services. We use your personal information to provide you with the Services, including to perform our contract with you, to process your payments, to fulfill your orders, to remember your preferences and items you are interested in, to send notifications to you related to your account, to process purchases, returns, exchanges or other transactions, to create, maintain and otherwise manage your account, to arrange for shipping, to facilitate any returns and exchanges, to enable you to post reviews, and to create a customized shopping experience for you, such as recommending products related to your purchases. This may include using your personal information to better tailor and improve the Services. Marketing and Advertising. We use your personal information for marketing and promotional purposes, such as to send marketing, advertising and promotional communications by email, text message or postal mail, and to show you online advertisements for products or services on the Services or other websites, including based on items you previously have purchased or added to your cart and other activity on the Services. Security and Fraud Prevention. We use your personal information to authenticate your account, to provide a secure payment and shopping experience, detect, investigate or take action regarding possible fraudulent, illegal, unsafe, or malicious activity, protect public safety, and to secure our services. If you choose to use the Services and register an account, you are responsible for keeping your account credentials safe. We highly recommend that you do not share your username, password or other access details with anyone else. Communicating with You. We use your personal information to provide you with customer support, to be responsive to you, to provide effective services to you and to maintain our business relationship with you. Legal Reasons. We use your personal information to comply with applicable law or respond to valid legal process, including requests from law enforcement or government agencies, to investigate or participate in civil discovery, potential or actual litigation, or other adversarial legal proceedings, and to enforce or investigate potential violations of our terms or policies. How We Disclose Personal Information In certain circumstances, we may disclose your personal information to third parties for legitimate purposes subject to this Privacy Policy. Such circumstances may include: With Shopify, ven",
+        "title": "\n      Privacy policy\n &ndash; wardrobeclear"
+      },
+      "/pages/shipping-policy": {
+        "status": 200,
+        "location": null,
+        "textLen": 2267,
+        "text": "Shipping Policy WardrobeClear ships worldwide from our warehouse in China. Wherever you are, we aim to deliver your order with the same care — the exact list of destination countries available is shown at checkout. 1. Worldwide Shipping We ship worldwide. The exact list of available destination countries is shown at checkout. All orders are dispatched from our warehouse in China by international air express . 2. Processing Time Orders are processed within 3 business days of being placed. Once your order leaves our warehouse, you will receive a shipping confirmation email. 3. Shipping Rates We offer one shipping service: Express . The rate is based on your order total. Currency Express shipping Free shipping threshold USD $6.99 $30.00 EUR €6.49 €27.49 GBP £5.49 £23.49 CAD C$9.49 C$40.99 Amounts in currencies other than the store currency are approximate and are converted at checkout. Orders are charged in USD at checkout. The exact rate for your address is shown before you pay. 4. Delivery Time Orders are delivered within 10–17 business days after dispatch. Delivery times may vary due to customs processing and local postal services in the destination country. 5. Shipping Method All orders are dispatched from our warehouse in China by international air express . We offer one shipping service: Express. 6. Tracking Once your order has been dispatched, you will receive a shipping confirmation email. If your tracking information has not updated for more than 7 business days, email us and we will check with the carrier. 7. Duties and Import Taxes All prices include applicable duties and taxes. You will not be asked to pay any additional fees on delivery. If a carrier ever asks you for such a charge, pay it and email support@wardrobeclear.com — we will reimburse it. 8. Delays Although we aim to meet our delivery estimates, delays caused by weather, natural disasters, customs, public health emergencies (such as the COVID-19 pandemic), or other factors beyond our control may occur. We ask for your understanding during these times, and you can always email us for a status update. 9. Contact If you have any questions about your order or our shipping policy, email support@wardrobeclear.com . We reply within 1 business day, Monday to Friday.",
+        "title": "\n      Shipping Policy\n &ndash; wardrobeclear"
+      },
+      "/pages/contact": {
+        "status": 301,
+        "location": "/pages/contact-us?cb=1794592495254",
+        "textLen": 0,
+        "text": "",
+        "title": null
+      },
+      "/pages/refund-policy": {
+        "status": 404,
+        "location": null,
+        "textLen": 0,
+        "text": "",
+        "title": "\n      404 Not Found\n &ndash; wardrobeclear"
+      },
+      "/pages/faq": {
+        "status": 301,
+        "location": "/pages/contact-us?cb=1794592497012",
+        "textLen": 0,
+        "text": "",
+        "title": null
+      }
+    }
+  }
+}

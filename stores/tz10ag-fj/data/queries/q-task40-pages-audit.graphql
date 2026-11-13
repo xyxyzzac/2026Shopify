@@ -1,0 +1,1 @@
+{ pages(first: 50) { nodes { id handle title isPublished body updatedAt } } }
