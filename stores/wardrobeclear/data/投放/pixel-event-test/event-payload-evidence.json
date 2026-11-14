@@ -1,0 +1,426 @@
+{
+ "Pageview@2026-11-14T17:36:11.767Z": {
+  "ts": "2026-11-14T17:36:11.767Z",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/shopify_pixel",
+  "event": "Pageview",
+  "event_id": "sh-db218d89-577B-4498-29C2-4AD6FEC6CFEF",
+  "message_id": "messageId-1794677771762-1269110926173-DBS9BFJC77U80KC0LM40",
+  "properties": {},
+  "partner": "Shopify",
+  "signal_diagnostic_labels": {
+   "raw_email": {
+    "label": "missing"
+   },
+   "raw_auto_email": {
+    "label": "missing"
+   },
+   "raw_phone": {
+    "label": "missing"
+   },
+   "raw_auto_phone": {
+    "label": "missing"
+   },
+   "hashed_email": {
+    "label": "missing"
+   },
+   "hashed_phone": {
+    "label": "missing"
+   },
+   "raw_eb_email": {
+    "label": "missing"
+   },
+   "raw_eb_phone": {
+    "label": "missing"
+   },
+   "hashed_eb_email": {
+    "label": "missing"
+   },
+   "hashed_eb_phone": {
+    "label": "missing"
+   }
+  },
+  "_inspection": {
+   "vids": "76936273,77390321"
+  },
+  "context_user": {
+   "anonymous_id": "01M7DJ33FCVPR591PPQ5VC0RPC_.tt.0.1794677771759",
+   "external_id": "fd27a95c-dbda-4664-8ba9-646ab2729f0c"
+  },
+  "context_ad": {
+   "sdk_env": "external",
+   "jsb_status": 2
+  },
+  "context_device": {
+   "platform": "pc"
+  },
+  "context_library": {
+   "name": "pixel.js",
+   "version": "2.2.0"
+  },
+  "context_page": {
+   "url": "https://wardrobeclear.com/?cbt=1794677769907",
+   "referrer": "",
+   "load_progress": "-1"
+  }
+ },
+ "Pageview@2026-11-14T17:36:21.063Z": {
+  "ts": "2026-11-14T17:36:21.063Z",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/shopify_pixel",
+  "event": "Pageview",
+  "event_id": "sh-db21af49-139C-45EF-6EA3-9ED8C0CD1CB0",
+  "message_id": "messageId-1794677781055-7023347841971-DBS9BFJC77U80KC0LM40",
+  "properties": {},
+  "partner": "Shopify",
+  "signal_diagnostic_labels": {
+   "raw_email": {
+    "label": "missing"
+   },
+   "raw_auto_email": {
+    "label": "missing"
+   },
+   "raw_phone": {
+    "label": "missing"
+   },
+   "raw_auto_phone": {
+    "label": "missing"
+   },
+   "hashed_email": {
+    "label": "missing"
+   },
+   "hashed_phone": {
+    "label": "missing"
+   },
+   "raw_eb_email": {
+    "label": "missing"
+   },
+   "raw_eb_phone": {
+    "label": "missing"
+   },
+   "hashed_eb_email": {
+    "label": "missing"
+   },
+   "hashed_eb_phone": {
+    "label": "missing"
+   }
+  },
+  "_inspection": {
+   "vids": "76936273,77390321"
+  },
+  "context_user": {
+   "anonymous_id": "01M7DJ33FCVPR591PPQ5VC0RPC_.tt.0.1794677771759",
+   "external_id": "fd27a95c-dbda-4664-8ba9-646ab2729f0c"
+  },
+  "context_ad": {
+   "sdk_env": "external",
+   "jsb_status": 2
+  },
+  "context_device": {
+   "platform": "pc"
+  },
+  "context_library": {
+   "name": "pixel.js",
+   "version": "2.2.0"
+  },
+  "context_page": {
+   "url": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+   "referrer": "",
+   "load_progress": "-1"
+  }
+ },
+ "ViewContent@2026-11-14T17:36:21.070Z": {
+  "ts": "2026-11-14T17:36:21.070Z",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/shopify_pixel",
+  "event": "ViewContent",
+  "event_id": "sh-db21af56-3CDA-498A-36E7-E57D0D200F58",
+  "message_id": "messageId-1794677781065-5346553598562-DBS9BFJC77U80KC0LM40",
+  "properties": {
+   "content_id": "15454997283049",
+   "content_type": "product_group",
+   "content_name": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants - Rose red + navy blue + light gray + black / XXS",
+   "price": "25.60",
+   "currency": "USD",
+   "content_category": "all-products",
+   "brand": "mysite"
+  },
+  "partner": "Shopify",
+  "signal_diagnostic_labels": {
+   "raw_email": {
+    "label": "missing"
+   },
+   "raw_auto_email": {
+    "label": "missing"
+   },
+   "raw_phone": {
+    "label": "missing"
+   },
+   "raw_auto_phone": {
+    "label": "missing"
+   },
+   "hashed_email": {
+    "label": "missing"
+   },
+   "hashed_phone": {
+    "label": "missing"
+   },
+   "raw_eb_email": {
+    "label": "missing"
+   },
+   "raw_eb_phone": {
+    "label": "missing"
+   },
+   "hashed_eb_email": {
+    "label": "missing"
+   },
+   "hashed_eb_phone": {
+    "label": "missing"
+   }
+  },
+  "_inspection": {
+   "vids": "76936273,77390321"
+  },
+  "context_user": {
+   "anonymous_id": "01M7DJ33FCVPR591PPQ5VC0RPC_.tt.0.1794677771759",
+   "external_id": "fd27a95c-dbda-4664-8ba9-646ab2729f0c"
+  },
+  "context_ad": {
+   "sdk_env": "external",
+   "jsb_status": 2
+  },
+  "context_device": {
+   "platform": "pc"
+  },
+  "context_library": {
+   "name": "pixel.js",
+   "version": "2.2.0"
+  },
+  "context_page": {
+   "url": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+   "referrer": "",
+   "load_progress": "-1"
+  }
+ },
+ "AddToCart@2026-11-14T17:36:29.429Z": {
+  "ts": "2026-11-14T17:36:29.429Z",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/shopify_pixel",
+  "event": "AddToCart",
+  "event_id": "sh-db21fa12-858B-4BC5-9F9A-CC5BFD3CF3A9",
+  "message_id": "messageId-1794677789425-2195166708741-DBS9BFJC77U80KC0LM40",
+  "properties": {
+   "content_id": "15454997283049",
+   "content_type": "product_group",
+   "content_name": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants - Rose red + navy blue + light gray + black / XXS",
+   "price": "25.60",
+   "currency": "USD",
+   "content_category": "all-products",
+   "brand": "mysite",
+   "quantity": 1
+  },
+  "partner": "Shopify",
+  "signal_diagnostic_labels": {
+   "raw_email": {
+    "label": "missing"
+   },
+   "raw_auto_email": {
+    "label": "missing"
+   },
+   "raw_phone": {
+    "label": "missing"
+   },
+   "raw_auto_phone": {
+    "label": "missing"
+   },
+   "hashed_email": {
+    "label": "missing"
+   },
+   "hashed_phone": {
+    "label": "missing"
+   },
+   "raw_eb_email": {
+    "label": "missing"
+   },
+   "raw_eb_phone": {
+    "label": "missing"
+   },
+   "hashed_eb_email": {
+    "label": "missing"
+   },
+   "hashed_eb_phone": {
+    "label": "missing"
+   }
+  },
+  "_inspection": {
+   "vids": "76936273,77390321"
+  },
+  "context_user": {
+   "anonymous_id": "01M7DJ33FCVPR591PPQ5VC0RPC_.tt.0.1794677771759",
+   "external_id": "fd27a95c-dbda-4664-8ba9-646ab2729f0c"
+  },
+  "context_ad": {
+   "sdk_env": "external",
+   "jsb_status": 2
+  },
+  "context_device": {
+   "platform": "pc"
+  },
+  "context_library": {
+   "name": "pixel.js",
+   "version": "2.2.0"
+  },
+  "context_page": {
+   "url": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants?variant=67879803814121",
+   "referrer": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+   "load_progress": "-1"
+  }
+ },
+ "Pageview@2026-11-14T17:36:42.724Z": {
+  "ts": "2026-11-14T17:36:42.724Z",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/shopify_pixel",
+  "event": "Pageview",
+  "event_id": "sh-db221659-411E-442B-A737-31A015DDF603",
+  "message_id": "messageId-1794677802717-1973931985977-DBS9BFJC77U80KC0LM40",
+  "properties": {},
+  "partner": "Shopify",
+  "signal_diagnostic_labels": {
+   "raw_email": {
+    "label": "missing"
+   },
+   "raw_auto_email": {
+    "label": "missing"
+   },
+   "raw_phone": {
+    "label": "missing"
+   },
+   "raw_auto_phone": {
+    "label": "missing"
+   },
+   "hashed_email": {
+    "label": "missing"
+   },
+   "hashed_phone": {
+    "label": "missing"
+   },
+   "raw_eb_email": {
+    "label": "missing"
+   },
+   "raw_eb_phone": {
+    "label": "missing"
+   },
+   "hashed_eb_email": {
+    "label": "missing"
+   },
+   "hashed_eb_phone": {
+    "label": "missing"
+   }
+  },
+  "_inspection": {
+   "vids": "76936273,77390321"
+  },
+  "context_user": {
+   "anonymous_id": "01M7DJ33FCVPR591PPQ5VC0RPC_.tt.0.1794677771759",
+   "external_id": "fd27a95c-dbda-4664-8ba9-646ab2729f0c"
+  },
+  "context_ad": {
+   "sdk_env": "external",
+   "jsb_status": 2
+  },
+  "context_device": {
+   "platform": "pc"
+  },
+  "context_library": {
+   "name": "pixel.js",
+   "version": "2.2.0"
+  },
+  "context_page": {
+   "url": "https://wardrobeclear.com/checkouts/cn/hWNJ95IFm5MaVJe9E1X6PutQ/en-sg?_r=AQABM4TumIqKlglFEQVqCOJG_pbJ5d0KwwO5L4jTWtdKe1wthgTn",
+   "referrer": "",
+   "load_progress": "-1"
+  }
+ },
+ "InitiateCheckout@2026-11-14T17:36:42.730Z": {
+  "ts": "2026-11-14T17:36:42.730Z",
+  "status": 200,
+  "url": "https://analytics.tiktok.com/api/v2/shopify_pixel",
+  "event": "InitiateCheckout",
+  "event_id": "sh-db2216ab-2355-43F9-52C1-0FF86C57703E",
+  "message_id": "messageId-1794677802727-8311277841978-DBS9BFJC77U80KC0LM40",
+  "properties": {
+   "contents": [
+    {
+     "content_id": "15454997283049",
+     "content_type": "product_group",
+     "content_name": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+     "price": "25.60",
+     "currency": "USD",
+     "content_category": "all-products",
+     "brand": "mysite",
+     "quantity": 1
+    }
+   ],
+   "currency": "USD",
+   "quantity": 1,
+   "value": "25.60",
+   "customer_type": "returning"
+  },
+  "partner": "Shopify",
+  "signal_diagnostic_labels": {
+   "raw_email": {
+    "label": "missing"
+   },
+   "raw_auto_email": {
+    "label": "missing"
+   },
+   "raw_phone": {
+    "label": "missing"
+   },
+   "raw_auto_phone": {
+    "label": "missing"
+   },
+   "hashed_email": {
+    "label": "missing"
+   },
+   "hashed_phone": {
+    "label": "missing"
+   },
+   "raw_eb_email": {
+    "label": "missing"
+   },
+   "raw_eb_phone": {
+    "label": "missing"
+   },
+   "hashed_eb_email": {
+    "label": "missing"
+   },
+   "hashed_eb_phone": {
+    "label": "missing"
+   }
+  },
+  "_inspection": {
+   "vids": "76936273,77390321"
+  },
+  "context_user": {
+   "anonymous_id": "01M7DJ33FCVPR591PPQ5VC0RPC_.tt.0.1794677771759",
+   "external_id": "fd27a95c-dbda-4664-8ba9-646ab2729f0c"
+  },
+  "context_ad": {
+   "sdk_env": "external",
+   "jsb_status": 2
+  },
+  "context_device": {
+   "platform": "pc"
+  },
+  "context_library": {
+   "name": "pixel.js",
+   "version": "2.2.0"
+  },
+  "context_page": {
+   "url": "https://wardrobeclear.com/checkouts/cn/hWNJ95IFm5MaVJe9E1X6PutQ/en-sg?_r=AQABM4TumIqKlglFEQVqCOJG_pbJ5d0KwwO5L4jTWtdKe1wthgTn",
+   "referrer": "",
+   "load_progress": "-1"
+  }
+ }
+}

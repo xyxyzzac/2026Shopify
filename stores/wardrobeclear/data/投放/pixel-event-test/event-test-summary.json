@@ -1,0 +1,151 @@
+{
+ "generatedAt": "2026-11-14T17:37:48.379Z",
+ "method": "Chrome DevTools Protocol (127.0.0.1:9222) + Network domain + Target.setAutoAttach(flatten) 抓 web pixel worker 请求",
+ "endpoint": "https://analytics.tiktok.com/api/v2/shopify_pixel",
+ "pixel_code": "DBS9BFJC77U80KC0LM40",
+ "checkout_test": {
+  "finalUrl": "https://wardrobeclear.com/checkouts/cn/hWNJ95IFm5MaVJe9E1X6PutQ/en-sg?_r=AQABM4TumIqKlglFEQVqCOJG_pbJ5d0KwwO5L4jTWtdKe1wthgTn",
+  "title": "Checkout - wardrobeclear",
+  "bodyTextLength": 3893,
+  "note": "真浏览器过了 Cloudflare；locale=en-sg（按 IP 地理定位）"
+ },
+ "events": [
+  {
+   "ts": "2026-11-14T17:36:11.767Z",
+   "status": 200,
+   "event": "Pageview",
+   "event_id": "sh-db218d89-577B-4498-29C2-4AD6FEC6CFEF",
+   "has_value": false,
+   "value": null,
+   "price": null,
+   "currency": null,
+   "content_id": null,
+   "quantity": null,
+   "page": "https://wardrobeclear.com/?cbt=1794677769907",
+   "prop_keys": []
+  },
+  {
+   "ts": "2026-11-14T17:36:11.767Z",
+   "status": 200,
+   "event": "LandingPageView",
+   "event_id": "",
+   "has_value": false,
+   "value": null,
+   "price": null,
+   "currency": null,
+   "content_id": null,
+   "quantity": null,
+   "page": "https://wardrobeclear.com/?cbt=1794677769907",
+   "prop_keys": []
+  },
+  {
+   "ts": "2026-11-14T17:36:21.063Z",
+   "status": 200,
+   "event": "Pageview",
+   "event_id": "sh-db21af49-139C-45EF-6EA3-9ED8C0CD1CB0",
+   "has_value": false,
+   "value": null,
+   "price": null,
+   "currency": null,
+   "content_id": null,
+   "quantity": null,
+   "page": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+   "prop_keys": []
+  },
+  {
+   "ts": "2026-11-14T17:36:21.070Z",
+   "status": 200,
+   "event": "ViewContent",
+   "event_id": "sh-db21af56-3CDA-498A-36E7-E57D0D200F58",
+   "has_value": false,
+   "value": null,
+   "price": "25.60",
+   "currency": "USD",
+   "content_id": "15454997283049",
+   "quantity": null,
+   "page": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+   "prop_keys": [
+    "content_id",
+    "content_type",
+    "content_name",
+    "price",
+    "currency",
+    "content_category",
+    "brand"
+   ]
+  },
+  {
+   "ts": "2026-11-14T17:36:29.429Z",
+   "status": 200,
+   "event": "AddToCart",
+   "event_id": "sh-db21fa12-858B-4BC5-9F9A-CC5BFD3CF3A9",
+   "has_value": false,
+   "value": null,
+   "price": "25.60",
+   "currency": "USD",
+   "content_id": "15454997283049",
+   "quantity": 1,
+   "page": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants?variant=67879803814121",
+   "prop_keys": [
+    "content_id",
+    "content_type",
+    "content_name",
+    "price",
+    "currency",
+    "content_category",
+    "brand",
+    "quantity"
+   ]
+  },
+  {
+   "ts": "2026-11-14T17:36:42.724Z",
+   "status": 200,
+   "event": "Pageview",
+   "event_id": "sh-db221659-411E-442B-A737-31A015DDF603",
+   "has_value": false,
+   "value": null,
+   "price": null,
+   "currency": null,
+   "content_id": null,
+   "quantity": null,
+   "page": "https://wardrobeclear.com/checkouts/cn/hWNJ95IFm5MaVJe9E1X6PutQ/en-sg?_r=AQABM4TumIqKlglFEQVqCOJG_pbJ5d0KwwO5L4jTWtdKe1wthgTn",
+   "prop_keys": []
+  },
+  {
+   "ts": "2026-11-14T17:36:42.730Z",
+   "status": 200,
+   "event": "InitiateCheckout",
+   "event_id": "sh-db2216ab-2355-43F9-52C1-0FF86C57703E",
+   "has_value": true,
+   "value": "25.60",
+   "price": null,
+   "currency": "USD",
+   "content_id": null,
+   "quantity": 1,
+   "page": "https://wardrobeclear.com/checkouts/cn/hWNJ95IFm5MaVJe9E1X6PutQ/en-sg?_r=AQABM4TumIqKlglFEQVqCOJG_pbJ5d0KwwO5L4jTWtdKe1wthgTn",
+   "prop_keys": [
+    "contents",
+    "currency",
+    "quantity",
+    "value",
+    "customer_type"
+   ]
+  }
+ ],
+ "verdict": {
+  "Pageview": "properties 为空（正常，无 value 概念）",
+  "ViewContent": "value 缺失；有 price/currency/content_id/content_type/content_category/brand",
+  "AddToCart": "value 缺失；有 price/currency/quantity=1/content_id（老板看到的黄条就是这类）",
+  "InitiateCheckout": "value 存在 = 25.60；另有 currency/quantity/contents[]/customer_type",
+  "CompletePayment": "测不了（0 单）——需真实/测试订单"
+ },
+ "dedup": {
+  "event_id_present": "是（sh-<shopify event uuid>），LandingPageView 为空",
+  "partner": "Shopify"
+ },
+ "advanced_matching": {
+  "browser_events_signal_diagnostic_labels": "全部 missing（本机新 profile 未登录，无邮箱/手机）",
+  "browser_events_external_id": "Shopify unique_token (UUID)，不是邮箱哈希",
+  "boss_screenshot_external_id": "64 位十六进制 = 邮箱 SHA-256（说明那条事件带上了登录客户的哈希标识，很可能是登录态或服务器通道副本）"
+ }
+}
