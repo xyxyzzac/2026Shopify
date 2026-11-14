@@ -1,0 +1,25 @@
+{
+  "data": {
+    "marketUpdate": {
+      "market": {
+        "id": "gid://shopify/Market/65458405609",
+        "name": "新加坡",
+        "enabled": true,
+        "primary": true,
+        "status": "ACTIVE"
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 10,
+      "actualQueryCost": 10,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1990,
+        "restoreRate": 100
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "data": {
+    "a": {
+      "inputFields": [
+        {
+          "name": "countryCode",
+          "type": {
+            "name": null,
+            "kind": "NON_NULL",
+            "ofType": {
+              "name": "CountryCode",
+              "kind": "ENUM",
+              "ofType": null
+            }
+          }
+        },
+        {
+          "name": "subdivision",
+          "type": {
+            "name": "String",
+            "kind": "SCALAR",
+            "ofType": null
+          }
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 5,
+      "actualQueryCost": 5,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1995,
+        "restoreRate": 100
+      }
+    }
+  }
+}

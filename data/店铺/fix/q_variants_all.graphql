@@ -1,0 +1,6 @@
+query {
+  product(id: "gid://shopify/Product/15454997283049") {
+    variantsCount { count }
+    variants(first: 250) { nodes { id price title } }
+  }
+}

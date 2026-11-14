@@ -1,0 +1,180 @@
+{
+  "data": {
+    "c": {
+      "inputFields": [
+        {
+          "name": "conditionsToAdd",
+          "type": {
+            "name": "MarketConditionsInput",
+            "kind": "INPUT_OBJECT",
+            "ofType": null
+          }
+        },
+        {
+          "name": "conditionsToDelete",
+          "type": {
+            "name": "MarketConditionsInput",
+            "kind": "INPUT_OBJECT",
+            "ofType": null
+          }
+        }
+      ]
+    },
+    "d": {
+      "inputFields": [
+        {
+          "name": "shipping",
+          "type": {
+            "name": "ShippingConfigurationUpdateInput",
+            "kind": "INPUT_OBJECT",
+            "ofType": null
+          }
+        },
+        {
+          "name": "removeShipping",
+          "type": {
+            "name": "Boolean",
+            "kind": "SCALAR",
+            "ofType": null
+          }
+        }
+      ]
+    },
+    "mc": {
+      "inputFields": [
+        {
+          "name": "name",
+          "type": {
+            "name": null,
+            "kind": "NON_NULL",
+            "ofType": {
+              "name": "String",
+              "kind": "SCALAR",
+              "ofType": null
+            }
+          }
+        },
+        {
+          "name": "handle",
+          "type": {
+            "name": "String",
+            "kind": "SCALAR",
+            "ofType": null
+          }
+        },
+        {
+          "name": "conditions",
+          "type": {
+            "name": "MarketConditionsInput",
+            "kind": "INPUT_OBJECT",
+            "ofType": null
+          }
+        },
+        {
+          "name": "catalogs",
+          "type": {
+            "name": null,
+            "kind": "LIST",
+            "ofType": {
+              "name": null,
+              "kind": "NON_NULL",
+              "ofType": {
+                "name": "ID",
+                "kind": "SCALAR"
+              }
+            }
+          }
+        },
+        {
+          "name": "makeDuplicateUniqueMarketsDraft",
+          "type": {
+            "name": "Boolean",
+            "kind": "SCALAR",
+            "ofType": null
+          }
+        },
+        {
+          "name": "status",
+          "type": {
+            "name": "MarketStatus",
+            "kind": "ENUM",
+            "ofType": null
+          }
+        },
+        {
+          "name": "webPresences",
+          "type": {
+            "name": null,
+            "kind": "LIST",
+            "ofType": {
+              "name": null,
+              "kind": "NON_NULL",
+              "ofType": {
+                "name": "ID",
+                "kind": "SCALAR"
+              }
+            }
+          }
+        },
+        {
+          "name": "currencySettings",
+          "type": {
+            "name": "MarketCurrencySettingsUpdateInput",
+            "kind": "INPUT_OBJECT",
+            "ofType": null
+          }
+        },
+        {
+          "name": "priceInclusions",
+          "type": {
+            "name": "MarketPriceInclusionsInput",
+            "kind": "INPUT_OBJECT",
+            "ofType": null
+          }
+        },
+        {
+          "name": "discounts",
+          "type": {
+            "name": null,
+            "kind": "LIST",
+            "ofType": {
+              "name": null,
+              "kind": "NON_NULL",
+              "ofType": {
+                "name": "ID",
+                "kind": "SCALAR"
+              }
+            }
+          }
+        },
+        {
+          "name": "delivery",
+          "type": {
+            "name": "MarketDeliveryConfigurationsCreateInput",
+            "kind": "INPUT_OBJECT",
+            "ofType": null
+          }
+        },
+        {
+          "name": "returnPolicyProfileId",
+          "type": {
+            "name": "ID",
+            "kind": "SCALAR",
+            "ofType": null
+          }
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 15,
+      "actualQueryCost": 13,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1987,
+        "restoreRate": 100
+      }
+    }
+  }
+}

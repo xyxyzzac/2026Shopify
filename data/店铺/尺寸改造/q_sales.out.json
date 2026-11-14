@@ -1,0 +1,29 @@
+﻿{
+  "data": {
+    "shopifyqlQuery": {
+      "tableData": {
+        "columns": [],
+        "rows": []
+      },
+      "parseErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 3,
+      "actualQueryCost": 3,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1997,
+        "restoreRate": 100
+      }
+    },
+    "shopifyqlCost": {
+      "requestedQueryCost": 15,
+      "maximumAvailable": 1000,
+      "currentlyAvailable": 985,
+      "windowResetAt": "2026-11-08T17:41:00+00:00"
+    }
+  }
+}
+

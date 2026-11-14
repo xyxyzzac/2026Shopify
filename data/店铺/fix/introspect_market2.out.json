@@ -1,0 +1,51 @@
+{
+  "data": {
+    "a": {
+      "inputFields": [
+        {
+          "name": "conditionsToAdd",
+          "type": {
+            "kind": "INPUT_OBJECT",
+            "name": "MarketConditionsInput",
+            "ofType": null
+          }
+        },
+        {
+          "name": "conditionsToDelete",
+          "type": {
+            "kind": "INPUT_OBJECT",
+            "name": "MarketConditionsInput",
+            "ofType": null
+          }
+        }
+      ]
+    },
+    "b": null,
+    "c": {
+      "inputFields": [
+        {
+          "name": "countryCode",
+          "type": {
+            "kind": "NON_NULL",
+            "name": null,
+            "ofType": {
+              "kind": "ENUM",
+              "name": "CountryCode"
+            }
+          }
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 14,
+      "actualQueryCost": 8,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1992,
+        "restoreRate": 100
+      }
+    }
+  }
+}

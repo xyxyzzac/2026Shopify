@@ -1,0 +1,58 @@
+﻿{
+  "data": {
+    "shop": {
+      "name": "wardrobeclear",
+      "currencyCode": "USD",
+      "enabledPresentmentCurrencies": [
+        "USD"
+      ],
+      "ianaTimezone": "Asia/Singapore",
+      "shipsToCountries": [
+        "AT",
+        "BE",
+        "BG",
+        "CA",
+        "CH",
+        "CY",
+        "CZ",
+        "DE",
+        "DK",
+        "EE",
+        "ES",
+        "FI",
+        "FR",
+        "GB",
+        "GR",
+        "HR",
+        "HU",
+        "IE",
+        "IT",
+        "LT",
+        "LU",
+        "LV",
+        "MT",
+        "NL",
+        "NO",
+        "PL",
+        "PT",
+        "RO",
+        "SE",
+        "SG",
+        "SI",
+        "SK",
+        "US"
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 1,
+      "actualQueryCost": 1,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1999,
+        "restoreRate": 100
+      }
+    }
+  }
+}

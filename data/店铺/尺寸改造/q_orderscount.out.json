@@ -1,0 +1,28 @@
+﻿{
+  "data": {
+    "all": {
+      "count": 0
+    },
+    "d90": {
+      "count": 0
+    },
+    "d30": {
+      "count": 0
+    },
+    "paid": {
+      "count": 0
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 40,
+      "actualQueryCost": 40,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1960,
+        "restoreRate": 100
+      }
+    }
+  }
+}
+

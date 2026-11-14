@@ -1,0 +1,9 @@
+query {
+  products(first: 5) {
+    nodes {
+      handle
+      title
+      priceRangeV2 { minVariantPrice { amount currencyCode } maxVariantPrice { amount currencyCode } }
+    }
+  }
+}

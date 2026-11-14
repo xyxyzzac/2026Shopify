@@ -1,0 +1,29 @@
+query {
+  products(first: 100) {
+    pageInfo { hasNextPage endCursor }
+    nodes {
+      id
+      handle
+      title
+      status
+      productType
+      vendor
+      tags
+      createdAt
+      descriptionHtml
+      options { name values }
+      variants(first: 100) {
+        nodes {
+          sku
+          title
+          price
+          compareAtPrice
+          inventoryQuantity
+          selectedOptions { name value }
+        }
+      }
+      images(first: 30) { nodes { url altText } }
+      metafields(first: 30) { nodes { namespace key type value } }
+    }
+  }
+}

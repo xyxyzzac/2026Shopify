@@ -1,0 +1,9 @@
+query {
+  shop { name }
+  collections(first: 20) {
+    nodes {
+      id handle title sortOrder productsCount { count }
+      ruleSet { appliedDisjunctively rules { column relation condition } }
+    }
+  }
+}

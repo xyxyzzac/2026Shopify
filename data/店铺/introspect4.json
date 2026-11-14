@@ -1,0 +1,119 @@
+{
+  "data": {
+    "z": {
+      "inputFields": [
+        {
+          "name": "id",
+          "type": {
+            "name": "ID",
+            "kind": "SCALAR",
+            "ofType": null
+          }
+        },
+        {
+          "name": "name",
+          "type": {
+            "name": "String",
+            "kind": "SCALAR",
+            "ofType": null
+          }
+        },
+        {
+          "name": "countries",
+          "type": {
+            "name": null,
+            "kind": "LIST",
+            "ofType": {
+              "name": null,
+              "kind": "NON_NULL",
+              "ofType": {
+                "name": "DeliveryCountryInput",
+                "kind": "INPUT_OBJECT"
+              }
+            }
+          }
+        },
+        {
+          "name": "methodDefinitionsToCreate",
+          "type": {
+            "name": null,
+            "kind": "LIST",
+            "ofType": {
+              "name": null,
+              "kind": "NON_NULL",
+              "ofType": {
+                "name": "DeliveryMethodDefinitionInput",
+                "kind": "INPUT_OBJECT"
+              }
+            }
+          }
+        },
+        {
+          "name": "methodDefinitionsToUpdate",
+          "type": {
+            "name": null,
+            "kind": "LIST",
+            "ofType": {
+              "name": null,
+              "kind": "NON_NULL",
+              "ofType": {
+                "name": "DeliveryMethodDefinitionInput",
+                "kind": "INPUT_OBJECT"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "c": {
+      "inputFields": [
+        {
+          "name": "code",
+          "type": {
+            "name": "CountryCode",
+            "kind": "ENUM",
+            "ofType": null
+          }
+        },
+        {
+          "name": "restOfWorld",
+          "type": {
+            "name": "Boolean",
+            "kind": "SCALAR",
+            "ofType": null
+          }
+        },
+        {
+          "name": "provinces",
+          "type": {
+            "name": null,
+            "kind": "LIST",
+            "ofType": {
+              "name": null,
+              "kind": "NON_NULL"
+            }
+          }
+        },
+        {
+          "name": "includeAllProvinces",
+          "type": {
+            "name": "Boolean",
+            "kind": "SCALAR",
+            "ofType": null
+          }
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 9,
+      "actualQueryCost": 9,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1991,
+        "restoreRate": 100
+      }
+    }
+  }
+}

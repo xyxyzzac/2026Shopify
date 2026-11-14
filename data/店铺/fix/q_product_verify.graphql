@@ -1,0 +1,1 @@
+query { product(id: "gid://shopify/Product/15454997283049") { handle updatedAt descriptionHtml } }

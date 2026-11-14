@@ -1,0 +1,4 @@
+query {
+  m: __type(name: "MarketUpdateInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } }
+  s: __schema { mutationType { fields { name args { name type { kind name ofType { kind name } } } } } }
+}

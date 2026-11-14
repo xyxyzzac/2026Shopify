@@ -1,0 +1,30 @@
+{
+  "data": {
+    "collectionUpdate": {
+      "collection": {
+        "id": "gid://shopify/Collection/514509963497",
+        "title": "All Products",
+        "sortOrder": "MANUAL"
+      },
+      "userErrors": []
+    },
+    "collectionReorderProducts": {
+      "job": {
+        "id": "gid://shopify/Job/25578d12-e77f-4ada-8bbf-e4b7e6a9e9ca",
+        "done": false
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 20,
+      "actualQueryCost": 20,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1980,
+        "restoreRate": 100
+      }
+    }
+  }
+}

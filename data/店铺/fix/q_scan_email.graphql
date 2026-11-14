@@ -1,0 +1,5 @@
+query {
+  pages(first: 30) { nodes { handle body } }
+  products(first: 40) { nodes { handle descriptionHtml } }
+  shop { email contactEmail }
+}

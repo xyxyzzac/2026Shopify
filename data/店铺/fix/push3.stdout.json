@@ -1,0 +1,1 @@
+{"error":{"type":"abort","message":"The theme 'fix-2026-11-08' could not be pushed.","details":{"themeId":"189955801321","issues":[{"filePath":"D:\\tiktok-dtc\\data\\店铺\\fix\\theme-copy\\sections\\header-group.json","message":"Setting 'logo_width_mb' can't be greater than 150"}]}}}

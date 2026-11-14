@@ -1,0 +1,48 @@
+{
+  "data": {
+    "shop": {
+      "shipsToCountries": [
+        "SG",
+        "US"
+      ],
+      "currencyCode": "SGD",
+      "enabledPresentmentCurrencies": [
+        "SGD"
+      ]
+    },
+    "markets": {
+      "nodes": [
+        {
+          "id": "gid://shopify/Market/65458405609",
+          "name": "新加坡",
+          "enabled": true,
+          "primary": true,
+          "regions": {
+            "nodes": [
+              {
+                "code": "SG",
+                "name": "新加坡"
+              },
+              {
+                "code": "US",
+                "name": "美国"
+              }
+            ]
+          },
+          "currencySettings": null
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 39,
+      "actualQueryCost": 6,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1994,
+        "restoreRate": 100
+      }
+    }
+  }
+}

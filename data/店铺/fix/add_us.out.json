@@ -1,0 +1,24 @@
+{
+  "data": {
+    "deliveryProfileUpdate": {
+      "profile": null,
+      "userErrors": [
+        {
+          "field": null,
+          "message": "无法保存区域。国家/地区：“United States”必须至少关联一个省/州。"
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 100,
+      "actualQueryCost": 100,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1900,
+        "restoreRate": 100
+      }
+    }
+  }
+}

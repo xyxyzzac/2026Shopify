@@ -1,0 +1,23 @@
+query {
+  orders(first: 250, query: "created_at:>=2026-09-09", sortKey: CREATED_AT, reverse: true) {
+    pageInfo { hasNextPage endCursor }
+    nodes {
+      name
+      createdAt
+      displayFinancialStatus
+      displayFulfillmentStatus
+      cancelledAt
+      cancelReason
+      test
+      presentmentCurrencyCode
+      currencyCode
+      paymentGatewayNames
+      sourceName
+      totalPriceSet { shopMoney { amount currencyCode } presentmentMoney { amount currencyCode } }
+      totalRefundedSet { shopMoney { amount currencyCode } }
+      shippingAddress { countryCodeV2 }
+      refunds { createdAt totalRefundedSet { shopMoney { amount } } }
+      tags
+    }
+  }
+}

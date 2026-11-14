@@ -1,0 +1,23 @@
+{
+  "data": {
+    "deliveryProfileUpdate": {
+      "profile": {
+        "id": "gid://shopify/DeliveryProfile/116452196585",
+        "name": "通用方案",
+        "default": true
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 100,
+      "actualQueryCost": 100,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1900,
+        "restoreRate": 100
+      }
+    }
+  }
+}

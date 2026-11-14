@@ -1,0 +1,28 @@
+{
+  "data": {
+    "marketCreate": {
+      "market": null,
+      "userErrors": [
+        {
+          "field": [
+            "input",
+            "currencySettings",
+            "baseCurrency"
+          ],
+          "message": "商店的支付网关不支持启用多种货币。"
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 18,
+      "actualQueryCost": 10,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1990,
+        "restoreRate": 100
+      }
+    }
+  }
+}

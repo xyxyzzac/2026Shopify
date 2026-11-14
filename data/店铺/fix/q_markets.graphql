@@ -1,0 +1,10 @@
+query {
+  markets(first: 20) {
+    nodes {
+      id name handle enabled primary
+      currencySettings { baseCurrency { currencyCode } localCurrencies }
+      regions(first: 50) { nodes { name ... on MarketRegionCountry { code } } }
+      webPresence { domain { host } rootUrls { locale url } }
+    }
+  }
+}

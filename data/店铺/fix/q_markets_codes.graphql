@@ -1,0 +1,15 @@
+query {
+  markets(first: 20) {
+    nodes {
+      id
+      handle
+      enabled
+      primary
+      regions(first: 60) {
+        nodes {
+          ... on MarketRegionCountry { code }
+        }
+      }
+    }
+  }
+}

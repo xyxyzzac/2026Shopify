@@ -1,0 +1,360 @@
+{
+  "data": {
+    "shop": {
+      "name": "wardrobeclear",
+      "currencyCode": "SGD",
+      "enabledPresentmentCurrencies": [
+        "SGD"
+      ]
+    },
+    "locations": {
+      "nodes": [
+        {
+          "id": "gid://shopify/Location/96449298665",
+          "name": "商店地点",
+          "isActive": true,
+          "address": {
+            "countryCode": "SG",
+            "city": "新加坡"
+          }
+        }
+      ]
+    },
+    "deliveryProfiles": {
+      "nodes": [
+        {
+          "id": "gid://shopify/DeliveryProfile/116452196585",
+          "name": "通用方案",
+          "default": true,
+          "profileLocationGroups": [
+            {
+              "locationGroup": {
+                "id": "gid://shopify/DeliveryLocationGroup/117920563433",
+                "locations": {
+                  "nodes": [
+                    {
+                      "id": "gid://shopify/Location/96449298665",
+                      "name": "商店地点"
+                    }
+                  ]
+                }
+              },
+              "locationGroupZones": {
+                "nodes": [
+                  {
+                    "zone": {
+                      "id": "gid://shopify/DeliveryZone/514957082857",
+                      "name": "Domestic",
+                      "countries": [
+                        {
+                          "code": {
+                            "countryCode": "SG",
+                            "restOfWorld": false
+                          }
+                        }
+                      ]
+                    },
+                    "methodDefinitions": {
+                      "nodes": [
+                        {
+                          "id": "gid://shopify/DeliveryMethodDefinition/946412945641",
+                          "name": "Standard",
+                          "active": true,
+                          "rateProvider": {
+                            "__typename": "DeliveryRateDefinition",
+                            "price": {
+                              "amount": "6.0",
+                              "currencyCode": "SGD"
+                            }
+                          },
+                          "methodConditions": []
+                        },
+                        {
+                          "id": "gid://shopify/DeliveryMethodDefinition/946412945641?source=RateRangeCondition&source_id=283442151657",
+                          "name": "Standard",
+                          "active": true,
+                          "rateProvider": {
+                            "__typename": "DeliveryRateDefinition",
+                            "price": {
+                              "amount": "0.0",
+                              "currencyCode": "SGD"
+                            }
+                          },
+                          "methodConditions": [
+                            {
+                              "field": "TOTAL_PRICE",
+                              "operator": "GREATER_THAN_OR_EQUAL_TO",
+                              "conditionCriteria": {
+                                "__typename": "MoneyV2",
+                                "amount": "110.0",
+                                "currencyCode": "SGD"
+                              }
+                            }
+                          ]
+                        },
+                        {
+                          "id": "gid://shopify/DeliveryMethodDefinition/946412978409",
+                          "name": "Express",
+                          "active": true,
+                          "rateProvider": {
+                            "__typename": "DeliveryRateDefinition",
+                            "price": {
+                              "amount": "15.0",
+                              "currencyCode": "SGD"
+                            }
+                          },
+                          "methodConditions": []
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "zone": {
+                      "id": "gid://shopify/DeliveryZone/515371008233",
+                      "name": "International",
+                      "countries": [
+                        {
+                          "code": {
+                            "countryCode": "US",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "AT",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "BE",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "BG",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "CA",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "CH",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "CY",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "CZ",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "DE",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "DK",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "EE",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "ES",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "FI",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "FR",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "GB",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "GR",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "HR",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "HU",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "IE",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "IT",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "LT",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "LU",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "LV",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "MT",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "NL",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "NO",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "PL",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "PT",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "RO",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "SE",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "SI",
+                            "restOfWorld": false
+                          }
+                        },
+                        {
+                          "code": {
+                            "countryCode": "SK",
+                            "restOfWorld": false
+                          }
+                        }
+                      ]
+                    },
+                    "methodDefinitions": {
+                      "nodes": [
+                        {
+                          "id": "gid://shopify/DeliveryMethodDefinition/961590690025",
+                          "name": "Free Shipping",
+                          "active": true,
+                          "rateProvider": {
+                            "__typename": "DeliveryRateDefinition",
+                            "price": {
+                              "amount": "0.0",
+                              "currencyCode": "SGD"
+                            }
+                          },
+                          "methodConditions": []
+                        },
+                        {
+                          "id": "gid://shopify/DeliveryMethodDefinition/961590755561",
+                          "name": "Express",
+                          "active": true,
+                          "rateProvider": {
+                            "__typename": "DeliveryRateDefinition",
+                            "price": {
+                              "amount": "25.0",
+                              "currencyCode": "SGD"
+                            }
+                          },
+                          "methodConditions": []
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 369,
+      "actualQueryCost": 15,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1985,
+        "restoreRate": 100
+      }
+    }
+  }
+}

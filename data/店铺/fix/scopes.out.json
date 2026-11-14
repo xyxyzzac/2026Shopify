@@ -1,0 +1,112 @@
+﻿node.exe : {"type":"progress","timestamp":"2026-11-08T13:42:04Z","status":"started","operation":"eb74c28b-4335-43b6-992
+f-d6f5a1bd423d","message":"Loading stored store auth"}
+所在位置 C:\Users\Administrator\AppData\Roaming\npm\shopify.ps1:24 字符: 5
++     & "node$exe"  "$basedir/node_modules/@shopify/cli/bin/run.js" $ar ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ({"type":"progre...ed store auth"}:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+{"type":"progress","timestamp":"2026-11-08T13:42:06Z","status":"completed","operation":"eb74c28b-4335-43b6-992f-d6f5a1b
+d423d","message":"Loading stored store auth","current":1,"total":1}
+{"type":"progress","timestamp":"2026-11-08T13:42:06Z","status":"started","operation":"2a435313-8de7-46a9-9c97-21ed9f9dd
+39c","message":"Executing GraphQL operation"}
+{"type":"progress","timestamp":"2026-11-08T13:42:08Z","status":"completed","operation":"2a435313-8de7-46a9-9c97-21ed9f9
+dd39c","message":"Executing GraphQL operation","current":1,"total":1}
+{
+  "data": {
+    "currentAppInstallation": {
+      "accessScopes": [
+        {
+          "handle": "write_products"
+        },
+        {
+          "handle": "read_orders"
+        },
+        {
+          "handle": "read_customers"
+        },
+        {
+          "handle": "write_themes"
+        },
+        {
+          "handle": "write_content"
+        },
+        {
+          "handle": "write_online_store_pages"
+        },
+        {
+          "handle": "read_inventory"
+        },
+        {
+          "handle": "read_fulfillments"
+        },
+        {
+          "handle": "read_shipping"
+        },
+        {
+          "handle": "write_discounts"
+        },
+        {
+          "handle": "write_metaobjects"
+        },
+        {
+          "handle": "write_metaobject_definitions"
+        },
+        {
+          "handle": "read_reports"
+        },
+        {
+          "handle": "read_analytics"
+        },
+        {
+          "handle": "read_translations"
+        },
+        {
+          "handle": "read_locales"
+        },
+        {
+          "handle": "read_marketing_events"
+        },
+        {
+          "handle": "read_returns"
+        },
+        {
+          "handle": "read_publications"
+        },
+        {
+          "handle": "read_products"
+        },
+        {
+          "handle": "read_themes"
+        },
+        {
+          "handle": "read_content"
+        },
+        {
+          "handle": "read_online_store_pages"
+        },
+        {
+          "handle": "read_discounts"
+        },
+        {
+          "handle": "read_metaobjects"
+        },
+        {
+          "handle": "read_metaobject_definitions"
+        }
+      ]
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 2,
+      "actualQueryCost": 2,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1998,
+        "restoreRate": 100
+      }
+    }
+  }
+}
+

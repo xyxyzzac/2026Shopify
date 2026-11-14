@@ -1,0 +1,5 @@
+query {
+  s: __schema { mutationType { fields(includeDeprecated: false) { name } } }
+  t: __type(name: "OnlineStoreThemeFilesUpsertFileInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } }
+  b: __type(name: "OnlineStoreThemeFileBodyInput") { inputFields { name type { kind name ofType { kind name } } } }
+}

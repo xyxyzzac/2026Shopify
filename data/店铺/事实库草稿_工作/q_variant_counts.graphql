@@ -1,0 +1,5 @@
+query {
+  products(first: 100) {
+    nodes { handle variantsCount { count precision } totalInventory tracksInventory hasOnlyDefaultVariant onlineStoreUrl publishedAt seo { title description } }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "data": {
+    "themeFilesUpsert": {
+      "upsertedThemeFiles": [
+        {
+          "filename": "sections/footer.liquid"
+        },
+        {
+          "filename": "sections/header-e-commerce.liquid"
+        },
+        {
+          "filename": "sections/header-inline.liquid"
+        },
+        {
+          "filename": "sections/header-menu-bottom.liquid"
+        }
+      ],
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 10,
+      "actualQueryCost": 10,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1990,
+        "restoreRate": 100
+      }
+    }
+  }
+}

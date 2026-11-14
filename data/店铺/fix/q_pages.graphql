@@ -1,0 +1,1 @@
+query { pages(first: 20) { nodes { id handle title isPublished updatedAt body } } }

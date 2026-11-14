@@ -1,0 +1,6 @@
+mutation {
+  fileCreate(files: [{ originalSource: "https://shopify-staged-uploads.storage.googleapis.com/tmp/85252604137/files/4b621fbd-dd81-4a7d-8096-4ccadae03ae9/wardrobeclear-logo.png", contentType: IMAGE }]) {
+    files { id alt fileStatus ... on MediaImage { image { url width height } } }
+    userErrors { field message }
+  }
+}

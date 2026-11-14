@@ -1,0 +1,51 @@
+﻿{
+  "data": {
+    "shop": {
+      "name": "wardrobeclear",
+      "email": "support@wardrobeclear.com",
+      "contactEmail": "support@wardrobeclear.com",
+      "myshopifyDomain": "xhj8pg-ir.myshopify.com",
+      "primaryDomain": {
+        "host": "wardrobeclear.com",
+        "url": "https://wardrobeclear.com"
+      },
+      "currencyCode": "SGD",
+      "enabledPresentmentCurrencies": [
+        "SGD"
+      ],
+      "ianaTimezone": "Asia/Singapore",
+      "billingAddress": {
+        "country": "China",
+        "countryCodeV2": "CN",
+        "city": "新加坡",
+        "province": "Guangdong"
+      },
+      "shipsToCountries": [
+        "SG"
+      ],
+      "plan": {
+        "displayName": "Shopify",
+        "partnerDevelopment": false,
+        "shopifyPlus": false
+      },
+      "checkoutApiSupported": false,
+      "currencySettings": {
+        "nodes": []
+      },
+      "paymentSettings": {
+        "supportedDigitalWallets": []
+      }
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 13,
+      "actualQueryCost": 13,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1987,
+        "restoreRate": 100
+      }
+    }
+  }
+}
