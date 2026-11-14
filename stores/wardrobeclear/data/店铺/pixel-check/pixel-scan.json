@@ -1,0 +1,113 @@
+{
+  "fetchedAt": "2026-11-14T17:24:17.780Z",
+  "pages": {
+    "home": {
+      "url": "/?cb=1794677057782",
+      "status": 200,
+      "location": null,
+      "bytes": 231565,
+      "tiktok": [],
+      "meta": [],
+      "google": [],
+      "others": [
+        {
+          "re": "/pinterest/i",
+          "hit": "pinterest"
+        }
+      ],
+      "shopify": [
+        {
+          "re": "/(?:cdn\\.shopify\\.com\\/shopifycloud\\/web-pixels|web-pixels-manager)/i",
+          "hit": "web-pixels-manager"
+        },
+        {
+          "re": "/Shopify\\.analytics/i",
+          "hit": "Shopify.analytics"
+        },
+        {
+          "re": "/trekkie/i",
+          "hit": "TREKKIE"
+        },
+        {
+          "re": "/monorail/i",
+          "hit": "monorail"
+        },
+        {
+          "re": "/webPixels/i",
+          "hit": "webPixels"
+        },
+        {
+          "re": "/content_for_header/i",
+          "hit": "content_for_header"
+        }
+      ],
+      "externalScriptHosts": {
+        "wardrobeclear.com": 6,
+        "cdn.shopify.com": 3
+      },
+      "inlineScriptCount": 31,
+      "tiktokIdLike": []
+    },
+    "product": {
+      "url": "/products/homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878?cb=1794677057782",
+      "status": 429,
+      "location": null,
+      "bytes": 1568,
+      "tiktok": [],
+      "meta": [],
+      "google": [],
+      "others": [],
+      "shopify": [],
+      "externalScriptHosts": {},
+      "inlineScriptCount": 0,
+      "tiktokIdLike": []
+    },
+    "cart": {
+      "url": "/cart?cb=1794677057782",
+      "status": 200,
+      "location": null,
+      "bytes": 184263,
+      "tiktok": [],
+      "meta": [],
+      "google": [],
+      "others": [
+        {
+          "re": "/pinterest/i",
+          "hit": "pinterest"
+        }
+      ],
+      "shopify": [
+        {
+          "re": "/(?:cdn\\.shopify\\.com\\/shopifycloud\\/web-pixels|web-pixels-manager)/i",
+          "hit": "web-pixels-manager"
+        },
+        {
+          "re": "/Shopify\\.analytics/i",
+          "hit": "Shopify.analytics"
+        },
+        {
+          "re": "/trekkie/i",
+          "hit": "TREKKIE"
+        },
+        {
+          "re": "/monorail/i",
+          "hit": "monorail"
+        },
+        {
+          "re": "/webPixels/i",
+          "hit": "webPixels"
+        },
+        {
+          "re": "/content_for_header/i",
+          "hit": "content_for_header"
+        }
+      ],
+      "externalScriptHosts": {
+        "wardrobeclear.com": 6,
+        "cdn.shopify.com": 3
+      },
+      "inlineScriptCount": 30,
+      "tiktokIdLike": []
+    }
+  }
+}

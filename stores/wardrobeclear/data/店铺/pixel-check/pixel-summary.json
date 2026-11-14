@@ -1,0 +1,67 @@
+{
+  "revisedAt": "2026-11-14T17:31:57.373Z",
+  "revision": "v2 — corrected after boss Chrome admin screenshots (Lead evidence)",
+  "task": "task-10 TikTok Pixel 状态核验与安装变更单（只读）",
+  "correctConclusion": {
+    "state": "TikTok pixel ALREADY installed and running via official TikTok App (App web pixel)",
+    "customerEvents": "Settings > Customer events: one TikTok row, Server OK + Web OK, Optimized (已优化)",
+    "pixelDetailUrl": "/settings/customer_events/pixels/app/4383... (app pixel)",
+    "app": "TikTok App installed (TikTok Ads Ready); needs TikTok user account linked to run ads",
+    "pixelId": "DBS9BFJC77U80KC0LM40 (from boss Gmail summary; full code not obtained and not needed)",
+    "action": "DO NOT paste any code / do not add second pixel (double counting)"
+  },
+  "forwardScan": {
+    "home": {
+      "status": 200,
+      "bytes": 231565,
+      "tiktok": 0,
+      "meta": 0,
+      "google": 0,
+      "thirdPartyHosts": [
+        "cdn.shopify.com",
+        "wardrobeclear.com"
+      ]
+    },
+    "cart": {
+      "status": 200,
+      "bytes": 184263,
+      "tiktok": 0,
+      "meta": 0,
+      "google": 0
+    },
+    "product": {
+      "status": 429,
+      "note": "Cloudflare challenge x3; not a page error"
+    },
+    "interpretation": "HTML=0 means no hand-pasted pixel in theme; App Web Pixel is injected at runtime by web-pixels-manager and is invisible in HTML. Admin Customer events list is authoritative."
+  },
+  "verificationChecklist": [
+    "① TikTok Events Manager -> Test Events with pixel DBS9BFJC77U80KC0LM40 -> see PageView/ViewContent (+AddToCart)",
+    "② Shopify Customer events list -> exactly 1 TikTok pixel, connected",
+    "③ TikTok App -> link TikTok user account (required for ads)",
+    "④ Customer events -> TikTok detail -> 已优化 (data access granted) confirm",
+    "⑤ optional: confirm bound pixel ID == DBS9BFJC77U80KC0LM40"
+  ],
+  "risks": [
+    "R1 double counting if code pasted again (theme.liquid or Customer events)",
+    "R2 pixel ID mismatch between App-bound pixel and email ID -> ads target wrong pixel",
+    "R3 TikTok user account not linked -> cannot run ads",
+    "R4 data access permission off -> fewer server events",
+    "R5 currency: store USD, reports may show account currency"
+  ],
+  "needFromBoss": [
+    "link TikTok user account in TikTok App",
+    "confirm event flow in Events Manager Test Events",
+    "screenshot Customer events (only one TikTok pixel)",
+    "do NOT forward/paste the email code",
+    "optional: re-authorize Admin API token for later API checks"
+  ],
+  "evidence": [
+    "2026-11-15-browser-evidence/README.md + 4 screenshots (authoritative)",
+    "pixel-scan.json",
+    "pixel-scan2.json",
+    "home.html",
+    "cart.html",
+    "product.html"
+  ]
+}

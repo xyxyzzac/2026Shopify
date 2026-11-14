@@ -1,0 +1,29 @@
+{
+  "fetchedAt": "2026-11-14T17:25:44.114Z",
+  "pages": {
+    "product": {
+      "status": 429,
+      "bytes": 169,
+      "hits": {
+        "tiktok": [],
+        "meta": [],
+        "google": [],
+        "others": [],
+        "shopify": []
+      },
+      "accept": "application/json"
+    },
+    "productsJson": {
+      "status": 200,
+      "bytes": 4199,
+      "hits": {
+        "tiktok": [],
+        "meta": [],
+        "google": [],
+        "others": [],
+        "shopify": []
+      },
+      "accept": "application/json; charset=utf-8"
+    }
+  }
+}
