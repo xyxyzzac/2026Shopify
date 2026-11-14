@@ -61,3 +61,6 @@ stores/*/data/theme/
 tools/cli/
 # Shopify CLI 本地会话（含 accessToken，绝不入库）
 **/_appdata/
+
+# Office 临时锁文件
+~$*
