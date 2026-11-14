@@ -1,0 +1,29 @@
+{
+ "generatedAt": "2026-11-14T17:42:47.178Z",
+ "tests": [
+  {
+   "label": "subtotal_$9.90",
+   "add": "{\"status\":200,\"body\":\"{\\\"items\\\":[{\\\"id\\\":67879858176233,\\\"properties\\\":{},\\\"quantity\\\":1,\\\"variant_id\\\":67879858176233,\\\"key\\\":\\\"67879858176233:cae77a28d419c63505b00025d11e9266\\\",\\\"title\\\":\\\"Corduroy Polo collar sweater couple autumn and \"}",
+   "cart": "{\"currency\":\"USD\",\"total_price\":990,\"item_count\":1}",
+   "rates": "{\"status\":200,\"rates\":[{\"name\":\"Express\",\"price\":\"6.99\",\"currency\":\"USD\",\"days\":[10,17]}],\"errors\":null}"
+  },
+  {
+   "label": "subtotal_$25.60",
+   "add": "{\"status\":200,\"body\":\"{\\\"items\\\":[{\\\"id\\\":67879803814121,\\\"properties\\\":{},\\\"quantity\\\":1,\\\"variant_id\\\":67879803814121,\\\"key\\\":\\\"67879803814121:15053be5320f2270163eb591c7ea1f0c\\\",\\\"title\\\":\\\"(4-Pack)Fall Winter Ultra Soft Wide Leg Breatha\"}",
+   "cart": "{\"currency\":\"USD\",\"total_price\":2560,\"item_count\":1}",
+   "rates": "{\"status\":200,\"rates\":[{\"name\":\"Express\",\"price\":\"6.99\",\"currency\":\"USD\",\"days\":[10,17]}],\"errors\":null}"
+  },
+  {
+   "label": "subtotal_$51.20 (2x25.60)",
+   "add": "{\"status\":200,\"body\":\"{\\\"items\\\":[{\\\"id\\\":67879803814121,\\\"properties\\\":{},\\\"quantity\\\":2,\\\"variant_id\\\":67879803814121,\\\"key\\\":\\\"67879803814121:15053be5320f2270163eb591c7ea1f0c\\\",\\\"title\\\":\\\"(4-Pack)Fall Winter Ultra Soft Wide Leg Breatha\"}",
+   "cart": "{\"currency\":\"USD\",\"total_price\":5120,\"item_count\":2}",
+   "rates": "{\"status\":200,\"rates\":[{\"name\":\"Express\",\"price\":\"0.00\",\"currency\":\"USD\",\"days\":[10,17]}],\"errors\":null}"
+  },
+  {
+   "label": "subtotal_$35.50 (25.60+9.90)",
+   "add": "{\"status\":200,\"body\":\"{\\\"items\\\":[{\\\"id\\\":67879803814121,\\\"properties\\\":{},\\\"quantity\\\":1,\\\"variant_id\\\":67879803814121,\\\"key\\\":\\\"67879803814121:15053be5320f2270163eb591c7ea1f0c\\\",\\\"title\\\":\\\"(4-Pack)Fall Winter Ultra Soft Wide Leg Breatha\"}",
+   "cart": "{\"currency\":\"USD\",\"total_price\":3550,\"item_count\":2}",
+   "rates": "{\"status\":200,\"rates\":[{\"name\":\"Express\",\"price\":\"0.00\",\"currency\":\"USD\",\"days\":[10,17]}],\"errors\":null}"
+  }
+ ]
+}

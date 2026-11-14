@@ -1,0 +1,132 @@
+{
+ "generatedAt": "2026-11-14T17:41:21.988Z",
+ "tab": {
+  "id": "637112DCADD88ECE897D172FBBB51052"
+ },
+ "scenarios": {
+  "A_default_no_param": {
+   "href": "https://wardrobeclear.com/?cbt=1794678081991",
+   "pathname": "/",
+   "lang": "en",
+   "shopifyLocale": "en",
+   "shopifyCountry": "SG",
+   "currencyActive": "USD",
+   "currencyRate": "1.0",
+   "currencyAll": [
+    "x"
+   ],
+   "routes": {
+    "root": "/"
+   },
+   "cookies": "localization=SG; _shopify_cmp=3.AMPS_SG_f_f_9ErYhmdwRwGL47Xthgf3tQ_%7B%7D%23e086f8d6-1594-4bfa-866e-6fcc0cc52efd-1794678082; _ttp=01M7DJCKNMM8FG08XA8HJHM36G_.tt.0.1794678083254; ttcsid_DBS9BFJC77U80KC0LM40=1794678083269::_EyQGVwViQSUBQuZ1Hr8.1.1794678083269.0; ttcsid=1794678083272::S-KtLVFgr_74eMmcUNuC.1.1794678083272.0",
+   "title": "wardrobeclear"
+  },
+  "B_country_US": {
+   "href": "https://wardrobeclear.com/?country=US&cbt=1794678090177",
+   "pathname": "/",
+   "lang": "en",
+   "shopifyLocale": "en",
+   "shopifyCountry": "US",
+   "currencyActive": "USD",
+   "currencyRate": "1.0",
+   "currencyAll": [
+    "x"
+   ],
+   "routes": {
+    "root": "/"
+   },
+   "cookies": "_ttp=01M7DJCKNMM8FG08XA8HJHM36G_.tt.0.1794678083254; localization=US; _shopify_cmp=3.AMPS_SG_f_f_9ErYhmdwRwGL47Xthgf3tQ_%7B%7D%2364f986cc-2041-41a9-8bd2-a0a39a295fed-1794678090; ttcsid_DBS9BFJC77U80KC0LM40=1794678083269::_EyQGVwViQSUBQuZ1Hr8.1.1794678091201.0; ttcsid=1794678083272::S-KtLVFgr_74eMmcUNuC.1.1794678091203.0",
+   "title": "wardrobeclear"
+  },
+  "C_country_US_currency_USD": {
+   "href": "https://wardrobeclear.com/?country=US&currency=USD&cbt=1794678098412",
+   "pathname": "/",
+   "lang": "en",
+   "shopifyLocale": "en",
+   "shopifyCountry": "US",
+   "currencyActive": "USD",
+   "currencyRate": "1.0",
+   "currencyAll": [
+    "x"
+   ],
+   "routes": {
+    "root": "/"
+   },
+   "cookies": "_ttp=01M7DJCKNMM8FG08XA8HJHM36G_.tt.0.1794678083254; localization=US; _shopify_cmp=3.AMPS_SG_f_f_9ErYhmdwRwGL47Xthgf3tQ_%7B%7D%2327145751-aa97-4cc9-9df5-4c8e6912eef3-1794678098; ttcsid_DBS9BFJC77U80KC0LM40=1794678083269::_EyQGVwViQSUBQuZ1Hr8.1.1794678099576.0; ttcsid=1794678083272::S-KtLVFgr_74eMmcUNuC.1.1794678099580.0",
+   "title": "wardrobeclear"
+  },
+  "D_locale_en_US": {
+   "href": "https://wardrobeclear.com/?locale=en-US&cbt=1794678106598",
+   "pathname": "/",
+   "lang": "en",
+   "shopifyLocale": "en",
+   "shopifyCountry": "US",
+   "currencyActive": "USD",
+   "currencyRate": "1.0",
+   "currencyAll": [
+    "x"
+   ],
+   "routes": {
+    "root": "/"
+   },
+   "cookies": "_ttp=01M7DJCKNMM8FG08XA8HJHM36G_.tt.0.1794678083254; localization=US; _shopify_cmp=3.AMPS_SG_f_f_9ErYhmdwRwGL47Xthgf3tQ_%7B%7D%236908ee94-0fb8-467b-8fd7-b5c009d41a17-1794678106; ttcsid_DBS9BFJC77U80KC0LM40=1794678083269::_EyQGVwViQSUBQuZ1Hr8.1.1794678107405.0; ttcsid=1794678083272::S-KtLVFgr_74eMmcUNuC.1.1794678107407.0",
+   "title": "wardrobeclear"
+  },
+  "E_product_country_US": {
+   "href": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants?country=US&cbt=1794678120938&variant=67879803814121",
+   "pathname": "/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+   "lang": "en",
+   "shopifyLocale": "en",
+   "shopifyCountry": "US",
+   "currencyActive": "USD",
+   "currencyRate": "1.0",
+   "currencyAll": [
+    "x"
+   ],
+   "routes": {
+    "root": "/"
+   },
+   "cookies": "_ttp=01M7DJCKNMM8FG08XA8HJHM36G_.tt.0.1794678083254; localization=US; _shopify_cmp=3.AMPS_SG_f_f_9ErYhmdwRwGL47Xthgf3tQ_%7B%7D%23a2124fae-285b-4c57-80d2-5023bd0d5ce2-1794678121; ttcsid_DBS9BFJC77U80KC0LM40=1794678083269::_EyQGVwViQSUBQuZ1Hr8.1.1794678122543.0; ttcsid=1794678083272::S-KtLVFgr_74eMmcUNuC.1.1794678122560.0",
+   "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants – wardrobeclear",
+   "priceText": "Sale price\n$25.60",
+   "priceTexts": [
+    "Sale price\n$25.60",
+    "Sale price\n$25.60",
+    "Sale price\n$25.60",
+    "Sale price\n$25.60",
+    "Regular price\n        $0.00",
+    "Sale price\n$25.60",
+    "/\n         per",
+    "-$25.60"
+   ]
+  },
+  "F_cart_us": {
+   "add": "{\"status\":200}",
+   "cartJs": "{\"status\":200,\"currency\":\"USD\",\"item_count\":1,\"total_price\":2560,\"items\":[{\"id\":67879803814121,\"price\":2560,\"final_price\":2560,\"variant_id\":67879803814121}]}",
+   "rates": "{\"status\":200,\"body\":\"{\\\"shipping_rates\\\":[{\\\"name\\\":\\\"Express\\\",\\\"presentment_name\\\":\\\"Express\\\",\\\"code\\\":\\\"Express\\\",\\\"price\\\":\\\"6.99\\\",\\\"markup\\\":\\\"0.00\\\",\\\"source\\\":\\\"shopify\\\",\\\"delivery_date\\\":null,\\\"delivery_range\\\":null,\\\"delivery_days\\\":[10,17],\\\"compare_price\\\":null,\\\"phone_required\\\":false,\\\"currency\\\":\\\"USD\\\",\\\"carrier_identifier\\\":null,\\\"delivery_category\\\":null,\\\"using_merchant_account\\\":null,\\\"carrier_service_id\\\":null,\\\"description\\\":\\\"\\\",\\\"additional_data\\\":null,\\\"incoterm\\\":null,\\\"api_client_id\\\":null,\\\"requested_fulfillment_service_id\\\":null,\\\"shipment_options\\\":null,\\\"charge_items\\\":null,\\\"has_restrictions\\\":null,\\\"rating_classification\\\":null,\\\"accepts_instructions\\\":false,\\\"metafields\\\":null}]}\"}"
+  },
+  "G_checkout_us": {
+   "href": "https://wardrobeclear.com/checkouts/cn/hWNJ95rvn0zXXZOhBuYU0nbg/en-us?_r=AQABkv9o70NUsxKMdJixQviWFlCwAUgS5mlEiQyGVw_ScZe_dLwc",
+   "snap": {
+    "href": "https://wardrobeclear.com/checkouts/cn/hWNJ95rvn0zXXZOhBuYU0nbg/en-us?_r=AQABkv9o70NUsxKMdJixQviWFlCwAUgS5mlEiQyGVw_ScZe_dLwc",
+    "pathname": "/checkouts/cn/hWNJ95rvn0zXXZOhBuYU0nbg/en-us",
+    "lang": "en-US",
+    "shopifyLocale": null,
+    "shopifyCountry": null,
+    "currencyActive": null,
+    "currencyRate": null,
+    "currencyAll": [],
+    "routes": null,
+    "cookies": "_ttp=01M7DJCKNMM8FG08XA8HJHM36G_.tt.0.1794678083254; localization=US; _shopify_cmp=3.AMPS_SG_f_f_9ErYhmdwRwGL47Xthgf3tQ%23a2124fae-285b-4c57-80d2-5023bd0d5ce2-1794678121; cart=hWNJ95rvn0zXXZOhBuYU0nbg%3Fkey%3Ddcb7061e71c8ac7a833aa1b1cc31196d; cart_currency=USD; ttcsid_DBS9BFJC77U80KC0LM40=1794678083269::_EyQGVwViQSUBQuZ1Hr8.1.1794678134179.0; ttcsid=1794678083272::S-KtLVFgr_74eMmcUNuC.1.1794678134183.0",
+    "title": "Checkout - wardrobeclear"
+   },
+   "bodyText": "Skip to content\nwardrobeclear\nNavigate to Online Store\nwardrobeclear Checkout\nContact\nSign in\nEmail\nUsed for your order confirmation and cart reminders\nEmail me with news and offers\nDelivery\nCountry/Region\nAfghanistan\nÅland Islands\nAlbania\nAlgeria\nAndorra\nAngola\nAnguilla\nAntigua & Barbuda\nArgentina\nArmenia\nAruba\nAscension Island\nAustralia\nAustria\nAzerbaijan\nBahamas\nBahrain\nBangladesh\nBarbados\nBelarus\nBelgium\nBelize\nBenin\nBermuda\nBhutan\nBolivia\nBosnia & Herzegovina\nBotswana\nBrazil\nBritish Indian Ocean Territory\nBritish Virgin Islands\nBrunei\nBulgaria\nBurkina Faso\nBurundi\nCambodia\nCameroon\nCanada\nCape Verde\nCaribbean Netherlands\nCayman Islands\nCentral African Republic\nChad\nChile\nChina\nChristmas Island\nCocos (Keeling) Islands\nColombia\nComoros\nCongo - Brazzaville\nCongo - Kinshasa\nCook Islands\nCosta Rica\nCroatia\nCuraçao\nCyprus\nCzechia\nCôte d’Ivoire\nDenmark\nDjibouti\nDominica\nDominican Republic\nEcuador\nEgypt\nEl Salvador\nEquatorial Guinea\nEritrea\nEstonia\nEswatini\nEthiopia\nFalkland Islands\nFaroe Islands\nFiji\nFinland\nFrance\nFrench Guiana\nFrench Polynesia\nFrench Southern Territories\nGabon\nGambia\nGeorgia\nGermany\nGhana\nGibraltar\nGreece\nGreenland\nGrenada\nGuadeloupe\nGuatemala\nGuernsey\nGuinea\nGuine",
+   "shippingCountrySelects": [
+    {
+     "name": "countryCode",
+     "value": "US"
+    }
+   ]
+  }
+ }
+}

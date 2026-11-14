@@ -1,0 +1,32 @@
+{
+ "startedAt": "2026-11-14T17:45:19.467Z",
+ "pid": 4048,
+ "minutes": 2,
+ "status": "watching",
+ "sessions": 109,
+ "tiktokEvents": [
+  {
+   "ts": "2026-11-14T17:45:28.240Z",
+   "event": "Pageview",
+   "page": "https://wardrobeclear.com/?country=US&trigger=1794678326742"
+  },
+  {
+   "ts": "2026-11-14T17:45:51.838Z",
+   "event": "Pageview",
+   "page": "https://wardrobeclear.com/checkouts/cn/hWNJ95rvn0zXXZOhBuYU0nbg/en-us?_r=AQABkv9o70NUsxKMdJixQviWFlCwAUgS5mlEiQyGVw_ScZe_dLwc"
+  },
+  {
+   "ts": "2026-11-14T17:45:51.879Z",
+   "event": "EnrichAM",
+   "page": "https://wardrobeclear.com/checkouts/cn/hWNJ95rvn0zXXZOhBuYU0nbg/en-us?_r=AQABkv9o70NUsxKMdJixQviWFlCwAUgS5mlEiQyGVw_ScZe_dLwc"
+  },
+  {
+   "ts": "2026-11-14T17:45:51.896Z",
+   "event": "InitiateCheckout",
+   "page": "https://wardrobeclear.com/checkouts/cn/hWNJ95rvn0zXXZOhBuYU0nbg/en-us?_r=AQABkv9o70NUsxKMdJixQviWFlCwAUgS5mlEiQyGVw_ScZe_dLwc"
+  }
+ ],
+ "completePayment": null,
+ "errors": [],
+ "remainingSeconds": 75
+}
