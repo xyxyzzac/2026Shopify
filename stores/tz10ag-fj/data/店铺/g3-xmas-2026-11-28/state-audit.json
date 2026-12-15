@@ -1,0 +1,224 @@
+{
+ "christmas": {
+  "id": "gid://shopify/Product/15521513701464",
+  "title": "Custom LED Car Display",
+  "suffix": "1to1-xmas",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "BUY 3 + Mystery Gift",
+     "BUY 2",
+     "BUY 1"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "t": "BUY 3 + Mystery Gift",
+    "p": "45.00",
+    "c": "90.00",
+    "sku": "GLX-XMAS-BUY3",
+    "inv": 1000
+   },
+   {
+    "t": "BUY 2",
+    "p": "39.99",
+    "c": "79.98",
+    "sku": "GLX-XMAS-BUY2",
+    "inv": 1000
+   },
+   {
+    "t": "BUY 1",
+    "p": "29.99",
+    "c": "59.98",
+    "sku": "GLX-XMAS-BUY1",
+    "inv": 1000
+   }
+  ],
+  "desc": {
+   "chars": 5947,
+   "h2": 3,
+   "h3": 3,
+   "img": 4,
+   "video": 0,
+   "details": 0,
+   "table": 0,
+   "bdzuml": 0,
+   "myshopline": 0,
+   "script": 0,
+   "stars": 0,
+   "reviews": 0
+  }
+ },
+ "glowlume-lights": {
+  "id": "gid://shopify/Product/15521514160216",
+  "title": "Glomyx™ — Christmas Tree LED Lights",
+  "suffix": "1to1-glow",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "2.1m-400leds",
+     "1.8m-400leds",
+     "1.5m-400leds"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "t": "2.1m-400leds",
+    "p": "45.00",
+    "c": "90.00",
+    "sku": "GLX-GLOW-2100",
+    "inv": 1000
+   },
+   {
+    "t": "1.8m-400leds",
+    "p": "29.99",
+    "c": "59.98",
+    "sku": "GLX-GLOW-1800",
+    "inv": 1000
+   },
+   {
+    "t": "1.5m-400leds",
+    "p": "29.99",
+    "c": "59.98",
+    "sku": "GLX-GLOW-1500",
+    "inv": 1000
+   }
+  ],
+  "desc": {
+   "chars": 6815,
+   "h2": 3,
+   "h3": 3,
+   "img": 1,
+   "video": 3,
+   "details": 0,
+   "table": 0,
+   "bdzuml": 0,
+   "myshopline": 0,
+   "script": 0,
+   "stars": 5,
+   "reviews": 0
+  }
+ },
+ "brightmas-smart-balcony-lights": {
+  "id": "gid://shopify/Product/15521516421208",
+  "title": "Glomyx™ Smart Balcony Lights",
+  "suffix": "1to1",
+  "options": [
+   {
+    "name": "size",
+    "values": [
+     "1x1m (3'3\"x3'3\")",
+     "2x2m (6'7\"x6'7\")",
+     "3x3m (9'10\"x9'10\")"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "t": "1x1m (3'3\"x3'3\")",
+    "p": "29.99",
+    "c": "159.99",
+    "sku": "BOE100153-AB",
+    "inv": 1000
+   },
+   {
+    "t": "2x2m (6'7\"x6'7\")",
+    "p": "34.99",
+    "c": null,
+    "sku": "BOE100153-AC",
+    "inv": 1000
+   },
+   {
+    "t": "3x3m (9'10\"x9'10\")",
+    "p": "39.99",
+    "c": null,
+    "sku": "BOE100153-AC-1",
+    "inv": 1000
+   }
+  ],
+  "desc": {
+   "chars": 17333,
+   "h2": 5,
+   "h3": 6,
+   "img": 7,
+   "video": 0,
+   "details": 0,
+   "table": 0,
+   "bdzuml": 0,
+   "myshopline": 0,
+   "script": 1,
+   "stars": 0,
+   "reviews": 4
+  }
+ },
+ "glomyx-4k-64mp-flip-screen-digital-camera": {
+  "id": "gid://shopify/Product/15581384867928",
+  "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+  "suffix": "1to1-cam",
+  "options": [
+   {
+    "name": "Color",
+    "values": [
+     "Black",
+     "Pink",
+     "White"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "t": "Black",
+    "p": "36.90",
+    "c": "139.90",
+    "sku": "GLX-CAM-BK",
+    "inv": 1000
+   },
+   {
+    "t": "Pink",
+    "p": "36.90",
+    "c": "139.90",
+    "sku": "GLX-CAM-PK",
+    "inv": 1000
+   },
+   {
+    "t": "White",
+    "p": "36.90",
+    "c": "139.90",
+    "sku": "GLX-CAM-WH",
+    "inv": 1000
+   }
+  ],
+  "desc": {
+   "chars": 1792,
+   "h2": 0,
+   "h3": 0,
+   "img": 3,
+   "video": 0,
+   "details": 0,
+   "table": 0,
+   "bdzuml": 0,
+   "myshopline": 0,
+   "script": 0,
+   "stars": 0,
+   "reviews": 0
+  }
+ },
+ "mainFiles": [
+  {
+   "filename": "templates/product.1to1-glow.json",
+   "size": "8905"
+  },
+  {
+   "filename": "templates/product.1to1-xmas.json",
+   "size": "8951"
+  },
+  {
+   "filename": "templates/product.christmas.json",
+   "size": "6004"
+  }
+ ]
+}

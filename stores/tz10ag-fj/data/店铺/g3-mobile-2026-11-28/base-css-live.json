@@ -1,0 +1,26 @@
+{
+ "page": {
+  "status": 200,
+  "bytes": 378627,
+  "cb": 1795880179236
+ },
+ "baseLink": "<link href=\"//glomyx.com/cdn/shop/t/18/assets/base.css?v=34126424514730781071795880109\" rel=\"stylesheet\" type=\"text/css\" media=\"all\" />",
+ "css": {
+  "status": 200,
+  "bytes": 83907,
+  "hasMark": false,
+  "body16": false,
+  "h1_26": false,
+  "pad16": false,
+  "btn48": false,
+  "sel44": false,
+  "price26": false,
+  "was16": false,
+  "media_749": 0
+ },
+ "desktop": {
+  "priceNowInline": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">",
+  "gmxWasInline": "<span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">",
+  "mrTrackCols": "#motor-reviews .mr-track{\n  display:flex!important;\n  flex-wrap:nowrap!important;\n  align-items:stretch!important;\n  gap:16px!important;\n  width:100%!important;\n  overflow-x:auto!important;\n  overflow-y:hidden!important;\n  padding:0 0 4px!important;\n  margin:0!important;\n  scroll-snap-type:x mandatory;\n  scroll-behavior:smooth;\n  -webkit-overflow-scrolling:touch;\n  scrollbar-width:none!important;\n  overscroll-behavior-x:contain;\n}"
+ }
+}

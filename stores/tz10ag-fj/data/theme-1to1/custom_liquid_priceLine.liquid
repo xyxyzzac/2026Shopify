@@ -1,0 +1,26 @@
+<style>[id*="product_price_VhBaXe"]{display:none!important}</style>
+<div class="gmx-price" style="display:flex;align-items:baseline;gap:12px;margin:8px 0 16px">
+  <span class="gmx-now" style="font-size:26px;font-weight:700;letter-spacing:-.2px">&euro;29,99 EUR</span>
+  <span class="gmx-was" style="font-size:18px;color:#9a9a9a;text-decoration:line-through">&euro;159,99 EUR</span>
+</div>
+<script>
+(function(){
+  var H={{ product.handle | json }};
+  function f(c){ return '€' + (c/100).toFixed(2).replace('.',',') + ' EUR'; }
+  fetch('/products/'+H+'.js').then(function(r){return r.json();}).then(function(p){
+    function upd(){
+      var v = new URLSearchParams(location.search).get('variant');
+      var cur = p.variants.filter(function(x){return String(x.id)===String(v);})[0] || p.variants[0];
+      var n = document.querySelector('.gmx-now'), w = document.querySelector('.gmx-was');
+      if(!n||!w||!cur) return;
+      n.textContent = f(cur.price);
+      if(cur.compare_at_price && cur.compare_at_price > cur.price){ w.textContent = f(cur.compare_at_price); w.style.display=''; }
+      else { w.style.display='none'; }
+    }
+    upd();
+    document.addEventListener('change', upd, true);
+    document.addEventListener('click', function(){ setTimeout(upd, 400); }, true);
+    setInterval(upd, 900);
+  }).catch(function(){});
+})();
+</script>

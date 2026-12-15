@@ -1,0 +1,162 @@
+{
+ "m390": {
+  "vw": 390,
+  "pageH": 10152,
+  "tabs": {
+   "tag": "div",
+   "cls": "hdt-product-tab hdt-s-gradient hdt-section-spacing",
+   "id": "",
+   "top": 3562,
+   "bottom": 8842,
+   "h": 5281,
+   "w": 390,
+   "padTop": "0px",
+   "padBottom": "0px",
+   "sectionClass": "shopify-section hdt-section hdt-section-main-product-tabs"
+  },
+  "tabItems": [
+   {
+    "tag": "div",
+    "cls": "hdt-tab-item hdt-rte",
+    "id": "",
+    "top": 3625,
+    "bottom": 8781,
+    "h": 5157,
+    "w": 328,
+    "dataType": "tab_des",
+    "display": "block",
+    "selected": true,
+    "textLen": 3969,
+    "firstText": "Description\nElevate your athletic style\nUpgrade your activew"
+   },
+   {
+    "tag": "div",
+    "cls": "hdt-tab-item",
+    "id": "",
+    "top": 8868,
+    "bottom": 8868,
+    "h": 0,
+    "w": 0,
+    "dataType": "tab_add",
+    "display": "none",
+    "selected": false,
+    "textLen": 1235,
+    "firstText": "Color:\n                              \n                      "
+   },
+   {
+    "tag": "div",
+    "cls": "hdt-tab-item",
+    "id": "",
+    "top": 8868,
+    "bottom": 8868,
+    "h": 0,
+    "w": 0,
+    "dataType": "tab_html",
+    "display": "none",
+    "selected": false,
+    "textLen": 3584,
+    "firstText": ".op-page{max-width:860px;margin:0 auto;font-size:16px;line-h"
+   }
+  ],
+  "gaps": [
+   {
+    "where": "body-level",
+    "gapPx": 8744,
+    "from": 45,
+    "to": 8789,
+    "before": {
+     "tag": "div",
+     "cls": "shopify-section shopify-section-group-header-group hdt-section-group hdt-announcement-bar-section",
+     "id": "shopify-section-sections--28657977917673__announcement_bar_eyVba7"
+    },
+    "after": {
+     "tag": "header",
+     "cls": "shopify-section shopify-section-group-header-group hdt-section-group hdt-section-header hdt-header-inline scrolled-past-header shopify-secti",
+     "id": "shopify-section-sections--28657977917673__header"
+    }
+   }
+  ],
+  "opsReviews": [],
+  "reviewWordHits": []
+ },
+ "m1440": {
+  "vw": 1440,
+  "pageH": 10221,
+  "tabs": {
+   "tag": "div",
+   "cls": "hdt-product-tab hdt-s-gradient hdt-section-spacing",
+   "id": "",
+   "top": 2443,
+   "bottom": 8828,
+   "h": 6385,
+   "w": 1440,
+   "padTop": "0px",
+   "padBottom": "0px",
+   "sectionClass": "shopify-section hdt-section hdt-section-main-product-tabs"
+  },
+  "tabItems": [
+   {
+    "tag": "div",
+    "cls": "hdt-tab-item hdt-rte",
+    "id": "",
+    "top": 2539,
+    "bottom": 8712,
+    "h": 6173,
+    "w": 1268,
+    "dataType": "tab_des",
+    "display": "block",
+    "selected": true,
+    "textLen": 3969,
+    "firstText": "Description\nElevate your athletic style\nUpgrade your activew"
+   },
+   {
+    "tag": "div",
+    "cls": "hdt-tab-item",
+    "id": "",
+    "top": 8653,
+    "bottom": 8653,
+    "h": 0,
+    "w": 0,
+    "dataType": "tab_add",
+    "display": "none",
+    "selected": false,
+    "textLen": 1235,
+    "firstText": "Color:\n                              \n                      "
+   },
+   {
+    "tag": "div",
+    "cls": "hdt-tab-item",
+    "id": "",
+    "top": 8653,
+    "bottom": 8653,
+    "h": 0,
+    "w": 0,
+    "dataType": "tab_html",
+    "display": "none",
+    "selected": false,
+    "textLen": 3584,
+    "firstText": ".op-page{max-width:860px;margin:0 auto;font-size:16px;line-h"
+   }
+  ],
+  "gaps": [
+   {
+    "where": "body-level",
+    "gapPx": 8508,
+    "from": 45,
+    "to": 8553,
+    "before": {
+     "tag": "div",
+     "cls": "shopify-section shopify-section-group-header-group hdt-section-group hdt-announcement-bar-section",
+     "id": "shopify-section-sections--28657977917673__announcement_bar_eyVba7"
+    },
+    "after": {
+     "tag": "header",
+     "cls": "shopify-section shopify-section-group-header-group hdt-section-group hdt-section-header hdt-header-inline scrolled-past-header shopify-secti",
+     "id": "shopify-section-sections--28657977917673__header"
+    }
+   }
+  ],
+  "opsReviews": [],
+  "reviewWordHits": []
+ }
+}

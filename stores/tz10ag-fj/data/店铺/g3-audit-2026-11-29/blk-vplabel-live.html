@@ -1,0 +1,29 @@
+<style>
+/* 变体选择器已按源页移进 Buy 1 卡内的下拉框，主题自带的按钮列表隐藏（仍在 DOM 里，供表单与 JS 用） */
+.hdt-product-form__input.is-style-color{display:none!important}
+</style>
+<script>
+(function(){
+  try{
+    if (new URLSearchParams(location.search).get('variant')) return;
+    var tries = 0;
+    var t = setInterval(function(){
+      tries++;
+      var list = document.querySelector('hdt-variant-picker hdt-richlist');
+      var btns = list ? list.querySelectorAll('button[role=option]') : null;
+      if (btns && btns.length) {
+        for (var i = 0; i < btns.length; i++) {
+          if ((btns[i].textContent || '').trim() === 'Orange Raptor') {
+            if (btns[i].getAttribute('aria-selected') !== 'true') { btns[i].click(); }
+            clearInterval(t);
+            return;
+          }
+        }
+        clearInterval(t);
+        return;
+      }
+      if (tries > 24) { clearInterval(t); }
+    }, 250);
+  }catch(e){}
+})();
+</script>

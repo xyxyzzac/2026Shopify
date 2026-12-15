@@ -1,0 +1,30 @@
+{
+ "at": "2026-11-29T15:28:27.427Z",
+ "status": 200,
+ "bytes": 208485,
+ "emailInputs": {
+  "count": 4,
+  "list": [
+   "<input type=\"email\" name=\"contact[email]\" placeholder=\"Enter email address\"  value=\"\" class=\" hdt-newsletter__email hdt-flex hdt-align-center hdt-input\" required=\"required\">",
+   "<input class=\"hdt-input\" type=\"email\" name=\"email\" id=\"RecoverEmail-recover-customer-password-modal-0\" autocomplete=\"email\" autocorrect=\"off\" autocapitalize=\"off\"  placeholder=\"Email\">",
+   "<input class=\"hdt-input\" type=\"email\" name=\"customer[email]\" id=\"CustomerEmail-customer-login-modal-0\" autocomplete=\"email\" autocorrect=\"off\" autocapitalize=\"off\"  placeholder=\"Email\">",
+   "<input class=\"hdt-input\" type=\"email\" name=\"customer[email]\" id=\"CustomerEmail-create-create-customer-modal-0\"  spellcheck=\"false\" autocapitalize=\"off\" autocomplete=\"email\" autocorrect=\"off\" autocapitalize=\"off\"  placeho"
+  ]
+ },
+ "cards": {
+  "cardBlocks": 7,
+  "perCardImgs": [
+   1,
+   1,
+   1,
+   1,
+   1,
+   1,
+   0
+  ]
+ },
+ "css25": [
+  "0__gmx_shop_grid_a .gmx-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 10px} } /* 条 25：卡片图整图可见，不横向裁切（只作用于本 section 的商品卡） */ #shopify-section-template--28005635981400__gmx_shop_grid_a .gmx-grid__item .hdt-card-product__media-wrapp > img{ object-fit:contain;object-position:cente"
+ ],
+ "footer": "Mon – Fri : 09:00 AM – 18:00 PM<br/>Weekend : 09:00 AM – 17:00 PM</p><p>Email Us: support@glomyx.com</p></div></div> </div><div id=\" hdt-menu_n6exQ7\" class= \"hdt-footer-menu hdt-border-column-false hdt-col-block hdt-col hdt-relative\" style=\"--c"
+}

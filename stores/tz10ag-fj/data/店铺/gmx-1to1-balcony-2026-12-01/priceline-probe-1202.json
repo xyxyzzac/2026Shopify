@@ -1,0 +1,146 @@
+{
+ "preview-AT-default": {
+  "wasText": "",
+  "wasInlineStyle": "font-size:18px;color:#9a9a9a;text-decoration:line-through;display:none",
+  "wasDisplay": "none",
+  "nowText": "€29,99",
+  "country": "AT",
+  "currency": "EUR",
+  "locale": "en",
+  "html": "<div class=\"gmx-price\" style=\"display:flex;align-items:baseline;gap:12px;margin:8px 0 16px;white-space:nowrap\"> <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€29,99</span> <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through;display:none\"></span> </div>",
+  "jsVariants": [
+   {
+    "id": 68123671887960,
+    "title": "1 Metres (S)",
+    "price": 2999,
+    "compare_at_price": null
+   },
+   {
+    "id": 68123671920728,
+    "title": "2 Metres (M)",
+    "price": 3599,
+    "compare_at_price": null
+   },
+   {
+    "id": 68123671953496,
+    "title": "3 Metres (L)",
+    "price": 3999,
+    "compare_at_price": null
+   },
+   {
+    "id": 68391977091160,
+    "title": "4 Metres (XL)",
+    "price": 4599,
+    "compare_at_price": null
+   }
+  ]
+ },
+ "preview-countryGB": {
+  "wasText": "€99,00",
+  "wasInlineStyle": "font-size:18px;color:#9a9a9a;text-decoration:line-through",
+  "wasDisplay": "block",
+  "nowText": "€29,99",
+  "country": "GB",
+  "currency": "EUR",
+  "locale": "en",
+  "html": "<div class=\"gmx-price\" style=\"display:flex;align-items:baseline;gap:12px;margin:8px 0 16px;white-space:nowrap\"> <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€29,99</span> <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">€99,00</span> </div>",
+  "jsVariants": [
+   {
+    "id": 68123671887960,
+    "title": "1 Metres (S)",
+    "price": 2999,
+    "compare_at_price": 9900
+   },
+   {
+    "id": 68123671920728,
+    "title": "2 Metres (M)",
+    "price": 3599,
+    "compare_at_price": 11900
+   },
+   {
+    "id": 68123671953496,
+    "title": "3 Metres (L)",
+    "price": 3999,
+    "compare_at_price": 12900
+   },
+   {
+    "id": 68391977091160,
+    "title": "4 Metres (XL)",
+    "price": 4599,
+    "compare_at_price": 13900
+   }
+  ]
+ },
+ "preview-countryUS": {
+  "wasText": "€99,00",
+  "wasInlineStyle": "font-size:18px;color:#9a9a9a;text-decoration:line-through",
+  "wasDisplay": "block",
+  "nowText": "€29,99",
+  "country": "GB",
+  "currency": "EUR",
+  "locale": "en",
+  "html": "<div class=\"gmx-price\" style=\"display:flex;align-items:baseline;gap:12px;margin:8px 0 16px;white-space:nowrap\"> <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€29,99</span> <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">€99,00</span> </div>",
+  "jsVariants": [
+   {
+    "id": 68123671887960,
+    "title": "1 Metres (S)",
+    "price": 2999,
+    "compare_at_price": 9900
+   },
+   {
+    "id": 68123671920728,
+    "title": "2 Metres (M)",
+    "price": 3599,
+    "compare_at_price": 11900
+   },
+   {
+    "id": 68123671953496,
+    "title": "3 Metres (L)",
+    "price": 3999,
+    "compare_at_price": 12900
+   },
+   {
+    "id": 68391977091160,
+    "title": "4 Metres (XL)",
+    "price": 4599,
+    "compare_at_price": 13900
+   }
+  ]
+ },
+ "live-main-default": {
+  "wasText": "€99,00",
+  "wasInlineStyle": "font-size:18px;color:#9a9a9a;text-decoration:line-through",
+  "wasDisplay": "block",
+  "nowText": "€29,99",
+  "country": "GB",
+  "currency": "EUR",
+  "locale": "en",
+  "html": "<div class=\"gmx-price\" style=\"display:flex;align-items:baseline;gap:12px;margin:8px 0 16px;white-space:nowrap\"> <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€29,99</span> <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">€99,00</span> </div>",
+  "jsVariants": [
+   {
+    "id": 68123671887960,
+    "title": "1 Metres (S)",
+    "price": 2999,
+    "compare_at_price": 9900
+   },
+   {
+    "id": 68123671920728,
+    "title": "2 Metres (M)",
+    "price": 3599,
+    "compare_at_price": 11900
+   },
+   {
+    "id": 68123671953496,
+    "title": "3 Metres (L)",
+    "price": 3999,
+    "compare_at_price": 12900
+   },
+   {
+    "id": 68391977091160,
+    "title": "4 Metres (XL)",
+    "price": 4599,
+    "compare_at_price": 13900
+   }
+  ]
+ }
+}

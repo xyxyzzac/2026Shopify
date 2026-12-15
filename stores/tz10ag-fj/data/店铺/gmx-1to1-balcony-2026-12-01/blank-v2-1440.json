@@ -1,0 +1,158 @@
+{
+  "docH": 12310,
+  "broken": [],
+  "gaps": [
+    {
+      "gap": 254,
+      "y0": 10782,
+      "y1": 11036,
+      "above": [
+        "text:p."
+      ],
+      "below": [
+        "text:div.kavloxel-care-label"
+      ]
+    },
+    {
+      "gap": 183,
+      "y0": 11356,
+      "y1": 11539,
+      "above": [
+        "text:p.kavloxel-care-item-text",
+        "text:p.kavloxel-care-item-text"
+      ],
+      "below": [
+        "text:h3.footer__menu-title title6",
+        "text:h3.footer__menu-title title6"
+      ]
+    },
+    {
+      "gap": 164,
+      "y0": 12045,
+      "y1": 12209,
+      "above": [
+        "media:svg.[object SVGAnimatedString]",
+        "media:svg.[object SVGAnimatedString]",
+        "media:svg.[object SVGAnimatedString]"
+      ],
+      "below": [
+        "text:span."
+      ]
+    },
+    {
+      "gap": 145,
+      "y0": 9678,
+      "y1": 9823,
+      "above": [
+        "text:strong.",
+        "text:strong."
+      ],
+      "below": [
+        "text:h2."
+      ]
+    },
+    {
+      "gap": 138,
+      "y0": 4679,
+      "y1": 4817,
+      "above": [
+        "text:p.",
+        "text:p.",
+        "text:p."
+      ],
+      "below": [
+        "text:div."
+      ]
+    },
+    {
+      "gap": 132,
+      "y0": 6716,
+      "y1": 6848,
+      "above": [
+        "text:p."
+      ],
+      "below": [
+        "text:div."
+      ]
+    },
+    {
+      "gap": 119,
+      "y0": 5303,
+      "y1": 5422,
+      "above": [
+        "media:img.",
+        "media:img."
+      ],
+      "below": [
+        "media:img."
+      ]
+    },
+    {
+      "gap": 118,
+      "y0": 6052,
+      "y1": 6170,
+      "above": [
+        "media:img."
+      ],
+      "below": [
+        "text:h2."
+      ]
+    },
+    {
+      "gap": 110,
+      "y0": 8985,
+      "y1": 9095,
+      "above": [
+        "text:p."
+      ],
+      "below": [
+        "text:div."
+      ]
+    },
+    {
+      "gap": 107,
+      "y0": 8444,
+      "y1": 8551,
+      "above": [
+        "media:img."
+      ],
+      "below": [
+        "text:h2."
+      ]
+    },
+    {
+      "gap": 105,
+      "y0": 4225,
+      "y1": 4330,
+      "above": [
+        "media:img."
+      ],
+      "below": [
+        "text:h2."
+      ]
+    },
+    {
+      "gap": 104,
+      "y0": 7848,
+      "y1": 7952,
+      "above": [
+        "media:img."
+      ],
+      "below": [
+        "media:img."
+      ]
+    },
+    {
+      "gap": 96,
+      "y0": 3616,
+      "y1": 3712,
+      "above": [
+        "media:img."
+      ],
+      "below": [
+        "media:img."
+      ]
+    }
+  ],
+  "totalBlank": 1775
+}

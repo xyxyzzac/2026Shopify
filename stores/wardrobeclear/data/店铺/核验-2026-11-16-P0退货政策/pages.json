@@ -1,0 +1,50 @@
+[
+  {
+    "id": "gid://shopify/Page/166767689961",
+    "title": "About Us",
+    "handle": "about-us",
+    "updatedAt": "2026-11-08T08:31:09Z"
+  },
+  {
+    "id": "gid://shopify/Page/167011516649",
+    "title": "Terms of Service",
+    "handle": "terms-of-service",
+    "updatedAt": "2026-11-12T15:28:45Z"
+  },
+  {
+    "id": "gid://shopify/Page/167011713257",
+    "title": "Return Policy",
+    "handle": "return-policy",
+    "updatedAt": "2026-11-11T19:59:47Z"
+  },
+  {
+    "id": "gid://shopify/Page/167011746025",
+    "title": "Shipping Policy",
+    "handle": "shipping-policy",
+    "updatedAt": "2026-11-12T16:04:29Z"
+  },
+  {
+    "id": "gid://shopify/Page/167011877097",
+    "title": "Privacy Policy",
+    "handle": "privacy-policy",
+    "updatedAt": "2026-11-11T19:59:47Z"
+  },
+  {
+    "id": "gid://shopify/Page/167103627497",
+    "title": "Your Privacy Choices",
+    "handle": "data-sharing-opt-out",
+    "updatedAt": "2026-11-08T14:07:07Z"
+  },
+  {
+    "id": "gid://shopify/Page/167254360297",
+    "title": "Intellectual Property Rights",
+    "handle": "intellectual-property-rights",
+    "updatedAt": "2026-11-11T19:59:47Z"
+  },
+  {
+    "id": "gid://shopify/Page/167254819049",
+    "title": "Contact Us",
+    "handle": "contact-us",
+    "updatedAt": "2026-11-11T19:58:24Z"
+  }
+]

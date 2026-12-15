@@ -1,0 +1,48 @@
+{
+ "before": {
+  "id": "gid://shopify/Product/15521516421208",
+  "title": "Glomyx™ Smart Balcony Lights",
+  "templateSuffix": "1to1",
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/68123671887960",
+     "title": "1x1m (3'3\"x3'3\")",
+     "price": "29.99",
+     "compareAtPrice": "159.99",
+     "inventoryQuantity": 1000
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68123671920728",
+     "title": "2x2m (6'7\"x6'7\")",
+     "price": "34.99",
+     "compareAtPrice": null,
+     "inventoryQuantity": 1000
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68123671953496",
+     "title": "3x3m (9'10\"x9'10\")",
+     "price": "39.99",
+     "compareAtPrice": null,
+     "inventoryQuantity": 1000
+    }
+   ]
+  }
+ },
+ "compareWrite": {
+  "productVariants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123671887960",
+    "title": "1x1m (3'3\"x3'3\")",
+    "price": "29.99",
+    "compareAtPrice": "159.99"
+   }
+  ],
+  "userErrors": []
+ },
+ "colorWrite": {
+  "beforeLen": 2321,
+  "afterLen": 2390,
+  "hadColor": true
+ }
+}

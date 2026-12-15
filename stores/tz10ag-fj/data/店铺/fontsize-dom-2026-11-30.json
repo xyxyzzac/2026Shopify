@@ -1,0 +1,79 @@
+{
+  "GM": {
+    "status": "ok",
+    "countdownNodes": 0,
+    "samples": [],
+    "dayTexts": [
+      {
+        "text": "Days",
+        "tag": "span",
+        "cls": "gmx-hero__cd-lbl",
+        "fontSize": "8px"
+      },
+      {
+        "text": "Hrs",
+        "tag": "span",
+        "cls": "gmx-hero__cd-lbl",
+        "fontSize": "8px"
+      },
+      {
+        "text": "Min",
+        "tag": "span",
+        "cls": "gmx-hero__cd-lbl",
+        "fontSize": "8px"
+      },
+      {
+        "text": "Sec",
+        "tag": "span",
+        "cls": "gmx-hero__cd-lbl",
+        "fontSize": "8px"
+      }
+    ],
+    "styles": [],
+    "footer": {
+      "html": "© 2026 Glomyx. All rights reserved. Powered by Shopify. <span style=\"font-size: 12px; opacity: .8;\">Phonixtech Co., Limited</span> <a href=\"/pages/terms-of-service\" style=\"text-decoration: underline;\">Terms of Service</a>",
+      "spans": [
+        {
+          "tag": "span",
+          "cls": "",
+          "fs": "12px",
+          "lh": "20.4px",
+          "txt": "Phonixtech Co., Limited"
+        },
+        {
+          "tag": "a",
+          "cls": "",
+          "fs": "15px",
+          "lh": "25.5px",
+          "txt": "Terms of Service"
+        }
+      ]
+    }
+  },
+  "WC": {
+    "status": "ok",
+    "countdownNodes": 0,
+    "samples": [],
+    "dayTexts": [],
+    "styles": [],
+    "footer": {
+      "html": "<span class=\"hdt-s-text2 hdt-text-xs\" style=\"display:block;line-height:1.6;white-space:nowrap;font-size:clamp(9px,2.55vw,12px);\">© 2026 WardrobeClear. All rights reserved. Powered by Shopify.</span><span class=\"hdt-s-text2 hdt-text-xs\" style=\"display:block;line-height:1.5;white-space:nowrap;font-size:clamp(8px,2.2vw,11px);\">Winway International Trade Co., Limited</span>",
+      "spans": [
+        {
+          "tag": "span",
+          "cls": "hdt-s-text2 hdt-text-xs",
+          "fs": "12px",
+          "lh": "19.2px",
+          "txt": "© 2026 WardrobeClear. All rights reserved. Powered"
+        },
+        {
+          "tag": "span",
+          "cls": "hdt-s-text2 hdt-text-xs",
+          "fs": "11px",
+          "lh": "16.5px",
+          "txt": "Winway International Trade Co., Limited"
+        }
+      ]
+    }
+  }
+}

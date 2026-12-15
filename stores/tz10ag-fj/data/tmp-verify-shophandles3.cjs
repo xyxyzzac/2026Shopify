@@ -1,0 +1,18 @@
+﻿const fs=require('fs');
+const T=JSON.parse(fs.readFileSync('.tools/secrets/store-token-glomyx.json','utf8'));const G=T.access_token;
+const files=['config/settings_schema.json','config/settings_data.json','sections/gmx-product-grid.liquid','templates/index.json','templates/page.shop.json'];
+const q=`query{theme(id:"gid://shopify/OnlineStoreTheme/189095772248"){files(filenames:${JSON.stringify(files)}){nodes{filename size body{... on OnlineStoreThemeFileBodyText{content}}}}}}`;
+const strip=s=>s.replace(/^\s*\/\*[\s\S]*?\*\//,'');
+(async()=>{const r=await fetch('https://tz10ag-fj.myshopify.com/admin/api/2025-07/graphql.json',{method:'POST',headers:{'Content-Type':'application/json','X-Shopify-Access-Token':G},body:JSON.stringify({query:q})});const j=await r.json();
+const map={};for(const n of j.data.theme.files.nodes)map[n.filename]=n;
+const sd=JSON.parse(strip(map['config/settings_data.json'].body.content));
+const cur=sd.current||sd;
+console.log('handles='+JSON.stringify(cur.shop_grid_handles));
+console.log('count='+(cur.shop_grid_handles||[]).length,'bareMotor='+(cur.shop_grid_handles||[]).filter(h=>h==='motor-scent').length,'gmMotor='+(cur.shop_grid_handles||[]).filter(h=>h==='glomyx-motor-scent').length);
+const sec=map['sections/gmx-product-grid.liquid'].body.content;
+console.log('sec refs='+(sec.match(/settings\.shop_grid_handles/g)||[]).length,'all_products='+(sec.match(/all_products\[/g)||[]).length,'product_list='+(sec.match(/product_list/g)||[]).length);
+const idx=map['templates/index.json'].body.content;
+console.log('index product_list='+(idx.match(/product_list/g)||[]).length,'gmMotor='+(idx.match(/glomyx-motor-scent/g)||[]).length);
+const sch=map['config/settings_schema.json'].body.content;
+console.log('schema shop_grid_handles='+(sch.match(/shop_grid_handles/g)||[]).length,'label='+(sch.match(/Shop grid handles/g)||[]).length);
+})();

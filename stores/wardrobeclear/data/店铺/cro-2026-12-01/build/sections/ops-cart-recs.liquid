@@ -1,0 +1,28 @@
+{%- comment -%} OPS: Shopify native product recommendations for the cart page (W19 B5). Renders nothing when empty. {%- endcomment -%}
+{%- if cart.item_count > 0 -%}
+  {%- assign ops_first = cart.items.first.product -%}
+  {%- if ops_first != blank -%}
+    <div class="ops-cart-recs hdt-section">
+      <div class="hdt-container">
+        <h2 class="hdt-sec-heading hdt-h5">You may also like</h2>
+        <product-recommendations class="hdt-block" data-url="{{ routes.product_recommendations_url }}?section_id={{ section.id }}&product_id={{ ops_first.id }}&limit=4&intent=related">
+          {%- if recommendations.performed and recommendations.products_count > 0 -%}
+            <div class="hdt-row-grid hdt-grid-cols-2 md:hdt-grid-cols-4 hdt-g-20">
+              {%- for product in recommendations.products -%}
+                {%- render 'card-product2', card_product: product, section_id: section.id, sizes: '(min-width: 768px) 25vw, 50vw' -%}
+              {%- endfor -%}
+            </div>
+          {%- endif -%}
+        </product-recommendations>
+      </div>
+    </div>
+  {%- endif -%}
+{%- endif -%}
+{% schema %}
+{
+  "name": "OPS Cart Recommendations",
+  "class": "hdt-section",
+  "settings": [],
+  "presets": [{ "name": "OPS Cart Recommendations" }]
+}
+{% endschema %}

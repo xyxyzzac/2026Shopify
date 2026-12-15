@@ -1,0 +1,26 @@
+{
+ "gmShop": {
+  "bytes": 180171,
+  "grids": [
+   "class=\"hdt-row-grid md:hdt-grid-cols-2 hdt-grid-cols-1  hdt-align-center hdt-footer-bt-bar\"",
+   "class=\"hdt-row-grid hdt-row-products xl:hdt-grid-cols-4 lg:hdt-grid-cols-4 hdt-grid-cols-1 hdt-text-start\""
+  ],
+  "h1": null,
+  "cardTitleClass": "/brightmas-smart-balcony-lights\" class=\"hdt-card-product__title hdt-text-lg hdt-font-normal hdt-line-clamp \" data-instant>Glomyx™ Smart Balcony Lights</a><div class=\"hdt-price-wrapp hdt-text-base hdt",
+  "cardCount": 7,
+  "gutterVars": [
+   "--spacing-x: 12px",
+   "--spacing-y: 12px",
+   "--spacing-x: 24px",
+   "--spacing-y: 24px"
+  ]
+ },
+ "wcColl": {
+  "bytes": 18,
+  "grids": [],
+  "h1": null,
+  "cardTitleClass": null,
+  "cardCount": 0,
+  "gutterVars": []
+ }
+}

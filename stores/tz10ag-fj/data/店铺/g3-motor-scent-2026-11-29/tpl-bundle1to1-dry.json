@@ -1,0 +1,25 @@
+{
+ "apply": false,
+ "before": {
+  "bytes": "20599",
+  "chars": 20856
+ },
+ "after": {
+  "chars": 23184
+ },
+ "blockOrder": [
+  "product_title_JjxmKw",
+  "custom_liquid_priceLine",
+  "custom_liquid_vpLabel",
+  "product_variant_picker_RJxUVf",
+  "custom_liquid_bundle",
+  "custom_liquid_oil",
+  "quantity_selector_6zJAfX",
+  "product_buy_button_9gRLMx",
+  "custom_liquid_promoBar",
+  "custom_liquid_trustRows",
+  "custom_liquid_returnsBadge"
+ ],
+ "bundleLen": 6445,
+ "vpLabelLen": 914
+}

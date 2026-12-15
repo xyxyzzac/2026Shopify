@@ -1,0 +1,102 @@
+{
+ "store": "xhj8pg-ir.myshopify.com",
+ "mode": "apply",
+ "tokenTail": "0260c0",
+ "steps": [
+  {
+   "file": "config/settings_data.json",
+   "beforeChars": 18583,
+   "afterChars": 18563,
+   "mixHitsBefore": 1,
+   "mixHitsAfter": 0,
+   "replaced": 1,
+   "validJson": true
+  },
+  {
+   "file": "snippets/heading_page.liquid",
+   "beforeChars": 3490,
+   "afterChars": 3607,
+   "anchorFound": true,
+   "alreadyApplied": false
+  }
+ ],
+ "mainTheme": {
+  "id": "gid://shopify/OnlineStoreTheme/190777622761",
+  "name": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+  "role": "MAIN"
+ },
+ "policies": [
+  {
+   "handle": "privacy-policy",
+   "chars": 18306,
+   "styleTags": 0,
+   "opPageHits": 0,
+   "opPageDiv": 0,
+   "head": "<div>\n  <p>Last updated: {{ last_updated }}</p>\n  <p>{{ shop"
+  },
+  {
+   "handle": "refund-policy",
+   "chars": 3434,
+   "styleTags": 0,
+   "opPageHits": 0,
+   "opPageDiv": 0,
+   "head": "WardrobeClear is a brand operated by Winway International Tr"
+  },
+  {
+   "handle": "shipping-policy",
+   "chars": 3668,
+   "styleTags": 0,
+   "opPageHits": 0,
+   "opPageDiv": 0,
+   "head": "<p>WardrobeClear ships worldwide from our warehouse in China"
+  },
+  {
+   "handle": "terms-of-service",
+   "chars": 5688,
+   "styleTags": 0,
+   "opPageHits": 0,
+   "opPageDiv": 0,
+   "head": "WardrobeClear is a brand operated by Winway International Tr"
+  }
+ ],
+ "fileSizesBefore": {
+  "assets/hdt-policy.css": 1730,
+  "config/settings_data.json": 18583,
+  "layout/theme.liquid": 4422,
+  "snippets/heading_page.liquid": 3490
+ },
+ "wcTheme": {
+  "hdtPolicyCssChars": 1730,
+  "hdtPolicyCssHasOpPage": 0,
+  "layoutLoadsPolicyCss": 1,
+  "layoutLoadsMainHeading": 1
+ },
+ "themeWrites": [
+  {
+   "filename": "config/settings_data.json",
+   "expectedChars": 18563,
+   "result": {
+    "upsertedThemeFiles": [
+     {
+      "filename": "config/settings_data.json",
+      "size": "13289"
+     }
+    ],
+    "userErrors": []
+   }
+  },
+  {
+   "filename": "snippets/heading_page.liquid",
+   "expectedChars": 3607,
+   "result": {
+    "upsertedThemeFiles": [
+     {
+      "filename": "snippets/heading_page.liquid",
+      "size": "3607"
+     }
+    ],
+    "userErrors": []
+   }
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  theme: theme(id: "gid://shopify/OnlineStoreTheme/190232166633") {
+    id
+    name
+    role
+    files(first: 250) { nodes { filename size } }
+  }
+}

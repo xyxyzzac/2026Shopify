@@ -1,0 +1,24 @@
+{
+ "item": "26",
+ "title": "首页卡片只放主图（hide_secondary 开关，仅 3 处 grid 调用）",
+ "mode": "apply",
+ "at": "2026-11-29T15:27:30.620Z",
+ "before": {
+  "cardBytes": 7117,
+  "cardSha16": "bcdb82390f5f4dc5",
+  "gridBytes": 6978,
+  "gridSha16": "b18cc0496fd41400",
+  "cardGuard": 1,
+  "already": 0,
+  "calls": 3,
+  "passed": 0
+ },
+ "after": {
+  "cardBytes": 7144,
+  "cardSha16": "8a896a2911215997",
+  "gridBytes": 7044,
+  "gridSha16": "6d0c3ea46057fb10",
+  "cardFlag": 1,
+  "gridPassed": 3
+ }
+}

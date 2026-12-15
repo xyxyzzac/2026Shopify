@@ -1,0 +1,33 @@
+{
+ "suffix": "1to1-curtain",
+ "media": 10,
+ "descChars": 9955,
+ "h2": 5,
+ "img": 4,
+ "video": 2,
+ "cdn": 6,
+ "bdzuml": 0,
+ "variants": [
+  {
+   "title": "3.3 ft x 3.3 ft (1m x 1m)",
+   "sku": "BOE100153-AB",
+   "price": "29.98",
+   "compareAtPrice": "59.96",
+   "inventoryQuantity": 1000
+  },
+  {
+   "title": "5.5 ft x 5.5 ft (2m x 2m)",
+   "sku": "BOE100153-AC",
+   "price": "36.98",
+   "compareAtPrice": "73.96",
+   "inventoryQuantity": 1000
+  },
+  {
+   "title": "9.8 ft x 9.8 ft (3m x 3m)",
+   "sku": "BOE100153-AC-1",
+   "price": "44.98",
+   "compareAtPrice": "89.96",
+   "inventoryQuantity": 1000
+  }
+ ]
+}

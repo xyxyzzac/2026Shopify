@@ -1,0 +1,15 @@
+{
+  "copy": {
+    "size": 205308,
+    "sha256": "724242fb2bdbd0d05fa9c93aa82705636535947a80d6f88ed987f5bb46f60d9f",
+    "markers": 2,
+    "important12": 1,
+    "nowrapNormal": 1
+  },
+  "main": {
+    "size": 205017,
+    "sha256": "91564ef87667686d514eb0de5deac18e66716fd938428d79e60aa4f563eb6024",
+    "marker": 0
+  },
+  "prefixSame": true
+}

@@ -1,0 +1,302 @@
+{
+ "home": [
+  {
+   "cls": "hdt-logo-img",
+   "objFit": "fill",
+   "objPos": "50% 50%",
+   "nat": "234x36",
+   "box": "223x34",
+   "parentCls": "hdt-logo-default"
+  },
+  {
+   "cls": "hdt-object-pos-mb",
+   "objFit": "cover",
+   "objPos": "50% 50%",
+   "nat": "1440x960",
+   "box": "1440x960",
+   "parentCls": "hdt-media-wrapper"
+  },
+  {
+   "cls": "ai-staggered-img-av253tghvntmzk0rvaaigenblocka4eda67vr7xhf a",
+   "objFit": "cover",
+   "objPos": "50% 50%",
+   "nat": "800x800",
+   "box": "340x453",
+   "parentCls": "ai-staggered-media-av253tghvntmzk0rvaaigenblocka4eda67vr7xhf"
+  }
+ ],
+ "collection": [
+  {
+   "cls": "hdt-logo-img",
+   "objFit": "fill",
+   "objPos": "50% 50%",
+   "nat": "234x36",
+   "box": "223x34",
+   "parentCls": "hdt-logo-default"
+  },
+  {
+   "cls": "hdt-card-product__media--main",
+   "objFit": "cover",
+   "objPos": "50% 50%",
+   "nat": "317x317",
+   "box": "317x443",
+   "parentCls": "hdt-card-product__media-wrapp hdt-ratio"
+  }
+ ],
+ "search": [
+  {
+   "cls": "hdt-logo-img",
+   "objFit": "fill",
+   "objPos": "50% 50%",
+   "nat": "234x36",
+   "box": "223x34",
+   "parentCls": "hdt-logo-default"
+  },
+  {
+   "cls": "hdt-card-product__media--main",
+   "objFit": "cover",
+   "objPos": "50% 50%",
+   "nat": "337x337",
+   "box": "317x317",
+   "parentCls": "hdt-card-product__media-wrapp hdt-ratio"
+  },
+  {
+   "cls": "hdt-card-product__media--main",
+   "objFit": "cover",
+   "objPos": "50% 50%",
+   "nat": "337x421",
+   "box": "317x396",
+   "parentCls": "hdt-card-product__media-wrapp hdt-ratio"
+  },
+  {
+   "cls": "hdt-card-product__media--main",
+   "objFit": "cover",
+   "objPos": "50% 50%",
+   "nat": "337x335",
+   "box": "317x315",
+   "parentCls": "hdt-card-product__media-wrapp hdt-ratio"
+  }
+ ],
+ "policy-shipping": {
+  "rows": [
+   {
+    "cls": "shopify-section shopify-section-group-header-group hdt-section-group h",
+    "id": "shopify-section-sections--28657977917673__announcement_bar_eyVba7",
+    "top": 0,
+    "h": 45,
+    "disp": "block",
+    "pos": "static",
+    "mt": "0px",
+    "pt": "0px"
+   },
+   {
+    "cls": "shopify-section shopify-section-group-header-group hdt-section-group h",
+    "id": "shopify-section-sections--28657977917673__top_bar_localization",
+    "top": 45,
+    "h": 0,
+    "disp": "block",
+    "pos": "static",
+    "mt": "0px",
+    "pt": "0px"
+   },
+   {
+    "cls": "shopify-section shopify-section-group-header-group hdt-section-group h",
+    "id": "shopify-section-sections--28657977917673__header",
+    "top": 45,
+    "h": 100,
+    "disp": "block",
+    "pos": "sticky",
+    "mt": "0px",
+    "pt": "0px"
+   },
+   {
+    "cls": "shopify-section hdt-section hdt-section-heading hdt-main-heading",
+    "id": "shopify-section-main-heading",
+    "top": 145,
+    "h": 245,
+    "disp": "block",
+    "pos": "static",
+    "mt": "0px",
+    "pt": "0px"
+   },
+   {
+    "cls": "shopify-section shopify-section-group-footer-group hdt-section-group h",
+    "id": "shopify-section-sections--28657977721065__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43",
+    "top": 2997,
+    "h": 453,
+    "disp": "block",
+    "pos": "static",
+    "mt": "0px",
+    "pt": "0px"
+   },
+   {
+    "cls": "shopify-section shopify-section-group-system-group hdt-section-group h",
+    "id": "shopify-section-sections--28657979916521__cart-drawer",
+    "top": 3450,
+    "h": 0,
+    "disp": "block",
+    "pos": "static",
+    "mt": "0px",
+    "pt": "0px"
+   },
+   {
+    "cls": "shopify-section shopify-section-group-system-group hdt-section-group h",
+    "id": "shopify-section-sections--28657979916521__newsletter-popup",
+    "top": 3450,
+    "h": 0,
+    "disp": "block",
+    "pos": "static",
+    "mt": "0px",
+    "pt": "0px"
+   },
+   {
+    "cls": "shopify-section shopify-section-group-system-group hdt-section-group h",
+    "id": "shopify-section-sections--28657979916521__toolbar-mobile",
+    "top": 3450,
+    "h": 0,
+    "disp": "block",
+    "pos": "static",
+    "mt": "0px",
+    "pt": "0px"
+   },
+   {
+    "cls": "shopify-section",
+    "id": "shopify-section-popover-currencies",
+    "top": 3450,
+    "h": 0,
+    "disp": "block",
+    "pos": "static",
+    "mt": "0px",
+    "pt": "0px"
+   }
+  ],
+  "h2": [
+   {
+    "fs": "52px",
+    "txt": "1. Worldwide Shipping"
+   },
+   {
+    "fs": "52px",
+    "txt": "2. Processing Time"
+   },
+   {
+    "fs": "52px",
+    "txt": "3. Shipping Rates"
+   }
+  ],
+  "bodyCls": "shopify-policy__body",
+  "bodyH": 2608,
+  "docH": 3450
+ },
+ "policy-refund": {
+  "rows": [
+   {
+    "cls": "shopify-section shopify-section-group-header-group hdt-section-group h",
+    "id": "shopify-section-sections--28657977917673__announcement_bar_eyVba7",
+    "top": 0,
+    "h": 45,
+    "disp": "block",
+    "pos": "static",
+    "mt": "0px",
+    "pt": "0px"
+   },
+   {
+    "cls": "shopify-section shopify-section-group-header-group hdt-section-group h",
+    "id": "shopify-section-sections--28657977917673__top_bar_localization",
+    "top": 45,
+    "h": 0,
+    "disp": "block",
+    "pos": "static",
+    "mt": "0px",
+    "pt": "0px"
+   },
+   {
+    "cls": "shopify-section shopify-section-group-header-group hdt-section-group h",
+    "id": "shopify-section-sections--28657977917673__header",
+    "top": 45,
+    "h": 100,
+    "disp": "block",
+    "pos": "sticky",
+    "mt": "0px",
+    "pt": "0px"
+   },
+   {
+    "cls": "shopify-section hdt-section hdt-section-heading hdt-main-heading",
+    "id": "shopify-section-main-heading",
+    "top": 145,
+    "h": 245,
+    "disp": "block",
+    "pos": "static",
+    "mt": "0px",
+    "pt": "0px"
+   },
+   {
+    "cls": "shopify-section shopify-section-group-footer-group hdt-section-group h",
+    "id": "shopify-section-sections--28657977721065__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43",
+    "top": 2639,
+    "h": 453,
+    "disp": "block",
+    "pos": "static",
+    "mt": "0px",
+    "pt": "0px"
+   },
+   {
+    "cls": "shopify-section shopify-section-group-system-group hdt-section-group h",
+    "id": "shopify-section-sections--28657979916521__cart-drawer",
+    "top": 3092,
+    "h": 0,
+    "disp": "block",
+    "pos": "static",
+    "mt": "0px",
+    "pt": "0px"
+   },
+   {
+    "cls": "shopify-section shopify-section-group-system-group hdt-section-group h",
+    "id": "shopify-section-sections--28657979916521__newsletter-popup",
+    "top": 3092,
+    "h": 0,
+    "disp": "block",
+    "pos": "static",
+    "mt": "0px",
+    "pt": "0px"
+   },
+   {
+    "cls": "shopify-section shopify-section-group-system-group hdt-section-group h",
+    "id": "shopify-section-sections--28657979916521__toolbar-mobile",
+    "top": 3092,
+    "h": 0,
+    "disp": "block",
+    "pos": "static",
+    "mt": "0px",
+    "pt": "0px"
+   },
+   {
+    "cls": "shopify-section",
+    "id": "shopify-section-popover-currencies",
+    "top": 3092,
+    "h": 0,
+    "disp": "block",
+    "pos": "static",
+    "mt": "0px",
+    "pt": "0px"
+   }
+  ],
+  "h2": [
+   {
+    "fs": "52px",
+    "txt": "1. Return Window"
+   },
+   {
+    "fs": "52px",
+    "txt": "2. Return Eligibility"
+   },
+   {
+    "fs": "52px",
+    "txt": "3. How to Start a Return"
+   }
+  ],
+  "bodyCls": "shopify-policy__body",
+  "bodyH": 2250,
+  "docH": 3092
+ }
+}

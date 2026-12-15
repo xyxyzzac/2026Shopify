@@ -1,0 +1,146 @@
+{
+ "live": {
+  "h": 50,
+  "kids": [
+   {
+    "tag": "form",
+    "cls": "hdt-main-product-form",
+    "h": 50,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Add to cart"
+   },
+   {
+    "tag": "hdt-buy-buttons",
+    "cls": "hdt-product-form__buttons",
+    "h": 50,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Add to cart"
+   },
+   {
+    "tag": "div",
+    "cls": "hdt-product-form__top-buttons ",
+    "h": 50,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Add to cart"
+   },
+   {
+    "tag": "div",
+    "cls": "hdt-flex hdt-product-form-butt",
+    "h": 42,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Add to cart"
+   },
+   {
+    "tag": "button",
+    "cls": "hdt-product-form__submit hdt-b",
+    "h": 42,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Add to cart"
+   },
+   {
+    "tag": "span",
+    "cls": "hdt-btn-atc_text",
+    "h": 20,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Add to cart"
+   }
+  ],
+  "formText": "Add to cart",
+  "btnCount": 1,
+  "shopifyPaymentBtn": true
+ },
+ "preview": {
+  "h": 94,
+  "kids": [
+   {
+    "tag": "form",
+    "cls": "hdt-main-product-form",
+    "h": 94,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Add to cart\n            "
+   },
+   {
+    "tag": "hdt-buy-buttons",
+    "cls": "hdt-product-form__buttons",
+    "h": 94,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Add to cart\n            "
+   },
+   {
+    "tag": "div",
+    "cls": "hdt-product-form__top-buttons ",
+    "h": 94,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Add to cart\n            "
+   },
+   {
+    "tag": "div",
+    "cls": "hdt-flex hdt-product-form-butt",
+    "h": 42,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Add to cart"
+   },
+   {
+    "tag": "button",
+    "cls": "hdt-product-form__submit hdt-b",
+    "h": 42,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Add to cart"
+   },
+   {
+    "tag": "span",
+    "cls": "hdt-btn-atc_text",
+    "h": 20,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Add to cart"
+   },
+   {
+    "tag": "div",
+    "cls": "shopify-payment-button",
+    "h": 44,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Buy it now"
+   },
+   {
+    "tag": "shopify-accelerated-checkout",
+    "cls": "",
+    "h": 44,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Buy it now"
+   },
+   {
+    "tag": "shopify-buy-it-now-button",
+    "cls": "",
+    "h": 44,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Buy it now"
+   },
+   {
+    "tag": "button",
+    "cls": "shopify-payment-button__button",
+    "h": 44,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Buy it now"
+   }
+  ],
+  "formText": "Add to cart\n                  \n                \n               Buy it now",
+  "btnCount": 2,
+  "shopifyPaymentBtn": true
+ }
+}

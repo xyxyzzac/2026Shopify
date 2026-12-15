@@ -1,0 +1,49 @@
+{
+  "update": {
+    "menu": {
+      "id": "gid://shopify/Menu/276753350744",
+      "handle": "main-menu",
+      "items": [
+        {
+          "id": "gid://shopify/MenuItem/671504793688",
+          "title": "Home",
+          "type": "FRONTPAGE",
+          "url": "/"
+        },
+        {
+          "id": "gid://shopify/MenuItem/671504826456",
+          "title": "Shop",
+          "type": "HTTP",
+          "url": "/pages/shop"
+        },
+        {
+          "id": "gid://shopify/MenuItem/671504859224",
+          "title": "Contact Us",
+          "type": "PAGE",
+          "url": "/pages/contact-us"
+        }
+      ]
+    },
+    "userErrors": []
+  },
+  "after": {
+    "handle": "main-menu",
+    "items": [
+      {
+        "title": "Home",
+        "type": "FRONTPAGE",
+        "url": "/"
+      },
+      {
+        "title": "Shop",
+        "type": "HTTP",
+        "url": "/pages/shop"
+      },
+      {
+        "title": "Contact Us",
+        "type": "PAGE",
+        "url": "/pages/contact-us"
+      }
+    ]
+  }
+}

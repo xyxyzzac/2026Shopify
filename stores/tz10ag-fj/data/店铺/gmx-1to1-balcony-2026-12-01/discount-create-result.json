@@ -1,0 +1,21 @@
+{
+  "data": {
+    "discountAutomaticBasicCreate": {
+      "automaticDiscountNode": {
+        "id": "gid://shopify/DiscountAutomaticNode/1565075013720"
+      },
+      "userErrors": []
+    }
+  },
+  "extensions": {
+    "cost": {
+      "requestedQueryCost": 10,
+      "actualQueryCost": 10,
+      "throttleStatus": {
+        "maximumAvailable": 2000,
+        "currentlyAvailable": 1990,
+        "restoreRate": 100
+      }
+    }
+  }
+}

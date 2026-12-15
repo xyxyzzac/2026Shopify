@@ -1,0 +1,932 @@
+{
+  "tally": {
+    "SAME": 153,
+    "ONLY_DRAFT": 1
+  },
+  "rows": [
+    {
+      "key": "sections/404.liquid",
+      "main": "fb5241d4ba8b42f7ec3df6372cb8d0f2",
+      "draft": "fb5241d4ba8b42f7ec3df6372cb8d0f2",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/accordion.liquid",
+      "main": "83d6bc0e4c75bb9a4c5731a49d6815ae",
+      "draft": "83d6bc0e4c75bb9a4c5731a49d6815ae",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/accordion_inline.liquid",
+      "main": "fb59968100420a0f60c63c102400517b",
+      "draft": "fb59968100420a0f60c63c102400517b",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/announcement-bar.liquid",
+      "main": "8bb6c0cdc794035b2bc57b5ebc7b9763",
+      "draft": "8bb6c0cdc794035b2bc57b5ebc7b9763",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/apps.liquid",
+      "main": "052509b429338e5f24f7e31936d3f61f",
+      "draft": "052509b429338e5f24f7e31936d3f61f",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/back_top.liquid",
+      "main": "997abe33f2d7be6a74bf834bb05b2997",
+      "draft": "997abe33f2d7be6a74bf834bb05b2997",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/banner-carousel.liquid",
+      "main": "fa6f6d3b3e0ba6f1508b5dbd53a45c13",
+      "draft": "fa6f6d3b3e0ba6f1508b5dbd53a45c13",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/banner-masonry.liquid",
+      "main": "f715fdf7c257b0bdab6acc9d5bb7fdad",
+      "draft": "f715fdf7c257b0bdab6acc9d5bb7fdad",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/banner-product-grid.liquid",
+      "main": "a2d5749f3b5048865d6288ecf50132b8",
+      "draft": "a2d5749f3b5048865d6288ecf50132b8",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/banner.liquid",
+      "main": "f940188ab51ac9aa09314e265c1235fb",
+      "draft": "f940188ab51ac9aa09314e265c1235fb",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/blog.liquid",
+      "main": "0e784366c197913dd7f85e2e37b6e345",
+      "draft": "0e784366c197913dd7f85e2e37b6e345",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/blog_new.liquid",
+      "main": "523e0d190b8d9f379908b15e15781ae2",
+      "draft": "523e0d190b8d9f379908b15e15781ae2",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/brands.liquid",
+      "main": "028fb68d7b72759474d9bc694d351e0a",
+      "draft": "028fb68d7b72759474d9bc694d351e0a",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/brc-nav-product.liquid",
+      "main": "59068e6ae12dbb501a1f499b15233a9b",
+      "draft": "59068e6ae12dbb501a1f499b15233a9b",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/bundle-product.liquid",
+      "main": "64b419d0005a185fa91cb610623f3f15",
+      "draft": "64b419d0005a185fa91cb610623f3f15",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/cart-drawer.liquid",
+      "main": "354bb375b813e585ce42eff01b3d91a2",
+      "draft": "354bb375b813e585ce42eff01b3d91a2",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/categories-section.liquid",
+      "main": "6378908c44865ffce6fac47ea7f8c563",
+      "draft": "6378908c44865ffce6fac47ea7f8c563",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/collection-list-simple.liquid",
+      "main": "7e8cc8a4a4cfff09038a1cfadb4544f7",
+      "draft": "7e8cc8a4a4cfff09038a1cfadb4544f7",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/collections-list-manual.liquid",
+      "main": "933efc9d4ed4667f1596a234c16018ba",
+      "draft": "933efc9d4ed4667f1596a234c16018ba",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/collections-list-tabs.liquid",
+      "main": "c01a32f5a8bf71e5a00b1890bd0e6acd",
+      "draft": "c01a32f5a8bf71e5a00b1890bd0e6acd",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/collections-list.liquid",
+      "main": "d33a8f587d19a410b2b9ebbf851e1c6f",
+      "draft": "d33a8f587d19a410b2b9ebbf851e1c6f",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/color-swatch.liquid",
+      "main": "1352f61637b15e29ca33973966f17a8e",
+      "draft": "1352f61637b15e29ca33973966f17a8e",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/compare-offcanvas.liquid",
+      "main": "566ec6b80106c021a36d90553b955b32",
+      "draft": "566ec6b80106c021a36d90553b955b32",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/config-group.json",
+      "main": "ccfa57b732d4a907753a4e6f98fbffb6",
+      "draft": "ccfa57b732d4a907753a4e6f98fbffb6",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/cookie-popup.liquid",
+      "main": "7ede18410168b5ce0175a9eb592f214d",
+      "draft": "7ede18410168b5ce0175a9eb592f214d",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/cookies.liquid",
+      "main": "c9c6d291ed86e18fff16e70d4b56717e",
+      "draft": "c9c6d291ed86e18fff16e70d4b56717e",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/custom-line.liquid",
+      "main": "b2246d38963ecceb4abe4814e4cc9e9d",
+      "draft": "b2246d38963ecceb4abe4814e4cc9e9d",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/custom-liquid.liquid",
+      "main": "cf0d7f3e601194df8840ae5dd9106419",
+      "draft": "cf0d7f3e601194df8840ae5dd9106419",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/custom-section.liquid",
+      "main": "2324713e6b7e022ae0fb5ca8ef3ce382",
+      "draft": "2324713e6b7e022ae0fb5ca8ef3ce382",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/desc-fullwidth.liquid",
+      "main": "9fe32f5fa75105b6c3511138eb454dfe",
+      "draft": "9fe32f5fa75105b6c3511138eb454dfe",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/discount-collection.liquid",
+      "main": "2bb95c778d921423406dbdff6fabaddd",
+      "draft": "2bb95c778d921423406dbdff6fabaddd",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/exit-popup.liquid",
+      "main": "b3dc54a959f55a810a09ed2d99e6daf3",
+      "draft": "b3dc54a959f55a810a09ed2d99e6daf3",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/featured-collection-carousel.liquid",
+      "main": "dc29a6240b1f750ab43e04c3fe45a3a2",
+      "draft": "dc29a6240b1f750ab43e04c3fe45a3a2",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/featured-collection-grid.liquid",
+      "main": "02ad7c0708dec97f41c453fb72bc9c63",
+      "draft": "02ad7c0708dec97f41c453fb72bc9c63",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/featured-product.liquid",
+      "main": "6ea65836f00e3ad248bf4d3ff233854c",
+      "draft": "6ea65836f00e3ad248bf4d3ff233854c",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/footer-group.json",
+      "main": "7d9d0efe8dbcbeb5dbbc773b2d02ade3",
+      "draft": "7d9d0efe8dbcbeb5dbbc773b2d02ade3",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/footer.liquid",
+      "main": "4844574aeaf8040c90c466b89919af90",
+      "draft": "4844574aeaf8040c90c466b89919af90",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/form_contact-width-text.liquid",
+      "main": "b076c2bacbffae54061f2c5a5f2493bd",
+      "draft": "b076c2bacbffae54061f2c5a5f2493bd",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/hdt_predictive-search.liquid",
+      "main": "4dac6c3fbb589ea4ecf356e440c72fe2",
+      "draft": "4dac6c3fbb589ea4ecf356e440c72fe2",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/hdt_predictive-search2.liquid",
+      "main": "3f9664eeacf2d3148f2652ee7348b6d0",
+      "draft": "3f9664eeacf2d3148f2652ee7348b6d0",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/header-e-commerce.liquid",
+      "main": "1841f709f9dac80559d8bf9adab8122e",
+      "draft": "1841f709f9dac80559d8bf9adab8122e",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/header-group.json",
+      "main": "426f33b41bd2400fb8aaafc858699981",
+      "draft": "426f33b41bd2400fb8aaafc858699981",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/header-inline.liquid",
+      "main": "c747b1411b875fcc8b5959f2dee87ccc",
+      "draft": "c747b1411b875fcc8b5959f2dee87ccc",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/header-menu-bottom.liquid",
+      "main": "7af89f0ac9239d00f2e2bd9ed11e0d05",
+      "draft": "7af89f0ac9239d00f2e2bd9ed11e0d05",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/heading-article.liquid",
+      "main": "95b907621493c84b3e114312f5e74b6f",
+      "draft": "95b907621493c84b3e114312f5e74b6f",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/heading-collection.liquid",
+      "main": "9173051a875ee84643f36a47dcc19999",
+      "draft": "9173051a875ee84643f36a47dcc19999",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/hero-image.liquid",
+      "main": "2bee81af3e37168ac193f4be46c88675",
+      "draft": "2bee81af3e37168ac193f4be46c88675",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/icon-box.liquid",
+      "main": "4e22ee93615bfdbfa76c02eed18f3431",
+      "draft": "4e22ee93615bfdbfa76c02eed18f3431",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/image-gallery-manual.liquid",
+      "main": "8177290552a1f690158d63f6d3e3f1c4",
+      "draft": "8177290552a1f690158d63f6d3e3f1c4",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/image-gallery.liquid",
+      "main": "c4dd699a51a749a89c57eabb4d6126e5",
+      "draft": "c4dd699a51a749a89c57eabb4d6126e5",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/image-with-tabs-content.liquid",
+      "main": "20fa1039e692f8854ff03796ccb2f9d5",
+      "draft": "20fa1039e692f8854ff03796ccb2f9d5",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/image_text.liquid",
+      "main": "2d4dbdb505968c32e2f431f37d76a510",
+      "draft": "2d4dbdb505968c32e2f431f37d76a510",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/infinite-loop-slider.liquid",
+      "main": "10f6906628945ae6f1c93a7103c24ff5",
+      "draft": "10f6906628945ae6f1c93a7103c24ff5",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/instagram-feed-api.liquid",
+      "main": "c8b69862eb404bd5d52bbfda30b5e608",
+      "draft": "c8b69862eb404bd5d52bbfda30b5e608",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/lookbook-carousel.liquid",
+      "main": "93d1628e55c1765f2e492ff993833234",
+      "draft": "93d1628e55c1765f2e492ff993833234",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/lookbook-product.liquid",
+      "main": "92334f3847ee418f7a45659ac5d11875",
+      "draft": "92334f3847ee418f7a45659ac5d11875",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-account.liquid",
+      "main": "25e794510e4a993ad15097e8f9bc1353",
+      "draft": "25e794510e4a993ad15097e8f9bc1353",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-activate-account.liquid",
+      "main": "b8096fe363a175bf203304f671a1ebc9",
+      "draft": "b8096fe363a175bf203304f671a1ebc9",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-addresses.liquid",
+      "main": "1c5601dd2b1c24b2b50244211c2b7bd5",
+      "draft": "1c5601dd2b1c24b2b50244211c2b7bd5",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-article.liquid",
+      "main": "01b072b7d8ebd443975158ec48b13686",
+      "draft": "01b072b7d8ebd443975158ec48b13686",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-blog.liquid",
+      "main": "b2c4aaf4ab88aaae059c5d1d50c1d616",
+      "draft": "b2c4aaf4ab88aaae059c5d1d50c1d616",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-brands.liquid",
+      "main": "79bab567cee2679f725bb445ae20d0bd",
+      "draft": "79bab567cee2679f725bb445ae20d0bd",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-cart.liquid",
+      "main": "89a18f60986bb7cafed75c775f4981bf",
+      "draft": "89a18f60986bb7cafed75c775f4981bf",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-collection.liquid",
+      "main": "74cfb10890c3cd60f180ee2df42ff038",
+      "draft": "74cfb10890c3cd60f180ee2df42ff038",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-compare.liquid",
+      "main": "cf1ec64f97d054a73d838a8cc9c2140e",
+      "draft": "cf1ec64f97d054a73d838a8cc9c2140e",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-gift-cart.liquid",
+      "main": "721cf15ffac67e8f61afc8ef4b3d88d2",
+      "draft": "721cf15ffac67e8f61afc8ef4b3d88d2",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-heading.liquid",
+      "main": "e791b8a8cbfe658ecc2fef22119250a6",
+      "draft": "e791b8a8cbfe658ecc2fef22119250a6",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-list-collections.liquid",
+      "main": "91919496273843273efc0bd4653f2ecf",
+      "draft": "91919496273843273efc0bd4653f2ecf",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-login.liquid",
+      "main": "6451ae5abe62194f366bd0a084bc03e2",
+      "draft": "6451ae5abe62194f366bd0a084bc03e2",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-order.liquid",
+      "main": "31be83ae591f176439c372544e7b842e",
+      "draft": "31be83ae591f176439c372544e7b842e",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-page.liquid",
+      "main": "65141cfd294fcdeacd8082eac529affe",
+      "draft": "65141cfd294fcdeacd8082eac529affe",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-password-header.liquid",
+      "main": "c9e781f5e9599db7e7045a8ec156257d",
+      "draft": "c9e781f5e9599db7e7045a8ec156257d",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-password.liquid",
+      "main": "28c8272b0e99db80afa5b222ad47d69b",
+      "draft": "28c8272b0e99db80afa5b222ad47d69b",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-product-tabs.liquid",
+      "main": "e81cdf2fda4d0378552ff88cc6ec071f",
+      "draft": "e81cdf2fda4d0378552ff88cc6ec071f",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-product.liquid",
+      "main": "ec2b7c698e099515d2c81fb6dd80332e",
+      "draft": "ec2b7c698e099515d2c81fb6dd80332e",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-quick-add.liquid",
+      "main": "ff5f4b898469db80a660e9c2d1a60f43",
+      "draft": "ff5f4b898469db80a660e9c2d1a60f43",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-quick-view.liquid",
+      "main": "dab4d3071d09169cf08c41ee3fb20f63",
+      "draft": "dab4d3071d09169cf08c41ee3fb20f63",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-register.liquid",
+      "main": "4c871ef9fbe21222702ea6ccc215c9e4",
+      "draft": "4c871ef9fbe21222702ea6ccc215c9e4",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-reset-password.liquid",
+      "main": "e5bb77bb106fe815c4a446eea3889a26",
+      "draft": "e5bb77bb106fe815c4a446eea3889a26",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-search.liquid",
+      "main": "42355562b3d9481c135e17e6265b127f",
+      "draft": "42355562b3d9481c135e17e6265b127f",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/main-wishlist.liquid",
+      "main": "591f8baed7107d74aab915834019d1d3",
+      "draft": "591f8baed7107d74aab915834019d1d3",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/map-pin-info.liquid",
+      "main": "b7b7af67f9182565278123732529be7c",
+      "draft": "b7b7af67f9182565278123732529be7c",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/map-with-text.liquid",
+      "main": "0c6fa6b8cf670afb1ff5a011ea0e6fff",
+      "draft": "0c6fa6b8cf670afb1ff5a011ea0e6fff",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/marquee.liquid",
+      "main": "70395119ffb24506005772c382946526",
+      "draft": "70395119ffb24506005772c382946526",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/newsletter-modal.liquid",
+      "main": "519b4deea6d3b93b3fee5b6679ba498f",
+      "draft": "519b4deea6d3b93b3fee5b6679ba498f",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/newsletter-popup.liquid",
+      "main": "d0ef32dc4e2ad193f72c70f6d5550497",
+      "draft": "d0ef32dc4e2ad193f72c70f6d5550497",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/newsletter-with-image.liquid",
+      "main": "3f13612b6051082a56a6193f4186dfec",
+      "draft": "3f13612b6051082a56a6193f4186dfec",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/newsletter.liquid",
+      "main": "6cbaf83eb9f84e0f7b682e5cdc90de5a",
+      "draft": "6cbaf83eb9f84e0f7b682e5cdc90de5a",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/pickup-availability.liquid",
+      "main": "4db236e8be3ef7399c41649a852f1b70",
+      "draft": "4db236e8be3ef7399c41649a852f1b70",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/popover-currencies.liquid",
+      "main": "8ce7b984a4511a62515d7c0e03dd7ad2",
+      "draft": "8ce7b984a4511a62515d7c0e03dd7ad2",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/price_tables.liquid",
+      "main": "99979d05f7264ef19c0299aeb4fb8cbe",
+      "draft": "99979d05f7264ef19c0299aeb4fb8cbe",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/product-group-media.liquid",
+      "main": "0955fbdc914c624505cbb4f880c423ce",
+      "draft": "0955fbdc914c624505cbb4f880c423ce",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/product-video.liquid",
+      "main": "4c786fcbcc79572d83837150fa83e790",
+      "draft": "4c786fcbcc79572d83837150fa83e790",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/quick-order-list.liquid",
+      "main": "80633112007083e7fdfb96ac8e571a36",
+      "draft": "80633112007083e7fdfb96ac8e571a36",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/recently-products.liquid",
+      "main": "3be2bb1a0e22bd5894da0c9f65c07ecf",
+      "draft": "3be2bb1a0e22bd5894da0c9f65c07ecf",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/related-products.liquid",
+      "main": "4da346d9584336d5530f1eb1474b89e9",
+      "draft": "4da346d9584336d5530f1eb1474b89e9",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/sidebar-product.liquid",
+      "main": "8892678f46916d6eddeeb76db71baf7a",
+      "draft": "8892678f46916d6eddeeb76db71baf7a",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/slideshow-center.liquid",
+      "main": "657e26d31b7b039b83fda142fb2d8492",
+      "draft": "657e26d31b7b039b83fda142fb2d8492",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/slideshow-split.liquid",
+      "main": "31d73674183067e8afcf5ec3d2ade75a",
+      "draft": "31d73674183067e8afcf5ec3d2ade75a",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/slideshow.liquid",
+      "main": "3a91fb2e5b06414a2d1babd0dd3cc2c3",
+      "draft": "3a91fb2e5b06414a2d1babd0dd3cc2c3",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/store-locator.liquid",
+      "main": "2f467d261591f6173db730e0a65ec7c5",
+      "draft": "2f467d261591f6173db730e0a65ec7c5",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/store-tabs.liquid",
+      "main": "f410b082ba74307b54d4d1a9b926a99b",
+      "draft": "f410b082ba74307b54d4d1a9b926a99b",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/system-group.json",
+      "main": "27a5d4fa88874c3d7e59441d8349db0c",
+      "draft": "27a5d4fa88874c3d7e59441d8349db0c",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/tabs-collections-carousel.liquid",
+      "main": "05e272d587f1467c1f27176bf334a893",
+      "draft": "05e272d587f1467c1f27176bf334a893",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/tabs-collections-grid.liquid",
+      "main": "ea03d556432b670e8ec661c79a03cc6b",
+      "draft": "ea03d556432b670e8ec661c79a03cc6b",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/testimonial-before-after.liquid",
+      "main": "0b1f1d42aef387f55213214d39dd450e",
+      "draft": "0b1f1d42aef387f55213214d39dd450e",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/testimonial-image.liquid",
+      "main": "1470e195a75654b91206fd644c5dbf8d",
+      "draft": "1470e195a75654b91206fd644c5dbf8d",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/testimonials-2.liquid",
+      "main": "9b84054c7b3df9c00f7e3cfdafdc97d2",
+      "draft": "9b84054c7b3df9c00f7e3cfdafdc97d2",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/testimonials-3.liquid",
+      "main": "4c308848f9f139b66abd72590e1462b7",
+      "draft": "4c308848f9f139b66abd72590e1462b7",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/testimonials.liquid",
+      "main": "bd0c1f3dfaf15f9f297f74c0e928c569",
+      "draft": "bd0c1f3dfaf15f9f297f74c0e928c569",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/timeline.liquid",
+      "main": "a8b7b5b8dc9d42a655c529cf9835409a",
+      "draft": "a8b7b5b8dc9d42a655c529cf9835409a",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/toolbar-mobile.liquid",
+      "main": "2d85bff9467c6a1321cd171c4263394f",
+      "draft": "2d85bff9467c6a1321cd171c4263394f",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/top-bar.liquid",
+      "main": "06d01da950d205eedfba7c8d10b2a7d1",
+      "draft": "06d01da950d205eedfba7c8d10b2a7d1",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/video-2.liquid",
+      "main": "f801015a19d350d651a119972b697671",
+      "draft": "f801015a19d350d651a119972b697671",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/video-with-text.liquid",
+      "main": "69f3cfa25d688e7708f3556f99efcd8a",
+      "draft": "69f3cfa25d688e7708f3556f99efcd8a",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/video-with-text2.liquid",
+      "main": "d8bb0d49561dce4ef417a72aa69ac295",
+      "draft": "d8bb0d49561dce4ef417a72aa69ac295",
+      "status": "SAME"
+    },
+    {
+      "key": "sections/video.liquid",
+      "main": "36a6c3bb45cbffaf8bad341a3f5a6935",
+      "draft": "36a6c3bb45cbffaf8bad341a3f5a6935",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/404.json",
+      "main": "a525dafad15344a240b4f767d61538bb",
+      "draft": "a525dafad15344a240b4f767d61538bb",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/article.json",
+      "main": "8ed3fa8fff237b8341148e2453d43a15",
+      "draft": "8ed3fa8fff237b8341148e2453d43a15",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/blog.json",
+      "main": "d036bdaa313c8784378ce42d3d8c16e6",
+      "draft": "d036bdaa313c8784378ce42d3d8c16e6",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/cart.json",
+      "main": "7ff9ea30c826ac91941dca0f68fa397d",
+      "draft": "7ff9ea30c826ac91941dca0f68fa397d",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/collection.json",
+      "main": "ccb4f51da2416ebe3e42e88fb59d16a6",
+      "draft": "ccb4f51da2416ebe3e42e88fb59d16a6",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/customers/account.json",
+      "main": "c26d38fe62545ff1cf5a9e9278231bf1",
+      "draft": "c26d38fe62545ff1cf5a9e9278231bf1",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/customers/activate_account.json",
+      "main": "78600d35b3142497598ab2af80014136",
+      "draft": "78600d35b3142497598ab2af80014136",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/customers/addresses.json",
+      "main": "d6d63d03e6078ed0354a9d2243c7ff17",
+      "draft": "d6d63d03e6078ed0354a9d2243c7ff17",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/customers/login.json",
+      "main": "e3154154578f2b383187dd795b6374b4",
+      "draft": "e3154154578f2b383187dd795b6374b4",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/customers/order.json",
+      "main": "cd1db57331e732c99f941cd5f272f5b0",
+      "draft": "cd1db57331e732c99f941cd5f272f5b0",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/customers/register.json",
+      "main": "63448ae8f24592f4f6bc12a836e99785",
+      "draft": "63448ae8f24592f4f6bc12a836e99785",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/customers/reset_password.json",
+      "main": "141fd529e5535e5e95f76679c23f14ee",
+      "draft": "141fd529e5535e5e95f76679c23f14ee",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/gift_card.liquid",
+      "main": "f9c1bb00c756250c6d0949895aef870e",
+      "draft": "f9c1bb00c756250c6d0949895aef870e",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/index.json",
+      "main": "473e7facc0017920fcffa3ccdc428dcf",
+      "draft": "473e7facc0017920fcffa3ccdc428dcf",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/list-collections.json",
+      "main": "0eb46b02c83eea5482306ff9feee3e67",
+      "draft": "0eb46b02c83eea5482306ff9feee3e67",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/page.about-us.json",
+      "main": "67f16e5372333a7bd79b936b10a2d83f",
+      "draft": "67f16e5372333a7bd79b936b10a2d83f",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/page.brand-v2.json",
+      "main": "0fd63f0d481fca8dbe05f085553429bf",
+      "draft": "0fd63f0d481fca8dbe05f085553429bf",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/page.brands.json",
+      "main": "5d69fbef185bd82a144aab5549018c50",
+      "draft": "5d69fbef185bd82a144aab5549018c50",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/page.contact-1.json",
+      "main": "12edfc9b5402f547355c7f3b0b90815e",
+      "draft": "12edfc9b5402f547355c7f3b0b90815e",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/page.contact-2.json",
+      "main": "a004da86837a066e8c76b025a9f941bb",
+      "draft": "a004da86837a066e8c76b025a9f941bb",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/page.faq-01.json",
+      "main": "8c8ef50a1a40795f8732c747643955a9",
+      "draft": "8c8ef50a1a40795f8732c747643955a9",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/page.faq-02.json",
+      "main": "4d1ba5202d1f9ed1da1a2452edb90b62",
+      "draft": "4d1ba5202d1f9ed1da1a2452edb90b62",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/page.json",
+      "main": "af081958f89d3a82cc49ae417fc627af",
+      "draft": "af081958f89d3a82cc49ae417fc627af",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/page.kids.json",
+      "main": "6c8b91d68fd081d2689a1ddc18f16858",
+      "draft": "6c8b91d68fd081d2689a1ddc18f16858",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/page.men.json",
+      "main": "6c0140c335d5c1450cf2258b981a2ad5",
+      "draft": "6c0140c335d5c1450cf2258b981a2ad5",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/page.our-store.json",
+      "main": "40f04ed07a29825685f27a6501ee4709",
+      "draft": "40f04ed07a29825685f27a6501ee4709",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/page.store-locations.json",
+      "main": "92584c7a216cc8a4f8988a9b04d3a666",
+      "draft": "92584c7a216cc8a4f8988a9b04d3a666",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/page.timeline.json",
+      "main": "c97f6c9d54ef3fbc57b07fcc56b36e3e",
+      "draft": "c97f6c9d54ef3fbc57b07fcc56b36e3e",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/page.women.json",
+      "main": "819f05e6cd9fbbf4fe8e3a4ca9e6eb14",
+      "draft": "819f05e6cd9fbbf4fe8e3a4ca9e6eb14",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/password.json",
+      "main": "cd60626752a4ef7eab1529b8f2dfdb2b",
+      "draft": "cd60626752a4ef7eab1529b8f2dfdb2b",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/product.1to1-cam.json",
+      "main": null,
+      "draft": "68f700b969c3b7e01353d0c8137e94b5",
+      "status": "ONLY_DRAFT"
+    },
+    {
+      "key": "templates/product.1to1.json",
+      "main": "2149044f2ee3ad0baf8f3f6942a175a2",
+      "draft": "2149044f2ee3ad0baf8f3f6942a175a2",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/product.json",
+      "main": "67ef89e0e325635ceffb17d1bb6bf51d",
+      "draft": "67ef89e0e325635ceffb17d1bb6bf51d",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/product.only_config.json",
+      "main": "e0321ee52f663ae18e84a479e05e73c2",
+      "draft": "e0321ee52f663ae18e84a479e05e73c2",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/search.compare.json",
+      "main": "c29293e2c80e6f848a61a2f96dbb70cf",
+      "draft": "c29293e2c80e6f848a61a2f96dbb70cf",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/search.json",
+      "main": "a3f36cdf26e7dd360f71778dade3d86f",
+      "draft": "a3f36cdf26e7dd360f71778dade3d86f",
+      "status": "SAME"
+    },
+    {
+      "key": "templates/search.wishlist.json",
+      "main": "140098b432965e3d9617664ae4b808f1",
+      "draft": "140098b432965e3d9617664ae4b808f1",
+      "status": "SAME"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "cam": [
+    "riday,Saturday\", monthNames: \"January,February,March,April,May,June,July,August,September,October,November,December\" }, AddedWishlistRemove: true, text_wis_add: `Add to Wishlist`, text_wis_adding: `Adding to Wishlist`, text_wis_added: `Browse Wishlist`, text_wis_remove: `Remove Wishlist`, enableComparePopup:true, text_cp"
+  ],
+  "bm": [
+    "riday,Saturday\", monthNames: \"January,February,March,April,May,June,July,August,September,October,November,December\" }, AddedWishlistRemove: true, text_wis_add: `Add to Wishlist`, text_wis_adding: `Adding to Wishlist`, text_wis_added: `Browse Wishlist`, text_wis_remove: `Remove Wishlist`, enableComparePopup:true, text_cp"
+  ]
+}

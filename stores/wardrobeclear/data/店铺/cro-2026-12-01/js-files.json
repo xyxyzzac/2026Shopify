@@ -1,0 +1,17 @@
+{
+  "all": [
+    "assets/custom.js 80221",
+    "assets/customer.min.js 2167",
+    "assets/day.js 8377",
+    "assets/day.min.js 7134",
+    "assets/es-photoswipe.min.js 60033",
+    "assets/facets.min.js 15418",
+    "assets/global.min.js 157766",
+    "assets/hdt-currencies.js 25450",
+    "assets/importmap.min.js 33126",
+    "assets/vendor.min.js 125829"
+  ],
+  "rel": [
+    "assets/global.min.js 157766"
+  ]
+}

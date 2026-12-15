@@ -1,0 +1,34 @@
+query PDP($handle: String!) {
+  productByIdentifier(identifier: { handle: $handle }) {
+    id
+    title
+    handle
+    status
+    templateSuffix
+    descriptionHtml
+    seo { title description }
+    productType
+    vendor
+    tags
+    options { name values }
+    variantsCount { count }
+    mediaCount { count }
+    images(first: 50) { nodes { id url altText width height } }
+    priceRangeV2 { minVariantPrice { amount currencyCode } maxVariantPrice { amount currencyCode } }
+    compareAtPriceRange { minVariantCompareAtPrice { amount currencyCode } }
+    publishedAt
+    createdAt
+    onlineStoreUrl
+  }
+  shop {
+    name
+    currencyCode
+    myshopifyDomain
+    customerAccountsV2 { customerAccountsVersion loginRequiredAtCheckout loginLinksVisibleOnStorefrontAndCheckout }
+    checkoutApiSupported
+    enabledPresentmentCurrencies
+    paymentSettings { supportedDigitalWallets }
+    shipsToCountries
+    shopPolicies { type url }
+  }
+}

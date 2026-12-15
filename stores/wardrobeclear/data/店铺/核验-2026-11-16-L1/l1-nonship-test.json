@@ -1,0 +1,92 @@
+{
+  "measuredAt": "2026-11-16T03:16:24.846Z",
+  "variant": 67879858176233,
+  "cases": [
+    {
+      "key": "IN 印度（31 国外）",
+      "country": "India",
+      "addStatus": 200,
+      "ratesStatus": 200,
+      "bytes": 631,
+      "rateCount": 1,
+      "rates": [
+        {
+          "name": "Express",
+          "price": "6.99",
+          "currency": "USD",
+          "days": [
+            10,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "key": "US 美国（31 国内）",
+      "country": "United States",
+      "addStatus": 200,
+      "ratesStatus": 200,
+      "bytes": 631,
+      "rateCount": 1,
+      "rates": [
+        {
+          "name": "Express",
+          "price": "6.99",
+          "currency": "USD",
+          "days": [
+            10,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "key": "DE 德国（31 国内）",
+      "country": "Germany",
+      "addStatus": 200,
+      "ratesStatus": 200,
+      "bytes": 631,
+      "rateCount": 1,
+      "rates": [
+        {
+          "name": "Express",
+          "price": "6.99",
+          "currency": "USD",
+          "days": [
+            10,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "key": "JP 日本（31 国外）",
+      "country": "Japan",
+      "addStatus": 200,
+      "ratesStatus": 429,
+      "bytes": 10053,
+      "rateCount": 0,
+      "rates": [],
+      "rawBody": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Verifying your connection...</title>\n\n    <style type=\"text/css\">\n        *{box-sizing:border-box;margin:0;padding:0}html{font-family:\"Helvetica Neue\",Helvetica,Arial,sans-serif;background:#FFF;font-size:62.5%;color:#303030;min-height:100%}bod"
+    },
+    {
+      "key": "AE 阿联酋（31 国外）",
+      "country": "United Arab Emirates",
+      "addStatus": 200,
+      "ratesStatus": 200,
+      "bytes": 631,
+      "rateCount": 1,
+      "rates": [
+        {
+          "name": "Express",
+          "price": "6.99",
+          "currency": "USD",
+          "days": [
+            10,
+            17
+          ]
+        }
+      ]
+    }
+  ]
+}

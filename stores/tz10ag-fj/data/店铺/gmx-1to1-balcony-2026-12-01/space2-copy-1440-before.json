@@ -1,0 +1,1421 @@
+{
+ "target": "copy",
+ "width": 1440,
+ "url": "https://glomyx.com/products/brightmas-smart-balcony-lights?variant=68123671887960&preview_theme_id=189225238616",
+ "http": 200,
+ "docH": 11714,
+ "bodyBottom": 11106,
+ "innerW": 1440,
+ "sections": [
+  {
+   "id": "shopify-section-template--28049820057688__main-product",
+   "top": 145,
+   "h": 1257,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 144,
+   "bandBot": 1397,
+   "blankTop": -1,
+   "blankBot": 4,
+   "gaps": []
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-hero",
+   "top": 1401,
+   "h": 1212,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 1400,
+   "bandBot": 2557,
+   "blankTop": -1,
+   "blankBot": 56,
+   "gaps": [
+    {
+     "gap": 28,
+     "from": "Decrease quantity for Smart Pixel ",
+     "to": "Decrease quantity for Smart Pixel ",
+     "y": 1418
+    }
+   ]
+  },
+  {
+   "id": "",
+   "top": 1401,
+   "h": 1212,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 1400,
+   "bandBot": 2557,
+   "blankTop": -1,
+   "blankBot": 56,
+   "gaps": [
+    {
+     "gap": 28,
+     "from": "Decrease quantity for Smart Pixel ",
+     "to": "Decrease quantity for Smart Pixel ",
+     "y": 1418
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-smart",
+   "top": 2613,
+   "h": 1227,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 2672,
+   "bandBot": 3784,
+   "blankTop": 59,
+   "blankBot": 56,
+   "gaps": [
+    {
+     "gap": 22,
+     "from": "Smart LED Curtain Lights",
+     "to": "Transform any space with our Smart",
+     "y": 2791
+    },
+    {
+     "gap": 22,
+     "from": "Transform any space with our Smart",
+     "to": "img",
+     "y": 2862
+    }
+   ]
+  },
+  {
+   "id": "",
+   "top": 2613,
+   "h": 1227,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 2672,
+   "bandBot": 3784,
+   "blankTop": 59,
+   "blankBot": 56,
+   "gaps": [
+    {
+     "gap": 22,
+     "from": "Smart LED Curtain Lights",
+     "to": "Transform any space with our Smart",
+     "y": 2791
+    },
+    {
+     "gap": 22,
+     "from": "Transform any space with our Smart",
+     "to": "img",
+     "y": 2862
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-moment",
+   "top": 3840,
+   "h": 300,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 3899,
+   "bandBot": 4061,
+   "blankTop": 59,
+   "blankBot": 78,
+   "gaps": [
+    {
+     "gap": 22,
+     "from": "Holiday magic for your home.",
+     "to": "Turn your balcony into a festive e",
+     "y": 3974
+    },
+    {
+     "gap": 26,
+     "from": "Turn your balcony into a festive e",
+     "to": "Enjoy glowing Christmas scenes, sn",
+     "y": 4016
+    }
+   ]
+  },
+  {
+   "id": "",
+   "top": 3840,
+   "h": 300,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 3899,
+   "bandBot": 4061,
+   "blankTop": 59,
+   "blankBot": 78,
+   "gaps": [
+    {
+     "gap": 22,
+     "from": "Holiday magic for your home.",
+     "to": "Turn your balcony into a festive e",
+     "y": 3974
+    },
+    {
+     "gap": 26,
+     "from": "Turn your balcony into a festive e",
+     "to": "Enjoy glowing Christmas scenes, sn",
+     "y": 4016
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-steps",
+   "top": 4139,
+   "h": 414,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 4193,
+   "bandBot": 4475,
+   "blankTop": 54,
+   "blankBot": 78,
+   "gaps": [
+    {
+     "gap": 21,
+     "from": "From Simple Setup to Holiday Magic",
+     "to": "Make every evening a magical exper",
+     "y": 4239
+    },
+    {
+     "gap": 26,
+     "from": "Make every evening a magical exper",
+     "to": "✨",
+     "y": 4278
+    }
+   ]
+  },
+  {
+   "id": "",
+   "top": 4139,
+   "h": 414,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 4193,
+   "bandBot": 4475,
+   "blankTop": 54,
+   "blankBot": 78,
+   "gaps": [
+    {
+     "gap": 21,
+     "from": "From Simple Setup to Holiday Magic",
+     "to": "Make every evening a magical exper",
+     "y": 4239
+    },
+    {
+     "gap": 26,
+     "from": "Make every evening a magical exper",
+     "to": "✨",
+     "y": 4278
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-action",
+   "top": 4553,
+   "h": 883,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 4612,
+   "bandBot": 5380,
+   "blankTop": 59,
+   "blankBot": 56,
+   "gaps": []
+  },
+  {
+   "id": "",
+   "top": 4553,
+   "h": 883,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 4612,
+   "bandBot": 5380,
+   "blankTop": 59,
+   "blankBot": 56,
+   "gaps": []
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-control",
+   "top": 5436,
+   "h": 426,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 5495,
+   "bandBot": 5778,
+   "blankTop": 59,
+   "blankBot": 84,
+   "gaps": [
+    {
+     "gap": 22,
+     "from": "Magical balcony displays for your ",
+     "to": "Watch your balcony glow with patte",
+     "y": 5570
+    },
+    {
+     "gap": 26,
+     "from": "Watch your balcony glow with patte",
+     "to": "See snowflakes and festive shapes ",
+     "y": 5612
+    },
+    {
+     "gap": 26,
+     "from": "See snowflakes and festive shapes ",
+     "to": "Bright, colorful seasonal patterns",
+     "y": 5658
+    }
+   ]
+  },
+  {
+   "id": "",
+   "top": 5436,
+   "h": 426,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 5495,
+   "bandBot": 5778,
+   "blankTop": 59,
+   "blankBot": 84,
+   "gaps": [
+    {
+     "gap": 22,
+     "from": "Magical balcony displays for your ",
+     "to": "Watch your balcony glow with patte",
+     "y": 5570
+    },
+    {
+     "gap": 26,
+     "from": "Watch your balcony glow with patte",
+     "to": "See snowflakes and festive shapes ",
+     "y": 5612
+    },
+    {
+     "gap": 26,
+     "from": "See snowflakes and festive shapes ",
+     "to": "Bright, colorful seasonal patterns",
+     "y": 5658
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-wonder",
+   "top": 5862,
+   "h": 477,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 5916,
+   "bandBot": 6237,
+   "blankTop": 54,
+   "blankBot": 103,
+   "gaps": [
+    {
+     "gap": 22,
+     "from": "Make your balcony a bright holiday",
+     "to": "Bring festive magic to life by cus",
+     "y": 5962
+    },
+    {
+     "gap": 51,
+     "from": "Bring festive magic to life by cus",
+     "to": "🛠️",
+     "y": 6004
+    }
+   ]
+  },
+  {
+   "id": "",
+   "top": 5862,
+   "h": 477,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 5916,
+   "bandBot": 6237,
+   "blankTop": 54,
+   "blankBot": 103,
+   "gaps": [
+    {
+     "gap": 22,
+     "from": "Make your balcony a bright holiday",
+     "to": "Bring festive magic to life by cus",
+     "y": 5962
+    },
+    {
+     "gap": 51,
+     "from": "Bring festive magic to life by cus",
+     "to": "🛠️",
+     "y": 6004
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-moments",
+   "top": 6340,
+   "h": 254,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 6399,
+   "bandBot": 6516,
+   "blankTop": 59,
+   "blankBot": 78,
+   "gaps": [
+    {
+     "gap": 22,
+     "from": "One Set. So Many Christmas Moments",
+     "to": "Choose your favorite festive patte",
+     "y": 6474
+    }
+   ]
+  },
+  {
+   "id": "",
+   "top": 6340,
+   "h": 254,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 6399,
+   "bandBot": 6516,
+   "blankTop": 59,
+   "blankBot": 78,
+   "gaps": [
+    {
+     "gap": 22,
+     "from": "One Set. So Many Christmas Moments",
+     "to": "Choose your favorite festive patte",
+     "y": 6474
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-why",
+   "top": 6594,
+   "h": 726,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 6653,
+   "bandBot": 7259,
+   "blankTop": 59,
+   "blankBot": 60,
+   "gaps": [
+    {
+     "gap": 22,
+     "from": "Why Customers Choose This Festive ",
+     "to": "Instead of tangled wires and stati",
+     "y": 6728
+    },
+    {
+     "gap": 26,
+     "from": "Instead of tangled wires and stati",
+     "to": "Turn your balcony into a dynamic w",
+     "y": 6799
+    },
+    {
+     "gap": 34,
+     "from": "Turn your balcony into a dynamic w",
+     "to": "The Smart Choice for Christmas",
+     "y": 6844
+    },
+    {
+     "gap": 25,
+     "from": "The Smart Choice for Christmas",
+     "to": "Our Product",
+     "y": 6902
+    },
+    {
+     "gap": 35,
+     "from": "Our Product",
+     "to": "Easy Installation",
+     "y": 6942
+    },
+    {
+     "gap": 35,
+     "from": "Easy Installation",
+     "to": "Custom Designs",
+     "y": 6996
+    },
+    {
+     "gap": 35,
+     "from": "Custom Designs",
+     "to": "Phone Control",
+     "y": 7051
+    },
+    {
+     "gap": 35,
+     "from": "Phone Control",
+     "to": "Vibrant Displays",
+     "y": 7105
+    },
+    {
+     "gap": 35,
+     "from": "Vibrant Displays",
+     "to": "Multiple Animations",
+     "y": 7159
+    },
+    {
+     "gap": 31,
+     "from": "Multiple Animations",
+     "to": "Comparison is against basic non-sm",
+     "y": 7213
+    }
+   ]
+  },
+  {
+   "id": "",
+   "top": 6594,
+   "h": 726,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 6653,
+   "bandBot": 7259,
+   "blankTop": 59,
+   "blankBot": 60,
+   "gaps": [
+    {
+     "gap": 22,
+     "from": "Why Customers Choose This Festive ",
+     "to": "Instead of tangled wires and stati",
+     "y": 6728
+    },
+    {
+     "gap": 26,
+     "from": "Instead of tangled wires and stati",
+     "to": "Turn your balcony into a dynamic w",
+     "y": 6799
+    },
+    {
+     "gap": 34,
+     "from": "Turn your balcony into a dynamic w",
+     "to": "The Smart Choice for Christmas",
+     "y": 6844
+    },
+    {
+     "gap": 25,
+     "from": "The Smart Choice for Christmas",
+     "to": "Our Product",
+     "y": 6902
+    },
+    {
+     "gap": 35,
+     "from": "Our Product",
+     "to": "Easy Installation",
+     "y": 6942
+    },
+    {
+     "gap": 35,
+     "from": "Easy Installation",
+     "to": "Custom Designs",
+     "y": 6996
+    },
+    {
+     "gap": 35,
+     "from": "Custom Designs",
+     "to": "Phone Control",
+     "y": 7051
+    },
+    {
+     "gap": 35,
+     "from": "Phone Control",
+     "to": "Vibrant Displays",
+     "y": 7105
+    },
+    {
+     "gap": 35,
+     "from": "Vibrant Displays",
+     "to": "Multiple Animations",
+     "y": 7159
+    },
+    {
+     "gap": 31,
+     "from": "Multiple Animations",
+     "to": "Comparison is against basic non-sm",
+     "y": 7213
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-reviews",
+   "top": 7319,
+   "h": 663,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 7373,
+   "bandBot": 7899,
+   "blankTop": 54,
+   "blankBot": 83,
+   "gaps": [
+    {
+     "gap": 21,
+     "from": "What People Are Saying",
+     "to": "Join our growing community of happ",
+     "y": 7419
+    },
+    {
+     "gap": 55,
+     "from": "Join our growing community of happ",
+     "to": "★★★★★",
+     "y": 7458
+    },
+    {
+     "gap": 73,
+     "from": "Emma R.",
+     "to": "★★★★★",
+     "y": 7683
+    },
+    {
+     "gap": 21,
+     "from": "\"These string lights look so cool ",
+     "to": "Michael D.",
+     "y": 7863
+    }
+   ]
+  },
+  {
+   "id": "",
+   "top": 7319,
+   "h": 663,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 7373,
+   "bandBot": 7899,
+   "blankTop": 54,
+   "blankBot": 83,
+   "gaps": [
+    {
+     "gap": 21,
+     "from": "What People Are Saying",
+     "to": "Join our growing community of happ",
+     "y": 7419
+    },
+    {
+     "gap": 55,
+     "from": "Join our growing community of happ",
+     "to": "★★★★★",
+     "y": 7458
+    },
+    {
+     "gap": 73,
+     "from": "Emma R.",
+     "to": "★★★★★",
+     "y": 7683
+    },
+    {
+     "gap": 21,
+     "from": "\"These string lights look so cool ",
+     "to": "Michael D.",
+     "y": 7863
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-cta",
+   "top": 7983,
+   "h": 472,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 8100,
+   "bandBot": 8330,
+   "blankTop": 117,
+   "blankBot": 124,
+   "gaps": [
+    {
+     "gap": 41,
+     "from": "Bring your balcony to life with co",
+     "to": "Explore The Lights ↑",
+     "y": 8219
+    },
+    {
+     "gap": 36,
+     "from": "Explore The Lights ↑",
+     "to": "Choose the right size and plug typ",
+     "y": 8280
+    }
+   ]
+  },
+  {
+   "id": "",
+   "top": 7983,
+   "h": 472,
+   "padT": "56px",
+   "padB": "64px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 8100,
+   "bandBot": 8330,
+   "blankTop": 117,
+   "blankBot": 124,
+   "gaps": [
+    {
+     "gap": 41,
+     "from": "Bring your balcony to life with co",
+     "to": "Explore The Lights ↑",
+     "y": 8219
+    },
+    {
+     "gap": 36,
+     "from": "Explore The Lights ↑",
+     "to": "Choose the right size and plug typ",
+     "y": 8280
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-keep",
+   "top": 8454,
+   "h": 2712,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 8518,
+   "bandBot": 11106,
+   "blankTop": 64,
+   "blankBot": 60,
+   "gaps": [
+    {
+     "gap": 28,
+     "from": "Limited Quantity",
+     "to": "01",
+     "y": 9958
+    },
+    {
+     "gap": 81,
+     "from": "This batch is brand new in origina",
+     "to": "FAQ",
+     "y": 10119
+    },
+    {
+     "gap": 26,
+     "from": "FAQ",
+     "to": "Before Purchase",
+     "y": 10247
+    },
+    {
+     "gap": 32,
+     "from": "Before Purchase",
+     "to": "Q1 Why are your prices so low?",
+     "y": 10288
+    },
+    {
+     "gap": 45,
+     "from": "This is a warehouse clearance sale",
+     "to": "Q2 Are the products new or used?",
+     "y": 10362
+    },
+    {
+     "gap": 45,
+     "from": "All products are brand new, unused",
+     "to": "Q3 Which European countries do you",
+     "y": 10468
+    },
+    {
+     "gap": 25,
+     "from": "We ship to most European countries",
+     "to": "Q4 How long does delivery take?",
+     "y": 10574
+    },
+    {
+     "gap": 25,
+     "from": "Q4 How long does delivery take?",
+     "to": "Q5 Can I check the product specifi",
+     "y": 10699
+    },
+    {
+     "gap": 99,
+     "from": "Q5 Can I check the product specifi",
+     "to": "img",
+     "y": 10805
+    },
+    {
+     "gap": 29,
+     "from": "img",
+     "to": "Lucas",
+     "y": 10932
+    },
+    {
+     "gap": 27,
+     "from": "Lucas",
+     "to": "Mon – Fri : 09:00 AM – 18:00 PM",
+     "y": 10977
+    }
+   ]
+  }
+ ],
+ "between": [
+  {
+   "gap": 115,
+   "from": "",
+   "to": "balcony-smart",
+   "y": 2557
+  },
+  {
+   "gap": 115,
+   "from": "",
+   "to": "balcony-moment",
+   "y": 3784
+  },
+  {
+   "gap": 132,
+   "from": "",
+   "to": "balcony-steps",
+   "y": 4061
+  },
+  {
+   "gap": 137,
+   "from": "",
+   "to": "balcony-action",
+   "y": 4475
+  },
+  {
+   "gap": 115,
+   "from": "",
+   "to": "balcony-control",
+   "y": 5380
+  },
+  {
+   "gap": 138,
+   "from": "",
+   "to": "balcony-wonder",
+   "y": 5778
+  },
+  {
+   "gap": 162,
+   "from": "",
+   "to": "balcony-moments",
+   "y": 6237
+  },
+  {
+   "gap": 137,
+   "from": "",
+   "to": "balcony-why",
+   "y": 6516
+  },
+  {
+   "gap": 114,
+   "from": "",
+   "to": "balcony-reviews",
+   "y": 7259
+  },
+  {
+   "gap": 201,
+   "from": "",
+   "to": "balcony-cta",
+   "y": 7899
+  },
+  {
+   "gap": 188,
+   "from": "",
+   "to": "balcony-keep",
+   "y": 8330
+  }
+ ],
+ "totalBlank": 3808,
+ "gaps": [
+  {
+   "gap": 201,
+   "from": "",
+   "to": "balcony-cta",
+   "y": 7899,
+   "where": "BETWEEN"
+  },
+  {
+   "gap": 188,
+   "from": "",
+   "to": "balcony-keep",
+   "y": 8330,
+   "where": "BETWEEN"
+  },
+  {
+   "gap": 162,
+   "from": "",
+   "to": "balcony-moments",
+   "y": 6237,
+   "where": "BETWEEN"
+  },
+  {
+   "gap": 138,
+   "from": "",
+   "to": "balcony-wonder",
+   "y": 5778,
+   "where": "BETWEEN"
+  },
+  {
+   "gap": 137,
+   "from": "",
+   "to": "balcony-action",
+   "y": 4475,
+   "where": "BETWEEN"
+  },
+  {
+   "gap": 137,
+   "from": "",
+   "to": "balcony-why",
+   "y": 6516,
+   "where": "BETWEEN"
+  },
+  {
+   "gap": 132,
+   "from": "",
+   "to": "balcony-steps",
+   "y": 4061,
+   "where": "BETWEEN"
+  },
+  {
+   "gap": 115,
+   "from": "",
+   "to": "balcony-smart",
+   "y": 2557,
+   "where": "BETWEEN"
+  },
+  {
+   "gap": 115,
+   "from": "",
+   "to": "balcony-moment",
+   "y": 3784,
+   "where": "BETWEEN"
+  },
+  {
+   "gap": 115,
+   "from": "",
+   "to": "balcony-control",
+   "y": 5380,
+   "where": "BETWEEN"
+  },
+  {
+   "gap": 114,
+   "from": "",
+   "to": "balcony-reviews",
+   "y": 7259,
+   "where": "BETWEEN"
+  },
+  {
+   "gap": 99,
+   "from": "Q5 Can I check the product specifi",
+   "to": "img",
+   "y": 10805,
+   "where": "balcony-keep"
+  },
+  {
+   "gap": 81,
+   "from": "This batch is brand new in origina",
+   "to": "FAQ",
+   "y": 10119,
+   "where": "balcony-keep"
+  },
+  {
+   "gap": 73,
+   "from": "Emma R.",
+   "to": "★★★★★",
+   "y": 7683,
+   "where": "balcony-reviews"
+  },
+  {
+   "gap": 73,
+   "from": "Emma R.",
+   "to": "★★★★★",
+   "y": 7683,
+   "where": ""
+  },
+  {
+   "gap": 55,
+   "from": "Join our growing community of happ",
+   "to": "★★★★★",
+   "y": 7458,
+   "where": "balcony-reviews"
+  },
+  {
+   "gap": 55,
+   "from": "Join our growing community of happ",
+   "to": "★★★★★",
+   "y": 7458,
+   "where": ""
+  },
+  {
+   "gap": 51,
+   "from": "Bring festive magic to life by cus",
+   "to": "🛠️",
+   "y": 6004,
+   "where": "balcony-wonder"
+  },
+  {
+   "gap": 51,
+   "from": "Bring festive magic to life by cus",
+   "to": "🛠️",
+   "y": 6004,
+   "where": ""
+  },
+  {
+   "gap": 45,
+   "from": "This is a warehouse clearance sale",
+   "to": "Q2 Are the products new or used?",
+   "y": 10362,
+   "where": "balcony-keep"
+  },
+  {
+   "gap": 45,
+   "from": "All products are brand new, unused",
+   "to": "Q3 Which European countries do you",
+   "y": 10468,
+   "where": "balcony-keep"
+  },
+  {
+   "gap": 41,
+   "from": "Bring your balcony to life with co",
+   "to": "Explore The Lights ↑",
+   "y": 8219,
+   "where": "balcony-cta"
+  },
+  {
+   "gap": 41,
+   "from": "Bring your balcony to life with co",
+   "to": "Explore The Lights ↑",
+   "y": 8219,
+   "where": ""
+  },
+  {
+   "gap": 36,
+   "from": "Explore The Lights ↑",
+   "to": "Choose the right size and plug typ",
+   "y": 8280,
+   "where": "balcony-cta"
+  },
+  {
+   "gap": 36,
+   "from": "Explore The Lights ↑",
+   "to": "Choose the right size and plug typ",
+   "y": 8280,
+   "where": ""
+  },
+  {
+   "gap": 35,
+   "from": "Our Product",
+   "to": "Easy Installation",
+   "y": 6942,
+   "where": "balcony-why"
+  },
+  {
+   "gap": 35,
+   "from": "Easy Installation",
+   "to": "Custom Designs",
+   "y": 6996,
+   "where": "balcony-why"
+  },
+  {
+   "gap": 35,
+   "from": "Custom Designs",
+   "to": "Phone Control",
+   "y": 7051,
+   "where": "balcony-why"
+  },
+  {
+   "gap": 35,
+   "from": "Phone Control",
+   "to": "Vibrant Displays",
+   "y": 7105,
+   "where": "balcony-why"
+  },
+  {
+   "gap": 35,
+   "from": "Vibrant Displays",
+   "to": "Multiple Animations",
+   "y": 7159,
+   "where": "balcony-why"
+  },
+  {
+   "gap": 35,
+   "from": "Our Product",
+   "to": "Easy Installation",
+   "y": 6942,
+   "where": ""
+  },
+  {
+   "gap": 35,
+   "from": "Easy Installation",
+   "to": "Custom Designs",
+   "y": 6996,
+   "where": ""
+  },
+  {
+   "gap": 35,
+   "from": "Custom Designs",
+   "to": "Phone Control",
+   "y": 7051,
+   "where": ""
+  },
+  {
+   "gap": 35,
+   "from": "Phone Control",
+   "to": "Vibrant Displays",
+   "y": 7105,
+   "where": ""
+  },
+  {
+   "gap": 35,
+   "from": "Vibrant Displays",
+   "to": "Multiple Animations",
+   "y": 7159,
+   "where": ""
+  },
+  {
+   "gap": 34,
+   "from": "Turn your balcony into a dynamic w",
+   "to": "The Smart Choice for Christmas",
+   "y": 6844,
+   "where": "balcony-why"
+  },
+  {
+   "gap": 34,
+   "from": "Turn your balcony into a dynamic w",
+   "to": "The Smart Choice for Christmas",
+   "y": 6844,
+   "where": ""
+  },
+  {
+   "gap": 32,
+   "from": "Before Purchase",
+   "to": "Q1 Why are your prices so low?",
+   "y": 10288,
+   "where": "balcony-keep"
+  },
+  {
+   "gap": 31,
+   "from": "Multiple Animations",
+   "to": "Comparison is against basic non-sm",
+   "y": 7213,
+   "where": "balcony-why"
+  },
+  {
+   "gap": 31,
+   "from": "Multiple Animations",
+   "to": "Comparison is against basic non-sm",
+   "y": 7213,
+   "where": ""
+  },
+  {
+   "gap": 29,
+   "from": "img",
+   "to": "Lucas",
+   "y": 10932,
+   "where": "balcony-keep"
+  },
+  {
+   "gap": 28,
+   "from": "Decrease quantity for Smart Pixel ",
+   "to": "Decrease quantity for Smart Pixel ",
+   "y": 1418,
+   "where": "balcony-hero"
+  },
+  {
+   "gap": 28,
+   "from": "Decrease quantity for Smart Pixel ",
+   "to": "Decrease quantity for Smart Pixel ",
+   "y": 1418,
+   "where": ""
+  },
+  {
+   "gap": 28,
+   "from": "Limited Quantity",
+   "to": "01",
+   "y": 9958,
+   "where": "balcony-keep"
+  },
+  {
+   "gap": 27,
+   "from": "Lucas",
+   "to": "Mon – Fri : 09:00 AM – 18:00 PM",
+   "y": 10977,
+   "where": "balcony-keep"
+  },
+  {
+   "gap": 26,
+   "from": "Turn your balcony into a festive e",
+   "to": "Enjoy glowing Christmas scenes, sn",
+   "y": 4016,
+   "where": "balcony-moment"
+  },
+  {
+   "gap": 26,
+   "from": "Turn your balcony into a festive e",
+   "to": "Enjoy glowing Christmas scenes, sn",
+   "y": 4016,
+   "where": ""
+  },
+  {
+   "gap": 26,
+   "from": "Make every evening a magical exper",
+   "to": "✨",
+   "y": 4278,
+   "where": "balcony-steps"
+  },
+  {
+   "gap": 26,
+   "from": "Make every evening a magical exper",
+   "to": "✨",
+   "y": 4278,
+   "where": ""
+  },
+  {
+   "gap": 26,
+   "from": "Watch your balcony glow with patte",
+   "to": "See snowflakes and festive shapes ",
+   "y": 5612,
+   "where": "balcony-control"
+  },
+  {
+   "gap": 26,
+   "from": "See snowflakes and festive shapes ",
+   "to": "Bright, colorful seasonal patterns",
+   "y": 5658,
+   "where": "balcony-control"
+  },
+  {
+   "gap": 26,
+   "from": "Watch your balcony glow with patte",
+   "to": "See snowflakes and festive shapes ",
+   "y": 5612,
+   "where": ""
+  },
+  {
+   "gap": 26,
+   "from": "See snowflakes and festive shapes ",
+   "to": "Bright, colorful seasonal patterns",
+   "y": 5658,
+   "where": ""
+  },
+  {
+   "gap": 26,
+   "from": "Instead of tangled wires and stati",
+   "to": "Turn your balcony into a dynamic w",
+   "y": 6799,
+   "where": "balcony-why"
+  },
+  {
+   "gap": 26,
+   "from": "Instead of tangled wires and stati",
+   "to": "Turn your balcony into a dynamic w",
+   "y": 6799,
+   "where": ""
+  },
+  {
+   "gap": 26,
+   "from": "FAQ",
+   "to": "Before Purchase",
+   "y": 10247,
+   "where": "balcony-keep"
+  },
+  {
+   "gap": 25,
+   "from": "The Smart Choice for Christmas",
+   "to": "Our Product",
+   "y": 6902,
+   "where": "balcony-why"
+  },
+  {
+   "gap": 25,
+   "from": "The Smart Choice for Christmas",
+   "to": "Our Product",
+   "y": 6902,
+   "where": ""
+  },
+  {
+   "gap": 25,
+   "from": "We ship to most European countries",
+   "to": "Q4 How long does delivery take?",
+   "y": 10574,
+   "where": "balcony-keep"
+  },
+  {
+   "gap": 25,
+   "from": "Q4 How long does delivery take?",
+   "to": "Q5 Can I check the product specifi",
+   "y": 10699,
+   "where": "balcony-keep"
+  },
+  {
+   "gap": 22,
+   "from": "Smart LED Curtain Lights",
+   "to": "Transform any space with our Smart",
+   "y": 2791,
+   "where": "balcony-smart"
+  },
+  {
+   "gap": 22,
+   "from": "Transform any space with our Smart",
+   "to": "img",
+   "y": 2862,
+   "where": "balcony-smart"
+  },
+  {
+   "gap": 22,
+   "from": "Smart LED Curtain Lights",
+   "to": "Transform any space with our Smart",
+   "y": 2791,
+   "where": ""
+  },
+  {
+   "gap": 22,
+   "from": "Transform any space with our Smart",
+   "to": "img",
+   "y": 2862,
+   "where": ""
+  },
+  {
+   "gap": 22,
+   "from": "Holiday magic for your home.",
+   "to": "Turn your balcony into a festive e",
+   "y": 3974,
+   "where": "balcony-moment"
+  },
+  {
+   "gap": 22,
+   "from": "Holiday magic for your home.",
+   "to": "Turn your balcony into a festive e",
+   "y": 3974,
+   "where": ""
+  },
+  {
+   "gap": 22,
+   "from": "Magical balcony displays for your ",
+   "to": "Watch your balcony glow with patte",
+   "y": 5570,
+   "where": "balcony-control"
+  },
+  {
+   "gap": 22,
+   "from": "Magical balcony displays for your ",
+   "to": "Watch your balcony glow with patte",
+   "y": 5570,
+   "where": ""
+  },
+  {
+   "gap": 22,
+   "from": "Make your balcony a bright holiday",
+   "to": "Bring festive magic to life by cus",
+   "y": 5962,
+   "where": "balcony-wonder"
+  },
+  {
+   "gap": 22,
+   "from": "Make your balcony a bright holiday",
+   "to": "Bring festive magic to life by cus",
+   "y": 5962,
+   "where": ""
+  },
+  {
+   "gap": 22,
+   "from": "One Set. So Many Christmas Moments",
+   "to": "Choose your favorite festive patte",
+   "y": 6474,
+   "where": "balcony-moments"
+  },
+  {
+   "gap": 22,
+   "from": "One Set. So Many Christmas Moments",
+   "to": "Choose your favorite festive patte",
+   "y": 6474,
+   "where": ""
+  },
+  {
+   "gap": 22,
+   "from": "Why Customers Choose This Festive ",
+   "to": "Instead of tangled wires and stati",
+   "y": 6728,
+   "where": "balcony-why"
+  },
+  {
+   "gap": 22,
+   "from": "Why Customers Choose This Festive ",
+   "to": "Instead of tangled wires and stati",
+   "y": 6728,
+   "where": ""
+  },
+  {
+   "gap": 21,
+   "from": "From Simple Setup to Holiday Magic",
+   "to": "Make every evening a magical exper",
+   "y": 4239,
+   "where": "balcony-steps"
+  },
+  {
+   "gap": 21,
+   "from": "From Simple Setup to Holiday Magic",
+   "to": "Make every evening a magical exper",
+   "y": 4239,
+   "where": ""
+  },
+  {
+   "gap": 21,
+   "from": "What People Are Saying",
+   "to": "Join our growing community of happ",
+   "y": 7419,
+   "where": "balcony-reviews"
+  },
+  {
+   "gap": 21,
+   "from": "\"These string lights look so cool ",
+   "to": "Michael D.",
+   "y": 7863,
+   "where": "balcony-reviews"
+  },
+  {
+   "gap": 21,
+   "from": "What People Are Saying",
+   "to": "Join our growing community of happ",
+   "y": 7419,
+   "where": ""
+  },
+  {
+   "gap": 21,
+   "from": "\"These string lights look so cool ",
+   "to": "Michael D.",
+   "y": 7863,
+   "where": ""
+  }
+ ],
+ "maxGap": {
+  "gap": 201,
+  "from": "",
+  "to": "balcony-cta",
+  "y": 7899,
+  "where": "BETWEEN"
+ },
+ "nSections": 24
+}

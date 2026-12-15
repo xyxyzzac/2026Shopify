@@ -1,0 +1,600 @@
+{
+  "measuredAt": "2026-11-14T19:47:07.797Z",
+  "shop": "xhj8pg-ir.myshopify.com",
+  "products": {
+    "P1": {
+      "handle": "corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits",
+      "httpStatus": 200,
+      "found": true,
+      "errors": null,
+      "node": {
+        "id": "gid://shopify/Product/15454999314665",
+        "title": "Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits",
+        "handle": "corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits",
+        "status": "ACTIVE",
+        "publishedAt": "2026-11-06T04:06:35Z",
+        "onlineStoreUrl": "https://wardrobeclear.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits",
+        "seo": {
+          "title": "Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits",
+          "description": "Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits"
+        },
+        "options": [
+          {
+            "name": "Color:",
+            "values": [
+              "Brown+Apricot+Black",
+              "Brown+Navy blue+Black",
+              "Wine red+Apricot+Brown",
+              "Pumpkin yellow+Dusty pink+Apricot",
+              "Pumpkin yellow+Brown+Apricot",
+              "Pumpkin yellow+Dark green+Black",
+              "Wine red+Navy blue+Black",
+              "Dusty pink+Navy blue+Apricot",
+              "Dusty pink+Apricot+Brown",
+              "Dusty pink+Wine red+Black",
+              "Dark green+Wine red+Navy blue",
+              "Navy blue+Black+Apricot",
+              "Brown+Apricot",
+              "Brown+Dusty pink",
+              "Brown+Pumpkin yellow",
+              "Brown+Navy blue",
+              "Brown+Black",
+              "Brown+Dark green",
+              "Dusty pink+Apricot",
+              "Dusty pink+Navy blue",
+              "Dusty pink+Black",
+              "Dusty pink+Wine red",
+              "Pumpkin yellow+Apricot",
+              "Pumpkin yellow+Dusty pink",
+              "Pumpkin yellow+Navy blue",
+              "Pumpkin yellow+Black",
+              "Wine red+Apricot",
+              "Wine red+Black",
+              "Wine red+Dark green",
+              "Navy blue+Apricot",
+              "Navy blue+Black",
+              "Black+Apricot",
+              "Dark green+Black",
+              "Brown",
+              "Apricot",
+              "Black",
+              "Wine red",
+              "Dark green",
+              "Dusty pink",
+              "Navy blue",
+              "Pumpkin yellow"
+            ]
+          },
+          {
+            "name": "Size:",
+            "values": [
+              "S",
+              "M",
+              "L",
+              "XL",
+              "XXL"
+            ]
+          }
+        ],
+        "variantsCount": {
+          "count": 205
+        },
+        "totalInventory": 205000,
+        "variants": {
+          "nodes": [
+            {
+              "id": "gid://shopify/ProductVariant/67879852769513",
+              "title": "Brown+Apricot+Black / S",
+              "price": "19.99",
+              "compareAtPrice": "0.00",
+              "availableForSale": true,
+              "inventoryQuantity": 1000,
+              "selectedOptions": [
+                {
+                  "name": "Color:",
+                  "value": "Brown+Apricot+Black"
+                },
+                {
+                  "name": "Size:",
+                  "value": "S"
+                }
+              ]
+            },
+            {
+              "id": "gid://shopify/ProductVariant/67879852802281",
+              "title": "Brown+Apricot+Black / M",
+              "price": "19.99",
+              "compareAtPrice": "0.00",
+              "availableForSale": true,
+              "inventoryQuantity": 1000,
+              "selectedOptions": [
+                {
+                  "name": "Color:",
+                  "value": "Brown+Apricot+Black"
+                },
+                {
+                  "name": "Size:",
+                  "value": "M"
+                }
+              ]
+            },
+            {
+              "id": "gid://shopify/ProductVariant/67879852835049",
+              "title": "Brown+Apricot+Black / L",
+              "price": "19.99",
+              "compareAtPrice": "0.00",
+              "availableForSale": true,
+              "inventoryQuantity": 1000,
+              "selectedOptions": [
+                {
+                  "name": "Color:",
+                  "value": "Brown+Apricot+Black"
+                },
+                {
+                  "name": "Size:",
+                  "value": "L"
+                }
+              ]
+            },
+            {
+              "id": "gid://shopify/ProductVariant/67879852867817",
+              "title": "Brown+Apricot+Black / XL",
+              "price": "19.99",
+              "compareAtPrice": "0.00",
+              "availableForSale": true,
+              "inventoryQuantity": 1000,
+              "selectedOptions": [
+                {
+                  "name": "Color:",
+                  "value": "Brown+Apricot+Black"
+                },
+                {
+                  "name": "Size:",
+                  "value": "XL"
+                }
+              ]
+            },
+            {
+              "id": "gid://shopify/ProductVariant/67879852900585",
+              "title": "Brown+Apricot+Black / XXL",
+              "price": "19.99",
+              "compareAtPrice": "0.00",
+              "availableForSale": true,
+              "inventoryQuantity": 1000,
+              "selectedOptions": [
+                {
+                  "name": "Color:",
+                  "value": "Brown+Apricot+Black"
+                },
+                {
+                  "name": "Size:",
+                  "value": "XXL"
+                }
+              ]
+            }
+          ]
+        },
+        "images": {
+          "nodes": [
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/cd30b487ee9a631d03a87381a67d7f40.webp?v=1793938000",
+              "altText": "",
+              "width": 1512,
+              "height": 1512
+            },
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/6e2612ac765b691d0c5f217e442649ea.webp?v=1793938000",
+              "altText": "",
+              "width": 800,
+              "height": 800
+            },
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/51ed9086f768f17e7f4f51f321725398.webp?v=1793938000",
+              "altText": "",
+              "width": 745,
+              "height": 745
+            }
+          ]
+        },
+        "metafields": {
+          "nodes": [
+            {
+              "namespace": "global",
+              "key": "title_tag",
+              "type": "string",
+              "value": "Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits"
+            },
+            {
+              "namespace": "global",
+              "key": "description_tag",
+              "type": "string",
+              "value": "Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits"
+            }
+          ]
+        },
+        "descriptionHtml": "<spz-accordion animate=\"\" class=\"product-desc-container lg:page-container i-spzhtml-layout-container\" data-full-width=\"true\" i-spzhtml-layout=\"container\" layout=\"container\"><section class=\"relative\" expanded=\"\"><div class=\"product-desc-item-header flex items-center justify-between\"><h3 class=\"m-0 mr-4 font-semibold leading-1.25 body-base lg:body-plus-2\">              Description            </h3></div>\n<div class=\"product-desc-item-content mce-content\">\n<p> </p>\n<p> </p>\n<div>About this product<div>\n<div>Highlights<div> </div>\n</div>\n<div>\n<div>\n<div>\n<span style=\"font-size: 16px;\">•</span><span style=\"font-size: 16px;\">Corduroy fabric creates a retro, textured look.</span>\n</div>\n<div>\n<span style=\"font-size: 16px;\">•</span><span style=\"font-size: 16px;\">Polo collar design adds a classic, polished finish.</span>\n</div>\n<div>\n<span style=\"font-size: 16px;\">•</span><span style=\"font-size: 16px;\">Plus velvet thickened interior helps provide extra warmth.</span>\n</div>\n<div>\n<span style=\"font-size: 16px;\">•</span><span style=\"font-size: 16px;\">Long sleeves offer full-coverage comfort for cooler days.</span>\n</div>\n<div>\n<span style=\"font-size: 16px;\">•</span><span style=\"font-size: 16px;\">Machine washable care makes everyday maintenance easier.</span>\n</div>\n</div>\n<div>This information is AI generated</div>\n</div>\n</div>\n<div>\n<div>Details<div> </div>\n</div>\n<div><div>\n<table><tbody>\n<tr style=\"border-bottom: 1px solid var(--tux-v2-color-ui-shape-neutral-4);\">\n<td><span style=\"font-size: 16px;\">CA prop 65: repro. chems</span></td>\n<td><span style=\"font-size: 16px;\">No</span></td>\n</tr>\n<tr style=\"border-bottom: 1px solid var(--tux-v2-color-ui-shape-neutral-4);\">\n<td><span style=\"font-size: 16px;\">CA prop 65: carcinogens</span></td>\n<td><span style=\"font-size: 16px;\">No</span></td>\n</tr>\n<tr style=\"border-bottom: 1px solid var(--tux-v2-color-ui-shape-neutral-4);\">\n<td><span style=\"font-size: 16px;\">Contains batteries or cells?</span></td>\n<td><span style=\"font-size: 16px;\">None</span></td>\n</tr>\n<tr style=\"border-bottom: 1px solid var(--tux-v2-color-ui-shape-neutral-4);\">\n<td><span style=\"font-size: 16px;\">Dangerous goods or hazardous materials</span></td>\n<td><span style=\"font-size: 16px;\">No</span></td>\n</tr>\n<tr style=\"border-bottom: 1px solid var(--tux-v2-color-ui-shape-neutral-4);\">\n<td><span style=\"font-size: 16px;\">Other dangerous goods or hazardous materials</span></td>\n<td><span style=\"font-size: 16px;\">No</span></td>\n</tr>\n<tr style=\"border-bottom: \">\n<td><span style=\"font-size: 16px;\">Material</span></td>\n<td><span style=\"font-size: 16px;\">Corduroy</span></td>\n</tr>\n</tbody></table>\n<div>View more</div>\n</div></div>\n</div>\n<div>\n<div>Product description<div> </div>\n</div>\n<div><div>\n<div>\n<img alt=\"Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"764\" i-spzhtml-layout=\"intrinsic\" layout=\"intrinsic\" src=\"https://img.staticdj.com/60c11fd09f7facaf3a1d8297f60223fe.jpeg\" style=\"aspect-ratio: 1.5235602094240839;\" title=\"Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits\" width=\"1164\"><i-spzhtml-sizer class=\"i-spzhtml-sizer\" slot=\"i-spzhtml-svc\"><img alt=\"\" aria-hidden=\"true\" class=\"i-spzhtml-intrinsic-sizer\" role=\"presentation\" src='data:image/svg+xml;charset=utf-8,&lt;svg%20height=\"764px\"%20width=\"1164px\"%20xmlns=\"http://www.w3.org/2000/svg\"%20version=\"1.1\"/&gt;'></i-spzhtml-sizer><div style=\"font-size: 16px;\">Corduroy Polo Collar Sweater – Couples Autumn &amp; Winter Style Plus Velvet Thickened Lamb Wool Coat, Comfortable Long Sleeve</div>\n<div style=\"font-size: 16px;\">Stay warm and stylish this autumn and winter with the Corduroy Polo Collar Sweater. Perfect for couples who want to stay cozy together, this thickened lamb wool coat features a timeless corduroy texture and a classic polo collar design. Crafted for ultimate comfort, this long-sleeve sweater will keep you snug and fashionable all season long.</div>\n<div style=\"font-size: 16px;\">Key Features:</div>\n<div style=\"font-size: 16px;\">·Corduroy Fabric: The rich corduroy material offers a soft and textured finish, giving the sweater a retro yet modern look. It’s the perfect combination of vintage and contemporary style.</div>\n<div style=\"font-size: 16px;\">·Polo Collar Design: The polo collar adds a sophisticated touch, elevating the overall look of this cozy sweater. Whether you're dressing it up or down, this feature brings a refined touch to your casual wear.</div>\n<div style=\"font-size: 16px;\">·Plus Velvet Thickened Interior: Designed for colder days, the sweater is lined with plus velvet, making it ultra-warm and cozy. The thickened fabric ensures you stay toasty even on chilly autumn or winter days.</div>\n<div style=\"font-size: 16px;\">·Lamb Wool Coat: The added lamb wool coat lining gives the sweater a plush, luxurious feel. It’s perfect for layering over other outfits, offering extra warmth without compromising on style.</div>\n<div style=\"font-size: 16px;\">·Comfortable Long Sleeves: The long sleeves provide full coverage and warmth, while the soft fabric ensures all-day comfort. Perfect for both casual outings and cozy indoor lounging.</div>\n<div style=\"font-size: 16px;\">Why Choose This Sweater?</div>\n<div style=\"font-size: 16px;\">·Perfect for Couples: With its timeless design and comfortable fit, this sweater is great for couples who want to coordinate their style while staying warm and stylish.</div>\n<div style=\"font-size: 16px;\">·All-Day Comfort: The plus velvet lining and soft corduroy fabric make this sweater comfortable for all-day wear, whether you’re running errands or enjoying a cozy night in.</div>\n<div style=\"font-size: 16px;\">·Versatile for Any Occasion: The classic design makes this sweater perfect for casual get-togethers, relaxed weekends, or even as a layering piece under a jacket.</div>\n<div style=\"font-size: 16px;\">·Warm &amp; Stylish: Stay warm without sacrificing style—this sweater blends fashion and function, keeping you comfortable while looking chic.</div>\n<div style=\"font-size: 16px;\">Important Notes:</div>\n<div style=\"font-size: 16px;\">·Available in various sizes for both men and women.</div>\n<div style=\"font-size: 16px;\">·Machine wash cold and hang dry for easy care and lasting quality.</div>\n<div style=\"font-size: 16px;\">Stay cozy and chic with the Corduroy Polo Collar Sweater—your go-to autumn and winter style companion.</div>\n<img alt=\"Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"750\" layout=\"intrinsic\" src=\"https://img.staticdj.com/e75c5bd2241d4e1ec9e4a77e26da0c97.jpeg\" style=\"aspect-ratio: 1;\" title=\"Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits\" width=\"750\"><img alt=\"Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"1500\" layout=\"intrinsic\" src=\"https://img.staticdj.com/66bf5f5e37bc19e6a7c6b251bfc9bebc.jpeg\" style=\"aspect-ratio: 0.5;\" title=\"Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits\" width=\"750\"><img alt=\"Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"1500\" layout=\"intrinsic\" src=\"https://img.staticdj.com/080294cc665ca2bc5fb99660e8eeb1a7.jpeg\" style=\"aspect-ratio: 0.5;\" title=\"Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits\" width=\"750\"><img alt=\"Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"1500\" layout=\"intrinsic\" src=\"https://img.staticdj.com/080294cc665ca2bc5fb99660e8eeb1a7.jpeg\" style=\"aspect-ratio: 0.5;\" title=\"Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits\" width=\"750\"><img alt=\"Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"2065\" layout=\"intrinsic\" src=\"https://img.staticdj.com/971bfb2c9369f9382343353e9701c278.jpeg\" style=\"aspect-ratio: 0.5665859564164649;\" title=\"Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits\" width=\"1170\"><img alt=\"Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"1619\" layout=\"intrinsic\" src=\"https://img.staticdj.com/0f1f9d3d4c69b1ed56e7983e2c99e29f.jpeg\" style=\"aspect-ratio: 0.7226683137739345;\" title=\"Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits\" width=\"1170\">\n</div>\n<div>View more</div>\n<div style=\"background: linear-gradient(180deg, rgba(255, 255, 255, 0) 0%, #FFFFFF 100%;\"> </div>\n</div></div>\n</div>\n<div><div>\n<div>Video<div> </div>\n</div>\n<div><div>\n<video controls=\"controls\" height=\"150\" poster=\"https://p16-common-sign.tiktokcdn-us.com/tos-useast5-p-afa798-tx/oErR1FBJSDpVaZVmCjuwDJbeEfo1jqDEWqIcwA~tplv-noop.image?dr=12525&amp;refresh_token=b961fa6c&amp;x-expires=1790067306&amp;x-signature=04ovgwM5NlzkiEfV6H43z%2FzvWmo%3D&amp;t=9276707c&amp;ps=14f1eb3e&amp;shp=9e36835a&amp;shcp=6ce186a1&amp;idc=useast5&amp;VideoID=v12d52gd0030d5lgjdfog65qou1jt88g\" preload=\"none\" src=\"https://v16m-default.tiktokcdn-us.com/faf30994075a376cd0402763ec13cdf5/6ab2426a/video/tos/useast5/tos-useast5-v-afa798-tx/ogwcrDetwSQAZEEptaFfDBjjoClFmRIjJCD1V1/?a=0&amp;bti=PDM8QDI2M2A%3D&amp;&amp;bt=1190&amp;ft=GS-jnInz7Thiu9hGXq8Zmo&amp;mime_type=video_mp4&amp;rc=OmkzZmU0ZDY0ODtkNmY8N0BpajtteHQ5cmdqODMzZzVnNEAwM2IuNGA2NWAxLTQvXi4wYSM1cS5sMmRjZ2lhMC1kMi9zcw%3D%3D&amp;vvpl=1&amp;l=20260922025452C84B497B3C272700E658&amp;btag=e000f0000\" width=\"300\"></video><div> </div>\n</div></div>\n</div></div>\n<div>\n<div>Introduction<div> </div>\n</div>\n<div>\n<div style=\"font-size: 16px;\">This corduroy polo collar sweater is designed for autumn and winter wear, combining a vintage streetwear look with practical everyday comfort. The medium-length, long-sleeve design features a collared neck, button closure, and a fitted H-type contour for a clean and structured appearance. Available in colors including black, apricot, and brown, it offers a simple and versatile style that works for casual outings, parties, and outdoor use.Made with corduroy materials and a cotton composition, the sweater is designed with a plush plus velvet thickened interior and lamb wool coat lining for added warmth during colder seasons. It is machine washable for easy care and comes in multiple sizes, including S, M, L, XL, and XXL. Suitable for couples looking for coordinated seasonal styling, this piece balances comfort, warmth, and a timeless retro feel.</div>\n<div>This information is AI generated</div>\n</div>\n</div>\n<div>\n<div>Q&amp;A<div> </div>\n</div>\n<div>\n<div>\n<div>\n<span style=\"font-size: 16px;\">•</span><div>\n<div style=\"font-size: 16px;\">What type of product is this?A:It is a corduroy polo collar sweater coat designed for autumn and winter wear.</div>\n<div style=\"font-size: 16px;\"> </div>\n</div>\n</div>\n<div>\n<span style=\"font-size: 16px;\">•</span><div>\n<div style=\"font-size: 16px;\">What materials are listed for this sweater?A:The product information lists corduroy materials and a cotton composition.</div>\n<div style=\"font-size: 16px;\"> </div>\n</div>\n</div>\n<div>\n<span style=\"font-size: 16px;\">•</span><div>\n<div style=\"font-size: 16px;\">What colors are available?A:The listed colors are black, apricot, and brown.</div>\n<div style=\"font-size: 16px;\"> </div>\n</div>\n</div>\n<div>\n<span style=\"font-size: 16px;\">•</span><div>\n<div style=\"font-size: 16px;\">What sizes are available?A:The available sizes listed are S, M, L, XL, and XXL.</div>\n<div style=\"font-size: 16px;\"> </div>\n</div>\n</div>\n<div>\n<span style=\"font-size: 16px;\">•</span><div>\n<div style=\"font-size: 16px;\">How should it be cared for?A:The product is machine washable, and the description also notes machine wash cold and hang dry.</div>\n<div style=\"font-size: 16px;\"> </div>\n</div>\n</div>\n</div>\n<div>This information is AI generated</div>\n</div>\n</div>\n<div>\n<div>Safety &amp; compliance<div> </div>\n</div>\n<div><div>\n<div>Seller info</div>\n<div>\n<span style=\"font-size: 16px;\">•</span>Business name: Quanzhou Galaxy Era E-commerce Co., Ltd.</div>\n<div>\n<span style=\"font-size: 16px;\">•</span>Business address: Room D1602, Building D, Donghai Building, No. 100 Haixing Street, Quanzhou, Fujian, China</div>\n</div></div>\n</div>\n</div>\n</div></section></spz-accordion>",
+        "description": "Description About this product Highlights •Corduroy fabric creates a retro, textured look. •Polo collar design adds a classic, polished finish. •Plus velvet thickened interior helps provide extra warmth. •Long sleeves offer full-coverage comfort for cooler days. •Machine washable care makes everyday maintenance easier. This information is AI generated Details CA prop 65: repro. chems No CA prop 65: carcinogens No Contains batteries or cells? None Dangerous goods or hazardous materials No Other dangerous goods or hazardous materials No Material Corduroy View more Product description Corduroy Polo Collar Sweater – Couples Autumn & Winter Style Plus Velvet Thickened Lamb Wool Coat, Comfortable Long Sleeve Stay warm and stylish this autumn and winter with the Corduroy Polo Collar Sweater. Perfect for couples who want to stay cozy together, this thickened lamb wool coat features a timeless corduroy texture and a classic polo collar design. Crafted for ultimate comfort, this long-sleeve sweater will keep you snug and fashionable all season long. Key Features: ·Corduroy Fabric: The rich corduroy material offers a soft and textured finish, giving the sweater a retro yet modern look. It’s the perfect combination of vintage and contemporary style. ·Polo Collar Design: The polo collar adds a sophisticated touch, elevating the overall look of this cozy sweater. Whether you're dressing it up or down, this feature brings a refined touch to your casual wear. ·Plus Velvet Thickened Interior: Designed for colder days, the sweater is lined with plus velvet, making it ultra-warm and cozy. The thickened fabric ensures you stay toasty even on chilly autumn or winter days. ·Lamb Wool Coat: The added lamb wool coat lining gives the sweater a plush, luxurious feel. It’s perfect for layering over other outfits, offering extra warmth without compromising on style. ·Comfortable Long Sleeves: The long sleeves provide full coverage and warmth, while the soft fabric ensures all-day comfort. Perfect for both casual outings and cozy indoor lounging. Why Choose This Sweater? ·Perfect for Couples: With its timeless design and comfortable fit, this sweater is great for couples who want to coordinate their style while staying warm and stylish. ·All-Day Comfort: The plus velvet lining and soft corduroy fabric make this sweater comfortable for all-day wear, whether you’re running errands or enjoying a cozy night in. ·Versatile for Any Occasion: The classic design makes this sweater perfect for casual get-togethers, relaxed weekends, or even as a layering piece under a jacket. ·Warm & Stylish: Stay warm without sacrificing style—this sweater blends fashion and function, keeping you comfortable while looking chic. Important Notes: ·Available in various sizes for both men and women. ·Machine wash cold and hang dry for easy care and lasting quality. Stay cozy and chic with the Corduroy Polo Collar Sweater—your go-to autumn and winter style companion. View more Video Introduction This corduroy polo collar sweater is designed for autumn and winter wear, combining a vintage streetwear look with practical everyday comfort. The medium-length, long-sleeve design features a collared neck, button closure, and a fitted H-type contour for a clean and structured appearance. Available in colors including black, apricot, and brown, it offers a simple and versatile style that works for casual outings, parties, and outdoor use.Made with corduroy materials and a cotton composition, the sweater is designed with a plush plus velvet thickened interior and lamb wool coat lining for added warmth during colder seasons. It is machine washable for easy care and comes in multiple sizes, including S, M, L, XL, and XXL. Suitable for couples looking for coordinated seasonal styling, this piece balances comfort, warmth, and a timeless retro feel. This information is AI generated Q&A • What type of product is this?A:It is a corduroy polo collar sweater coat designed for autumn and winter wear. • What materials are listed for this sweater?A:The product information lists corduroy materials and a cotton composition. • What colors are available?A:The listed colors are black, apricot, and brown. • What sizes are available?A:The available sizes listed are S, M, L, XL, and XXL. • How should it be cared for?A:The product is machine washable, and the description also notes machine wash cold and hang dry. This information is AI generated Safety & compliance Seller info •Business name: Quanzhou Galaxy Era E-commerce Co., Ltd. •Business address: Room D1602, Building D, Donghai Building, No. 100 Haixing Street, Quanzhou, Fujian, China"
+      }
+    },
+    "P2": {
+      "handle": "men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1",
+      "httpStatus": 200,
+      "found": true,
+      "errors": null,
+      "node": {
+        "id": "gid://shopify/Product/15454998298857",
+        "title": "Men's Cotton Blend Hoodie Long Sleeve Regular Fit",
+        "handle": "men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1",
+        "status": "ACTIVE",
+        "publishedAt": "2026-11-06T04:06:11Z",
+        "onlineStoreUrl": "https://wardrobeclear.com/products/men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1",
+        "seo": {
+          "title": "Men's Cotton Blend Hoodie Long Sleeve Regular Fit",
+          "description": "Men's Cotton Blend Hoodie Long Sleeve Regular Fit"
+        },
+        "options": [
+          {
+            "name": "Color:",
+            "values": [
+              "Light gray+Dark gray+Black",
+              "Black+Light gray+Light blue",
+              "Black+Light gray+Beige",
+              "Black+Light gray+Light Ash Gray",
+              "Black+Rose red+Dark gray",
+              "Black+Light gray+Rose red",
+              "Black+Light Ash Gray+Dark gray",
+              "Black+Light Gray+Cream",
+              "Black+Light Gray+Dark blue",
+              "Light Ash Gray+Light Gray+Beige",
+              "Light Ash Gray+Light Gray+Dark blue",
+              "Light Ash Gray+Light Gray+Cream",
+              "Light Ash Gray+Light Gray+Light blue",
+              "Light Ash Gray+Light Gray+Rose red",
+              "Light Ash Gray+Light Gray+Dark gray",
+              "Light Ash Gray+Light blue+Rose red",
+              "Cream+Light blue+Rose red",
+              "Cream+Light gray+Rose red",
+              "Cream+Light gray+Light blue",
+              "Cream+Light gray+Dark blue",
+              "Cream+Light gray+Dark gray",
+              "Dark gray+Light blue+Rose red"
+            ]
+          },
+          {
+            "name": "Size:",
+            "values": [
+              "XS",
+              "S",
+              "M",
+              "L",
+              "XL",
+              "2XL"
+            ]
+          }
+        ],
+        "variantsCount": {
+          "count": 132
+        },
+        "totalInventory": 132000,
+        "variants": {
+          "nodes": [
+            {
+              "id": "gid://shopify/ProductVariant/67879833338089",
+              "title": "Light gray+Dark gray+Black / XS",
+              "price": "19.99",
+              "compareAtPrice": "0.00",
+              "availableForSale": true,
+              "inventoryQuantity": 1000,
+              "selectedOptions": [
+                {
+                  "name": "Color:",
+                  "value": "Light gray+Dark gray+Black"
+                },
+                {
+                  "name": "Size:",
+                  "value": "XS"
+                }
+              ]
+            },
+            {
+              "id": "gid://shopify/ProductVariant/67879833370857",
+              "title": "Light gray+Dark gray+Black / S",
+              "price": "19.99",
+              "compareAtPrice": "0.00",
+              "availableForSale": true,
+              "inventoryQuantity": 1000,
+              "selectedOptions": [
+                {
+                  "name": "Color:",
+                  "value": "Light gray+Dark gray+Black"
+                },
+                {
+                  "name": "Size:",
+                  "value": "S"
+                }
+              ]
+            },
+            {
+              "id": "gid://shopify/ProductVariant/67879833403625",
+              "title": "Light gray+Dark gray+Black / M",
+              "price": "19.99",
+              "compareAtPrice": "0.00",
+              "availableForSale": true,
+              "inventoryQuantity": 1000,
+              "selectedOptions": [
+                {
+                  "name": "Color:",
+                  "value": "Light gray+Dark gray+Black"
+                },
+                {
+                  "name": "Size:",
+                  "value": "M"
+                }
+              ]
+            },
+            {
+              "id": "gid://shopify/ProductVariant/67879833436393",
+              "title": "Light gray+Dark gray+Black / L",
+              "price": "19.99",
+              "compareAtPrice": "0.00",
+              "availableForSale": true,
+              "inventoryQuantity": 1000,
+              "selectedOptions": [
+                {
+                  "name": "Color:",
+                  "value": "Light gray+Dark gray+Black"
+                },
+                {
+                  "name": "Size:",
+                  "value": "L"
+                }
+              ]
+            },
+            {
+              "id": "gid://shopify/ProductVariant/67879833469161",
+              "title": "Light gray+Dark gray+Black / XL",
+              "price": "19.99",
+              "compareAtPrice": "0.00",
+              "availableForSale": true,
+              "inventoryQuantity": 1000,
+              "selectedOptions": [
+                {
+                  "name": "Color:",
+                  "value": "Light gray+Dark gray+Black"
+                },
+                {
+                  "name": "Size:",
+                  "value": "XL"
+                }
+              ]
+            }
+          ]
+        },
+        "images": {
+          "nodes": [
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/e749a6f1ac6a29b0c49a3c49d1ad5232.webp?v=1793937977",
+              "altText": "",
+              "width": 600,
+              "height": 800
+            },
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/213d0f05075933d499edc6fffbefbe93.webp?v=1793937977",
+              "altText": "",
+              "width": 600,
+              "height": 800
+            },
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/528ee3aa77007f6cc3e9114eb1af0722.webp?v=1793937977",
+              "altText": "",
+              "width": 600,
+              "height": 800
+            }
+          ]
+        },
+        "metafields": {
+          "nodes": [
+            {
+              "namespace": "global",
+              "key": "title_tag",
+              "type": "string",
+              "value": "Men's Cotton Blend Hoodie Long Sleeve Regular Fit"
+            },
+            {
+              "namespace": "global",
+              "key": "description_tag",
+              "type": "string",
+              "value": "Men's Cotton Blend Hoodie Long Sleeve Regular Fit"
+            }
+          ]
+        },
+        "descriptionHtml": "<spz-accordion animate=\"\" class=\"product-desc-container lg:page-container i-spzhtml-layout-container\" data-full-width=\"true\" i-spzhtml-layout=\"container\" layout=\"container\"><section class=\"relative\" expanded=\"\"><div class=\"product-desc-item-header flex items-center justify-between\"><h3 class=\"m-0 mr-4 font-semibold leading-1.25 body-base lg:body-plus-2\">              Description            </h3></div>\n<div class=\"product-desc-item-content mce-content\">\n<p> </p>\n<p><span style=\"font-size: 18px;\">About this product</span></p>\n<div>\n<div><span style=\"font-size: 18px;\">Highlights：</span></div>\n<div><div>\n<div>\n<span style=\"font-size: 16px;\">•</span><span style=\"font-size: 16px;\">Soft cotton blend for all-day comfort.</span>\n</div>\n<div><span style=\"font-size: 16px;\">• Regular fit ensures a relaxed, stylish look.</span></div>\n<div><span style=\"font-size: 16px;\">• Machine washable—easy care for busy lifestyles.</span></div>\n<div><span style=\"font-size: 16px;\">• Ideal for casual outings and urban street style.</span></div>\n<div><span style=\"font-size: 16px;\">• Durable construction withstands everyday wear.</span></div>\n</div></div>\n</div>\n<div>\n<div> </div>\n<div><span style=\"font-size: 18px;\">Details：</span></div>\n<div>\n<table><tbody>\n<tr style=\"border-bottom: 1px solid var(--tux-v2-color-ui-shape-neutral-4);\">\n<td><span style=\"font-size: 16px;\">Dangerous Goods Or Hazardous Materials</span></td>\n<td><span style=\"font-size: 16px;\">No</span></td>\n</tr>\n<tr style=\"border-bottom: 1px solid var(--tux-v2-color-ui-shape-neutral-4);\">\n<td><span style=\"font-size: 16px;\">Clothing Length</span></td>\n<td><span style=\"font-size: 16px;\">Long</span></td>\n</tr>\n<tr style=\"border-bottom: 1px solid var(--tux-v2-color-ui-shape-neutral-4);\">\n<td><span style=\"font-size: 16px;\">Sleeve Length</span></td>\n<td><span style=\"font-size: 16px;\">Long Sleeve</span></td>\n</tr>\n<tr style=\"border-bottom: 1px solid var(--tux-v2-color-ui-shape-neutral-4);\">\n<td><span style=\"font-size: 16px;\">Washing Instructions</span></td>\n<td><span style=\"font-size: 16px;\">Machine Washable</span></td>\n</tr>\n<tr style=\"border-bottom: 1px solid var(--tux-v2-color-ui-shape-neutral-4);\">\n<td><span style=\"font-size: 16px;\">Top Length</span></td>\n<td><span style=\"font-size: 16px;\">Medium</span></td>\n</tr>\n<tr style=\"border-bottom: \">\n<td><span style=\"font-size: 16px;\">Weaving Method</span></td>\n<td><span style=\"font-size: 16px;\">Woven</span></td>\n</tr>\n</tbody></table>\n<div>\n<img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"720\" i-spzhtml-layout=\"intrinsic\" layout=\"intrinsic\" src=\"https://img.staticdj.com/e73a3c7d52fa093097f0c71bb5385555.jpeg\" style=\"aspect-ratio: 1.336111111111111;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"962\"><i-spzhtml-sizer class=\"i-spzhtml-sizer\" slot=\"i-spzhtml-svc\"><img alt=\"\" aria-hidden=\"true\" class=\"i-spzhtml-intrinsic-sizer\" role=\"presentation\" src='data:image/svg+xml;charset=utf-8,&lt;svg%20height=\"720px\"%20width=\"962px\"%20xmlns=\"http://www.w3.org/2000/svg\"%20version=\"1.1\"/&gt;'></i-spzhtml-sizer>\n</div>\n</div>\n</div>\n<div>\n<div style=\"font-size: 16px;\">Men's Hoodie Overview 📌</div>\n<div style=\"font-size: 16px;\">This men's hoodie is crafted from a cotton blend, ensuring softness and breathability. It features long sleeves and a regular fit, making it perfect for everyday wear. The hoodie is durable and machine washable, offering convenience for casual outings. Ideal for urban street wear, it combines comfort with style.</div>\n<div style=\"font-size: 16px;\">Key Features 🌟</div>\n<div style=\"font-size: 16px;\">·Material: 50% cotton, 50% polyester fiber,Fabric weight 280g</div>\n<div style=\"font-size: 16px;\">·Fit: Regular fit for comfortable wear.</div>\n<div style=\"font-size: 16px;\">·Care: Machine washable for easy maintenance.</div>\n<div style=\"font-size: 16px;\">·Usage: Suitable for casual outings and urban street wear.</div>\n<div style=\"font-size: 16px;\">Versatility and Comfort 🛍️</div>\n<div style=\"font-size: 16px;\">This hoodie is versatile, suitable for various casual occasions. Its long sleeves and regular fit provide comfort throughout the day. The cotton blend ensures breathability, making it a great choice for everyday wear. Perfect for urban street wear, it adds a stylish touch to your outfit.</div>\n<img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"1237\" layout=\"intrinsic\" src=\"https://img.staticdj.com/ef8b1f47ee40263cd8a3e683a917dfc4.jpeg\" style=\"aspect-ratio: 0.6467259498787389;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"1060\" layout=\"intrinsic\" src=\"https://img.staticdj.com/00d951c71409c1dc17315e633d726a90.jpeg\" style=\"aspect-ratio: 0.7547169811320755;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"1238\" layout=\"intrinsic\" src=\"https://img.staticdj.com/2eb7e97d7d6f48dbf880feb20474b68a.jpeg\" style=\"aspect-ratio: 0.6462035541195477;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"750\" layout=\"intrinsic\" src=\"https://img.staticdj.com/2d6ad31f25aa34bc1f9b08dfdd7a3148.jpeg\" style=\"aspect-ratio: 1.0666666666666667;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"1519\" layout=\"intrinsic\" src=\"https://img.staticdj.com/7269697e8cc8cdc3c5a6563bd50721aa.jpeg\" style=\"aspect-ratio: 0.5266622778143516;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"1440\" layout=\"intrinsic\" src=\"https://img.staticdj.com/aedf9a1d7bd1fd2916239bcc0f63f520.jpeg\" style=\"aspect-ratio: 0.5555555555555556;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"1564\" layout=\"intrinsic\" src=\"https://img.staticdj.com/dfa5c92a91c2e585bab602f668933fc6.jpeg\" style=\"aspect-ratio: 0.5115089514066496;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"1020\" layout=\"intrinsic\" src=\"https://img.staticdj.com/57c4a15cc9ea8a0d7f42d43df0980884.jpeg\" style=\"aspect-ratio: 0.7843137254901961;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"781\" layout=\"intrinsic\" src=\"https://img.staticdj.com/6e36d22143273af3c0fd7f3fc058105e.jpeg\" style=\"aspect-ratio: 1.0243277848911652;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"1902\" layout=\"intrinsic\" src=\"https://img.staticdj.com/9886c3d62a856ad46f506e8a1bce4a67.jpeg\" style=\"aspect-ratio: 0.4206098843322818;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"1166\" layout=\"intrinsic\" src=\"https://img.staticdj.com/925e0ee27568e73bcdfce640db11d9dd.jpeg\" style=\"aspect-ratio: 0.6861063464837049;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"848\" layout=\"intrinsic\" src=\"https://img.staticdj.com/f60e6132751b378b63ae3856fbea5ac5.jpeg\" style=\"aspect-ratio: 0.9433962264150944;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"842\" layout=\"intrinsic\" src=\"https://img.staticdj.com/c5fa6df4de39f973db94ca43bb871282.jpeg\" style=\"aspect-ratio: 0.9501187648456056;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"845\" layout=\"intrinsic\" src=\"https://img.staticdj.com/8c688355eef7bed32eb13385f665ba26.jpeg\" style=\"aspect-ratio: 0.9467455621301775;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"852\" layout=\"intrinsic\" src=\"https://img.staticdj.com/3835e826e91f87cdcdc693d54e8a73c3.jpeg\" style=\"aspect-ratio: 0.9389671361502347;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"842\" layout=\"intrinsic\" src=\"https://img.staticdj.com/b77ea7176d72a50a1ed9fd382faad4e8.jpeg\" style=\"aspect-ratio: 0.9501187648456056;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"842\" layout=\"intrinsic\" src=\"https://img.staticdj.com/2e438ade9817c04444db5287ee4e3858.jpeg\" style=\"aspect-ratio: 0.9501187648456056;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\"><img alt=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"842\" layout=\"intrinsic\" src=\"https://img.staticdj.com/2c7b5430b2203a2991c779c20792abbb.jpeg\" style=\"aspect-ratio: 0.9501187648456056;\" title=\"Men's Hoodie Cotton Blend Long Sleeve Pullover Regular Fit Soft Breathable Durable Everyday Comfort Machine Washable Casual Outdoor Urban Street Wear Black Beige\" width=\"800\">\n</div>\n<div>\n<div>\n<span style=\"font-size: 18px;\">Introduction</span><div> </div>\n</div>\n<div><div style=\"font-size: 16px;\">Looking for the perfect hoodie to elevate your casual wardrobe? This men's cotton blend pullover is your go-to for everyday comfort! With its soft and breathable fabric, you'll feel great whether you're lounging at home or out on the town. The regular fit offers a relaxed look that pairs perfectly with jeans or joggers, making it versatile for any occasion. Plus, it's machine washable, so you can easily keep it fresh and clean without any hassle. You'll love the structured hood that maintains its shape, and the reinforced pocket edges add extra durability for your essentials. Whether you're hitting the streets or just hanging out, this hoodie brings together style and functionality. Grab yours today and experience the comfort for yourself!</div></div>\n</div>\n<div>\n<div> </div>\n<div>\n<span style=\"font-size: 18px;\">Question and answer</span><div> </div>\n</div>\n<div>\n<span style=\"font-size: 16px;\">Q:Is this hoodie machine washable?</span><div>\n<div style=\"font-size: 16px;\">A: Yes, it's machine washable for easy maintenance!</div>\n<div style=\"font-size: 16px;\">Q: What occasions is this hoodie suitable for?</div>\n<div style=\"font-size: 16px;\">A: Perfect for casual outings and urban street wear.</div>\n</div>\n</div>\n</div>\n</div></section></spz-accordion>",
+        "description": "Description About this product Highlights： •Soft cotton blend for all-day comfort. • Regular fit ensures a relaxed, stylish look. • Machine washable—easy care for busy lifestyles. • Ideal for casual outings and urban street style. • Durable construction withstands everyday wear. Details： Dangerous Goods Or Hazardous Materials No Clothing Length Long Sleeve Length Long Sleeve Washing Instructions Machine Washable Top Length Medium Weaving Method Woven Men's Hoodie Overview 📌 This men's hoodie is crafted from a cotton blend, ensuring softness and breathability. It features long sleeves and a regular fit, making it perfect for everyday wear. The hoodie is durable and machine washable, offering convenience for casual outings. Ideal for urban street wear, it combines comfort with style. Key Features 🌟 ·Material: 50% cotton, 50% polyester fiber,Fabric weight 280g ·Fit: Regular fit for comfortable wear. ·Care: Machine washable for easy maintenance. ·Usage: Suitable for casual outings and urban street wear. Versatility and Comfort 🛍️ This hoodie is versatile, suitable for various casual occasions. Its long sleeves and regular fit provide comfort throughout the day. The cotton blend ensures breathability, making it a great choice for everyday wear. Perfect for urban street wear, it adds a stylish touch to your outfit. Introduction Looking for the perfect hoodie to elevate your casual wardrobe? This men's cotton blend pullover is your go-to for everyday comfort! With its soft and breathable fabric, you'll feel great whether you're lounging at home or out on the town. The regular fit offers a relaxed look that pairs perfectly with jeans or joggers, making it versatile for any occasion. Plus, it's machine washable, so you can easily keep it fresh and clean without any hassle. You'll love the structured hood that maintains its shape, and the reinforced pocket edges add extra durability for your essentials. Whether you're hitting the streets or just hanging out, this hoodie brings together style and functionality. Grab yours today and experience the comfort for yourself! Question and answer Q:Is this hoodie machine washable? A: Yes, it's machine washable for easy maintenance! Q: What occasions is this hoodie suitable for? A: Perfect for casual outings and urban street wear."
+      }
+    },
+    "P3": {
+      "handle": "5-packoversized-unisex-vintage-heavyweight-cotton-t-shirts-2196492748344",
+      "httpStatus": 200,
+      "found": true,
+      "errors": null,
+      "node": {
+        "id": "gid://shopify/Product/15454997807337",
+        "title": "Oversized Unisex Vintage Heavyweight Cotton T-Shirts",
+        "handle": "5-packoversized-unisex-vintage-heavyweight-cotton-t-shirts-2196492748344",
+        "status": "ACTIVE",
+        "publishedAt": "2026-11-06T04:05:59Z",
+        "onlineStoreUrl": "https://wardrobeclear.com/products/5-packoversized-unisex-vintage-heavyweight-cotton-t-shirts-2196492748344",
+        "seo": {
+          "title": "Oversized Unisex Vintage Heavyweight Cotton T-Shirts",
+          "description": "Oversized Unisex Vintage Heavyweight Cotton T-Shirts"
+        },
+        "options": [
+          {
+            "name": "Size",
+            "values": [
+              "Grey+coffee+apricot+purple+rose",
+              "Grey+coffee+apricot+purple+blue",
+              "Black+grey+coffee+apricot+blue",
+              "Grey+coffee+apricot+purple+green",
+              "Black+grey+coffee+apricot+purple",
+              "Rose+purple+blue+green+apricot",
+              "Apricot+grey+army Green+purple+rose",
+              "Black+grey+coffee+apricot+army Green",
+              "Grey+coffee+apricot+purple+army Green",
+              "Black+grey+coffee+apricot+rose",
+              "Black+grey+coffee+apricot+green"
+            ]
+          },
+          {
+            "name": "Color",
+            "values": [
+              "Small",
+              "Medium",
+              "Large",
+              "X-Large",
+              "XX-Large"
+            ]
+          }
+        ],
+        "variantsCount": {
+          "count": 55
+        },
+        "totalInventory": 55000,
+        "variants": {
+          "nodes": [
+            {
+              "id": "gid://shopify/ProductVariant/67879822655721",
+              "title": "Grey+coffee+apricot+purple+rose / Small",
+              "price": "19.99",
+              "compareAtPrice": "45.99",
+              "availableForSale": true,
+              "inventoryQuantity": 1000,
+              "selectedOptions": [
+                {
+                  "name": "Size",
+                  "value": "Grey+coffee+apricot+purple+rose"
+                },
+                {
+                  "name": "Color",
+                  "value": "Small"
+                }
+              ]
+            },
+            {
+              "id": "gid://shopify/ProductVariant/67879822688489",
+              "title": "Grey+coffee+apricot+purple+rose / Medium",
+              "price": "19.99",
+              "compareAtPrice": "45.99",
+              "availableForSale": true,
+              "inventoryQuantity": 1000,
+              "selectedOptions": [
+                {
+                  "name": "Size",
+                  "value": "Grey+coffee+apricot+purple+rose"
+                },
+                {
+                  "name": "Color",
+                  "value": "Medium"
+                }
+              ]
+            },
+            {
+              "id": "gid://shopify/ProductVariant/67879822721257",
+              "title": "Grey+coffee+apricot+purple+rose / Large",
+              "price": "19.99",
+              "compareAtPrice": "45.99",
+              "availableForSale": true,
+              "inventoryQuantity": 1000,
+              "selectedOptions": [
+                {
+                  "name": "Size",
+                  "value": "Grey+coffee+apricot+purple+rose"
+                },
+                {
+                  "name": "Color",
+                  "value": "Large"
+                }
+              ]
+            },
+            {
+              "id": "gid://shopify/ProductVariant/67879822754025",
+              "title": "Grey+coffee+apricot+purple+rose / X-Large",
+              "price": "19.99",
+              "compareAtPrice": "45.99",
+              "availableForSale": true,
+              "inventoryQuantity": 1000,
+              "selectedOptions": [
+                {
+                  "name": "Size",
+                  "value": "Grey+coffee+apricot+purple+rose"
+                },
+                {
+                  "name": "Color",
+                  "value": "X-Large"
+                }
+              ]
+            },
+            {
+              "id": "gid://shopify/ProductVariant/67879822786793",
+              "title": "Grey+coffee+apricot+purple+rose / XX-Large",
+              "price": "19.99",
+              "compareAtPrice": "45.99",
+              "availableForSale": true,
+              "inventoryQuantity": 1000,
+              "selectedOptions": [
+                {
+                  "name": "Size",
+                  "value": "Grey+coffee+apricot+purple+rose"
+                },
+                {
+                  "name": "Color",
+                  "value": "XX-Large"
+                }
+              ]
+            }
+          ]
+        },
+        "images": {
+          "nodes": [
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/23d1f8efbe00aa7b70277c5fb55ca1ec.jpg?v=1793937962",
+              "altText": "",
+              "width": 754,
+              "height": 749
+            },
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/6b579eaf32afeeb09ca1b2cd8c739c5e.jpg?v=1793937962",
+              "altText": "",
+              "width": 748,
+              "height": 747
+            },
+            {
+              "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/7d5f705c7c080aa2dffe8ef4962a8e77.webp?v=1793937962",
+              "altText": "",
+              "width": 772,
+              "height": 764
+            }
+          ]
+        },
+        "metafields": {
+          "nodes": [
+            {
+              "namespace": "global",
+              "key": "title_tag",
+              "type": "string",
+              "value": "Oversized Unisex Vintage Heavyweight Cotton T-Shirts"
+            },
+            {
+              "namespace": "global",
+              "key": "description_tag",
+              "type": "string",
+              "value": "Oversized Unisex Vintage Heavyweight Cotton T-Shirts"
+            }
+          ]
+        },
+        "descriptionHtml": "<spz-accordion animate=\"\" class=\"product-desc-container lg:page-container i-spzhtml-layout-container\" data-full-width=\"true\" i-spzhtml-layout=\"container\" layout=\"container\"><section class=\"relative\" expanded=\"\"><div class=\"product-desc-item-header flex items-center justify-between\"><h3 class=\"m-0 mr-4 font-semibold leading-1.25 body-base lg:body-plus-2\">              Description            </h3></div>\n<div class=\"product-desc-item-content mce-content\"><div class=\"product-details\" style=\"color:#585858;\">\n<p><strong><span style=\"font-size: 20px;\">About this item</span></strong></p>\n<div data-a-expander-collapsed-height=\"400\" data-a-expander-name=\"productFactsDesktopExpander\" id=\"productFactsDesktopExpander\"><div data-expanded=\"false\">\n<ul>\n<li>Soft and Comfortable: Made from 100% premium cotton, our heavy cotton t-shirt feels ultra-soft and comfortable against your skin.          </li>\n<li>Design：Vintage style,y2k, Classic vintage faded color oversized cotton women t-shirt will make you stand out from the crowd.          </li>\n<li>Match &amp; Occasion: It's a versatile piece that looks great with shorts, jeans, or sweatpants. suitable for all seasons spring, summer, fall, and winter. Fashion Workout T Shirts          Athletic is great for daily wear, street, home, workout, going out, date, club, vocation, shopping, gym,Hip-hop, Parkour, to the beach, or to any casual outing and so on.          </li>\n<li>Long-lasting: Made from heavy-duty cotton, our t-shirt is designed to withstand repeated washings and wearings. It won't shrink, fade, or lose its shape over time.          </li>\n<li>Perfect Surprise:Our Athletic Cotton Acid Washed is a great for any occasion. Give it to your Girlfriend, Mom,Christmas, or any other special occasion.          </li>\n</ul>\n<p><strong><span style=\"font-size: 20px;\">Size Chart</span></strong></p>\n<table border=\"1\" style=\"border-collapse: collapse; width: 100%; height: 110px;\"><tbody>\n<tr style=\"height: 22px;\">\n<td style=\"width: 16.6667%; height: 22px;\">                Size(cm)              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                S              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                M              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                L              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                XL              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                XXL              </td>\n</tr>\n<tr style=\"height: 22px;\">\n<td style=\"width: 16.6667%; height: 22px;\">                Shoulder              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                46              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                52              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                54              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                56              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                58              </td>\n</tr>\n<tr style=\"height: 22px;\">\n<td style=\"width: 16.6667%; height: 22px;\">                Bust              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                100              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                104              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                108              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                116              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                120              </td>\n</tr>\n<tr style=\"height: 22px;\">\n<td style=\"width: 16.6667%; height: 22px;\">                Length              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                69              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                69              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                73              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                74              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                79              </td>\n</tr>\n<tr style=\"height: 22px;\">\n<td style=\"width: 16.6667%; height: 22px;\">                Sleeve              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                20              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                20              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                21              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                22              </td>\n<td style=\"width: 16.6667%; height: 22px;\">                23              </td>\n</tr>\n</tbody></table>\n</div></div>\n<div><div>\n<div><div>\n<div><div><div id=\"cb4a2c33-8a82-41eb-ab11-c001ec1d6330\" style=\"width: 100%; height: 100%;\"><div data-csa-c-component=\"aplus-vse-video-widget\" data-csa-c-content-id=\"amzn1.vse.video.04b8ba31e357437fb00eb80e8f728763\" data-csa-c-cs-type=\"vse\" data-csa-c-painter=\"vse-player\" data-csa-c-slot-id=\"aplus-ive-player\" data-csa-c-type=\"widget\" data-csa-op-log-render=\"\"><h1>                      Cotton tshirts                    </h1></div></div></div></div>\n<div><p>                The fabric is soft and breathable, perfect for hot weather. The loose fit gives it a relaxed and easy going feel. The vintage look is stylish and easy to pair with jeans or leggings.              </p></div>\n</div></div>\n<div><div><div><div>                Love these shirts. They are a little stretchy and not thin. They feel so good on are very comfortable.              </div></div></div></div>\n<div><div>\n<div><div>\n<img alt=\"Vintage Tee\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"600\" i-spzhtml-layout=\"intrinsic\" layout=\"intrinsic\" src=\"https://img.staticdj.com/eb62faac705129aa7dc1eec1684d52f9.jpeg\" width=\"1464\"><i-spzhtml-sizer class=\"i-spzhtml-sizer\" slot=\"i-spzhtml-svc\"><img alt=\"\" aria-hidden=\"true\" class=\"i-spzhtml-intrinsic-sizer\" role=\"presentation\" src='data:image/svg+xml;charset=utf-8,&lt;svg%20height=\"600px\"%20width=\"1464px\"%20xmlns=\"http://www.w3.org/2000/svg\"%20version=\"1.1\"/&gt;'></i-spzhtml-sizer>\n</div></div>\n<div><p>                Material:This vintage solid tees for women are made of 100% cotton，soft cotton, comfortable fabric that can keep you comfortable all day long.              </p></div>\n</div></div>\n<div><div><div>\n<div>                WORKOUT TOPS                <h3>                  Oversized T-shirt Washed Vintage                </h3>\n<p>                  The basic baggy tees for teen girls and women are super versatile and can be worn with any bottoms（Especially sweatpants and jeans）                </p>\n</div>\n<div><img alt=\"women tees\" auto-fit=\"\" class=\"i-spzhtml-layout-intrinsic i-spzhtml-layout-size-defined\" height=\"600\" layout=\"intrinsic\" src=\"https://img.staticdj.com/069a9f3c385257fd1f43211fbc219845.jpeg\" width=\"800\"></div>\n</div></div></div>\n<div><div><div data-faq-block=\"5\"><ul>\n<li id=\"faq-qa-pair-0\">\n<p><span aria-controls=\"faq-0\" aria-expanded=\"false\" data-faq-question=\"\" role=\"button\" tabindex=\"0\">What Style T-Shirt</span></p>\n<p>                    Vintage, Y2K, Athleisure                  </p>\n</li>\n<li id=\"faq-qa-pair-1\">\n<p><span aria-controls=\"faq-1\" aria-expanded=\"false\" data-faq-question=\"\" role=\"button\" tabindex=\"0\">Does the color fade</span></p>\n<p>                    NO,It won't shrink, fade, or lose its shape over time.                  </p>\n</li>\n</ul></div></div></div>\n</div></div>\n</div></div></section></spz-accordion>",
+        "description": "Description About this item Soft and Comfortable: Made from 100% premium cotton, our heavy cotton t-shirt feels ultra-soft and comfortable against your skin. Design：Vintage style,y2k, Classic vintage faded color oversized cotton women t-shirt will make you stand out from the crowd. Match & Occasion: It's a versatile piece that looks great with shorts, jeans, or sweatpants. suitable for all seasons spring, summer, fall, and winter. Fashion Workout T Shirts Athletic is great for daily wear, street, home, workout, going out, date, club, vocation, shopping, gym,Hip-hop, Parkour, to the beach, or to any casual outing and so on. Long-lasting: Made from heavy-duty cotton, our t-shirt is designed to withstand repeated washings and wearings. It won't shrink, fade, or lose its shape over time. Perfect Surprise:Our Athletic Cotton Acid Washed is a great for any occasion. Give it to your Girlfriend, Mom,Christmas, or any other special occasion. Size Chart Size(cm) S M L XL XXL Shoulder 46 52 54 56 58 Bust 100 104 108 116 120 Length 69 69 73 74 79 Sleeve 20 20 21 22 23 Cotton tshirts The fabric is soft and breathable, perfect for hot weather. The loose fit gives it a relaxed and easy going feel. The vintage look is stylish and easy to pair with jeans or leggings. Love these shirts. They are a little stretchy and not thin. They feel so good on are very comfortable. Material:This vintage solid tees for women are made of 100% cotton，soft cotton, comfortable fabric that can keep you comfortable all day long. WORKOUT TOPS Oversized T-shirt Washed Vintage The basic baggy tees for teen girls and women are super versatile and can be worn with any bottoms（Especially sweatpants and jeans） What Style T-Shirt Vintage, Y2K, Athleisure Does the color fade NO,It won't shrink, fade, or lose its shape over time."
+      }
+    }
+  }
+}

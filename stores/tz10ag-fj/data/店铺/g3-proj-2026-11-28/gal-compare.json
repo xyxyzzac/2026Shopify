@@ -1,0 +1,294 @@
+{
+ "src": [
+  {
+   "i": 1,
+   "name": "merryglow-gift-box-moon.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "bytes": 159564,
+   "ahash": "0101111101000111010000110100001100110010001101100000011000000000"
+  },
+  {
+   "i": 2,
+   "name": "merryglow-magic-moves.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "bytes": 253360,
+   "ahash": "0000110000001111000000100000011100010111001111100001011000000010"
+  },
+  {
+   "i": 3,
+   "name": "merryglow-every-night.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "bytes": 178398,
+   "ahash": "0001100000011001001111100001110000000000000110000011100001111110"
+  },
+  {
+   "i": 4,
+   "name": "merryglow-projector-wall.webp",
+   "size": [
+    705,
+    711
+   ],
+   "bytes": 122842,
+   "ahash": "0011001111111110111111001101100011111000001110000001100000000000"
+  },
+  {
+   "i": 5,
+   "name": "merryglow-360-adjustable.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "bytes": 89963,
+   "ahash": "1100111111110011101100011011100110110001101100011011111111111111"
+  },
+  {
+   "i": 6,
+   "name": "merryglow-unboxing.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "bytes": 191363,
+   "ahash": "0000000010000000000000100001111110111100100111111110011100000111"
+  },
+  {
+   "i": 7,
+   "name": "merryglow-bundle.webp",
+   "size": [
+    1024,
+    1024
+   ],
+   "bytes": 197100,
+   "ahash": "1111111100100001110000000010100011111000111111000101110000010000"
+  },
+  {
+   "i": 8,
+   "name": "merryglow-projector-box.webp",
+   "size": [
+    1116,
+    2000
+   ],
+   "bytes": 238867,
+   "ahash": "1111111111111111100000010000000001111001001100110000001100000000"
+  },
+  {
+   "i": 9,
+   "name": "merryglow-projector-every-night.webp",
+   "size": [
+    900,
+    900
+   ],
+   "bytes": 167586,
+   "ahash": "0001100000011000001111100001110000000000000110000001100000011000"
+  },
+  {
+   "i": 10,
+   "name": "merryglow-projector-features.webp",
+   "size": [
+    900,
+    900
+   ],
+   "bytes": 235053,
+   "ahash": "0000110000001111000000100000011100010111001111100001111000000110"
+  },
+  {
+   "i": 11,
+   "name": "merryglow-projector-360-base.webp",
+   "size": [
+    1500,
+    1500
+   ],
+   "bytes": 188737,
+   "ahash": "1111110011000000011111100011111000110111001100011011111111111111"
+  }
+ ],
+ "ours": [
+  {
+   "i": 1,
+   "name": "b2-merryglow-christmas-sky-projector-220307684601-pos1.png?v=1795725361",
+   "size": [
+    1536,
+    1536
+   ],
+   "ahash": "0101111101000111010000110100001100110010001101100000011000000000"
+  },
+  {
+   "i": 2,
+   "name": "b2-merryglow-christmas-sky-projector-220307684601-pos2.png?v=1795747140",
+   "size": [
+    1536,
+    1536
+   ],
+   "ahash": "0101111101000111010000110100001100110000001101100000011000000000"
+  },
+  {
+   "i": 3,
+   "name": "b2-merryglow-christmas-sky-projector-220307684601-pos3.png?v=1795747150",
+   "size": [
+    1254,
+    1254
+   ],
+   "ahash": "0000111100001111000000110000010100010111001111100001011000000010"
+  },
+  {
+   "i": 4,
+   "name": "b2-merryglow-christmas-sky-projector-220307684601-pos4.png?v=1795747165",
+   "size": [
+    1536,
+    1536
+   ],
+   "ahash": "0001100000011000001111100000110000000000000110000011110001111110"
+  },
+  {
+   "i": 5,
+   "name": "merryglow-projector-wall.webp?v=1794037070",
+   "size": [
+    705,
+    711
+   ],
+   "ahash": "0011001111111110111111001101100011111000001110000001100000000000"
+  },
+  {
+   "i": 6,
+   "name": "merryglow-360-adjustable.webp?v=1794037070",
+   "size": [
+    1024,
+    1024
+   ],
+   "ahash": "1100111111110011101100011011100110110001101100011011111111111111"
+  },
+  {
+   "i": 7,
+   "name": "b2-merryglow-christmas-sky-projector-220307684601-pos7.png?v=1795747179",
+   "size": [
+    1254,
+    1254
+   ],
+   "ahash": "0000000010000000000000100011111110101101100011111010011100101111"
+  },
+  {
+   "i": 8,
+   "name": "b2-merryglow-christmas-sky-projector-220307684601-pos8.png?v=1795747192",
+   "size": [
+    1254,
+    1254
+   ],
+   "ahash": "1111111100100001110000000010100011111000111111000101110000010000"
+  },
+  {
+   "i": 9,
+   "name": "b2-merryglow-christmas-sky-projector-220307684601-pos9.png?v=1795747210",
+   "size": [
+    1536,
+    1536
+   ],
+   "ahash": "1110111110000001100100000010000000111011001110111000001100000011"
+  },
+  {
+   "i": 10,
+   "name": "b2-merryglow-christmas-sky-projector-220307684601-pos11.png?v=1795747220",
+   "size": [
+    1536,
+    1536
+   ],
+   "ahash": "0000110000001111000000100000011100010111001111100001111000000110"
+  },
+  {
+   "i": 11,
+   "name": "b2-merryglow-christmas-sky-projector-220307684601-pos12.png?v=1795747232",
+   "size": [
+    1536,
+    1536
+   ],
+   "ahash": "1111110011000000011111000011111000110011001100011011111111111111"
+  }
+ ],
+ "match": [
+  {
+   "src": 1,
+   "srcName": "merryglow-gift-box-moon.webp",
+   "best": 1,
+   "dist": 0,
+   "second": 1
+  },
+  {
+   "src": 2,
+   "srcName": "merryglow-magic-moves.webp",
+   "best": 10,
+   "dist": 2,
+   "second": 4
+  },
+  {
+   "src": 3,
+   "srcName": "merryglow-every-night.webp",
+   "best": 4,
+   "dist": 3,
+   "second": 26
+  },
+  {
+   "src": 4,
+   "srcName": "merryglow-projector-wall.webp",
+   "best": 5,
+   "dist": 0,
+   "second": 25
+  },
+  {
+   "src": 5,
+   "srcName": "merryglow-360-adjustable.webp",
+   "best": 6,
+   "dist": 0,
+   "second": 20
+  },
+  {
+   "src": 6,
+   "srcName": "merryglow-unboxing.webp",
+   "best": 7,
+   "dist": 7,
+   "second": 24
+  },
+  {
+   "src": 7,
+   "srcName": "merryglow-bundle.webp",
+   "best": 8,
+   "dist": 0,
+   "second": 25
+  },
+  {
+   "src": 8,
+   "srcName": "merryglow-projector-box.webp",
+   "best": 9,
+   "dist": 16,
+   "second": 19
+  },
+  {
+   "src": 9,
+   "srcName": "merryglow-projector-every-night.webp",
+   "best": 4,
+   "dist": 7,
+   "second": 23
+  },
+  {
+   "src": 10,
+   "srcName": "merryglow-projector-features.webp",
+   "best": 10,
+   "dist": 0,
+   "second": 6
+  },
+  {
+   "src": 11,
+   "srcName": "merryglow-projector-360-base.webp",
+   "best": 11,
+   "dist": 2,
+   "second": 22
+  }
+ ]
+}

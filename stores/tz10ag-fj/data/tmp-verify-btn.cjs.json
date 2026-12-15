@@ -1,0 +1,35 @@
+[
+  {
+    "file": "templates/product.1to1-cam.json",
+    "len": 10438,
+    "priceVariant": [
+      "true"
+    ],
+    "wishlist": [
+      "false"
+    ],
+    "hasDashPrice": false
+  },
+  {
+    "file": "templates/product.1to1.json",
+    "len": 7805,
+    "priceVariant": [
+      "true"
+    ],
+    "wishlist": [
+      "false"
+    ],
+    "hasDashPrice": false
+  },
+  {
+    "file": "templates/product.christmas.json",
+    "len": 5136,
+    "priceVariant": [
+      "true"
+    ],
+    "wishlist": [
+      "false"
+    ],
+    "hasDashPrice": false
+  }
+]

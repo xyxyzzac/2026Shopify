@@ -1,0 +1,29 @@
+{
+  "measuredAt": "2026-11-14T19:31:52.503Z",
+  "results": [
+    {
+      "label": "WardrobeClear",
+      "shop": "xhj8pg-ir.myshopify.com",
+      "file": ".tools/secrets/store-token.json",
+      "exists": true,
+      "tokenFieldPresent": true,
+      "tokenLength": 38,
+      "httpStatus": 200,
+      "bodyHead": "{\"data\":{\"shop\":{\"name\":\"wardrobeclear\",\"myshopifyDomain\":\"xhj8pg-ir.myshopify.com\",\"currencyCode\":\"USD\"}},\"extensions\":{\"cost\":{\"requestedQueryCost\":1,\"actualQueryCost\":1,\"throttleStatus\":{\"maximumAvailable\":2000.0,\"currentlyAvailable\":1999,\"restoreRate\":100.0}}}}",
+      "graphqlErrors": null,
+      "shopName": "wardrobeclear"
+    },
+    {
+      "label": "Glomyx",
+      "shop": "tz10ag-fj.myshopify.com",
+      "file": ".tools/secrets/store-token-eu.json",
+      "exists": true,
+      "tokenFieldPresent": true,
+      "tokenLength": 38,
+      "httpStatus": 401,
+      "bodyHead": "{\"errors\":\"[API] Invalid API key or access token (unrecognized login or wrong password)\"}",
+      "graphqlErrors": "[API] Invalid API key or access token (unrecognized login or wrong password)",
+      "shopName": null
+    }
+  ]
+}

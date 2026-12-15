@@ -1,0 +1,239 @@
+{
+ "at": "2026-11-24T07:57:02.137Z",
+ "probes": {
+  "minimal": {
+   "status": 200,
+   "json": {
+    "data": {
+     "orders": {
+      "nodes": [
+       {
+        "id": "gid://shopify/Order/19032839127273",
+        "name": "#1003",
+        "createdAt": "2026-11-23T11:51:11Z",
+        "displayFinancialStatus": "PAID",
+        "displayFulfillmentStatus": "UNFULFILLED",
+        "totalPriceSet": {
+         "shopMoney": {
+          "amount": "26.98",
+          "currencyCode": "USD"
+         }
+        },
+        "lineItems": {
+         "nodes": [
+          {
+           "id": "gid://shopify/LineItem/50989221708009",
+           "name": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants - White + Rose Pink + Light Gray + Black / XXS",
+           "quantity": 1,
+           "sku": null
+          }
+         ]
+        }
+       },
+       {
+        "id": "gid://shopify/Order/19033901007081",
+        "name": "#1004",
+        "createdAt": "2026-11-23T20:57:23Z",
+        "displayFinancialStatus": "PAID",
+        "displayFulfillmentStatus": "UNFULFILLED",
+        "totalPriceSet": {
+         "shopMoney": {
+          "amount": "39.98",
+          "currencyCode": "USD"
+         }
+        },
+        "lineItems": {
+         "nodes": [
+          {
+           "id": "gid://shopify/LineItem/50991510487273",
+           "name": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants - Light gray + Light gray + Black + Dark gray / S",
+           "quantity": 1,
+           "sku": null
+          },
+          {
+           "id": "gid://shopify/LineItem/50991510520041",
+           "name": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants - Light gray + black + black + dark gray / S",
+           "quantity": 1,
+           "sku": null
+          }
+         ]
+        }
+       },
+       {
+        "id": "gid://shopify/Order/19034238353641",
+        "name": "#1005",
+        "createdAt": "2026-11-24T00:02:42Z",
+        "displayFinancialStatus": "PAID",
+        "displayFulfillmentStatus": "UNFULFILLED",
+        "totalPriceSet": {
+         "shopMoney": {
+          "amount": "26.98",
+          "currencyCode": "USD"
+         }
+        },
+        "lineItems": {
+         "nodes": [
+          {
+           "id": "gid://shopify/LineItem/50992228991209",
+           "name": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants - Light gray + black + dark gray + dark gray / S",
+           "quantity": 1,
+           "sku": null
+          }
+         ]
+        }
+       },
+       {
+        "id": "gid://shopify/Order/19034362708201",
+        "name": "#1006",
+        "createdAt": "2026-11-24T01:19:35Z",
+        "displayFinancialStatus": "PAID",
+        "displayFulfillmentStatus": "UNFULFILLED",
+        "totalPriceSet": {
+         "shopMoney": {
+          "amount": "26.98",
+          "currencyCode": "USD"
+         }
+        },
+        "lineItems": {
+         "nodes": [
+          {
+           "id": "gid://shopify/LineItem/50992494477545",
+           "name": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants - Dark gray + navy blue + light gray + black / L",
+           "quantity": 1,
+           "sku": null
+          }
+         ]
+        }
+       },
+       {
+        "id": "gid://shopify/Order/19034400653545",
+        "name": "#1007",
+        "createdAt": "2026-11-24T01:43:37Z",
+        "displayFinancialStatus": "PAID",
+        "displayFulfillmentStatus": "UNFULFILLED",
+        "totalPriceSet": {
+         "shopMoney": {
+          "amount": "26.98",
+          "currencyCode": "USD"
+         }
+        },
+        "lineItems": {
+         "nodes": [
+          {
+           "id": "gid://shopify/LineItem/50992572760297",
+           "name": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants - Dark gray + navy blue + light gray + black / XL",
+           "quantity": 1,
+           "sku": null
+          }
+         ]
+        }
+       }
+      ]
+     }
+    },
+    "extensions": {
+     "cost": {
+      "requestedQueryCost": 34,
+      "actualQueryCost": 8,
+      "throttleStatus": {
+       "maximumAvailable": 2000,
+       "currentlyAvailable": 1992,
+       "restoreRate": 100
+      }
+     }
+    }
+   }
+  },
+  "fulfillments_field": {
+   "status": 200,
+   "json": {
+    "data": {
+     "orders": {
+      "nodes": [
+       {
+        "name": "#1003",
+        "fulfillments": []
+       }
+      ]
+     }
+    },
+    "extensions": {
+     "cost": {
+      "requestedQueryCost": 14,
+      "actualQueryCost": 4,
+      "throttleStatus": {
+       "maximumAvailable": 2000,
+       "currentlyAvailable": 1996,
+       "restoreRate": 100
+      }
+     }
+    }
+   }
+  },
+  "fulfillmentOrders_field": {
+   "status": 200,
+   "json": {
+    "errors": [
+     {
+      "message": "Access denied for fulfillmentOrders field.",
+      "locations": [
+       {
+        "line": 1,
+        "column": 57
+       }
+      ],
+      "extensions": {
+       "code": "ACCESS_DENIED",
+       "documentation": "https://shopify.dev/api/usage/access-scopes"
+      },
+      "path": [
+       "orders",
+       "nodes",
+       0,
+       "fulfillmentOrders"
+      ]
+     }
+    ],
+    "data": null,
+    "extensions": {
+     "cost": {
+      "requestedQueryCost": 26,
+      "actualQueryCost": 5,
+      "throttleStatus": {
+       "maximumAvailable": 2000,
+       "currentlyAvailable": 1995,
+       "restoreRate": 100
+      }
+     }
+    }
+   }
+  },
+  "mutation_shape_probe": {
+   "status": 200,
+   "json": {
+    "errors": [
+     {
+      "message": "Field 'fulfillmentCreate' doesn't accept argument 'notifyCustomer'",
+      "locations": [
+       {
+        "line": 1,
+        "column": 80
+       }
+      ],
+      "path": [
+       "mutation",
+       "fulfillmentCreate",
+       "notifyCustomer"
+      ],
+      "extensions": {
+       "code": "argumentNotAccepted",
+       "name": "fulfillmentCreate",
+       "typeName": "Field",
+       "argumentName": "notifyCustomer"
+      }
+     }
+    ]
+   }
+  }
+ }
+}

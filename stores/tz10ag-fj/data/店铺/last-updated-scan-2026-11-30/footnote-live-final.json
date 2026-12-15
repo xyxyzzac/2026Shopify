@@ -1,0 +1,73 @@
+{
+ "checkedAt": "2026-11-29T17:42:54.840Z",
+ "rows": [
+  {
+   "url": "https://glomyx.com/policies/shipping-policy",
+   "bytes": 161340,
+   "footnoteHits": 0,
+   "emptyP": 0,
+   "tiers": {
+    "9–16": 1,
+    "10–17": 1,
+    "11–18": 1,
+    "15–30": 2
+   },
+   "tableRows": 6,
+   "lastHeading": [
+    "<h2>8. Questions</h2>"
+   ],
+   "tailText": " \"ListItem\",\"position\": 1,\"name\": \"Home\",\"item\": \"https://glomyx.com\"},{\"@type\": \"ListItem\",\"position\": 2,\"name\": null,\"item\": \"https://glomyx.com\"}]}"
+  },
+  {
+   "url": "https://glomyx.com/pages/shipping-delivery",
+   "bytes": 161155,
+   "footnoteHits": 0,
+   "emptyP": 0,
+   "tiers": {
+    "9–16": 1,
+    "10–17": 1,
+    "11–18": 1,
+    "15–30": 2
+   },
+   "tableRows": 6,
+   "lastHeading": [
+    "<h2>8. Questions</h2>"
+   ],
+   "tailText": "\": \"https://glomyx.com\"},{\"@type\": \"ListItem\",\"position\": 2,\"name\": \"SHIPPING \\u0026 DELIVERY\",\"item\": \"https://glomyx.com/pages/shipping-delivery\"}]}"
+  },
+  {
+   "url": "https://wardrobeclear.com/policies/shipping-policy",
+   "bytes": 162641,
+   "footnoteHits": 0,
+   "emptyP": 0,
+   "tiers": {
+    "9–16": 1,
+    "10–17": 1,
+    "11–18": 1,
+    "15–30": 2
+   },
+   "tableRows": 11,
+   "lastHeading": [
+    "<h2 id=\"contact\">9. Contact</h2>"
+   ],
+   "tailText": "osition\": 1,\"name\": \"Home\",\"item\": \"https://wardrobeclear.com\"},{\"@type\": \"ListItem\",\"position\": 2,\"name\": null,\"item\": \"https://wardrobeclear.com\"}]}"
+  },
+  {
+   "url": "https://wardrobeclear.com/pages/shipping-policy",
+   "bytes": 163648,
+   "footnoteHits": 0,
+   "emptyP": 0,
+   "tiers": {
+    "9–16": 1,
+    "10–17": 1,
+    "11–18": 1,
+    "15–30": 2
+   },
+   "tableRows": 11,
+   "lastHeading": [
+    "<h2 id=\"contact\">9. Contact</h2>"
+   ],
+   "tailText": "\"https://wardrobeclear.com\"},{\"@type\": \"ListItem\",\"position\": 2,\"name\": \"Shipping Policy\",\"item\": \"https://wardrobeclear.com/pages/shipping-policy\"}]}"
+  }
+ ]
+}

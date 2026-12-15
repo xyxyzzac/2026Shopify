@@ -1,0 +1,137 @@
+{
+ "sections": {
+  "main-product": {
+   "type": "main-product",
+   "blocks": {
+    "group_product_rjwCiM": {
+     "type": "_group-product",
+     "settings": {},
+     "blocks": {
+      "product_title_JjxmKw": {
+       "type": "_product-title",
+       "settings": {
+        "hdt_pr_title_size": "h5"
+       },
+       "blocks": {}
+      },
+      "product_variant_picker_RJxUVf": {
+       "type": "_product-variant-picker",
+       "settings": {
+        "enable_historystate": true,
+        "color_picker_type": "image",
+        "color_size": "small",
+        "picker_type": "block",
+        "size_chart_source": "page",
+        "size_chart_page": "size-chart",
+        "title": "Variant picker"
+       },
+       "blocks": {}
+      },
+      "quantity_selector_6zJAfX": {
+       "type": "_quantity-selector",
+       "settings": {},
+       "blocks": {}
+      },
+      "product_buy_button_9gRLMx": {
+       "type": "_product-buy-button",
+       "settings": {
+        "show_dynamic_checkout": true,
+        "show_gift_card_recipient": false,
+        "show_wishlist": false,
+        "show_compare": false,
+        "show_price_variant": false
+       },
+       "blocks": {}
+      },
+      "custom_liquid_promoBar": {
+       "type": "_custom-liquid",
+       "settings": {
+        "liquid": "<div style=\"border:1px solid #e6e6e6;border-radius:14px;padding:16px 18px;margin:0 0 18px;background:#fffdf7\">\n<div style=\"font-size:12px;letter-spacing:.14em;font-weight:700;color:#1f9d5c\">LIMITED OFFER</div>\n<div style=\"font-size:17px;font-weight:700;color:#141414;margin-top:6px\">Ending soon</div>\n<div style=\"font-size:15px;color:#3d3d3d;margin-top:2px\">Only 15 left at this price</div>\n<div style=\"font-size:14px;color:#8a4b00;margin-top:6px\">🔥 <strong>High demand</strong> · Price may increase soon</div>\n</div>"
+       }
+      },
+      "custom_liquid_trustRows": {
+       "type": "_custom-liquid",
+       "settings": {
+        "liquid": "<div style=\"display:grid;gap:8px;margin:14px 0 4px;font-size:14.5px;color:#2b2b2b\">\n<div>🌐 Worldwide shipping</div>\n<div>↩️ 30-day returns &amp; exchanges</div>\n<div>🔒 Secure payments</div>\n</div>"
+       }
+      },
+      "custom_liquid_priceLine": {
+       "type": "_custom-liquid",
+       "settings": {
+        "liquid": "<style>[data-type=\"_product-price\"]{display:none!important}\n.gmx-price{display:flex;align-items:baseline;gap:12px;margin:8px 0 6px;flex-wrap:wrap}\n.gmx-now{font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414}\n.gmx-was{font-size:16px;color:#9a9a9a;text-decoration:line-through}\n.gmx-freeship{font-size:14px;color:#3d3d3d;margin:0 0 16px}</style>\n{%- liquid\n  assign v = product.selected_or_first_available_variant\n  assign was = v.compare_at_price\n  if was == blank or was <= v.price\n    assign was = 0\n  endif\n-%}\n<div class=\"gmx-price\">\n  <span class=\"gmx-now\">{{ v.price | money }} EUR</span>\n  {%- if was > 0 %}<span class=\"gmx-was\">{{ was | money }} EUR</span>{% endif -%}\n</div>\n<p class=\"gmx-freeship\">Free shipping on orders over &euro;29 · Ships within 3 business days.</p>"
+       }
+      }
+     },
+     "block_order": [
+      "product_title_JjxmKw",
+      "custom_liquid_priceLine",
+      "product_variant_picker_RJxUVf",
+      "custom_liquid_promoBar",
+      "quantity_selector_6zJAfX",
+      "product_buy_button_9gRLMx",
+      "custom_liquid_trustRows"
+     ]
+    },
+    "main-product": {
+     "type": "_product-medias",
+     "static": true,
+     "settings": {
+      "display_by_block": true,
+      "color_scheme": "scheme-2",
+      "desktop_media_layout": "thumbnail_bottom",
+      "media_size": "medium",
+      "mobile_media_layout": "thumbnails",
+      "enable_thumb_efect": true,
+      "show_first_media": false,
+      "use_select_varaint_change_media": true,
+      "enable_media_autoplay": false,
+      "enable_video_looping": false,
+      "image_ratio": "adapt_image",
+      "image_size": true,
+      "image_zoom": "no",
+      "image_zoom_type": "external",
+      "zoom_level": 2,
+      "max_zoom_lightbox": 3,
+      "navUI": true,
+      "nav_des": "default",
+      "nav_shape": "rounded"
+     },
+     "blocks": {}
+    }
+   },
+   "block_order": [
+    "group_product_rjwCiM"
+   ],
+   "settings": {
+    "sticky_atc": false,
+    "product_list_fbt": [],
+    "fbt_color_scheme": "",
+    "color_scheme": "",
+    "full_width": false,
+    "padding_top": 0,
+    "padding_bottom": 100,
+    "padding_rate": 50
+   }
+  },
+  "sidebar": {
+   "type": "sidebar-product",
+   "disabled": true,
+   "settings": {
+    "color_scheme": "",
+    "space": 50
+   }
+  },
+  "desc": {
+   "type": "desc-fullwidth",
+   "settings": {
+    "padding_top": 24,
+    "padding_bottom": 60
+   }
+  }
+ },
+ "order": [
+  "main-product",
+  "desc",
+  "sidebar"
+ ]
+}

@@ -1,0 +1,267 @@
+{
+ "home-1440": [],
+ "home-390": [],
+ "pdp-1440": [
+  {
+   "tag": "SPAN",
+   "cls": "live-viewers-count",
+   "fs": 14,
+   "color": "rgb(255, 68, 68)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.41,
+   "txt": "398"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "Elevate your athletic style"
+  },
+  {
+   "tag": "DIV",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "These men’s wide-leg sweatpants are designed for e"
+  },
+  {
+   "tag": "P",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "The final measurements for this style are still be"
+  },
+  {
+   "tag": "STRONG",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "garment measurements taken flat"
+  },
+  {
+   "tag": "A",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "support@wardrobeclear.com"
+  }
+ ],
+ "pdp-390": [
+  {
+   "tag": "SPAN",
+   "cls": "live-viewers-count",
+   "fs": 14,
+   "color": "rgb(255, 68, 68)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.41,
+   "txt": "351"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "Elevate your athletic style"
+  },
+  {
+   "tag": "DIV",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "These men’s wide-leg sweatpants are designed for e"
+  },
+  {
+   "tag": "P",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "The final measurements for this style are still be"
+  },
+  {
+   "tag": "STRONG",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "garment measurements taken flat"
+  },
+  {
+   "tag": "A",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "support@wardrobeclear.com"
+  }
+ ],
+ "collection-1440": [
+  {
+   "tag": "SPAN",
+   "cls": "hdt-size-list-item",
+   "fs": 13,
+   "color": "rgb(255, 255, 255)",
+   "bg": "rgb(255,255,255)",
+   "cr": 1,
+   "txt": "XS"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(255, 255, 255)",
+   "bg": "rgb(252,87,50)",
+   "cr": 3.21,
+   "txt": "57"
+  }
+ ],
+ "collection-390": [
+  {
+   "tag": "SPAN",
+   "cls": "",
+   "fs": 11,
+   "color": "rgb(255, 255, 255)",
+   "bg": "rgb(252,87,50)",
+   "cr": 3.21,
+   "txt": "57"
+  }
+ ],
+ "policy-shipping-1440": [
+  {
+   "tag": "P",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "WardrobeClear ships worldwide from our warehouse i"
+  },
+  {
+   "tag": "TH",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "Currency"
+  },
+  {
+   "tag": "TD",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "USD"
+  }
+ ],
+ "policy-shipping-390": [
+  {
+   "tag": "P",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "WardrobeClear ships worldwide from our warehouse i"
+  },
+  {
+   "tag": "TH",
+   "cls": "",
+   "fs": 13,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "Currency"
+  },
+  {
+   "tag": "TD",
+   "cls": "",
+   "fs": 13,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "USD"
+  }
+ ],
+ "cart-1440": [
+  {
+   "tag": "DIV",
+   "cls": "hdt-page-cart__emty_txt",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "You may check out all the available products and b"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "hdt-font-normal",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "for all orders of"
+  }
+ ],
+ "cart-390": [
+  {
+   "tag": "DIV",
+   "cls": "hdt-page-cart__emty_txt",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "You may check out all the available products and b"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "hdt-font-normal",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "for all orders of"
+  }
+ ],
+ "about-1440": [
+  {
+   "tag": "P",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "Our brand “wardrobeclear” focuses on affordable ca"
+  }
+ ],
+ "about-390": [
+  {
+   "tag": "P",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "Our brand “wardrobeclear” focuses on affordable ca"
+  }
+ ]
+}

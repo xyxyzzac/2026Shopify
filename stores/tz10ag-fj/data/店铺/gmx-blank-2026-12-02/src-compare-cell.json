@@ -1,0 +1,89 @@
+{
+ "rows": [
+  [
+   {
+    "text": "Features",
+    "html": "Features"
+   },
+   {
+    "text": "Our Product",
+    "html": "Our Product"
+   },
+   {
+    "text": "Others",
+    "html": "Others"
+   }
+  ],
+  [
+   {
+    "text": "Easy Installation",
+    "html": "Easy Installation"
+   },
+   {
+    "text": "✓",
+    "html": "✓"
+   },
+   {
+    "text": "—",
+    "html": "—"
+   }
+  ],
+  [
+   {
+    "text": "Custom Designs",
+    "html": "Custom Designs"
+   },
+   {
+    "text": "✓",
+    "html": "✓"
+   },
+   {
+    "text": "—",
+    "html": "—"
+   }
+  ],
+  [
+   {
+    "text": "Phone Control",
+    "html": "Phone Control"
+   },
+   {
+    "text": "✓",
+    "html": "✓"
+   },
+   {
+    "text": "—",
+    "html": "—"
+   }
+  ],
+  [
+   {
+    "text": "Vibrant Displays",
+    "html": "Vibrant Displays"
+   },
+   {
+    "text": "✓",
+    "html": "✓"
+   },
+   {
+    "text": "—",
+    "html": "—"
+   }
+  ],
+  [
+   {
+    "text": "Multiple Animations",
+    "html": "Multiple Animations"
+   },
+   {
+    "text": "✓",
+    "html": "✓"
+   },
+   {
+    "text": "—",
+    "html": "—"
+   }
+  ]
+ ],
+ "tableText": " Features Our Product Others Easy Installation ✓ — Custom Designs ✓ — Phone Control ✓ — Vibrant Displays ✓ — Multiple Animations ✓ — "
+}

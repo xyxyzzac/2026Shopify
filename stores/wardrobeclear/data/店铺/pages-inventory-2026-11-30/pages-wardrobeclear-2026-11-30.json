@@ -1,0 +1,149 @@
+{
+ "checkedAt": "2026-11-29T17:21:19.378Z",
+ "store": "wardrobeclear",
+ "shop": {
+  "name": "wardrobeclear",
+  "myshopifyDomain": "xhj8pg-ir.myshopify.com",
+  "primaryDomain": {
+   "url": "https://wardrobeclear.com"
+  }
+ },
+ "apiVersion": "2025-07",
+ "source": "Admin API pages(first:250) 全量分页",
+ "pagesTotal": 8,
+ "pagesPublished": 8,
+ "pagesUnpublished": 0,
+ "groups": {
+  "政策条款类": 4,
+  "普通页": 4
+ },
+ "templateSuffixCounts": {
+  "page": 5,
+  "(default: page)": 3
+ },
+ "pages": [
+  {
+   "handle": "about-us",
+   "url": "https://wardrobeclear.com/pages/about-us",
+   "title": "About Us",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "group": "普通页",
+   "id": "gid://shopify/Page/166767689961",
+   "updatedAt": "2026-11-08T08:31:09Z"
+  },
+  {
+   "handle": "contact-us",
+   "url": "https://wardrobeclear.com/pages/contact-us",
+   "title": "Contact Us",
+   "templateSuffix": "(default: page)",
+   "isPublished": true,
+   "group": "普通页",
+   "id": "gid://shopify/Page/167254819049",
+   "updatedAt": "2026-11-11T19:58:24Z"
+  },
+  {
+   "handle": "data-sharing-opt-out",
+   "url": "https://wardrobeclear.com/pages/data-sharing-opt-out",
+   "title": "Your Privacy Choices",
+   "templateSuffix": "(default: page)",
+   "isPublished": true,
+   "group": "普通页",
+   "id": "gid://shopify/Page/167103627497",
+   "updatedAt": "2026-11-08T14:07:07Z"
+  },
+  {
+   "handle": "intellectual-property-rights",
+   "url": "https://wardrobeclear.com/pages/intellectual-property-rights",
+   "title": "Intellectual Property Rights",
+   "templateSuffix": "(default: page)",
+   "isPublished": true,
+   "group": "普通页",
+   "id": "gid://shopify/Page/167254360297",
+   "updatedAt": "2026-11-11T19:59:47Z"
+  },
+  {
+   "handle": "privacy-policy",
+   "url": "https://wardrobeclear.com/pages/privacy-policy",
+   "title": "Privacy Policy",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "group": "政策/条款类页面",
+   "id": "gid://shopify/Page/167011877097",
+   "updatedAt": "2026-11-11T19:59:47Z"
+  },
+  {
+   "handle": "return-policy",
+   "url": "https://wardrobeclear.com/pages/return-policy",
+   "title": "Return Policy",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "group": "政策/条款类页面",
+   "id": "gid://shopify/Page/167011713257",
+   "updatedAt": "2026-11-11T19:59:47Z"
+  },
+  {
+   "handle": "shipping-policy",
+   "url": "https://wardrobeclear.com/pages/shipping-policy",
+   "title": "Shipping Policy",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "group": "政策/条款类页面",
+   "id": "gid://shopify/Page/167011746025",
+   "updatedAt": "2026-11-25T16:10:42Z"
+  },
+  {
+   "handle": "terms-of-service",
+   "url": "https://wardrobeclear.com/pages/terms-of-service",
+   "title": "Terms of Service",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "group": "政策/条款类页面",
+   "id": "gid://shopify/Page/167011516649",
+   "updatedAt": "2026-11-23T03:07:46Z"
+  }
+ ],
+ "policiesTotal": 4,
+ "policies": [
+  {
+   "handle": "privacy-policy",
+   "title": "Privacy policy",
+   "url": "https://wardrobeclear.com/policies/privacy-policy",
+   "chars": 18306,
+   "styleTagHits": 0,
+   "opPageRuleHits": 0,
+   "opPageClassHits": 0,
+   "escapedStyleHits": 0
+  },
+  {
+   "handle": "refund-policy",
+   "title": "Refund policy",
+   "url": "https://wardrobeclear.com/policies/refund-policy",
+   "chars": 3434,
+   "styleTagHits": 0,
+   "opPageRuleHits": 0,
+   "opPageClassHits": 0,
+   "escapedStyleHits": 0
+  },
+  {
+   "handle": "shipping-policy",
+   "title": "Shipping",
+   "url": "https://wardrobeclear.com/policies/shipping-policy",
+   "chars": 3668,
+   "styleTagHits": 0,
+   "opPageRuleHits": 0,
+   "opPageClassHits": 0,
+   "escapedStyleHits": 0
+  },
+  {
+   "handle": "terms-of-service",
+   "title": "Terms of service",
+   "url": "https://wardrobeclear.com/policies/terms-of-service",
+   "chars": 5688,
+   "styleTagHits": 0,
+   "opPageRuleHits": 0,
+   "opPageClassHits": 0,
+   "escapedStyleHits": 0
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "status": 200,
+ "bytes": 381970,
+ "cb": 1795880283324,
+ "desc": {
+  "marker": true,
+  "faq16": true,
+  "mrTitle16": true,
+  "media767": 14
+ },
+ "desktop": {
+  "gmxNow": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">",
+  "gmxWas": "<span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">",
+  "mrCardRule": "flex:0 0 calc((100% - 48px)/4) 桌面4列",
+  "trGrid": 2,
+  "font13": 8
+ },
+ "counts": {
+  "h2": 5,
+  "details": 6,
+  "mrCard": 7,
+  "trCard": 3
+ }
+}

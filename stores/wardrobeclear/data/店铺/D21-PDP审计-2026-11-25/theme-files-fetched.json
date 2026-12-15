@@ -1,0 +1,142 @@
+[
+ {
+  "filename": "blocks/_delivery_return.liquid",
+  "size": "10140",
+  "bytes": 10140,
+  "lines": 320,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\blocks___delivery_return.liquid"
+ },
+ {
+  "filename": "blocks/_img_trust.liquid",
+  "size": "2809",
+  "bytes": 2809,
+  "lines": 69,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\blocks___img_trust.liquid"
+ },
+ {
+  "filename": "blocks/_payment_icons.liquid",
+  "size": "1653",
+  "bytes": 1653,
+  "lines": 47,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\blocks___payment_icons.liquid"
+ },
+ {
+  "filename": "blocks/_product-delivery-return.liquid",
+  "size": "2633",
+  "bytes": 2633,
+  "lines": 28,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\blocks___product-delivery-return.liquid"
+ },
+ {
+  "filename": "blocks/_product-live-review.liquid",
+  "size": "2452",
+  "bytes": 2452,
+  "lines": 73,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\blocks___product-live-review.liquid"
+ },
+ {
+  "filename": "blocks/_product-payment-terms.liquid",
+  "size": "1132",
+  "bytes": 1132,
+  "lines": 35,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\blocks___product-payment-terms.liquid"
+ },
+ {
+  "filename": "blocks/_product-size-chart.liquid",
+  "size": "3538",
+  "bytes": 3538,
+  "lines": 92,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\blocks___product-size-chart.liquid"
+ },
+ {
+  "filename": "blocks/_product-tab-review.liquid",
+  "size": "1001",
+  "bytes": 1001,
+  "lines": 33,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\blocks___product-tab-review.liquid"
+ },
+ {
+  "filename": "blocks/_product-tax-ship.liquid",
+  "size": "775",
+  "bytes": 775,
+  "lines": 23,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\blocks___product-tax-ship.liquid"
+ },
+ {
+  "filename": "blocks/_product-trust-badge.liquid",
+  "size": "5236",
+  "bytes": 5236,
+  "lines": 110,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\blocks___product-trust-badge.liquid"
+ },
+ {
+  "filename": "sections/main-product-tabs.liquid",
+  "size": "19785",
+  "bytes": 19785,
+  "lines": 393,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\sections__main-product-tabs.liquid"
+ },
+ {
+  "filename": "sections/main-product.liquid",
+  "size": "9751",
+  "bytes": 9751,
+  "lines": 249,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\sections__main-product.liquid"
+ },
+ {
+  "filename": "snippets/buy-buttons.liquid",
+  "size": "3922",
+  "bytes": 3922,
+  "lines": 71,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\snippets__buy-buttons.liquid"
+ },
+ {
+  "filename": "snippets/hdt-pr-single-review.liquid",
+  "size": "0",
+  "bytes": 0,
+  "lines": 1,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\snippets__hdt-pr-single-review.liquid"
+ },
+ {
+  "filename": "snippets/payment-terms.liquid",
+  "size": "404",
+  "bytes": 404,
+  "lines": 7,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\snippets__payment-terms.liquid"
+ },
+ {
+  "filename": "snippets/product-variant-options.liquid",
+  "size": "11772",
+  "bytes": 11772,
+  "lines": 171,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\snippets__product-variant-options.liquid"
+ },
+ {
+  "filename": "snippets/size-list.liquid",
+  "size": "1556",
+  "bytes": 1556,
+  "lines": 38,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\snippets__size-list.liquid"
+ },
+ {
+  "filename": "snippets/sizes.liquid",
+  "size": "601",
+  "bytes": 601,
+  "lines": 8,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\snippets__sizes.liquid"
+ },
+ {
+  "filename": "templates/product.json",
+  "size": "35492",
+  "bytes": 35855,
+  "lines": 392,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\templates__product.json"
+ },
+ {
+  "filename": "templates/product.only_config.json",
+  "size": "6808",
+  "bytes": 6808,
+  "lines": 195,
+  "saved": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\店铺\\D21-PDP审计-2026-11-25\\theme\\templates__product.only_config.json"
+ }
+]

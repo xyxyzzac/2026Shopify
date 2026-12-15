@@ -1,0 +1,4 @@
+{
+  __type(name: "CustomerAccountsV2") { fields { name } }
+  shopT: __type(name: "Shop") { fields { name } }
+}

@@ -1,0 +1,63 @@
+{%- assign flag_currency = true -%}
+{%- if settings.currency_type == "1" -%}
+  <div class="hdt-loc-group" data-type="1">
+    {%- if localization.available_languages.size > 1 -%}
+    <button class="hdt-loc-btn hdt-loc-btn--lang" aria-controls="popover-languages" aria-haspopup="dialog" aria-label="Language">
+      <span data-name-current-language>{{ localization.language.endonym_name | default: localization.language.iso_code }}</span>
+      <svg class="hdt-icon-select-arrow hdt-inline-block" role="presentation" viewBox="0 0 19 12" width="10"><polyline fill="none" stroke="currentColor" points="17 2 9.5 10 2 2" fill-rule="evenodd" stroke-width="2" stroke-linecap="square"></polyline></svg>
+    </button>
+    {%- endif -%}
+    {%- assign cur_seen = '' -%}
+    {%- for c in localization.available_countries -%}
+      {%- assign cc = c.currency.iso_code -%}
+      {%- unless cur_seen contains cc -%}{%- assign cur_seen = cur_seen | append: cc | append: ',' -%}{%- endunless -%}
+    {%- endfor -%}
+    {%- assign cur_arr = cur_seen | split: ',' -%}
+    {%- assign cur_count = cur_arr.size -%}
+    {%- if cur_seen != '' -%}{%- assign cur_count = cur_count | minus: 1 -%}{%- endif -%}
+    {%- if cur_count > 1 -%}
+    <button class="hdt-loc-btn hdt-loc-btn--currency" aria-controls="popover-currency" aria-haspopup="dialog" aria-label="Currency" title="Currency">
+      <span data-name-current-currency>{{ cart.currency.iso_code }}</span>
+      <svg class="hdt-icon-select-arrow hdt-inline-block" role="presentation" viewBox="0 0 19 12" width="10"><polyline fill="none" stroke="currentColor" points="17 2 9.5 10 2 2" fill-rule="evenodd" stroke-width="2" stroke-linecap="square"></polyline></svg>
+    </button>
+    {%- endif -%}
+  </div>
+  <style>
+    .hdt-top-bar__cur .hdt-loc-group{display:inline-flex;align-items:center;vertical-align:middle;gap:0}
+    .hdt-top-bar__cur .hdt-loc-group .hdt-loc-btn{display:inline-flex;align-items:center;gap:.5rem;background:transparent;border:0;padding:0;color:rgb(var(--color-foreground));font-size:var(--text-base);line-height:normal;white-space:nowrap;cursor:pointer}
+    .hdt-top-bar__cur .hdt-loc-group .hdt-loc-btn+.hdt-loc-btn{margin-inline-start:1.2rem;padding-inline-start:1.2rem;border-inline-start:.1rem solid rgb(var(--color-line-border))}
+    .hdt-top-bar__cur .hdt-loc-group .hdt-loc-btn svg{width:1rem;height:auto;margin-inline-start:.4rem}
+    .hdt-top-bar__cur .hdt-loc-group .hdt-loc-btn--currency{letter-spacing:.02em}
+    @media (max-width:767px){.hdt-top-bar__cur .hdt-loc-group .hdt-loc-btn{font-size:1.2rem}.hdt-top-bar__cur .hdt-loc-group .hdt-loc-btn+.hdt-loc-btn{margin-inline-start:.8rem;padding-inline-start:.8rem}}
+  </style>
+{%- else -%}
+    {% comment %} dkjsldlsadjl: {{  cart.currency.iso_code }}  {% endcomment %}
+    {%- assign supported_codes = settings.supported_currencies | newline_to_br | split: '<br />' -%}
+    {%- # theme-check-disable RemoteAsset -%}
+    {%- for code in supported_codes -%}
+      {%- liquid
+        assign array_money = code | split: '-'
+        assign data_currency = array_money | first | upcase | strip | remove: ' '
+        assign name_money = array_money | last | strip
+      -%}
+      {% if data_currency == cart.currency.iso_code %}
+        {%- capture titledrop -%}
+          {%- if flag_currency %}<img width="30" height="22.5" class="hdt-flag hdt-relative" data-flag-current src="//cdn.shopify.com/static/images/flags/{{ name_money | slice: 0, 2 | downcase }}.svg" alt="{{ name_money }}" loading="lazy">{%- endif -%}
+          <span data-name-current>{{ name_money }}</span>
+        {%- endcapture -%}
+      {% endif %}
+    {%- endfor -%}
+    {%- # theme-check-enable RemoteAsset -%}
+    <button aria-controls="popover-currencies" aria-owns="popover-currencies">
+      <span class="hdt-inline-flex hdt-align-center">
+        {%- if titledrop -%}
+          {{- titledrop -}}
+        {%- else -%}
+          {%- if flag_currency %}{{ localization.country | image_url: width: 32 | image_tag: loading: 'lazy', class: 'hdt-flag hdt-inline-block hdt-relative', data-flag-current: '' }}{%- endif -%}
+          <span data-name-current>{{- localization.country.currency.iso_code }}</span>
+        {%- endif -%}
+      </span>
+      <svg class="hdt-icon-select-arrow hdt-inline-block" role="presentation" viewBox="0 0 19 12" width="10"><polyline fill="none" stroke="currentColor" points="17 2 9.5 10 2 2" fill-rule="evenodd" stroke-width="2" stroke-linecap="square"></polyline></svg>
+    </button>
+  {%- endif -%}
+</div>

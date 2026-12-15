@@ -1,0 +1,36 @@
+[
+ {
+  "handle": "whimsical-christmas-elf-tree-decor",
+  "charsB": 18902,
+  "charsN": 18459,
+  "textChars": 11663,
+  "textSame": true,
+  "spzB": 0,
+  "spzN": 0,
+  "ispzB": 0,
+  "ispzN": 0,
+  "sizerB": 0,
+  "imgB": 12,
+  "imgN": 12,
+  "extImgs": 12,
+  "unmapped": 0,
+  "applied": false
+ },
+ {
+  "handle": "cordiess",
+  "charsB": 20111,
+  "charsN": 20356,
+  "textChars": 3099,
+  "textSame": true,
+  "spzB": 0,
+  "spzN": 0,
+  "ispzB": 0,
+  "ispzN": 0,
+  "sizerB": 0,
+  "imgB": 11,
+  "imgN": 11,
+  "extImgs": 7,
+  "unmapped": 0,
+  "applied": false
+ }
+]

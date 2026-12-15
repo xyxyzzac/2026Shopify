@@ -1,0 +1,386 @@
+{
+  "title": "Smart Pixel Curtain Lights with APP Control, Remote & Custom DIY Designs— Buy 1, Get 1 Free – kavloxel",
+  "initialPrices": [
+    {
+      "t": "€29,99 EUR €99,00 EUR",
+      "cls": "product-detail__price",
+      "tag": "div",
+      "top": 314,
+      "size": 31
+    },
+    {
+      "t": "€29,99 EUR",
+      "cls": "product-price__item product-price__sale \n    b",
+      "tag": "div",
+      "top": 314,
+      "size": 31
+    },
+    {
+      "t": "€99,00 EUR",
+      "cls": "product-price__item product-price__origin \n   ",
+      "tag": "div",
+      "top": 314,
+      "size": 31
+    },
+    {
+      "t": "€20,99 EUR €29,99 EUR",
+      "cls": "bundle-product-item-price _price_ausq9_60 isol",
+      "tag": "div",
+      "top": 1105,
+      "size": 48
+    },
+    {
+      "t": "€20,99 EUR",
+      "cls": "bundle-product-item-promotional-price sales-cu",
+      "tag": "span",
+      "top": 1105,
+      "size": 29
+    },
+    {
+      "t": "€29,99 EUR",
+      "cls": "bundle-product-item-origin-price _originPrice_",
+      "tag": "span",
+      "top": 1134,
+      "size": 19
+    },
+    {
+      "t": "€21,00 EUR €29,99 EUR",
+      "cls": "bundle-product-item-price _price_ausq9_60 isol",
+      "tag": "div",
+      "top": 1105,
+      "size": 48
+    },
+    {
+      "t": "€21,00 EUR",
+      "cls": "bundle-product-item-promotional-price sales-cu",
+      "tag": "span",
+      "top": 1105,
+      "size": 29
+    },
+    {
+      "t": "€59,98 EUR",
+      "cls": "bundle-product-subtotal-original-amount _price",
+      "tag": "span",
+      "top": 1187,
+      "size": 25
+    }
+  ],
+  "optionControls": [
+    {
+      "tag": "label",
+      "cls": "\n                      variant-picker__option body",
+      "t": "1 Metres (S)",
+      "x": 888,
+      "y": 387,
+      "w": 131,
+      "h": 38,
+      "parentCls": "variant-picker__options product-detail__row-main"
+    },
+    {
+      "tag": "span",
+      "cls": "variant-picker__button variant-picker__button--tex",
+      "t": "1 Metres (S)",
+      "x": 888,
+      "y": 387,
+      "w": 131,
+      "h": 38,
+      "parentCls": "\n                      variant-picker__option body"
+    },
+    {
+      "tag": "label",
+      "cls": "\n                      variant-picker__option body",
+      "t": "2 Metres (M)",
+      "x": 1031,
+      "y": 387,
+      "w": 140,
+      "h": 38,
+      "parentCls": "variant-picker__options product-detail__row-main"
+    },
+    {
+      "tag": "span",
+      "cls": "variant-picker__button variant-picker__button--tex",
+      "t": "2 Metres (M)",
+      "x": 1031,
+      "y": 387,
+      "w": 140,
+      "h": 38,
+      "parentCls": "\n                      variant-picker__option body"
+    },
+    {
+      "tag": "label",
+      "cls": "\n                      variant-picker__option body",
+      "t": "3 Metres (L)",
+      "x": 1183,
+      "y": 387,
+      "w": 133,
+      "h": 38,
+      "parentCls": "variant-picker__options product-detail__row-main"
+    },
+    {
+      "tag": "span",
+      "cls": "variant-picker__button variant-picker__button--tex",
+      "t": "3 Metres (L)",
+      "x": 1183,
+      "y": 387,
+      "w": 133,
+      "h": 38,
+      "parentCls": "\n                      variant-picker__option body"
+    },
+    {
+      "tag": "label",
+      "cls": "\n                      variant-picker__option body",
+      "t": "4 Metres (XL)",
+      "x": 888,
+      "y": 437,
+      "w": 144,
+      "h": 38,
+      "parentCls": "variant-picker__options product-detail__row-main"
+    },
+    {
+      "tag": "span",
+      "cls": "variant-picker__button variant-picker__button--tex",
+      "t": "4 Metres (XL)",
+      "x": 888,
+      "y": 437,
+      "w": 144,
+      "h": 38,
+      "parentCls": "\n                      variant-picker__option body"
+    }
+  ],
+  "tierPrices": [
+    {
+      "label": "1 Metres",
+      "clicked": "clicked LABEL.\n                      variant-picker__o",
+      "prices": [
+        {
+          "t": "€29,99 EUR €99,00 EUR",
+          "cls": "product-detail__price",
+          "top": 314
+        },
+        {
+          "t": "€29,99 EUR €99,00 EUR",
+          "cls": "product-price ",
+          "top": 314
+        },
+        {
+          "t": "€29,99 EUR",
+          "cls": "product-price__item product-price__sale ",
+          "top": 314
+        },
+        {
+          "t": "€99,00 EUR",
+          "cls": "product-price__item product-price__origi",
+          "top": 314
+        },
+        {
+          "t": "€20,99 EUR €29,99 EUR",
+          "cls": "bundle-product-item-price _price_ausq9_6",
+          "top": 1105
+        },
+        {
+          "t": "€20,99 EUR",
+          "cls": "bundle-product-item-promotional-price sa",
+          "top": 1105
+        },
+        {
+          "t": "€29,99 EUR",
+          "cls": "bundle-product-item-origin-price _origin",
+          "top": 1134
+        },
+        {
+          "t": "€21,00 EUR €29,99 EUR",
+          "cls": "bundle-product-item-price _price_ausq9_6",
+          "top": 1105
+        }
+      ],
+      "url": "https://kavloxel.com/products/smart-pixel-curtain-lights",
+      "selected": [
+        "1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)",
+        "1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)",
+        "1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)",
+        "1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)"
+      ]
+    },
+    {
+      "label": "2 Metres",
+      "clicked": "clicked LABEL.\n                      variant-picker__o",
+      "prices": [
+        {
+          "t": "€35,99 EUR €119,00 EUR",
+          "cls": "product-detail__price",
+          "top": 314
+        },
+        {
+          "t": "€35,99 EUR €119,00 EUR",
+          "cls": "product-price ",
+          "top": 314
+        },
+        {
+          "t": "€35,99 EUR",
+          "cls": "product-price__item product-price__sale ",
+          "top": 314
+        },
+        {
+          "t": "€119,00 EUR",
+          "cls": "product-price__item product-price__origi",
+          "top": 314
+        },
+        {
+          "t": "€25,20 EUR €35,99 EUR",
+          "cls": "bundle-product-item-price _price_ausq9_6",
+          "top": 1105
+        },
+        {
+          "t": "€25,20 EUR",
+          "cls": "bundle-product-item-promotional-price sa",
+          "top": 1105
+        },
+        {
+          "t": "€35,99 EUR",
+          "cls": "bundle-product-item-origin-price _origin",
+          "top": 1134
+        },
+        {
+          "t": "€20,99 EUR €29,99 EUR",
+          "cls": "bundle-product-item-price _price_ausq9_6",
+          "top": 1105
+        }
+      ],
+      "url": "https://kavloxel.com/products/smart-pixel-curtain-lights?sku=18078033093124166793630000",
+      "selected": [
+        "1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)",
+        "1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)",
+        "1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)",
+        "1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)"
+      ]
+    },
+    {
+      "label": "3 Metres",
+      "clicked": "clicked LABEL.\n                      variant-picker__o",
+      "prices": [
+        {
+          "t": "€39,99 EUR €129,00 EUR",
+          "cls": "product-detail__price",
+          "top": 314
+        },
+        {
+          "t": "€39,99 EUR €129,00 EUR",
+          "cls": "product-price ",
+          "top": 314
+        },
+        {
+          "t": "€39,99 EUR",
+          "cls": "product-price__item product-price__sale ",
+          "top": 314
+        },
+        {
+          "t": "€129,00 EUR",
+          "cls": "product-price__item product-price__origi",
+          "top": 314
+        },
+        {
+          "t": "€28,00 EUR €39,99 EUR",
+          "cls": "bundle-product-item-price _price_ausq9_6",
+          "top": 1105
+        },
+        {
+          "t": "€28,00 EUR",
+          "cls": "bundle-product-item-promotional-price sa",
+          "top": 1105
+        },
+        {
+          "t": "€39,99 EUR",
+          "cls": "bundle-product-item-origin-price _origin",
+          "top": 1134
+        },
+        {
+          "t": "€20,99 EUR €29,99 EUR",
+          "cls": "bundle-product-item-price _price_ausq9_6",
+          "top": 1105
+        }
+      ],
+      "url": "https://kavloxel.com/products/smart-pixel-curtain-lights?sku=18078033093124166793700000",
+      "selected": [
+        "1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)",
+        "1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)",
+        "1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)",
+        "1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)"
+      ]
+    },
+    {
+      "label": "4 Metres",
+      "clicked": "clicked LABEL.\n                      variant-picker__o",
+      "prices": [
+        {
+          "t": "€45,99 EUR €139,00 EUR",
+          "cls": "product-detail__price",
+          "top": 314
+        },
+        {
+          "t": "€45,99 EUR €139,00 EUR",
+          "cls": "product-price ",
+          "top": 314
+        },
+        {
+          "t": "€45,99 EUR",
+          "cls": "product-price__item product-price__sale ",
+          "top": 314
+        },
+        {
+          "t": "€139,00 EUR",
+          "cls": "product-price__item product-price__origi",
+          "top": 314
+        },
+        {
+          "t": "€32,20 EUR €45,99 EUR",
+          "cls": "bundle-product-item-price _price_ausq9_6",
+          "top": 1105
+        },
+        {
+          "t": "€32,20 EUR",
+          "cls": "bundle-product-item-promotional-price sa",
+          "top": 1105
+        },
+        {
+          "t": "€45,99 EUR",
+          "cls": "bundle-product-item-origin-price _origin",
+          "top": 1134
+        },
+        {
+          "t": "€20,99 EUR €29,99 EUR",
+          "cls": "bundle-product-item-price _price_ausq9_6",
+          "top": 1105
+        }
+      ],
+      "url": "https://kavloxel.com/products/smart-pixel-curtain-lights?sku=18078033093124166793770000",
+      "selected": [
+        "1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)",
+        "1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)",
+        "1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)",
+        "1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)"
+      ]
+    }
+  ],
+  "bundle": [
+    {
+      "opts": [
+        "1 Metres (S)",
+        "2 Metres (M)",
+        "3 Metres (L)",
+        "4 Metres (XL)"
+      ],
+      "value": "18078033093124166793770000",
+      "cls": "_select_dxrcz_1 _select_ausq9_66"
+    },
+    {
+      "opts": [
+        "1 Metres (S)",
+        "2 Metres (M)",
+        "3 Metres (L)",
+        "4 Metres (XL)"
+      ],
+      "value": "18078033093124166793500000",
+      "cls": "_select_dxrcz_1 _select_ausq9_66"
+    }
+  ]
+}

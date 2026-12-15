@@ -1,0 +1,23 @@
+{
+ "suffix": "1to1",
+ "updatedAt": "2026-11-27T21:08:27Z",
+ "charsBefore": 17508,
+ "charsAfter": 17466,
+ "equalToSubmitted": true,
+ "inClearBlock": {
+  "h2Warehouse": 0,
+  "h2Any": 0,
+  "img": 1,
+  "imgNewCdn": 1,
+  "pill": 1,
+  "p": 3
+ },
+ "cssCheck": {
+  "oneCol": true,
+  "contain": true,
+  "oldTwoCol": 0,
+  "oldBorder": 0
+ },
+ "threeParas": true,
+ "myshopline": 0
+}

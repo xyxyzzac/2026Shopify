@@ -1,0 +1,26 @@
+{
+  "first100_total": 52,
+  "shipped": 24,
+  "pending": 28,
+  "focus": [
+    {
+      "name": "#1005",
+      "bucket": "shipped",
+      "tracking": "SYD8382691608YQ",
+      "fstatus": "SUCCESS"
+    },
+    {
+      "name": "#1004",
+      "bucket": "shipped",
+      "tracking": "SYD8382727455YQ",
+      "fstatus": "SUCCESS"
+    },
+    {
+      "name": "#1003",
+      "bucket": "shipped",
+      "tracking": "SYD8382750516YQ",
+      "fstatus": "SUCCESS"
+    }
+  ],
+  "verdict": "FOUND_OUTSIDE_50_WINDOW"
+}

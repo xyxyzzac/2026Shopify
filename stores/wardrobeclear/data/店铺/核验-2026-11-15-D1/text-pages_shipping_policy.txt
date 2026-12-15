@@ -1,0 +1,110 @@
+1: Shipping Policy
+2: – wardrobeclear
+3: Hassle-free returns within 30 days
+4: Enjoy Free Express Shipping on orders over $30
+5: US
+6: USD
+7: Home
+8: All Products
+9: 0
+10: 0
+11: Wishlist
+12: Search
+13: Need help? Email: support@wardrobeclear.com
+14: Login
+15: US
+16: USD
+17: Shipping Policy
+18: WardrobeClear ships worldwide from our warehouse in China. Wherever you are, we aim to deliver your order with the same care — the exact list of destination countries available is shown at checkout.
+19: 1. Worldwide Shipping
+20: We ship worldwide. The exact list of available destination countries is shown at checkout.
+21: All orders are dispatched from our warehouse in China by international air express .
+22: 2. Processing Time
+23: Orders are processed within 3 business days of being placed. Once your order leaves our warehouse, you will receive a shipping confirmation email.
+24: 3. Shipping Rates
+25: We offer one shipping service: Express . The rate is based on your order total.
+26: Currency
+27: Express shipping
+28: Free shipping threshold
+29: USD
+30: $6.99
+31: $30.00
+32: EUR
+33: €6.49
+34: €27.49
+35: GBP
+36: £5.49
+37: £23.49
+38: CAD
+39: C$9.49
+40: C$40.99
+41: Amounts in currencies other than the store currency are approximate and are converted at checkout.
+42: Orders are charged in USD at checkout. The exact rate for your address is shown before you pay.
+43: 4. Delivery Time
+44: Orders are delivered within 10–17 business days after dispatch.
+45: Delivery times may vary due to customs processing and local postal services in the destination country.
+46: 5. Shipping Method
+47: All orders are dispatched from our warehouse in China by international air express . We offer one shipping service: Express.
+48: 6. Tracking
+49: Once your order has been dispatched, you will receive a shipping confirmation email. If your tracking information has not updated for more than 7 business days, email us and we will check with the carrier.
+50: 7. Duties and Import Taxes
+51: All prices include applicable duties and taxes. You will not be asked to pay any additional fees on delivery. If a carrier ever asks you for such a charge, pay it and email support@wardrobeclear.com — we will reimburse it.
+52: 8. Delays
+53: Although we aim to meet our delivery estimates, delays caused by weather, natural disasters, customs, public health emergencies (such as the COVID-19 pandemic), or other factors beyond our control may occur. We ask for your understanding during these times, and you can always email us for a status update.
+54: 9. Contact
+55: If you have any questions about your order or our shipping policy, email support@wardrobeclear.com . We reply within 1 business day, Monday to Friday.
+56: If you have any questions or require further assistance, please contact us:
+57: Mon – Fri : 09:00 AM-18:00 PM
+58: Weekend : 09:00 AM-17:00 PM
+59: Email Us：support@wardrobeclear.com
+60: Get direction
+61: HELP
+62: About Us
+63: Terms of Service
+64: Contact Us
+65: Return Policy
+66: Shipping Policy
+67: Privacy Policy
+68: Intellectual Property Rights
+69: Sign Up for Email
+70: Sign up to get first dibs on new arrivals, sales, exclusive content, events and more!
+71: Subscribe
+72: © 2026 WardrobeClear. All rights reserved. Powered by Shopify. Winway International Trade Co., Limited
+73: Skip to content
+74: Shopping cart
+75: Your cart is empty
+76: You may check out all the available products and buy some in the shop
+77: Return to shop
+78: Shop
+79: 0
+80: Wishlist
+81: 0
+82: Cart
+83: Account
+84: Search
+85: Compare Products
+86: Compare
+87: Clear All
+88: Choosing a selection results in a full page refresh.
+89: Opens in a new tab.
+90: Opens external website.
+91: Opens external website in a new window.
+92: Search our site
+93: Reset your password
+94: We will send you an email to reset your password
+95: Email *
+96: Cancel
+97: Reset password
+98: Log in
+99: Email *
+100: Password *
+101: Forgot your password?
+102: Log in
+103: New customer? Create your account
+104: Register
+105: First name
+106: Last name
+107: Email *
+108: Password *
+109: Register
+110: Already have an account? Log in here

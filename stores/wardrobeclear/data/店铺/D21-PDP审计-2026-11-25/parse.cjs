@@ -1,0 +1,16 @@
+﻿const fs=require('fs');const p='stores/wardrobeclear/data/店铺/D21-PDP审计-2026-11-25/pdp.json';
+const j=JSON.parse(fs.readFileSync(p,'utf8')).data;
+const pr=j.productByIdentifier, s=j.shop;
+console.log('ID',pr.id,'STATUS',pr.status,'TPL',pr.templateSuffix);
+console.log('TITLE',pr.title);
+console.log('VARIANTS',pr.variantsCount.count,'MEDIA',pr.mediaCount.count,'IMAGES',pr.images.nodes.length);
+console.log('PRICE',JSON.stringify(pr.priceRangeV2),'CMP',JSON.stringify(pr.compareAtPriceRange));
+console.log('SEO',JSON.stringify(pr.seo));
+console.log('OPTIONS',JSON.stringify(pr.options).slice(0,600));
+console.log('DESCLEN',pr.descriptionHtml.length);
+const imgs=pr.images.nodes;
+console.log('ALT_EMPTY',imgs.filter(i=>!i.altText||!i.altText.trim()).length,'OF',imgs.length);
+console.log('RATIOS',JSON.stringify(imgs.map(i=>i.width+'x'+i.height)));
+console.log('SHOP',s.name,s.currencyCode,JSON.stringify(s.customerAccountsV2),'checkoutApi',s.checkoutApiSupported,'cur',JSON.stringify(s.enabledPresentmentCurrencies),'countries',s.shipsToCountries.length);
+console.log('POLICIES',JSON.stringify(s.shopPolicies));
+console.log('WALLETS',JSON.stringify(s.paymentSettings));

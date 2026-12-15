@@ -1,0 +1,176 @@
+{
+ "at": "2026-11-16T07:21:49.901Z",
+ "locale": "es",
+ "per": [
+  {
+   "id": "gid://shopify/Product/15454999314665",
+   "kind": "Product",
+   "keys": [
+    "title",
+    "meta_description"
+   ],
+   "n": 2,
+   "outdated": 0
+  },
+  {
+   "id": "gid://shopify/Product/15454998298857",
+   "kind": "Product",
+   "keys": [
+    "title",
+    "meta_description"
+   ],
+   "n": 2,
+   "outdated": 0
+  },
+  {
+   "id": "gid://shopify/Product/15454997807337",
+   "kind": "Product",
+   "keys": [
+    "title",
+    "meta_description",
+    "body_html"
+   ],
+   "n": 3,
+   "outdated": 0
+  },
+  {
+   "id": "gid://shopify/Collection/514139914473",
+   "kind": "Collection",
+   "keys": [
+    "title"
+   ],
+   "n": 1,
+   "outdated": 0
+  },
+  {
+   "id": "gid://shopify/Menu/295878623465",
+   "kind": "Menu",
+   "keys": [
+    "title"
+   ],
+   "n": 1,
+   "outdated": 0
+  },
+  {
+   "id": "gid://shopify/Menu/295878656233",
+   "kind": "Menu",
+   "keys": [
+    "title"
+   ],
+   "n": 1,
+   "outdated": 0
+  },
+  {
+   "id": "gid://shopify/Menu/295878689001",
+   "kind": "Menu",
+   "keys": [
+    "title"
+   ],
+   "n": 1,
+   "outdated": 0
+  },
+  {
+   "id": "gid://shopify/Menu/302467055849",
+   "kind": "Menu",
+   "keys": [
+    "title"
+   ],
+   "n": 1,
+   "outdated": 0
+  },
+  {
+   "id": "gid://shopify/Page/166767689961",
+   "kind": "Page",
+   "keys": [
+    "title",
+    "body_html"
+   ],
+   "n": 2,
+   "outdated": 0
+  },
+  {
+   "id": "gid://shopify/Page/167011516649",
+   "kind": "Page",
+   "keys": [
+    "title"
+   ],
+   "n": 1,
+   "outdated": 0
+  },
+  {
+   "id": "gid://shopify/Page/167011713257",
+   "kind": "Page",
+   "keys": [
+    "title"
+   ],
+   "n": 1,
+   "outdated": 0
+  },
+  {
+   "id": "gid://shopify/Page/167011746025",
+   "kind": "Page",
+   "keys": [
+    "title"
+   ],
+   "n": 1,
+   "outdated": 0
+  },
+  {
+   "id": "gid://shopify/Page/167011877097",
+   "kind": "Page",
+   "keys": [
+    "title"
+   ],
+   "n": 1,
+   "outdated": 0
+  },
+  {
+   "id": "gid://shopify/Page/167103627497",
+   "kind": "Page",
+   "keys": [
+    "title",
+    "body_html"
+   ],
+   "n": 2,
+   "outdated": 0
+  },
+  {
+   "id": "gid://shopify/Page/167254360297",
+   "kind": "Page",
+   "keys": [
+    "title"
+   ],
+   "n": 1,
+   "outdated": 0
+  },
+  {
+   "id": "gid://shopify/Page/167254819049",
+   "kind": "Page",
+   "keys": [
+    "title",
+    "body_html"
+   ],
+   "n": 2,
+   "outdated": 0
+  }
+ ],
+ "products": {
+  "with": 3,
+  "total": 35
+ },
+ "pages": {
+  "with": 8,
+  "total": 8
+ },
+ "collections": {
+  "with": 1,
+  "total": 6
+ },
+ "samples": [
+  {
+   "id": "gid://shopify/Product/15454997807337",
+   "head": "<spz-accordion animate=\"\" class=\"product-desc-container lg:page-container i-spzhtml-layout-container\" data-full-width=\"true\" i-spzhtml-layout=\"container\" layout=\"container\"><section class=\"relative\" expanded=\"\"><div clas",
+   "len": 7640
+  }
+ ]
+}

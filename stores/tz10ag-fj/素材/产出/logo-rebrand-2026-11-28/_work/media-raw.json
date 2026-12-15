@@ -1,0 +1,88 @@
+{
+ "fetched_at": "2026-11-27T16:41:45.279Z",
+ "shop": "tz10ag-fj.myshopify.com",
+ "products": [
+  {
+   "handle": "motor-scent",
+   "id": "gid://shopify/Product/15521509638232",
+   "title": "Jovrel™ X6 M Motor Scent",
+   "status": "ACTIVE",
+   "vendor": "mysite",
+   "media": [
+    {
+     "pos": 1,
+     "media_id": "46961324327000",
+     "type": "IMAGE",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-2026-10-25-16-50-28.png",
+     "w": 1254,
+     "h": 1254,
+     "alt": ""
+    }
+   ],
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68123638333528",
+     "title": "Blue X6 M",
+     "sku": null,
+     "price": "9.99"
+    }
+   ]
+  },
+  {
+   "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+   "id": "gid://shopify/Product/15581384867928",
+   "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+   "status": "DRAFT",
+   "vendor": "Glomyx",
+   "media": [
+    {
+     "pos": 1,
+     "media_id": "47398192447576",
+     "type": "IMAGE",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-black-no-logo.png",
+     "w": 1254,
+     "h": 1254,
+     "alt": "Black Glomyx 4K 64MP flip-screen digital camera on a marble table, with included accessories labelled below"
+    },
+    {
+     "pos": 2,
+     "media_id": "47398192480344",
+     "type": "IMAGE",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-pink-no-logo.png",
+     "w": 1254,
+     "h": 1254,
+     "alt": "Pink Glomyx 4K 64MP flip-screen digital camera beside fruit on a table, with included accessories labelled below"
+    },
+    {
+     "pos": 3,
+     "media_id": "47398192513112",
+     "type": "IMAGE",
+     "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-white-no-logo.png",
+     "w": 1254,
+     "h": 1254,
+     "alt": "White Glomyx 4K 64MP flip-screen digital camera on a marble table beside a laptop, accessories labelled below"
+    }
+   ],
+   "variants": [
+    {
+     "id": "gid://shopify/ProductVariant/68351697387608",
+     "title": "Black",
+     "sku": null,
+     "price": "36.90"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68351699779672",
+     "title": "Pink",
+     "sku": null,
+     "price": "36.90"
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68351699812440",
+     "title": "White",
+     "sku": null,
+     "price": "36.90"
+    }
+   ]
+  }
+ ]
+}

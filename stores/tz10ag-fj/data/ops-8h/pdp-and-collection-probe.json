@@ -1,0 +1,68 @@
+{
+  "shopCollectionPage": "fail",
+  "brightmas-smart-balcony-lights": {
+    "status": "fail"
+  },
+  "christmas": {
+    "status": "fail"
+  },
+  "admin": [
+    {
+      "message": "Field 'priceRangeVaries' doesn't exist on type 'Product'",
+      "locations": [
+        {
+          "line": 1,
+          "column": 170
+        }
+      ],
+      "path": [
+        "query",
+        "p0",
+        "priceRangeVaries"
+      ],
+      "extensions": {
+        "code": "undefinedField",
+        "typeName": "Product",
+        "fieldName": "priceRangeVaries"
+      }
+    },
+    {
+      "message": "Field 'priceRangeVaries' doesn't exist on type 'Product'",
+      "locations": [
+        {
+          "line": 1,
+          "column": 381
+        }
+      ],
+      "path": [
+        "query",
+        "p1",
+        "priceRangeVaries"
+      ],
+      "extensions": {
+        "code": "undefinedField",
+        "typeName": "Product",
+        "fieldName": "priceRangeVaries"
+      }
+    },
+    {
+      "message": "Field 'priceRangeVaries' doesn't exist on type 'Product'",
+      "locations": [
+        {
+          "line": 1,
+          "column": 611
+        }
+      ],
+      "path": [
+        "query",
+        "p2",
+        "priceRangeVaries"
+      ],
+      "extensions": {
+        "code": "undefinedField",
+        "typeName": "Product",
+        "fieldName": "priceRangeVaries"
+      }
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+ "id": "gid://shopify/Product/15521516421208",
+ "title": "Glomyx™ Smart Balcony Lights",
+ "handle": "brightmas-smart-balcony-lights",
+ "status": "ACTIVE",
+ "publishedAt": "2026-11-07T07:38:01Z",
+ "templateSuffix": "1to1",
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18004202684504",
+   "name": "size",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/15331653025880",
+     "name": "1x1m (3'3\"x3'3\")"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/15331653058648",
+     "name": "2x2m (6'7\"x6'7\")"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/15331653091416",
+     "name": "3x3m (9'10\"x9'10\")"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/68123671887960",
+    "title": "1x1m (3'3\"x3'3\")",
+    "sku": "BOE100153-AB",
+    "price": "29.99",
+    "compareAtPrice": "159.99",
+    "inventoryQuantity": 1000,
+    "selectedOptions": [
+     {
+      "name": "size",
+      "value": "1x1m (3'3\"x3'3\")"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123671920728",
+    "title": "2x2m (6'7\"x6'7\")",
+    "sku": "BOE100153-AC",
+    "price": "34.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 1000,
+    "selectedOptions": [
+     {
+      "name": "size",
+      "value": "2x2m (6'7\"x6'7\")"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123671953496",
+    "title": "3x3m (9'10\"x9'10\")",
+    "sku": "BOE100153-AC-1",
+    "price": "39.99",
+    "compareAtPrice": null,
+    "inventoryQuantity": 1000,
+    "selectedOptions": [
+     {
+      "name": "size",
+      "value": "3x3m (9'10\"x9'10\")"
+     }
+    ]
+   }
+  ]
+ }
+}

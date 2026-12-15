@@ -1,0 +1,119 @@
+{
+ "tag": "xmas",
+ "handle": "christmas",
+ "width": 1440,
+ "info": {
+  "country": "AT",
+  "currency": "EUR",
+  "scrollW": 1440,
+  "innerW": 1440
+ },
+ "mapEntries": 3,
+ "variants": [
+  {
+   "id": "68123654651992",
+   "title": "BUY 3 + Mystery Gift",
+   "price": "45.00",
+   "compareAt": "90.00",
+   "map": [
+    4500,
+    9000
+   ]
+  },
+  {
+   "id": "68123654684760",
+   "title": "BUY 2",
+   "price": "39.99",
+   "compareAt": "79.98",
+   "map": [
+    3999,
+    7998
+   ]
+  },
+  {
+   "id": "68123654717528",
+   "title": "BUY 1",
+   "price": "29.99",
+   "compareAt": "59.98",
+   "map": [
+    2999,
+    5998
+   ]
+  }
+ ],
+ "mapMismatch": 0,
+ "dom": [
+  {
+   "variant": "68123654651992",
+   "title": "BUY 3 + Mystery Gift",
+   "now": "€45,00",
+   "was": "€90,00",
+   "display": "block",
+   "deco": "line-through",
+   "color": "rgb(154, 154, 154)",
+   "fontSize": "18px",
+   "nowBox": [
+    752,
+    193,
+    93,
+    44
+   ],
+   "wasBox": [
+    857,
+    203,
+    64,
+    31
+   ],
+   "scrollW": 1440,
+   "innerW": 1440
+  },
+  {
+   "variant": "68123654684760",
+   "title": "BUY 2",
+   "now": "€39,99",
+   "was": "€79,98",
+   "display": "block",
+   "deco": "line-through",
+   "color": "rgb(154, 154, 154)",
+   "fontSize": "18px",
+   "nowBox": [
+    752,
+    193,
+    90,
+    44
+   ],
+   "wasBox": [
+    854,
+    203,
+    62,
+    31
+   ],
+   "scrollW": 1440,
+   "innerW": 1440
+  },
+  {
+   "variant": "68123654717528",
+   "title": "BUY 1",
+   "now": "€29,99",
+   "was": "€59,98",
+   "display": "block",
+   "deco": "line-through",
+   "color": "rgb(154, 154, 154)",
+   "fontSize": "18px",
+   "nowBox": [
+    752,
+    193,
+    90,
+    44
+   ],
+   "wasBox": [
+    854,
+    203,
+    63,
+    31
+   ],
+   "scrollW": 1440,
+   "innerW": 1440
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+  "measuredAt": "2026-11-14T19:51:28.428Z",
+  "handle": "corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits",
+  "lockedVariantId": "67879858176233",
+  "results": [
+    {
+      "name": "html-bare",
+      "url": "https://xhj8pg-ir.myshopify.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits",
+      "httpStatus": 429,
+      "bytes": 18,
+      "title": null,
+      "priceHits": {},
+      "selectedVariantId": null,
+      "currencyHits": {
+        "USD": 0,
+        "SGD": 0,
+        "EUR": 0
+      },
+      "rateLimited": true
+    },
+    {
+      "name": "html-variant",
+      "url": "https://xhj8pg-ir.myshopify.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits?variant=67879858176233",
+      "httpStatus": 429,
+      "bytes": 18,
+      "title": null,
+      "priceHits": {},
+      "selectedVariantId": null,
+      "currencyHits": {
+        "USD": 0,
+        "SGD": 0,
+        "EUR": 0
+      },
+      "rateLimited": true
+    },
+    {
+      "name": "html-country",
+      "url": "https://xhj8pg-ir.myshopify.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits?country=US",
+      "httpStatus": 429,
+      "bytes": 18,
+      "title": null,
+      "priceHits": {},
+      "selectedVariantId": null,
+      "currencyHits": {
+        "USD": 0,
+        "SGD": 0,
+        "EUR": 0
+      },
+      "rateLimited": true
+    },
+    {
+      "name": "html-country-variant",
+      "url": "https://xhj8pg-ir.myshopify.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits?country=US&variant=67879858176233",
+      "httpStatus": 429,
+      "bytes": 18,
+      "title": null,
+      "priceHits": {},
+      "selectedVariantId": null,
+      "currencyHits": {
+        "USD": 0,
+        "SGD": 0,
+        "EUR": 0
+      },
+      "rateLimited": true
+    },
+    {
+      "name": "json-js",
+      "url": "https://xhj8pg-ir.myshopify.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits.js",
+      "httpStatus": 429,
+      "bytes": 18,
+      "title": null,
+      "priceHits": {},
+      "selectedVariantId": null,
+      "currencyHits": {
+        "USD": 0,
+        "SGD": 0,
+        "EUR": 0
+      },
+      "rateLimited": true,
+      "parseError": "Unexpected token 'l', \"local_rate_limited\" is not valid JSON"
+    },
+    {
+      "name": "json-product",
+      "url": "https://xhj8pg-ir.myshopify.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits.json",
+      "httpStatus": 429,
+      "bytes": 18,
+      "title": null,
+      "priceHits": {},
+      "selectedVariantId": null,
+      "currencyHits": {
+        "USD": 0,
+        "SGD": 0,
+        "EUR": 0
+      },
+      "rateLimited": true,
+      "parseError": "Unexpected token 'l', \"local_rate_limited\" is not valid JSON"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+ "indexJson": {
+  "charsB": 72487,
+  "charsN": 72487,
+  "sizeB": "72491",
+  "userErrors": [],
+  "upserted": [
+   {
+    "filename": "templates/index.json",
+    "size": "72491"
+   }
+  ],
+  "readback": {
+   "chars": 72487,
+   "exact": true,
+   "bestSellers": 1,
+   "allProducts": 0
+  }
+ },
+ "collection": {
+  "id": "gid://shopify/Collection/514104066281",
+  "titleB": "主页",
+  "handle": "frontpage",
+  "products": 1,
+  "userErrors": [],
+  "titleN": "Home",
+  "readback": {
+   "title": "Home",
+   "handle": "frontpage"
+  }
+ }
+}

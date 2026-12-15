@@ -1,0 +1,77 @@
+{
+ "item": "A1",
+ "title": "页脚：Mon – Fri 破折号后补空格、Weekend 同款、Email Us 全角冒号改半角",
+ "mode": "apply",
+ "generatedAt": "2026-11-29T15:23:36.301Z",
+ "shops": {
+  "glomyx": {
+   "ok": true,
+   "before": {
+    "bytes": 4102,
+    "am18": 1,
+    "amDash": 0,
+    "colon": 1
+   },
+   "after": {
+    "bytes": 4107,
+    "am18": 0,
+    "amDash": 2,
+    "colon": 0
+   },
+   "pending": true,
+   "upsert": {
+    "upsertedThemeFiles": [
+     {
+      "filename": "sections/footer-group.json",
+      "size": "4117"
+     }
+    ],
+    "userErrors": []
+   }
+  },
+  "wc": {
+   "ok": true,
+   "before": {
+    "bytes": 3966,
+    "am18": 1,
+    "amDash": 0,
+    "colon": 1
+   },
+   "after": {
+    "bytes": 3971,
+    "am18": 0,
+    "amDash": 2,
+    "colon": 0
+   },
+   "pending": true,
+   "upsert": {
+    "upsertedThemeFiles": [
+     {
+      "filename": "sections/footer-group.json",
+      "size": "3978"
+     }
+    ],
+    "userErrors": []
+   }
+  }
+ },
+ "errors": [],
+ "readback": {
+  "glomyx": {
+   "bytes": 4117,
+   "am18": 0,
+   "amDash": 2,
+   "colon": 0,
+   "sha1_16": "34aba73e13cb5953",
+   "passed": true
+  },
+  "wc": {
+   "bytes": 3978,
+   "am18": 0,
+   "amDash": 2,
+   "colon": 0,
+   "sha1_16": "e793a758868dea13",
+   "passed": true
+  }
+ }
+}

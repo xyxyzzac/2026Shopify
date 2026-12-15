@@ -1,0 +1,37 @@
+{
+  "tab": {
+    "id": "8AF3C1C09645EBEC1187BD83F9188CC4"
+  },
+  "steps": [
+    "Page.enable 122",
+    "Runtime.enable 131",
+    "poll0(23144ms): TIMEOUT Runtime.evaluate 20000ms",
+    "poll1(46174ms): TIMEOUT Runtime.evaluate 20000ms",
+    "poll2(69192ms): TIMEOUT Runtime.evaluate 20000ms",
+    "poll3(92195ms): TIMEOUT Runtime.evaluate 20000ms",
+    "poll4(115215ms): TIMEOUT Runtime.evaluate 20000ms",
+    "poll5(138240ms): TIMEOUT Runtime.evaluate 20000ms",
+    "poll6(161257ms): TIMEOUT Runtime.evaluate 20000ms",
+    "poll7(184277ms): TIMEOUT Runtime.evaluate 20000ms",
+    "poll8(207281ms): TIMEOUT Runtime.evaluate 20000ms",
+    "poll9(230290ms): TIMEOUT Runtime.evaluate 20000ms",
+    "tab closed"
+  ],
+  "results": {},
+  "error": "TIMEOUT Runtime.evaluate 30000ms",
+  "elapsedMs": 260312,
+  "events": [
+    "Page.frameStartedNavigating",
+    "Runtime.executionContextCreated",
+    "Runtime.executionContextsCleared",
+    "Page.frameNavigated",
+    "Page.frameAttached",
+    "Page.frameRequestedNavigation",
+    "Page.frameStartedLoading",
+    "Page.frameStoppedLoading",
+    "Page.frameScheduledNavigation",
+    "Page.frameClearedScheduledNavigation",
+    "Runtime.executionContextDestroyed",
+    "Page.domContentEventFired"
+  ]
+}

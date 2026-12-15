@@ -1,0 +1,184 @@
+{
+ "es": {
+  "PRODUCT": {
+   "resources": 35,
+   "keys": 210,
+   "translated": 7,
+   "outdated": 0
+  },
+  "PAGE": {
+   "resources": 8,
+   "keys": 24,
+   "translated": 11,
+   "outdated": 0
+  },
+  "COLLECTION": {
+   "resources": 6,
+   "keys": 24,
+   "translated": 1,
+   "outdated": 0
+  },
+  "MENU": {
+   "resources": 4,
+   "keys": 4,
+   "translated": 4,
+   "outdated": 0
+  }
+ },
+ "nl": {
+  "PRODUCT": {
+   "resources": 35,
+   "keys": 210,
+   "translated": 35,
+   "outdated": 0
+  },
+  "PAGE": {
+   "resources": 8,
+   "keys": 24,
+   "translated": 9,
+   "outdated": 0
+  },
+  "COLLECTION": {
+   "resources": 6,
+   "keys": 24,
+   "translated": 6,
+   "outdated": 0
+  },
+  "MENU": {
+   "resources": 4,
+   "keys": 4,
+   "translated": 4,
+   "outdated": 0
+  }
+ },
+ "fr": {
+  "PRODUCT": {
+   "resources": 35,
+   "keys": 210,
+   "translated": 105,
+   "outdated": 0
+  },
+  "PAGE": {
+   "resources": 8,
+   "keys": 24,
+   "translated": 9,
+   "outdated": 0
+  },
+  "COLLECTION": {
+   "resources": 6,
+   "keys": 24,
+   "translated": 6,
+   "outdated": 0
+  },
+  "MENU": {
+   "resources": 4,
+   "keys": 4,
+   "translated": 4,
+   "outdated": 0
+  }
+ },
+ "de": {
+  "PRODUCT": {
+   "resources": 35,
+   "keys": 210,
+   "translated": 173,
+   "outdated": 0
+  },
+  "PAGE": {
+   "resources": 8,
+   "keys": 24,
+   "translated": 16,
+   "outdated": 0
+  },
+  "COLLECTION": {
+   "resources": 6,
+   "keys": 24,
+   "translated": 18,
+   "outdated": 0
+  },
+  "MENU": {
+   "resources": 4,
+   "keys": 4,
+   "translated": 4,
+   "outdated": 0
+  }
+ },
+ "it": {
+  "PRODUCT": {
+   "resources": 35,
+   "keys": 210,
+   "translated": 0,
+   "outdated": 0
+  },
+  "PAGE": {
+   "resources": 8,
+   "keys": 24,
+   "translated": 2,
+   "outdated": 0
+  },
+  "COLLECTION": {
+   "resources": 6,
+   "keys": 24,
+   "translated": 0,
+   "outdated": 0
+  },
+  "MENU": {
+   "resources": 4,
+   "keys": 4,
+   "translated": 0,
+   "outdated": 0
+  }
+ },
+ "pl": {
+  "PRODUCT": {
+   "resources": 35,
+   "keys": 210,
+   "translated": 0,
+   "outdated": 0
+  },
+  "PAGE": {
+   "resources": 8,
+   "keys": 24,
+   "translated": 2,
+   "outdated": 0
+  },
+  "COLLECTION": {
+   "resources": 6,
+   "keys": 24,
+   "translated": 0,
+   "outdated": 0
+  },
+  "MENU": {
+   "resources": 4,
+   "keys": 4,
+   "translated": 0,
+   "outdated": 0
+  }
+ },
+ "sv": {
+  "PRODUCT": {
+   "resources": 35,
+   "keys": 210,
+   "translated": 0,
+   "outdated": 0
+  },
+  "PAGE": {
+   "resources": 8,
+   "keys": 24,
+   "translated": 2,
+   "outdated": 0
+  },
+  "COLLECTION": {
+   "resources": 6,
+   "keys": 24,
+   "translated": 0,
+   "outdated": 0
+  },
+  "MENU": {
+   "resources": 4,
+   "keys": 4,
+   "translated": 0,
+   "outdated": 0
+  }
+ }
+}

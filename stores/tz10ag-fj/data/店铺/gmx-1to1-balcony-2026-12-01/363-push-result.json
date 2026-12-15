@@ -1,0 +1,22 @@
+{
+ "headerBytes": 363,
+ "payloadBytes": 51840,
+ "fullBytes": 52203,
+ "before": {
+  "size": 51840,
+  "checksum": "1ab774d6cc77e6095bb88729ef81ab66"
+ },
+ "main": {
+  "size": 52203,
+  "checksum": "92c9feac5e406d19453d4290a42a7b33"
+ },
+ "after": {
+  "size": 52203,
+  "checksum": "92c9feac5e406d19453d4290a42a7b33"
+ },
+ "match": {
+  "size": true,
+  "checksum": true,
+  "valueEqual": true
+ }
+}

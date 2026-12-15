@@ -1,0 +1,576 @@
+{
+ "de": {
+  "PRODUCT": {
+   "resources": 35,
+   "resourcesWithTranslation": 35,
+   "translatedKeys": 173
+  },
+  "COLLECTION": {
+   "resources": 6,
+   "resourcesWithTranslation": 6,
+   "translatedKeys": 18
+  },
+  "PAGE": {
+   "resources": 8,
+   "resourcesWithTranslation": 8,
+   "translatedKeys": 16
+  },
+  "SHOP_POLICY": {
+   "resources": 4,
+   "resourcesWithTranslation": 4,
+   "translatedKeys": 4
+  },
+  "ONLINE_STORE_THEME": {
+   "resources": 1,
+   "resourcesWithTranslation": 1,
+   "translatedKeys": 5282
+  },
+  "EMAIL_TEMPLATE": {
+   "resources": 66,
+   "resourcesWithTranslation": 66,
+   "translatedKeys": 132
+  },
+  "PRODUCT_OPTION": {
+   "resources": 68,
+   "resourcesWithTranslation": 68,
+   "translatedKeys": 68
+  },
+  "PRODUCT_OPTION_VALUE": {
+   "resources": 562,
+   "resourcesWithTranslation": 470,
+   "translatedKeys": 470
+  },
+  "BLOG": {
+   "resources": 1,
+   "resourcesWithTranslation": 1,
+   "translatedKeys": 1
+  },
+  "ARTICLE": {
+   "resources": 0,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "MENU": {
+   "resources": 4,
+   "resourcesWithTranslation": 4,
+   "translatedKeys": 4
+  },
+  "METAOBJECT": {
+   "resources": 0,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "FILTER": {
+   "resources": 2,
+   "resourcesWithTranslation": 2,
+   "translatedKeys": 2
+  },
+  "LINK": {
+   "resources": 16,
+   "resourcesWithTranslation": 16,
+   "translatedKeys": 16
+  },
+  "SHOP": {
+   "resources": 1,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "_total": {
+   "resources": 774,
+   "resourcesWithTranslation": 681,
+   "translatedKeys": 6186
+  }
+ },
+ "fr": {
+  "PRODUCT": {
+   "resources": 35,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "COLLECTION": {
+   "resources": 6,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "PAGE": {
+   "resources": 8,
+   "resourcesWithTranslation": 1,
+   "translatedKeys": 2
+  },
+  "SHOP_POLICY": {
+   "resources": 4,
+   "resourcesWithTranslation": 4,
+   "translatedKeys": 4
+  },
+  "ONLINE_STORE_THEME": {
+   "resources": 1,
+   "resourcesWithTranslation": 1,
+   "translatedKeys": 4433
+  },
+  "EMAIL_TEMPLATE": {
+   "resources": 66,
+   "resourcesWithTranslation": 66,
+   "translatedKeys": 132
+  },
+  "PRODUCT_OPTION": {
+   "resources": 68,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "PRODUCT_OPTION_VALUE": {
+   "resources": 562,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "BLOG": {
+   "resources": 1,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "ARTICLE": {
+   "resources": 0,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "MENU": {
+   "resources": 4,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "METAOBJECT": {
+   "resources": 0,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "FILTER": {
+   "resources": 2,
+   "resourcesWithTranslation": 2,
+   "translatedKeys": 2
+  },
+  "LINK": {
+   "resources": 16,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "SHOP": {
+   "resources": 1,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "_total": {
+   "resources": 774,
+   "resourcesWithTranslation": 74,
+   "translatedKeys": 4573
+  }
+ },
+ "es": {
+  "PRODUCT": {
+   "resources": 35,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "COLLECTION": {
+   "resources": 6,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "PAGE": {
+   "resources": 8,
+   "resourcesWithTranslation": 1,
+   "translatedKeys": 2
+  },
+  "SHOP_POLICY": {
+   "resources": 4,
+   "resourcesWithTranslation": 4,
+   "translatedKeys": 4
+  },
+  "ONLINE_STORE_THEME": {
+   "resources": 1,
+   "resourcesWithTranslation": 1,
+   "translatedKeys": 4433
+  },
+  "EMAIL_TEMPLATE": {
+   "resources": 66,
+   "resourcesWithTranslation": 66,
+   "translatedKeys": 132
+  },
+  "PRODUCT_OPTION": {
+   "resources": 68,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "PRODUCT_OPTION_VALUE": {
+   "resources": 562,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "BLOG": {
+   "resources": 1,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "ARTICLE": {
+   "resources": 0,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "MENU": {
+   "resources": 4,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "METAOBJECT": {
+   "resources": 0,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "FILTER": {
+   "resources": 2,
+   "resourcesWithTranslation": 2,
+   "translatedKeys": 2
+  },
+  "LINK": {
+   "resources": 16,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "SHOP": {
+   "resources": 1,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "_total": {
+   "resources": 774,
+   "resourcesWithTranslation": 74,
+   "translatedKeys": 4573
+  }
+ },
+ "it": {
+  "PRODUCT": {
+   "resources": 35,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "COLLECTION": {
+   "resources": 6,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "PAGE": {
+   "resources": 8,
+   "resourcesWithTranslation": 1,
+   "translatedKeys": 2
+  },
+  "SHOP_POLICY": {
+   "resources": 4,
+   "resourcesWithTranslation": 4,
+   "translatedKeys": 4
+  },
+  "ONLINE_STORE_THEME": {
+   "resources": 1,
+   "resourcesWithTranslation": 1,
+   "translatedKeys": 4433
+  },
+  "EMAIL_TEMPLATE": {
+   "resources": 66,
+   "resourcesWithTranslation": 66,
+   "translatedKeys": 132
+  },
+  "PRODUCT_OPTION": {
+   "resources": 68,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "PRODUCT_OPTION_VALUE": {
+   "resources": 562,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "BLOG": {
+   "resources": 1,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "ARTICLE": {
+   "resources": 0,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "MENU": {
+   "resources": 4,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "METAOBJECT": {
+   "resources": 0,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "FILTER": {
+   "resources": 2,
+   "resourcesWithTranslation": 2,
+   "translatedKeys": 2
+  },
+  "LINK": {
+   "resources": 16,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "SHOP": {
+   "resources": 1,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "_total": {
+   "resources": 774,
+   "resourcesWithTranslation": 74,
+   "translatedKeys": 4573
+  }
+ },
+ "pl": {
+  "PRODUCT": {
+   "resources": 35,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "COLLECTION": {
+   "resources": 6,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "PAGE": {
+   "resources": 8,
+   "resourcesWithTranslation": 1,
+   "translatedKeys": 2
+  },
+  "SHOP_POLICY": {
+   "resources": 4,
+   "resourcesWithTranslation": 4,
+   "translatedKeys": 4
+  },
+  "ONLINE_STORE_THEME": {
+   "resources": 1,
+   "resourcesWithTranslation": 1,
+   "translatedKeys": 4608
+  },
+  "EMAIL_TEMPLATE": {
+   "resources": 66,
+   "resourcesWithTranslation": 66,
+   "translatedKeys": 132
+  },
+  "PRODUCT_OPTION": {
+   "resources": 68,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "PRODUCT_OPTION_VALUE": {
+   "resources": 562,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "BLOG": {
+   "resources": 1,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "ARTICLE": {
+   "resources": 0,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "MENU": {
+   "resources": 4,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "METAOBJECT": {
+   "resources": 0,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "FILTER": {
+   "resources": 2,
+   "resourcesWithTranslation": 2,
+   "translatedKeys": 2
+  },
+  "LINK": {
+   "resources": 16,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "SHOP": {
+   "resources": 1,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "_total": {
+   "resources": 774,
+   "resourcesWithTranslation": 74,
+   "translatedKeys": 4748
+  }
+ },
+ "nl": {
+  "PRODUCT": {
+   "resources": 35,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "COLLECTION": {
+   "resources": 6,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "PAGE": {
+   "resources": 8,
+   "resourcesWithTranslation": 1,
+   "translatedKeys": 2
+  },
+  "SHOP_POLICY": {
+   "resources": 4,
+   "resourcesWithTranslation": 4,
+   "translatedKeys": 4
+  },
+  "ONLINE_STORE_THEME": {
+   "resources": 1,
+   "resourcesWithTranslation": 1,
+   "translatedKeys": 4258
+  },
+  "EMAIL_TEMPLATE": {
+   "resources": 66,
+   "resourcesWithTranslation": 66,
+   "translatedKeys": 132
+  },
+  "PRODUCT_OPTION": {
+   "resources": 68,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "PRODUCT_OPTION_VALUE": {
+   "resources": 562,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "BLOG": {
+   "resources": 1,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "ARTICLE": {
+   "resources": 0,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "MENU": {
+   "resources": 4,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "METAOBJECT": {
+   "resources": 0,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "FILTER": {
+   "resources": 2,
+   "resourcesWithTranslation": 2,
+   "translatedKeys": 2
+  },
+  "LINK": {
+   "resources": 16,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "SHOP": {
+   "resources": 1,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "_total": {
+   "resources": 774,
+   "resourcesWithTranslation": 74,
+   "translatedKeys": 4398
+  }
+ },
+ "sv": {
+  "PRODUCT": {
+   "resources": 35,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "COLLECTION": {
+   "resources": 6,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "PAGE": {
+   "resources": 8,
+   "resourcesWithTranslation": 1,
+   "translatedKeys": 2
+  },
+  "SHOP_POLICY": {
+   "resources": 4,
+   "resourcesWithTranslation": 4,
+   "translatedKeys": 4
+  },
+  "ONLINE_STORE_THEME": {
+   "resources": 1,
+   "resourcesWithTranslation": 1,
+   "translatedKeys": 4258
+  },
+  "EMAIL_TEMPLATE": {
+   "resources": 66,
+   "resourcesWithTranslation": 66,
+   "translatedKeys": 132
+  },
+  "PRODUCT_OPTION": {
+   "resources": 68,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "PRODUCT_OPTION_VALUE": {
+   "resources": 562,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "BLOG": {
+   "resources": 1,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "ARTICLE": {
+   "resources": 0,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "MENU": {
+   "resources": 4,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "METAOBJECT": {
+   "resources": 0,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "FILTER": {
+   "resources": 2,
+   "resourcesWithTranslation": 2,
+   "translatedKeys": 2
+  },
+  "LINK": {
+   "resources": 16,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "SHOP": {
+   "resources": 1,
+   "resourcesWithTranslation": 0,
+   "translatedKeys": 0
+  },
+  "_total": {
+   "resources": 774,
+   "resourcesWithTranslation": 74,
+   "translatedKeys": 4398
+  }
+ }
+}

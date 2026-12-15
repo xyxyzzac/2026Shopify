@@ -29,7 +29,8 @@ You can also find the product description and any listed specifications on the p
 We usually reply within 1–2 business days (Monday to Friday).
 
 Best regards,
-Glomyx Support Team
+{{agent_name}}
+Glomyx Support
 ~~~
 
 ## 3. 依据对照
@@ -53,4 +54,4 @@ Glomyx Support Team
 |---|---|---|
 | {{customer_name}} | 否 | — |
 | {{product_url}} | 视情况 | 客户已给商品链接就填；没给就删掉这一段 |
-| （无签名变量） | — | 落款固定 **Glomyx Support Team**（不署个人名、不带邮箱行） |
+| {{agent_name}} | 是 | 署名：白班 `Emma`（08:00–20:00 CST）/ 夜班 `Lucas`（20:00–08:00 CST）；同一线程不换人 |

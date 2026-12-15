@@ -1,0 +1,66 @@
+{
+  "generatedAt": "2026-11-29T15:17:54.581Z",
+  "handle": "glomyx-motor-scent",
+  "variants": [
+    {
+      "variant": {
+        "tag": "default",
+        "id": "68351485444184",
+        "name": "Orange Raptor"
+      },
+      "status": 429,
+      "bytes": 18,
+      "file": "stores/tz10ag-fj/data/店铺/g3-audit-2026-11-29/motor-live-default-68351485444184.html",
+      "hits": {
+        "gmx-price": 0,
+        "gmx-was": 0,
+        "99,90": 0,
+        "99.90": 0,
+        "&euro;99": 0,
+        "€99": 0,
+        "display:none": 0
+      },
+      "priceBlock": ""
+    },
+    {
+      "variant": {
+        "tag": "mid",
+        "id": "68351485476952",
+        "name": "Blue Raptor"
+      },
+      "status": 429,
+      "bytes": 18,
+      "file": "stores/tz10ag-fj/data/店铺/g3-audit-2026-11-29/motor-live-mid-68351485476952.html",
+      "hits": {
+        "gmx-price": 0,
+        "gmx-was": 0,
+        "99,90": 0,
+        "99.90": 0,
+        "&euro;99": 0,
+        "€99": 0,
+        "display:none": 0
+      },
+      "priceBlock": ""
+    },
+    {
+      "variant": {
+        "tag": "last",
+        "id": "68351485804632",
+        "name": "Grey Shelby GT500"
+      },
+      "status": 429,
+      "bytes": 18,
+      "file": "stores/tz10ag-fj/data/店铺/g3-audit-2026-11-29/motor-live-last-68351485804632.html",
+      "hits": {
+        "gmx-price": 0,
+        "gmx-was": 0,
+        "99,90": 0,
+        "99.90": 0,
+        "&euro;99": 0,
+        "€99": 0,
+        "display:none": 0
+      },
+      "priceBlock": ""
+    }
+  ]
+}

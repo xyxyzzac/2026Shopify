@@ -1,0 +1,173 @@
+{
+  "key": "gmx",
+  "at": "2026-11-28T13:57:11.878Z",
+  "precheck": {
+    "copyCount": 467,
+    "mainCount": 467,
+    "missing": [],
+    "extra": [],
+    "changedCount": 13,
+    "changed": [
+      "assets/hdt-product-card.scss.css",
+      "config/settings_data.json",
+      "snippets/card-product1.liquid",
+      "snippets/card-product10.liquid",
+      "snippets/card-product11.liquid",
+      "snippets/card-product2.liquid",
+      "snippets/card-product3.liquid",
+      "snippets/card-product4.liquid",
+      "snippets/card-product5.liquid",
+      "snippets/card-product6.liquid",
+      "snippets/card-product7.liquid",
+      "snippets/card-product8.liquid",
+      "snippets/card-product9.liquid"
+    ],
+    "zeroByte": [
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid"
+    ],
+    "zeroByteMain": [
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid"
+    ],
+    "zeroSameAsMain": true,
+    "templates": {
+      "templates/product.1to1.json": {
+        "checksum": "b217ba48f7f932cf02cef93f5dd12946",
+        "expect": "b217ba48f7f932cf02cef93f5dd12946",
+        "match": true,
+        "size": 8682
+      },
+      "templates/product.1to1-cam.json": {
+        "checksum": "9a6f1c03dd7c34a8dc7d27e79ec5bcd8",
+        "expect": "9a6f1c03dd7c34a8dc7d27e79ec5bcd8",
+        "match": true,
+        "size": 11384
+      },
+      "templates/product.christmas.json": {
+        "checksum": "787088eb0a9a559b995f729362c9d43d",
+        "expect": "787088eb0a9a559b995f729362c9d43d",
+        "match": true,
+        "size": 6004
+      }
+    },
+    "css": {
+      "size": 57568,
+      "hasMarker": true
+    },
+    "pass": true
+  },
+  "publish": {
+    "theme": {
+      "id": "gid://shopify/OnlineStoreTheme/189088039000",
+      "name": "pdp-cam-1to1-2026-11-28-type-A-2026-11-28",
+      "role": "MAIN"
+    },
+    "userErrors": [],
+    "at": "2026-11-28T13:57:17.462Z"
+  },
+  "themes": {
+    "list": [
+      {
+        "id": "188078620760",
+        "name": "Horizon",
+        "role": "unpublished"
+      },
+      {
+        "id": "188122333272",
+        "name": "c012ad631a8e543ebd09c24a47c861eb",
+        "role": "unpublished"
+      },
+      {
+        "id": "188211855448",
+        "name": "ZZ-作废-c012ad631a8e543ebd09c24a47c861eb 的副本-11-28",
+        "role": "unpublished"
+      },
+      {
+        "id": "188255174744",
+        "name": "ZZ-作废-glomyx-staging-2026-11-10-11-28",
+        "role": "unpublished"
+      },
+      {
+        "id": "188964012120",
+        "name": "ZZ-作废-ship-timing-2026-11-25-11-28",
+        "role": "unpublished"
+      },
+      {
+        "id": "189060284504",
+        "name": "ZZ-作废-Copy of ship-timing-2026-11-25-11-28",
+        "role": "unpublished"
+      },
+      {
+        "id": "189060415576",
+        "name": "ZZ-作废-Copy of ship-timing-2026-11-25-11-28",
+        "role": "unpublished"
+      },
+      {
+        "id": "189061070936",
+        "name": "ZZ-作废-promo-bar-2026-11-28-11-28",
+        "role": "unpublished"
+      },
+      {
+        "id": "189061136472",
+        "name": "ZZ-作废-pdp-1to1-2026-11-28-11-28",
+        "role": "unpublished"
+      },
+      {
+        "id": "189061333080",
+        "name": "ZZ-作废-Copy of pdp-1to1-2026-11-28-11-28",
+        "role": "unpublished"
+      },
+      {
+        "id": "189061365848",
+        "name": "回滚版-pdp-1to1-2026-11-28",
+        "role": "unpublished"
+      },
+      {
+        "id": "189061595224",
+        "name": "ZZ-作废-pdp-1to1-v2-2026-11-28-11-28",
+        "role": "unpublished"
+      },
+      {
+        "id": "189062381656",
+        "name": "pdp-1to1-v3-2026-11-28",
+        "role": "unpublished"
+      },
+      {
+        "id": "189064249432",
+        "name": "home-cats-2026-11-28",
+        "role": "unpublished"
+      },
+      {
+        "id": "189067198552",
+        "name": "pdp-cam-1to1-2026-11-28",
+        "role": "unpublished"
+      },
+      {
+        "id": "189088039000",
+        "name": "pdp-cam-1to1-2026-11-28-type-A-2026-11-28",
+        "role": "main"
+      },
+      {
+        "id": "189088202840",
+        "name": "pdp-cam-1to1-2026-11-28-type-A-orange-2026-11-28",
+        "role": "unpublished"
+      }
+    ],
+    "mainCount": 1,
+    "main": [
+      {
+        "id": "189088039000",
+        "name": "pdp-cam-1to1-2026-11-28-type-A-2026-11-28",
+        "role": "main"
+      }
+    ],
+    "copyNow": {
+      "id": "189088039000",
+      "name": "pdp-cam-1to1-2026-11-28-type-A-2026-11-28",
+      "role": "main"
+    }
+  }
+}

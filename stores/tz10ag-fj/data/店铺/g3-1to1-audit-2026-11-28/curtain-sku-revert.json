@@ -1,0 +1,135 @@
+{
+  "before": {
+    "id": "gid://shopify/Product/15521516126296",
+    "title": "DIY LED Pixel Curtain Lights – App-Controlled Animated Christmas Display Screen",
+    "variants": {
+      "nodes": [
+        {
+          "id": "gid://shopify/ProductVariant/68123669692504",
+          "title": "3.3 ft x 3.3 ft (1m x 1m)",
+          "sku": "GLX-CURTAIN-1000",
+          "price": "29.98",
+          "compareAtPrice": "59.96",
+          "inventoryQuantity": 1000
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68123669725272",
+          "title": "5.5 ft x 5.5 ft (2m x 2m)",
+          "sku": "GLX-CURTAIN-2000",
+          "price": "36.98",
+          "compareAtPrice": "73.96",
+          "inventoryQuantity": 1000
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68123669758040",
+          "title": "9.8 ft x 9.8 ft (3m x 3m)",
+          "sku": "GLX-CURTAIN-3000",
+          "price": "44.98",
+          "compareAtPrice": "89.96",
+          "inventoryQuantity": 1000
+        }
+      ]
+    }
+  },
+  "raw": {
+    "data": {
+      "productVariantsBulkUpdate": {
+        "productVariants": [
+          {
+            "id": "gid://shopify/ProductVariant/68123669692504",
+            "title": "3.3 ft x 3.3 ft (1m x 1m)",
+            "sku": "BOE100153-AB",
+            "price": "29.98",
+            "compareAtPrice": "59.96",
+            "inventoryQuantity": 1000
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68123669725272",
+            "title": "5.5 ft x 5.5 ft (2m x 2m)",
+            "sku": "BOE100153-AC",
+            "price": "36.98",
+            "compareAtPrice": "73.96",
+            "inventoryQuantity": 1000
+          },
+          {
+            "id": "gid://shopify/ProductVariant/68123669758040",
+            "title": "9.8 ft x 9.8 ft (3m x 3m)",
+            "sku": "BOE100153-AC-1",
+            "price": "44.98",
+            "compareAtPrice": "89.96",
+            "inventoryQuantity": 1000
+          }
+        ],
+        "userErrors": []
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 11,
+        "actualQueryCost": 11,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1989,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "after": {
+    "products": {
+      "nodes": [
+        {
+          "variants": {
+            "nodes": [
+              {
+                "title": "3.3 ft x 3.3 ft (1m x 1m)",
+                "sku": "BOE100153-AB",
+                "price": "29.98",
+                "compareAtPrice": "59.96",
+                "inventoryQuantity": 1000
+              },
+              {
+                "title": "5.5 ft x 5.5 ft (2m x 2m)",
+                "sku": "BOE100153-AC",
+                "price": "36.98",
+                "compareAtPrice": "73.96",
+                "inventoryQuantity": 1000
+              },
+              {
+                "title": "9.8 ft x 9.8 ft (3m x 3m)",
+                "sku": "BOE100153-AC-1",
+                "price": "44.98",
+                "compareAtPrice": "89.96",
+                "inventoryQuantity": 1000
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "balcony": {
+    "products": {
+      "nodes": [
+        {
+          "variants": {
+            "nodes": [
+              {
+                "title": "1x1m (3'3\"x3'3\")",
+                "sku": "BOE100153-AB"
+              },
+              {
+                "title": "2x2m (6'7\"x6'7\")",
+                "sku": "BOE100153-AC"
+              },
+              {
+                "title": "3x3m (9'10\"x9'10\")",
+                "sku": "BOE100153-AC-1"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

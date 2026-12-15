@@ -1,0 +1,49 @@
+{
+ "item": "A4",
+ "title": "index.json 删 AI 生成订阅块（连空 section 一起移除）",
+ "file": "templates/index.json",
+ "mode": "apply",
+ "generatedAt": "2026-11-29T15:26:23.651Z",
+ "before": {
+  "sections": 15,
+  "order": 15,
+  "aiHits": 3,
+  "bytes": 72831,
+  "sha1_16": "d8836d54730dc2b2"
+ },
+ "after": {
+  "sections": 14,
+  "order": 14,
+  "aiHits": 0,
+  "bytes": 71537,
+  "sha1_16": "320892a5700618f5"
+ },
+ "detail": {
+  "aiSectionId": "17940435076320647f",
+  "aiBlockId": "ai_gen_block_f849b00_wpqBqk",
+  "secBlocksBefore": 1,
+  "removedSection": true,
+  "sectionType": "_blocks"
+ },
+ "upsert": {
+  "upsertedThemeFiles": [
+   {
+    "filename": "templates/index.json",
+    "size": "71555"
+   }
+  ],
+  "userErrors": []
+ },
+ "readback": {
+  "bytes": 71555,
+  "sha1_16": "ae704432f3bac071",
+  "contentMatchExpected": false,
+  "aiHits": 0,
+  "sectionsExpected": 14,
+  "sections": 14,
+  "order": 14,
+  "passed": true,
+  "contentMatchIgnoringShopifyHeader": true,
+  "note": "线上回读多出 Shopify 自动生成的 /* auto-generated */ 注释头（363 字符），去掉注释头后 sha1_16 与本地重建完全一致 320892a5700618f5"
+ }
+}

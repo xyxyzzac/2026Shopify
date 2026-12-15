@@ -1,0 +1,28 @@
+{
+ "glomyxMotorScent": {
+  "handle": "glomyx-motor-scent",
+  "status": "ACTIVE",
+  "templateSuffix": "1to1-motor",
+  "variantsCount": {
+   "count": 22
+  }
+ },
+ "oldMotorScent": {
+  "handle": "motor-scent",
+  "status": "DRAFT",
+  "templateSuffix": null,
+  "variants": {
+   "nodes": [
+    {
+     "title": "Blue X6 M",
+     "price": "9.99",
+     "compareAtPrice": "49.95"
+    }
+   ]
+  }
+ },
+ "handlesBlockHas": {
+  "glomyx": 0,
+  "bare": 0
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "at": "2026-11-24T15:16:33.487Z",
+ "reads": {
+  "LIVE": {
+   "themeId": "gid://shopify/OnlineStoreTheme/190093623529",
+   "status": 200,
+   "errors": null,
+   "files": [
+    {
+     "filename": "blocks/_delivery_return.liquid",
+     "size": "10154",
+     "chars": 10154,
+     "updatedAt": "2026-11-11T17:14:07Z",
+     "hits": {
+      "ship": 3,
+      "deliver": 11
+     }
+    },
+    {
+     "filename": "sections/featured-product.liquid",
+     "size": "8525",
+     "chars": 8525,
+     "updatedAt": "2026-11-11T17:14:07Z",
+     "hits": {
+      "ship": 1,
+      "deliver": 3
+     }
+    }
+   ]
+  },
+  "COPY-D8": {
+   "themeId": "gid://shopify/OnlineStoreTheme/190232166633",
+   "status": 200,
+   "errors": null,
+   "files": [
+    {
+     "filename": "blocks/_delivery_return.liquid",
+     "size": "10140",
+     "chars": 10138,
+     "updatedAt": "2026-11-14T23:05:26Z",
+     "hits": {
+      "ship": 3,
+      "business day": 1,
+      "10–17": 1,
+      "deliver": 10
+     }
+    },
+    {
+     "filename": "sections/featured-product.liquid",
+     "size": "8511",
+     "chars": 8509,
+     "updatedAt": "2026-11-14T23:05:25Z",
+     "hits": {
+      "ship": 1,
+      "business day": 1,
+      "10–17": 1,
+      "deliver": 2
+     }
+    }
+   ]
+  }
+ },
+ "policyTranslations": {
+  "de": {
+   "status": 200,
+   "key": "body",
+   "hasValue": true,
+   "outdated": false,
+   "errors": null
+  },
+  "es": {
+   "status": 200,
+   "key": "body",
+   "hasValue": true,
+   "outdated": false,
+   "errors": null
+  },
+  "fr": {
+   "status": 200,
+   "key": "body",
+   "hasValue": true,
+   "outdated": false,
+   "errors": null
+  },
+  "it": {
+   "status": 200,
+   "key": "body",
+   "hasValue": true,
+   "outdated": false,
+   "errors": null
+  },
+  "nl": {
+   "status": 200,
+   "key": "body",
+   "hasValue": true,
+   "outdated": false,
+   "errors": null
+  },
+  "pl": {
+   "status": 200,
+   "key": "body",
+   "hasValue": true,
+   "outdated": false,
+   "errors": null
+  },
+  "sv": {
+   "status": 200,
+   "key": "body",
+   "hasValue": true,
+   "outdated": false,
+   "errors": null
+  }
+ },
+ "themes": [
+  "UNPUBLISHED 189617275113 Horizon",
+  "UNPUBLISHED 189864935657 11/6",
+  "UNPUBLISHED 189872472297 New Theme",
+  "UNPUBLISHED 189955801321 fix-2026-11-08",
+  "UNPUBLISHED 189961601257 fix-2026-11-09",
+  "UNPUBLISHED 190024319209 selector-only-2026-11-10",
+  "UNPUBLISHED 190029922537 copyright-2026-11-10",
+  "UNPUBLISHED 190030381289 company-copyright-2026-11-10",
+  "UNPUBLISHED 190034870505 selector-4items-2026-11-10",
+  "UNPUBLISHED 190090936553 oceanpayment-2026-11-12",
+  "UNPUBLISHED 190093623529 contact-unify-2026-11-12",
+  "MAIN 190232166633 d8-shipping-fix-2026-11-15"
+ ]
+}

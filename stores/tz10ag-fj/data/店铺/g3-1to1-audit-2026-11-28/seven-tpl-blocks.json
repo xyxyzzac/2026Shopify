@@ -1,0 +1,382 @@
+{
+  "templates/product.1to1-cam.json": {
+    "size": "11384",
+    "sections": [
+      "main-product",
+      "sidebar",
+      "desc"
+    ],
+    "chain": [
+      {
+        "id": "group_product_rjwCiM",
+        "type": "_group-product"
+      },
+      {
+        "group": "group_product_rjwCiM",
+        "nested": [
+          {
+            "id": "product_title_JjxmKw",
+            "type": "_product-title"
+          },
+          {
+            "id": "custom_liquid_priceLine",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "custom_liquid_trust3",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "product_variant_picker_RJxUVf",
+            "type": "_product-variant-picker"
+          },
+          {
+            "id": "quantity_selector_6zJAfX",
+            "type": "_quantity-selector"
+          },
+          {
+            "id": "product_buy_button_9gRLMx",
+            "type": "_product-buy-button"
+          },
+          {
+            "id": "custom_liquid_returnsBadge",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "custom_liquid_promoBar",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "custom_liquid_details",
+            "type": "_custom-liquid"
+          }
+        ]
+      }
+    ],
+    "err": null
+  },
+  "templates/product.1to1-curtain.json": {
+    "size": "9435",
+    "sections": [
+      "main-product",
+      "sidebar",
+      "desc"
+    ],
+    "chain": [
+      {
+        "id": "group_product_rjwCiM",
+        "type": "_group-product"
+      },
+      {
+        "group": "group_product_rjwCiM",
+        "nested": [
+          {
+            "id": "product_title_JjxmKw",
+            "type": "_product-title"
+          },
+          {
+            "id": "custom_liquid_priceLine",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "custom_liquid_trustRows",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "product_variant_picker_RJxUVf",
+            "type": "_product-variant-picker"
+          },
+          {
+            "id": "quantity_selector_6zJAfX",
+            "type": "_quantity-selector"
+          },
+          {
+            "id": "product_buy_button_9gRLMx",
+            "type": "_product-buy-button"
+          },
+          {
+            "id": "custom_liquid_promoBar",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "custom_liquid_returnsBadge",
+            "type": "_custom-liquid"
+          }
+        ]
+      }
+    ],
+    "err": null
+  },
+  "templates/product.1to1-glow.json": {
+    "size": "8905",
+    "sections": [
+      "main-product",
+      "sidebar",
+      "desc"
+    ],
+    "chain": [
+      {
+        "id": "group_product_rjwCiM",
+        "type": "_group-product"
+      },
+      {
+        "group": "group_product_rjwCiM",
+        "nested": [
+          {
+            "id": "product_title_JjxmKw",
+            "type": "_product-title"
+          },
+          {
+            "id": "custom_liquid_priceLine",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "custom_liquid_trustRows",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "product_variant_picker_RJxUVf",
+            "type": "_product-variant-picker"
+          },
+          {
+            "id": "quantity_selector_6zJAfX",
+            "type": "_quantity-selector"
+          },
+          {
+            "id": "product_buy_button_9gRLMx",
+            "type": "_product-buy-button"
+          },
+          {
+            "id": "custom_liquid_promoBar",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "custom_liquid_returnsBadge",
+            "type": "_custom-liquid"
+          }
+        ]
+      }
+    ],
+    "err": null
+  },
+  "templates/product.1to1-motor.json": {
+    "size": "20772",
+    "sections": [
+      "main-product",
+      "sidebar",
+      "desc"
+    ],
+    "chain": [
+      {
+        "id": "group_product_rjwCiM",
+        "type": "_group-product"
+      },
+      {
+        "group": "group_product_rjwCiM",
+        "nested": [
+          {
+            "id": "product_title_JjxmKw",
+            "type": "_product-title"
+          },
+          {
+            "id": "custom_liquid_priceLine",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "custom_liquid_vpLabel",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "product_variant_picker_RJxUVf",
+            "type": "_product-variant-picker"
+          },
+          {
+            "id": "custom_liquid_bundle",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "custom_liquid_oil",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "quantity_selector_6zJAfX",
+            "type": "_quantity-selector"
+          },
+          {
+            "id": "product_buy_button_9gRLMx",
+            "type": "_product-buy-button"
+          },
+          {
+            "id": "custom_liquid_promoBar",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "custom_liquid_trustRows",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "custom_liquid_returnsBadge",
+            "type": "_custom-liquid"
+          }
+        ]
+      }
+    ],
+    "err": null
+  },
+  "templates/product.1to1-proj.json": {
+    "size": "8546",
+    "sections": [
+      "main-product",
+      "sidebar",
+      "desc"
+    ],
+    "chain": [
+      {
+        "id": "group_product_rjwCiM",
+        "type": "_group-product"
+      },
+      {
+        "group": "group_product_rjwCiM",
+        "nested": [
+          {
+            "id": "product_title_JjxmKw",
+            "type": "_product-title"
+          },
+          {
+            "id": "custom_liquid_priceLine",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "custom_liquid_trustRows",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "product_variant_picker_RJxUVf",
+            "type": "_product-variant-picker"
+          },
+          {
+            "id": "quantity_selector_6zJAfX",
+            "type": "_quantity-selector"
+          },
+          {
+            "id": "product_buy_button_9gRLMx",
+            "type": "_product-buy-button"
+          },
+          {
+            "id": "custom_liquid_promoBar",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "custom_liquid_returnsBadge",
+            "type": "_custom-liquid"
+          }
+        ]
+      }
+    ],
+    "err": null
+  },
+  "templates/product.1to1-xmas.json": {
+    "size": "8951",
+    "sections": [
+      "main-product",
+      "sidebar",
+      "desc"
+    ],
+    "chain": [
+      {
+        "id": "group_product_rjwCiM",
+        "type": "_group-product"
+      },
+      {
+        "group": "group_product_rjwCiM",
+        "nested": [
+          {
+            "id": "product_title_JjxmKw",
+            "type": "_product-title"
+          },
+          {
+            "id": "custom_liquid_priceLine",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "custom_liquid_trustRows",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "product_variant_picker_RJxUVf",
+            "type": "_product-variant-picker"
+          },
+          {
+            "id": "quantity_selector_6zJAfX",
+            "type": "_quantity-selector"
+          },
+          {
+            "id": "product_buy_button_9gRLMx",
+            "type": "_product-buy-button"
+          },
+          {
+            "id": "custom_liquid_promoBar",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "custom_liquid_returnsBadge",
+            "type": "_custom-liquid"
+          }
+        ]
+      }
+    ],
+    "err": null
+  },
+  "templates/product.1to1.json": {
+    "size": "8682",
+    "sections": [
+      "main-product",
+      "sidebar",
+      "desc"
+    ],
+    "chain": [
+      {
+        "id": "group_product_rjwCiM",
+        "type": "_group-product"
+      },
+      {
+        "group": "group_product_rjwCiM",
+        "nested": [
+          {
+            "id": "product_title_JjxmKw",
+            "type": "_product-title"
+          },
+          {
+            "id": "custom_liquid_priceLine",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "product_variant_picker_RJxUVf",
+            "type": "_product-variant-picker"
+          },
+          {
+            "id": "custom_liquid_promoBar",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "quantity_selector_6zJAfX",
+            "type": "_quantity-selector"
+          },
+          {
+            "id": "product_buy_button_9gRLMx",
+            "type": "_product-buy-button"
+          },
+          {
+            "id": "custom_liquid_returnsBadge",
+            "type": "_custom-liquid"
+          },
+          {
+            "id": "custom_liquid_trustRows",
+            "type": "_custom-liquid"
+          }
+        ]
+      }
+    ],
+    "err": null
+  }
+}

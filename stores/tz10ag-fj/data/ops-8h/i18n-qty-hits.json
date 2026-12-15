@@ -1,0 +1,50 @@
+[
+ {
+  "file": "blocks/_quantity-selector.liquid",
+  "text": "quantity.decrease' | t: product: product.title }}</span>"
+ },
+ {
+  "file": "blocks/_quantity-selector.liquid",
+  "text": "quantity.increase' | t: product: product.title }}</span>"
+ },
+ {
+  "file": "sections/main-cart.liquid",
+  "text": "quantity.decrease' | t: product: item.product.title | escape -}}</span>"
+ },
+ {
+  "file": "sections/main-cart.liquid",
+  "text": "quantity.increase' | t: product: item.product.title | escape -}}</span>"
+ },
+ {
+  "file": "snippets/btn-ultra.liquid",
+  "text": "quantity.decrease' | t: produc: product.title }}</span>"
+ },
+ {
+  "file": "snippets/btn-ultra.liquid",
+  "text": "quantity.increase' | t: produc: product.title }}</span>"
+ },
+ {
+  "file": "snippets/hdt-quick-order-list-row.liquid",
+  "text": "quantity.decrease' | t: produc: product.title }}</span>"
+ },
+ {
+  "file": "snippets/hdt-quick-order-list-row.liquid",
+  "text": "quantity.increase' | t: produc: product.title }}</span>"
+ },
+ {
+  "file": "snippets/item-cart.liquid",
+  "text": "quantity.decrease' | t: product: item.product.title | escape -}}</span>"
+ },
+ {
+  "file": "snippets/item-cart.liquid",
+  "text": "quantity.increase' | t: product: item.product.title | escape -}}</span>"
+ },
+ {
+  "file": "snippets/product-qty-selector.liquid",
+  "text": "quantity.decrease' | t: produc: product.title }}</span>"
+ },
+ {
+  "file": "snippets/product-qty-selector.liquid",
+  "text": "quantity.increase' | t: produc: product.title }}</span>"
+ }
+]

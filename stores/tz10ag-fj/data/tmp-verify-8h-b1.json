@@ -1,0 +1,452 @@
+{
+  "mainThemes": [
+    {
+      "id": "gid://shopify/OnlineStoreTheme/189067198552",
+      "name": "pdp-cam-1to1-2026-11-28",
+      "updatedAt": "2026-11-27T22:47:04Z"
+    }
+  ],
+  "themeCount": 15,
+  "christmasProducts": [
+    {
+      "handle": "mr-crimbo-6ft-pop-up-pre-lit-christmas-tree-baubles-flocked-holly-leaf",
+      "title": "Mr Crimbo 6ft Pop Up Pre-Lit Christmas Tree Baubles Flocked Holly Leaf",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:00:52Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "59.99",
+          "compareAtPrice": "199.99",
+          "sku": "XS7928",
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "qingsong1-amz-b0dp75s2pm",
+      "title": "LOYIM 44-Piece Clear Glass Raindrop Christmas Ornaments, Four Assorted Sizes",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:00:54Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "28.99",
+          "compareAtPrice": "0.00",
+          "sku": "AMZ-B0DP75S2PM",
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "qingsong1-amz-b0f8qjgv1b",
+      "title": "Obralitic 15-Inch Gold Starburst Christmas Tree Topper with 150 LEDs and Remote",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:00:54Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "32.99",
+          "compareAtPrice": "0.00",
+          "sku": "AMZ-B0F8QJGV1B",
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "qingsong1-amz-b09phhm83p",
+      "title": "Jishi 30-Pack Clear Acrylic Icicle Christmas Ornaments",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:00:54Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "9.99",
+          "compareAtPrice": "0.00",
+          "sku": "AMZ-B09PHHM83P",
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "qingsong1-amz-b09phfzm94",
+      "title": "Jishi 30-Pack Clear Acrylic Teardrop Christmas Ornaments",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:00:54Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "9.99",
+          "compareAtPrice": "0.00",
+          "sku": "AMZ-B09PHFZM94",
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "qingsong1-amz-b0brzybmh7",
+      "title": "Jishi 30-Pack Clear Acrylic Snowflake Christmas Ornaments",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:00:54Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "14.99",
+          "compareAtPrice": "0.00",
+          "sku": "AMZ-B0BRZYBMH7",
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "qingsong1-amz-b0fh47hjcl",
+      "title": "Deerher Woven Christmas Tree Collars",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:00:55Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "32.99",
+          "compareAtPrice": "0.00",
+          "sku": "AMZ-B0FH47HJCL",
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "32.99",
+          "compareAtPrice": "0.00",
+          "sku": "AMZ-B0D9LRT32T",
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "32.99",
+          "compareAtPrice": "0.00",
+          "sku": "AMZ-B0D9LST8D3",
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "whimsical-christmas-elf-tree-decor",
+      "title": "🎉Whimsical Christmas Elf Tree Decor",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:00:55Z",
+      "descLen": 18902,
+      "variants": [
+        {
+          "price": "29.99",
+          "compareAtPrice": "49.99",
+          "sku": "QT261015046-x-1",
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "36.99",
+          "compareAtPrice": "69.98",
+          "sku": "QT261015046-d-1",
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "60.28",
+          "compareAtPrice": "99.98",
+          "sku": "QT261015046-xd-1",
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "liliful-15-x-burgundy-velvet-christmas-baubles-b0cltjw3ns",
+      "title": "Liliful 15 x Burgundy Velvet Christmas Baubles",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:00:56Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "57.12",
+          "compareAtPrice": "57.12",
+          "sku": "B0CLTJW3NS",
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "57.12",
+          "compareAtPrice": "57.12",
+          "sku": "B0CKPNM8H3",
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "57.12",
+          "compareAtPrice": "57.12",
+          "sku": "B0CKPL662P",
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "wettarn-30-pcs-3cm-clear-acrylic-crystal-christmas-baubles-christmas-decorations-raindrop-shape-with-silver-wire-for-christmas-hanging-decorations-b0ddb62rv2",
+      "title": "Wettarn 30 Pcs 3cm Clear Acrylic Crystal Christmas Baubles Christmas Decorations Raindrop Shape with Silver Wire for Christmas Hanging Decorations",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:00:56Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "14.01",
+          "compareAtPrice": "14.01",
+          "sku": "B0DDB62RV2",
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "festilume-e2-84-a2-smart-animated-christmas-balcony-lights",
+      "title": "Glomyx™ Smart Animated Christmas Balcony Lights",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:00:56Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "45.00",
+          "compareAtPrice": "0.00",
+          "sku": null,
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "39.99",
+          "compareAtPrice": "0.00",
+          "sku": null,
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "36.99",
+          "compareAtPrice": "0.00",
+          "sku": null,
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "lighted-musical-4-tier-rotating-christmas-tree",
+      "title": "18.5-in Lighted Musical Merry Christmas Figurine",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:01:03Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "44.99",
+          "compareAtPrice": "0.00",
+          "sku": "137814",
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "44.99",
+          "compareAtPrice": "0.00",
+          "sku": "137811",
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "44.99",
+          "compareAtPrice": "0.00",
+          "sku": "137812",
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "squish-advent-calendar",
+      "title": "🎅Christmas Squishy Dumpling Mystery Countdown Box🎁",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:01:04Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "29.99",
+          "compareAtPrice": "0.00",
+          "sku": "SQUISH-ADVENT-24-01",
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "36.99",
+          "compareAtPrice": "0.00",
+          "sku": null,
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "45.00",
+          "compareAtPrice": "0.00",
+          "sku": null,
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "xlaeta-adventskalender-2026",
+      "title": "🎄🎁2026 Christmas Beauty Advent Calendar✨",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:01:04Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "29.99",
+          "compareAtPrice": "0.00",
+          "sku": "04262393230464",
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "45.00",
+          "compareAtPrice": "0.00",
+          "sku": "04262393230471",
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "merrymist-diffuser",
+      "title": "Diffuser l A little fire that makes your whole house feel and smell like Christmas",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:01:04Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "29.99",
+          "compareAtPrice": "89.96",
+          "sku": null,
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "29.99",
+          "compareAtPrice": "89.96",
+          "sku": null,
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "smart-animated-christmas-balcony-lights-1",
+      "title": "Smart Animated Christmas Balcony Lights",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:01:05Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "45.00",
+          "compareAtPrice": "0.00",
+          "sku": null,
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "39.99",
+          "compareAtPrice": "0.00",
+          "sku": null,
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "36.99",
+          "compareAtPrice": "103.00",
+          "sku": null,
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+      "title": "Christmas Bluetooth Label & Ribbon Printer",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:01:05Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "29.99",
+          "compareAtPrice": "0.00",
+          "sku": "B0DL5VZDR4",
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "29.99",
+          "compareAtPrice": "0.00",
+          "sku": "B0GYNZ8LBH",
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "29.99",
+          "compareAtPrice": "0.00",
+          "sku": "B0G3NWKHTR",
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "motocross-advent-calendar-black-red",
+      "title": "24 Window Christmas Advent Calendar Motocross Surprise Gift Set for Motorcycle Enthusiasts",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:01:05Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "29.99",
+          "compareAtPrice": "59.99",
+          "sku": "CZM526101001",
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "stuck-santa-christmas-led-wall-light",
+      "title": "Stuck Santa Christmas LED Wall Light",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:01:05Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "29.99",
+          "compareAtPrice": "0.00",
+          "sku": "STUCK-SANTA-LED-001",
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "36.99",
+          "compareAtPrice": "0.00",
+          "sku": "STUCK-SANTA-LED-002",
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "39.99",
+          "compareAtPrice": "0.00",
+          "sku": "STUCK-SANTA-LED-003",
+          "inventoryQuantity": 1000
+        }
+      ]
+    },
+    {
+      "handle": "mistletoe-lane-diffuser-1",
+      "title": "Christmas House Aroma Diffuser",
+      "suffix": null,
+      "updatedAt": "2026-11-27T17:01:06Z",
+      "descLen": 11,
+      "variants": [
+        {
+          "price": "39.99",
+          "compareAtPrice": "0.00",
+          "sku": null,
+          "inventoryQuantity": 1000
+        },
+        {
+          "price": "9.99",
+          "compareAtPrice": "0.00",
+          "sku": null,
+          "inventoryQuantity": 1000
+        }
+      ]
+    }
+  ],
+  "brightmas": {
+    "suffix": "1to1",
+    "updatedAt": "2026-11-27T21:16:15Z",
+    "descLen": 20265
+  },
+  "christmasPromotionOrder": [
+    "brightmas-smart-balcony-lights",
+    "diy-led-pixel-curtain-lights",
+    "christmas",
+    "glowlume-lights",
+    "merryglow-christmas-sky-projector-220307684601",
+    "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+    "festilume-e2-84-a2-smart-animated-christmas-balcony-lights"
+  ]
+}

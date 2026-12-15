@@ -1,0 +1,176 @@
+{
+ "AT": {
+  "url": "https://glomyx.com/products/brightmas-smart-balcony-lights?country=AT",
+  "country": "AT",
+  "currency": "EUR",
+  "variants": [
+   {
+    "id": 68123671887960,
+    "title": "1 Metres (S)",
+    "price": 2999,
+    "compare_at_price": null
+   },
+   {
+    "id": 68123671920728,
+    "title": "2 Metres (M)",
+    "price": 3599,
+    "compare_at_price": null
+   },
+   {
+    "id": 68123671953496,
+    "title": "3 Metres (L)",
+    "price": 3999,
+    "compare_at_price": null
+   },
+   {
+    "id": 68391977091160,
+    "title": "4 Metres (XL)",
+    "price": 4599,
+    "compare_at_price": null
+   }
+  ],
+  "dom": {
+   "now": {
+    "display": "block",
+    "text": "€29,99",
+    "fs": "26px",
+    "deco": "none",
+    "box": [
+     752,
+     842,
+     222,
+     266
+    ]
+   },
+   "was": {
+    "display": "block",
+    "text": "€99,00",
+    "fs": "18px",
+    "deco": "line-through",
+    "box": [
+     854,
+     917,
+     232,
+     263
+    ]
+   },
+   "priceBlock": "€29,99 €99,00"
+  }
+ },
+ "GB": {
+  "url": "https://glomyx.com/products/brightmas-smart-balcony-lights?country=GB",
+  "country": "GB",
+  "currency": "EUR",
+  "variants": [
+   {
+    "id": 68123671887960,
+    "title": "1 Metres (S)",
+    "price": 2999,
+    "compare_at_price": 9900
+   },
+   {
+    "id": 68123671920728,
+    "title": "2 Metres (M)",
+    "price": 3599,
+    "compare_at_price": 11900
+   },
+   {
+    "id": 68123671953496,
+    "title": "3 Metres (L)",
+    "price": 3999,
+    "compare_at_price": 12900
+   },
+   {
+    "id": 68391977091160,
+    "title": "4 Metres (XL)",
+    "price": 4599,
+    "compare_at_price": 13900
+   }
+  ],
+  "dom": {
+   "now": {
+    "display": "block",
+    "text": "€29,99",
+    "fs": "26px",
+    "deco": "none",
+    "box": [
+     752,
+     842,
+     215,
+     259
+    ]
+   },
+   "was": {
+    "display": "block",
+    "text": "€99,00",
+    "fs": "18px",
+    "deco": "line-through",
+    "box": [
+     854,
+     917,
+     225,
+     256
+    ]
+   },
+   "priceBlock": "€29,99 €99,00"
+  }
+ },
+ "DEFAULT": {
+  "url": "https://glomyx.com/products/brightmas-smart-balcony-lights?",
+  "country": "AT",
+  "currency": "EUR",
+  "variants": [
+   {
+    "id": 68123671887960,
+    "title": "1 Metres (S)",
+    "price": 2999,
+    "compare_at_price": null
+   },
+   {
+    "id": 68123671920728,
+    "title": "2 Metres (M)",
+    "price": 3599,
+    "compare_at_price": null
+   },
+   {
+    "id": 68123671953496,
+    "title": "3 Metres (L)",
+    "price": 3999,
+    "compare_at_price": null
+   },
+   {
+    "id": 68391977091160,
+    "title": "4 Metres (XL)",
+    "price": 4599,
+    "compare_at_price": null
+   }
+  ],
+  "dom": {
+   "now": {
+    "display": "block",
+    "text": "€29,99",
+    "fs": "26px",
+    "deco": "none",
+    "box": [
+     752,
+     842,
+     215,
+     259
+    ]
+   },
+   "was": {
+    "display": "block",
+    "text": "€99,00",
+    "fs": "18px",
+    "deco": "line-through",
+    "box": [
+     854,
+     917,
+     225,
+     256
+    ]
+   },
+   "priceBlock": "€29,99 €99,00"
+  }
+ }
+}

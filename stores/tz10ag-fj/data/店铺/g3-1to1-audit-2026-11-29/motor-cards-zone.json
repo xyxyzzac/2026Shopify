@@ -1,0 +1,72 @@
+{
+ "chars": 35079,
+ "mrHeading": 1,
+ "mrSub": 1,
+ "mrCard": 7,
+ "trHeading": 1,
+ "trExcellent": 0,
+ "trCard": 3,
+ "faqItem": 9,
+ "details": 6,
+ "amber": 1,
+ "green": 1,
+ "cdn": 9,
+ "hljssy": 0,
+ "myshopline": 0,
+ "names": [
+  [
+   "Tom H.",
+   1
+  ],
+  [
+   "Daniel R.",
+   2
+  ],
+  [
+   "Sarah L.",
+   1
+  ],
+  [
+   "Chris P.",
+   1
+  ],
+  [
+   "Alex M.",
+   2
+  ],
+  [
+   "Marcus T.",
+   2
+  ],
+  [
+   "Jonas K.",
+   1
+  ]
+ ],
+ "faqQ": [
+  [
+   "Can I add scent?",
+   1
+  ],
+  [
+   "How big is it?",
+   1
+  ],
+  [
+   "How long does shipping take?",
+   1
+  ],
+  [
+   "What's the return policy?",
+   1
+  ],
+  [
+   "How does it work?",
+   1
+  ],
+  [
+   "Is it real smoke?",
+   1
+  ]
+ ]
+}

@@ -1,0 +1,35 @@
+{
+  "purpose": "同址连发且我方从未回过的地址清单。只用于「不再评估、不再上报」，不参与发送拦截。",
+  "privacy": "只存 sha256(小写邮箱) 前 16 位 + 域名 + 首字母，不存明文邮箱、不存正文。",
+  "algorithm": "sha256(email.trim().toLowerCase()) 的前 16 位十六进制",
+  "rule": "窗口 30 天内同址 ≥3 封、且我方从未回过（sent/** 无记录）、且不在判重表",
+  "generated_at": "2026-11-24T07:19:17.437Z",
+  "source_snapshots": [
+    "stores/wardrobeclear/data/售后/inbox/2026-11-24-1200.json",
+    "stores/tz10ag-fj/data/售后/inbox/2026-11-24-1200.json"
+  ],
+  "entry_count": 1,
+  "entries": [
+    {
+      "hash16": "a6202579b96ca314",
+      "domain": "indexregister.live",
+      "initial": "d…",
+      "store": "tz10ag-fj",
+      "count_30d": 3,
+      "first_seen_utc": "2026-11-17T15:25:52.000Z",
+      "last_seen_utc": "2026-11-23T19:39:08.000Z",
+      "uids": [
+        50,
+        62,
+        67
+      ],
+      "subjects": [
+        "Is glomyx.com showing up in Google yet?",
+        "Get glomyx.com listed in Search Engines",
+        "Register glomyx.com in Search Engines"
+      ],
+      "status": "静默（不再评估、不再上报）",
+      "note": "30 天内同址 ≥3 封且我方从未回过；不参与发送拦截"
+    }
+  ]
+}

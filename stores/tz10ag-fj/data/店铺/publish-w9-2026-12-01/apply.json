@@ -1,0 +1,69 @@
+{
+  "at": "2026-11-30T17:15:52.969Z",
+  "plan": "A",
+  "writes": {
+    "wc": {
+      "host": "xhj8pg-ir.myshopify.com",
+      "copy": "190849974505",
+      "files": [
+        {
+          "key": "assets/base.css",
+          "before": {
+            "size": 130645,
+            "checksum": "5300891a127cf2bf4f538238057e7023",
+            "updated_at": "2026-11-30T18:47:40+08:00"
+          },
+          "after": {
+            "size": 132441,
+            "checksum": "ffd01fdfe2dbee41d2473732c289bc53",
+            "updated_at": "2026-12-01T01:15:55+08:00",
+            "sha256": "eb7c0f8f8a139ed62917335df519c76e563d2262c1e55fff18837feb440d0495",
+            "expectedSha256": "eb7c0f8f8a139ed62917335df519c76e563d2262c1e55fff18837feb440d0495",
+            "bytes": 132441
+          },
+          "ok": true
+        }
+      ]
+    },
+    "gm": {
+      "host": "tz10ag-fj.myshopify.com",
+      "copy": "189172285528",
+      "files": [
+        {
+          "key": "assets/base.css",
+          "before": {
+            "size": 132110,
+            "checksum": "ec8477801cb953cf27731360a564d244",
+            "updated_at": "2026-11-30T03:08:21-08:00"
+          },
+          "after": {
+            "size": 133638,
+            "checksum": "952b72a4cb01537daf92cb8f324df607",
+            "updated_at": "2026-11-30T09:16:00-08:00",
+            "sha256": "06dbabeb6f333519fe858c7c1652a668559b48f6c66cd6305a0128c66747d146",
+            "expectedSha256": "06dbabeb6f333519fe858c7c1652a668559b48f6c66cd6305a0128c66747d146",
+            "bytes": 133638
+          },
+          "ok": true
+        },
+        {
+          "key": "sections/home-hero-banner.liquid",
+          "before": {
+            "size": 7405,
+            "checksum": "96798f379eea37a39889ca8787f56178",
+            "updated_at": "2026-11-30T03:09:47-08:00"
+          },
+          "after": {
+            "size": 7405,
+            "checksum": "8864360fee210b0d95d72187f81dfaa9",
+            "updated_at": "2026-11-30T09:16:03-08:00",
+            "sha256": "4c0d1f16d9f67da03716cdfb65f5b34c1b81f902d6f2c92ba4a4236373b428bf",
+            "expectedSha256": "4c0d1f16d9f67da03716cdfb65f5b34c1b81f902d6f2c92ba4a4236373b428bf",
+            "bytes": 7405
+          },
+          "ok": true
+        }
+      ]
+    }
+  }
+}

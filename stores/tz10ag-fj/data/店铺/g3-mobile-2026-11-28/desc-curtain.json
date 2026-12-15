@@ -1,0 +1,28 @@
+{
+ "handle": "diy-led-pixel-curtain-lights",
+ "before": {
+  "chars": 9955,
+  "hasMark": false,
+  "wrapped": false
+ },
+ "afterChars": 10708,
+ "mutation": {
+  "product": {
+   "id": "gid://shopify/Product/15521516126296"
+  },
+  "userErrors": []
+ },
+ "readback": {
+  "chars": 10711,
+  "hasMark": true,
+  "wrapped": true,
+  "rulesHit": 7,
+  "rulesTotal": 7,
+  "h2": 5,
+  "h3": 3,
+  "img": 4,
+  "video": 2,
+  "article": 3,
+  "section": 3
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "store": "Glomyx",
+ "themeId": 189088202840,
+ "baseCopy": 189088039000,
+ "role": "UNPUBLISHED",
+ "size": 13157,
+ "chars": 18104,
+ "accentColors": {
+  "#C2410C": 12
+ },
+ "salePrices": {
+  "#C2410C": 12
+ },
+ "color_focus": "#9A3412",
+ "db1215Hits": 3,
+ "diffVsBase": {
+  "baseAssets": 467,
+  "newAssets": 467,
+  "missing": [],
+  "different": [
+   "config/settings_data.json"
+  ],
+  "onlyInNew": []
+ }
+}

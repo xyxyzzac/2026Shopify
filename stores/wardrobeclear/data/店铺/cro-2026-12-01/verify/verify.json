@@ -1,0 +1,512 @@
+{
+  "handles": {
+    "sweat": "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+    "faja": "shecurve-faja-shapewear-bodysuit-for-women-1732131533229822183e1c4e5ae-4c5b-4a91-91d5-511dca77c855"
+  },
+  "preview": {
+    "pdp-sweat-desktop": {
+      "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants – wardrobeclear",
+      "url": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+      "hasDiscountBlock": false,
+      "reviewsDemo": true,
+      "reviewsSection": true,
+      "reviewsText": "Customer Reviews\n4.7\n★★★★★\nBased on 12 reviews\nSample reviews shown for layout review\n5 ★\n9\n4 ★\n2\n3 ★\n1\n2 ★\n0\n1 ★\n0\nSarah M.\n★★★★★\n2026-11-18\n\nI ordered the black, gray, navy, and olive pack in size M",
+      "h1s": [
+        "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants"
+      ],
+      "sticky": {
+        "transform": "matrix(1, 0, 0, 1, 0, 100)",
+        "rect": {
+          "top": 900,
+          "h": 100,
+          "w": 1440,
+          "display": "block"
+        },
+        "visible": false
+      },
+      "stickyHasSelect": true,
+      "stickySelectOptions": [
+        "Select size",
+        "Rose red + navy blue + light gray + black / XXS - $19.99",
+        "Rose red + navy blue + light gray + black / XS - $19.99",
+        "Rose red + navy blue + light gray + black / S - $19.99"
+      ],
+      "stickySelectValue": "",
+      "stickyBtnDisabled": false,
+      "stickyBtnText": "Select size",
+      "hiddenId": "",
+      "mainSelectValue": "",
+      "mainSelectOptions": [
+        "Select size",
+        "Rose red + navy blue + light gray + black / XXS - $19.99",
+        "Rose red + navy blue + light gray + black / XS - $19.99",
+        "Rose red + navy blue + light gray + black / S - $19.99"
+      ],
+      "cartRecs": false,
+      "cartRecsCards": 0,
+      "cartEmpty": false,
+      "hscroll": false,
+      "scrollW": 1440,
+      "clientW": 1440,
+      "brokenImgs": [],
+      "imgCount": 72,
+      "minFont": 10,
+      "priceTop": null,
+      "atcTop": {
+        "top": 1674,
+        "h": 49,
+        "w": 581,
+        "display": "flex"
+      },
+      "consoleErrors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "hasOpsCss": true,
+      "hasOpsJs": true
+    },
+    "collection-desktop": {
+      "title": "All Products – wardrobeclear",
+      "url": "https://wardrobeclear.com/collections/all-products",
+      "hasDiscountBlock": false,
+      "reviewsDemo": false,
+      "reviewsSection": false,
+      "reviewsText": null,
+      "h1s": [
+        "All Products"
+      ],
+      "sticky": null,
+      "stickyHasSelect": false,
+      "stickySelectOptions": null,
+      "stickySelectValue": null,
+      "stickyBtnDisabled": null,
+      "stickyBtnText": null,
+      "hiddenId": "67879905067241",
+      "mainSelectValue": null,
+      "mainSelectOptions": null,
+      "cartRecs": false,
+      "cartRecsCards": 0,
+      "cartEmpty": false,
+      "hscroll": false,
+      "scrollW": 1440,
+      "clientW": 1440,
+      "brokenImgs": [],
+      "imgCount": 77,
+      "minFont": 10,
+      "priceTop": null,
+      "atcTop": {
+        "top": 2042,
+        "h": 42,
+        "w": 42,
+        "display": "flex"
+      }
+    },
+    "cart-empty-desktop": {
+      "title": "Your Shopping Cart – wardrobeclear",
+      "url": "https://wardrobeclear.com/cart",
+      "hasDiscountBlock": false,
+      "reviewsDemo": false,
+      "reviewsSection": false,
+      "reviewsText": null,
+      "h1s": [
+        "Shopping Cart"
+      ],
+      "sticky": null,
+      "stickyHasSelect": false,
+      "stickySelectOptions": null,
+      "stickySelectValue": null,
+      "stickyBtnDisabled": null,
+      "stickyBtnText": null,
+      "hiddenId": null,
+      "mainSelectValue": null,
+      "mainSelectOptions": null,
+      "cartRecs": false,
+      "cartRecsCards": 0,
+      "cartEmpty": true,
+      "hscroll": false,
+      "scrollW": 1440,
+      "clientW": 1440,
+      "brokenImgs": [],
+      "imgCount": 9,
+      "minFont": 10,
+      "priceTop": null,
+      "atcTop": null
+    },
+    "cart-filled-desktop": {
+      "title": "Your Shopping Cart – wardrobeclear",
+      "url": "https://wardrobeclear.com/cart",
+      "hasDiscountBlock": false,
+      "reviewsDemo": false,
+      "reviewsSection": false,
+      "reviewsText": null,
+      "h1s": [
+        "Shopping Cart"
+      ],
+      "sticky": null,
+      "stickyHasSelect": false,
+      "stickySelectOptions": null,
+      "stickySelectValue": null,
+      "stickyBtnDisabled": null,
+      "stickyBtnText": null,
+      "hiddenId": null,
+      "mainSelectValue": null,
+      "mainSelectOptions": null,
+      "cartRecs": true,
+      "cartRecsCards": 4,
+      "cartEmpty": false,
+      "hscroll": false,
+      "scrollW": 1440,
+      "clientW": 1440,
+      "brokenImgs": [],
+      "imgCount": 18,
+      "minFont": 10,
+      "priceTop": null,
+      "atcTop": null
+    },
+    "pdp-sweat-mobile": {
+      "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants – wardrobeclear",
+      "url": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+      "hasDiscountBlock": false,
+      "reviewsDemo": true,
+      "reviewsSection": true,
+      "reviewsText": "Customer Reviews\n4.7\n★★★★★\nBased on 12 reviews\nSample reviews shown for layout review\n5 ★\n9\n4 ★\n2\n3 ★\n1\n2 ★\n0\n1 ★\n0\nSarah M.\n★★★★★\n2026-11-18\n\nI ordered the black, gray, navy, and olive pack in size M",
+      "h1s": [
+        "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants"
+      ],
+      "sticky": {
+        "transform": "matrix(1, 0, 0, 1, 0, 0)",
+        "rect": {
+          "top": 660,
+          "h": 125,
+          "w": 393,
+          "display": "block"
+        },
+        "visible": false
+      },
+      "stickyHasSelect": true,
+      "stickySelectOptions": [
+        "Select size",
+        "Rose red + navy blue + light gray + black / XXS - $19.99",
+        "Rose red + navy blue + light gray + black / XS - $19.99",
+        "Rose red + navy blue + light gray + black / S - $19.99"
+      ],
+      "stickySelectValue": "",
+      "stickyBtnDisabled": false,
+      "stickyBtnText": "Select size",
+      "hiddenId": "",
+      "mainSelectValue": "",
+      "mainSelectOptions": [
+        "Select size",
+        "Rose red + navy blue + light gray + black / XXS - $19.99",
+        "Rose red + navy blue + light gray + black / XS - $19.99",
+        "Rose red + navy blue + light gray + black / S - $19.99"
+      ],
+      "cartRecs": false,
+      "cartRecsCards": 0,
+      "cartEmpty": false,
+      "hscroll": false,
+      "scrollW": 393,
+      "clientW": 393,
+      "brokenImgs": [],
+      "imgCount": 72,
+      "minFont": 8.646,
+      "priceTop": null,
+      "atcTop": {
+        "top": 2678,
+        "h": 46,
+        "w": 309,
+        "display": "flex"
+      },
+      "consoleErrors": [],
+      "hasOpsCss": true,
+      "hasOpsJs": true
+    },
+    "guard": {
+      "clicked": {
+        "ok": true,
+        "disabled": false,
+        "text": "Select size"
+      },
+      "hint": "Please select a size.",
+      "urlAfter": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants"
+    },
+    "collection-mobile": {
+      "title": "All Products – wardrobeclear",
+      "url": "https://wardrobeclear.com/collections/all-products",
+      "hasDiscountBlock": false,
+      "reviewsDemo": false,
+      "reviewsSection": false,
+      "reviewsText": null,
+      "h1s": [
+        "All Products"
+      ],
+      "sticky": null,
+      "stickyHasSelect": false,
+      "stickySelectOptions": null,
+      "stickySelectValue": null,
+      "stickyBtnDisabled": null,
+      "stickyBtnText": null,
+      "hiddenId": "67879905067241",
+      "mainSelectValue": null,
+      "mainSelectOptions": null,
+      "cartRecs": false,
+      "cartRecsCards": 0,
+      "cartEmpty": false,
+      "hscroll": false,
+      "scrollW": 393,
+      "clientW": 393,
+      "brokenImgs": [],
+      "imgCount": 77,
+      "minFont": 8.646,
+      "priceTop": null,
+      "atcTop": {
+        "top": 2034,
+        "h": 32,
+        "w": 32,
+        "display": "flex"
+      }
+    },
+    "cart-empty-mobile": {
+      "title": "Your Shopping Cart – wardrobeclear",
+      "url": "https://wardrobeclear.com/cart",
+      "hasDiscountBlock": false,
+      "reviewsDemo": false,
+      "reviewsSection": false,
+      "reviewsText": null,
+      "h1s": [
+        "Shopping Cart"
+      ],
+      "sticky": null,
+      "stickyHasSelect": false,
+      "stickySelectOptions": null,
+      "stickySelectValue": null,
+      "stickyBtnDisabled": null,
+      "stickyBtnText": null,
+      "hiddenId": null,
+      "mainSelectValue": null,
+      "mainSelectOptions": null,
+      "cartRecs": false,
+      "cartRecsCards": 0,
+      "cartEmpty": true,
+      "hscroll": false,
+      "scrollW": 393,
+      "clientW": 393,
+      "brokenImgs": [],
+      "imgCount": 9,
+      "minFont": 8.646,
+      "priceTop": null,
+      "atcTop": null
+    },
+    "cart-filled-mobile": {
+      "title": "Your Shopping Cart – wardrobeclear",
+      "url": "https://wardrobeclear.com/cart",
+      "hasDiscountBlock": false,
+      "reviewsDemo": false,
+      "reviewsSection": false,
+      "reviewsText": null,
+      "h1s": [
+        "Shopping Cart"
+      ],
+      "sticky": null,
+      "stickyHasSelect": false,
+      "stickySelectOptions": null,
+      "stickySelectValue": null,
+      "stickyBtnDisabled": null,
+      "stickyBtnText": null,
+      "hiddenId": null,
+      "mainSelectValue": null,
+      "mainSelectOptions": null,
+      "cartRecs": true,
+      "cartRecsCards": 4,
+      "cartEmpty": false,
+      "hscroll": false,
+      "scrollW": 393,
+      "clientW": 393,
+      "brokenImgs": [],
+      "imgCount": 18,
+      "minFont": 8.646,
+      "priceTop": null,
+      "atcTop": null
+    }
+  },
+  "live": {
+    "pdp-sweat-desktop": {
+      "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants – wardrobeclear",
+      "url": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants?variant=67879803814121",
+      "hasDiscountBlock": true,
+      "reviewsDemo": false,
+      "reviewsSection": false,
+      "reviewsText": null,
+      "h1s": [
+        "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants"
+      ],
+      "sticky": {
+        "transform": "matrix(1, 0, 0, 1, 0, 100)",
+        "rect": {
+          "top": 900,
+          "h": 100,
+          "w": 1440,
+          "display": "block"
+        },
+        "visible": false
+      },
+      "stickyHasSelect": true,
+      "stickySelectOptions": [
+        "Rose red + navy blue + light gray + black / XXS - $19.99",
+        "Rose red + navy blue + light gray + black / XS - $19.99",
+        "Rose red + navy blue + light gray + black / S - $19.99",
+        "Rose red + navy blue + light gray + black / M - $19.99"
+      ],
+      "stickySelectValue": "67879803814121",
+      "stickyBtnDisabled": false,
+      "stickyBtnText": "Add to cart",
+      "hiddenId": "67879803814121",
+      "mainSelectValue": "67879803814121",
+      "mainSelectOptions": [
+        "Rose red + navy blue + light gray + black / XXS - $19.99",
+        "Rose red + navy blue + light gray + black / XS - $19.99",
+        "Rose red + navy blue + light gray + black / S - $19.99",
+        "Rose red + navy blue + light gray + black / M - $19.99"
+      ],
+      "cartRecs": false,
+      "cartRecsCards": 0,
+      "cartEmpty": false,
+      "hscroll": false,
+      "scrollW": 1440,
+      "clientW": 1440,
+      "brokenImgs": [],
+      "imgCount": 72,
+      "minFont": 10,
+      "priceTop": null,
+      "atcTop": {
+        "top": 1674,
+        "h": 49,
+        "w": 581,
+        "display": "flex"
+      }
+    },
+    "collection-desktop": {
+      "title": "All Products – wardrobeclear",
+      "url": "https://wardrobeclear.com/collections/all-products",
+      "hasDiscountBlock": false,
+      "reviewsDemo": false,
+      "reviewsSection": false,
+      "reviewsText": null,
+      "h1s": [],
+      "sticky": null,
+      "stickyHasSelect": false,
+      "stickySelectOptions": null,
+      "stickySelectValue": null,
+      "stickyBtnDisabled": null,
+      "stickyBtnText": null,
+      "hiddenId": "67879905067241",
+      "mainSelectValue": null,
+      "mainSelectOptions": null,
+      "cartRecs": false,
+      "cartRecsCards": 0,
+      "cartEmpty": false,
+      "hscroll": false,
+      "scrollW": 1440,
+      "clientW": 1440,
+      "brokenImgs": [],
+      "imgCount": 77,
+      "minFont": 10,
+      "priceTop": null,
+      "atcTop": {
+        "top": 2042,
+        "h": 42,
+        "w": 42,
+        "display": "flex"
+      }
+    },
+    "pdp-sweat-mobile": {
+      "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants – wardrobeclear",
+      "url": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants?variant=67879803814121",
+      "hasDiscountBlock": true,
+      "reviewsDemo": false,
+      "reviewsSection": false,
+      "reviewsText": null,
+      "h1s": [
+        "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants"
+      ],
+      "sticky": {
+        "transform": "matrix(1, 0, 0, 1, 0, 192)",
+        "rect": {
+          "top": 852,
+          "h": 125,
+          "w": 393,
+          "display": "block"
+        },
+        "visible": false
+      },
+      "stickyHasSelect": true,
+      "stickySelectOptions": [
+        "Rose red + navy blue + light gray + black / XXS - $19.99",
+        "Rose red + navy blue + light gray + black / XS - $19.99",
+        "Rose red + navy blue + light gray + black / S - $19.99",
+        "Rose red + navy blue + light gray + black / M - $19.99"
+      ],
+      "stickySelectValue": "67879803814121",
+      "stickyBtnDisabled": false,
+      "stickyBtnText": "Add to cart",
+      "hiddenId": "67879803814121",
+      "mainSelectValue": "67879803814121",
+      "mainSelectOptions": [
+        "Rose red + navy blue + light gray + black / XXS - $19.99",
+        "Rose red + navy blue + light gray + black / XS - $19.99",
+        "Rose red + navy blue + light gray + black / S - $19.99",
+        "Rose red + navy blue + light gray + black / M - $19.99"
+      ],
+      "cartRecs": false,
+      "cartRecsCards": 0,
+      "cartEmpty": false,
+      "hscroll": false,
+      "scrollW": 393,
+      "clientW": 393,
+      "brokenImgs": [],
+      "imgCount": 72,
+      "minFont": 8.646,
+      "priceTop": null,
+      "atcTop": {
+        "top": 2678,
+        "h": 46,
+        "w": 309,
+        "display": "flex"
+      }
+    },
+    "collection-mobile": {
+      "title": "All Products – wardrobeclear",
+      "url": "https://wardrobeclear.com/collections/all-products",
+      "hasDiscountBlock": false,
+      "reviewsDemo": false,
+      "reviewsSection": false,
+      "reviewsText": null,
+      "h1s": [],
+      "sticky": null,
+      "stickyHasSelect": false,
+      "stickySelectOptions": null,
+      "stickySelectValue": null,
+      "stickyBtnDisabled": null,
+      "stickyBtnText": null,
+      "hiddenId": "67879905067241",
+      "mainSelectValue": null,
+      "mainSelectOptions": null,
+      "cartRecs": false,
+      "cartRecsCards": 0,
+      "cartEmpty": false,
+      "hscroll": false,
+      "scrollW": 393,
+      "clientW": 393,
+      "brokenImgs": [],
+      "imgCount": 77,
+      "minFont": 8.646,
+      "priceTop": null,
+      "atcTop": {
+        "top": 2024,
+        "h": 32,
+        "w": 32,
+        "display": "flex"
+      }
+    }
+  },
+  "errors": []
+}

@@ -1,0 +1,4 @@
+﻿const fs=require("fs");
+const t=JSON.parse(fs.readFileSync(".tools/secrets/store-token-glomyx.json","utf8")).access_token;
+const q=`query{shop{name currencyCode} themes(first:20){nodes{id name role updatedAt}} products(first:20,query:"handle:brightmas-smart-balcony-lights OR handle:glomyx-4k-64mp-flip-screen-digital-camera"){nodes{id title handle status descriptionHtml images(first:10){nodes{id altText width height url}} options{name values} variants(first:20){nodes{id title sku price compareAtPrice inventoryQuantity inventoryPolicy selectedOptions{name value}}}}}}`;
+(async()=>{const r=await fetch("https://tz10ag-fj.myshopify.com/admin/api/2025-01/graphql.json",{method:"POST",headers:{"Content-Type":"application/json","X-Shopify-Access-Token":t},body:JSON.stringify({query:q})});const j=await r.json();console.log(JSON.stringify(j.data||j.errors,null,1));})();

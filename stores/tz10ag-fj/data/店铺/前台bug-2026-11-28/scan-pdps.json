@@ -1,0 +1,85 @@
+[
+ {
+  "handle": "console",
+  "title": null,
+  "variants": null,
+  "options": null,
+  "variantsWithImage": null,
+  "pickerClass": null,
+  "swatchCount": 0,
+  "swatchImgCount": 0,
+  "emptyPatternCount": 0,
+  "hasBar": false,
+  "barText": null,
+  "freeShipLiteral": 0,
+  "euro29": 1
+ },
+ {
+  "handle": "glomyx-e2-84-a2-christmas-light",
+  "title": "Glomyx™ Christmas Light",
+  "variants": 3,
+  "options": [
+   "Size:3"
+  ],
+  "variantsWithImage": 3,
+  "pickerClass": "hdt-variant-picker no-js-hidden hdt-color-mode__image hdt-color-size__small hdt-selector-mode__block",
+  "swatchCount": 0,
+  "swatchImgCount": 0,
+  "emptyPatternCount": 0,
+  "hasBar": true,
+  "barText": "$59.0 away from free shipping Free shipping on orders over $59! Add €59,00 to qualify.",
+  "freeShipLiteral": 2,
+  "euro29": 2
+ },
+ {
+  "handle": "diy-led-pixel-curtain-lights",
+  "title": "DIY LED Pixel Curtain Lights – App-Controlled Animated Christmas Display Screen",
+  "variants": 3,
+  "options": [
+   "Size:3"
+  ],
+  "variantsWithImage": 3,
+  "pickerClass": "hdt-variant-picker no-js-hidden hdt-color-mode__image hdt-color-size__small hdt-selector-mode__block",
+  "swatchCount": 0,
+  "swatchImgCount": 0,
+  "emptyPatternCount": 0,
+  "hasBar": true,
+  "barText": "$59.0 away from free shipping Free shipping on orders over $59! Add €59,00 to qualify.",
+  "freeShipLiteral": 2,
+  "euro29": 6
+ },
+ {
+  "handle": "larex-electric-baby-swing-with-mesh-seat-1729731650716799878",
+  "title": "Electric Baby Swing with Mesh Seat",
+  "variants": 1,
+  "options": [
+   "Color::1"
+  ],
+  "variantsWithImage": 1,
+  "pickerClass": "hdt-variant-picker no-js-hidden hdt-color-mode__image hdt-color-size__small hdt-selector-mode__block",
+  "swatchCount": 0,
+  "swatchImgCount": 0,
+  "emptyPatternCount": 0,
+  "hasBar": true,
+  "barText": "$59.0 away from free shipping Free shipping on orders over $59! Add €59,00 to qualify.",
+  "freeShipLiteral": 2,
+  "euro29": 2
+ },
+ {
+  "handle": "brightmas-smart-balcony-lights",
+  "title": "Glomyx™ Smart Balcony Lights",
+  "variants": 3,
+  "options": [
+   "size:3"
+  ],
+  "variantsWithImage": 3,
+  "pickerClass": "hdt-variant-picker no-js-hidden hdt-color-mode__image hdt-color-size__small hdt-selector-mode__block",
+  "swatchCount": 0,
+  "swatchImgCount": 0,
+  "emptyPatternCount": 0,
+  "hasBar": true,
+  "barText": "$59.0 away from free shipping Free shipping on orders over $59! Add €59,00 to qualify.",
+  "freeShipLiteral": 2,
+  "euro29": 6
+ }
+]

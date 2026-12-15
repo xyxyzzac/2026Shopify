@@ -1,0 +1,257 @@
+{
+  "discountCount": 2,
+  "discounts": [
+    {
+      "id": "gid://shopify/DiscountCodeNode/1779353518313",
+      "type": "DiscountCodeBasic",
+      "title": "YBCDY5P5CGNQ",
+      "status": "ACTIVE",
+      "summary": "100% off entire order",
+      "codes": [
+        "YBCDY5P5CGNQ"
+      ],
+      "startsAt": "2026-11-23T08:19:52Z",
+      "endsAt": null
+    },
+    {
+      "id": "gid://shopify/DiscountCodeNode/1779353583849",
+      "type": "DiscountCodeFreeShipping",
+      "title": "HYSY5N34JZBQ",
+      "status": "ACTIVE",
+      "summary": "Free shipping on all products • For all countries",
+      "codes": [
+        "HYSY5N34JZBQ"
+      ],
+      "startsAt": "2026-11-23T08:20:29Z",
+      "endsAt": null
+    }
+  ],
+  "activeDiscounts": [
+    {
+      "id": "gid://shopify/DiscountCodeNode/1779353518313",
+      "type": "DiscountCodeBasic",
+      "title": "YBCDY5P5CGNQ",
+      "status": "ACTIVE",
+      "summary": "100% off entire order",
+      "codes": [
+        "YBCDY5P5CGNQ"
+      ],
+      "startsAt": "2026-11-23T08:19:52Z",
+      "endsAt": null
+    },
+    {
+      "id": "gid://shopify/DiscountCodeNode/1779353583849",
+      "type": "DiscountCodeFreeShipping",
+      "title": "HYSY5N34JZBQ",
+      "status": "ACTIVE",
+      "summary": "Free shipping on all products • For all countries",
+      "codes": [
+        "HYSY5N34JZBQ"
+      ],
+      "startsAt": "2026-11-23T08:20:29Z",
+      "endsAt": null
+    }
+  ],
+  "promoLookup": {
+    "buy2-8": [],
+    "buy3-15": [],
+    "buy5-20": [],
+    "buy4get1": [
+      "DiscountCodeFreeShipping:HYSY5N34JZBQ:ACTIVE"
+    ],
+    "NEW10": []
+  },
+  "shop": {
+    "errors": [
+      {
+        "message": "Field 'customerEmail' doesn't exist on type 'Shop'",
+        "locations": [
+          {
+            "line": 1,
+            "column": 37
+          }
+        ],
+        "path": [
+          "query",
+          "shop",
+          "customerEmail"
+        ],
+        "extensions": {
+          "code": "undefinedField",
+          "typeName": "Shop",
+          "fieldName": "customerEmail"
+        }
+      }
+    ]
+  },
+  "abandonedCheckouts": {
+    "data": {
+      "abandonedCheckouts": {
+        "nodes": [
+          {
+            "id": "gid://shopify/AbandonedCheckout/67405689192681",
+            "createdAt": "2026-11-30T16:12:31Z",
+            "abandonedCheckoutUrl": "https://wardrobeclear.com/85252604137/checkouts/ac/hWNJkaKsbg1rA1nGmYcEpDuy/recover?key=01374b0f1906bfc34639341f294347d6&locale=en-US",
+            "completedAt": null
+          },
+          {
+            "id": "gid://shopify/AbandonedCheckout/67404816679145",
+            "createdAt": "2026-11-30T14:20:31Z",
+            "abandonedCheckoutUrl": "https://wardrobeclear.com/85252604137/checkouts/ac/hWNJkOqjzh8HUUtHW222HUuY/recover?key=39351294134207599134252be0ce45bf&locale=en-US",
+            "completedAt": null
+          },
+          {
+            "id": "gid://shopify/AbandonedCheckout/67404524159209",
+            "createdAt": "2026-11-30T13:38:00Z",
+            "abandonedCheckoutUrl": "https://wardrobeclear.com/85252604137/checkouts/ac/hWNJkKdPOHdtowtdvbt2Sagc/recover?key=68669f0d9837393907c933865b459f33&locale=en-US",
+            "completedAt": null
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 4,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1996,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "themes": {
+    "data": {
+      "themes": {
+        "nodes": [
+          {
+            "id": "gid://shopify/OnlineStoreTheme/189617275113",
+            "name": "Horizon",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-15T20:22:43Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/189864935657",
+            "name": "11/6",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-08T14:57:27Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/189872472297",
+            "name": "New Theme",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-06T08:09:33Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/189955801321",
+            "name": "fix-2026-11-08",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-10T04:41:28Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/189961601257",
+            "name": "fix-2026-11-09",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-10T04:36:18Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/190024319209",
+            "name": "selector-only-2026-11-10",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-10T08:01:35Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/190029922537",
+            "name": "copyright-2026-11-10",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-10T08:16:20Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/190030381289",
+            "name": "company-copyright-2026-11-10",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-10T11:54:19Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/190034870505",
+            "name": "selector-4items-2026-11-10",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-11T16:14:42Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/190090936553",
+            "name": "oceanpayment-2026-11-12",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-11T17:15:55Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/190093623529",
+            "name": "contact-unify-2026-11-12",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-16T06:39:28Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/190232166633",
+            "name": "d8-shipping-fix-2026-11-15",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-25T12:20:46Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/190656872681",
+            "name": "d22-pdp-media-fix-2026-11-25",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-27T17:38:37Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/190670962921",
+            "name": "ship-timing-2026-11-25",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-27T17:06:26Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/190755537129",
+            "name": "Copy of ship-timing-2026-11-25",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-28T14:09:38Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/190777622761",
+            "name": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+            "role": "MAIN",
+            "updatedAt": "2026-11-30T16:15:00Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/190777721065",
+            "name": "Copy of ship-timing-2026-11-25-type-A-orange-20...",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-28T13:40:46Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/190838210793",
+            "name": "layout-b-A-2026-11-30",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-30T04:10:54Z"
+          },
+          {
+            "id": "gid://shopify/OnlineStoreTheme/190849974505",
+            "name": "wc-fontsize-fix-2026-11-30",
+            "role": "UNPUBLISHED",
+            "updatedAt": "2026-11-30T10:49:11Z"
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 8,
+        "actualQueryCost": 6,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1994,
+          "restoreRate": 100
+        }
+      }
+    }
+  }
+}

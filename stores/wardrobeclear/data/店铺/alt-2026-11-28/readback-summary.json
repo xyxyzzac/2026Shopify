@@ -1,0 +1,13 @@
+{
+  "at": "2026-11-27T17:16:30.789Z",
+  "approval": "董事长批 A（CEO 转派 2026-11-28，群内原话「A 做」）；CEO 指定 34 批串行/并发 1-2/批间 1s",
+  "rows": 487,
+  "products": 34,
+  "write": 42,
+  "skip_same": 445,
+  "conflict": 0,
+  "error": 0,
+  "readback_ok": 487,
+  "readback_bad": 0,
+  "mismatches": []
+}

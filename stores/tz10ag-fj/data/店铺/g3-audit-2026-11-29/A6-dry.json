@@ -1,0 +1,24 @@
+{
+ "item": "A6",
+ "title": "motor 选择器：picker_type block→dropdown，主题自带选择器保守隐藏（保留 DOM 可 .click()）",
+ "file": "templates/product.1to1-motor.json",
+ "mode": "apply",
+ "generatedAt": "2026-11-29T15:26:50.049Z",
+ "before": {
+  "bytes": 23474,
+  "pickerType": "block",
+  "vpLabelLen": 914,
+  "sha1_16": "0fc2edecd2507ac9"
+ },
+ "after": {
+  "bytes": 23472,
+  "pickerType": "dropdown",
+  "vpLabelLen": 1261,
+  "hasOther": true,
+  "hasStyleOnlyOne": true,
+  "hasSelect": true,
+  "hasWildcard": true,
+  "commas": 8,
+  "sha1_16": "55d80f6cf54de05f"
+ }
+}

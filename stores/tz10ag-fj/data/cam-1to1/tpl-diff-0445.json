@@ -1,0 +1,19 @@
+{
+ "size": "10440",
+ "updatedAt": "2026-11-27T20:43:14Z",
+ "banned": {
+  "tenTo17": 0,
+  "within2": 2,
+  "upTo7": 1,
+  "tenBiz": 1,
+  "fiveTo7": 0
+ },
+ "promo": "<div class=\"gmx-offer\" style=\"border:1px solid #f3dede;border-radius:10px;padding:12px 14px;margin:2px 0 12px\"> <div style=\"display:flex;justify-content:space-between;align-items:center\"> <span style=\"color:#e5484d;font-weight:700;font-size:12px;letter-spacing:.06em\">&#9679; AVAILABILITY STATUS</span> </div> <div style",
+ "detailsLen": 2202,
+ "localDetailsLen": 2877,
+ "detailsEqualLocal": false,
+ "promoEqualLocal": true,
+ "priceEqualLocal": false,
+ "trustEqualLocal": true,
+ "detailsSummaryCount": 2
+}

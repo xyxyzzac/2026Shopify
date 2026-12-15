@@ -1,0 +1,91 @@
+{
+ "themeFiles": 458,
+ "scanned": 458,
+ "hits": [
+  {
+   "filename": "blocks/_product-trust-badge.liquid",
+   "count": 2,
+   "bytes": 5232,
+   "ctx": [
+    "in,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa\",       \"in",
+    "ort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa\",       \"info\": \"R"
+   ]
+  },
+  {
+   "filename": "locales/en.default.schema.json",
+   "count": 2,
+   "bytes": 176765,
+   "ctx": [
+    "in,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa\"         },",
+    "ort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa\"         },       "
+   ]
+  },
+  {
+   "filename": "sections/cart-drawer.liquid",
+   "count": 2,
+   "bytes": 42884,
+   "ctx": [
+    "in,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa\"         },",
+    "ort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa\"         },       "
+   ]
+  },
+  {
+   "filename": "sections/featured-product.liquid",
+   "count": 2,
+   "bytes": 8631,
+   "ctx": [
+    "in,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa\",          ",
+    "ort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa\",                 "
+   ]
+  },
+  {
+   "filename": "sections/footer-group.json",
+   "count": 1,
+   "bytes": 3971,
+   "ctx": [
+    "ed</span>\",         \"svg\": \"visa,master,maestro,jcb,american_express,diners_club,discover,klarna\",         \"height\": 30,         \"width-image_list\": 200,         \"enable_follow_on_"
+   ]
+  },
+  {
+   "filename": "templates/cart.json",
+   "count": 1,
+   "bytes": 8593,
+   "ctx": [
+    "\": 350,             \"svg\": \"visa,master,maestro,jcb,american_express,diners_club,discover,klarna\",             \"height\": 25           }         }       },       \"block_order\": [   "
+   ]
+  },
+  {
+   "filename": "templates/index.json",
+   "count": 2,
+   "bytes": 72501,
+   "ctx": [
+    "50,                 \"svg\": \"visa,master,maestro,jcb,american_express,diners_club,discover,klarna\",                 \"height\": 30               },               \"blocks\": {}         ",
+    "50,                 \"svg\": \"visa,master,maestro,jcb,american_express,diners_club,discover,klarna\",                 \"height\": 30               },               \"blocks\": {}         "
+   ]
+  },
+  {
+   "filename": "templates/page.men.json",
+   "count": 1,
+   "bytes": 44748,
+   "ctx": [
+    ": \"item\",           \"settings\": {             \"text\": \"<p><strong>BUY NOW, PAY LATER WITH KLARNA</strong></p>\",             \"icon_svg\": \"none\",             \"custom_svg\": \"<svg xmln"
+   ]
+  },
+  {
+   "filename": "templates/product.-2.json",
+   "count": 1,
+   "bytes": 35217,
+   "ctx": [
+    "50,                 \"svg\": \"visa,master,maestro,jcb,american_express,diners_club,discover,klarna\",                 \"height\": 30               },               \"blocks\": {}         "
+   ]
+  },
+  {
+   "filename": "templates/product.json",
+   "count": 1,
+   "bytes": 36132,
+   "ctx": [
+    "50,                 \"svg\": \"visa,master,maestro,jcb,american_express,diners_club,discover,klarna\",                 \"height\": 30               },               \"blocks\": {}         "
+   ]
+  }
+ ]
+}

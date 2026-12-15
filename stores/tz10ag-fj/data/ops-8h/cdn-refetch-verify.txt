@@ -1,0 +1,8 @@
+home-hero-desktop-2560x1200.jpg | 200 | live_bytes=458631 | manifest=458631 | BYTES_EQ | cdn_size=[2560,1200] | ahash=0
+home-cat-01-960x1226.jpg | 200 | live_bytes=332015 | manifest=332015 | BYTES_EQ | cdn_size=[960,1226] | ahash=0
+home-cat-02-960x1226.jpg | 200 | live_bytes=144683 | manifest=144683 | BYTES_EQ | cdn_size=[960,1226] | ahash=0
+home-cat-03-960x1226.jpg | 200 | live_bytes=370544 | manifest=370544 | BYTES_EQ | cdn_size=[960,1226] | ahash=0
+home-cat-04-960x1226.jpg | 200 | live_bytes=162497 | manifest=162497 | BYTES_EQ | cdn_size=[960,1226] | ahash=0
+home-cat-05-960x1226.jpg | 200 | live_bytes=411930 | manifest=411930 | BYTES_EQ | cdn_size=[960,1226] | ahash=0
+home-cat-06-960x1226.jpg | 200 | live_bytes=390456 | manifest=390456 | BYTES_EQ | cdn_size=[960,1226] | ahash=0
+home-hero-mobile-1080x1350.jpg | 200 | live_bytes=237501 | manifest=237501 | BYTES_EQ | cdn_size=[1080,1350] | ahash=0

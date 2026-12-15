@@ -1,0 +1,122 @@
+[
+ {
+  "store": "wc",
+  "file": "layout/theme.liquid",
+  "charsBefore": 4422,
+  "charsAfter": 5234,
+  "userErrors": [],
+  "size": "5234",
+  "readbackChars": 5234,
+  "readbackHasMarker": true
+ },
+ {
+  "store": "wc",
+  "file": "templates/index.json",
+  "charsBefore": 72487,
+  "charsAfter": 72487,
+  "userErrors": [],
+  "size": "72491",
+  "readbackChars": 72487,
+  "readbackHasMarker": true
+ },
+ {
+  "store": "wc",
+  "file": "sections/header-group.json",
+  "charsBefore": 6131,
+  "charsAfter": 6342,
+  "userErrors": [],
+  "size": "6342",
+  "readbackChars": 6342,
+  "readbackHasMarker": true
+ },
+ {
+  "store": "wc",
+  "file": "blocks/_product-variant-picker.liquid",
+  "charsBefore": 16654,
+  "charsAfter": 16673,
+  "userErrors": [],
+  "size": "16675",
+  "readbackChars": 16673,
+  "readbackHasMarker": true
+ },
+ {
+  "store": "wc",
+  "file": "snippets/variant-picker.liquid",
+  "charsBefore": 11967,
+  "charsAfter": 11986,
+  "userErrors": [],
+  "size": "11986",
+  "readbackChars": 11986,
+  "readbackHasMarker": true
+ },
+ {
+  "store": "wc",
+  "file": "snippets/product-qty-selector.liquid",
+  "charsBefore": 2720,
+  "charsAfter": 2722,
+  "userErrors": [],
+  "size": "2722",
+  "readbackChars": 2722,
+  "readbackHasMarker": true
+ },
+ {
+  "store": "wc",
+  "file": "snippets/btn-ultra.liquid",
+  "charsBefore": 5314,
+  "charsAfter": 5316,
+  "userErrors": [],
+  "size": "5316",
+  "readbackChars": 5316,
+  "readbackHasMarker": true
+ },
+ {
+  "store": "wc",
+  "file": "snippets/hdt-quick-order-list-row.liquid",
+  "charsBefore": 6847,
+  "charsAfter": 6849,
+  "userErrors": [],
+  "size": "6849",
+  "readbackChars": 6849,
+  "readbackHasMarker": true
+ },
+ {
+  "store": "gmx",
+  "file": "layout/theme.liquid",
+  "charsBefore": 6117,
+  "charsAfter": 6929,
+  "userErrors": [],
+  "size": "6968",
+  "readbackChars": 6929,
+  "readbackHasMarker": true
+ },
+ {
+  "store": "gmx",
+  "file": "templates/index.json",
+  "charsBefore": 71900,
+  "charsAfter": 71900,
+  "userErrors": [],
+  "size": "71918",
+  "readbackChars": 71900,
+  "readbackHasMarker": true
+ },
+ {
+  "store": "gmx",
+  "file": "sections/footer-group.json",
+  "charsBefore": 4106,
+  "charsAfter": 4104,
+  "userErrors": [],
+  "size": "4113",
+  "readbackChars": 4104,
+  "readbackHasMarker": true
+ },
+ {
+  "store": "gmx",
+  "file": "config/settings_data.json",
+  "charsBefore": 18647,
+  "charsAfter": 18675,
+  "userErrors": [],
+  "size": "13381",
+  "readbackChars": 18676,
+  "readbackHasMarker": false
+ }
+]

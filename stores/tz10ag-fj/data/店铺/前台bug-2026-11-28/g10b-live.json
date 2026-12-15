@@ -1,0 +1,82 @@
+{
+  "cam": {
+    "status": 200,
+    "len": 13274,
+    "price": {
+      "e2999": 0,
+      "e15999": 0,
+      "e3690": 1,
+      "e14200": 1,
+      "e13990": 0
+    },
+    "old": {
+      "wishlist": 0,
+      "compare": 0,
+      "regular": 0,
+      "off": 0,
+      "i18n": 0,
+      "alsobought": 0,
+      "addinfo": 0,
+      "returnpol": 0,
+      "breadcrumb": 0
+    },
+    "desc": {
+      "keyfeatures": 1,
+      "inthebox": 1,
+      "battery": 1,
+      "guide": 1,
+      "faq": 0,
+      "care": 1,
+      "trust": 1,
+      "q1x1": 0,
+      "e29": 1,
+      "designs100": 0
+    },
+    "srcBrand": {
+      "buvoraq": 0,
+      "myshopline": 0,
+      "bdzuml": 0
+    },
+    "sample": "Title: Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries URL Source: https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera?cb=1795811998192 Final URL: https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera?cb=1795811998192&variant=68351697387608 Warning: Target URL returned error 403: Forbidden Markdown Content: Free shipping on orders over €29 * [Home](https://glomyx.com/) * [HOT SALE](https://glomyx.com/collections/hot-sale) [![Image 1: Glomyx logo](https://glomyx.com/cdn/shop/files/glomyx-logo-header-20261110.png?v=1794299727&width=388)![I"
+  },
+  "bm": {
+    "status": 200,
+    "len": 6516,
+    "price": {
+      "e2999": 1,
+      "e15999": 1,
+      "e3690": 0,
+      "e14200": 0,
+      "e13990": 0
+    },
+    "old": {
+      "wishlist": 0,
+      "compare": 0,
+      "regular": 0,
+      "off": 0,
+      "i18n": 0,
+      "alsobought": 0,
+      "addinfo": 0,
+      "returnpol": 0,
+      "breadcrumb": 0
+    },
+    "desc": {
+      "keyfeatures": 0,
+      "inthebox": 0,
+      "battery": 0,
+      "guide": 0,
+      "faq": 1,
+      "care": 0,
+      "trust": 0,
+      "q1x1": 0,
+      "e29": 1,
+      "designs100": 1
+    },
+    "srcBrand": {
+      "buvoraq": 0,
+      "myshopline": 0,
+      "bdzuml": 0
+    },
+    "sample": "Title: Glomyx™ Smart Balcony Lights URL Source: https://glomyx.com/products/brightmas-smart-balcony-lights?cb=1795812004870 Final URL: https://glomyx.com/products/brightmas-smart-balcony-lights?cb=1795812004870&variant=68123671887960 Warning: Target URL returned error 403: Forbidden Markdown Content: €29,99 EUR€159,99 EUR ● LIMITED OFFER Ending soon Only 11 left at this price 🔥 High demand · Price may increase soon Quantity 🚚**Shipped with in 24 hours** 🌐**Worldwide delivery** ↩️**Free returns** 🔒**Secure payments** ● BALCONY CHRISTMAS MAGIC ## See Why Everyone’s Lighting Up Their Balcony "
+  }
+}

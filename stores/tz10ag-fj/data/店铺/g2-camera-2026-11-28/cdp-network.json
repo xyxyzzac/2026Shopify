@@ -1,0 +1,50 @@
+[
+ {
+  "url": "https://buvoraq.com/cdn/shop/s/prod/th4b7togxucu6rn1/components/product/media-preview.js",
+  "method": "GET",
+  "headers": {
+   "sec-ch-ua-platform": "\"Windows\"",
+   "Referer": "https://buvoraq.com/products/buvoraq-4k-64mp-flip-screen-digital-camera-with-32gb-card-2-batteries",
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+   "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+   "sec-ch-ua-mobile": "?0"
+  }
+ },
+ {
+  "url": "https://buvoraq.com/cf-edge-static/e9a920986825582d3c1cb42e4877092f/esm/plugin-product-comment.esm.js",
+  "method": "GET",
+  "headers": {
+   "Origin": "https://buvoraq.com",
+   "sec-ch-ua-platform": "\"Windows\"",
+   "Referer": "https://buvoraq.com/products/buvoraq-4k-64mp-flip-screen-digital-camera-with-32gb-card-2-batteries",
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+   "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+   "sec-ch-ua-mobile": "?0"
+  }
+ },
+ {
+  "url": "https://buvoraq.com/api/ads-bff-client/tt/checkTPIdConvert?storeId=1788506522386",
+  "method": "GET",
+  "headers": {
+   "sec-ch-ua-platform": "\"Windows\"",
+   "Referer": "https://buvoraq.com/products/buvoraq-4k-64mp-flip-screen-digital-camera-with-32gb-card-2-batteries",
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+   "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+   "Content-Type": "application/json",
+   "sec-ch-ua-mobile": "?0"
+  }
+ },
+ {
+  "url": "https://buvoraq.com/ajax/openapi/cart/count",
+  "method": "GET",
+  "headers": {
+   "sec-ch-ua-platform": "\"Windows\"",
+   "Referer": "https://buvoraq.com/products/buvoraq-4k-64mp-flip-screen-digital-camera-with-32gb-card-2-batteries",
+   "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36",
+   "Accept": "application/json",
+   "sec-ch-ua": "\"Not-A.Brand\";v=\"99\", \"Google Chrome\";v=\"157\", \"Chromium\";v=\"157\"",
+   "Content-Type": "application/json",
+   "sec-ch-ua-mobile": "?0"
+  }
+ }
+]

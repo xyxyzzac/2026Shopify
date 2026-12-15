@@ -1,0 +1,29 @@
+{
+ "sections/gmx-product-grid.liquid": {
+  "size": "6955",
+  "hasSlot": false,
+  "hideCompare": false,
+  "hideQV": false,
+  "deriveBlock": false,
+  "cssRowReverse": true,
+  "passedFlags": 3
+ },
+ "snippets/card-price.liquid": {
+  "size": "5649",
+  "hasSlot": false,
+  "hideCompare": false,
+  "hideQV": false,
+  "deriveBlock": true,
+  "cssRowReverse": false,
+  "passedFlags": 0
+ },
+ "snippets/card-product1.liquid": {
+  "size": "6620",
+  "hasSlot": true,
+  "hideCompare": true,
+  "hideQV": true,
+  "deriveBlock": false,
+  "cssRowReverse": false,
+  "passedFlags": 0
+ }
+}

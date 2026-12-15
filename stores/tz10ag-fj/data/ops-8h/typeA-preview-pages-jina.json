@@ -1,0 +1,38 @@
+[
+ {
+  "handle": "brightmas-smart-balcony-lights",
+  "proxy": "r.jina.ai",
+  "status": -1,
+  "bytes": 16,
+  "addToCart": 0,
+  "addToCartWithPrice": 0,
+  "price": 0,
+  "returnsBadge": 0,
+  "headWeight600": 0,
+  "headingSpacing": 0
+ },
+ {
+  "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+  "proxy": "r.jina.ai",
+  "status": -1,
+  "bytes": 16,
+  "addToCart": 0,
+  "addToCartWithPrice": 0,
+  "price": 0,
+  "returnsBadge": 0,
+  "headWeight600": 0,
+  "headingSpacing": 0
+ },
+ {
+  "handle": "christmas",
+  "proxy": "r.jina.ai",
+  "status": -1,
+  "bytes": 16,
+  "addToCart": 0,
+  "addToCartWithPrice": 0,
+  "price": 0,
+  "returnsBadge": 0,
+  "headWeight600": 0,
+  "headingSpacing": 0
+ }
+]

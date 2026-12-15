@@ -1,0 +1,16 @@
+{
+  "url": "https://glomyx.com/pages/about-us?cb=1795966503528",
+  "status": 200,
+  "bytes": 162318,
+  "mainImgs": 1,
+  "desktopRefHits": 12,
+  "mobileRefHits": 5,
+  "mobileSourceTag": true,
+  "mobileMediaQuery": 1,
+  "h1": [
+    "ABOUT US"
+  ],
+  "aboutUsCount": 6,
+  "heroSectionId": "id=\"shopify-section-template--28019067584600__hero_about\"",
+  "heroPictureExcerpt": " class=\"hdt-hero-image__inner hdt-animate--none hdt-hero-image__overlay--false hdt-media-overlap-content \"\n      \n style=\"--object-pos-mb: 50.0% 50.0%\"\n      \n    ><picture class=\"hdt-media-wrapper\"><source media=\"(max-width: 767px)\" srcset=\"//cdn.shopify.com/s/files/1/0866/4947/1064/files/about-hero-mobile-1200x1500.jpg?v=1795966486&amp;width=200 200w, //cdn.shopify.com/s/files/1/0866/4947/1064/files/about-hero-mobile-1200x1500.jpg?v=1795966486&amp;width=400 400w, //cdn.shopify.com/s/files/1/0866/4947/1064/files/about-hero-mobile-1200x1500.jpg?v=1795966486&amp;width=600 600w, //cdn.shopify.com/s/files/1/0866/4947/1064/files/about-hero-mobile-1200x1500.jpg?v=1795966486&amp;width=800 800w, //cdn.shopify.com/s/files/1/0866/4947/1064/files/about-hero-mobile-1200x1500.jpg?v=1795966486&amp;width=1000 1000w\" width=\"1200\" height=\"1500\"><img src=\"//cdn.shopify.com/s/files/1/0866/4947/1064/files/about-hero-desktop-2400x1350.jpg?v=1795966483&amp;width=2400\" alt=\"About Us hero (desktop)\" srcset=\"//cdn.shopify.com/s/files/1/0866/4947/1064/files/about-hero-desktop-2400x1350.jpg?v=1795966483&amp;width=400 400w, //cdn.shopify.com/s/files/1/0866/4947/1064/files/about-hero-desktop-2400x1350.jpg?v=1795966483&amp;width=600 600w, //cdn.shopify.com/s/files/1/0866/4947/1064/files/about-hero-desktop-2400x1350.jpg?v=1795966483&amp;width=800 800w, //cdn.shopify.com/s/files/1/0866/4947/1064/files/about-"
+}

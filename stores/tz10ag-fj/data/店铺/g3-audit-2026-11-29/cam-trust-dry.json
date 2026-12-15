@@ -1,0 +1,64 @@
+{
+  "generatedAt": "2026-11-29T16:22:57.971Z",
+  "mode": "dry",
+  "file": "templates/product.1to1-cam.json",
+  "before": {
+    "apiSize": "20619",
+    "rawChars": 22701,
+    "sha1_16": "ec3fc1591ab74b26",
+    "priceLineChars": 3279,
+    "trustChars": 6969
+  },
+  "after": {
+    "rawChars": 22450,
+    "deltaChars": -251,
+    "sha1_16": "a86af4c0e18ce1e7",
+    "priceLineChars": 3021,
+    "trustChars": 6985
+  },
+  "replacements": {
+    "priceLine": 1,
+    "trust3": 1
+  },
+  "countsBefore": {
+    "freeShippingLine": 1,
+    "shipnote": 1,
+    "worldwideShipping48": 0,
+    "worldwideShippingBare": 1,
+    "securePayments": 1,
+    "returns30": 1,
+    "hours48Any": 3,
+    "hours48Contexts": [
+      " shipping on orders over &euro;29</a> &middot; Ships within 48 hours.</p>\\n<script>\\n(fu",
+      "10px\\\"><b>Order processing.</b> Orders are processed within 48 hours after payment is co",
+      " times</b> (counted from dispatch, estimates, excluding the 48 hours processing time):</"
+    ]
+  },
+  "countsAfter": {
+    "freeShippingLine": 0,
+    "shipnote": 0,
+    "worldwideShipping48": 1,
+    "worldwideShippingBare": 0,
+    "securePayments": 1,
+    "returns30": 1,
+    "hours48Any": 3,
+    "hours48Contexts": [
+      "x;font-weight:600;color:#141414\\\">Worldwide shipping within 48 hours</p></li>\\n  <li cla",
+      "10px\\\"><b>Order processing.</b> Orders are processed within 48 hours after payment is co",
+      " times</b> (counted from dispatch, estimates, excluding the 48 hours processing time):</"
+    ]
+  },
+  "removedLines": [
+    "<p class=\"buv-shipping-note gmx-shipnote\" style=\"font-size:13px;color:#1a1a1a;margin:2px 0 12px\"><a href=\"/pages/shipping-delivery\" style=\"color:inherit;text-decoration:underline\">Free shipping on orders over &euro;29</a> &middot; Ships within 48 hours.</p>"
+  ],
+  "skeletonAfter": {
+    "priceLineLines": 50,
+    "trustItems": 3,
+    "trustTexts": [
+      "Worldwide shipping within 48 hours<",
+      "30-day returns &amp; exchanges<",
+      "Secure payments<"
+    ]
+  },
+  "parsedOk": true
+}

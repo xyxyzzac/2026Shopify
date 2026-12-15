@@ -1,0 +1,173 @@
+{
+  "key": "wc",
+  "at": "2026-11-28T14:09:33.527Z",
+  "precheck": {
+    "copyCount": 458,
+    "mainCount": 458,
+    "missing": [],
+    "extra": [],
+    "changedCount": 13,
+    "changed": [
+      "assets/hdt-product-card.scss.css",
+      "config/settings_data.json",
+      "snippets/card-product1.liquid",
+      "snippets/card-product10.liquid",
+      "snippets/card-product11.liquid",
+      "snippets/card-product2.liquid",
+      "snippets/card-product3.liquid",
+      "snippets/card-product4.liquid",
+      "snippets/card-product5.liquid",
+      "snippets/card-product6.liquid",
+      "snippets/card-product7.liquid",
+      "snippets/card-product8.liquid",
+      "snippets/card-product9.liquid"
+    ],
+    "zeroByte": [
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid"
+    ],
+    "zeroByteMain": [
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid"
+    ],
+    "zeroSameAsMain": true,
+    "templates": {
+      "templates/product.json": {
+        "checksum": "7c72369bb8b10fe71a75b5cd690fe9cf",
+        "expect": "7c72369bb8b10fe71a75b5cd690fe9cf",
+        "match": true,
+        "size": 36201
+      },
+      "templates/product.-2.json": {
+        "checksum": "26bdffdd0b7a5deaf5b25fe1b59a3438",
+        "expect": "26bdffdd0b7a5deaf5b25fe1b59a3438",
+        "match": true,
+        "size": 30577
+      },
+      "templates/product.only_config.json": {
+        "checksum": "e0321ee52f663ae18e84a479e05e73c2",
+        "expect": "e0321ee52f663ae18e84a479e05e73c2",
+        "match": true,
+        "size": 6808
+      }
+    },
+    "css": {
+      "size": 57568,
+      "hasMarker": true
+    },
+    "pass": true
+  },
+  "publish": {
+    "theme": {
+      "id": "gid://shopify/OnlineStoreTheme/190777622761",
+      "name": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+      "role": "MAIN"
+    },
+    "userErrors": [],
+    "at": "2026-11-28T14:09:39.360Z"
+  },
+  "themes": {
+    "list": [
+      {
+        "id": "189617275113",
+        "name": "Horizon",
+        "role": "unpublished"
+      },
+      {
+        "id": "189864935657",
+        "name": "11/6",
+        "role": "unpublished"
+      },
+      {
+        "id": "189872472297",
+        "name": "New Theme",
+        "role": "unpublished"
+      },
+      {
+        "id": "189955801321",
+        "name": "fix-2026-11-08",
+        "role": "unpublished"
+      },
+      {
+        "id": "189961601257",
+        "name": "fix-2026-11-09",
+        "role": "unpublished"
+      },
+      {
+        "id": "190024319209",
+        "name": "selector-only-2026-11-10",
+        "role": "unpublished"
+      },
+      {
+        "id": "190029922537",
+        "name": "copyright-2026-11-10",
+        "role": "unpublished"
+      },
+      {
+        "id": "190030381289",
+        "name": "company-copyright-2026-11-10",
+        "role": "unpublished"
+      },
+      {
+        "id": "190034870505",
+        "name": "selector-4items-2026-11-10",
+        "role": "unpublished"
+      },
+      {
+        "id": "190090936553",
+        "name": "oceanpayment-2026-11-12",
+        "role": "unpublished"
+      },
+      {
+        "id": "190093623529",
+        "name": "contact-unify-2026-11-12",
+        "role": "unpublished"
+      },
+      {
+        "id": "190232166633",
+        "name": "d8-shipping-fix-2026-11-15",
+        "role": "unpublished"
+      },
+      {
+        "id": "190656872681",
+        "name": "d22-pdp-media-fix-2026-11-25",
+        "role": "unpublished"
+      },
+      {
+        "id": "190670962921",
+        "name": "ship-timing-2026-11-25",
+        "role": "unpublished"
+      },
+      {
+        "id": "190755537129",
+        "name": "Copy of ship-timing-2026-11-25",
+        "role": "unpublished"
+      },
+      {
+        "id": "190777622761",
+        "name": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+        "role": "main"
+      },
+      {
+        "id": "190777721065",
+        "name": "Copy of ship-timing-2026-11-25-type-A-orange-20...",
+        "role": "unpublished"
+      }
+    ],
+    "mainCount": 1,
+    "main": [
+      {
+        "id": "190777622761",
+        "name": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+        "role": "main"
+      }
+    ],
+    "copyNow": {
+      "id": "190777622761",
+      "name": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+      "role": "main"
+    }
+  }
+}

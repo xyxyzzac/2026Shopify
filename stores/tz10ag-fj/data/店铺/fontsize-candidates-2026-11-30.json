@@ -1,0 +1,34 @@
+{
+  "GM": {
+    "mainId": "189095772248",
+    "mainName": "pdp-motor-1to1-2026-11-28",
+    "total": 475,
+    "candidates": [
+      "assets/base.css (132110)",
+      "assets/hdt-countdown.css (3607)",
+      "assets/theme.css (205017)",
+      "blocks/_countdown.liquid (6566)",
+      "blocks/_product-countdown.liquid (13475)",
+      "sections/footer-group.json (4113)",
+      "sections/footer.liquid (33867)",
+      "snippets/countdown.liquid (1445)",
+      "snippets/countdown2.liquid (2395)"
+    ]
+  },
+  "WC": {
+    "mainId": "190777622761",
+    "mainName": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+    "total": 458,
+    "candidates": [
+      "assets/base.css (130645)",
+      "assets/hdt-countdown.css (3607)",
+      "assets/theme.css (205017)",
+      "blocks/_countdown.liquid (6566)",
+      "blocks/_product-countdown.liquid (13475)",
+      "sections/footer-group.json (3973)",
+      "sections/footer.liquid (33223)",
+      "snippets/countdown.liquid (1445)",
+      "snippets/countdown2.liquid (2395)"
+    ]
+  }
+}

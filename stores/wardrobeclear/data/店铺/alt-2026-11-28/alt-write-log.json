@@ -1,0 +1,41 @@
+{
+  "summary": {
+    "at": "2026-11-27T17:17:16.343Z",
+    "dry": false,
+    "products": 2,
+    "rows_csv": 512,
+    "updated": 25,
+    "skipped_same": 60,
+    "skipped_nonempty": 0,
+    "missing": 0,
+    "userErrors": 0,
+    "readback_bad": 0,
+    "products_readback_ok": 2
+  },
+  "results": [
+    {
+      "product_id": "15454998298857",
+      "title": "Men's Cotton Blend Hoodie Long Sleeve Regular Fit",
+      "total": 35,
+      "updated": 5,
+      "skipped_same": 30,
+      "skipped_nonempty": 0,
+      "missing": [],
+      "userErrors": [],
+      "readback_ok": true,
+      "readback_bad": []
+    },
+    {
+      "product_id": "15454999314665",
+      "title": "Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits",
+      "total": 50,
+      "updated": 20,
+      "skipped_same": 30,
+      "skipped_nonempty": 0,
+      "missing": [],
+      "userErrors": [],
+      "readback_ok": true,
+      "readback_bad": []
+    }
+  ]
+}

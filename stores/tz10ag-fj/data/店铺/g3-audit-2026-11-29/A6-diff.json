@@ -1,0 +1,10 @@
+{
+ "liveChars": 23835,
+ "expectChars": 23472,
+ "liveSha16": "ac24ded287e6a702",
+ "expectSha16": "55d80f6cf54de05f",
+ "liveWithoutHeaderSha16": "55d80f6cf54de05f",
+ "matchIgnoringHeader": true,
+ "liveHead": "\"/*\\n * ----------------------------------\"",
+ "hasHeader": true
+}

@@ -1,0 +1,59 @@
+{
+  "checkedAt": "2026-11-29T16:15:32.881Z",
+  "apiSize": "20619",
+  "rawChars": 22701,
+  "prettyPrinted": false,
+  "order": [
+    "main-product",
+    "desc",
+    "sidebar",
+    "gmx-reviews"
+  ],
+  "sections": [
+    "main-product",
+    "sidebar",
+    "desc",
+    "gmx-reviews"
+  ],
+  "blockOrderSame": true,
+  "blockOrder": [
+    "product_title_JjxmKw",
+    "custom_liquid_priceLine",
+    "custom_liquid_trust3",
+    "product_variant_picker_RJxUVf",
+    "quantity_selector_6zJAfX",
+    "product_buy_button_9gRLMx",
+    "custom_liquid_promoBar",
+    "custom_liquid_details"
+  ],
+  "blocksSameCount": true,
+  "otherSectionsSame": true,
+  "mediaBlockSame": true,
+  "gmxReviews": {
+    "present": true,
+    "disabled": true,
+    "chars": 3200
+  },
+  "patches": {
+    "priceRowFlexWrap": true,
+    "priceStatic": true,
+    "noNegativeLetterSpacing": true,
+    "trustLeft": true,
+    "icon20": 3,
+    "stickyCss": true,
+    "infoStatic": true,
+    "detailsAccordions": 2,
+    "shipnote": 1
+  },
+  "reviewsChecks": {
+    "titleHits": 1,
+    "starGroups": 1,
+    "filterSelects": 3,
+    "cards": 1,
+    "buvoraqHits": 0,
+    "writeReview": 1,
+    "scriptTags": 1,
+    "liquidBraces": 0,
+    "avg49": true
+  }
+}

@@ -1,0 +1,41 @@
+{
+ "regionBytes": 6419,
+ "chars": 6395,
+ "h1": 0,
+ "h2": 2,
+ "h3": 3,
+ "h4": 0,
+ "p": 5,
+ "img": 4,
+ "video": 0,
+ "iframe": 0,
+ "details": 0,
+ "summary": 0,
+ "style": 1,
+ "script": 0,
+ "ul": 0,
+ "li": 0,
+ "table": 0,
+ "starGlyph": 0,
+ "starWord": 0,
+ "h2texts": [
+  "Festive Display Inspiration",
+  "Turn Your Festive Setup Into a Showstopper"
+ ],
+ "h3texts": [
+  "Make Your Car Stand Out",
+  "So Fun for the Holidays",
+  "A Little Christmas Magic"
+ ],
+ "imgs": [
+  "https://img-va.myshopline.com/image/store/1789023882548/557008819a60462f8a3c5fcd6ffaff91.png?w=1254&h=1254",
+  "https://img-va.myshopline.com/image/store/1789023882548/66e516f229ee4c8caa2184395d94795b.png?w=1254&h=1254",
+  "https://img-va.myshopline.com/image/store/1789023882548/72b7175ed83a4e4e8734022769762e95.png?w=1254&h=1254",
+  "https://img-va.myshopline.com/image/store/1789023882548/ea55ca52ae2a4f16a0745cb0db3f23dd.png?w=1536&h=1024"
+ ],
+ "brandHits": {
+  "bdzuml": 0,
+  "myshopline": 4,
+  "shopline": 4
+ }
+}

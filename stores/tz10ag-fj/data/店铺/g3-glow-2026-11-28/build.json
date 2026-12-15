@@ -1,0 +1,128 @@
+{
+  "media": [
+    {
+      "name": "tree",
+      "bytes": 588662,
+      "status": "READY",
+      "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/tree.jpg?v=1795876886",
+      "w": 1500,
+      "h": 2688
+    },
+    {
+      "name": "v1",
+      "bytes": 9676014,
+      "status": "READY",
+      "url": "https://cdn.shopify.com/videos/c/vp/e2dbc11fd8a740d4a5d9cc6721748826/e2dbc11fd8a740d4a5d9cc6721748826.SD-480p-1.5Mbps-103109671.mp4"
+    },
+    {
+      "name": "v2",
+      "bytes": 10533412,
+      "status": "READY",
+      "url": "https://cdn.shopify.com/videos/c/vp/357e41127e3647529bba4b9016e1d4b7/357e41127e3647529bba4b9016e1d4b7.SD-480p-1.5Mbps-103109691.mp4"
+    },
+    {
+      "name": "v3",
+      "bytes": 8538810,
+      "status": "READY",
+      "url": "https://cdn.shopify.com/videos/c/vp/bf205f65b35e48bb82a7e56e847e74cb/bf205f65b35e48bb82a7e56e847e74cb.SD-480p-1.5Mbps-103109718.mp4"
+    }
+  ],
+  "descLen": 5915,
+  "descStats": {
+    "h2": 3,
+    "h3": 3,
+    "img": 1,
+    "video": 3,
+    "cdn": 4,
+    "clausmagic": 0,
+    "myshopline": 0,
+    "bdzuml": 0,
+    "script": 0
+  },
+  "copy": {
+    "id": "gid://shopify/OnlineStoreTheme/189096034392",
+    "name": "pdp-glow-1to1-2026-11-28",
+    "role": "UNPUBLISHED"
+  },
+  "copyErrors": [],
+  "priceLine": {
+    "hasGlow": true,
+    "w9000": true,
+    "w5998": true
+  },
+  "upsert": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/product.1to1-glow.json",
+        "size": "8905"
+      }
+    ],
+    "userErrors": []
+  },
+  "before": [
+    {
+      "t": "2.1m-400leds",
+      "p": "45.00",
+      "c": "90.00"
+    },
+    {
+      "t": "1.8m-400leds",
+      "p": "29.99",
+      "c": "59.98"
+    },
+    {
+      "t": "1.5m-400leds",
+      "p": "29.99",
+      "c": "59.98"
+    }
+  ],
+  "bulkErrors": [],
+  "productUpdate": [],
+  "readback": {
+    "handle": "glowlume-lights",
+    "title": "Glomyx™ — Christmas Tree LED Lights",
+    "suffix": "1to1-glow",
+    "descLen": 5908,
+    "h2": 3,
+    "h3": 3,
+    "img": 1,
+    "video": 3,
+    "cdn": 4,
+    "clausmagic": 0,
+    "bdzuml": 0,
+    "myshopline": 0,
+    "variants": [
+      {
+        "title": "2.1m-400leds",
+        "price": "45.00",
+        "compareAtPrice": "90.00",
+        "inventoryQuantity": 1000,
+        "sku": null
+      },
+      {
+        "title": "1.8m-400leds",
+        "price": "29.99",
+        "compareAtPrice": "59.98",
+        "inventoryQuantity": 1000,
+        "sku": null
+      },
+      {
+        "title": "1.5m-400leds",
+        "price": "29.99",
+        "compareAtPrice": "59.98",
+        "inventoryQuantity": 1000,
+        "sku": null
+      }
+    ]
+  },
+  "theme": {
+    "copy": "189096034392",
+    "size": 8905,
+    "checksum": "0161be86f57397d6cab5d2eb5bb178a0",
+    "sections": [
+      "main-product",
+      "desc",
+      "sidebar"
+    ]
+  }
+}

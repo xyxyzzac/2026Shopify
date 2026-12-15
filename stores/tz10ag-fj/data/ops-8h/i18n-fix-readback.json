@@ -1,0 +1,23 @@
+[
+ {
+  "filename": "snippets/btn-ultra.liquid",
+  "size": "5316",
+  "chars": 5316,
+  "typoLeft": 0,
+  "correctCalls": 2
+ },
+ {
+  "filename": "snippets/hdt-quick-order-list-row.liquid",
+  "size": "6849",
+  "chars": 6849,
+  "typoLeft": 0,
+  "correctCalls": 2
+ },
+ {
+  "filename": "snippets/product-qty-selector.liquid",
+  "size": "2722",
+  "chars": 2722,
+  "typoLeft": 0,
+  "correctCalls": 2
+ }
+]

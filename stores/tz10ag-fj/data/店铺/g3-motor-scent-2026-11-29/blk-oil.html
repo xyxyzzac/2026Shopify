@@ -1,0 +1,122 @@
+{%- assign oil = all_products['essential-oil-5-pack'] -%}
+{%- assign oil_v = oil.selected_or_first_available_variant -%}
+<style>
+.gmx-setup{margin:20px 0 16px}
+.gmx-setup__t{margin:0 0 14px;text-align:center;font-size:23px;font-weight:800;letter-spacing:-.3px;color:#4a2b25}
+.gmx-setup__card{display:flex;align-items:center;gap:16px;padding:14px;border:1px solid #e0cdc8;border-radius:16px;background:#fdf8f6;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.gmx-setup__card--on{border-color:#6b2f24;box-shadow:0 0 0 1px #6b2f24 inset}
+.gmx-setup__img{flex:0 0 76px;width:76px;height:76px;border-radius:12px;background:#fff;object-fit:contain;padding:6px}
+.gmx-setup__mid{flex:1;min-width:0}
+.gmx-setup__name{margin:0 0 3px;font-size:17px;font-weight:800;color:#3d221e;line-height:1.3}
+.gmx-setup__sub{margin:0 0 12px;font-size:14px;color:#7a6a62;line-height:1.3}
+.gmx-setup__qty{display:inline-flex;align-items:center;border:1px solid #e0cdc8;border-radius:8px;background:#fff;overflow:hidden}
+.gmx-setup__qty button{width:44px;height:38px;border:0;background:#fff;font-size:17px;line-height:1;color:#6b6259;cursor:pointer;padding:0}
+.gmx-setup__qty button:hover{background:#f7efe9}
+.gmx-setup__qty span{min-width:44px;text-align:center;font-size:15px;color:#3d221e}
+.gmx-setup__radio{flex:0 0 26px;width:26px;height:26px;border:1.5px solid #c9b7b0;border-radius:50%;background:#fff}
+.gmx-setup__card--on .gmx-setup__radio{border-color:#6b2f24;background:radial-gradient(circle,#6b2f24 0 44%,#fff 46%)}
+.gmx-setup__sel{margin:12px 0 0;padding:15px 17px;border-radius:14px;background:#f3e9e5;font-size:15px;color:#4a2b25;line-height:1.3}
+</style>
+<div class="gmx-setup" data-vid="{{ oil_v.id }}" data-handle="{{ oil.handle }}">
+  <div class="gmx-setup__t">Complete your setup</div>
+  <div class="gmx-setup__card" role="checkbox" aria-checked="false" tabindex="0" data-oil-card>
+    {%- if oil.featured_image -%}
+      <img class="gmx-setup__img" src="{{ oil.featured_image | image_url: width: 200 }}" width="76" height="76" alt="5 bottles of essential oil" loading="lazy">
+    {%- endif -%}
+    <div class="gmx-setup__mid">
+      <div class="gmx-setup__name">5 bottles of essential oil <span data-oil-price>&euro;7.99</span></div>
+      <div class="gmx-setup__sub">Optional add-on &middot; price per set</div>
+      <div class="gmx-setup__qty">
+        <button type="button" data-oil-dec aria-label="Decrease quantity">&minus;</button>
+        <span data-oil-num>1</span>
+        <button type="button" data-oil-inc aria-label="Increase quantity">+</button>
+      </div>
+    </div>
+    <span class="gmx-setup__radio" aria-hidden="true"></span>
+  </div>
+  <div class="gmx-setup__sel">Your selection: <span data-oil-model>{{ product.selected_or_first_available_variant.option1 }}</span> &times; 1</div>
+</div>
+<script>
+(function(){
+  var root = document.querySelector('.gmx-setup');
+  if (!root || root.dataset.ready) return;
+  root.dataset.ready = '1';
+  var VID = Number(root.dataset.vid || 0);
+  var card = root.querySelector('[data-oil-card]');
+  var numEl = root.querySelector('[data-oil-num]');
+  var modelEl = root.querySelector('[data-oil-model]');
+  var on = false, n = 1, key = null, busy = false;
+
+  function post(url, body){
+    return fetch(url, { method:'POST', headers:{ 'Content-Type':'application/json', 'Accept':'application/json' }, body: JSON.stringify(body) })
+      .then(function(r){ return r.json().catch(function(){ return {}; }); });
+  }
+  function cartCount(){
+    return fetch('/cart.js', { headers:{ 'Accept':'application/json' } }).then(function(r){ return r.json(); }).then(function(c){
+      if (!c || typeof c.item_count !== 'number') return;
+      var nodes = document.querySelectorAll('[data-cart-count], .hdt-cart-count, .hdt-cart__count, cart-count');
+      for (var i=0;i<nodes.length;i++){ nodes[i].textContent = c.item_count; }
+      document.dispatchEvent(new CustomEvent('cart:updated', { detail: c, bubbles:true }));
+    }).catch(function(){});
+  }
+  function paint(){
+    card.classList.toggle('gmx-setup__card--on', on);
+    card.setAttribute('aria-checked', on ? 'true' : 'false');
+    numEl.textContent = n;
+  }
+  function addOil(){
+    if (busy) return; busy = true;
+    var p = key ? post('/cart/change.js', { id: key, quantity: n })
+                : post('/cart/add.js', { items: [{ id: VID, quantity: n }] });
+    p.then(function(j){
+      if (j && j.key) key = j.key;
+      else if (j && j.items && j.items[0] && j.items[0].key) key = j.items[0].key;
+      busy = false; cartCount();
+    }).catch(function(){ busy = false; });
+  }
+  function removeOil(){
+    if (!key || busy) return; busy = true;
+    post('/cart/change.js', { id: key, quantity: 0 }).then(function(){ key = null; busy = false; cartCount(); })
+      .catch(function(){ busy = false; });
+  }
+  function toggle(){
+    on = !on; paint();
+    if (on) addOil(); else removeOil();
+  }
+
+  card.addEventListener('click', function(e){
+    if (e.target.closest('.gmx-setup__qty')) return;
+    toggle();
+  });
+  card.addEventListener('keydown', function(e){
+    if (e.key === ' ' || e.key === 'Enter'){ e.preventDefault(); toggle(); }
+  });
+  root.querySelector('[data-oil-dec]').addEventListener('click', function(e){
+    e.stopPropagation();
+    if (n <= 1) return;
+    n--; paint(); if (on) addOil();
+  });
+  root.querySelector('[data-oil-inc]').addEventListener('click', function(e){
+    e.stopPropagation();
+    if (n >= 10) return;
+    n++; paint(); if (on) addOil();
+  });
+
+  // 选中车型文案：跟随变体选择器同步
+  function modelText(){
+    var el = document.querySelector('hdt-variant-picker [update-value]');
+    var t = el ? el.textContent.trim() : '';
+    return t || '';
+  }
+  function syncModel(){
+    var t = modelText();
+    if (t && modelEl && modelEl.textContent.trim() !== t) modelEl.textContent = t;
+  }
+  document.addEventListener('change', function(){ setTimeout(syncModel, 60); }, true);
+  var picker = document.querySelector('hdt-variant-picker');
+  if (picker && window.MutationObserver) {
+    new MutationObserver(syncModel).observe(picker, { subtree:true, childList:true, characterData:true });
+  }
+  setTimeout(syncModel, 500);
+})();
+</script>

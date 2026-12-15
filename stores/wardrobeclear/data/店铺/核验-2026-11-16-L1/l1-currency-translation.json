@@ -1,0 +1,481 @@
+{
+  "marketUpdateInput": {
+    "data": {
+      "__type": {
+        "inputFields": [
+          {
+            "name": "name",
+            "type": {
+              "kind": "SCALAR",
+              "name": "String",
+              "ofType": null
+            }
+          },
+          {
+            "name": "handle",
+            "type": {
+              "kind": "SCALAR",
+              "name": "String",
+              "ofType": null
+            }
+          },
+          {
+            "name": "conditions",
+            "type": {
+              "kind": "INPUT_OBJECT",
+              "name": "MarketConditionsUpdateInput",
+              "ofType": null
+            }
+          },
+          {
+            "name": "catalogsToAdd",
+            "type": {
+              "kind": "LIST",
+              "name": null,
+              "ofType": {
+                "kind": "NON_NULL",
+                "name": null,
+                "ofType": {
+                  "kind": "SCALAR",
+                  "name": "ID"
+                }
+              }
+            }
+          },
+          {
+            "name": "catalogsToDelete",
+            "type": {
+              "kind": "LIST",
+              "name": null,
+              "ofType": {
+                "kind": "NON_NULL",
+                "name": null,
+                "ofType": {
+                  "kind": "SCALAR",
+                  "name": "ID"
+                }
+              }
+            }
+          },
+          {
+            "name": "webPresencesToAdd",
+            "type": {
+              "kind": "LIST",
+              "name": null,
+              "ofType": {
+                "kind": "NON_NULL",
+                "name": null,
+                "ofType": {
+                  "kind": "SCALAR",
+                  "name": "ID"
+                }
+              }
+            }
+          },
+          {
+            "name": "webPresencesToDelete",
+            "type": {
+              "kind": "LIST",
+              "name": null,
+              "ofType": {
+                "kind": "NON_NULL",
+                "name": null,
+                "ofType": {
+                  "kind": "SCALAR",
+                  "name": "ID"
+                }
+              }
+            }
+          },
+          {
+            "name": "makeDuplicateUniqueMarketsDraft",
+            "type": {
+              "kind": "SCALAR",
+              "name": "Boolean",
+              "ofType": null
+            }
+          },
+          {
+            "name": "status",
+            "type": {
+              "kind": "ENUM",
+              "name": "MarketStatus",
+              "ofType": null
+            }
+          },
+          {
+            "name": "currencySettings",
+            "type": {
+              "kind": "INPUT_OBJECT",
+              "name": "MarketCurrencySettingsUpdateInput",
+              "ofType": null
+            }
+          },
+          {
+            "name": "removeCurrencySettings",
+            "type": {
+              "kind": "SCALAR",
+              "name": "Boolean",
+              "ofType": null
+            }
+          },
+          {
+            "name": "removePriceInclusions",
+            "type": {
+              "kind": "SCALAR",
+              "name": "Boolean",
+              "ofType": null
+            }
+          },
+          {
+            "name": "priceInclusions",
+            "type": {
+              "kind": "INPUT_OBJECT",
+              "name": "MarketPriceInclusionsInput",
+              "ofType": null
+            }
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 5,
+        "actualQueryCost": 5,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1995,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "marketCurrencySettingsUpdateInput": {
+    "data": {
+      "t": {
+        "inputFields": [
+          {
+            "name": "baseCurrency",
+            "type": {
+              "kind": "ENUM",
+              "name": "CurrencyCode",
+              "ofType": null
+            }
+          },
+          {
+            "name": "baseCurrencyManualRate",
+            "type": {
+              "kind": "SCALAR",
+              "name": "Decimal",
+              "ofType": null
+            }
+          },
+          {
+            "name": "localCurrencies",
+            "type": {
+              "kind": "SCALAR",
+              "name": "Boolean",
+              "ofType": null
+            }
+          },
+          {
+            "name": "roundingEnabled",
+            "type": {
+              "kind": "SCALAR",
+              "name": "Boolean",
+              "ofType": null
+            }
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 3,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1997,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "enum_MarketCurrencySettingsBaseCurrency": null,
+  "enum_CurrencyCode": [
+    "USD",
+    "EUR",
+    "GBP",
+    "CAD",
+    "AFN",
+    "ALL",
+    "DZD",
+    "AOA",
+    "ARS",
+    "AMD",
+    "AWG",
+    "AUD",
+    "BBD",
+    "AZN",
+    "BDT",
+    "BSD",
+    "BHD",
+    "BIF",
+    "BYN",
+    "BZD",
+    "BMD",
+    "BTN",
+    "BAM",
+    "BRL",
+    "BOB",
+    "BWP",
+    "BND",
+    "BGN",
+    "MMK",
+    "KHR",
+    "CVE",
+    "XCG",
+    "KYD",
+    "XAF",
+    "CLP",
+    "CNY",
+    "COP",
+    "KMF",
+    "CDF",
+    "CRC",
+    "HRK",
+    "CZK",
+    "DKK",
+    "DJF",
+    "DOP",
+    "XCD",
+    "EGP",
+    "ERN",
+    "ETB",
+    "FKP",
+    "XPF",
+    "FJD",
+    "GIP",
+    "GMD",
+    "GHS",
+    "GTQ",
+    "GYD",
+    "GEL",
+    "GNF",
+    "HTG",
+    "HNL",
+    "HKD",
+    "HUF",
+    "ISK",
+    "INR",
+    "IDR",
+    "ILS",
+    "IRR",
+    "IQD",
+    "JMD",
+    "JPY",
+    "JEP",
+    "JOD",
+    "KZT",
+    "KES",
+    "KID",
+    "KWD",
+    "KGS",
+    "LAK",
+    "LVL",
+    "LBP",
+    "LSL",
+    "LRD",
+    "LYD",
+    "LTL",
+    "MGA",
+    "MKD",
+    "MOP",
+    "MWK",
+    "MVR",
+    "MRU",
+    "MXN",
+    "MYR",
+    "MUR",
+    "MDL",
+    "MAD",
+    "MNT",
+    "MZN",
+    "NAD",
+    "NPR",
+    "NZD",
+    "NIO",
+    "NGN",
+    "NOK",
+    "OMR",
+    "PAB",
+    "PKR",
+    "PGK",
+    "PYG",
+    "PEN",
+    "PHP",
+    "PLN",
+    "QAR",
+    "RON",
+    "RUB",
+    "RWF",
+    "WST",
+    "SHP",
+    "SAR",
+    "RSD",
+    "SCR",
+    "SLL",
+    "SGD",
+    "SDG",
+    "SOS",
+    "SYP",
+    "ZAR",
+    "KRW",
+    "SSP",
+    "SBD",
+    "LKR",
+    "SRD",
+    "SZL",
+    "SEK",
+    "CHF",
+    "TWD",
+    "THB",
+    "TJS",
+    "TZS",
+    "TOP",
+    "TTD",
+    "TND",
+    "TRY",
+    "TMT",
+    "UGX",
+    "UAH",
+    "AED",
+    "UYU",
+    "UZS",
+    "VUV",
+    "VES",
+    "VND",
+    "XOF",
+    "YER",
+    "ZMW",
+    "USDC",
+    "STN",
+    "VED",
+    "XXX"
+  ],
+  "themeStrings": {
+    "total": 593,
+    "sample": [
+      {
+        "key": "general.meta.tag",
+        "value": "Tagged"
+      },
+      {
+        "key": "general.meta.page",
+        "value": "Page"
+      },
+      {
+        "key": "general.password_page.login_form_heading",
+        "value": "Enter password"
+      },
+      {
+        "key": "general.password_page.login_password_button",
+        "value": "Enter using password"
+      },
+      {
+        "key": "general.password_page.login_form_password_label",
+        "value": "Password"
+      }
+    ]
+  },
+  "counts": {
+    "productsCount": {
+      "count": 35
+    },
+    "pagesCount": {
+      "count": 8
+    }
+  },
+  "productTranslatable": {
+    "products": 35,
+    "fieldsPerProduct": 2,
+    "descriptionsWithHtml": 35
+  },
+  "pages": [
+    {
+      "id": "gid://shopify/Page/166767689961",
+      "handle": "about-us",
+      "title": "About Us"
+    },
+    {
+      "id": "gid://shopify/Page/167011516649",
+      "handle": "terms-of-service",
+      "title": "Terms of Service"
+    },
+    {
+      "id": "gid://shopify/Page/167011713257",
+      "handle": "return-policy",
+      "title": "Return Policy"
+    },
+    {
+      "id": "gid://shopify/Page/167011746025",
+      "handle": "shipping-policy",
+      "title": "Shipping Policy"
+    },
+    {
+      "id": "gid://shopify/Page/167011877097",
+      "handle": "privacy-policy",
+      "title": "Privacy Policy"
+    },
+    {
+      "id": "gid://shopify/Page/167103627497",
+      "handle": "data-sharing-opt-out",
+      "title": "Your Privacy Choices"
+    },
+    {
+      "id": "gid://shopify/Page/167254360297",
+      "handle": "intellectual-property-rights",
+      "title": "Intellectual Property Rights"
+    },
+    {
+      "id": "gid://shopify/Page/167254819049",
+      "handle": "contact-us",
+      "title": "Contact Us"
+    }
+  ],
+  "policies": {
+    "data": {
+      "shop": {
+        "shopPolicies": [
+          {
+            "type": "PRIVACY_POLICY",
+            "id": "gid://shopify/ShopPolicy/48014557417"
+          },
+          {
+            "type": "REFUND_POLICY",
+            "id": "gid://shopify/ShopPolicy/48470753513"
+          },
+          {
+            "type": "SHIPPING_POLICY",
+            "id": "gid://shopify/ShopPolicy/48470786281"
+          },
+          {
+            "type": "TERMS_OF_SERVICE",
+            "id": "gid://shopify/ShopPolicy/48470720745"
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 2,
+        "actualQueryCost": 2,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1998,
+          "restoreRate": 100
+        }
+      }
+    }
+  }
+}

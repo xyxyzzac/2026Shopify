@@ -1,0 +1,14 @@
+{
+ "snippets/card-price.liquid": {
+  "size": "5442",
+  "wasPrice": true,
+  "mapEntry": false,
+  "debugLeft": false
+ },
+ "snippets/card-product1.liquid": {
+  "size": "7117",
+  "wasPrice": true,
+  "mapEntry": true,
+  "debugLeft": false
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "infoBox": {
+  "top": 145,
+  "bottom": 1282,
+  "h": 1138
+ },
+ "kids": [
+  {
+   "cls": "hdt-produc-zoom--wrapp hdt-w-full",
+   "top": 1265,
+   "bottom": 1265,
+   "h": 0,
+   "mt": "0px",
+   "mb": "0px",
+   "text": ""
+  },
+  {
+   "cls": "hdt-product-info__list hdt-w-full",
+   "top": 147,
+   "bottom": 1282,
+   "h": 1136,
+   "mt": "0px",
+   "mb": "0px",
+   "text": "Smart Pixel Curtain Lights wit"
+  }
+ ],
+ "trustMt": "6px",
+ "badgeMt": "1px",
+ "badgeBottom": 1282
+}

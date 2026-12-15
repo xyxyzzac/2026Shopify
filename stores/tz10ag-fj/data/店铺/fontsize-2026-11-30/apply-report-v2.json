@@ -1,0 +1,56 @@
+{
+  "startedAt": "2026-11-30T10:49:09.025Z",
+  "steps": {
+    "lock": {
+      "lines": 52,
+      "hasHolding": true
+    },
+    "WC.before": {
+      "size": "205017",
+      "bytes": 205017,
+      "sha256": "91564ef87667686d514eb0de5deac18e66716fd938428d79e60aa4f563eb6024",
+      "saved": "stores\\tz10ag-fj\\data\\店铺\\fontsize-2026-11-30\\WC__assets__theme.css.copy-before",
+      "via": "rest"
+    },
+    "WC.transform": {
+      "appendedBytes": 291,
+      "applied": [
+        "append @media(max-width:767px) .hdt-footer-copyright .hdt-coppy-right > span 12px !important + nowrap normal"
+      ]
+    },
+    "WC.upsert": {
+      "upsertedThemeFiles": [
+        {
+          "filename": "assets/theme.css"
+        }
+      ],
+      "userErrors": []
+    },
+    "WC.readback": {
+      "size": "205017",
+      "bytes": 205017,
+      "sha256": "91564ef87667686d514eb0de5deac18e66716fd938428d79e60aa4f563eb6024",
+      "matchesSubmitted": false,
+      "lineDelta": 0,
+      "markers": {
+        "gm12": null,
+        "gm11": null,
+        "gm8": null,
+        "gm7": null,
+        "wcMarkers": 0,
+        "wc12important": 0,
+        "wcPrefixSame": true
+      }
+    },
+    "WC.mainUnchanged": {
+      "sha256": "91564ef87667686d514eb0de5deac18e66716fd938428d79e60aa4f563eb6024",
+      "bytes": 205017,
+      "sameAsCopyBefore": true
+    },
+    "GM": {
+      "skipped": true,
+      "reason": "no copy theme id (GM theme cap)"
+    }
+  },
+  "finishedAt": "2026-11-30T10:49:13.798Z"
+}

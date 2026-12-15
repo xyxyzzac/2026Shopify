@@ -1,0 +1,178 @@
+[
+ {
+  "key": "brightmas",
+  "handle": "brightmas-smart-balcony-lights",
+  "chars": 21939,
+  "h2": 4,
+  "h3": 9,
+  "p": 25,
+  "img": 9,
+  "svg": 3,
+  "video": 0,
+  "details": 0,
+  "select": 0,
+  "styleBlocks": 2,
+  "imgHosts": {
+   "cdn": 9,
+   "myshopline": 0,
+   "external": 0
+  },
+  "blocks": [
+   "fb-pill",
+   "fb-cards",
+   "fb-card",
+   "fb-proof",
+   "fb-proof-head",
+   "fb-features",
+   "fb-feature",
+   "fb-benefits",
+   "fb-benefit",
+   "fb-split",
+   "fb-clear",
+   "fb-clear-media",
+   "fb-clear-pill",
+   "fb-clear-cards",
+   "fb-clear-card",
+   "fb-clear-head",
+   "fb-clear-num",
+   "fb-faq",
+   "fb-faq-cols",
+   "fb-faq-col",
+   "fb-support",
+   "fb-support-team",
+   "fb-support-member"
+  ]
+ },
+ {
+  "key": "curtain",
+  "handle": "diy-led-pixel-curtain-lights",
+  "chars": 10704,
+  "h2": 5,
+  "h3": 3,
+  "p": 9,
+  "img": 4,
+  "svg": 0,
+  "video": 2,
+  "details": 7,
+  "select": 0,
+  "styleBlocks": 1,
+  "imgHosts": {
+   "cdn": 6,
+   "myshopline": 0,
+   "external": 0
+  },
+  "blocks": []
+ },
+ {
+  "key": "glow",
+  "handle": "glowlume-lights",
+  "chars": 6808,
+  "h2": 3,
+  "h3": 3,
+  "p": 5,
+  "img": 1,
+  "svg": 0,
+  "video": 3,
+  "details": 0,
+  "select": 0,
+  "styleBlocks": 1,
+  "imgHosts": {
+   "cdn": 4,
+   "myshopline": 0,
+   "external": 0
+  },
+  "blocks": []
+ },
+ {
+  "key": "xmas",
+  "handle": "christmas",
+  "chars": 5634,
+  "h2": 2,
+  "h3": 3,
+  "p": 5,
+  "img": 4,
+  "svg": 0,
+  "video": 0,
+  "details": 0,
+  "select": 0,
+  "styleBlocks": 1,
+  "imgHosts": {
+   "cdn": 4,
+   "myshopline": 0,
+   "external": 0
+  },
+  "blocks": []
+ },
+ {
+  "key": "proj",
+  "handle": "merryglow-christmas-sky-projector-220307684601",
+  "chars": 1533,
+  "h2": 0,
+  "h3": 0,
+  "p": 1,
+  "img": 0,
+  "svg": 0,
+  "video": 0,
+  "details": 0,
+  "select": 0,
+  "styleBlocks": 0,
+  "imgHosts": {
+   "cdn": 0,
+   "myshopline": 0,
+   "external": 0
+  },
+  "blocks": []
+ },
+ {
+  "key": "cam",
+  "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+  "chars": 5162,
+  "h2": 0,
+  "h3": 1,
+  "p": 14,
+  "img": 5,
+  "svg": 0,
+  "video": 0,
+  "details": 0,
+  "select": 0,
+  "styleBlocks": 1,
+  "imgHosts": {
+   "cdn": 5,
+   "myshopline": 0,
+   "external": 0
+  },
+  "blocks": [
+   "gmx-camx-card"
+  ]
+ },
+ {
+  "key": "motor",
+  "handle": "glomyx-motor-scent",
+  "chars": 35079,
+  "h2": 5,
+  "h3": 14,
+  "p": 29,
+  "img": 9,
+  "svg": 0,
+  "video": 0,
+  "details": 6,
+  "select": 0,
+  "styleBlocks": 6,
+  "imgHosts": {
+   "cdn": 9,
+   "myshopline": 0,
+   "external": 0
+  },
+  "blocks": [
+   "mr-card",
+   "faq-title",
+   "faq-item",
+   "faq-question",
+   "faq-question-left",
+   "faq-answer",
+   "tr-card",
+   "tr-card-title",
+   "tr-card-text"
+  ]
+ }
+]

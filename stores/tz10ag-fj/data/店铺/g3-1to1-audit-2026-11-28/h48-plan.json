@@ -1,0 +1,374 @@
+{
+  "desc": [
+    {
+      "handle": "glomyx-motor-scent",
+      "id": "gid://shopify/Product/15581340008536",
+      "before": {
+        "chars": 35086,
+        "three": 1,
+        "h48": 0,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "after": {
+        "chars": 35079,
+        "three": 0,
+        "h48": 1,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "changed": true,
+      "shaBefore": "2b7d36caed26aa97",
+      "shaAfter": "1a4f94a9aba05f1e"
+    },
+    {
+      "handle": "diy-led-pixel-curtain-lights",
+      "id": "gid://shopify/Product/15521516126296",
+      "before": {
+        "chars": 10711,
+        "three": 1,
+        "h48": 0,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "after": {
+        "chars": 10704,
+        "three": 0,
+        "h48": 1,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "changed": true,
+      "shaBefore": "809efe4ac0722a4b",
+      "shaAfter": "7e82afe60404d010"
+    },
+    {
+      "handle": "glowlume-lights",
+      "id": "gid://shopify/Product/15521514160216",
+      "before": {
+        "chars": 6815,
+        "three": 1,
+        "h48": 0,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "after": {
+        "chars": 6808,
+        "three": 0,
+        "h48": 1,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "changed": true,
+      "shaBefore": "43d0aa588c1e87bd",
+      "shaAfter": "d2f9fd9fbf39bad7"
+    },
+    {
+      "handle": "christmas",
+      "id": "gid://shopify/Product/15521513701464",
+      "before": {
+        "chars": 5641,
+        "three": 1,
+        "h48": 0,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "after": {
+        "chars": 5634,
+        "three": 0,
+        "h48": 1,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "changed": true,
+      "shaBefore": "04a79cc62945c292",
+      "shaAfter": "7708f33bbe7d4852"
+    },
+    {
+      "handle": "merryglow-christmas-sky-projector-220307684601",
+      "id": "gid://shopify/Product/15521515536472",
+      "before": {
+        "chars": 1540,
+        "three": 1,
+        "h48": 0,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "after": {
+        "chars": 1533,
+        "three": 0,
+        "h48": 1,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "changed": true,
+      "shaBefore": "d6bcbe44ab2df67c",
+      "shaAfter": "6a7ba8461efb749b"
+    },
+    {
+      "handle": "brightmas-smart-balcony-lights",
+      "id": "gid://shopify/Product/15521516421208",
+      "before": {
+        "chars": 17333,
+        "three": 1,
+        "h48": 1,
+        "ten": 1,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "after": {
+        "chars": 17326,
+        "three": 0,
+        "h48": 2,
+        "ten": 1,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "changed": true,
+      "shaBefore": "366218802290fd2f",
+      "shaAfter": "413485baaf8be36f"
+    }
+  ],
+  "tpl": [
+    {
+      "file": "templates/product.1to1-motor.json",
+      "size": "20772",
+      "before": {
+        "chars": 21029,
+        "three": 2,
+        "h48": 0,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "after": {
+        "chars": 21015,
+        "three": 0,
+        "h48": 2,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "changed": true,
+      "shaBefore": "813984cf0fcccf3d",
+      "shaAfter": "f2bdf1bfd4f09572"
+    },
+    {
+      "file": "templates/product.1to1-curtain.json",
+      "size": "9435",
+      "before": {
+        "chars": 9433,
+        "three": 2,
+        "h48": 0,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "after": {
+        "chars": 9419,
+        "three": 0,
+        "h48": 2,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "changed": true,
+      "shaBefore": "f46a0fcdce2d22d8",
+      "shaAfter": "cb077c2e108302b8"
+    },
+    {
+      "file": "templates/product.1to1-glow.json",
+      "size": "8905",
+      "before": {
+        "chars": 9266,
+        "three": 2,
+        "h48": 0,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "after": {
+        "chars": 9252,
+        "three": 0,
+        "h48": 2,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "changed": true,
+      "shaBefore": "26a270fd2e8223a0",
+      "shaAfter": "1cccbfff054d70bd"
+    },
+    {
+      "file": "templates/product.1to1-xmas.json",
+      "size": "8951",
+      "before": {
+        "chars": 9312,
+        "three": 2,
+        "h48": 0,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "after": {
+        "chars": 9298,
+        "three": 0,
+        "h48": 2,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "changed": true,
+      "shaBefore": "7cd7401019733574",
+      "shaAfter": "3d5f9018d01447cd"
+    },
+    {
+      "file": "templates/product.1to1-proj.json",
+      "size": "8546",
+      "before": {
+        "chars": 8907,
+        "three": 2,
+        "h48": 0,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "after": {
+        "chars": 8893,
+        "three": 0,
+        "h48": 2,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "changed": true,
+      "shaBefore": "8271cc95b0c0912d",
+      "shaAfter": "b32953349870b297"
+    },
+    {
+      "file": "templates/product.1to1.json",
+      "size": "8682",
+      "before": {
+        "chars": 9043,
+        "three": 2,
+        "h48": 0,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "after": {
+        "chars": 9029,
+        "three": 0,
+        "h48": 2,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "changed": true,
+      "shaBefore": "0f5f355054680115",
+      "shaAfter": "2308609c1fcbcd40"
+    },
+    {
+      "file": "templates/product.1to1-cam.json",
+      "size": "11384",
+      "before": {
+        "chars": 11745,
+        "three": 3,
+        "h48": 0,
+        "ten": 1,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "after": {
+        "chars": 11724,
+        "three": 0,
+        "h48": 3,
+        "ten": 1,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "changed": true,
+      "shaBefore": "ce7fb401d2874cc8",
+      "shaAfter": "56ca9276e48b9c95"
+    },
+    {
+      "file": "templates/product.json",
+      "size": "29244",
+      "before": {
+        "chars": 28927,
+        "three": 1,
+        "h48": 0,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "after": {
+        "chars": 28920,
+        "three": 0,
+        "h48": 1,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "changed": true,
+      "shaBefore": "dd8a33948e574b26",
+      "shaAfter": "9777fc49fc789d63"
+    },
+    {
+      "file": "blocks/_delivery_return.liquid",
+      "size": "10228",
+      "before": {
+        "chars": 10220,
+        "three": 1,
+        "h48": 0,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "after": {
+        "chars": 10213,
+        "three": 0,
+        "h48": 1,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "changed": true,
+      "shaBefore": "9b34e3e069977a65",
+      "shaAfter": "8e0ecf1c0c4e2c6c"
+    },
+    {
+      "file": "sections/featured-product.liquid",
+      "size": "8599",
+      "before": {
+        "chars": 8591,
+        "three": 1,
+        "h48": 0,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "after": {
+        "chars": 8584,
+        "three": 0,
+        "h48": 1,
+        "ten": 0,
+        "fiveSeven": 0,
+        "threeFive": 0
+      },
+      "changed": true,
+      "shaBefore": "22802155b61427da",
+      "shaAfter": "029b8377e89b9df3"
+    }
+  ]
+}

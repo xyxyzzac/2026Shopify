@@ -1,0 +1,25 @@
+{
+ "handle": "brightmas-smart-balcony-lights",
+ "id": "gid://shopify/Product/15521516421208",
+ "before": {
+  "chars": 16120,
+  "hasMark": false
+ },
+ "afterChars": 17333,
+ "mutation": {
+  "product": {
+   "id": "gid://shopify/Product/15521516421208"
+  },
+  "userErrors": []
+ },
+ "readback": {
+  "chars": 17333,
+  "hasMark": true,
+  "rulesHit": 13,
+  "rulesTotal": 13,
+  "h2": 5,
+  "h3": 6,
+  "img": 7,
+  "card": 3
+ }
+}

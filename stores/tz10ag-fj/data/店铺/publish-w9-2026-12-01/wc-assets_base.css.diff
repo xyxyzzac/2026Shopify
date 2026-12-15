@@ -1,0 +1,25 @@
+--- MAIN
++++ COPY
+@@ -4834,22 +4834,3 @@
+   font-size: 16px;
+   line-height: 1.7;
+ }
+-
+-/* ==== OPS-MOBILE-FIX-2026-12-01 (mobile only, no desktop impact) ==== */
+-@media screen and (max-width: 767px){
+-  /* 1) 商品描述表格：块级自适应，不横向滚、不裁字 */
+-  .rte table,.hdt-rte table{width:100%!important;max-width:100%!important;table-layout:fixed!important;border-collapse:collapse!important}
+-  .rte table th,.rte table td,.hdt-rte table th,.hdt-rte table td{padding:8px 6px!important;font-size:13px!important;line-height:1.45!important;white-space:normal!important;word-break:break-word;overflow-wrap:anywhere}
+-  .rte table img,.hdt-rte table img{max-width:100%!important;height:auto!important}
+-  /* 2) 点击目标 ≥44px（用最小尺寸/内边距，不放大字号） */
+-  .hdt-filter .hdt-link_sm,.hdt-btn-filter-price,.hdt-btn-open-sub,.hdt-collection-style2 .hdt-collection-link,.hdt-grid-collections .hdt-collection-style2 .hdt-collection-link,.hdt-collection-style3 .hdt-collection-link,.hdt-view-all-item .hdt-view-all-btn{min-height:44px}
+-  .hdt-filter .hdt-link_sm,.hdt-btn-filter-price,.hdt-collection-style2 .hdt-collection-link,.hdt-grid-collections .hdt-collection-style2 .hdt-collection-link,.hdt-collection-style3 .hdt-collection-link,.hdt-view-all-item .hdt-view-all-btn{display:inline-flex;align-items:center}
+-  .hdt-accordion-item span.hdt-accordion-icon,.hdt-btn-open-sub{min-width:44px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+-  .hdt-accordion-item span.hdt-accordion-icon::before,.hdt-btn-open-sub::before{pointer-events:none}
+-}
+-
+-/* ==== OPS-MOBILE-FIX-2026-12-01 (mobile only, no desktop impact) ==== */
+-@media screen and (max-width: 767px){
+-  h1,.hdt-product__title,.hdt-page__title{font-size:26px!important;line-height:1.3!important}
+-  h2{font-size:22px!important;line-height:1.35!important}
+-}

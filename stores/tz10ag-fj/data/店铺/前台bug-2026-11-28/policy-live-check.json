@@ -1,0 +1,41 @@
+{
+  "policy": {
+    "len": 137006,
+    "status": "ok",
+    "d30cal": 1,
+    "d30dash": 3,
+    "d30plain": 0,
+    "d14cal": 2,
+    "d14dash": 3,
+    "b10": 1,
+    "b57": 2,
+    "b35": 3,
+    "thirtyReturn": 1,
+    "lines": [
+      "ins your rights when shopping with Glomyx, including our 30-day return and exchange window and your statutory 14-day right of withdrawal as an EU consumer.</p> <p><strong>1. Order cancellation (before shipping)</strong><",
+      " business days to post the refund.</p> <p><strong>2. Returns and exchanges within 30 days, and your statutory 14-day right of withdrawal (EU consumers)</strong></p> <p>We accept returns and exchanges within <strong>30 ca",
+      "If you are a consumer in the European Union, you have the right to withdraw from this contract within <strong>14 calendar days</strong> of receiving the goods, without giving any reason. The withdrawal period ends 14 cal",
+      "trong>14 calendar days</strong> of receiving the goods, without giving any reason. The withdrawal period ends 14 calendar days after the day on which you (or a third party other than the carrier and indicated by you) rec",
+      "e return shipping cost</strong></p> <ul> <li>If you return an item within our 30-day window, or exercise your 14-day right of withdrawal: you are responsible for the cost of returning the goods (the actual cost charged b"
+    ]
+  },
+  "page": {
+    "len": 138690,
+    "status": "ok",
+    "d30cal": 1,
+    "d30dash": 2,
+    "d30plain": 0,
+    "d14cal": 2,
+    "d14dash": 2,
+    "b10": 1,
+    "b57": 2,
+    "b35": 3,
+    "thirtyReturn": 0,
+    "lines": [
+      "nal 3–5 business days to post the refund.</p> <h2>2. Returns and exchanges within 30 days, and your statutory 14-day right of withdrawal (EU consumers)</h2> <p>We accept returns and exchanges within <strong>30 calendar d",
+      "If you are a consumer in the European Union, you have the right to withdraw from this contract within <strong>14 calendar days</strong> of receiving the goods, without giving any reason. The withdrawal period ends 14 cal",
+      "trong>14 calendar days</strong> of receiving the goods, without giving any reason. The withdrawal period ends 14 calendar days after the day on which you (or a third party other than the carrier and indicated by you) rec",
+      "> <h2>5. Return shipping costs</h2> <ul> <li>If you return an item within our 30-day window, or exercise your 14-day right of withdrawal: you are responsible for the cost of returning the goods (the actual cost charged b"
+    ]
+  }
+}

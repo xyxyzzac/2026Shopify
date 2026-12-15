@@ -1,0 +1,56 @@
+{
+  "at": "2026-11-14T23:05:19.599Z",
+  "src": "190093623529",
+  "plan": [
+    {
+      "key": "templates/product.json",
+      "steps": [
+        {
+          "label": "进度条门槛 5900→3000",
+          "found": 1,
+          "expect": 1
+        },
+        {
+          "label": "进度条文案 $59→$30",
+          "found": 1,
+          "expect": 1
+        },
+        {
+          "label": "PDP 时效文案",
+          "found": 1,
+          "expect": 1
+        }
+      ]
+    },
+    {
+      "key": "templates/index.json",
+      "steps": [
+        {
+          "label": "首页 featured-product 时效文案（2 处）",
+          "found": 2,
+          "expect": 2
+        }
+      ]
+    },
+    {
+      "key": "sections/featured-product.liquid",
+      "steps": [
+        {
+          "label": "section 默认值时效文案",
+          "found": 1,
+          "expect": 1
+        }
+      ]
+    },
+    {
+      "key": "blocks/_delivery_return.liquid",
+      "steps": [
+        {
+          "label": "block 默认值时效文案",
+          "found": 1,
+          "expect": 1
+        }
+      ]
+    }
+  ]
+}

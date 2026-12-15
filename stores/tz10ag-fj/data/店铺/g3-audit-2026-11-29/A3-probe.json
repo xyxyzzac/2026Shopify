@@ -1,0 +1,46 @@
+{
+ "total": 8,
+ "dotLeftTotal": 8,
+ "out": [
+  {
+   "lit": "&euro;29.99",
+   "at": 9702,
+   "ctx": "/span><span class=\\\"gmx-tier__l\\\">Buy 1<span class=\\\"gmx-tier__sub\\\">Choose your model<\\/span><\\/span><span class=\\\"gmx-tier__r\\\">&euro;29.99<\\/span><span class=\\\"gmx-tier__extra\\\"><span cla"
+  },
+  {
+   "lit": "&euro;17.99",
+   "at": 10297,
+   "ctx": "=\\\"2\\\"><span class=\\\"gmx-tier__dot\\\"><\\/span><span class=\\\"gmx-tier__l\\\">Buy 2<span class=\\\"gmx-tier__sub\\\">30% OFF &middot; Save &euro;17.99<\\/span><\\/span><span class=\\\"gmx-tier__r\\\">&euro"
+  },
+  {
+   "lit": "&euro;41.99",
+   "at": 10352,
+   "ctx": "s=\\\"gmx-tier__l\\\">Buy 2<span class=\\\"gmx-tier__sub\\\">30% OFF &middot; Save &euro;17.99<\\/span><\\/span><span class=\\\"gmx-tier__r\\\">&euro;41.99<span class=\\\"gmx-tier__was\\\">&euro;59.98<\\/span>"
+  },
+  {
+   "lit": "&euro;59.98",
+   "at": 10393,
+   "ctx": "tier__sub\\\">30% OFF &middot; Save &euro;17.99<\\/span><\\/span><span class=\\\"gmx-tier__r\\\">&euro;41.99<span class=\\\"gmx-tier__was\\\">&euro;59.98<\\/span><\\/span><\\/label>\\n <label class=\\\"gmx-t"
+  },
+  {
+   "lit": "&euro;35.99",
+   "at": 10699,
+   "ctx": "\\/span><span class=\\\"gmx-tier__dot\\\"><\\/span><span class=\\\"gmx-tier__l\\\">Buy 3<span class=\\\"gmx-tier__sub\\\">40% OFF &middot; Save &euro;35.99<\\/span><\\/span><span class=\\\"gmx-tier__r\\\">&euro"
+  },
+  {
+   "lit": "&euro;53.98",
+   "at": 10754,
+   "ctx": "s=\\\"gmx-tier__l\\\">Buy 3<span class=\\\"gmx-tier__sub\\\">40% OFF &middot; Save &euro;35.99<\\/span><\\/span><span class=\\\"gmx-tier__r\\\">&euro;53.98<span class=\\\"gmx-tier__was\\\">&euro;89.97<\\/span>"
+  },
+  {
+   "lit": "&euro;89.97",
+   "at": 10795,
+   "ctx": "tier__sub\\\">40% OFF &middot; Save &euro;35.99<\\/span><\\/span><span class=\\\"gmx-tier__r\\\">&euro;53.98<span class=\\\"gmx-tier__was\\\">&euro;89.97<\\/span><\\/span><\\/label>\\n <p class=\\\"gmx-bundl"
+  },
+  {
+   "lit": "&euro;7.99",
+   "at": 17251,
+   "ctx": "dif -%}\\n <div class=\\\"gmx-setup__mid\\\">\\n <div class=\\\"gmx-setup__name\\\">5 bottles of essential oil <span data-oil-price>&euro;7.99<\\/span><\\/div>\\n <div class=\\\"gmx-setup__sub"
+  }
+ ]
+}

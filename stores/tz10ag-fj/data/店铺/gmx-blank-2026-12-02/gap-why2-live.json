@@ -1,0 +1,62 @@
+[
+ {
+  "gap": 144,
+  "y": 10387,
+  "above": "p.「Choose the right size and plug typ」",
+  "below": "img.[IMG]",
+  "aboveChain": [
+   "p. mt=18px mb=0px pt=0px pb=0px fs=13px lh=22.1px displayed=block",
+   "div.kb-cta mt=0px mb=0px pt=40px pb=40px fs=15px lh=25.5px displayed=block",
+   "section.kb-sec mt=0px mb=0px pt=28px pb=64px fs=15px lh=25.5px displayed=block",
+   "div. mt=0px mb=0px pt=0px pb=0px fs=15px lh=25.5px displayed=block",
+   "div.hdt-container mt=0px mb=0px pt=0px pb=0px fs=15px lh=25.5px displayed=block"
+  ],
+  "belowChain": [
+   "img. mt=0px mb=0px pt=0px pb=0px fs=15px lh=22.5px displayed=block",
+   "div.fb-clear-media mt=0px mb=0px pt=0px pb=0px fs=15px lh=22.5px displayed=block",
+   "div.fb-clear mt=24px mb=0px pt=0px pb=0px fs=15px lh=22.5px displayed=block",
+   "div. mt=0px mb=0px pt=16px pb=16px fs=15px lh=22.5px displayed=block",
+   "div.hdt-container-full mt=0px mb=0px pt=0px pb=0px fs=15px lh=25.5px displayed=block"
+  ]
+ },
+ {
+  "gap": 119,
+  "y": 10005,
+  "above": "div.kb-name「Michael D.」",
+  "below": "div.「🎄 ✨ 🎁」",
+  "aboveChain": [
+   "div.kb-name mt=0px mb=0px pt=0px pb=0px fs=13px lh=22.1px displayed=block",
+   "div.kb-card mt=0px mb=0px pt=22px pb=22px fs=15px lh=25.5px displayed=block",
+   "div.kb-rev mt=0px mb=0px pt=0px pb=0px fs=15px lh=25.5px displayed=grid",
+   "section.kb-sec mt=0px mb=0px pt=28px pb=28px fs=15px lh=25.5px displayed=block",
+   "div. mt=0px mb=0px pt=0px pb=0px fs=15px lh=25.5px displayed=block"
+  ],
+  "belowChain": [
+   "div. mt=0px mb=10px pt=0px pb=0px fs=22px lh=37.4px displayed=block",
+   "div.kb-cta mt=0px mb=0px pt=40px pb=40px fs=15px lh=25.5px displayed=block",
+   "section.kb-sec mt=0px mb=0px pt=28px pb=64px fs=15px lh=25.5px displayed=block",
+   "div. mt=0px mb=0px pt=0px pb=0px fs=15px lh=25.5px displayed=block",
+   "div.hdt-container mt=0px mb=0px pt=0px pb=0px fs=15px lh=25.5px displayed=block"
+  ]
+ },
+ {
+  "gap": 98,
+  "y": 7616,
+  "above": "p.kb-p「Switch between holiday patterns or」",
+  "below": "p.kb-eye「UNLIMITED FESTIVE INSPIRATION」",
+  "aboveChain": [
+   "p.kb-p mt=0px mb=17px pt=0px pb=0px fs=17px lh=28.9px displayed=block",
+   "div.kb-card mt=0px mb=0px pt=24px pb=24px fs=15px lh=25.5px displayed=block",
+   "div.kb-grid.kb-g4 mt=24px mb=0px pt=0px pb=0px fs=15px lh=25.5px displayed=grid",
+   "section.kb-sec mt=0px mb=0px pt=28px pb=28px fs=15px lh=25.5px displayed=block",
+   "div. mt=0px mb=0px pt=0px pb=0px fs=15px lh=25.5px displayed=block"
+  ],
+  "belowChain": [
+   "p.kb-eye mt=0px mb=10px pt=0px pb=0px fs=12px lh=20.4px displayed=block",
+   "section.kb-sec mt=0px mb=0px pt=28px pb=28px fs=15px lh=25.5px displayed=block",
+   "div. mt=0px mb=0px pt=0px pb=0px fs=15px lh=25.5px displayed=block",
+   "div.hdt-container mt=0px mb=0px pt=0px pb=0px fs=15px lh=25.5px displayed=block",
+   "div.hdt-s-inner.hdt-s-gradient mt=0px mb=0px pt=0px pb=0px fs=15px lh=25.5px displayed=block"
+  ]
+ }
+]

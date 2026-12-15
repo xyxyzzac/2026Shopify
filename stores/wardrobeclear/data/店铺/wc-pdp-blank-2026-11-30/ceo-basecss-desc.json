@@ -1,0 +1,30 @@
+{
+ "theme": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+ "size": "130645",
+ "chars": 130603,
+ "hits": [
+  {
+   "at": 130136,
+   "rule": ".hdt-product__description, .hdt-product__description p, .hdt-product__description li, .hdt-product__description div { color: #333; }"
+  },
+  {
+   "at": 130271,
+   "rule": ".hdt-product__description h1, .hdt-product__description h2, .hdt-product__description h3, .hdt-product__description h4, .hdt-product__description h5, .hdt-product__description h6, .hdt-product__description strong, .hdt-product__description "
+  },
+  {
+   "at": 130532,
+   "rule": ".hdt-product__description p { font-size: 16px; line-height: 1.7; }"
+  }
+ ],
+ "colorRules": [
+  {
+   "at": 130136,
+   "rule": ".hdt-product__description, .hdt-product__description p, .hdt-product__description li, .hdt-product__description div { color: #333; }"
+  },
+  {
+   "at": 130271,
+   "rule": ".hdt-product__description h1, .hdt-product__description h2, .hdt-product__description h3, .hdt-product__description h4, .hdt-product__description h5, .hdt-product__description h6, .hdt-product__descri"
+  }
+ ],
+ "tail": "   background-color: transparent !important;\n    box-shadow: none;\n    /* opacity: .6; */\n  }\n}\n\n/*================ 4. Spacer block ================*/\n.hdt-spacer-block {\n  height: var(--space);\n}\n.hdt-spacer-block-hoz {\n  width: var(--space);\n}\n@media (min-width: 768px) {\n  .hdt-spacer-block {\n    height: var(--space-md);\n  }\n  .hdt-spacer-block-hoz {\n    width: var(--space-md);\n  }\n}\n@media (min-width: 1150px) {\n  .hdt-spacer-block {\n    height: var(--space-lg);\n  }\n  .hdt-spacer-block-hoz {\n    width: var(--space-lg);\n  }\n}\n\n\n/*================ 5. Icon block ================*/\n.hdt-icon-block {\n  display: flex;\n  fill: currentColor;\n}\n.hdt-icon-block > :where(svg, img) {\nwidth: var(--width);\nheight: auto;\n}\n@media (min-width: 768px) {\n.hdt-icon-block > :where(svg, img) {\n  width: var(--width-md);\n  }\n}\n@media (min-width: 1150px) {\n.hdt-icon-block > :where(svg, img) {\n  width: var(--width-lg);\n  }\n}\n.hdt-button-block {\n  line-height: 1;\n}\n\n/* OPS DESC COLOR 2026-11-30: 商品描述正文 #333 / 小标题 #111，正文 16px/1.7，只作用于描述容器 */\n.hdt-product__description,\n.hdt-product__description p,\n.hdt-product__description li,\n.hdt-product__description div {\n  color: #333;\n}\n.hdt-product__description h1,\n.hdt-product__description h2,\n.hdt-product__description h3,\n.hdt-product__description h4,\n.hdt-product__description h5,\n.hdt-product__description h6,\n.hdt-product__description strong,\n.hdt-product__description b {\n  color: #111;\n}\n.hdt-product__description p {\n  font-size: 16px;\n  line-height: 1.7;\n}\n"
+}

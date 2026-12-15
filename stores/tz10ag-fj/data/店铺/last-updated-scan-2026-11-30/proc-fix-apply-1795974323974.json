@@ -1,0 +1,21 @@
+{
+ "mode": "apply",
+ "handle": "shipping-delivery",
+ "pageId": "gid://shopify/Page/167995703384",
+ "occurrences": 1,
+ "charsBefore": 3761,
+ "charsAfter": 3761,
+ "twoBd": [
+  0,
+  1
+ ],
+ "threeBd": [
+  1,
+  0
+ ],
+ "changed": true,
+ "userErrors": [],
+ "apiSize": 3761,
+ "apiTwoBd": 1,
+ "apiThreeBd": 0
+}

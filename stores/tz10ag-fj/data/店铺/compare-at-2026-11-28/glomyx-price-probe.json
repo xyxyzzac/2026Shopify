@@ -1,0 +1,132 @@
+{
+  "shop": {
+    "name": "glomyx",
+    "currencyCode": "EUR",
+    "myshopifyDomain": "tz10ag-fj.myshopify.com"
+  },
+  "scopes": [
+    "write_customers",
+    "write_price_rules",
+    "write_discounts",
+    "write_files",
+    "write_legal_policies",
+    "write_markets",
+    "write_online_store_navigation",
+    "write_orders",
+    "write_products",
+    "write_shipping",
+    "write_content",
+    "write_themes",
+    "write_translations",
+    "read_customers",
+    "read_price_rules",
+    "read_discounts",
+    "read_files",
+    "read_legal_policies",
+    "read_markets",
+    "read_online_store_navigation",
+    "read_orders",
+    "read_products",
+    "read_shipping",
+    "read_content",
+    "read_themes",
+    "read_translations"
+  ],
+  "product": {
+    "id": "gid://shopify/Product/15581384867928",
+    "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+    "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+    "status": "ACTIVE",
+    "onlineStoreUrl": "https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera",
+    "templateSuffix": null,
+    "variants": {
+      "nodes": [
+        {
+          "id": "gid://shopify/ProductVariant/68351697387608",
+          "title": "Black",
+          "price": "36.90",
+          "compareAtPrice": "139.90",
+          "sku": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68351699779672",
+          "title": "Pink",
+          "price": "36.90",
+          "compareAtPrice": "139.90",
+          "sku": null
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68351699812440",
+          "title": "White",
+          "price": "36.90",
+          "compareAtPrice": "139.90",
+          "sku": null
+        }
+      ]
+    },
+    "priceRangeV2": {
+      "minVariantPrice": {
+        "amount": "36.9",
+        "currencyCode": "EUR"
+      },
+      "maxVariantPrice": {
+        "amount": "36.9",
+        "currencyCode": "EUR"
+      }
+    }
+  },
+  "themes": [
+    {
+      "id": "gid://shopify/OnlineStoreTheme/188078620760",
+      "name": "Horizon",
+      "role": "UNPUBLISHED"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/188122333272",
+      "name": "c012ad631a8e543ebd09c24a47c861eb",
+      "role": "UNPUBLISHED"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/188211855448",
+      "name": "c012ad631a8e543ebd09c24a47c861eb 的副本",
+      "role": "UNPUBLISHED"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/188255174744",
+      "name": "glomyx-staging-2026-11-10",
+      "role": "UNPUBLISHED"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/188964012120",
+      "name": "ship-timing-2026-11-25",
+      "role": "MAIN"
+    }
+  ],
+  "markets": [
+    {
+      "id": "gid://shopify/Market/65584988248",
+      "name": "International",
+      "enabled": true,
+      "primary": true,
+      "regions": {
+        "nodes": [
+          {
+            "name": "Austria"
+          },
+          {
+            "name": "Belgium"
+          },
+          {
+            "name": "Switzerland"
+          },
+          {
+            "name": "Czechia"
+          },
+          {
+            "name": "Germany"
+          }
+        ]
+      }
+    }
+  ]
+}

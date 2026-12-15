@@ -1,0 +1,1288 @@
+{
+  "generatedAt": "2026-11-28T15:53:38.125Z",
+  "pages": {
+    "brightmas-smart-balcony-lights": {
+      "id": "gid://shopify/Product/15521516421208",
+      "title": "Glomyx™ Smart Balcony Lights",
+      "status": "ACTIVE",
+      "suffix": "1to1",
+      "tplName": "product.1to1.json",
+      "tpl": {
+        "filename": "templates/product.1to1.json",
+        "size": "8682",
+        "block_order": null
+      },
+      "mediaCount": 7,
+      "options": [
+        {
+          "name": "size",
+          "values": [
+            "1x1m (3'3\"x3'3\")",
+            "2x2m (6'7\"x6'7\")",
+            "3x3m (9'10\"x9'10\")"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "title": "1x1m (3'3\"x3'3\")",
+          "sku": "BOE100153-AB",
+          "price": "29.99",
+          "compareAt": "159.99",
+          "inv": 1000
+        },
+        {
+          "title": "2x2m (6'7\"x6'7\")",
+          "sku": "BOE100153-AC",
+          "price": "34.99",
+          "compareAt": null,
+          "inv": 1000
+        },
+        {
+          "title": "3x3m (9'10\"x9'10\")",
+          "sku": "BOE100153-AC-1",
+          "price": "39.99",
+          "compareAt": null,
+          "inv": 1000
+        }
+      ],
+      "desc": {
+        "chars": 17333,
+        "counts": {
+          "h2": 5,
+          "h3": 6,
+          "p": 24,
+          "img": 7,
+          "video": 0,
+          "iframe": 0,
+          "table": 0,
+          "details": 0,
+          "style": 2,
+          "script": 1,
+          "section": 1
+        },
+        "styleBlocks": 2,
+        "mediaQueries": [
+          "@media(max-width:760px)",
+          "@media(max-width:760px)",
+          "@media screen and (max-width:767px)"
+        ],
+        "wideFixed": [],
+        "grids": [
+          {
+            "value": "repeat(3,minmax(0,1fr))",
+            "multiColumn": true,
+            "definedInsideMedia": false
+          },
+          {
+            "value": "repeat(4,minmax(0,1fr))",
+            "multiColumn": true,
+            "definedInsideMedia": false
+          },
+          {
+            "value": "1fr 1fr",
+            "multiColumn": false,
+            "definedInsideMedia": true
+          },
+          {
+            "value": "1fr",
+            "multiColumn": false,
+            "definedInsideMedia": true
+          },
+          {
+            "value": "1fr}#festive-balcony .fb-faq-cols{grid-template-columns:1fr}} </style> <section id=",
+            "multiColumn": false,
+            "definedInsideMedia": false
+          }
+        ],
+        "overrideToOne": [
+          {
+            "sel": "#festive-balcony .fb-cards",
+            "val": "1fr"
+          },
+          {
+            "sel": "#festive-balcony .fb-features",
+            "val": "1fr"
+          },
+          {
+            "sel": "#festive-balcony .fb-benefits",
+            "val": "1fr 1fr"
+          },
+          {
+            "sel": "#festive-balcony .fb-split",
+            "val": "1fr"
+          },
+          {
+            "sel": "#festive-balcony .fb-clear",
+            "val": "1fr"
+          },
+          {
+            "sel": "#festive-balcony .fb-faq-cols",
+            "val": "1fr"
+          }
+        ],
+        "tagStat": {
+          "table": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "iframe": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "video": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "img": {
+            "total": 7,
+            "withMaxWidthInline": 0
+          }
+        },
+        "mobileFont": [
+          {
+            "sel": "#festive-balcony .fb-sub",
+            "val": "14px"
+          },
+          {
+            "sel": "#festive-balcony .fb-proof h3",
+            "val": "16px"
+          },
+          {
+            "sel": "#festive-balcony .fb-proof p",
+            "val": "12px"
+          },
+          {
+            "sel": "#festive-balcony .fb-benefit>span",
+            "val": "18px"
+          },
+          {
+            "sel": "#festive-balcony .fb-benefit strong",
+            "val": "11px"
+          },
+          {
+            "sel": "#festive-balcony .fb-benefit small",
+            "val": "10px"
+          },
+          {
+            "sel": "#festive-balcony .fb-copy p",
+            "val": "16px"
+          },
+          {
+            "sel": "#festive-balcony .fb-shop",
+            "val": "17px"
+          },
+          {
+            "sel": "#festive-balcony .fb-sub",
+            "val": "16px!important"
+          },
+          {
+            "sel": "#festive-balcony .fb-body,#festive-balcony .fb-body p,#festive-balcony .fb-copy p,#festive-balcony .fb-clear-copy p",
+            "val": "16px!important"
+          },
+          {
+            "sel": "#festive-balcony .fb-support p",
+            "val": "16px!important"
+          },
+          {
+            "sel": "#festive-balcony .fb-feature small",
+            "val": "12px!important"
+          },
+          {
+            "sel": "#festive-balcony .fb-benefit small",
+            "val": "12px!important"
+          },
+          {
+            "sel": "#festive-balcony .fb-benefit strong",
+            "val": "16px!important"
+          },
+          {
+            "sel": "#festive-balcony .fb-proof p",
+            "val": "12px!important"
+          },
+          {
+            "sel": "#festive-balcony .fb-head h2",
+            "val": "22px!important"
+          },
+          {
+            "sel": "#festive-balcony .fb-q",
+            "val": "16px!important"
+          },
+          {
+            "sel": "#festive-balcony .fb-note,#festive-balcony .fb-caption",
+            "val": "12px!important"
+          },
+          {
+            "sel": "#festive-balcony .fb-pill,#festive-balcony .fb-tag",
+            "val": "12px!important"
+          },
+          {
+            "sel": "#festive-balcony .fb-shop",
+            "val": "16px!important"
+          }
+        ],
+        "mobileMinHeight": [
+          {
+            "sel": "#festive-balcony .fb-shop",
+            "val": "48px!important"
+          }
+        ],
+        "brandLeak": {
+          "bdzuml": 0,
+          "myshopline": 0,
+          "buvoraq": 0,
+          "hljssy": 0
+        }
+      }
+    },
+    "glomyx-4k-64mp-flip-screen-digital-camera": {
+      "id": "gid://shopify/Product/15581384867928",
+      "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+      "status": "ACTIVE",
+      "suffix": "1to1-cam",
+      "tplName": "product.1to1-cam.json",
+      "tpl": {
+        "filename": "templates/product.1to1-cam.json",
+        "size": "11384",
+        "block_order": null
+      },
+      "mediaCount": 5,
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Black",
+            "Pink",
+            "White"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "title": "Black",
+          "sku": "GLX-CAM-BK",
+          "price": "36.90",
+          "compareAt": "139.90",
+          "inv": 1000
+        },
+        {
+          "title": "Pink",
+          "sku": "GLX-CAM-PK",
+          "price": "36.90",
+          "compareAt": "139.90",
+          "inv": 1000
+        },
+        {
+          "title": "White",
+          "sku": "GLX-CAM-WH",
+          "price": "36.90",
+          "compareAt": "139.90",
+          "inv": 1000
+        }
+      ],
+      "desc": {
+        "chars": 1792,
+        "counts": {
+          "h2": 0,
+          "h3": 0,
+          "p": 11,
+          "img": 3,
+          "video": 0,
+          "iframe": 0,
+          "table": 0,
+          "details": 0,
+          "style": 0,
+          "script": 0,
+          "section": 0
+        },
+        "styleBlocks": 0,
+        "mediaQueries": [],
+        "wideFixed": [],
+        "grids": [],
+        "overrideToOne": [],
+        "tagStat": {
+          "table": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "iframe": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "video": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "img": {
+            "total": 3,
+            "withMaxWidthInline": 0
+          }
+        },
+        "mobileFont": [],
+        "mobileMinHeight": [],
+        "brandLeak": {
+          "bdzuml": 0,
+          "myshopline": 0,
+          "buvoraq": 0,
+          "hljssy": 0
+        }
+      }
+    },
+    "merryglow-christmas-sky-projector-220307684601": {
+      "id": "gid://shopify/Product/15521515536472",
+      "title": "Glomyx™️ Christmas Sky Projector",
+      "status": "ACTIVE",
+      "suffix": "1to1-proj",
+      "tplName": "product.1to1-proj.json",
+      "tpl": {
+        "filename": "templates/product.1to1-proj.json",
+        "size": "8546",
+        "block_order": null
+      },
+      "mediaCount": 11,
+      "options": [
+        {
+          "name": "Option 1",
+          "values": [
+            "2 Projectors",
+            "4 Projectors",
+            "6 Projectors"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "title": "2 Projectors",
+          "sku": "2203076846032-2 Projectors",
+          "price": "36.99",
+          "compareAt": "184.95",
+          "inv": 1000
+        },
+        {
+          "title": "4 Projectors",
+          "sku": "2203076846043-4 Projectors",
+          "price": "39.99",
+          "compareAt": "199.95",
+          "inv": 1000
+        },
+        {
+          "title": "6 Projectors",
+          "sku": "2203076846054-6 Projectors",
+          "price": "44.99",
+          "compareAt": "224.95",
+          "inv": 1000
+        }
+      ],
+      "desc": {
+        "chars": 1540,
+        "counts": {
+          "h2": 0,
+          "h3": 0,
+          "p": 1,
+          "img": 0,
+          "video": 0,
+          "iframe": 0,
+          "table": 0,
+          "details": 0,
+          "style": 0,
+          "script": 0,
+          "section": 0
+        },
+        "styleBlocks": 0,
+        "mediaQueries": [],
+        "wideFixed": [],
+        "grids": [],
+        "overrideToOne": [],
+        "tagStat": {
+          "table": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "iframe": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "video": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "img": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          }
+        },
+        "mobileFont": [],
+        "mobileMinHeight": [],
+        "brandLeak": {
+          "bdzuml": 0,
+          "myshopline": 0,
+          "buvoraq": 0,
+          "hljssy": 0
+        }
+      }
+    },
+    "glomyx-motor-scent": {
+      "id": "gid://shopify/Product/15581340008536",
+      "title": "Glomyx™Motor-Scent",
+      "status": "ACTIVE",
+      "suffix": "1to1-motor",
+      "tplName": "product.1to1-motor.json",
+      "tpl": {
+        "filename": "templates/product.1to1-motor.json",
+        "size": "20772",
+        "block_order": null
+      },
+      "mediaCount": 38,
+      "options": [
+        {
+          "name": "Color",
+          "values": [
+            "Orange Raptor",
+            "Black 911 GT3 RS",
+            "Olive Green 911 GT3 RS",
+            "Pink 911 GT3 RS",
+            "Black RS6 Avant",
+            "Grey RS6 Avant",
+            "British Green R8 V10 GT RWD",
+            "Red R8 V10 GT RWD",
+            "Grey Audi R8",
+            "Red Bull F1",
+            "Green M4",
+            "Blue Raptor",
+            "Red Raptor",
+            "Green Aventador SVJ",
+            "Orange Aventador SVJ",
+            "Black C63 AMG",
+            "Black G-Wagon",
+            "Silver AMG GT Black Series",
+            "Black Corvette Z06",
+            "Purple Hellcat",
+            "Black Ram TRX",
+            "Grey Shelby GT500"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "title": "Orange Raptor",
+          "sku": "MS-ORANGE-RAPTOR",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Black 911 GT3 RS",
+          "sku": "MS-BLACK-911-GT3-RS",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Olive Green 911 GT3 RS",
+          "sku": "MS-OLIVE-GREEN-911-GT3-RS",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Pink 911 GT3 RS",
+          "sku": "MS-PINK-911-GT3-RS",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Black RS6 Avant",
+          "sku": "MS-BLACK-RS6-AVANT",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Grey RS6 Avant",
+          "sku": "MS-GREY-RS6-AVANT",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "British Green R8 V10 GT RWD",
+          "sku": "MS-BRITISH-GREEN-R8-V10-G",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Red R8 V10 GT RWD",
+          "sku": "MS-RED-R8-V10-GT-RWD",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Grey Audi R8",
+          "sku": "MS-GREY-AUDI-R8",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Red Bull F1",
+          "sku": "MS-RED-BULL-F1",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Green M4",
+          "sku": "MS-GREEN-M4",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Blue Raptor",
+          "sku": "MS-BLUE-RAPTOR",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Red Raptor",
+          "sku": "MS-RED-RAPTOR",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Green Aventador SVJ",
+          "sku": "MS-GREEN-AVENTADOR-SVJ",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Orange Aventador SVJ",
+          "sku": "MS-ORANGE-AVENTADOR-SVJ",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Black C63 AMG",
+          "sku": "MS-BLACK-C63-AMG",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Black G-Wagon",
+          "sku": "MS-BLACK-G-WAGON",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Silver AMG GT Black Series",
+          "sku": "MS-SILVER-AMG-GT-BLACK-SE",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Black Corvette Z06",
+          "sku": "MS-BLACK-CORVETTE-Z06",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Purple Hellcat",
+          "sku": "MS-PURPLE-HELLCAT",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Black Ram TRX",
+          "sku": "MS-BLACK-RAM-TRX",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        },
+        {
+          "title": "Grey Shelby GT500",
+          "sku": "MS-GREY-SHELBY-GT500",
+          "price": "29.99",
+          "compareAt": "99.90",
+          "inv": 1000
+        }
+      ],
+      "desc": {
+        "chars": 35086,
+        "counts": {
+          "h2": 5,
+          "h3": 14,
+          "p": 29,
+          "img": 9,
+          "video": 0,
+          "iframe": 0,
+          "table": 0,
+          "details": 6,
+          "style": 6,
+          "script": 1,
+          "section": 5
+        },
+        "styleBlocks": 6,
+        "mediaQueries": [
+          "@media(min-width:768px) and (max-width:1050px)",
+          "@media(max-width:767px)",
+          "@media(min-width:768px) and (max-width:1050px)",
+          "@media(max-width:767px)",
+          "@media(hover:hover) and (pointer:fine)",
+          "@media(min-width:768px) and (max-width:1100px)",
+          "@media(max-width:767px)",
+          "@media(hover:hover) and (pointer:fine)",
+          "@media(max-width:767px)",
+          "@media(prefers-reduced-motion:reduce)",
+          "@media(max-width:767px)",
+          "@media(prefers-reduced-motion:reduce)",
+          "@media screen and (max-width:767px)"
+        ],
+        "wideFixed": [],
+        "grids": [
+          {
+            "value": "minmax(0,1fr) minmax(0,1fr)",
+            "multiColumn": false,
+            "definedInsideMedia": false
+          },
+          {
+            "value": "repeat(3,minmax(0,1fr))",
+            "multiColumn": true,
+            "definedInsideMedia": false
+          }
+        ],
+        "overrideToOne": [],
+        "tagStat": {
+          "table": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "iframe": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "video": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "img": {
+            "total": 9,
+            "withMaxWidthInline": 0
+          }
+        },
+        "mobileFont": [
+          {
+            "sel": "#motor-scent-feature .ms-title",
+            "val": "30px!important"
+          },
+          {
+            "sel": "#motor-scent-feature .ms-subtitle, #motor-scent-feature .ms-text",
+            "val": "14px!important"
+          },
+          {
+            "sel": "#motor-scent-feature .ms-title",
+            "val": "29px!important"
+          },
+          {
+            "sel": "#motor-scent-feature .ms-subtitle",
+            "val": "15px!important"
+          },
+          {
+            "sel": "#motor-scent-feature .ms-text",
+            "val": "14px!important"
+          },
+          {
+            "sel": "#motor-scent-mist .mm-title",
+            "val": "30px!important"
+          },
+          {
+            "sel": "#motor-scent-mist .mm-subtitle, #motor-scent-mist .mm-text",
+            "val": "14px!important"
+          },
+          {
+            "sel": "#motor-scent-mist .mm-title",
+            "val": "29px!important"
+          },
+          {
+            "sel": "#motor-scent-mist .mm-subtitle",
+            "val": "15px!important"
+          },
+          {
+            "sel": "#motor-scent-mist .mm-text",
+            "val": "14px!important"
+          },
+          {
+            "sel": "#motor-reviews .mr-title",
+            "val": "17px!important"
+          },
+          {
+            "sel": "#motor-reviews .mr-text",
+            "val": "14px!important"
+          },
+          {
+            "sel": "#motor-reviews .mr-heading",
+            "val": "27px!important"
+          },
+          {
+            "sel": "#motor-reviews .mr-subheading",
+            "val": "14px!important"
+          },
+          {
+            "sel": "#motor-reviews .mr-stars",
+            "val": "22px!important"
+          },
+          {
+            "sel": "#motor-reviews .mr-title",
+            "val": "18px!important"
+          },
+          {
+            "sel": "#motor-reviews .mr-text",
+            "val": "14px!important"
+          },
+          {
+            "sel": "#motor-reviews .mr-author",
+            "val": "12px!important"
+          },
+          {
+            "sel": "#motor-scent-faq .faq-title",
+            "val": "28px!important"
+          },
+          {
+            "sel": "#motor-scent-faq .faq-question",
+            "val": "14px!important"
+          },
+          {
+            "sel": "#motor-scent-faq .faq-answer",
+            "val": "13.5px!important"
+          },
+          {
+            "sel": "#hlj-trust-reviews .tr-heading",
+            "val": "27px!important"
+          },
+          {
+            "sel": "#hlj-trust-reviews .tr-rating",
+            "val": "16px"
+          },
+          {
+            "sel": "#hlj-trust-reviews .tr-rating .tr-star",
+            "val": "14px"
+          },
+          {
+            "sel": "#hlj-trust-reviews .tr-card-title",
+            "val": "16px!important"
+          },
+          {
+            "sel": "#hlj-trust-reviews .tr-card-text",
+            "val": "14px!important"
+          },
+          {
+            "sel": "#hlj-trust-reviews .tr-author",
+            "val": "12px!important"
+          },
+          {
+            "sel": "#motor-scent-feature .ms-title, #motor-scent-mist .mm-title",
+            "val": "22px!important"
+          },
+          {
+            "sel": "#motor-scent-feature .ms-subtitle, #motor-scent-mist .mm-subtitle",
+            "val": "16px!important"
+          },
+          {
+            "sel": "#motor-scent-feature .ms-text, #motor-scent-mist .mm-text",
+            "val": "16px!important"
+          },
+          {
+            "sel": "#motor-reviews .mr-heading, #hlj-trust-reviews .tr-heading",
+            "val": "22px!important"
+          },
+          {
+            "sel": "#motor-reviews .mr-subheading",
+            "val": "16px!important"
+          },
+          {
+            "sel": "#motor-reviews .mr-title",
+            "val": "16px!important"
+          },
+          {
+            "sel": "#motor-reviews .mr-text",
+            "val": "14px!important"
+          },
+          {
+            "sel": "#motor-reviews .mr-author",
+            "val": "12px!important"
+          },
+          {
+            "sel": "#hlj-trust-reviews .tr-card-title",
+            "val": "16px!important"
+          },
+          {
+            "sel": "#hlj-trust-reviews .tr-card-text",
+            "val": "14px!important"
+          },
+          {
+            "sel": "#hlj-trust-reviews .tr-author",
+            "val": "12px!important"
+          },
+          {
+            "sel": "#motor-scent-faq .faq-title",
+            "val": "22px!important"
+          },
+          {
+            "sel": "#motor-scent-faq .faq-question",
+            "val": "16px!important"
+          },
+          {
+            "sel": "#motor-scent-faq .faq-answer",
+            "val": "16px!important"
+          }
+        ],
+        "mobileMinHeight": [],
+        "brandLeak": {
+          "bdzuml": 0,
+          "myshopline": 0,
+          "buvoraq": 0,
+          "hljssy": 0
+        }
+      }
+    },
+    "diy-led-pixel-curtain-lights": {
+      "id": "gid://shopify/Product/15521516126296",
+      "title": "DIY LED Pixel Curtain Lights – App-Controlled Animated Christmas Display Screen",
+      "status": "ACTIVE",
+      "suffix": "1to1-curtain",
+      "tplName": "product.1to1-curtain.json",
+      "tpl": {
+        "filename": "templates/product.1to1-curtain.json",
+        "size": "9435",
+        "block_order": null
+      },
+      "mediaCount": 10,
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "3.3 ft x 3.3 ft (1m x 1m)",
+            "5.5 ft x 5.5 ft (2m x 2m)",
+            "9.8 ft x 9.8 ft (3m x 3m)"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "title": "3.3 ft x 3.3 ft (1m x 1m)",
+          "sku": "GLX-CURTAIN-1000",
+          "price": "29.98",
+          "compareAt": "59.96",
+          "inv": 1000
+        },
+        {
+          "title": "5.5 ft x 5.5 ft (2m x 2m)",
+          "sku": "GLX-CURTAIN-2000",
+          "price": "36.98",
+          "compareAt": "73.96",
+          "inv": 1000
+        },
+        {
+          "title": "9.8 ft x 9.8 ft (3m x 3m)",
+          "sku": "GLX-CURTAIN-3000",
+          "price": "44.98",
+          "compareAt": "89.96",
+          "inv": 1000
+        }
+      ],
+      "desc": {
+        "chars": 10711,
+        "counts": {
+          "h2": 5,
+          "h3": 3,
+          "p": 9,
+          "img": 4,
+          "video": 2,
+          "iframe": 0,
+          "table": 0,
+          "details": 7,
+          "style": 1,
+          "script": 0,
+          "section": 3
+        },
+        "styleBlocks": 1,
+        "mediaQueries": [
+          "@media screen and (max-width:767px)"
+        ],
+        "wideFixed": [],
+        "grids": [
+          {
+            "value": "repeat(3,minmax(0,1fr))",
+            "multiColumn": true,
+            "definedInsideMedia": false
+          },
+          {
+            "value": "repeat(2,minmax(0,1fr))",
+            "multiColumn": true,
+            "definedInsideMedia": false
+          },
+          {
+            "value": "1fr!important",
+            "multiColumn": false,
+            "definedInsideMedia": true
+          }
+        ],
+        "overrideToOne": [
+          {
+            "sel": ".gmx-d1to1 [style*=\"repeat(3,minmax(0,1fr))\"]",
+            "val": "1fr!important"
+          },
+          {
+            "sel": ".gmx-d1to1 [style*=\"repeat(2,minmax(0,1fr))\"]",
+            "val": "1fr!important"
+          }
+        ],
+        "tagStat": {
+          "table": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "iframe": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "video": {
+            "total": 2,
+            "withMaxWidthInline": 0
+          },
+          "img": {
+            "total": 4,
+            "withMaxWidthInline": 0
+          }
+        },
+        "mobileFont": [
+          {
+            "sel": ".gmx-d1to1 [style*=\"font-size:13px\"]",
+            "val": "16px!important"
+          },
+          {
+            "sel": ".gmx-d1to1 [style*=\"font-size:14px\"]",
+            "val": "16px!important"
+          },
+          {
+            "sel": ".gmx-d1to1 h3[style]",
+            "val": "17px!important"
+          },
+          {
+            "sel": ".gmx-d1to1 h2[style]",
+            "val": "22px!important"
+          }
+        ],
+        "mobileMinHeight": [],
+        "brandLeak": {
+          "bdzuml": 0,
+          "myshopline": 0,
+          "buvoraq": 0,
+          "hljssy": 0
+        }
+      }
+    },
+    "glowlume-lights": {
+      "id": "gid://shopify/Product/15521514160216",
+      "title": "Glomyx™ — Christmas Tree LED Lights",
+      "status": "ACTIVE",
+      "suffix": "1to1-glow",
+      "tplName": "product.1to1-glow.json",
+      "tpl": {
+        "filename": "templates/product.1to1-glow.json",
+        "size": "8905",
+        "block_order": null
+      },
+      "mediaCount": 5,
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "2.1m-400leds",
+            "1.8m-400leds",
+            "1.5m-400leds"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "title": "2.1m-400leds",
+          "sku": "GLX-GLOW-2100",
+          "price": "45.00",
+          "compareAt": "90.00",
+          "inv": 1000
+        },
+        {
+          "title": "1.8m-400leds",
+          "sku": "GLX-GLOW-1800",
+          "price": "29.99",
+          "compareAt": "59.98",
+          "inv": 1000
+        },
+        {
+          "title": "1.5m-400leds",
+          "sku": "GLX-GLOW-1500",
+          "price": "29.99",
+          "compareAt": "59.98",
+          "inv": 1000
+        }
+      ],
+      "desc": {
+        "chars": 6815,
+        "counts": {
+          "h2": 3,
+          "h3": 3,
+          "p": 5,
+          "img": 1,
+          "video": 3,
+          "iframe": 0,
+          "table": 0,
+          "details": 0,
+          "style": 1,
+          "script": 0,
+          "section": 4
+        },
+        "styleBlocks": 1,
+        "mediaQueries": [
+          "@media screen and (max-width:767px)"
+        ],
+        "wideFixed": [],
+        "grids": [
+          {
+            "value": "repeat(3,minmax(0,1fr))",
+            "multiColumn": true,
+            "definedInsideMedia": false
+          },
+          {
+            "value": "repeat(2,minmax(0,1fr))",
+            "multiColumn": true,
+            "definedInsideMedia": true
+          },
+          {
+            "value": "repeat(2,minmax(0,1fr))!important",
+            "multiColumn": true,
+            "definedInsideMedia": true
+          },
+          {
+            "value": "1fr!important",
+            "multiColumn": false,
+            "definedInsideMedia": true
+          }
+        ],
+        "overrideToOne": [
+          {
+            "sel": ".gmx-d1to1 [style*=\"repeat(3,minmax(0,1fr));gap:14px\"]",
+            "val": "repeat(2,minmax(0,1fr))!important"
+          },
+          {
+            "sel": ".gmx-d1to1 [style*=\"repeat(3,minmax(0,1fr))\"]",
+            "val": "1fr!important"
+          },
+          {
+            "sel": ".gmx-d1to1 [style*=\"repeat(2,minmax(0,1fr))\"]",
+            "val": "1fr!important"
+          }
+        ],
+        "tagStat": {
+          "table": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "iframe": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "video": {
+            "total": 3,
+            "withMaxWidthInline": 0
+          },
+          "img": {
+            "total": 1,
+            "withMaxWidthInline": 0
+          }
+        },
+        "mobileFont": [
+          {
+            "sel": ".gmx-d1to1 [style*=\"font-size:13px\"]",
+            "val": "16px!important"
+          },
+          {
+            "sel": ".gmx-d1to1 [style*=\"font-size:15px\"]",
+            "val": "16px!important"
+          },
+          {
+            "sel": ".gmx-d1to1 [style*=\"font-size:22px\"]",
+            "val": "19px!important"
+          },
+          {
+            "sel": ".gmx-d1to1 h3[style]",
+            "val": "19px!important"
+          },
+          {
+            "sel": ".gmx-d1to1 h2[style]",
+            "val": "22px!important"
+          }
+        ],
+        "mobileMinHeight": [],
+        "brandLeak": {
+          "bdzuml": 0,
+          "myshopline": 0,
+          "buvoraq": 0,
+          "hljssy": 0
+        }
+      }
+    },
+    "christmas": {
+      "id": "gid://shopify/Product/15521513701464",
+      "title": "Custom LED Car Display",
+      "status": "ACTIVE",
+      "suffix": "1to1-xmas",
+      "tplName": "product.1to1-xmas.json",
+      "tpl": {
+        "filename": "templates/product.1to1-xmas.json",
+        "size": "8951",
+        "block_order": null
+      },
+      "mediaCount": 9,
+      "options": [
+        {
+          "name": "Size",
+          "values": [
+            "BUY 3 + Mystery Gift",
+            "BUY 2",
+            "BUY 1"
+          ]
+        }
+      ],
+      "variants": [
+        {
+          "title": "BUY 3 + Mystery Gift",
+          "sku": "GLX-XMAS-BUY3",
+          "price": "45.00",
+          "compareAt": "90.00",
+          "inv": 1000
+        },
+        {
+          "title": "BUY 2",
+          "sku": "GLX-XMAS-BUY2",
+          "price": "39.99",
+          "compareAt": "79.98",
+          "inv": 1000
+        },
+        {
+          "title": "BUY 1",
+          "sku": "GLX-XMAS-BUY1",
+          "price": "29.99",
+          "compareAt": "59.98",
+          "inv": 1000
+        }
+      ],
+      "desc": {
+        "chars": 5641,
+        "counts": {
+          "h2": 2,
+          "h3": 3,
+          "p": 5,
+          "img": 4,
+          "video": 0,
+          "iframe": 0,
+          "table": 0,
+          "details": 0,
+          "style": 1,
+          "script": 0,
+          "section": 0
+        },
+        "styleBlocks": 1,
+        "mediaQueries": [
+          "@media screen and (max-width:767px)"
+        ],
+        "wideFixed": [],
+        "grids": [
+          {
+            "value": "repeat(3,minmax(0,1fr))",
+            "multiColumn": true,
+            "definedInsideMedia": false
+          },
+          {
+            "value": "minmax(0,1fr) minmax(0,1fr)",
+            "multiColumn": false,
+            "definedInsideMedia": false
+          },
+          {
+            "value": "1fr!important",
+            "multiColumn": false,
+            "definedInsideMedia": true
+          }
+        ],
+        "overrideToOne": [
+          {
+            "sel": ".gmx-d1to1 [style*=\"repeat(3,minmax(0,1fr))\"]",
+            "val": "1fr!important"
+          },
+          {
+            "sel": ".gmx-d1to1 [style*=\"minmax(0,1fr) minmax(0,1fr)\"]",
+            "val": "1fr!important"
+          }
+        ],
+        "tagStat": {
+          "table": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "iframe": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "video": {
+            "total": 0,
+            "withMaxWidthInline": 0
+          },
+          "img": {
+            "total": 4,
+            "withMaxWidthInline": 0
+          }
+        },
+        "mobileFont": [
+          {
+            "sel": ".gmx-d1to1 [style*=\"font-size:13px\"]",
+            "val": "16px!important"
+          },
+          {
+            "sel": ".gmx-d1to1 [style*=\"font-size:19px\"]",
+            "val": "17px!important"
+          },
+          {
+            "sel": ".gmx-d1to1 h3[style]",
+            "val": "17px!important"
+          },
+          {
+            "sel": ".gmx-d1to1 h2[style]",
+            "val": "22px!important"
+          },
+          {
+            "sel": ".gmx-d1to1 p[style*=\"clamp(\"]",
+            "val": "22px!important"
+          }
+        ],
+        "mobileMinHeight": [],
+        "brandLeak": {
+          "bdzuml": 0,
+          "myshopline": 0,
+          "buvoraq": 0,
+          "hljssy": 0
+        }
+      }
+    }
+  }
+}

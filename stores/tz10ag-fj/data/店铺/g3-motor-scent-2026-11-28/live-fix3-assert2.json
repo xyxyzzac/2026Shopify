@@ -1,0 +1,23 @@
+{
+ "oilJs": {
+  "status": 200,
+  "head": "{\"id\":15583092113496,\"title\":\"5 bottles of essential oil\",\"handle\":\"essential-oil-5-pack\",\"description\":\"\\u003cp\\u003e5 bottles of essential oil. Optional add-on for Motor-Scent — price per set.\\u003c"
+ },
+ "page": {
+  "status": 200,
+  "bytes": 377701,
+  "select": 2,
+  "option": 44,
+  "chooseModel": 2,
+  "completeSetup": 1,
+  "oilName": 2,
+  "oilSub": 1,
+  "yourSelection": 1,
+  "pickerOptionBtns": 22,
+  "swatchImg": 0,
+  "dataVid": "68360644690008",
+  "oilImgSrc": "//glomyx.com/cdn/shop/files/oil-5-pack.png?v=1795879293&width=200",
+  "wasBlock": "<span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">€99,90 EUR",
+  "modelLine": "Black 911 GT3 RS"
+ }
+}

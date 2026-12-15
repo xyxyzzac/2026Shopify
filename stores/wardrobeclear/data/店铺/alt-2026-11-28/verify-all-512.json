@@ -1,0 +1,11 @@
+{
+ "at": "2026-11-27T17:38:02.514Z",
+ "csv_rows": 512,
+ "sources": {
+  "vision": 195,
+  "template": 317
+ },
+ "match": 512,
+ "mismatch": 0,
+ "store_empty_alt": 0
+}

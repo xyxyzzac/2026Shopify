@@ -1,0 +1,5 @@
+query {
+  pages(first: 50) {
+    nodes { handle title isPublished templateSuffix body updatedAt }
+  }
+}

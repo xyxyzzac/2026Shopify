@@ -1,0 +1,34 @@
+{
+ "status": 200,
+ "bytes": 210858,
+ "cb": 1795880611750,
+ "price": {
+  "now": "€45,00 EUR",
+  "was": "€90,00 EUR",
+  "wasTagHasLineThrough": true,
+  "wasHidden": false
+ },
+ "order": {
+  "h1": 122068,
+  "price": 122313,
+  "picker": 125179,
+  "buy": 131982
+ },
+ "orderOk": true,
+ "hits": {
+  "returnsPill": 2,
+  "chooseLabel": [],
+  "options": 6,
+  "selects": 2,
+  "h2": 3,
+  "video": 3,
+  "glomyx": 32,
+  "bdzuml": 0,
+  "myshopline": 0,
+  "price9000": 1,
+  "price5998": 0,
+  "shipRow": 2,
+  "template1to1": false
+ },
+ "variantLinks": []
+}

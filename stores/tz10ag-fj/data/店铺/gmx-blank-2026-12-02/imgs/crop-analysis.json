@@ -1,0 +1,240 @@
+[
+ {
+  "i": 1,
+  "file": "img1-brightmas-smart-balcony-lights-main_4f170bcd-1eee-4deb-bf9d-d11b11a58443.jpg",
+  "size": [
+   1254,
+   1254
+  ],
+  "crop_window": [
+   209,
+   0,
+   1045,
+   1254
+  ],
+  "crop_side_pct": 16.7,
+  "content_bbox": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "content_bbox_pct": [
+   0.0,
+   0.0,
+   100.0,
+   100.0
+  ],
+  "cut_px": {
+   "left": 209,
+   "right": 209,
+   "top": 0,
+   "bottom": 0
+  },
+  "subject_cut": true
+ },
+ {
+  "i": 2,
+  "file": "img2-ChatGPT-Image-Sep-24-2026-12-09-19-AM-1254x.jpg",
+  "size": [
+   1254,
+   1254
+  ],
+  "crop_window": [
+   209,
+   0,
+   1045,
+   1254
+  ],
+  "crop_side_pct": 16.7,
+  "content_bbox": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "content_bbox_pct": [
+   0.0,
+   0.0,
+   100.0,
+   100.0
+  ],
+  "cut_px": {
+   "left": 209,
+   "right": 209,
+   "top": 0,
+   "bottom": 0
+  },
+  "subject_cut": true
+ },
+ {
+  "i": 3,
+  "file": "img3-ChatGPT-Image-Sep-24-2026-01-20-04-AM-1254x.jpg",
+  "size": [
+   1254,
+   1254
+  ],
+  "crop_window": [
+   209,
+   0,
+   1045,
+   1254
+  ],
+  "crop_side_pct": 16.7,
+  "content_bbox": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "content_bbox_pct": [
+   0.0,
+   0.0,
+   100.0,
+   100.0
+  ],
+  "cut_px": {
+   "left": 209,
+   "right": 209,
+   "top": 0,
+   "bottom": 0
+  },
+  "subject_cut": true
+ },
+ {
+  "i": 4,
+  "file": "img4-brightmas-balcony-cozy-v3.jpg",
+  "size": [
+   1024,
+   1024
+  ],
+  "crop_window": [
+   171,
+   0,
+   853,
+   1024
+  ],
+  "crop_side_pct": 16.7,
+  "content_bbox": [
+   0,
+   0,
+   1024,
+   1024
+  ],
+  "content_bbox_pct": [
+   0.0,
+   0.0,
+   100.0,
+   100.0
+  ],
+  "cut_px": {
+   "left": 171,
+   "right": 171,
+   "top": 0,
+   "bottom": 0
+  },
+  "subject_cut": true
+ },
+ {
+  "i": 5,
+  "file": "img5-ChatGPT-Image-Sep-23-2026-11-44-42-PM-1254x.jpg",
+  "size": [
+   1254,
+   1254
+  ],
+  "crop_window": [
+   209,
+   0,
+   1045,
+   1254
+  ],
+  "crop_side_pct": 16.7,
+  "content_bbox": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "content_bbox_pct": [
+   0.0,
+   0.0,
+   100.0,
+   100.0
+  ],
+  "cut_px": {
+   "left": 209,
+   "right": 209,
+   "top": 0,
+   "bottom": 0
+  },
+  "subject_cut": true
+ },
+ {
+  "i": 6,
+  "file": "img6-b2-brightmas-smart-balcony-lights-pos3.jpg",
+  "size": [
+   1254,
+   1254
+  ],
+  "crop_window": [
+   209,
+   0,
+   1045,
+   1254
+  ],
+  "crop_side_pct": 16.7,
+  "content_bbox": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "content_bbox_pct": [
+   0.0,
+   0.0,
+   100.0,
+   100.0
+  ],
+  "cut_px": {
+   "left": 209,
+   "right": 209,
+   "top": 0,
+   "bottom": 0
+  },
+  "subject_cut": true
+ },
+ {
+  "i": 7,
+  "file": "img7-b2-brightmas-smart-balcony-lights-pos4.jpg",
+  "size": [
+   1254,
+   1254
+  ],
+  "crop_window": [
+   209,
+   0,
+   1045,
+   1254
+  ],
+  "crop_side_pct": 16.7,
+  "content_bbox": [
+   0,
+   0,
+   1254,
+   1254
+  ],
+  "content_bbox_pct": [
+   0.0,
+   0.0,
+   100.0,
+   100.0
+  ],
+  "cut_px": {
+   "left": 209,
+   "right": 209,
+   "top": 0,
+   "bottom": 0
+  },
+  "subject_cut": true
+ }
+]

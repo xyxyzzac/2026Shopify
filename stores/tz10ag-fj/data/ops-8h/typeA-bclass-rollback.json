@@ -1,0 +1,55 @@
+{
+  "at": "2026-11-28T14:13:15.387Z",
+  "target": {
+    "chars": 56376,
+    "sha8": "f1369c12"
+  },
+  "shops": {
+    "gmx": {
+      "before": "57568/bc3e41e4",
+      "sent": "56376/f1369c12",
+      "userErrors": [],
+      "removedChars": 1192,
+      "after": "56376/f1369c12",
+      "matchTarget": true,
+      "bclassHits": 0,
+      "infoOverrideHits": 18,
+      "templates": {
+        "templates/product.1to1.json": "b217ba48f7f932cf02cef93f5dd12946",
+        "templates/product.1to1-cam.json": "9a6f1c03dd7c34a8dc7d27e79ec5bcd8",
+        "templates/product.christmas.json": "787088eb0a9a559b995f729362c9d43d"
+      },
+      "settings": {
+        "size": 13157,
+        "checksum": "7dd28bdf6890c0a25482f13468a3a05d"
+      },
+      "cardProduct1": {
+        "size": 6535,
+        "checksum": "fcd6f52e220fa6549dc814edc77ab045"
+      }
+    },
+    "wc": {
+      "before": "57568/bc3e41e4",
+      "sent": "56376/f1369c12",
+      "userErrors": [],
+      "removedChars": 1192,
+      "after": "56376/f1369c12",
+      "matchTarget": true,
+      "bclassHits": 0,
+      "infoOverrideHits": 18,
+      "templates": {
+        "templates/product.json": "7c72369bb8b10fe71a75b5cd690fe9cf",
+        "templates/product.-2.json": "26bdffdd0b7a5deaf5b25fe1b59a3438",
+        "templates/product.only_config.json": "e0321ee52f663ae18e84a479e05e73c2"
+      },
+      "settings": {
+        "size": 13310,
+        "checksum": "8d0b820391e2062701fd4e540bdf5b84"
+      },
+      "cardProduct1": {
+        "size": 6535,
+        "checksum": "fcd6f52e220fa6549dc814edc77ab045"
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "before": {
+  "chars": 5162,
+  "cards": 5
+ },
+ "after": {
+  "chars": 5510
+ },
+ "gridChanged": true,
+ "apply": true,
+ "userErrors": [],
+ "readback": {
+  "chars": 5487,
+  "updatedAt": "2026-11-28T17:07:29Z",
+  "cardCount": 7,
+  "shipping": 1,
+  "chat": 1,
+  "secure": 1,
+  "returns": 1,
+  "emma": 1,
+  "lucas": 1,
+  "buvoraq": 0,
+  "mailto": 2,
+  "img": 5,
+  "grid4": true,
+  "mobile1col": true
+ }
+}

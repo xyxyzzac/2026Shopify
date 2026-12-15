@@ -1,0 +1,182 @@
+[
+ {
+  "cat": "01",
+  "handle": "diy-led-pixel-curtain-lights",
+  "pos": 1,
+  "file": "cat01-pos1.png",
+  "w": 1536,
+  "h": 1536,
+  "bytes": 513897,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/batch1-diy-led-pixel-pos1.png?v=1795716307"
+ },
+ {
+  "cat": "01",
+  "handle": "diy-led-pixel-curtain-lights",
+  "pos": 2,
+  "file": "cat01-pos2.png",
+  "w": 1254,
+  "h": 1254,
+  "bytes": 2181910,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/imgi-86-ChatGPT-Image-Sep-7-2026-04-35-36-PM.png?v=1794037079"
+ },
+ {
+  "cat": "01",
+  "handle": "diy-led-pixel-curtain-lights",
+  "pos": 3,
+  "file": "cat01-pos3.png",
+  "w": 1254,
+  "h": 1254,
+  "bytes": 517195,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/78a4db7d-1757-40f8-b560-dbf23c53246d-931313bad588f74b10a53427efea17f6.avif?v=1794037078"
+ },
+ {
+  "cat": "02",
+  "handle": "christmas",
+  "pos": 1,
+  "file": "cat02-pos1.png",
+  "w": 1254,
+  "h": 1254,
+  "bytes": 572219,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-2026-10-5-23-39-43.png?v=1794037049"
+ },
+ {
+  "cat": "02",
+  "handle": "christmas",
+  "pos": 2,
+  "file": "cat02-pos2.png",
+  "w": 1254,
+  "h": 1254,
+  "bytes": 400824,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-29-2026-03-44-46-PM.png?v=1794037050"
+ },
+ {
+  "cat": "02",
+  "handle": "christmas",
+  "pos": 3,
+  "file": "cat02-pos3.png",
+  "w": 1254,
+  "h": 1254,
+  "bytes": 308217,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-29-2026-03-44-52-PM.png?v=1794037049"
+ },
+ {
+  "cat": "03",
+  "handle": "glowlume-lights",
+  "pos": 1,
+  "file": "cat03-pos1.png",
+  "w": 1254,
+  "h": 1254,
+  "bytes": 524910,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b2-glowlume-lights-pos1.png?v=1795721661"
+ },
+ {
+  "cat": "03",
+  "handle": "glowlume-lights",
+  "pos": 2,
+  "file": "cat03-pos2.png",
+  "w": 1254,
+  "h": 1254,
+  "bytes": 442134,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/04-5.png?v=1794037054"
+ },
+ {
+  "cat": "03",
+  "handle": "glowlume-lights",
+  "pos": 3,
+  "file": "cat03-pos3.png",
+  "w": 1536,
+  "h": 1536,
+  "bytes": 396540,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b2-glowlume-lights-pos2.png?v=1795721685"
+ },
+ {
+  "cat": "04",
+  "handle": "merryglow-christmas-sky-projector-220307684601",
+  "pos": 1,
+  "file": "cat04-pos1.png",
+  "w": 1536,
+  "h": 1536,
+  "bytes": 246972,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b2-merryglow-christmas-sky-projector-220307684601-pos1.png?v=1795725361"
+ },
+ {
+  "cat": "04",
+  "handle": "merryglow-christmas-sky-projector-220307684601",
+  "pos": 2,
+  "file": "cat04-pos2.png",
+  "w": 1536,
+  "h": 1536,
+  "bytes": 272598,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b2-merryglow-christmas-sky-projector-220307684601-pos2.png?v=1795747140"
+ },
+ {
+  "cat": "04",
+  "handle": "merryglow-christmas-sky-projector-220307684601",
+  "pos": 3,
+  "file": "cat04-pos3.png",
+  "w": 1254,
+  "h": 1254,
+  "bytes": 411921,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b2-merryglow-christmas-sky-projector-220307684601-pos3.png?v=1795747150"
+ },
+ {
+  "cat": "05",
+  "handle": "brightmas-smart-balcony-lights",
+  "pos": 1,
+  "file": "cat05-pos1.jpg",
+  "w": 1254,
+  "h": 1254,
+  "bytes": 549716,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-smart-balcony-lights-main_4f170bcd-1eee-4deb-bf9d-d11b11a58443.jpg?v=1795804228"
+ },
+ {
+  "cat": "05",
+  "handle": "brightmas-smart-balcony-lights",
+  "pos": 2,
+  "file": "cat05-pos2.webp",
+  "w": 1254,
+  "h": 1254,
+  "bytes": 576481,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM-1254x.webp?v=1794037083"
+ },
+ {
+  "cat": "05",
+  "handle": "brightmas-smart-balcony-lights",
+  "pos": 3,
+  "file": "cat05-pos3.webp",
+  "w": 1254,
+  "h": 1254,
+  "bytes": 372034,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM-1254x.webp?v=1794037083"
+ },
+ {
+  "cat": "06",
+  "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+  "pos": 1,
+  "file": "cat06-pos1.png",
+  "w": 1254,
+  "h": 1254,
+  "bytes": 687167,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM_167c63d6-a938-48df-83a3-bd2f72650743.png?v=1794037069"
+ },
+ {
+  "cat": "06",
+  "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+  "pos": 2,
+  "file": "cat06-pos2.png",
+  "w": 1254,
+  "h": 1254,
+  "bytes": 436493,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM_4d2c1aaa-1a07-4711-bd4b-d20f73e0b7ca.png?v=1794037069"
+ },
+ {
+  "cat": "06",
+  "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+  "pos": 3,
+  "file": "cat06-pos3.png",
+  "w": 1254,
+  "h": 1254,
+  "bytes": 483227,
+  "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM_84198b4e-8619-4bf3-a9d0-7adc450d1132.png?v=1794037068"
+ }
+]

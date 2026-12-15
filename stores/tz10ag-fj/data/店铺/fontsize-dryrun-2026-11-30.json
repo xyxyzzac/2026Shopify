@@ -1,0 +1,202 @@
+{
+  "GM_desktop": {
+    "before": {
+      "labels": [
+        {
+          "text": "Days",
+          "fs": "8px",
+          "w": 34
+        },
+        {
+          "text": "Hrs",
+          "fs": "8px",
+          "w": 34
+        },
+        {
+          "text": "Min",
+          "fs": "8px",
+          "w": 34
+        },
+        {
+          "text": "Sec",
+          "fs": "8px",
+          "w": 34
+        }
+      ],
+      "cdWidth": 317,
+      "cdHeight": 39,
+      "cdScrollW": 317,
+      "hscroll": false
+    },
+    "after": {
+      "labels": [
+        {
+          "text": "Days",
+          "fs": "12px",
+          "w": 35
+        },
+        {
+          "text": "Hrs",
+          "fs": "12px",
+          "w": 34
+        },
+        {
+          "text": "Min",
+          "fs": "12px",
+          "w": 34
+        },
+        {
+          "text": "Sec",
+          "fs": "12px",
+          "w": 34
+        }
+      ],
+      "cdWidth": 317,
+      "cdHeight": 40,
+      "cdScrollW": 317,
+      "hscroll": false
+    }
+  },
+  "WC_desktop": {
+    "before": {
+      "spans": [
+        {
+          "txt": "© 2026 WardrobeClear. All rights res",
+          "fs": "12px",
+          "w": 353,
+          "h": 19,
+          "ws": "nowrap"
+        },
+        {
+          "txt": "Winway International Trade Co., Limi",
+          "fs": "11px",
+          "w": 353,
+          "h": 17,
+          "ws": "nowrap"
+        }
+      ],
+      "cpHeight": 36,
+      "hscroll": false
+    },
+    "after": {
+      "spans": [
+        {
+          "txt": "© 2026 WardrobeClear. All rights res",
+          "fs": "12px",
+          "w": 353,
+          "h": 19,
+          "ws": "nowrap"
+        },
+        {
+          "txt": "Winway International Trade Co., Limi",
+          "fs": "11px",
+          "w": 353,
+          "h": 17,
+          "ws": "nowrap"
+        }
+      ],
+      "cpHeight": 36,
+      "hscroll": false
+    }
+  },
+  "GM_mobile": {
+    "before": {
+      "labels": [
+        {
+          "text": "Days",
+          "fs": "7px",
+          "w": 32
+        },
+        {
+          "text": "Hrs",
+          "fs": "7px",
+          "w": 32
+        },
+        {
+          "text": "Min",
+          "fs": "7px",
+          "w": 32
+        },
+        {
+          "text": "Sec",
+          "fs": "7px",
+          "w": 32
+        }
+      ],
+      "cdWidth": 346,
+      "cdHeight": 31,
+      "cdScrollW": 346,
+      "hscroll": false
+    },
+    "after": {
+      "labels": [
+        {
+          "text": "Days",
+          "fs": "11px",
+          "w": 32
+        },
+        {
+          "text": "Hrs",
+          "fs": "11px",
+          "w": 32
+        },
+        {
+          "text": "Min",
+          "fs": "11px",
+          "w": 32
+        },
+        {
+          "text": "Sec",
+          "fs": "11px",
+          "w": 32
+        }
+      ],
+      "cdWidth": 346,
+      "cdHeight": 33,
+      "cdScrollW": 346,
+      "hscroll": false
+    }
+  },
+  "WC_mobile": {
+    "before": {
+      "spans": [
+        {
+          "txt": "© 2026 WardrobeClear. All rights res",
+          "fs": "10.0215px",
+          "w": 294,
+          "h": 16,
+          "ws": "nowrap"
+        },
+        {
+          "txt": "Winway International Trade Co., Limi",
+          "fs": "8.646px",
+          "w": 294,
+          "h": 13,
+          "ws": "nowrap"
+        }
+      ],
+      "cpHeight": 29,
+      "hscroll": false
+    },
+    "after": {
+      "spans": [
+        {
+          "txt": "© 2026 WardrobeClear. All rights res",
+          "fs": "12px",
+          "w": 353,
+          "h": 18,
+          "ws": "normal"
+        },
+        {
+          "txt": "Winway International Trade Co., Limi",
+          "fs": "12px",
+          "w": 353,
+          "h": 18,
+          "ws": "normal"
+        }
+      ],
+      "cpHeight": 36,
+      "hscroll": false
+    }
+  }
+}

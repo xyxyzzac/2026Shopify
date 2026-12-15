@@ -1,0 +1,52 @@
+{
+ "brightmas-smart-balcony-lights": {
+  "suffix": "1to1",
+  "updatedAt": "2026-11-27T20:45:24Z",
+  "len": 17495,
+  "business3": 3,
+  "nine": 1,
+  "ten17": 0,
+  "two": 0,
+  "upTo7": 0,
+  "ten": 1,
+  "bank35": 2,
+  "five7": 1,
+  "buvoraq": 0,
+  "bdzuml": 0
+ },
+ "glomyx-4k-64mp-flip-screen-digital-camera": {
+  "suffix": "1to1-cam",
+  "updatedAt": "2026-11-27T20:41:51Z",
+  "len": 5978,
+  "business3": 0,
+  "nine": 0,
+  "ten17": 0,
+  "two": 0,
+  "upTo7": 0,
+  "ten": 0,
+  "bank35": 0,
+  "five7": 0,
+  "buvoraq": 0,
+  "bdzuml": 0
+ },
+ "camTemplate": {
+  "sizeBytes": "10761",
+  "contentLen": 11120,
+  "block_order": [
+   "product_title_JjxmKw",
+   "custom_liquid_priceLine",
+   "custom_liquid_trust3",
+   "product_variant_picker_RJxUVf",
+   "quantity_selector_6zJAfX",
+   "product_buy_button_9gRLMx",
+   "custom_liquid_promoBar",
+   "custom_liquid_details"
+  ],
+  "detailsLen": 2877,
+  "detailsStats": {
+   "two": 0,
+   "upTo7": 0,
+   "nine": 1
+  }
+ }
+}

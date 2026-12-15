@@ -1,0 +1,41 @@
+{
+  "theme": "gid://shopify/OnlineStoreTheme/189060284504",
+  "file": "templates/product.json",
+  "at": "2026-11-27T17:25:20.008Z",
+  "before_remote": {
+    "chars": 28322,
+    "sha256": "53c7cce7f1e5aadfd866c4c31be3ced34acd02c3cfb05dbfa761f6a95ebe0c3d",
+    "updatedAt": "2026-11-27T17:17:22Z"
+  },
+  "mutation": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/product.json"
+      }
+    ],
+    "userErrors": []
+  },
+  "after_remote": {
+    "label": "remote-readback",
+    "json_parses": true,
+    "blocks": 14,
+    "block_order": 14,
+    "free_shipping_threshold_2900": true,
+    "dollar_literals_in_free_shipping": 0,
+    "b6cTB9_occurrences": 0,
+    "color_picker_type": "block",
+    "untouched_JCkTRG": true,
+    "untouched_M84j8r": true,
+    "untouched_product_badges": true,
+    "fq6rGT_present": false,
+    "chars": 25101,
+    "lines": 382,
+    "sha256": "a8ca26c2aa8e9b85a429b9a6189f99588e24bc2b45e2b3f634bc1d9afaf393d1",
+    "all_ok": true
+  },
+  "readback": {
+    "filename": "templates/product.json",
+    "size_field": "25159",
+    "updatedAt": "2026-11-27T17:25:21Z"
+  }
+}

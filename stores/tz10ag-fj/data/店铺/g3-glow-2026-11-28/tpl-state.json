@@ -1,0 +1,34 @@
+{
+ "main": [
+  {
+   "filename": "templates/product.1to1-glow.json",
+   "size": "8905"
+  }
+ ],
+ "copy": {
+  "filename": "templates/product.1to1-glow.json",
+  "size": "8905",
+  "chars": 9266
+ },
+ "checks": {
+  "priceLine9000": true,
+  "priceLine5998": true,
+  "returns30": true,
+  "gmxWas": true,
+  "sections": [
+   "\"main-product\"",
+   "\"sidebar\"",
+   "\"desc\""
+  ],
+  "blockOrderLines": [
+   "\"custom_liquid_promoBar\": {\n              \"type\": \"_custom-liquid\"",
+   "\"custom_liquid_trustRows\": {\n              \"type\": \"_custom-liquid\"",
+   "\"custom_liquid_priceLine\": {\n              \"type\": \"_custom-liquid\"",
+   "\"custom_liquid_returnsBadge\": {\n              \"type\": \"_custom-liquid\"",
+   "\"custom_liquid_priceLine\"",
+   "\"custom_liquid_trustRows\"",
+   "\"custom_liquid_promoBar\"",
+   "\"custom_liquid_returnsBadge\"\n          ]\n        }"
+  ]
+ }
+}

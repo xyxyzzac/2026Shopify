@@ -1,0 +1,37 @@
+{
+ "checkedAt": "2026-11-28T17:07:59.022Z",
+ "shipping": {
+  "name": "shipping-policy",
+  "chars": 3851,
+  "sha": "b8429a7337e3b244",
+  "threeBd": 0,
+  "threeBdRaw": 0,
+  "twoBd": 3,
+  "tenBd": 0,
+  "five7": 0,
+  "three5": 0
+ },
+ "refund": {
+  "name": "refund-policy",
+  "chars": 5705,
+  "sha": "d03943198e97eef1",
+  "threeBd": 0,
+  "threeBdRaw": 0,
+  "twoBd": 1,
+  "tenBd": 1,
+  "five7": 2,
+  "three5": 3
+ },
+ "returnPage": {
+  "name": "/pages/return-policy",
+  "chars": 5705,
+  "sha": "d03943198e97eef1",
+  "threeBd": 0,
+  "threeBdRaw": 0,
+  "twoBd": 1,
+  "tenBd": 1,
+  "five7": 2,
+  "three5": 3
+ },
+ "refundVsReturnPageSameSha": true
+}

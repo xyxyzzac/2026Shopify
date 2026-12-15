@@ -1,0 +1,640 @@
+{
+ "id": "gid://shopify/OnlineStoreTheme/189872472297",
+ "name": "New Theme",
+ "role": "UNPUBLISHED",
+ "fileCount": 158,
+ "files": [
+  {
+   "filename": "AGENTS.md",
+   "size": "37487"
+  },
+  {
+   "filename": "assets/cart-feedback.js",
+   "size": "1605"
+  },
+  {
+   "filename": "assets/icon-account.svg",
+   "size": "411"
+  },
+  {
+   "filename": "assets/icon-arrow-right.svg",
+   "size": "227"
+  },
+  {
+   "filename": "assets/icon-cart.svg",
+   "size": "484"
+  },
+  {
+   "filename": "assets/icon-check.svg",
+   "size": "222"
+  },
+  {
+   "filename": "assets/icon-chevron-down.svg",
+   "size": "211"
+  },
+  {
+   "filename": "assets/icon-chevron-left.svg",
+   "size": "244"
+  },
+  {
+   "filename": "assets/icon-chevron-right.svg",
+   "size": "244"
+  },
+  {
+   "filename": "assets/icon-menu.svg",
+   "size": "322"
+  },
+  {
+   "filename": "assets/icon-minus.svg",
+   "size": "207"
+  },
+  {
+   "filename": "assets/icon-plus.svg",
+   "size": "215"
+  },
+  {
+   "filename": "assets/icon-search.svg",
+   "size": "314"
+  },
+  {
+   "filename": "assets/icon-tag.svg",
+   "size": "318"
+  },
+  {
+   "filename": "assets/icon-trash.svg",
+   "size": "547"
+  },
+  {
+   "filename": "assets/icon-x.svg",
+   "size": "219"
+  },
+  {
+   "filename": "assets/live-region.js",
+   "size": "1710"
+  },
+  {
+   "filename": "assets/page-view-event-init.js",
+   "size": "526"
+  },
+  {
+   "filename": "assets/page-view-event.js",
+   "size": "1013"
+  },
+  {
+   "filename": "assets/quantity-rules.js",
+   "size": "1326"
+  },
+  {
+   "filename": "assets/s-cart.js",
+   "size": "19146"
+  },
+  {
+   "filename": "assets/s-dialog.js",
+   "size": "6810"
+  },
+  {
+   "filename": "assets/s-gift-card.js",
+   "size": "5466"
+  },
+  {
+   "filename": "assets/s-live-form.js",
+   "size": "18497"
+  },
+  {
+   "filename": "assets/s-localization-dropdown.js",
+   "size": "3633"
+  },
+  {
+   "filename": "assets/s-mobile-nav.js",
+   "size": "10457"
+  },
+  {
+   "filename": "assets/s-nav-dropdown.js",
+   "size": "6210"
+  },
+  {
+   "filename": "assets/s-notification.js",
+   "size": "10040"
+  },
+  {
+   "filename": "assets/s-predictive-search.js",
+   "size": "5993"
+  },
+  {
+   "filename": "assets/s-product-form.js",
+   "size": "5842"
+  },
+  {
+   "filename": "assets/s-product-image-zoom.js",
+   "size": "2256"
+  },
+  {
+   "filename": "assets/s-quantity-selector.js",
+   "size": "5186"
+  },
+  {
+   "filename": "assets/s-variant-picker.js",
+   "size": "13076"
+  },
+  {
+   "filename": "assets/s-video.js",
+   "size": "7100"
+  },
+  {
+   "filename": "assets/s-view-event.js",
+   "size": "231"
+  },
+  {
+   "filename": "assets/standard-actions-override.js",
+   "size": "2854"
+  },
+  {
+   "filename": "assets/styles.min.css",
+   "size": "86431"
+  },
+  {
+   "filename": "assets/view-transition.js",
+   "size": "582"
+  },
+  {
+   "filename": "blocks/basic-menu.liquid",
+   "size": "2248"
+  },
+  {
+   "filename": "blocks/button.liquid",
+   "size": "7195"
+  },
+  {
+   "filename": "blocks/card.liquid",
+   "size": "4969"
+  },
+  {
+   "filename": "blocks/container.liquid",
+   "size": "6870"
+  },
+  {
+   "filename": "blocks/featured-collection.liquid",
+   "size": "1418"
+  },
+  {
+   "filename": "blocks/footer.liquid",
+   "size": "1876"
+  },
+  {
+   "filename": "blocks/gift-card.liquid",
+   "size": "11776"
+  },
+  {
+   "filename": "blocks/header.liquid",
+   "size": "1836"
+  },
+  {
+   "filename": "blocks/heading.liquid",
+   "size": "2444"
+  },
+  {
+   "filename": "blocks/image.liquid",
+   "size": "5461"
+  },
+  {
+   "filename": "blocks/link.liquid",
+   "size": "1630"
+  },
+  {
+   "filename": "blocks/logo.liquid",
+   "size": "3310"
+  },
+  {
+   "filename": "blocks/main-menu.liquid",
+   "size": "12581"
+  },
+  {
+   "filename": "blocks/overline.liquid",
+   "size": "1320"
+  },
+  {
+   "filename": "blocks/pagination.liquid",
+   "size": "5514"
+  },
+  {
+   "filename": "blocks/predictive-search.liquid",
+   "size": "1691"
+  },
+  {
+   "filename": "blocks/price.liquid",
+   "size": "7286"
+  },
+  {
+   "filename": "blocks/quantity-selector.liquid",
+   "size": "5770"
+  },
+  {
+   "filename": "blocks/richtext.liquid",
+   "size": "1016"
+  },
+  {
+   "filename": "blocks/text.liquid",
+   "size": "2090"
+  },
+  {
+   "filename": "blocks/variant-picker.liquid",
+   "size": "8294"
+  },
+  {
+   "filename": "blocks/video.liquid",
+   "size": "8607"
+  },
+  {
+   "filename": "config/settings_data.json",
+   "size": "383"
+  },
+  {
+   "filename": "config/settings_schema.json",
+   "size": "2451"
+  },
+  {
+   "filename": "config/styles.css",
+   "size": "36995"
+  },
+  {
+   "filename": "DESIGN.md",
+   "size": "14868"
+  },
+  {
+   "filename": "layout/password.liquid",
+   "size": "704"
+  },
+  {
+   "filename": "layout/theme.liquid",
+   "size": "26596"
+  },
+  {
+   "filename": "locales/ar.json",
+   "size": "9842"
+  },
+  {
+   "filename": "locales/ar.schema.json",
+   "size": "4284"
+  },
+  {
+   "filename": "locales/bg.json",
+   "size": "11032"
+  },
+  {
+   "filename": "locales/cs.json",
+   "size": "8634"
+  },
+  {
+   "filename": "locales/cs.schema.json",
+   "size": "4501"
+  },
+  {
+   "filename": "locales/da.json",
+   "size": "8175"
+  },
+  {
+   "filename": "locales/da.schema.json",
+   "size": "4400"
+  },
+  {
+   "filename": "locales/de.json",
+   "size": "8557"
+  },
+  {
+   "filename": "locales/de.schema.json",
+   "size": "4477"
+  },
+  {
+   "filename": "locales/el.json",
+   "size": "11398"
+  },
+  {
+   "filename": "locales/en.default.json",
+   "size": "7839"
+  },
+  {
+   "filename": "locales/en.default.schema.json",
+   "size": "4202"
+  },
+  {
+   "filename": "locales/es-ES.json",
+   "size": "8632"
+  },
+  {
+   "filename": "locales/es-ES.schema.json",
+   "size": "4570"
+  },
+  {
+   "filename": "locales/es.json",
+   "size": "8577"
+  },
+  {
+   "filename": "locales/es.schema.json",
+   "size": "4589"
+  },
+  {
+   "filename": "locales/fi.json",
+   "size": "8312"
+  },
+  {
+   "filename": "locales/fi.schema.json",
+   "size": "4460"
+  },
+  {
+   "filename": "locales/fr.json",
+   "size": "8630"
+  },
+  {
+   "filename": "locales/fr.schema.json",
+   "size": "4448"
+  },
+  {
+   "filename": "locales/he.json",
+   "size": "9113"
+  },
+  {
+   "filename": "locales/he.schema.json",
+   "size": "4254"
+  },
+  {
+   "filename": "locales/hr.json",
+   "size": "8299"
+  },
+  {
+   "filename": "locales/hu.json",
+   "size": "8644"
+  },
+  {
+   "filename": "locales/id.json",
+   "size": "8234"
+  },
+  {
+   "filename": "locales/it.json",
+   "size": "8361"
+  },
+  {
+   "filename": "locales/it.schema.json",
+   "size": "4563"
+  },
+  {
+   "filename": "locales/ja.json",
+   "size": "9561"
+  },
+  {
+   "filename": "locales/ja.schema.json",
+   "size": "4710"
+  },
+  {
+   "filename": "locales/ko.json",
+   "size": "8716"
+  },
+  {
+   "filename": "locales/ko.schema.json",
+   "size": "4490"
+  },
+  {
+   "filename": "locales/lt.json",
+   "size": "8639"
+  },
+  {
+   "filename": "locales/nb.json",
+   "size": "8104"
+  },
+  {
+   "filename": "locales/nl.json",
+   "size": "8437"
+  },
+  {
+   "filename": "locales/pl.json",
+   "size": "8375"
+  },
+  {
+   "filename": "locales/pl.schema.json",
+   "size": "4469"
+  },
+  {
+   "filename": "locales/pt-BR.json",
+   "size": "8466"
+  },
+  {
+   "filename": "locales/pt-BR.schema.json",
+   "size": "4496"
+  },
+  {
+   "filename": "locales/pt-PT.json",
+   "size": "8585"
+  },
+  {
+   "filename": "locales/pt-PT.schema.json",
+   "size": "4547"
+  },
+  {
+   "filename": "locales/ro.json",
+   "size": "8458"
+  },
+  {
+   "filename": "locales/ru.json",
+   "size": "10936"
+  },
+  {
+   "filename": "locales/sk.json",
+   "size": "8583"
+  },
+  {
+   "filename": "locales/sl.json",
+   "size": "8347"
+  },
+  {
+   "filename": "locales/sv.json",
+   "size": "8207"
+  },
+  {
+   "filename": "locales/sv.schema.json",
+   "size": "4341"
+  },
+  {
+   "filename": "locales/th.json",
+   "size": "12566"
+  },
+  {
+   "filename": "locales/th.schema.json",
+   "size": "6387"
+  },
+  {
+   "filename": "locales/tr.json",
+   "size": "8335"
+  },
+  {
+   "filename": "locales/tr.schema.json",
+   "size": "4417"
+  },
+  {
+   "filename": "locales/ur.json",
+   "size": "10003"
+  },
+  {
+   "filename": "locales/ur.schema.json",
+   "size": "4257"
+  },
+  {
+   "filename": "locales/vi.json",
+   "size": "9086"
+  },
+  {
+   "filename": "locales/zh-CN.json",
+   "size": "7930"
+  },
+  {
+   "filename": "locales/zh-CN.schema.json",
+   "size": "4187"
+  },
+  {
+   "filename": "locales/zh-TW.json",
+   "size": "7963"
+  },
+  {
+   "filename": "locales/zh-TW.schema.json",
+   "size": "4176"
+  },
+  {
+   "filename": "snippets/cart-discount-code.liquid",
+   "size": "2047"
+  },
+  {
+   "filename": "snippets/cart-discount-list.liquid",
+   "size": "1138"
+  },
+  {
+   "filename": "snippets/cart-drawer.liquid",
+   "size": "1318"
+  },
+  {
+   "filename": "snippets/cart-line-item.liquid",
+   "size": "11361"
+  },
+  {
+   "filename": "snippets/command-polyfill.liquid",
+   "size": "2030"
+  },
+  {
+   "filename": "snippets/drawer.liquid",
+   "size": "8461"
+  },
+  {
+   "filename": "snippets/filter-group.liquid",
+   "size": "4699"
+  },
+  {
+   "filename": "snippets/filter-value.liquid",
+   "size": "4180"
+  },
+  {
+   "filename": "snippets/filters.liquid",
+   "size": "8976"
+  },
+  {
+   "filename": "snippets/import-map.liquid",
+   "size": "1245"
+  },
+  {
+   "filename": "snippets/lcp-preload.liquid",
+   "size": "4619"
+  },
+  {
+   "filename": "snippets/localization-form.liquid",
+   "size": "9015"
+  },
+  {
+   "filename": "snippets/meta-tags.liquid",
+   "size": "7695"
+  },
+  {
+   "filename": "snippets/mobile-nav-drawer.liquid",
+   "size": "9119"
+  },
+  {
+   "filename": "snippets/notification-host.liquid",
+   "size": "867"
+  },
+  {
+   "filename": "snippets/placeholder-texture.liquid",
+   "size": "2281"
+  },
+  {
+   "filename": "snippets/skip-link.liquid",
+   "size": "876"
+  },
+  {
+   "filename": "snippets/sr-announcer.liquid",
+   "size": "700"
+  },
+  {
+   "filename": "snippets/standard-actions-config.liquid",
+   "size": "1999"
+  },
+  {
+   "filename": "snippets/swatch.liquid",
+   "size": "3496"
+  },
+  {
+   "filename": "snippets/theme-scripts.liquid",
+   "size": "859"
+  },
+  {
+   "filename": "snippets/theme-styles.liquid",
+   "size": "3181"
+  },
+  {
+   "filename": "templates/404.liquid",
+   "size": "3421"
+  },
+  {
+   "filename": "templates/article.liquid",
+   "size": "8394"
+  },
+  {
+   "filename": "templates/blog.liquid",
+   "size": "4564"
+  },
+  {
+   "filename": "templates/cart.liquid",
+   "size": "6922"
+  },
+  {
+   "filename": "templates/collection.liquid",
+   "size": "6480"
+  },
+  {
+   "filename": "templates/gift_card.liquid",
+   "size": "2436"
+  },
+  {
+   "filename": "templates/index.liquid",
+   "size": "6975"
+  },
+  {
+   "filename": "templates/list-collections.liquid",
+   "size": "3488"
+  },
+  {
+   "filename": "templates/page.contact.liquid",
+   "size": "6174"
+  },
+  {
+   "filename": "templates/page.liquid",
+   "size": "394"
+  },
+  {
+   "filename": "templates/password.liquid",
+   "size": "15621"
+  },
+  {
+   "filename": "templates/product.liquid",
+   "size": "15902"
+  },
+  {
+   "filename": "templates/search.liquid",
+   "size": "12814"
+  }
+ ]
+}

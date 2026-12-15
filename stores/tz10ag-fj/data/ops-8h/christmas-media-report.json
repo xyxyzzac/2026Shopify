@@ -1,0 +1,70 @@
+{
+ "title": "Custom LED Car Display",
+ "templateSuffix": "christmas",
+ "mediaCount": 9,
+ "firstMedia": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-2026-10-5-23-39-43.png?v=1794037049",
+ "firstMediaName": "ChatGPT-2026-10-5-23-39-43.png?v=1794037049",
+ "mediaNames": [
+  "ChatGPT-2026-10-5-23-39-43.png?v=1794037049 1254x1254",
+  "ChatGPT-Image-Sep-29-2026-03-44-46-PM.png?v=1794037050 1254x1254",
+  "ChatGPT-Image-Sep-29-2026-03-44-52-PM.png?v=1794037049 1254x1254",
+  "ChatGPT-Image-Sep-29-2026-03-44-58-PM.png?v=1794037049 1254x1254",
+  "ChatGPT-Image-Sep-29-2026-03-45-05-PM.png?v=1794037049 1254x1254",
+  "ChatGPT-Image-Sep-29-2026-09-42-45-PM.png?v=1794037049 1254x1254",
+  "ChatGPT-Image-Sep-29-2026-03-45-23-PM.png?v=1794037049 1254x1254",
+  "ChatGPT-Image-Sep-28-2026-10-41-05-PM.png?v=1794037050 1254x1254",
+  "ChatGPT-Image-Sep-29-2026-01-37-39-AM.png?v=1794037049 1254x1254"
+ ],
+ "descChars": 8735,
+ "cdnLinks": 7,
+ "imgTags": 7,
+ "myshopline": 0,
+ "buvoraq": 0,
+ "localGallery": [
+  {
+   "file": "gallery-01.png",
+   "bytes": 2300709,
+   "sha16": "9029e98e5dee659d"
+  },
+  {
+   "file": "gallery-02.png",
+   "bytes": 2013529,
+   "sha16": "da94ef386470068b"
+  },
+  {
+   "file": "gallery-03.png",
+   "bytes": 1654400,
+   "sha16": "d2e95458d0fc32ba"
+  },
+  {
+   "file": "gallery-04.png",
+   "bytes": 2153918,
+   "sha16": "177003cdeba3b8ac"
+  },
+  {
+   "file": "gallery-05.png",
+   "bytes": 2299009,
+   "sha16": "fa74aaf9eb787383"
+  },
+  {
+   "file": "gallery-06.png",
+   "bytes": 2097687,
+   "sha16": "34dae7360c16f049"
+  },
+  {
+   "file": "gallery-07.png",
+   "bytes": 1935132,
+   "sha16": "a486db48126f1402"
+  },
+  {
+   "file": "gallery-08.png",
+   "bytes": 2293707,
+   "sha16": "4c600cce527c5817"
+  },
+  {
+   "file": "gallery-09.png",
+   "bytes": 1546615,
+   "sha16": "085ca1e57aa5815b"
+  }
+ ]
+}

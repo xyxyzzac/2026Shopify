@@ -1,0 +1,199 @@
+{
+  "at": "2026-11-28T13:41:18.537Z",
+  "revert": {
+    "gmxRed": {
+      "userErrors": [],
+      "sentChars": 2199,
+      "sentSha8": "01166232"
+    },
+    "gmxOrange": {
+      "userErrors": [],
+      "sentChars": 2199,
+      "sentSha8": "01166232"
+    },
+    "wcRed": {
+      "userErrors": [],
+      "sentChars": 2199,
+      "sentSha8": "01166232"
+    },
+    "wcOrange": {
+      "userErrors": [],
+      "sentChars": 2199,
+      "sentSha8": "01166232"
+    }
+  },
+  "verify": {
+    "gmxRed": {
+      "mediaThumb": "2199/01166232",
+      "mainProduct": "10628/878f3ca8",
+      "cardProduct1": "6535/edecaa55",
+      "productCardCss": "57568/bc3e41e4 bclassRules=0",
+      "settings": "18104/751bbb19"
+    },
+    "gmxOrange": {
+      "mediaThumb": "2199/01166232",
+      "mainProduct": "10628/878f3ca8",
+      "cardProduct1": "6535/edecaa55",
+      "productCardCss": "57568/bc3e41e4 bclassRules=0",
+      "settings": "18104/c45a7d64"
+    },
+    "wcRed": {
+      "mediaThumb": "2199/01166232",
+      "mainProduct": "10060/8796b318",
+      "cardProduct1": "6535/edecaa55",
+      "productCardCss": "57568/bc3e41e4 bclassRules=0",
+      "settings": "18263/4110ab01"
+    },
+    "wcOrange": {
+      "mediaThumb": "2199/01166232",
+      "mainProduct": "10060/8796b318",
+      "cardProduct1": "6535/edecaa55",
+      "productCardCss": "57568/bc3e41e4 bclassRules=0",
+      "settings": "18263/f9f6bab8"
+    },
+    "gmxMain": {
+      "mediaThumb": "2199/01166232",
+      "mainProduct": "10628/878f3ca8",
+      "cardProduct1": "6664/91c5566c",
+      "productCardCss": "56376/f1369c12 bclassRules=0",
+      "settings": "18011/f6c50986"
+    },
+    "wcMain": {
+      "mediaThumb": "2199/01166232",
+      "mainProduct": "10060/8796b318",
+      "cardProduct1": "6664/91c5566c",
+      "productCardCss": "56376/f1369c12 bclassRules=0",
+      "settings": "18170/e6f62162"
+    }
+  },
+  "reconcile": {
+    "gmxRed": {
+      "copyCount": 467,
+      "mainCount": 467,
+      "missing": [],
+      "extra": [],
+      "changed": [
+        "assets/hdt-product-card.scss.css",
+        "config/settings_data.json",
+        "snippets/card-product1.liquid",
+        "snippets/card-product10.liquid",
+        "snippets/card-product11.liquid",
+        "snippets/card-product2.liquid",
+        "snippets/card-product3.liquid",
+        "snippets/card-product4.liquid",
+        "snippets/card-product5.liquid",
+        "snippets/card-product6.liquid",
+        "snippets/card-product7.liquid",
+        "snippets/card-product8.liquid",
+        "snippets/card-product9.liquid"
+      ],
+      "changedCount": 13,
+      "zeroByte": [
+        "assets/hdt-section-password.css",
+        "snippets/hdt-pr-single-rating.liquid",
+        "snippets/hdt-pr-single-review.liquid"
+      ]
+    },
+    "gmxOrange": {
+      "copyCount": 467,
+      "mainCount": 467,
+      "missing": [],
+      "extra": [],
+      "changed": [
+        "assets/hdt-product-card.scss.css",
+        "config/settings_data.json",
+        "snippets/card-product1.liquid",
+        "snippets/card-product10.liquid",
+        "snippets/card-product11.liquid",
+        "snippets/card-product2.liquid",
+        "snippets/card-product3.liquid",
+        "snippets/card-product4.liquid",
+        "snippets/card-product5.liquid",
+        "snippets/card-product6.liquid",
+        "snippets/card-product7.liquid",
+        "snippets/card-product8.liquid",
+        "snippets/card-product9.liquid"
+      ],
+      "changedCount": 13,
+      "zeroByte": [
+        "assets/hdt-section-password.css",
+        "snippets/hdt-pr-single-rating.liquid",
+        "snippets/hdt-pr-single-review.liquid"
+      ]
+    },
+    "wcRed": {
+      "copyCount": 458,
+      "mainCount": 458,
+      "missing": [],
+      "extra": [],
+      "changed": [
+        "assets/hdt-product-card.scss.css",
+        "config/settings_data.json",
+        "snippets/card-product1.liquid",
+        "snippets/card-product10.liquid",
+        "snippets/card-product11.liquid",
+        "snippets/card-product2.liquid",
+        "snippets/card-product3.liquid",
+        "snippets/card-product4.liquid",
+        "snippets/card-product5.liquid",
+        "snippets/card-product6.liquid",
+        "snippets/card-product7.liquid",
+        "snippets/card-product8.liquid",
+        "snippets/card-product9.liquid"
+      ],
+      "changedCount": 13,
+      "zeroByte": [
+        "assets/hdt-section-password.css",
+        "snippets/hdt-pr-single-rating.liquid",
+        "snippets/hdt-pr-single-review.liquid"
+      ]
+    },
+    "wcOrange": {
+      "copyCount": 458,
+      "mainCount": 458,
+      "missing": [],
+      "extra": [],
+      "changed": [
+        "assets/hdt-product-card.scss.css",
+        "config/settings_data.json",
+        "snippets/card-product1.liquid",
+        "snippets/card-product10.liquid",
+        "snippets/card-product11.liquid",
+        "snippets/card-product2.liquid",
+        "snippets/card-product3.liquid",
+        "snippets/card-product4.liquid",
+        "snippets/card-product5.liquid",
+        "snippets/card-product6.liquid",
+        "snippets/card-product7.liquid",
+        "snippets/card-product8.liquid",
+        "snippets/card-product9.liquid"
+      ],
+      "changedCount": 13,
+      "zeroByte": [
+        "assets/hdt-section-password.css",
+        "snippets/hdt-pr-single-rating.liquid",
+        "snippets/hdt-pr-single-review.liquid"
+      ]
+    },
+    "gmxMain": {
+      "count": 467,
+      "zeroByte": [
+        "assets/hdt-section-password.css",
+        "snippets/hdt-pr-single-rating.liquid",
+        "snippets/hdt-pr-single-review.liquid"
+      ]
+    },
+    "wcMain": {
+      "count": 458,
+      "zeroByte": [
+        "assets/hdt-section-password.css",
+        "snippets/hdt-pr-single-rating.liquid",
+        "snippets/hdt-pr-single-review.liquid"
+      ]
+    }
+  },
+  "mainSource": {
+    "gmx": "2199/01166232",
+    "wc": "2199/01166232"
+  }
+}

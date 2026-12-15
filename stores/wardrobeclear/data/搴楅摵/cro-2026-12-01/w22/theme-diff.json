@@ -1,0 +1,4185 @@
+{
+  "copy": "190861705449",
+  "main": "190777622761",
+  "total": 462,
+  "rows": [
+    {
+      "key": "assets/base.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "eb7c0f8f8a139ed62917335df519c76e563d2262c1e55fff18837feb440d0495",
+      "mainSha": "eb7c0f8f8a139ed62917335df519c76e563d2262c1e55fff18837feb440d0495",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/categories-section.min.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "443066cd7c4fc51c9c87db58b8b6f17962357eecb228d37bdc603352ad9f5ac3",
+      "mainSha": "443066cd7c4fc51c9c87db58b8b6f17962357eecb228d37bdc603352ad9f5ac3",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/cursor-close.svg",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9a3edcdb4125dc71957cac21271c31e35da3220e3eff312939b353bf2704aabe",
+      "mainSha": "9a3edcdb4125dc71957cac21271c31e35da3220e3eff312939b353bf2704aabe",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/cursor-zoom-in.svg",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "a2a83fb11d779062282d67a9ffd87f914c24549488c52de520e76218aa8735b1",
+      "mainSha": "a2a83fb11d779062282d67a9ffd87f914c24549488c52de520e76218aa8735b1",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/custom.js",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "47ce81dfc0eb9f12e7de9537f872eb5157ca260e81999ac31853815c663fd1fc",
+      "mainSha": "47ce81dfc0eb9f12e7de9537f872eb5157ca260e81999ac31853815c663fd1fc",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/customer.min.js",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f0a848cbd3f8658965d8fa70ae0ea68518a23a81f3ac7e9148ae0cf74e62f514",
+      "mainSha": "f0a848cbd3f8658965d8fa70ae0ea68518a23a81f3ac7e9148ae0cf74e62f514",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/day.js",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f69671aa4381833d649ff50372102324cb0ed17ace4a8a64d6dc7b891f53c0d3",
+      "mainSha": "f69671aa4381833d649ff50372102324cb0ed17ace4a8a64d6dc7b891f53c0d3",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/day.min.js",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "64d34f81ccd08338a20296aafab2af155e5ad26af45dd84b0712cbe52f334ad2",
+      "mainSha": "64d34f81ccd08338a20296aafab2af155e5ad26af45dd84b0712cbe52f334ad2",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/ecomposer.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "32cd3eb47b1a55f153cc325571e39c9259fcb1c428ce984355c25caff908ca7f",
+      "mainSha": "32cd3eb47b1a55f153cc325571e39c9259fcb1c428ce984355c25caff908ca7f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/es-photoswipe.min.js",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "1574fefae3c9ef3831b1ef103e82d137aecf7ad09cf520d77395323d393511ca",
+      "mainSha": "1574fefae3c9ef3831b1ef103e82d137aecf7ad09cf520d77395323d393511ca",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/facets.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "3b10a40c58c9cb24d45b6bf3a80f0fd76c18a4401acd055d774fde8f2459dc05",
+      "mainSha": "3b10a40c58c9cb24d45b6bf3a80f0fd76c18a4401acd055d774fde8f2459dc05",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/facets.min.js",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "478328d64ee47f4791d7c80759905f2bf6e059b0d38634a1c905fbf880661928",
+      "mainSha": "478328d64ee47f4791d7c80759905f2bf6e059b0d38634a1c905fbf880661928",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/global.min.js",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "8e81830d1560c79760d2898341e7aaf6fd969e62ba4138570c2c8ce9c481b68d",
+      "mainSha": "8e81830d1560c79760d2898341e7aaf6fd969e62ba4138570c2c8ce9c481b68d",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-accordion.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "318cd6a96b04fe583dca24a55f70e56b1c915ed433db327eb3013d46d536cb8d",
+      "mainSha": "318cd6a96b04fe583dca24a55f70e56b1c915ed433db327eb3013d46d536cb8d",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-announcement-bar.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "faeb5ff25789b10355cc8329353ce72cd3cf761668486ff849afe4a8a1cdba3c",
+      "mainSha": "faeb5ff25789b10355cc8329353ce72cd3cf761668486ff849afe4a8a1cdba3c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-banner.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9aa071b11d393ac5e4eb4e954e6d9ab8e519fe3a69836b2601725dbc7560aa94",
+      "mainSha": "9aa071b11d393ac5e4eb4e954e6d9ab8e519fe3a69836b2601725dbc7560aa94",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-blog-post.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ec51462b692fff00437ab621c978f437f5b279143961c1ca3e03a2291a564595",
+      "mainSha": "ec51462b692fff00437ab621c978f437f5b279143961c1ca3e03a2291a564595",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-bundle-product.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9717022a5de9ccdd8173905765b0ca9fe1709b766e68b165ea800d6efea38eb7",
+      "mainSha": "9717022a5de9ccdd8173905765b0ca9fe1709b766e68b165ea800d6efea38eb7",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-cart-drawer.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f6c044cd4f1cf6ca21e372f3f46b4f4374f4faee44b480a5c378a8e9c706190c",
+      "mainSha": "f6c044cd4f1cf6ca21e372f3f46b4f4374f4faee44b480a5c378a8e9c706190c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-collections-list.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "5dd5f3bf881fd0659da509c2b5ec1053a426acc55955216ec1ee4ce5c1d9c45d",
+      "mainSha": "5dd5f3bf881fd0659da509c2b5ec1053a426acc55955216ec1ee4ce5c1d9c45d",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-compare.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ceeb1157d5faf16bad5446d6bdc25c8377b5a3255a300df68dc8beadde216986",
+      "mainSha": "ceeb1157d5faf16bad5446d6bdc25c8377b5a3255a300df68dc8beadde216986",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-contact.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "47b1b01fc5997e7731df3b141cddac1a7bd4e2e6bf4c09b819bbefa1829c5511",
+      "mainSha": "47b1b01fc5997e7731df3b141cddac1a7bd4e2e6bf4c09b819bbefa1829c5511",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-countdown.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "8c3824c0c013125698721f0be893e8932fa081668d5d430e33be6fc82ef7d02a",
+      "mainSha": "8c3824c0c013125698721f0be893e8932fa081668d5d430e33be6fc82ef7d02a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-currencies.js",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b4691d5d739e76d757509ca89b2e2d456153a0b53412465b15c3c63437ee6e81",
+      "mainSha": "b4691d5d739e76d757509ca89b2e2d456153a0b53412465b15c3c63437ee6e81",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-customer.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d5f8177b3e05f95e47c558f2f7648111553b2ebb1787317f7db1913d7938b313",
+      "mainSha": "d5f8177b3e05f95e47c558f2f7648111553b2ebb1787317f7db1913d7938b313",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-exit-popup.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "8fedcab1b3ed51317c353cca4f2dbff241ce35b753e9ce47f04b1c6ddcb76c32",
+      "mainSha": "8fedcab1b3ed51317c353cca4f2dbff241ce35b753e9ce47f04b1c6ddcb76c32",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-hero.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ab4b0a44531cab78ca44d5a1929e7bc8ff4d1c04b955cc373242bba2988a4518",
+      "mainSha": "ab4b0a44531cab78ca44d5a1929e7bc8ff4d1c04b955cc373242bba2988a4518",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-icon-box.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9e9a74a9be44f8d41fb4d7308d71343b7b4d908f4a1dab05ac3abdd0283ae336",
+      "mainSha": "9e9a74a9be44f8d41fb4d7308d71343b7b4d908f4a1dab05ac3abdd0283ae336",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-icon-social.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "92dc68ff39455105562a0992375f2a8fcd832a949d5c349b5e437934a3ac2275",
+      "mainSha": "92dc68ff39455105562a0992375f2a8fcd832a949d5c349b5e437934a3ac2275",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-image-with-text.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9ce0d421e1f111a61b8f3a6040441e9a98f4ec546c127ee5f5599a685743121f",
+      "mainSha": "9ce0d421e1f111a61b8f3a6040441e9a98f4ec546c127ee5f5599a685743121f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-list-categories.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "471f00b3f50d14274d149e19491dd347bfde2639806f83cd48ca6b4ac3894df9",
+      "mainSha": "471f00b3f50d14274d149e19491dd347bfde2639806f83cd48ca6b4ac3894df9",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-lookbook-products.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "68e397b862a94677dc440ab6bf2a84abd0c44683cb6815017f07870b90cf7a17",
+      "mainSha": "68e397b862a94677dc440ab6bf2a84abd0c44683cb6815017f07870b90cf7a17",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-lookbook.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f72eb33f541227f2d9b362c679d1a352cb7fcabc2b11a258938f4c32b2e7c62a",
+      "mainSha": "f72eb33f541227f2d9b362c679d1a352cb7fcabc2b11a258938f4c32b2e7c62a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-main-article.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b46bd6dc42d33c055377b7fd73e05e48815cb1a589e660ebbdd7038025c7f937",
+      "mainSha": "b46bd6dc42d33c055377b7fd73e05e48815cb1a589e660ebbdd7038025c7f937",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-main-blog.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "bbddda68e2eefa27701b49d91774c092814c0aafdd70a080b53fccbe9ccbb7cc",
+      "mainSha": "bbddda68e2eefa27701b49d91774c092814c0aafdd70a080b53fccbe9ccbb7cc",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-main-cart.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f121640c17aabda2ec61e252782b339d4ce0e89f3c175ac2e0e1055c78004301",
+      "mainSha": "f121640c17aabda2ec61e252782b339d4ce0e89f3c175ac2e0e1055c78004301",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-main-collection.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "a5fb6cca5bb295f67033a5805406b2bb2b7d17d7bbf04f4983566de2e0a1861c",
+      "mainSha": "a5fb6cca5bb295f67033a5805406b2bb2b7d17d7bbf04f4983566de2e0a1861c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-main-compare.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d647ba1ce5beb57d44b374b8497190d942cb05a1dbcfbd8dbcafdff300c9a937",
+      "mainSha": "d647ba1ce5beb57d44b374b8497190d942cb05a1dbcfbd8dbcafdff300c9a937",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-newsletter-popup.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "18c52b035285b2f29217035f47fe1babf84622271e724853612e6d746e8b4462",
+      "mainSha": "18c52b035285b2f29217035f47fe1babf84622271e724853612e6d746e8b4462",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-pagination.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4d8dac086082c5de65fd526ffd10ee692ad7d14a6e59b9fd0138c4573c903717",
+      "mainSha": "4d8dac086082c5de65fd526ffd10ee692ad7d14a6e59b9fd0138c4573c903717",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-pickup-availability.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "2e0333ecb45f4ee1c617d588ecb9390b5c1de5779b06261ce800c0d51c4f7333",
+      "mainSha": "2e0333ecb45f4ee1c617d588ecb9390b5c1de5779b06261ce800c0d51c4f7333",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-policy.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e69ad3e0efb1381344f5cfe91de40851ea72eac554c9b4ea53de8b757fd2e24a",
+      "mainSha": "e69ad3e0efb1381344f5cfe91de40851ea72eac554c9b4ea53de8b757fd2e24a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-price-tables.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "bebb60da88cadede03234dd111736612c914c125a01a6c6871eb26e28b3dede3",
+      "mainSha": "bebb60da88cadede03234dd111736612c914c125a01a6c6871eb26e28b3dede3",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-product-card.scss.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f1369c12be5c79c887feb48699c0c29a7e53e5d459f7c70a16895166cd430663",
+      "mainSha": "f1369c12be5c79c887feb48699c0c29a7e53e5d459f7c70a16895166cd430663",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-product-tabs.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "3a53bc63cccfb71ac792d3be72ee3ab117c54b2b50bac16e320e5da6f668720a",
+      "mainSha": "3a53bc63cccfb71ac792d3be72ee3ab117c54b2b50bac16e320e5da6f668720a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-quick-order-list.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e9d81ad8bcb6e0ade60a4010b27d5d3dc70d797e82fc334076e6934be600d793",
+      "mainSha": "e9d81ad8bcb6e0ade60a4010b27d5d3dc70d797e82fc334076e6934be600d793",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-search-form.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9f225cf967e3399d3127b66a6bbcab73ebd1fccf0ea9de17e7ce9a1c849330e4",
+      "mainSha": "9f225cf967e3399d3127b66a6bbcab73ebd1fccf0ea9de17e7ce9a1c849330e4",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-section-password.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mainSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-slideshow.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "db3c52e3030f904c3b9f9b19932e843976063ea9ccb47aecc6b9f5df7f692e6d",
+      "mainSha": "db3c52e3030f904c3b9f9b19932e843976063ea9ccb47aecc6b9f5df7f692e6d",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-sticky-atc.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ef2dc805d654c579af4dc4e905ed24e0389f9f8c7794ad0eaa3a99bab8ae5609",
+      "mainSha": "ef2dc805d654c579af4dc4e905ed24e0389f9f8c7794ad0eaa3a99bab8ae5609",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-tabs-collections.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4931eeae96057dcb3b1817ca02aa8269208cb42990131ab2a9eb879d9b75b7cd",
+      "mainSha": "4931eeae96057dcb3b1817ca02aa8269208cb42990131ab2a9eb879d9b75b7cd",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-top-bar.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ffc4cf987bc064a83e817ed5feb09ec73c5a0d6552cf6476e864d1597a3152ac",
+      "mainSha": "ffc4cf987bc064a83e817ed5feb09ec73c5a0d6552cf6476e864d1597a3152ac",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/hdt-widget.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "06e1c2c61f8b31b68bbc1a323fce0f7338ef0b1780b7a1aaee1d8ce51c4322a4",
+      "mainSha": "06e1c2c61f8b31b68bbc1a323fce0f7338ef0b1780b7a1aaee1d8ce51c4322a4",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/heading.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "718ba439e072dcdd28ab0a9dc332ceaab2030336fd95424eaad06cacf65e9ee3",
+      "mainSha": "718ba439e072dcdd28ab0a9dc332ceaab2030336fd95424eaad06cacf65e9ee3",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/importmap.min.js",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "2ddc2a4a4011591f2f1eaad135f981e2ed155d411251e30922435e10a38841b3",
+      "mainSha": "2ddc2a4a4011591f2f1eaad135f981e2ed155d411251e30922435e10a38841b3",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/newsletter.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d2655eaf06eb82c5ae4e105eb684410fabb362b0f2eed8732436f2639fe53879",
+      "mainSha": "d2655eaf06eb82c5ae4e105eb684410fabb362b0f2eed8732436f2639fe53879",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/ops-cro.css",
+      "inCopy": true,
+      "inMain": false,
+      "copySha": "3413014e9e0ed983b6e9e6c6c462ad8fd5408a5461f6d71b53f8dffd28f7c76a",
+      "mainSha": null,
+      "same": false,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/ops-cro.js",
+      "inCopy": true,
+      "inMain": false,
+      "copySha": "48edf6b4cb3d151b2b1f2bf14eda3160187e8be9e3cf9e2b4b1bc9ef2dc2bced",
+      "mainSha": null,
+      "same": false,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/testimonials.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9d0e0e1efb4882c326bd8138528a42869a9c8effae4347e07f0e5b655c15ade9",
+      "mainSha": "9d0e0e1efb4882c326bd8138528a42869a9c8effae4347e07f0e5b655c15ade9",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/theme.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "91564ef87667686d514eb0de5deac18e66716fd938428d79e60aa4f563eb6024",
+      "mainSha": "91564ef87667686d514eb0de5deac18e66716fd938428d79e60aa4f563eb6024",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/top-head.css",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d2f3cd10ae437e55edda3f2636f75b5823acf6aac914bc1fdd38e79deb8dee94",
+      "mainSha": "d2f3cd10ae437e55edda3f2636f75b5823acf6aac914bc1fdd38e79deb8dee94",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "assets/vendor.min.js",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0224d08a6b20dfc70c6ac483bacbe5d29c6908120286392651bbf2074d1e86a0",
+      "mainSha": "0224d08a6b20dfc70c6ac483bacbe5d29c6908120286392651bbf2074d1e86a0",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_agree.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "af51cf2a68469122032775012d88945d9a8b63361c2e6b897c6c7e10c6883090",
+      "mainSha": "af51cf2a68469122032775012d88945d9a8b63361c2e6b897c6c7e10c6883090",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_article-comments.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "088190a24d11a870d6eddd1f80297906d591517616c3e12da24e2ccacafbeae2",
+      "mainSha": "088190a24d11a870d6eddd1f80297906d591517616c3e12da24e2ccacafbeae2",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_article-content.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b9585d1eadafed5b253ecc2d02ed3e7ee4e45f2ce678a5926ddcaab101fdc720",
+      "mainSha": "b9585d1eadafed5b253ecc2d02ed3e7ee4e45f2ce678a5926ddcaab101fdc720",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_article-image.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "795507ca89c4154aef766de147b7da3917f0fc98d9b190d15513c254a40d4b3b",
+      "mainSha": "795507ca89c4154aef766de147b7da3917f0fc98d9b190d15513c254a40d4b3b",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_article-navigation.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d1190e99eb1e88041eaa4e6efad14479fdc0b47df7e84eba8ebbca8cb22a11ae",
+      "mainSha": "d1190e99eb1e88041eaa4e6efad14479fdc0b47df7e84eba8ebbca8cb22a11ae",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_article-related.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f67c49a8a3f6214f4df15e9e9da06f53bb44a1fa717c109d6bffe620026557db",
+      "mainSha": "f67c49a8a3f6214f4df15e9e9da06f53bb44a1fa717c109d6bffe620026557db",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_article-tag-shares.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b586a2a37625247b59fd977519dd6c262c73f331d8d54682b776901b8766a7f9",
+      "mainSha": "b586a2a37625247b59fd977519dd6c262c73f331d8d54682b776901b8766a7f9",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_article-title.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "51a79f6d8eecd0fb056bca3da9085d09e911154da1957c84e935429b9e399bb6",
+      "mainSha": "51a79f6d8eecd0fb056bca3da9085d09e911154da1957c84e935429b9e399bb6",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_banner_item_column.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "97547be1df0c5f52a2888486d5c20cb28d03e28bb5bab22833437b2b21364fec",
+      "mainSha": "97547be1df0c5f52a2888486d5c20cb28d03e28bb5bab22833437b2b21364fec",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_banner_item_split.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "93a2e93c26d2c8e8088ad45f2f71137aed3db5cf1fe2a3ab0e9120b8a7de7cb6",
+      "mainSha": "93a2e93c26d2c8e8088ad45f2f71137aed3db5cf1fe2a3ab0e9120b8a7de7cb6",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_banner-item.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "581de535b74069b5d860e79d2edb77ec2dfcef12e76ee607c1c0dff4ce00eb9c",
+      "mainSha": "581de535b74069b5d860e79d2edb77ec2dfcef12e76ee607c1c0dff4ce00eb9c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_cart_line.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d1c0cf758703822e508d6cb06d3c02c7fa1f5288ddf7f9fb439518020b01b4cf",
+      "mainSha": "d1c0cf758703822e508d6cb06d3c02c7fa1f5288ddf7f9fb439518020b01b4cf",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_category.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d55abafe0b9d27ba5b8d0d8dba5a0530f849bf3bf37eaf72d608d7a3764accb9",
+      "mainSha": "d55abafe0b9d27ba5b8d0d8dba5a0530f849bf3bf37eaf72d608d7a3764accb9",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_collection_heading.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "81d22d216a41e44fe21ef9b83d83349fa27d674bd8f53c5a156cc3b3b34b8fdf",
+      "mainSha": "81d22d216a41e44fe21ef9b83d83349fa27d674bd8f53c5a156cc3b3b34b8fdf",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_collection_item_manual.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "1589e189309720bd21974c1bee80cfbf38ba7f70ca6aa4dc42fa1303cd83e8b7",
+      "mainSha": "1589e189309720bd21974c1bee80cfbf38ba7f70ca6aa4dc42fa1303cd83e8b7",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_compare_color.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9769b9764617a1dffc99ae8d4650d55310d04eb7bee99416c73f1ff7abb9fb86",
+      "mainSha": "9769b9764617a1dffc99ae8d4650d55310d04eb7bee99416c73f1ff7abb9fb86",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_countdown.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "079936593c738b390fc71f09bbef7f806252eba3f0378e1a61022031a2e4413e",
+      "mainSha": "079936593c738b390fc71f09bbef7f806252eba3f0378e1a61022031a2e4413e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_currency.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "a01b4f58943ebb375f4475d472589d330440d460fa599b535e1fbe59e7bd8636",
+      "mainSha": "a01b4f58943ebb375f4475d472589d330440d460fa599b535e1fbe59e7bd8636",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_custom-liquid.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b58f36df7a9baab4705fc11558d1282dce88cb874e12801f3149fbc146fb3fe5",
+      "mainSha": "b58f36df7a9baab4705fc11558d1282dce88cb874e12801f3149fbc146fb3fe5",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_delivery_return.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0b957f7f0817d37b0c41b8be137e8419f32478cc18e9b5b455ef975c561e711f",
+      "mainSha": "0b957f7f0817d37b0c41b8be137e8419f32478cc18e9b5b455ef975c561e711f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_gallery_item.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "29c0d2c80f308222e7cd8606d9242bf4da5fcfd18eb961566fcb9e3a2f9a53d3",
+      "mainSha": "29c0d2c80f308222e7cd8606d9242bf4da5fcfd18eb961566fcb9e3a2f9a53d3",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_group-product-tab.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "42df81cf04693bc1ffd8c799bd7e5aceaff1e36533df4ac38e8ed0a3a685541f",
+      "mainSha": "42df81cf04693bc1ffd8c799bd7e5aceaff1e36533df4ac38e8ed0a3a685541f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_group-product.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "bc62209090214751c121c3b43e253812774000d42dde35dc01018507d35a56a7",
+      "mainSha": "bc62209090214751c121c3b43e253812774000d42dde35dc01018507d35a56a7",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_heading_slider_button.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "18b66d5beb01299d00ab27cd7b6ea1f3f2bd72c55a1a1df6c4b13a4baa2248c9",
+      "mainSha": "18b66d5beb01299d00ab27cd7b6ea1f3f2bd72c55a1a1df6c4b13a4baa2248c9",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_icon_block.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0863823236c920223d58d794e463771f1c986bed9e6ab4cd203f3e9dc420e8e6",
+      "mainSha": "0863823236c920223d58d794e463771f1c986bed9e6ab4cd203f3e9dc420e8e6",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_icon.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4ac63c31fadb24a9c9108386ac6d5019afed1d81045abbe47e205253a054717e",
+      "mainSha": "4ac63c31fadb24a9c9108386ac6d5019afed1d81045abbe47e205253a054717e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_image-gallery_manual.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": null,
+      "mainSha": "ee9e0e9ab9043a2023d1f3bad581613cd4e4e364a22a143e92fb6e4832b674cb",
+      "same": false,
+      "copyStatus": "retry-exhausted"
+    },
+    {
+      "key": "blocks/_image-masonry.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "1a922d1dff68bb67dc4489501ef360b15016ecdfb6947110b1298af067d2127e",
+      "mainSha": "1a922d1dff68bb67dc4489501ef360b15016ecdfb6947110b1298af067d2127e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_image-text-col.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "c448d38fcf1ca4fdf39ea4744662c6509145ff93b794a987b785166e7c1dc0bf",
+      "mainSha": "c448d38fcf1ca4fdf39ea4744662c6509145ff93b794a987b785166e7c1dc0bf",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_image-text-column.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "1af5980b6f1d078d88ebc194a98d4e9373186389598430b740b9d680a60886bd",
+      "mainSha": "1af5980b6f1d078d88ebc194a98d4e9373186389598430b740b9d680a60886bd",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_image.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "2287e770d8a22b05c4448f7dbda81979df5f0390e949166f4111d6c9525cc1cd",
+      "mainSha": "2287e770d8a22b05c4448f7dbda81979df5f0390e949166f4111d6c9525cc1cd",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_img_trust.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "573cf7498cac84072fac020d4234001d74cd212dceaa0d660bad93d99a582bff",
+      "mainSha": "573cf7498cac84072fac020d4234001d74cd212dceaa0d660bad93d99a582bff",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_incoming-mess.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "76d5bd95d5664797a556fa107a8549a6d6666693e64aa08e4fff6852b8978920",
+      "mainSha": "76d5bd95d5664797a556fa107a8549a6d6666693e64aa08e4fff6852b8978920",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_item-masonry.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "881a780bba9bead23c44b265701100c9bd9100d4d5b87e153e17be5ce6e04d07",
+      "mainSha": "881a780bba9bead23c44b265701100c9bd9100d4d5b87e153e17be5ce6e04d07",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_load-more.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "594a79cf52513a114b60e3099b7122de8a16187bc22014cfbf6f93dbe1abd757",
+      "mainSha": "594a79cf52513a114b60e3099b7122de8a16187bc22014cfbf6f93dbe1abd757",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_logo-item.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4394ec97f2d0821dd2aa899e1e83aa23b66b29c70c95c7341ee243ed9c62896e",
+      "mainSha": "4394ec97f2d0821dd2aa899e1e83aa23b66b29c70c95c7341ee243ed9c62896e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_lookbook.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "2c44b9c49575d69aa1cf5375b34f50d0f9ad823928ed4f7ef7996e2506aa5784",
+      "mainSha": "2c44b9c49575d69aa1cf5375b34f50d0f9ad823928ed4f7ef7996e2506aa5784",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_media.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "cd6502c65347a317e07c02d832c075962abc374beb668a35557179e02eb2e0d6",
+      "mainSha": "cd6502c65347a317e07c02d832c075962abc374beb668a35557179e02eb2e0d6",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_menu.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "3a9504708e07c198a2ac60ab9bd71f2829593e139782d9dd80ac28b3b404af3a",
+      "mainSha": "3a9504708e07c198a2ac60ab9bd71f2829593e139782d9dd80ac28b3b404af3a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_multi_column_2.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "8c79e43c69fb2b732db685cd5316ac82cb0000d1070bccf9b2ea0df7fa8545da",
+      "mainSha": "8c79e43c69fb2b732db685cd5316ac82cb0000d1070bccf9b2ea0df7fa8545da",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_multi_column.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "8a2a6b9f73d315911e4e3c3e9536b6ad75bca8acd33bf854f5460192df8d9b34",
+      "mainSha": "8a2a6b9f73d315911e4e3c3e9536b6ad75bca8acd33bf854f5460192df8d9b34",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_multi_row_2.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "5149ce86b88cf995e029922592ea0878be5c71f687442de2b492c55e4e05a464",
+      "mainSha": "5149ce86b88cf995e029922592ea0878be5c71f687442de2b492c55e4e05a464",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_multi_row.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "c352ef03ddfd6dcdb9fa35d57020ffb2139e9fef4eeb84541cf76c48430f1637",
+      "mainSha": "c352ef03ddfd6dcdb9fa35d57020ffb2139e9fef4eeb84541cf76c48430f1637",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_newsletter_2.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "2934d8425c10b5ec3d27e307e137e83ab2f66354738308b46fa038afb08cbeba",
+      "mainSha": "2934d8425c10b5ec3d27e307e137e83ab2f66354738308b46fa038afb08cbeba",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_newsletter.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9eab7380e21a14b98d73b5dd7aef8aa1e75994a4760813dabb834cdc7fea7bb5",
+      "mainSha": "9eab7380e21a14b98d73b5dd7aef8aa1e75994a4760813dabb834cdc7fea7bb5",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_payment_icons.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4a0f96c718c6f74bd2067a34e77fbb24df0eaa9849dc136e9784b0562eaa0cf2",
+      "mainSha": "4a0f96c718c6f74bd2067a34e77fbb24df0eaa9849dc136e9784b0562eaa0cf2",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_pin_product_2.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "2f6b5cf23c055687abbe95a7a691905b16362cc56b85f96fa7ca9e786853496c",
+      "mainSha": "2f6b5cf23c055687abbe95a7a691905b16362cc56b85f96fa7ca9e786853496c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_pin-product.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d860151f43087a4ba44bdc081feafdc807296c31d4829ae9b84ab3d5ee81f9e6",
+      "mainSha": "d860151f43087a4ba44bdc081feafdc807296c31d4829ae9b84ab3d5ee81f9e6",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_pin-text.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "408b32a1903ae28642baebf268a595957826fb0697ab5193a25facb5877c1c1c",
+      "mainSha": "408b32a1903ae28642baebf268a595957826fb0697ab5193a25facb5877c1c1c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_price_table_item.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "dc0fc7c1381df4d1961824607f7547ecd1d14de5eb2730715d6fbad78b992147",
+      "mainSha": "dc0fc7c1381df4d1961824607f7547ecd1d14de5eb2730715d6fbad78b992147",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product_back_instock.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "288e55051624d6037c08c9a7aabcdf02affb1ed340b9d172dfdbb57d6b516f5a",
+      "mainSha": "288e55051624d6037c08c9a7aabcdf02affb1ed340b9d172dfdbb57d6b516f5a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product_bundle.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0edd81df2f20fa8f54d63415225babeb1a2ff1b85b655ff35a9eace17b4eafd1",
+      "mainSha": "0edd81df2f20fa8f54d63415225babeb1a2ff1b85b655ff35a9eace17b4eafd1",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product_complimentary.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "66762133457c0bf1b19c4e39dc6ac53d2d01a831a31fee20983337f65e7533d9",
+      "mainSha": "66762133457c0bf1b19c4e39dc6ac53d2d01a831a31fee20983337f65e7533d9",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-ask-question.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "35116e6e130064b45a00d3ab8c3a3c624c9c070f36d2c295c60923eecd1cda94",
+      "mainSha": "35116e6e130064b45a00d3ab8c3a3c624c9c070f36d2c295c60923eecd1cda94",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-badges.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "bc266ac5aada06357a2912f3732d08765d09b16924686f9158b045110c908db7",
+      "mainSha": "bc266ac5aada06357a2912f3732d08765d09b16924686f9158b045110c908db7",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-brands.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d0f03edad66cc482bfa6c09aff394e8777ae069914edad2452bcf36a71912301",
+      "mainSha": "d0f03edad66cc482bfa6c09aff394e8777ae069914edad2452bcf36a71912301",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-buy-button.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e1f3deb2659c3b51ddb170b662310a3048d9e2e978919e5954ad10cce9bb22d6",
+      "mainSha": "e1f3deb2659c3b51ddb170b662310a3048d9e2e978919e5954ad10cce9bb22d6",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-countdown.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "316f7f83e889e6e1c9648692893342e21ab7384f27f50284686c318b1b10d15d",
+      "mainSha": "316f7f83e889e6e1c9648692893342e21ab7384f27f50284686c318b1b10d15d",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-delivery-return.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "68c6b126b784081ab09d1c3d02c77b85681a6181096771ed42d3bf8a394018c7",
+      "mainSha": "68c6b126b784081ab09d1c3d02c77b85681a6181096771ed42d3bf8a394018c7",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-description.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "10bd21d93ba446b82c7ae4c306f8e6ec38d9bd2f86a2bd77cfb2b276ae2e66c5",
+      "mainSha": "10bd21d93ba446b82c7ae4c306f8e6ec38d9bd2f86a2bd77cfb2b276ae2e66c5",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-extra-link.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "de0c82632e85c29c5937282753cc5ef025a936a4a9047939e41f056dd77e1525",
+      "mainSha": "de0c82632e85c29c5937282753cc5ef025a936a4a9047939e41f056dd77e1525",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-inventory.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b5c9a5f7f2396255ee0084a9438e59af96121cd29d9f8337e39f8fb0bba62a72",
+      "mainSha": "b5c9a5f7f2396255ee0084a9438e59af96121cd29d9f8337e39f8fb0bba62a72",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-item-property.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "2fc62383acf03be8a1b696e43da4a9f014f6b7edf07fe50be23709e02d289532",
+      "mainSha": "2fc62383acf03be8a1b696e43da4a9f014f6b7edf07fe50be23709e02d289532",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-link-custom.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9cf786662876d204b6b820eab30940dad0ee70c3b2569d18cddaa8ced86ea6de",
+      "mainSha": "9cf786662876d204b6b820eab30940dad0ee70c3b2569d18cddaa8ced86ea6de",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-linked.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "bc5bbc1a0c4714eb8cee6258231b4422bbb77de26e2168b868af3ff84441f963",
+      "mainSha": "bc5bbc1a0c4714eb8cee6258231b4422bbb77de26e2168b868af3ff84441f963",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-live-review.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e99502ef26e34276a037ae3fd161f57cdabf067b5652f6bb0292185cfec06189",
+      "mainSha": "e99502ef26e34276a037ae3fd161f57cdabf067b5652f6bb0292185cfec06189",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-medias.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d76560267a5102497bce12ee61bc7764efadb78ce0243450d6201964d2891e6b",
+      "mainSha": "d76560267a5102497bce12ee61bc7764efadb78ce0243450d6201964d2891e6b",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-meta-barcode.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "17ec156ec8387f4a4596939e9f5638b6a3e360be3eb8ef5d630c719dcfd18501",
+      "mainSha": "17ec156ec8387f4a4596939e9f5638b6a3e360be3eb8ef5d630c719dcfd18501",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-meta-options.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "1354455112a8f696922ee6f85a84d876b4ad71786becbb29f7c53ca79cfdeab4",
+      "mainSha": "1354455112a8f696922ee6f85a84d876b4ad71786becbb29f7c53ca79cfdeab4",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-meta-sku.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0575482e472c1802dbf7c378a1d8d96ffefe11963fb87b74dd9473c0cceb7e47",
+      "mainSha": "0575482e472c1802dbf7c378a1d8d96ffefe11963fb87b74dd9473c0cceb7e47",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-meta-type.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d2f3d0b6f261ab02e1f91fead1643967771b7431964bc96b073664aa1b2901d4",
+      "mainSha": "d2f3d0b6f261ab02e1f91fead1643967771b7431964bc96b073664aa1b2901d4",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-meta-vendor.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e56be40915da9153c2054958e0276baee20a8e384fdbcea5cf6d47b60e5f4bdc",
+      "mainSha": "e56be40915da9153c2054958e0276baee20a8e384fdbcea5cf6d47b60e5f4bdc",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-meta.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "83c22dcbeddd258a627093470b45540fa899f32a2ee596d25b2b0039a63db8a0",
+      "mainSha": "83c22dcbeddd258a627093470b45540fa899f32a2ee596d25b2b0039a63db8a0",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-order.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "59d09358ad44478dec333bd097ee98df992f284c71d9a97f36714338b9e66c60",
+      "mainSha": "59d09358ad44478dec333bd097ee98df992f284c71d9a97f36714338b9e66c60",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-payment-terms.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "edb836d9bf6d63a3c5ecfdcc71718c9ae04766bcf5e3eca08dc8f2df1e5b4de8",
+      "mainSha": "edb836d9bf6d63a3c5ecfdcc71718c9ae04766bcf5e3eca08dc8f2df1e5b4de8",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-pickup.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "665a36f3061802f3eb33639ecf1fb778e00d6446affc97882c4523b730bbbd0e",
+      "mainSha": "665a36f3061802f3eb33639ecf1fb778e00d6446affc97882c4523b730bbbd0e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-price.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4ecaf6ce3afcf915e5cf6de2db5b9bbebc73ab532fcb8d70a8ac95565edc52de",
+      "mainSha": "4ecaf6ce3afcf915e5cf6de2db5b9bbebc73ab532fcb8d70a8ac95565edc52de",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-size-chart.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "a1c17aa625fba839ed8218031f48a6cf9c5ba1c81fcba0f7713e883a94a8805e",
+      "mainSha": "a1c17aa625fba839ed8218031f48a6cf9c5ba1c81fcba0f7713e883a94a8805e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-sold.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "c87b7e503458266d78516f65904408953dc84f490feb2548a7c4d9d216ba45c7",
+      "mainSha": "c87b7e503458266d78516f65904408953dc84f490feb2548a7c4d9d216ba45c7",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-tab-add.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "097ffa65a4711687055e5a42b758d47853a591214531abb9d43f5ad0fc28d7c2",
+      "mainSha": "097ffa65a4711687055e5a42b758d47853a591214531abb9d43f5ad0fc28d7c2",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-tab-customliquid.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "70a67d875a0763e1499af79c557f6e3c6b082e204577831b6c8f04db2de8496a",
+      "mainSha": "70a67d875a0763e1499af79c557f6e3c6b082e204577831b6c8f04db2de8496a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-tab-des.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "3e227ef4c4e9968c66d4c1adf45a61c5d9d0a2d9d2d4c4a1beab6388e4cb5a6b",
+      "mainSha": "3e227ef4c4e9968c66d4c1adf45a61c5d9d0a2d9d2d4c4a1beab6388e4cb5a6b",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-tab-html.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0027064fb95896a19754e37d45a9c22b03a81678b14625660e068344e473b3f0",
+      "mainSha": "0027064fb95896a19754e37d45a9c22b03a81678b14625660e068344e473b3f0",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-tab-review.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "1b7e3047aa239b11c11841a6925e904ccaa6546046738036ea070b62b45cd666",
+      "mainSha": "1b7e3047aa239b11c11841a6925e904ccaa6546046738036ea070b62b45cd666",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-tax-ship.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4dcf9c87c544612b7c1edc170d8c876547303c255e67a997bab625717e0e65d0",
+      "mainSha": "4dcf9c87c544612b7c1edc170d8c876547303c255e67a997bab625717e0e65d0",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-title.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ac83f4c828a96f17d51de7f3509918780bb22dbd8d8596cd14ccb6c018210b66",
+      "mainSha": "ac83f4c828a96f17d51de7f3509918780bb22dbd8d8596cd14ccb6c018210b66",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-trust-badge.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "5fc8e87b617d1dabe3018a33806c7b9672c69cd60c2e00cf5f2b64585256752d",
+      "mainSha": "5fc8e87b617d1dabe3018a33806c7b9672c69cd60c2e00cf5f2b64585256752d",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-variant-picker.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "fb9718113caceb9f7d4045bd99237a43aab94061dab4fa3e142ddb545af63f5e",
+      "mainSha": "fb9718113caceb9f7d4045bd99237a43aab94061dab4fa3e142ddb545af63f5e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_product-video.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4f83c9d04add72efc622ad9ecc348721b930874c21bc22ed2d27717394be0cfb",
+      "mainSha": "4f83c9d04add72efc622ad9ecc348721b930874c21bc22ed2d27717394be0cfb",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_quantity-selector.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9786c74ef2ab78ae5aa7bd86fb5b317e0a9760b52a099a55238c08730f0e6b70",
+      "mainSha": "9786c74ef2ab78ae5aa7bd86fb5b317e0a9760b52a099a55238c08730f0e6b70",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_quickview-content.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ae3d65d93a19e299ad2f9e09aa647475d0c012e6af199a0b3e84a211043caee0",
+      "mainSha": "ae3d65d93a19e299ad2f9e09aa647475d0c012e6af199a0b3e84a211043caee0",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_quickview-medias.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "879b51fc9693e97274742127af578f3bee81d69f6134889b38ed187dacd275f5",
+      "mainSha": "879b51fc9693e97274742127af578f3bee81d69f6134889b38ed187dacd275f5",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_quote.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "3754ab9a98fa17a5b836b7df8b8db994bd4dee4590cadff8d3e3f60690ec013e",
+      "mainSha": "3754ab9a98fa17a5b836b7df8b8db994bd4dee4590cadff8d3e3f60690ec013e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_rating-star.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "c4f713b0548599cab3e58d66ce645947ade5ec012a47e3670f98480ee24c8010",
+      "mainSha": "c4f713b0548599cab3e58d66ce645947ade5ec012a47e3670f98480ee24c8010",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_share_buttons.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "844ac2d18ab29a10cc4ea639e1f188b2b1a2f318bf0ee6be87889d289596518e",
+      "mainSha": "844ac2d18ab29a10cc4ea639e1f188b2b1a2f318bf0ee6be87889d289596518e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_slide_product-title.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "93be849723615f83abe11d7e986bf34437d6a1c89fd7546090bc5d6c927507c7",
+      "mainSha": "93be849723615f83abe11d7e986bf34437d6a1c89fd7546090bc5d6c927507c7",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_slide-item.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d79f5da517cc832286e7729503ff774c61e7ed4968bdf849005992ce1c74626a",
+      "mainSha": null,
+      "same": false,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_slide-split-item.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "fa095b23e2d58e2dddf342df50690391c855829dd3e618368ef7b177999e8c33",
+      "mainSha": "fa095b23e2d58e2dddf342df50690391c855829dd3e618368ef7b177999e8c33",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_socials.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "2582110b4cf9e76807e629b997170180732b38ed83af3fcacd51f1864f7a7bd9",
+      "mainSha": "2582110b4cf9e76807e629b997170180732b38ed83af3fcacd51f1864f7a7bd9",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_subtotal_price.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "997822af9ac3ab6430aaf897b5d5508a5e20bf0d9faf1b8009ce15076838273d",
+      "mainSha": "997822af9ac3ab6430aaf897b5d5508a5e20bf0d9faf1b8009ce15076838273d",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_tax.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "580e92ef1b795fc0c6765d8741e9fc0fff0fa03a570526f05f42f81e311cf9ab",
+      "mainSha": "580e92ef1b795fc0c6765d8741e9fc0fff0fa03a570526f05f42f81e311cf9ab",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_testimonial-ba-item.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4b28960f7358f364ada528fa4fdbdd5c35d0607cdc5a4113daee30c3d880e061",
+      "mainSha": "4b28960f7358f364ada528fa4fdbdd5c35d0607cdc5a4113daee30c3d880e061",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_testimonial-item.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "8f52ca796f59a17e56335eb9852abd55253f80f758979547a1d9c163b3dca5a3",
+      "mainSha": "8f52ca796f59a17e56335eb9852abd55253f80f758979547a1d9c163b3dca5a3",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_time-line.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "978f72a4d5d1da5b25cdf6d9379da983aa6e5277b336a56b27f4bee57b9d589c",
+      "mainSha": "978f72a4d5d1da5b25cdf6d9379da983aa6e5277b336a56b27f4bee57b9d589c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_user-infomation.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d4e656537f1286462ed07aaf79d8a40b5276cac055d7815a5eb983b19bc1cc0f",
+      "mainSha": "d4e656537f1286462ed07aaf79d8a40b5276cac055d7815a5eb983b19bc1cc0f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_variant-info.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "dde0b8d4e2c0dd71b426169936608d496dc7304a9b048438dfc08d1309d29fdc",
+      "mainSha": "dde0b8d4e2c0dd71b426169936608d496dc7304a9b048438dfc08d1309d29fdc",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_view-all-heading.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "c0c844da268c60b7bab449f8e8f11529d76ff07a8acf42f492bfb52f77135c44",
+      "mainSha": "c0c844da268c60b7bab449f8e8f11529d76ff07a8acf42f492bfb52f77135c44",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_view-all.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "86f30f9e8531917b438b2a7e91714238d58c6f5efc6702a5402ae96da3762492",
+      "mainSha": "86f30f9e8531917b438b2a7e91714238d58c6f5efc6702a5402ae96da3762492",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/_view-product-detail.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "5a88611fd968059417fe4e637d3ecc841a21e3eaa565804276f5b892bc7a5d2b",
+      "mainSha": "5a88611fd968059417fe4e637d3ecc841a21e3eaa565804276f5b892bc7a5d2b",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/ai_gen_block_a4eda67.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "422a255f5eae41226182862b611df9dde10c287f18acb8d42e1d683b6903d49c",
+      "mainSha": "422a255f5eae41226182862b611df9dde10c287f18acb8d42e1d683b6903d49c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/button.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "571a35bddf6bfc1fd6a89b5c795371b8e95d321a227e92a0c36df0d120c2722e",
+      "mainSha": "571a35bddf6bfc1fd6a89b5c795371b8e95d321a227e92a0c36df0d120c2722e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/group.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b684839f94e432700279103c09170c2ddcee1a914a5ae35b8b108a50ae5129c0",
+      "mainSha": "b684839f94e432700279103c09170c2ddcee1a914a5ae35b8b108a50ae5129c0",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/heading.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e254cc91320430a05b009c1ce7da152e512c843fd8edf145379502396c4c3155",
+      "mainSha": "e254cc91320430a05b009c1ce7da152e512c843fd8edf145379502396c4c3155",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/line.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "dfbc8717e1263e3bb1cff6885ff7a9192030718035df9bf19be0d039b72c25db",
+      "mainSha": "dfbc8717e1263e3bb1cff6885ff7a9192030718035df9bf19be0d039b72c25db",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/paragraph.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "5aa47df83834219797c32b26eef91ecc3753c5dbe82946b130c9cf67a744cc35",
+      "mainSha": "5aa47df83834219797c32b26eef91ecc3753c5dbe82946b130c9cf67a744cc35",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/section-heading.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0c316f522863cc259cf0e51ee4fd168da9de2c61edc91115f3cd574a9b407593",
+      "mainSha": "0c316f522863cc259cf0e51ee4fd168da9de2c61edc91115f3cd574a9b407593",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/spacer.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "878e5aa4711fb21b3b3c390fc0bc3cbcba1d5b59e513cf8ff80c4bb17bb59bf7",
+      "mainSha": "878e5aa4711fb21b3b3c390fc0bc3cbcba1d5b59e513cf8ff80c4bb17bb59bf7",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/text.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "dec5f8672b320b7527540181d192d92884b5bb0d107e0169161947ca3aeb15a3",
+      "mainSha": "dec5f8672b320b7527540181d192d92884b5bb0d107e0169161947ca3aeb15a3",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "blocks/video.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f9216c2b88748dc963e260d54933654ede7d89dedfbcb95fa6c5beaaa2a620d2",
+      "mainSha": "f9216c2b88748dc963e260d54933654ede7d89dedfbcb95fa6c5beaaa2a620d2",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "config/settings_data.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "255cda108594335875f37a8dad092bdf4e7bec90fb7838169218cbb9deb24c1b",
+      "mainSha": "9ce686b094a4ce9417e23962b0f9b392299e5152e1eaac8ed5e93cd9c758cb93",
+      "same": false,
+      "copyStatus": 200
+    },
+    {
+      "key": "config/settings_schema.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "a1960a7fef210fcfb315909b327e1083656c4cbf99562b159f8dc1a6dd18291a",
+      "mainSha": "a1960a7fef210fcfb315909b327e1083656c4cbf99562b159f8dc1a6dd18291a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "layout/password.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b6ea679889d85d42b2ee744d13b0edb6c06ca244b7d6861f0e9af9e6afe7fbb9",
+      "mainSha": "b6ea679889d85d42b2ee744d13b0edb6c06ca244b7d6861f0e9af9e6afe7fbb9",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "layout/theme.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "acd3ba2469338b58f419fba6971f1e49d7fb10c1c37374f34d10b8e36cfe64a5",
+      "mainSha": "acd3ba2469338b58f419fba6971f1e49d7fb10c1c37374f34d10b8e36cfe64a5",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "locales/en.default.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e997d07fd9b66d33b99404fc2fc6725df43cee4dddcd74658f48c87f3757f939",
+      "mainSha": "e997d07fd9b66d33b99404fc2fc6725df43cee4dddcd74658f48c87f3757f939",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "locales/en.default.schema.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "492f98298cd8bfea70c4eb77b1b4ed60ae6fc9d77c6ffdbad06f7509800a276f",
+      "mainSha": "492f98298cd8bfea70c4eb77b1b4ed60ae6fc9d77c6ffdbad06f7509800a276f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/404.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "fbe76aef8c3ee94b871b597684bb2fea5624e989dc4806eb746ca23c44387a28",
+      "mainSha": "fbe76aef8c3ee94b871b597684bb2fea5624e989dc4806eb746ca23c44387a28",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/accordion_inline.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4949e21a84403bb1cafbb94aab08ece6d7c400d0722d7f5df86c5dada885d89d",
+      "mainSha": "4949e21a84403bb1cafbb94aab08ece6d7c400d0722d7f5df86c5dada885d89d",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/accordion.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "208d1e2a1f22f39030b3bd581f54915d31871ca7ec8b0c092d74bfae75f0ec20",
+      "mainSha": "208d1e2a1f22f39030b3bd581f54915d31871ca7ec8b0c092d74bfae75f0ec20",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/announcement-bar.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "a7292056179e33b17d810e5c4dca2e1c1eb111f28de6684d9c2a7f1ee28a9889",
+      "mainSha": "a7292056179e33b17d810e5c4dca2e1c1eb111f28de6684d9c2a7f1ee28a9889",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/apps.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "bc92b62c7dbfe6944fdaa0312c26ab2ef365df3a0f8de49c6e22a59761332fcc",
+      "mainSha": "bc92b62c7dbfe6944fdaa0312c26ab2ef365df3a0f8de49c6e22a59761332fcc",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/back_top.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "5960abfd97beb28b54f6ab21661858bd7cfd534996584a413b178b3ac7abb8ee",
+      "mainSha": "5960abfd97beb28b54f6ab21661858bd7cfd534996584a413b178b3ac7abb8ee",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/banner-carousel.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b712ed0a664702f861575f4cef28cad30834e2f723577c0b3de9ff5e07422c82",
+      "mainSha": "b712ed0a664702f861575f4cef28cad30834e2f723577c0b3de9ff5e07422c82",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/banner-masonry.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e8d3852830be7472a7dcc2f65b6a3bc01ef8090969546896f67396c6d9016b9a",
+      "mainSha": "e8d3852830be7472a7dcc2f65b6a3bc01ef8090969546896f67396c6d9016b9a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/banner-product-grid.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "681dffc4c87f19a60ccf44e8e01bd797d8adc35a35db68856468aaa3c2cf925c",
+      "mainSha": "681dffc4c87f19a60ccf44e8e01bd797d8adc35a35db68856468aaa3c2cf925c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/banner.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ecb8b0f889c10ba0f61a69ccdb5fac58d0135e87c4f5ce093aee595183fbc694",
+      "mainSha": "ecb8b0f889c10ba0f61a69ccdb5fac58d0135e87c4f5ce093aee595183fbc694",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/blog_new.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "2ffed8f806af74cb88ff930fc22eca5791596f4b851426f4645d10c86d4e8803",
+      "mainSha": "2ffed8f806af74cb88ff930fc22eca5791596f4b851426f4645d10c86d4e8803",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/blog.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e8248572555c0059392b8b9babd90190febafb48dd56eae611b5789ddf881c78",
+      "mainSha": "e8248572555c0059392b8b9babd90190febafb48dd56eae611b5789ddf881c78",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/brands.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "41f284ae497c9b9065db1b2b3f67f7027c889d2decdbdd454586f0f7c7417907",
+      "mainSha": "41f284ae497c9b9065db1b2b3f67f7027c889d2decdbdd454586f0f7c7417907",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/brc-nav-product.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "1c9fc4f9675b44cf2e159cf2f09c48f5a2835b88198a5a41d0d7188a58789ef2",
+      "mainSha": "1c9fc4f9675b44cf2e159cf2f09c48f5a2835b88198a5a41d0d7188a58789ef2",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/bundle-product.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "a1e19a2b446b7f9b46685af0824ef540554b34645c63b80eb2dc82b50b7c474e",
+      "mainSha": "a1e19a2b446b7f9b46685af0824ef540554b34645c63b80eb2dc82b50b7c474e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/cart-drawer.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ecd50412d255c1bb21c3a05bdd8e531f1310ccf94102cafff24797b6e72640be",
+      "mainSha": "ecd50412d255c1bb21c3a05bdd8e531f1310ccf94102cafff24797b6e72640be",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/categories-section.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "1ee30474e9f3fa111b359d3e31deafaf8e1ed4c43507af142749c1e371caa07b",
+      "mainSha": "1ee30474e9f3fa111b359d3e31deafaf8e1ed4c43507af142749c1e371caa07b",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/collection-list-simple.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0dcdb75e263937deaa44f53b07c1914c326a06dfac20d171204c7e294ae9ef4b",
+      "mainSha": "0dcdb75e263937deaa44f53b07c1914c326a06dfac20d171204c7e294ae9ef4b",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/collections-list-manual.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "976aba554b4579236f77f7d6e658bc0f53e23deebc8c08a9572eb1473dce2235",
+      "mainSha": "976aba554b4579236f77f7d6e658bc0f53e23deebc8c08a9572eb1473dce2235",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/collections-list-tabs.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "3e7fed74474692d365827866f94b6d0a985128a17f8f17fa5bb60308ef2ba7ca",
+      "mainSha": "3e7fed74474692d365827866f94b6d0a985128a17f8f17fa5bb60308ef2ba7ca",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/collections-list.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "7d591ce7b1d487db8f4e9997559c500ba7be60726bebee94105cda6db8c8c1ee",
+      "mainSha": "7d591ce7b1d487db8f4e9997559c500ba7be60726bebee94105cda6db8c8c1ee",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/color-swatch.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ded452b9c4faa1d536b768db009009a39382bbc498ed969bc4fa2093778f34a8",
+      "mainSha": "ded452b9c4faa1d536b768db009009a39382bbc498ed969bc4fa2093778f34a8",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/compare-offcanvas.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e77d5dd20f9dc69afe8b61c241d3a51d5b8c06cb9eb3f4d55ca6918844a97195",
+      "mainSha": "e77d5dd20f9dc69afe8b61c241d3a51d5b8c06cb9eb3f4d55ca6918844a97195",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/config-group.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "c796288d8df3e86eef47afaa5e3a263315e43ed7781bd74a9d1bba1c3486d6f7",
+      "mainSha": "c796288d8df3e86eef47afaa5e3a263315e43ed7781bd74a9d1bba1c3486d6f7",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/cookie-popup.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "45209e959b42b660befecefcd64d75bb62281e3f65cf158477cb7a16f917a1d0",
+      "mainSha": "45209e959b42b660befecefcd64d75bb62281e3f65cf158477cb7a16f917a1d0",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/cookies.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d4ce2b954dbdfaae31b40126b0f912b4fae0e6c790d7e1d303a65eaa2aa0c64d",
+      "mainSha": "d4ce2b954dbdfaae31b40126b0f912b4fae0e6c790d7e1d303a65eaa2aa0c64d",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/custom-line.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "8dcde51d969658c1a51d37f93e9f523c5eb44637a19cb77d41936c431468f06e",
+      "mainSha": "8dcde51d969658c1a51d37f93e9f523c5eb44637a19cb77d41936c431468f06e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/custom-liquid.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e9805abf4822008c747a6645aa5e63ce54c8d0e07411efc2a5bbadb64b61e0ec",
+      "mainSha": "e9805abf4822008c747a6645aa5e63ce54c8d0e07411efc2a5bbadb64b61e0ec",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/custom-section.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "fd94de722dd4d26ac0d3eca987ac23aa9456ffaa80ce0ef9fcc1c31dc58481af",
+      "mainSha": "fd94de722dd4d26ac0d3eca987ac23aa9456ffaa80ce0ef9fcc1c31dc58481af",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/discount-collection.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4989c1f597e19e7a651dd145171fd9d843901111ad8dfb1e2019f9ecd444841f",
+      "mainSha": "4989c1f597e19e7a651dd145171fd9d843901111ad8dfb1e2019f9ecd444841f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/exit-popup.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "bab06e4548d93f6db56d071be76949c0c68dd6924d06b07e816a5fe911d4c151",
+      "mainSha": "bab06e4548d93f6db56d071be76949c0c68dd6924d06b07e816a5fe911d4c151",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/featured-collection-carousel.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "a4d8aa50e57339e7c9d0a294e1d423c05c3e16252abe855d73503aba5b86d5d4",
+      "mainSha": "a4d8aa50e57339e7c9d0a294e1d423c05c3e16252abe855d73503aba5b86d5d4",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/featured-collection-grid.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "fa050930e5fc757a41ec864456d8342ab1e42e665303692613ceefbf6d2a60e1",
+      "mainSha": "fa050930e5fc757a41ec864456d8342ab1e42e665303692613ceefbf6d2a60e1",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/featured-product.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "574a88b154c59c2f09e39c4c9750370cac15cb5d324bd757066041683ba8d9b0",
+      "mainSha": "574a88b154c59c2f09e39c4c9750370cac15cb5d324bd757066041683ba8d9b0",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/footer-group.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d04f9d385fdd34e98a1860159c86e52df80e86d6319fb81c79ba89dc17ce6105",
+      "mainSha": "d04f9d385fdd34e98a1860159c86e52df80e86d6319fb81c79ba89dc17ce6105",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/footer.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "04e3200500dd284ebf7cd13d9b6552b50282e71922d20eeabe75b066d95e38d6",
+      "mainSha": "04e3200500dd284ebf7cd13d9b6552b50282e71922d20eeabe75b066d95e38d6",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/form_contact-width-text.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "60bc0b288f44991d2b7e89909647aef0e3e82ff98b208f8dc1a8a194ac6186ce",
+      "mainSha": "60bc0b288f44991d2b7e89909647aef0e3e82ff98b208f8dc1a8a194ac6186ce",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/hdt_predictive-search.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f730c87c114b2e3f8929bada066bfec33639f02193f21e2fbc1ce1a17dd7cfad",
+      "mainSha": "f730c87c114b2e3f8929bada066bfec33639f02193f21e2fbc1ce1a17dd7cfad",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/hdt_predictive-search2.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "066187dd7585e579ec447927de5c6093016dcc805c551fc8e79119e4b30d45d0",
+      "mainSha": "066187dd7585e579ec447927de5c6093016dcc805c551fc8e79119e4b30d45d0",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/header-e-commerce.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "93242e02cfa8e898434e5c1b8d39df2eeab0fec6b0602285192bf8c5333c23b0",
+      "mainSha": "93242e02cfa8e898434e5c1b8d39df2eeab0fec6b0602285192bf8c5333c23b0",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/header-group.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "cc7c119d33101ae7b16affb5f8192af22769e97a3e9a643c60cff2f6d985e99b",
+      "mainSha": "cc7c119d33101ae7b16affb5f8192af22769e97a3e9a643c60cff2f6d985e99b",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/header-inline.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "21c27843cbc13e736dd70351f4cd2c47d207dd29da91a18af3009b3fb9844324",
+      "mainSha": "21c27843cbc13e736dd70351f4cd2c47d207dd29da91a18af3009b3fb9844324",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/header-menu-bottom.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "86bee4d6d072bba322e464973ce2b3dad54a224ec473abc5b31656769cd671d5",
+      "mainSha": "86bee4d6d072bba322e464973ce2b3dad54a224ec473abc5b31656769cd671d5",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/heading-article.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "c6a060ac19d85f537f4442602b69ff3b94d01fa7ca7012ae0751358f3c1a245b",
+      "mainSha": "c6a060ac19d85f537f4442602b69ff3b94d01fa7ca7012ae0751358f3c1a245b",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/heading-collection.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "c07f62ac8299a53519b5a24b6df184ad946a218c75b2fd2e7ea43d7995ab0773",
+      "mainSha": "d4134bacb82a307c046c06b31eb5856f95a560b103c83855a0db379c5b66adc8",
+      "same": false,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/hero-image.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9cafc7594b03b1afcc36a873e2d8fb340d39ea689927ef544a01f78716e3216d",
+      "mainSha": "9cafc7594b03b1afcc36a873e2d8fb340d39ea689927ef544a01f78716e3216d",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/icon-box.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ad06d16ee7347743b1449c98bb6bcc9d2ed843bb7593767e4a884f605d2e43c9",
+      "mainSha": "ad06d16ee7347743b1449c98bb6bcc9d2ed843bb7593767e4a884f605d2e43c9",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/image_text.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "1276d9bc366ea5308f41bc95db392d8963187d1cd07e74fd03d919150b0400da",
+      "mainSha": "1276d9bc366ea5308f41bc95db392d8963187d1cd07e74fd03d919150b0400da",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/image-gallery-manual.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "5b86e89d3ddb6cfbec0b100f55645f28d912e151dc716f0c756b7efdc7bdbdaa",
+      "mainSha": "5b86e89d3ddb6cfbec0b100f55645f28d912e151dc716f0c756b7efdc7bdbdaa",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/image-gallery.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "94573ac9c88ac383f01343d0b2ad52563b792d168f86082e76a7659ff9d556bd",
+      "mainSha": "94573ac9c88ac383f01343d0b2ad52563b792d168f86082e76a7659ff9d556bd",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/image-with-tabs-content.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "2ea28eedf7f4ebb6e0f0e6ae3b6c2d234b4a66c5eefd649f578e84a9b62a6713",
+      "mainSha": "2ea28eedf7f4ebb6e0f0e6ae3b6c2d234b4a66c5eefd649f578e84a9b62a6713",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/infinite-loop-slider.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "2d17f49c5a60456d4c0f79e9d05ad05038a96e106a5a036ec32b193912452b9e",
+      "mainSha": "2d17f49c5a60456d4c0f79e9d05ad05038a96e106a5a036ec32b193912452b9e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/instagram-feed-api.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ab1a5726afb2f6344e1076ddae66d5324bc44c8584f91a6ced942640399c2176",
+      "mainSha": "ab1a5726afb2f6344e1076ddae66d5324bc44c8584f91a6ced942640399c2176",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/lookbook-carousel.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "fb8347e0adcf1e51165d0b58a22900e0da2044e37aad638b6b13f30ca8029930",
+      "mainSha": "fb8347e0adcf1e51165d0b58a22900e0da2044e37aad638b6b13f30ca8029930",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/lookbook-product.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b360fec7559ba70d13ce8d3d0c2d2ee7871bcff24fcca261f3c619571e0f1b67",
+      "mainSha": "b360fec7559ba70d13ce8d3d0c2d2ee7871bcff24fcca261f3c619571e0f1b67",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-account.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "105c7869ab52a39cb9f57cb3493aea402baf55e82838dbb7f30e295d10de6147",
+      "mainSha": "105c7869ab52a39cb9f57cb3493aea402baf55e82838dbb7f30e295d10de6147",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-activate-account.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "8b0d65cd05292a2cd79c06622f767de63f7d93fa209ad4c649bb988038bfb90b",
+      "mainSha": "8b0d65cd05292a2cd79c06622f767de63f7d93fa209ad4c649bb988038bfb90b",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-addresses.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "01a6dfb4145b4aa93415d7bd4240e1363994e1ea3e344e8239398de55357be6d",
+      "mainSha": "01a6dfb4145b4aa93415d7bd4240e1363994e1ea3e344e8239398de55357be6d",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-article.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "a177b26820650d8ac94c8b4c3664df47c967c1199091b1ad3352742f37862ca3",
+      "mainSha": "a177b26820650d8ac94c8b4c3664df47c967c1199091b1ad3352742f37862ca3",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-blog.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ad427095f1ad45fc428e9b14c8dbdf3ed117097685e20e2ec900bf70bd2937c1",
+      "mainSha": "ad427095f1ad45fc428e9b14c8dbdf3ed117097685e20e2ec900bf70bd2937c1",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-brands.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "14818279b010333a08dec8e6bfd53d46041bfd9996e1377e1f2784969e6b6285",
+      "mainSha": "14818279b010333a08dec8e6bfd53d46041bfd9996e1377e1f2784969e6b6285",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-cart.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "62a440f1abf35ff63bf4a98daf1dadec1af6a724f52c69144bd98640aaea517c",
+      "mainSha": "62a440f1abf35ff63bf4a98daf1dadec1af6a724f52c69144bd98640aaea517c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-collection.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "50dcf80469f597d43446800d3e2b2c71a16e065ba3ef959e7776265988f52cfe",
+      "mainSha": "50dcf80469f597d43446800d3e2b2c71a16e065ba3ef959e7776265988f52cfe",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-compare.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "7d63a88e46f8d9ef4b613398504e6f8bfab521daaa4927c3fa2f25120dd868ef",
+      "mainSha": "7d63a88e46f8d9ef4b613398504e6f8bfab521daaa4927c3fa2f25120dd868ef",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-gift-cart.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "1510a183ae61ecdaaf09a4e55eb93c86c319722656b339d58202d91317dacda6",
+      "mainSha": "1510a183ae61ecdaaf09a4e55eb93c86c319722656b339d58202d91317dacda6",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-heading.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "05c012b2db2a66f1b4b599a4d52555f83c2c312b70c7ff131d2f787126c9c04c",
+      "mainSha": "05c012b2db2a66f1b4b599a4d52555f83c2c312b70c7ff131d2f787126c9c04c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-list-collections.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b5cf17512552f4ad16b69e8b9336f48db39de2760cc2f15cc5b0e469594c5a96",
+      "mainSha": "b5cf17512552f4ad16b69e8b9336f48db39de2760cc2f15cc5b0e469594c5a96",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-login.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d48b549698728a5c590e2e3caad76e1c978111b58c817ee7dd85fe1dba8ed85c",
+      "mainSha": "d48b549698728a5c590e2e3caad76e1c978111b58c817ee7dd85fe1dba8ed85c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-order.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f0a1544e76c2803e5dd88bebd17b7824e474b9d59105f666c1de7f93f0f3ad6f",
+      "mainSha": "f0a1544e76c2803e5dd88bebd17b7824e474b9d59105f666c1de7f93f0f3ad6f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-page.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "8a564b71f642184bd04e401129a4ca17b5f6fa55e074c552230db8326fb0a943",
+      "mainSha": "8a564b71f642184bd04e401129a4ca17b5f6fa55e074c552230db8326fb0a943",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-password-header.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "7f2cbe15c5f4c8cff984911332500530d8bd33a438cf942eba67ac76cc4a8485",
+      "mainSha": "7f2cbe15c5f4c8cff984911332500530d8bd33a438cf942eba67ac76cc4a8485",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-password.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "05e9aa502764ac944b904103a29331421c14739cf518a963167206ac7639fdfc",
+      "mainSha": "05e9aa502764ac944b904103a29331421c14739cf518a963167206ac7639fdfc",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-product-tabs.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "84d3314b28a838011edb67516a6863430e15fe5583cd2e38cb5109e01983479f",
+      "mainSha": "84d3314b28a838011edb67516a6863430e15fe5583cd2e38cb5109e01983479f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-product.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "94558dc3557d42b75ac51356ddd73eadfa3cdb6c9d7fe5992d8e6e3e9099e99a",
+      "mainSha": "8796b318b127d64ce49f11c20d65ba1df1aae2a26bcf6bcd48e88fd6ed3a6bdc",
+      "same": false,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-quick-add.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ae608ee4bb05d613e6a15ec06b4d955bedeacc42bdbe46ec9c7cd6390a25e2c6",
+      "mainSha": "ae608ee4bb05d613e6a15ec06b4d955bedeacc42bdbe46ec9c7cd6390a25e2c6",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-quick-view.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "2e6117d83ed69124d88db3fb8f32dc4ed090637cc22d01062181ed0a438473cc",
+      "mainSha": "2e6117d83ed69124d88db3fb8f32dc4ed090637cc22d01062181ed0a438473cc",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-register.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0a80571fca64bc7a225e1fd9e0eb6abc01dbe3583a18341bb03e6d57505acd1d",
+      "mainSha": "0a80571fca64bc7a225e1fd9e0eb6abc01dbe3583a18341bb03e6d57505acd1d",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-reset-password.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f171f5e1b07c959689fe58104334e0028d68a963ac6d4875221375afbcf12d03",
+      "mainSha": "f171f5e1b07c959689fe58104334e0028d68a963ac6d4875221375afbcf12d03",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-search.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0da784aaa5368a60915ee4f8200f4811d122f39e9fa1fb7c0b9d4389dc1ca34f",
+      "mainSha": "0da784aaa5368a60915ee4f8200f4811d122f39e9fa1fb7c0b9d4389dc1ca34f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/main-wishlist.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "a161486a4391612915b9961e30d80dbc7102e7c8c0c8859f1a7a64ee3e618158",
+      "mainSha": "a161486a4391612915b9961e30d80dbc7102e7c8c0c8859f1a7a64ee3e618158",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/map-pin-info.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "08fea839d077f7ad4f9c4a6f659ac5b4848b84b7fd4583c95e8489bdc5a30294",
+      "mainSha": "08fea839d077f7ad4f9c4a6f659ac5b4848b84b7fd4583c95e8489bdc5a30294",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/map-with-text.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d2e389324afb3db2bae9a9283c7085f4008a671308c0901588b18b76e72ed6f6",
+      "mainSha": "d2e389324afb3db2bae9a9283c7085f4008a671308c0901588b18b76e72ed6f6",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/marquee.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "8b41b0153211964c93787520e193cdea7d1b2c26e6cc770f7e81ef3e61a0ecdc",
+      "mainSha": "8b41b0153211964c93787520e193cdea7d1b2c26e6cc770f7e81ef3e61a0ecdc",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/newsletter-modal.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4234838b70d4819d986a65c7259f5015309e9193ec5ccf238bdfd9c26d4f2562",
+      "mainSha": "4234838b70d4819d986a65c7259f5015309e9193ec5ccf238bdfd9c26d4f2562",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/newsletter-popup.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "620c751f9b253b00cf540959fac45ed4f30222acf1ce4a02169d8dc40a0de4b7",
+      "mainSha": "620c751f9b253b00cf540959fac45ed4f30222acf1ce4a02169d8dc40a0de4b7",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/newsletter-with-image.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4fc240205e8221470f9ade3273afdacbac6a853c39ec1cd6f4a9adb63518e05e",
+      "mainSha": "4fc240205e8221470f9ade3273afdacbac6a853c39ec1cd6f4a9adb63518e05e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/newsletter.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "056fdd7c4c7a5bea5c31fbb4444b807b8bf86aa24c4b3a8970cca74967d76e9c",
+      "mainSha": "056fdd7c4c7a5bea5c31fbb4444b807b8bf86aa24c4b3a8970cca74967d76e9c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/ops-cart-recs.liquid",
+      "inCopy": true,
+      "inMain": false,
+      "copySha": "4e6f8500fcb576cd5d984c6a402792aec87f1de457bdf9bc4d49b23020237dec",
+      "mainSha": null,
+      "same": false,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/ops-reviews.liquid",
+      "inCopy": true,
+      "inMain": false,
+      "copySha": "f5843d775d3d4d4b0b0cb6aaa2f88f8d09777d481ac9d5048a4e466e2f4ef058",
+      "mainSha": null,
+      "same": false,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/pickup-availability.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "315be48bd500bbf844d9d9f337acb8b2bd9e699ce34ca5253cae8b93ed98aeb9",
+      "mainSha": "315be48bd500bbf844d9d9f337acb8b2bd9e699ce34ca5253cae8b93ed98aeb9",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/popover-currencies.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b65dcd11b60d4ef96ee3222682bfc4fb023cecb8f85c9fc34071cb061e96e9f2",
+      "mainSha": "b65dcd11b60d4ef96ee3222682bfc4fb023cecb8f85c9fc34071cb061e96e9f2",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/price_tables.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "3e3453fca4d2a5b0d2303b0805d58095b7851769a3750bde9f13e0d09c0d302a",
+      "mainSha": "3e3453fca4d2a5b0d2303b0805d58095b7851769a3750bde9f13e0d09c0d302a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/product-group-media.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "65afbe1884671fac40cfb2a7223de22ba78022b6d4d104ee0e0791156b6384af",
+      "mainSha": "65afbe1884671fac40cfb2a7223de22ba78022b6d4d104ee0e0791156b6384af",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/product-video.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "844fbd3fd16e324445f645bfc0365ef7d0376cee32db6cb16d26dc69aad1c551",
+      "mainSha": "844fbd3fd16e324445f645bfc0365ef7d0376cee32db6cb16d26dc69aad1c551",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/quick-order-list.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "436f7c4cc549319d48c2fff7f278d32eede47883d132f7e73d9cdf6492c7e0c6",
+      "mainSha": "436f7c4cc549319d48c2fff7f278d32eede47883d132f7e73d9cdf6492c7e0c6",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/recently-products.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "62d6a9a824c7323b4ee34a55deb0c1150e393d855067e82a63dde7f13b2915d4",
+      "mainSha": "62d6a9a824c7323b4ee34a55deb0c1150e393d855067e82a63dde7f13b2915d4",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/related-products.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": null,
+      "mainSha": "9a030d47d98dfc2ab417d90191c9954d86ed3f1d78835e105b6b8a220bfd5943",
+      "same": false,
+      "copyStatus": "retry-exhausted"
+    },
+    {
+      "key": "sections/sidebar-product.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "2ec58941121f5793aff10da2f4c95331dd663b9fd173f0f46071514bf383b7d1",
+      "mainSha": "2ec58941121f5793aff10da2f4c95331dd663b9fd173f0f46071514bf383b7d1",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/slideshow-center.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f5f90877bbd5c13bd3597c03784ccbf8cc5fec5d1df428277467766bbefe176a",
+      "mainSha": "f5f90877bbd5c13bd3597c03784ccbf8cc5fec5d1df428277467766bbefe176a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/slideshow-split.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "21374f463cdfde34958eb5fce722563d3016f6a0e7529894e164fb7eec84c8e2",
+      "mainSha": "21374f463cdfde34958eb5fce722563d3016f6a0e7529894e164fb7eec84c8e2",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/slideshow.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b86664b334f7296112ea5fa97321a957f2e1790719c3ba1b6559008eb4355181",
+      "mainSha": "b86664b334f7296112ea5fa97321a957f2e1790719c3ba1b6559008eb4355181",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/store-locator.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "65da51ee48f917a008429045367a17214622063ad481b3c84b9dded2029a637e",
+      "mainSha": "65da51ee48f917a008429045367a17214622063ad481b3c84b9dded2029a637e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/store-tabs.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f9f1ea92a927cc322bf82d39e4ce29f1acffc5d10970e09e5988214684b2bc56",
+      "mainSha": "f9f1ea92a927cc322bf82d39e4ce29f1acffc5d10970e09e5988214684b2bc56",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/system-group.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "fc3af674f3971ed70913784a29afd70a7a9b13982151ddde8eeff13f4d4e74f8",
+      "mainSha": "fc3af674f3971ed70913784a29afd70a7a9b13982151ddde8eeff13f4d4e74f8",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/tabs-collections-carousel.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "21eb87b4f444063c13fbbd5480e8c57ca0411827dc8a73d7ad22641a24fc732c",
+      "mainSha": "21eb87b4f444063c13fbbd5480e8c57ca0411827dc8a73d7ad22641a24fc732c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/tabs-collections-grid.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "346986d9f7fb59f48e808cd5acc8420fc83b5052bb470fc152091ad371338b82",
+      "mainSha": "346986d9f7fb59f48e808cd5acc8420fc83b5052bb470fc152091ad371338b82",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/testimonial-before-after.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4d1ef1dfc9ab6d37c4c9ca61f36ad67b98eac283c03b75a9509016a2f23e78d5",
+      "mainSha": "4d1ef1dfc9ab6d37c4c9ca61f36ad67b98eac283c03b75a9509016a2f23e78d5",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/testimonial-image.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ba2aea8ad88b59a47382b4f3979e6bfb6020728c87cfe037a0f7e4aa2ed8e692",
+      "mainSha": "ba2aea8ad88b59a47382b4f3979e6bfb6020728c87cfe037a0f7e4aa2ed8e692",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/testimonials-2.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b837816cec966a0c7373f8b23455997e9724bdff4afd27b37688fbeef1ac1e13",
+      "mainSha": "b837816cec966a0c7373f8b23455997e9724bdff4afd27b37688fbeef1ac1e13",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/testimonials-3.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "93dd855b957015b33904dc4a7a372cb07779134a514eae8c499e338b7233ff0b",
+      "mainSha": "93dd855b957015b33904dc4a7a372cb07779134a514eae8c499e338b7233ff0b",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/testimonials.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "23455d75613877594775cca5b63664c4acb8183de84659045fa7006dee3aeb0d",
+      "mainSha": "23455d75613877594775cca5b63664c4acb8183de84659045fa7006dee3aeb0d",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/timeline.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "35d0b7ae3d3c27e6783786796688c220bef5f0d78a433b6a85572a3a45d2f674",
+      "mainSha": "35d0b7ae3d3c27e6783786796688c220bef5f0d78a433b6a85572a3a45d2f674",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/toolbar-mobile.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "aede5b2ec3c36bcb21c561cd7d3d53a3391cd8c990039ad428f8c3f94bb43280",
+      "mainSha": "aede5b2ec3c36bcb21c561cd7d3d53a3391cd8c990039ad428f8c3f94bb43280",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/top-bar.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "bb9cd213db3fdba9d181481bb587cb711fe90c5b0a63e5f22c8fd0efddfb122e",
+      "mainSha": "bb9cd213db3fdba9d181481bb587cb711fe90c5b0a63e5f22c8fd0efddfb122e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/video-2.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "62ee01c9151a06ffa3ede1e852f9157b7a1c7ea62f785b39254372594d2552dd",
+      "mainSha": "62ee01c9151a06ffa3ede1e852f9157b7a1c7ea62f785b39254372594d2552dd",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/video-with-text.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b1d7d1652f79c63f27bd1d7f7ad02e6a908626aa3c188ad7661e1f6e38ab5a4a",
+      "mainSha": "b1d7d1652f79c63f27bd1d7f7ad02e6a908626aa3c188ad7661e1f6e38ab5a4a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/video-with-text2.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d8253d63a1204ca062cfa975b727d8c517af3d7204462e81639a08bad69b5f86",
+      "mainSha": "d8253d63a1204ca062cfa975b727d8c517af3d7204462e81639a08bad69b5f86",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "sections/video.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0bccd2f77a3209d0249124fb60bb438304a27cd1db4c33b98ea07190b8d9cc4a",
+      "mainSha": "0bccd2f77a3209d0249124fb60bb438304a27cd1db4c33b98ea07190b8d9cc4a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/account-sidebar.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "2b1daa602f5311225b0beea0bceee106b0dd72ab520051c718faccad6cd41302",
+      "mainSha": "2b1daa602f5311225b0beea0bceee106b0dd72ab520051c718faccad6cd41302",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/active-filters.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "289f6ad57df3a1d4c731003adf278953050b22d2803cb87f7810a17254ae9552",
+      "mainSha": "289f6ad57df3a1d4c731003adf278953050b22d2803cb87f7810a17254ae9552",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/article_loop_1.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b4e760cf782c45da841a827972e7e4833ca11241a13f3ad0fdda26d00d49de4a",
+      "mainSha": "b4e760cf782c45da841a827972e7e4833ca11241a13f3ad0fdda26d00d49de4a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/article_loop_2.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9edbf2319ca4efe0e692e6239d1c2963698d234a1debadea320da03114f7506b",
+      "mainSha": "9edbf2319ca4efe0e692e6239d1c2963698d234a1debadea320da03114f7506b",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/article_loop_item.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "5c680db9273b5b1f5046c2f10d80a2cfff6fa095a8616cb6326ce0dd67978363",
+      "mainSha": "5c680db9273b5b1f5046c2f10d80a2cfff6fa095a8616cb6326ce0dd67978363",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/article_sidebar.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4c58e31be0a8a6355a238e408c96c691ff88f1b128c5c06c686b8a9c6ca204c7",
+      "mainSha": "4c58e31be0a8a6355a238e408c96c691ff88f1b128c5c06c686b8a9c6ca204c7",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/back-instock.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "daf7c3fa3f8abb63ffd598b4bcee188bf3bef3d642d631a2ea011e9f6f9747e0",
+      "mainSha": "daf7c3fa3f8abb63ffd598b4bcee188bf3bef3d642d631a2ea011e9f6f9747e0",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/badges.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e72670ff062c8748b950139b4a44c7f00bb7935b2e263bda5aa7315467dc578b",
+      "mainSha": "e72670ff062c8748b950139b4a44c7f00bb7935b2e263bda5aa7315467dc578b",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/blog-post-item.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "77135b9de25ef04511031a32fca8cb37b8430b50470fd301526885d845179484",
+      "mainSha": "77135b9de25ef04511031a32fca8cb37b8430b50470fd301526885d845179484",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/btn-compare.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "5c17191631bd62b80aefa94463ddfb6e0824e58ac717102a1f22392b4b7b55f0",
+      "mainSha": "5c17191631bd62b80aefa94463ddfb6e0824e58ac717102a1f22392b4b7b55f0",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/btn-quick-view.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d5fea3c948088a5b04c67977be9fdbe00c65323911b1f841131c13486293e713",
+      "mainSha": "d5fea3c948088a5b04c67977be9fdbe00c65323911b1f841131c13486293e713",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/btn-ultra.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f226be19a522cd17d0cc8ca25b0b41324254ab034f68dc0ad2d391a8a6e45257",
+      "mainSha": "f226be19a522cd17d0cc8ca25b0b41324254ab034f68dc0ad2d391a8a6e45257",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/btn-wishlist.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "6d966161f23c4974c5e2b330dec3e3cd4e12c9a201b047f83210c0b84a5707db",
+      "mainSha": "6d966161f23c4974c5e2b330dec3e3cd4e12c9a201b047f83210c0b84a5707db",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/bundle-product-placeholder.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9d1a6923525fc3f057ee2074372a975f2024f636b935a7de42116b5d0dc2684b",
+      "mainSha": "9d1a6923525fc3f057ee2074372a975f2024f636b935a7de42116b5d0dc2684b",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/buy-buttons.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "11f84280250e367e7eb406c351fc8d0ac09c95fab3b13f5162259237baf3668d",
+      "mainSha": "11f84280250e367e7eb406c351fc8d0ac09c95fab3b13f5162259237baf3668d",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-price.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "73005c000a7cc98db2d239490324a27484025ea25be6df687464f9ffa0259657",
+      "mainSha": "73005c000a7cc98db2d239490324a27484025ea25be6df687464f9ffa0259657",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product-discount2.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "23513abcf58b5db7743d6ada9ca42335028f0379dfa935de31beaa16c11ade51",
+      "mainSha": "23513abcf58b5db7743d6ada9ca42335028f0379dfa935de31beaa16c11ade51",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product-discount3.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0c4f11774ee7f44c884c3e4dc2efebf549b7a361358048c073d9dcbc234709f4",
+      "mainSha": "0c4f11774ee7f44c884c3e4dc2efebf549b7a361358048c073d9dcbc234709f4",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product-list.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "3295d7cf1d1f4e847ec8ca415413a29ae8305339a120d9c7912b3815fc6d3233",
+      "mainSha": "3295d7cf1d1f4e847ec8ca415413a29ae8305339a120d9c7912b3815fc6d3233",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product-placeholder.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f0a9f86b7a9be0f6430d0b5bfb31773045fab1ad6b92513a1d9c764b0bcfdc34",
+      "mainSha": "f0a9f86b7a9be0f6430d0b5bfb31773045fab1ad6b92513a1d9c764b0bcfdc34",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product-price-tables.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b7fda9108953851dda426f7f2093aefdfb388d7f5da87fde35a9e66b6c23ae43",
+      "mainSha": "b7fda9108953851dda426f7f2093aefdfb388d7f5da87fde35a9e66b6c23ae43",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product-wishlist.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "94139c37ca7094f10b8813c03e8c5399513b4d5126cdd6c18784050b8ee18f5f",
+      "mainSha": "94139c37ca7094f10b8813c03e8c5399513b4d5126cdd6c18784050b8ee18f5f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product1.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "edecaa55cbe7b8ec4ff87c2e556d0306f10b17810c82df0f5d1e6e29bb84c7e7",
+      "mainSha": "edecaa55cbe7b8ec4ff87c2e556d0306f10b17810c82df0f5d1e6e29bb84c7e7",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product10.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0985117c217be762cc360835f2754fbb24dcaf2ba9b2e5f816158a798c83a574",
+      "mainSha": "0985117c217be762cc360835f2754fbb24dcaf2ba9b2e5f816158a798c83a574",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product11.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ef2fb126d846354060d8c9b461b25793763c01633d584fdea2eff4ab6b8a7116",
+      "mainSha": "ef2fb126d846354060d8c9b461b25793763c01633d584fdea2eff4ab6b8a7116",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product2.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "96aa993e66bf7afc7570d947b65e2b5de7332e85bd93e2bc6f23f86a689ccf45",
+      "mainSha": "96aa993e66bf7afc7570d947b65e2b5de7332e85bd93e2bc6f23f86a689ccf45",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product3.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "931ca4abbb1f44317ad68e21900fdd4ada61c8bc0bd1306db024c3954a9485aa",
+      "mainSha": "931ca4abbb1f44317ad68e21900fdd4ada61c8bc0bd1306db024c3954a9485aa",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product4.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "fb19efb15e9915e19ab0244efd80b1df733112aef8c96dba4a13e36a598fca11",
+      "mainSha": "fb19efb15e9915e19ab0244efd80b1df733112aef8c96dba4a13e36a598fca11",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product5.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "434260b6252ce42f9b369615aac7f3d69f19325fcd0f0bee7d770c5f43e1b882",
+      "mainSha": "434260b6252ce42f9b369615aac7f3d69f19325fcd0f0bee7d770c5f43e1b882",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product6.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0a0739cb23321e760e88260e7ee050845349aadfc9d336554ed2203ae6ba5b4b",
+      "mainSha": "0a0739cb23321e760e88260e7ee050845349aadfc9d336554ed2203ae6ba5b4b",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product7.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "a2f41aeb773779bd0c4bd4882f0dc1ef06b745d0e5595781dfd283990d32a482",
+      "mainSha": "a2f41aeb773779bd0c4bd4882f0dc1ef06b745d0e5595781dfd283990d32a482",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product8.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "1076f1968c69b48950e2decb14de1546bdf9242fcb5e74c5d24f904425fd1c09",
+      "mainSha": "1076f1968c69b48950e2decb14de1546bdf9242fcb5e74c5d24f904425fd1c09",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/card-product9.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "24ba90fcc7d874a88bf889419bbc82d28f170da4cf72d5b96ba22faa9b48c4fa",
+      "mainSha": "24ba90fcc7d874a88bf889419bbc82d28f170da4cf72d5b96ba22faa9b48c4fa",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/cart-checkbox.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b34cb929bae5e9bf40e7be512ad72006e4820009f1dd4ae13bd958e1944bcdfe",
+      "mainSha": "b34cb929bae5e9bf40e7be512ad72006e4820009f1dd4ae13bd958e1944bcdfe",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/cart-complementary.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "58aa4806b06d6c884a88be451d5f385d03a9d55b5dfddddbca9283f448f445b3",
+      "mainSha": "58aa4806b06d6c884a88be451d5f385d03a9d55b5dfddddbca9283f448f445b3",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/cart-shipping-bar.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "c9260d3c11cd8356983fd00939821d01b89dc1ba49bbe340dc656bda700f2294",
+      "mainSha": "c9260d3c11cd8356983fd00939821d01b89dc1ba49bbe340dc656bda700f2294",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/choose_style.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "08f747f069233a84f62a1c586e9f50e383b3d7113209a57211da6a8c52823741",
+      "mainSha": "08f747f069233a84f62a1c586e9f50e383b3d7113209a57211da6a8c52823741",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/collection_item1.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "981410aabb2d8a35f0c0cb85419ddc46c25805e97d091dfdcd881c12983044d4",
+      "mainSha": "981410aabb2d8a35f0c0cb85419ddc46c25805e97d091dfdcd881c12983044d4",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/collection_item2.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ef9482016c8a9751a4a37493a1507c873913b3addb2106b36959f02615c255e6",
+      "mainSha": "ef9482016c8a9751a4a37493a1507c873913b3addb2106b36959f02615c255e6",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/collection_item3.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "2d02c0d44a5ef88ec9cf2cc051e2b350688f0f89f83b5f496c2b897c5682c014",
+      "mainSha": "2d02c0d44a5ef88ec9cf2cc051e2b350688f0f89f83b5f496c2b897c5682c014",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/collection_loop_item.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "670d18d8b26ae089abb89ffc4b8d83dd043ad0dcd9906b453fa49c326ad0ac86",
+      "mainSha": "670d18d8b26ae089abb89ffc4b8d83dd043ad0dcd9906b453fa49c326ad0ac86",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/collection_manual_item.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "870e372ab3bb280d1e71b2ccb883242a740abe33195421a8c14e5aaf53dbcf23",
+      "mainSha": "870e372ab3bb280d1e71b2ccb883242a740abe33195421a8c14e5aaf53dbcf23",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/color-list.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "a96f62a408be73ed979ad7a55c91946e55762bedaeec10574eeedcedf2b7b9a9",
+      "mainSha": "a96f62a408be73ed979ad7a55c91946e55762bedaeec10574eeedcedf2b7b9a9",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/comment.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "50bc6b31f9284a8e88a3d5c1fdbaf2c7bfa83cea551ecea141a805c8a05dbff8",
+      "mainSha": "50bc6b31f9284a8e88a3d5c1fdbaf2c7bfa83cea551ecea141a805c8a05dbff8",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/compare-color.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b36b41adc6d5c65828cdac778620023a3451b1bc5dd4c331a376a09b73153159",
+      "mainSha": "b36b41adc6d5c65828cdac778620023a3451b1bc5dd4c331a376a09b73153159",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/compare-offcanvas.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "77e94219fa0206751355713c9c7b5d4d9bad5421dbe3ef46a92b6c6cd6bffe58",
+      "mainSha": "77e94219fa0206751355713c9c7b5d4d9bad5421dbe3ef46a92b6c6cd6bffe58",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/countdown.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "3ae49550fbc537929de24e5bbfb74a6e094f5c889e6fa6b5805306ed1b3eb4bd",
+      "mainSha": "3ae49550fbc537929de24e5bbfb74a6e094f5c889e6fa6b5805306ed1b3eb4bd",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/countdown2.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "5d8715fe2d8135b38212440c012fd582633df439b63953b844dc147865c6bede",
+      "mainSha": "5d8715fe2d8135b38212440c012fd582633df439b63953b844dc147865c6bede",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/css-variables.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "5b47a08ba6b1a1a8e64c7d2fcdbdd3929eaba1c9ee2333389efc98a56f23480f",
+      "mainSha": "5b47a08ba6b1a1a8e64c7d2fcdbdd3929eaba1c9ee2333389efc98a56f23480f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/exits-card.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "738e0be06cbeaf0300d134ac3675b164565aeede09f0a9fe95166fb63adf9ba7",
+      "mainSha": "738e0be06cbeaf0300d134ac3675b164565aeede09f0a9fe95166fb63adf9ba7",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/facets.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "674f191dbae35408e7a430e550cf0e4424f036da4e12ad1fa5e7eab6754e6c5f",
+      "mainSha": "674f191dbae35408e7a430e550cf0e4424f036da4e12ad1fa5e7eab6754e6c5f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/form-status.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "6ab167c58cf60c68e0589e3d9d541d14ce9d8423e747bab44e9dfe17eeace2ac",
+      "mainSha": "6ab167c58cf60c68e0589e3d9d541d14ce9d8423e747bab44e9dfe17eeace2ac",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/gift-card-recipient-form.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "01ebe7a3cea17e25b7fc36d177b1ce1538f56e3d5f31ca44b6fff49d4112b401",
+      "mainSha": "01ebe7a3cea17e25b7fc36d177b1ce1538f56e3d5f31ca44b6fff49d4112b401",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/hdt_currency.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "30092a1a7154f434b51b4c29bf1d616b659ce581cdeab77cf45112e92c10d0d7",
+      "mainSha": "30092a1a7154f434b51b4c29bf1d616b659ce581cdeab77cf45112e92c10d0d7",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/hdt_customer_form_popup.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "006f09831977b0406133d16ab6489b2b2964a039fc1e639c625efeec267f1a5a",
+      "mainSha": "006f09831977b0406133d16ab6489b2b2964a039fc1e639c625efeec267f1a5a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/hdt_logo.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9c2c3835256a42853c587888b86c90589989e7fbf176d453864d335008c1065f",
+      "mainSha": "9c2c3835256a42853c587888b86c90589989e7fbf176d453864d335008c1065f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/hdt-pr-card-rating.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "696e4541526d40cbf216ef1a3ffc6a518fe6fb2c1efefcf4548c2a1d18039657",
+      "mainSha": "696e4541526d40cbf216ef1a3ffc6a518fe6fb2c1efefcf4548c2a1d18039657",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/hdt-pr-single-rating.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mainSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/hdt-pr-single-review.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "mainSha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/hdt-quick-order-list-row.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9a8f28f1a5eb75be619a4ff1d87f9f6471d34452d8730214a4b93a0e1f4df5fb",
+      "mainSha": "9a8f28f1a5eb75be619a4ff1d87f9f6471d34452d8730214a4b93a0e1f4df5fb",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/header_group_icons.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "cfcc1249019132d457021bb738fc483d53fd638986e27be3aade04548f06b8a6",
+      "mainSha": "cfcc1249019132d457021bb738fc483d53fd638986e27be3aade04548f06b8a6",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/heading_page.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d5f946cbc55250dfbdc2568d07b18e3307403b97fb5ddd9045d98944949e9848",
+      "mainSha": "d5f946cbc55250dfbdc2568d07b18e3307403b97fb5ddd9045d98944949e9848",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/icon_socials.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "1f60e2e8b0e6b47d92cd582ff935d47612ae815c8496ea732fe93313a19b1122",
+      "mainSha": "1f60e2e8b0e6b47d92cd582ff935d47612ae815c8496ea732fe93313a19b1122",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/icon_theme_svg.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9560e53183de2ea4cd9548235504822323c6616fbe331c52dd99f0bafd425781",
+      "mainSha": "9560e53183de2ea4cd9548235504822323c6616fbe331c52dd99f0bafd425781",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/icon-error.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "128f4f86003428400e7094aca8a69c8296a64b2617fc667c3d49b89827e78b5d",
+      "mainSha": "128f4f86003428400e7094aca8a69c8296a64b2617fc667c3d49b89827e78b5d",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/icon.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "15cc13b9c186988e7208064fa90a0894376a72dc9e2bd8e1fd19ab811d920065",
+      "mainSha": "15cc13b9c186988e7208064fa90a0894376a72dc9e2bd8e1fd19ab811d920065",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/icons.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "45ec39267dec7cdec1789fbeac5835510a7cd75c89046e424e9b4278fe818196",
+      "mainSha": "45ec39267dec7cdec1789fbeac5835510a7cd75c89046e424e9b4278fe818196",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/incoming-mess.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ecf83b07a25fbf1220b1f74ffdf9534e555b2300acf534144502432f8ef52071",
+      "mainSha": "ecf83b07a25fbf1220b1f74ffdf9534e555b2300acf534144502432f8ef52071",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/inventory.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "363ef4358103fb30e94266247461f593ba602189a3256632930e1ca7231ef8af",
+      "mainSha": "363ef4358103fb30e94266247461f593ba602189a3256632930e1ca7231ef8af",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/item-cart-page.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "5533d10fc8f2a14d8418dfbdafd8de9f927b259399000daa989feb1f4295a680",
+      "mainSha": "5533d10fc8f2a14d8418dfbdafd8de9f927b259399000daa989feb1f4295a680",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/item-cart.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b2d3f80866438f116fed3b041309b842e346d144ca75e0a5f6f2659b5ac14194",
+      "mainSha": "b2d3f80866438f116fed3b041309b842e346d144ca75e0a5f6f2659b5ac14194",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/js-head.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "092af7363a4a953b7e1c886031ef0448e62c49bf6183b69da982145e93193ba0",
+      "mainSha": "092af7363a4a953b7e1c886031ef0448e62c49bf6183b69da982145e93193ba0",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/layout-switch.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "87096fafa62a85f9e16b023093900e251a8a1099c8ef30284d8d034644811e4e",
+      "mainSha": "87096fafa62a85f9e16b023093900e251a8a1099c8ef30284d8d034644811e4e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/line-item-price.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "645d1dfc20a4fd86eb2edb502029578b1af23f233dd825f1a5b1624edafbf504",
+      "mainSha": "645d1dfc20a4fd86eb2edb502029578b1af23f233dd825f1a5b1624edafbf504",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/line-item-properties.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e69a19b70bf7e7f91eaa9c141bef6a5740a7fcb4622323ebba2a2b13f626817a",
+      "mainSha": "e69a19b70bf7e7f91eaa9c141bef6a5740a7fcb4622323ebba2a2b13f626817a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/linked-products.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "35f148c80381746dcfb38752e3fc9a4cc0c408cfd52c775e0c56101f986a32fc",
+      "mainSha": "35f148c80381746dcfb38752e3fc9a4cc0c408cfd52c775e0c56101f986a32fc",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/lookbook-card-product.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "59ac3a6635a9d8dec5f1f9f07152a9dd873053d8747941933ed5e952cd82da4c",
+      "mainSha": "59ac3a6635a9d8dec5f1f9f07152a9dd873053d8747941933ed5e952cd82da4c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/media-thumb.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "011662324894f39101a274dcb94f0f510b610152ea83a1e429ae033e7b9f3cd1",
+      "mainSha": "011662324894f39101a274dcb94f0f510b610152ea83a1e429ae033e7b9f3cd1",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/media.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "246483b79dc7bff3183de0411ecc4edc7f7c765d32bbd47761aa1639f316f46c",
+      "mainSha": "246483b79dc7bff3183de0411ecc4edc7f7c765d32bbd47761aa1639f316f46c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/mega_menu_blocks.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9be37f698fbb99013770f570d0f77509fc3451338e732caefc83e562a1b98dcc",
+      "mainSha": "9be37f698fbb99013770f570d0f77509fc3451338e732caefc83e562a1b98dcc",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/mega_menu_e_blocks.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "858a54f8c4f8c60e7f29396d5526aba1a34c877e9e0570d1cbec02b094d13a73",
+      "mainSha": "858a54f8c4f8c60e7f29396d5526aba1a34c877e9e0570d1cbec02b094d13a73",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/menu_blocks_ecomerce.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "18e1730458fe7dfd18d3271d3f181257ad2e585b2b20ec74d57ca46f7c537256",
+      "mainSha": "18e1730458fe7dfd18d3271d3f181257ad2e585b2b20ec74d57ca46f7c537256",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/menu_blocks.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4398204b2292d702fabdfff3feb8e1bdd7812a1dfef6c2469593685529f2de17",
+      "mainSha": "4398204b2292d702fabdfff3feb8e1bdd7812a1dfef6c2469593685529f2de17",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/menu_mobile.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "942445b594381f73cc4a06ca367a873c6a927c83d22975bbb86b657b7c0bd8e6",
+      "mainSha": "942445b594381f73cc4a06ca367a873c6a927c83d22975bbb86b657b7c0bd8e6",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/meta-tags.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "7ead6c44518875f3794aa52bf58e564e3a323b6d35fb7632f73684280aab95f8",
+      "mainSha": "7ead6c44518875f3794aa52bf58e564e3a323b6d35fb7632f73684280aab95f8",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/nav_slider.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "33a0bc4dd5e9e32ac03967a4ac24b14d3831c3c0e3d9a5882480236027841488",
+      "mainSha": "33a0bc4dd5e9e32ac03967a4ac24b14d3831c3c0e3d9a5882480236027841488",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/newsletter.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "61f2fcdc802046218314304e7aae37e04fab0b1a701d737ca78549c7a96700e7",
+      "mainSha": "61f2fcdc802046218314304e7aae37e04fab0b1a701d737ca78549c7a96700e7",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/pagination.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "fe4c8f7a07ea050c363a9b58740de360e50b438cd8d5dc5a76a0c867a75efe6e",
+      "mainSha": "fe4c8f7a07ea050c363a9b58740de360e50b438cd8d5dc5a76a0c867a75efe6e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/payment-terms.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "8fd3506d11b968d3565214551bd903e0963981f9733feb8124fd52137a835b46",
+      "mainSha": "8fd3506d11b968d3565214551bd903e0963981f9733feb8124fd52137a835b46",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/pickup-availability.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "a9f57abf3b7724630f37a6d1bacf9cb71fea0739140f3dc42910cce7d0c1e97c",
+      "mainSha": "a9f57abf3b7724630f37a6d1bacf9cb71fea0739140f3dc42910cce7d0c1e97c",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/pin-product.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "7e82772139d40edb53debeda3e7334ac3e46caa55401aa29bbf38783a6d62565",
+      "mainSha": "7e82772139d40edb53debeda3e7334ac3e46caa55401aa29bbf38783a6d62565",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/popover-currencies.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "251e253349ef9047fd73afbcdc8a49a9ba07cadc38a4b93384853f4b8e32204a",
+      "mainSha": "251e253349ef9047fd73afbcdc8a49a9ba07cadc38a4b93384853f4b8e32204a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/pr_loop_item.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b575bfbe47bd561fda0db670c4c75fb17fad11ae95a238f4bf9fac98f97b0572",
+      "mainSha": "b575bfbe47bd561fda0db670c4c75fb17fad11ae95a238f4bf9fac98f97b0572",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/price.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "57034d06386dfa0113ddab649141c83373f090f55bfd26a7927460388c97c972",
+      "mainSha": "57034d06386dfa0113ddab649141c83373f090f55bfd26a7927460388c97c972",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/product-form-bundle.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b89ae705a269ba3d2ad7d9cecc7ed8422af464d99e9d2a4f24437396d3d3cb13",
+      "mainSha": "b89ae705a269ba3d2ad7d9cecc7ed8422af464d99e9d2a4f24437396d3d3cb13",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/product-form-bundle2.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "8a9a817a5ed92f33ebc1436e1dff5d2d7cf03295417b41c8824cdf4961b21a4f",
+      "mainSha": "8a9a817a5ed92f33ebc1436e1dff5d2d7cf03295417b41c8824cdf4961b21a4f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/product-qty-selector.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "78562f00c0428553d9cebcd48263109b3cd12e6343e4308128ea40e6be48b8e4",
+      "mainSha": "78562f00c0428553d9cebcd48263109b3cd12e6343e4308128ea40e6be48b8e4",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/product-variant-options.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0a68dceec59d669f71b6d20c31cbea3661be20cb8e3315967258922997fbf592",
+      "mainSha": "0a68dceec59d669f71b6d20c31cbea3661be20cb8e3315967258922997fbf592",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/quote_1.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "e8fdab5515d3f319f0bab390b30ae9c5166609d90de088765f3bb062976cf237",
+      "mainSha": "e8fdab5515d3f319f0bab390b30ae9c5166609d90de088765f3bb062976cf237",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/quote_2.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "a314b5a7f6821ca02bbdf9a7e1b10d06c0c0c4dba7c4b3ad6dad70a3898aaed8",
+      "mainSha": "a314b5a7f6821ca02bbdf9a7e1b10d06c0c0c4dba7c4b3ad6dad70a3898aaed8",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/quote_3.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "5bd84a6b3f1a5417282a77e744f558c5c7b15eac10774d75a8b15281a7be8b94",
+      "mainSha": "5bd84a6b3f1a5417282a77e744f558c5c7b15eac10774d75a8b15281a7be8b94",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/rating_star.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0093a59a8c14927260cfdb727dbc7910cdbc0602945277e97a69e253f9b36232",
+      "mainSha": "0093a59a8c14927260cfdb727dbc7910cdbc0602945277e97a69e253f9b36232",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/s-dom-temp.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "21b772393f2abe6aff74123fa9501007b90effcbaeabb9df8ad21ffca8dc8a17",
+      "mainSha": "21b772393f2abe6aff74123fa9501007b90effcbaeabb9df8ad21ffca8dc8a17",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/scrolling_badge.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "2f84b40f50282e95c33e34e5cfad914620e2474820e459ab856a6421c2f86bbf",
+      "mainSha": "2f84b40f50282e95c33e34e5cfad914620e2474820e459ab856a6421c2f86bbf",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/search-form.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "3a5e52abd40a66e15fbcf54746cc701c02ee6a48e272267792e6e0ed9a557ccb",
+      "mainSha": "3a5e52abd40a66e15fbcf54746cc701c02ee6a48e272267792e6e0ed9a557ccb",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/section-layout-design.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "8e4e5bb12dcc9133f6e1983942199589918375112e1d7a1832cf41a3b55fca17",
+      "mainSha": "8e4e5bb12dcc9133f6e1983942199589918375112e1d7a1832cf41a3b55fca17",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/section-top-head.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d2399283493ae465055f24d1faea86d9c56fb4c2fd76d13d47a0630ee60a71e9",
+      "mainSha": "d2399283493ae465055f24d1faea86d9c56fb4c2fd76d13d47a0630ee60a71e9",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/share-buttons.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "a0830e127fab1de30bc975626d62dac1d1cead4243812387cf990bbda63e4a31",
+      "mainSha": "a0830e127fab1de30bc975626d62dac1d1cead4243812387cf990bbda63e4a31",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/shipping-calculator.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "896ab767cddd63b39bffdaee1f75570737388a874e12326529d3401022f44810",
+      "mainSha": "896ab767cddd63b39bffdaee1f75570737388a874e12326529d3401022f44810",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/size-list.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "936d1348ae927429569faf6be6ef713bb67b26006ff3d154e9fe1a9efa3c97a1",
+      "mainSha": "936d1348ae927429569faf6be6ef713bb67b26006ff3d154e9fe1a9efa3c97a1",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/sizes.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "c31460b4607356e98b1f38c49314b1c9cc15392b5db61f991d5dae59c0480851",
+      "mainSha": "c31460b4607356e98b1f38c49314b1c9cc15392b5db61f991d5dae59c0480851",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/social_sharing.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "fa2240b1c340eaedb43f656b84576cc602b01832fb83c8daeb1459ecce044b51",
+      "mainSha": "fa2240b1c340eaedb43f656b84576cc602b01832fb83c8daeb1459ecce044b51",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/social-meta-tags.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "3eb57d96a3ad66b56147a2637f7f0db4773c6621741c37b6978fe3b5041ace88",
+      "mainSha": "3eb57d96a3ad66b56147a2637f7f0db4773c6621741c37b6978fe3b5041ace88",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/sort-by-popover.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "a4dbb7f9f855f69d4bcfa5c121fba04f7002b679d6c0629f6eccc99bbf4a8e14",
+      "mainSha": "a4dbb7f9f855f69d4bcfa5c121fba04f7002b679d6c0629f6eccc99bbf4a8e14",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/structured-data.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "8da24a8d1e42a416104c0c771ab7f1a5e15738d70906f745d20eb51d126d7406",
+      "mainSha": "8da24a8d1e42a416104c0c771ab7f1a5e15738d70906f745d20eb51d126d7406",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/sub_menu_blocks.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f0a7f76f62c91310647a3273ed9fa06936c5902d7d17c4522fa30ca86ab656bb",
+      "mainSha": "f0a7f76f62c91310647a3273ed9fa06936c5902d7d17c4522fa30ca86ab656bb",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/system-bottom.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "c34da6869021156994eb0f1845861f78451407fc73dca6f42678b6e71ad58264",
+      "mainSha": "c34da6869021156994eb0f1845861f78451407fc73dca6f42678b6e71ad58264",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/type.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "6c150dd2b199516f4a302224ea1519332d51007afb5c558bfba21b57e56cc9d4",
+      "mainSha": "6c150dd2b199516f4a302224ea1519332d51007afb5c558bfba21b57e56cc9d4",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/var_adm.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "8814eadd9e1a4354b313442b2431c49d79fc9b7fc88ca7969e3520443b857008",
+      "mainSha": "8814eadd9e1a4354b313442b2431c49d79fc9b7fc88ca7969e3520443b857008",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/variant-picker.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "885a6829661f0b4ab5357c3fdd6b8b65a344f0c67fab635e7bf75d99bd3405d6",
+      "mainSha": "885a6829661f0b4ab5357c3fdd6b8b65a344f0c67fab635e7bf75d99bd3405d6",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "snippets/vendor.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "28df162c62443b3a2106bd80a92d57bcf388666c181482dcc5b469b920b393a4",
+      "mainSha": "28df162c62443b3a2106bd80a92d57bcf388666c181482dcc5b469b920b393a4",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/404.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "834acf0e84f5e531728314a4af2c8bd15ceefa8bc03d8a9a1ea71cd181707b53",
+      "mainSha": "834acf0e84f5e531728314a4af2c8bd15ceefa8bc03d8a9a1ea71cd181707b53",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/article.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "fe93dfbd228ede3d3baf7d40d82288183c3828d9088aa3d65a638a7ceaf31840",
+      "mainSha": "fe93dfbd228ede3d3baf7d40d82288183c3828d9088aa3d65a638a7ceaf31840",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/blog.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "d8e56b152f91be49d3b42c4a83d184ac4a616034bca3ed4b220f7a4c4e870ee1",
+      "mainSha": "d8e56b152f91be49d3b42c4a83d184ac4a616034bca3ed4b220f7a4c4e870ee1",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/cart.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "defb6b98b61966a8b03486e2b123134ba399a7cde02667098746ed88a279ca4c",
+      "mainSha": "86eca83ad97b319734e6363fb233f063d2b9ded3a55463995d19861fbf293b81",
+      "same": false,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/collection.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "1494bbfac7cc2718b08b34e559af53cfb99154a8d697eca9b02fbcadfc9107c8",
+      "mainSha": "1494bbfac7cc2718b08b34e559af53cfb99154a8d697eca9b02fbcadfc9107c8",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/customers/account.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "94448fede6126bc74f7af43b08e6f61ef4d58a5806995544ab6d2bc2bf2cfb7a",
+      "mainSha": "94448fede6126bc74f7af43b08e6f61ef4d58a5806995544ab6d2bc2bf2cfb7a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/customers/activate_account.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "fd17672185e1d54a8250f8f4ea97e32bd3415fead75e2a682a8d7415aa5295a4",
+      "mainSha": "fd17672185e1d54a8250f8f4ea97e32bd3415fead75e2a682a8d7415aa5295a4",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/customers/addresses.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "8cdbf5666cee5b4b34e48f8c0dfd411564fb3461598245889116467625a825f1",
+      "mainSha": "8cdbf5666cee5b4b34e48f8c0dfd411564fb3461598245889116467625a825f1",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/customers/login.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "95c10d5bebbde67a5a83924dd38c8beddf07b1859a8b90bbb89974796035af3e",
+      "mainSha": "95c10d5bebbde67a5a83924dd38c8beddf07b1859a8b90bbb89974796035af3e",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/customers/order.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "69ec3153af1a9618580c5218f13e7a0645b9892035a3cacb4c98871ab50e81bf",
+      "mainSha": "69ec3153af1a9618580c5218f13e7a0645b9892035a3cacb4c98871ab50e81bf",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/customers/register.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "cb58a79869dc91505845c56a8aa7984aa2e31dc9c925e93de177745528806f3a",
+      "mainSha": "cb58a79869dc91505845c56a8aa7984aa2e31dc9c925e93de177745528806f3a",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/customers/reset_password.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "1042130edbfab797796c58f32e3789b8733ef483a2a637c4a2872d4d49b9adf0",
+      "mainSha": "1042130edbfab797796c58f32e3789b8733ef483a2a637c4a2872d4d49b9adf0",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/gift_card.liquid",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "56db30fd59eb173acc3003210acf4455ebc6c68531ecf8ff2e96e90c180723b4",
+      "mainSha": "56db30fd59eb173acc3003210acf4455ebc6c68531ecf8ff2e96e90c180723b4",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/index.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "9a85545a796ed9601e472defc3271a893a752d5847350bd111e9b018294bef43",
+      "mainSha": "9a85545a796ed9601e472defc3271a893a752d5847350bd111e9b018294bef43",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/list-collections.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ba82abc63e6cd2dad1069fb0955cd40bd43d391f2a1370642336a842e8e25284",
+      "mainSha": "ba82abc63e6cd2dad1069fb0955cd40bd43d391f2a1370642336a842e8e25284",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/page.about-us.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "c470d5f65cb46308c56bd73a3733f8a06b86013b675aedbb5c3541735e2283b0",
+      "mainSha": "c470d5f65cb46308c56bd73a3733f8a06b86013b675aedbb5c3541735e2283b0",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/page.brand-v2.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f70ccf90b6071d0391f2ca518dd4a6dd8d10e4ed8262749abe5d57f195d25b4f",
+      "mainSha": "f70ccf90b6071d0391f2ca518dd4a6dd8d10e4ed8262749abe5d57f195d25b4f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/page.brands.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "173a079a5b0593c896fe676cc3faa8d3785eda050c9eb05cbd46774ae10d6e8f",
+      "mainSha": "173a079a5b0593c896fe676cc3faa8d3785eda050c9eb05cbd46774ae10d6e8f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/page.contact-1.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "f09b3aa282fc168bc90b52e19e5eefe4a743e281680d561d0298972de61ef379",
+      "mainSha": "f09b3aa282fc168bc90b52e19e5eefe4a743e281680d561d0298972de61ef379",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/page.contact-2.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "918a1a063247ece671702d1c4bd1c3fd297a662696ede47b65be1819cbe3ae69",
+      "mainSha": "918a1a063247ece671702d1c4bd1c3fd297a662696ede47b65be1819cbe3ae69",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/page.faq-01.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "36f19fe745d0f912055f2c8d5f78b5fb6e96b93def810c81d706e7746e2bb91d",
+      "mainSha": "36f19fe745d0f912055f2c8d5f78b5fb6e96b93def810c81d706e7746e2bb91d",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/page.faq-02.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4a1908561ee829b1691e30cde823c6bbb99e5f4888909138d76d469e91a36321",
+      "mainSha": "4a1908561ee829b1691e30cde823c6bbb99e5f4888909138d76d469e91a36321",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/page.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "1c3c391759b584a54c0b728aee880ce04e7f2a02ead2d31b6aa7aeb1c63d82c3",
+      "mainSha": "1c3c391759b584a54c0b728aee880ce04e7f2a02ead2d31b6aa7aeb1c63d82c3",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/page.kids.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "0ed3c17e5cc3fbde758366cdd743d0f1a5dd759dcbdbe879607e98da8509376f",
+      "mainSha": "0ed3c17e5cc3fbde758366cdd743d0f1a5dd759dcbdbe879607e98da8509376f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/page.men.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ecf158718500e5c1de3616b48657826369b9d97507c7abbd16aba5845c13cff6",
+      "mainSha": "ecf158718500e5c1de3616b48657826369b9d97507c7abbd16aba5845c13cff6",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/page.our-store.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "6c0ae1f3c29171c51d698b99ed3c2ff5aa2ad8878f5f9a2887d67dd6403d2f04",
+      "mainSha": "6c0ae1f3c29171c51d698b99ed3c2ff5aa2ad8878f5f9a2887d67dd6403d2f04",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/page.store-locations.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "b60314522711f36e5d90269809666c516c4b412fa03667cbdf7f8d6aa8cd315f",
+      "mainSha": "b60314522711f36e5d90269809666c516c4b412fa03667cbdf7f8d6aa8cd315f",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/page.timeline.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "4c61f6ae168c9e362e57d3bcb6657d75d9ead5b7d0b56d448448f8f49ebd38d8",
+      "mainSha": "4c61f6ae168c9e362e57d3bcb6657d75d9ead5b7d0b56d448448f8f49ebd38d8",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/page.women.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ff47f234fdb0b8577b530d4a492d30a331169a0699f30ce78d25941ab05115a1",
+      "mainSha": "ff47f234fdb0b8577b530d4a492d30a331169a0699f30ce78d25941ab05115a1",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/password.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "44bddb5c56578006aa2c63750d13363c4864da79b400b871cfa1568f71238bef",
+      "mainSha": "44bddb5c56578006aa2c63750d13363c4864da79b400b871cfa1568f71238bef",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/product.-2.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "ccc2a8eb9d11d5fa130fd85ba2e43e4585bdaa51bb185bbef310838be4dd87b9",
+      "mainSha": "35b7384f22bb2ef43276e44374c584a1272a22ff80e092935d1fcd042b83872b",
+      "same": false,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/product.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "60ef51b4149be248ef83fbef406a7baf40204e82b212397119f43f6a2652ac5a",
+      "mainSha": "d1871ef0af6e9204e4ab607557dab61c12f13cdd5794394ba9058255b78d2f0b",
+      "same": false,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/product.only_config.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "1efb23ed743b06c2e3bfb106d7da3072c03545fdcced3ab57870feea7fd6d659",
+      "mainSha": "1efb23ed743b06c2e3bfb106d7da3072c03545fdcced3ab57870feea7fd6d659",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/search.compare.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "48cd7b1fb487b0c2e0aa22d2d8b80d6f9f06be8ed790eb4a4872812c7b3af0cb",
+      "mainSha": "48cd7b1fb487b0c2e0aa22d2d8b80d6f9f06be8ed790eb4a4872812c7b3af0cb",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/search.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "555cb562d82c718f029dc8f1640320fc30211520c3dfe1a7cda2231d88282f55",
+      "mainSha": "555cb562d82c718f029dc8f1640320fc30211520c3dfe1a7cda2231d88282f55",
+      "same": true,
+      "copyStatus": 200
+    },
+    {
+      "key": "templates/search.wishlist.json",
+      "inCopy": true,
+      "inMain": true,
+      "copySha": "6a927d75b1a60d37df4e7a8fabd52b08d5018a18c38147629540e6219088777b",
+      "mainSha": "6a927d75b1a60d37df4e7a8fabd52b08d5018a18c38147629540e6219088777b",
+      "same": true,
+      "copyStatus": 200
+    }
+  ],
+  "summary": {
+    "onlyCopy": [
+      "assets/ops-cro.css",
+      "assets/ops-cro.js",
+      "sections/ops-cart-recs.liquid",
+      "sections/ops-reviews.liquid"
+    ],
+    "onlyMain": [],
+    "changed": [
+      "blocks/_image-gallery_manual.liquid",
+      "blocks/_slide-item.liquid",
+      "config/settings_data.json",
+      "sections/heading-collection.liquid",
+      "sections/main-product.liquid",
+      "sections/related-products.liquid",
+      "templates/cart.json",
+      "templates/product.-2.json",
+      "templates/product.json"
+    ]
+  }
+}

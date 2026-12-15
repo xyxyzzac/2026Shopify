@@ -1,0 +1,33 @@
+{
+ "main": {
+  "size": 52688,
+  "checksum": "baf4fb187527c9f3b1186acab87e154f",
+  "updated_at": "2026-12-01T12:09:34-08:00"
+ },
+ "block": {
+  "before": {
+   "image_ratio": "portrait",
+   "media_size": "large",
+   "desktop_media_layout": "thumbnail_bottom"
+  },
+  "after": {
+   "image_ratio": "adapt_image",
+   "media_size": "large",
+   "desktop_media_layout": "thumbnail_bottom"
+  }
+ },
+ "measure": {
+  "docH": 13960,
+  "leftBottom": 936,
+  "rightBottom": 1185,
+  "mainImg": {
+   "w": 658,
+   "h": 658,
+   "cssRatio": "1.0000",
+   "natW": 1440,
+   "natH": 1440
+  },
+  "sw": 1440,
+  "iw": 1440
+ }
+}

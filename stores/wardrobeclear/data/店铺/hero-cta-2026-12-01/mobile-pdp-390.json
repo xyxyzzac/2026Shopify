@@ -1,0 +1,119 @@
+{
+ "docH": 11218,
+ "vh": 844,
+ "h1": {
+  "sel": "h1",
+  "tag": "H1",
+  "cls": "hdt-product__title hdt-h5",
+  "top": 700,
+  "h": 135,
+  "w": 360,
+  "fs": "26px",
+  "fs2": "rgb(17, 17, 17)"
+ },
+ "out": {
+  ".hdt-product__media": {
+   "sel": ".hdt-product__media",
+   "tag": "DIV",
+   "cls": "hdt-ratio hdt-product__media",
+   "top": 233,
+   "h": 360,
+   "w": 360,
+   "fs": "15px",
+   "fs2": "rgb(134, 134, 134)"
+  },
+  ".hdt-product-media": {
+   "sel": ".hdt-product-media",
+   "tag": "HDT-PRODUCT-MEDIA",
+   "cls": "hdt-product-media hdt-product-media__layout-thumbnail_left hdt-product-thumb-size__medium ",
+   "top": 233,
+   "h": 455,
+   "w": 360,
+   "fs": "15px",
+   "fs2": "rgb(134, 134, 134)"
+  },
+  ".hdt-product__gallery": null,
+  ".hdt-product-gallery": null,
+  ".hdt-product__thumbnail": null,
+  ".hdt-product__main-media": null,
+  ".hdt-media-wrapper": null,
+  ".hdt-product__image": null,
+  ".hdt-product-info__item.hdt-product__title": null,
+  "h1": {
+   "sel": "h1",
+   "tag": "H1",
+   "cls": "hdt-product__title hdt-h5",
+   "top": 700,
+   "h": 135,
+   "w": 360,
+   "fs": "26px",
+   "fs2": "rgb(17, 17, 17)"
+  },
+  ".hdt-price": {
+   "sel": ".hdt-price",
+   "tag": "HDT-PRICE",
+   "cls": "hdt-price",
+   "top": 952,
+   "h": 27,
+   "w": 79,
+   "fs": "27px",
+   "fs2": "rgb(0, 0, 0)"
+  },
+  ".hdt-price-wrapp": {
+   "sel": ".hdt-price-wrapp",
+   "tag": "DIV",
+   "cls": "hdt-price-wrapp hdt-price--show-badge js-intent",
+   "top": 952,
+   "h": 27,
+   "w": 360,
+   "fs": "15px",
+   "fs2": "rgb(0, 0, 0)"
+  },
+  ".hdt-product-form": null,
+  ".hdt-product__form": null
+ },
+ "bigImgs": [
+  {
+   "src": "be2e33460cc69f376eefa8cf0e348737.webp?v=1793937951&width=823",
+   "w": 360,
+   "h": 360,
+   "top": 233,
+   "parent": "hdt-ratio hdt-product__media"
+  },
+  {
+   "src": "4c5d747a3c2914618f2c6f704b7ad60d.webp?v=1793937951&width=713",
+   "w": 360,
+   "h": 360,
+   "top": 233,
+   "parent": "hdt-ratio hdt-product__media"
+  },
+  {
+   "src": "d8311e0395fd91ad9b0fca46b6047bb2.webp?v=1793937951&width=713",
+   "w": 360,
+   "h": 360,
+   "top": 233,
+   "parent": "hdt-ratio hdt-product__media"
+  },
+  {
+   "src": "6c3c377de202a1bda6ad8e50f4b47ce1.webp?v=1793937951&width=713",
+   "w": 360,
+   "h": 360,
+   "top": 233,
+   "parent": "hdt-ratio hdt-product__media"
+  },
+  {
+   "src": "a98ea49bc13c2fc5934a82c87b662d93.webp?v=1793937951&width=713",
+   "w": 360,
+   "h": 360,
+   "top": 233,
+   "parent": "hdt-ratio hdt-product__media"
+  },
+  {
+   "src": "",
+   "w": 360,
+   "h": 360,
+   "top": 233,
+   "parent": "hdt-ratio hdt-product__media"
+  }
+ ]
+}

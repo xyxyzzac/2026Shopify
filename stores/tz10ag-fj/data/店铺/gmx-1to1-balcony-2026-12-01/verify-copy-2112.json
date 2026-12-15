@@ -1,0 +1,236 @@
+{
+  "after-1440": {
+    "vw": 1440,
+    "docW": 1440,
+    "docH": 12367,
+    "h1": "Smart Pixel Curtain Lights with APP Control, Remote & Custom DIY Designs— Buy 1, Get 1 Free",
+    "h1Box": {
+      "x": 752,
+      "y": 145,
+      "w": 638,
+      "h": 58
+    },
+    "priceRowHTML": "<div class=\"gmx-price\" style=\"display:flex;align-items:baseline;gap:12px;margin:8px 0 16px;white-space:nowrap\">\n  <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€29,99</span>\n  <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through;display:none\"></span>\n</div>",
+    "nowText": "€29,99",
+    "wasText": "",
+    "wasDisplay": "none",
+    "wasBox": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    "nowBox": {
+      "x": 752,
+      "y": 222,
+      "w": 90,
+      "h": 44
+    },
+    "stockText": "Only 7 left in stock",
+    "stockBox": {
+      "x": 752,
+      "y": 537,
+      "w": 638,
+      "h": 18
+    },
+    "bundlePresent": true,
+    "bundleTitle": "2Pack-30%Off:",
+    "bundleBox": {
+      "x": 752,
+      "y": 703,
+      "w": 638,
+      "h": 379
+    },
+    "buyTogether": "Buy Together",
+    "bundleTotals": "Total: €41,99€59,98 Save €17,99",
+    "bundleItemPrices": [
+      "€20,99",
+      "€20,99"
+    ],
+    "atcBox": {
+      "x": 752,
+      "y": 569,
+      "w": 638,
+      "h": 42
+    },
+    "optionCount": 0,
+    "reviewImgs": 0,
+    "reviewParas": 7,
+    "reviewMeta": " What People Are Saying Join our growing community of happy decorators bringing festive magic to their homes. ★★★★★\"Thes",
+    "hasPromoBar": false,
+    "hostSet": [
+      "glomyx.com",
+      "cdn.shopify.com"
+    ],
+    "status": 200
+  },
+  "after-390": {
+    "vw": 390,
+    "docW": 390,
+    "docH": 13577,
+    "h1": "Smart Pixel Curtain Lights with APP Control, Remote & Custom DIY Designs— Buy 1, Get 1 Free",
+    "h1Box": {
+      "x": 16,
+      "y": 507,
+      "w": 358,
+      "h": 135
+    },
+    "priceRowHTML": "<div class=\"gmx-price\" style=\"display:flex;align-items:baseline;gap:12px;margin:8px 0 16px;white-space:nowrap\">\n  <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€29,99</span>\n  <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through;display:none\"></span>\n</div>",
+    "nowText": "€29,99",
+    "wasText": "",
+    "wasDisplay": "none",
+    "wasBox": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    "nowBox": {
+      "x": 16,
+      "y": 662,
+      "w": 90,
+      "h": 31
+    },
+    "stockText": "Only 7 left in stock",
+    "stockBox": {
+      "x": 16,
+      "y": 1009,
+      "w": 358,
+      "h": 18
+    },
+    "bundlePresent": true,
+    "bundleTitle": "2Pack-30%Off:",
+    "bundleBox": {
+      "x": 16,
+      "y": 1185,
+      "w": 358,
+      "h": 515
+    },
+    "buyTogether": "Buy Together",
+    "bundleTotals": "Total: €41,99€59,98 Save €17,99",
+    "bundleItemPrices": [
+      "€20,99",
+      "€20,99"
+    ],
+    "atcBox": {
+      "x": 16,
+      "y": 1041,
+      "w": 358,
+      "h": 48
+    },
+    "optionCount": 0,
+    "reviewImgs": 0,
+    "reviewParas": 7,
+    "reviewMeta": " What People Are Saying Join our growing community of happy decorators bringing festive magic to their homes. ★★★★★\"Thes",
+    "hasPromoBar": false,
+    "hostSet": [
+      "glomyx.com",
+      "cdn.shopify.com"
+    ],
+    "status": 200
+  },
+  "before-1440": {
+    "vw": 1440,
+    "docW": 1440,
+    "docH": 6979,
+    "h1": "Smart Pixel Curtain Lights with APP Control, Remote & Custom DIY Designs— Buy 1, Get 1 Free",
+    "h1Box": {
+      "x": 752,
+      "y": 145,
+      "w": 638,
+      "h": 58
+    },
+    "priceRowHTML": "<div class=\"gmx-price\" style=\"display:flex;align-items:baseline;gap:12px;margin:8px 0 16px\">\n  <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€29,99</span>\n  <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through;display:none\"></span>\n</div>",
+    "nowText": "€29,99",
+    "wasText": "",
+    "wasDisplay": "none",
+    "wasBox": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    "nowBox": {
+      "x": 752,
+      "y": 222,
+      "w": 90,
+      "h": 44
+    },
+    "stockText": null,
+    "stockBox": null,
+    "bundlePresent": false,
+    "bundleTitle": null,
+    "bundleBox": null,
+    "buyTogether": null,
+    "bundleTotals": null,
+    "bundleItemPrices": [],
+    "atcBox": {
+      "x": 752,
+      "y": 664,
+      "w": 638,
+      "h": 42
+    },
+    "optionCount": 0,
+    "reviewImgs": 0,
+    "reviewParas": 0,
+    "reviewMeta": null,
+    "hasPromoBar": true,
+    "hostSet": [
+      "glomyx.com",
+      "cdn.shopify.com"
+    ],
+    "status": 200
+  },
+  "before-390": {
+    "vw": 390,
+    "docW": 390,
+    "docH": 9227,
+    "h1": "Smart Pixel Curtain Lights with APP Control, Remote & Custom DIY Designs— Buy 1, Get 1 Free",
+    "h1Box": {
+      "x": 16,
+      "y": 507,
+      "w": 358,
+      "h": 135
+    },
+    "priceRowHTML": "<div class=\"gmx-price\" style=\"display:flex;align-items:baseline;gap:12px;margin:8px 0 16px\">\n  <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€29,99</span>\n  <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through;display:none\"></span>\n</div>",
+    "nowText": "€29,99",
+    "wasText": "",
+    "wasDisplay": "none",
+    "wasBox": {
+      "x": 0,
+      "y": 0,
+      "w": 0,
+      "h": 0
+    },
+    "nowBox": {
+      "x": 16,
+      "y": 662,
+      "w": 90,
+      "h": 31
+    },
+    "stockText": null,
+    "stockBox": null,
+    "bundlePresent": false,
+    "bundleTitle": null,
+    "bundleBox": null,
+    "buyTogether": null,
+    "bundleTotals": null,
+    "bundleItemPrices": [],
+    "atcBox": {
+      "x": 16,
+      "y": 1134,
+      "w": 358,
+      "h": 48
+    },
+    "optionCount": 0,
+    "reviewImgs": 0,
+    "reviewParas": 0,
+    "reviewMeta": null,
+    "hasPromoBar": true,
+    "hostSet": [
+      "glomyx.com",
+      "cdn.shopify.com"
+    ],
+    "status": 200
+  }
+}

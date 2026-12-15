@@ -1,0 +1,1858 @@
+{
+ "archivedAt": "2026-11-30T04:15:36.433Z",
+ "theme": {
+  "id": "gid://shopify/OnlineStoreTheme/188255174744",
+  "name": "ZZ-作废-glomyx-staging-2026-11-10-11-28",
+  "role": "UNPUBLISHED",
+  "updatedAt": "2026-11-27T18:32:21Z"
+ },
+ "note": "删除前存档：文件清单（filename+size）与 templates/index.json 全文",
+ "files": [
+  {
+   "filename": "assets/base.css",
+   "size": "130057"
+  },
+  {
+   "filename": "assets/categories-section.min.css",
+   "size": "3469"
+  },
+  {
+   "filename": "assets/cursor-close.svg",
+   "size": "797"
+  },
+  {
+   "filename": "assets/cursor-zoom-in.svg",
+   "size": "312"
+  },
+  {
+   "filename": "assets/custom.js",
+   "size": "80221"
+  },
+  {
+   "filename": "assets/customer.min.js",
+   "size": "2167"
+  },
+  {
+   "filename": "assets/day.js",
+   "size": "8377"
+  },
+  {
+   "filename": "assets/day.min.js",
+   "size": "7134"
+  },
+  {
+   "filename": "assets/ecomposer.json",
+   "size": "6368"
+  },
+  {
+   "filename": "assets/es-photoswipe.min.js",
+   "size": "60033"
+  },
+  {
+   "filename": "assets/facets.css",
+   "size": "16092"
+  },
+  {
+   "filename": "assets/facets.min.js",
+   "size": "15418"
+  },
+  {
+   "filename": "assets/global.min.js",
+   "size": "157766"
+  },
+  {
+   "filename": "assets/hdt-accordion.css",
+   "size": "5662"
+  },
+  {
+   "filename": "assets/hdt-announcement-bar.css",
+   "size": "3638"
+  },
+  {
+   "filename": "assets/hdt-banner.css",
+   "size": "3863"
+  },
+  {
+   "filename": "assets/hdt-blog-post.css",
+   "size": "5642"
+  },
+  {
+   "filename": "assets/hdt-bundle-product.css",
+   "size": "8990"
+  },
+  {
+   "filename": "assets/hdt-cart-drawer.css",
+   "size": "17625"
+  },
+  {
+   "filename": "assets/hdt-collections-list.css",
+   "size": "19608"
+  },
+  {
+   "filename": "assets/hdt-compare.css",
+   "size": "3234"
+  },
+  {
+   "filename": "assets/hdt-contact.css",
+   "size": "3584"
+  },
+  {
+   "filename": "assets/hdt-countdown.css",
+   "size": "3607"
+  },
+  {
+   "filename": "assets/hdt-currencies.js",
+   "size": "25450"
+  },
+  {
+   "filename": "assets/hdt-customer.css",
+   "size": "11109"
+  },
+  {
+   "filename": "assets/hdt-exit-popup.css",
+   "size": "3930"
+  },
+  {
+   "filename": "assets/hdt-hero.css",
+   "size": "5148"
+  },
+  {
+   "filename": "assets/hdt-icon-box.css",
+   "size": "10156"
+  },
+  {
+   "filename": "assets/hdt-icon-social.css",
+   "size": "7704"
+  },
+  {
+   "filename": "assets/hdt-image-with-text.css",
+   "size": "8105"
+  },
+  {
+   "filename": "assets/hdt-list-categories.css",
+   "size": "4779"
+  },
+  {
+   "filename": "assets/hdt-lookbook-products.css",
+   "size": "6933"
+  },
+  {
+   "filename": "assets/hdt-lookbook.css",
+   "size": "7468"
+  },
+  {
+   "filename": "assets/hdt-main-article.css",
+   "size": "7973"
+  },
+  {
+   "filename": "assets/hdt-main-blog.css",
+   "size": "1582"
+  },
+  {
+   "filename": "assets/hdt-main-cart.css",
+   "size": "13742"
+  },
+  {
+   "filename": "assets/hdt-main-collection.css",
+   "size": "15032"
+  },
+  {
+   "filename": "assets/hdt-main-compare.css",
+   "size": "4000"
+  },
+  {
+   "filename": "assets/hdt-newsletter-popup.css",
+   "size": "2716"
+  },
+  {
+   "filename": "assets/hdt-pagination.css",
+   "size": "1755"
+  },
+  {
+   "filename": "assets/hdt-pickup-availability.css",
+   "size": "1902"
+  },
+  {
+   "filename": "assets/hdt-policy.css",
+   "size": "1730"
+  },
+  {
+   "filename": "assets/hdt-price-tables.css",
+   "size": "2805"
+  },
+  {
+   "filename": "assets/hdt-product-card.scss.css",
+   "size": "56376"
+  },
+  {
+   "filename": "assets/hdt-product-tabs.css",
+   "size": "6372"
+  },
+  {
+   "filename": "assets/hdt-quick-order-list.css",
+   "size": "3382"
+  },
+  {
+   "filename": "assets/hdt-search-form.css",
+   "size": "18368"
+  },
+  {
+   "filename": "assets/hdt-section-password.css",
+   "size": "0"
+  },
+  {
+   "filename": "assets/hdt-slideshow.css",
+   "size": "15010"
+  },
+  {
+   "filename": "assets/hdt-sticky-atc.css",
+   "size": "2016"
+  },
+  {
+   "filename": "assets/hdt-tabs-collections.css",
+   "size": "3408"
+  },
+  {
+   "filename": "assets/hdt-top-bar.css",
+   "size": "2533"
+  },
+  {
+   "filename": "assets/hdt-widget.css",
+   "size": "11527"
+  },
+  {
+   "filename": "assets/heading.css",
+   "size": "2843"
+  },
+  {
+   "filename": "assets/importmap.min.js",
+   "size": "33126"
+  },
+  {
+   "filename": "assets/newsletter.css",
+   "size": "5158"
+  },
+  {
+   "filename": "assets/testimonials.css",
+   "size": "30068"
+  },
+  {
+   "filename": "assets/theme.css",
+   "size": "205017"
+  },
+  {
+   "filename": "assets/top-head.css",
+   "size": "1495"
+  },
+  {
+   "filename": "assets/vendor.min.js",
+   "size": "125829"
+  },
+  {
+   "filename": "blocks/ai_gen_block_025b81a.liquid",
+   "size": "2300"
+  },
+  {
+   "filename": "blocks/ai_gen_block_f849b00.liquid",
+   "size": "5670"
+  },
+  {
+   "filename": "blocks/button.liquid",
+   "size": "10744"
+  },
+  {
+   "filename": "blocks/group.liquid",
+   "size": "1758"
+  },
+  {
+   "filename": "blocks/heading.liquid",
+   "size": "3874"
+  },
+  {
+   "filename": "blocks/line.liquid",
+   "size": "3239"
+  },
+  {
+   "filename": "blocks/paragraph.liquid",
+   "size": "4865"
+  },
+  {
+   "filename": "blocks/section-heading.liquid",
+   "size": "1030"
+  },
+  {
+   "filename": "blocks/spacer.liquid",
+   "size": "1059"
+  },
+  {
+   "filename": "blocks/text.liquid",
+   "size": "4093"
+  },
+  {
+   "filename": "blocks/video.liquid",
+   "size": "1919"
+  },
+  {
+   "filename": "blocks/_agree.liquid",
+   "size": "1167"
+  },
+  {
+   "filename": "blocks/_article-comments.liquid",
+   "size": "7156"
+  },
+  {
+   "filename": "blocks/_article-content.liquid",
+   "size": "1263"
+  },
+  {
+   "filename": "blocks/_article-image.liquid",
+   "size": "1881"
+  },
+  {
+   "filename": "blocks/_article-navigation.liquid",
+   "size": "3431"
+  },
+  {
+   "filename": "blocks/_article-related.liquid",
+   "size": "17737"
+  },
+  {
+   "filename": "blocks/_article-tag-shares.liquid",
+   "size": "16980"
+  },
+  {
+   "filename": "blocks/_article-title.liquid",
+   "size": "6273"
+  },
+  {
+   "filename": "blocks/_banner-item.liquid",
+   "size": "10418"
+  },
+  {
+   "filename": "blocks/_banner_item_column.liquid",
+   "size": "985"
+  },
+  {
+   "filename": "blocks/_banner_item_split.liquid",
+   "size": "7656"
+  },
+  {
+   "filename": "blocks/_cart_line.liquid",
+   "size": "271"
+  },
+  {
+   "filename": "blocks/_category.liquid",
+   "size": "2761"
+  },
+  {
+   "filename": "blocks/_collection_heading.liquid",
+   "size": "1514"
+  },
+  {
+   "filename": "blocks/_collection_item_manual.liquid",
+   "size": "9588"
+  },
+  {
+   "filename": "blocks/_compare_color.liquid",
+   "size": "10437"
+  },
+  {
+   "filename": "blocks/_countdown.liquid",
+   "size": "6566"
+  },
+  {
+   "filename": "blocks/_currency.liquid",
+   "size": "518"
+  },
+  {
+   "filename": "blocks/_custom-liquid.liquid",
+   "size": "430"
+  },
+  {
+   "filename": "blocks/_delivery_return.liquid",
+   "size": "10115"
+  },
+  {
+   "filename": "blocks/_gallery_item.liquid",
+   "size": "3248"
+  },
+  {
+   "filename": "blocks/_group-product-tab.liquid",
+   "size": "1310"
+  },
+  {
+   "filename": "blocks/_group-product.liquid",
+   "size": "2095"
+  },
+  {
+   "filename": "blocks/_heading_slider_button.liquid",
+   "size": "4710"
+  },
+  {
+   "filename": "blocks/_icon.liquid",
+   "size": "6506"
+  },
+  {
+   "filename": "blocks/_icon_block.liquid",
+   "size": "7763"
+  },
+  {
+   "filename": "blocks/_image-gallery_manual.liquid",
+   "size": "2392"
+  },
+  {
+   "filename": "blocks/_image-masonry.liquid",
+   "size": "5392"
+  },
+  {
+   "filename": "blocks/_image-text-col.liquid",
+   "size": "2604"
+  },
+  {
+   "filename": "blocks/_image-text-column.liquid",
+   "size": "1487"
+  },
+  {
+   "filename": "blocks/_image.liquid",
+   "size": "4066"
+  },
+  {
+   "filename": "blocks/_img_trust.liquid",
+   "size": "2809"
+  },
+  {
+   "filename": "blocks/_incoming-mess.liquid",
+   "size": "3796"
+  },
+  {
+   "filename": "blocks/_item-masonry.liquid",
+   "size": "7631"
+  },
+  {
+   "filename": "blocks/_language.liquid",
+   "size": "502"
+  },
+  {
+   "filename": "blocks/_load-more.liquid",
+   "size": "5111"
+  },
+  {
+   "filename": "blocks/_logo-item.liquid",
+   "size": "1935"
+  },
+  {
+   "filename": "blocks/_lookbook.liquid",
+   "size": "5314"
+  },
+  {
+   "filename": "blocks/_media.liquid",
+   "size": "4837"
+  },
+  {
+   "filename": "blocks/_menu.liquid",
+   "size": "1436"
+  },
+  {
+   "filename": "blocks/_multi_column.liquid",
+   "size": "11494"
+  },
+  {
+   "filename": "blocks/_multi_column_2.liquid",
+   "size": "10901"
+  },
+  {
+   "filename": "blocks/_multi_row.liquid",
+   "size": "1104"
+  },
+  {
+   "filename": "blocks/_multi_row_2.liquid",
+   "size": "1106"
+  },
+  {
+   "filename": "blocks/_newsletter.liquid",
+   "size": "3901"
+  },
+  {
+   "filename": "blocks/_newsletter_2.liquid",
+   "size": "2414"
+  },
+  {
+   "filename": "blocks/_payment_icons.liquid",
+   "size": "1653"
+  },
+  {
+   "filename": "blocks/_pin-product.liquid",
+   "size": "15801"
+  },
+  {
+   "filename": "blocks/_pin-text.liquid",
+   "size": "5759"
+  },
+  {
+   "filename": "blocks/_pin_product_2.liquid",
+   "size": "6447"
+  },
+  {
+   "filename": "blocks/_price_table_item.liquid",
+   "size": "4993"
+  },
+  {
+   "filename": "blocks/_product-ask-question.liquid",
+   "size": "5921"
+  },
+  {
+   "filename": "blocks/_product-badges.liquid",
+   "size": "8278"
+  },
+  {
+   "filename": "blocks/_product-brands.liquid",
+   "size": "937"
+  },
+  {
+   "filename": "blocks/_product-buy-button.liquid",
+   "size": "8804"
+  },
+  {
+   "filename": "blocks/_product-countdown.liquid",
+   "size": "13475"
+  },
+  {
+   "filename": "blocks/_product-delivery-return.liquid",
+   "size": "2633"
+  },
+  {
+   "filename": "blocks/_product-description.liquid",
+   "size": "3461"
+  },
+  {
+   "filename": "blocks/_product-extra-link.liquid",
+   "size": "681"
+  },
+  {
+   "filename": "blocks/_product-inventory.liquid",
+   "size": "8850"
+  },
+  {
+   "filename": "blocks/_product-item-property.liquid",
+   "size": "12842"
+  },
+  {
+   "filename": "blocks/_product-link-custom.liquid",
+   "size": "779"
+  },
+  {
+   "filename": "blocks/_product-linked.liquid",
+   "size": "12391"
+  },
+  {
+   "filename": "blocks/_product-live-review.liquid",
+   "size": "2452"
+  },
+  {
+   "filename": "blocks/_product-medias.liquid",
+   "size": "24578"
+  },
+  {
+   "filename": "blocks/_product-meta-barcode.liquid",
+   "size": "1200"
+  },
+  {
+   "filename": "blocks/_product-meta-options.liquid",
+   "size": "748"
+  },
+  {
+   "filename": "blocks/_product-meta-sku.liquid",
+   "size": "1112"
+  },
+  {
+   "filename": "blocks/_product-meta-type.liquid",
+   "size": "939"
+  },
+  {
+   "filename": "blocks/_product-meta-vendor.liquid",
+   "size": "970"
+  },
+  {
+   "filename": "blocks/_product-meta.liquid",
+   "size": "613"
+  },
+  {
+   "filename": "blocks/_product-order.liquid",
+   "size": "14148"
+  },
+  {
+   "filename": "blocks/_product-payment-terms.liquid",
+   "size": "1132"
+  },
+  {
+   "filename": "blocks/_product-pickup.liquid",
+   "size": "7269"
+  },
+  {
+   "filename": "blocks/_product-price.liquid",
+   "size": "1196"
+  },
+  {
+   "filename": "blocks/_product-size-chart.liquid",
+   "size": "3538"
+  },
+  {
+   "filename": "blocks/_product-sold.liquid",
+   "size": "13490"
+  },
+  {
+   "filename": "blocks/_product-tab-add.liquid",
+   "size": "1600"
+  },
+  {
+   "filename": "blocks/_product-tab-customliquid.liquid",
+   "size": "1276"
+  },
+  {
+   "filename": "blocks/_product-tab-des.liquid",
+   "size": "1089"
+  },
+  {
+   "filename": "blocks/_product-tab-html.liquid",
+   "size": "1461"
+  },
+  {
+   "filename": "blocks/_product-tab-review.liquid",
+   "size": "1001"
+  },
+  {
+   "filename": "blocks/_product-tax-ship.liquid",
+   "size": "775"
+  },
+  {
+   "filename": "blocks/_product-title.liquid",
+   "size": "1910"
+  },
+  {
+   "filename": "blocks/_product-trust-badge.liquid",
+   "size": "5236"
+  },
+  {
+   "filename": "blocks/_product-variant-picker.liquid",
+   "size": "16656"
+  },
+  {
+   "filename": "blocks/_product-video.liquid",
+   "size": "6437"
+  },
+  {
+   "filename": "blocks/_product_back_instock.liquid",
+   "size": "5794"
+  },
+  {
+   "filename": "blocks/_product_bundle.liquid",
+   "size": "12052"
+  },
+  {
+   "filename": "blocks/_product_complimentary.liquid",
+   "size": "1521"
+  },
+  {
+   "filename": "blocks/_quantity-selector.liquid",
+   "size": "4207"
+  },
+  {
+   "filename": "blocks/_quickview-content.liquid",
+   "size": "1687"
+  },
+  {
+   "filename": "blocks/_quickview-medias.liquid",
+   "size": "9864"
+  },
+  {
+   "filename": "blocks/_quote.liquid",
+   "size": "9181"
+  },
+  {
+   "filename": "blocks/_rating-star.liquid",
+   "size": "9529"
+  },
+  {
+   "filename": "blocks/_share_buttons.liquid",
+   "size": "5394"
+  },
+  {
+   "filename": "blocks/_slide-item.liquid",
+   "size": "12970"
+  },
+  {
+   "filename": "blocks/_slide-split-item.liquid",
+   "size": "9155"
+  },
+  {
+   "filename": "blocks/_slide_product-title.liquid",
+   "size": "1213"
+  },
+  {
+   "filename": "blocks/_socials.liquid",
+   "size": "3633"
+  },
+  {
+   "filename": "blocks/_subtotal_price.liquid",
+   "size": "1358"
+  },
+  {
+   "filename": "blocks/_tax.liquid",
+   "size": "843"
+  },
+  {
+   "filename": "blocks/_testimonial-ba-item.liquid",
+   "size": "5046"
+  },
+  {
+   "filename": "blocks/_testimonial-item.liquid",
+   "size": "7026"
+  },
+  {
+   "filename": "blocks/_time-line.liquid",
+   "size": "4619"
+  },
+  {
+   "filename": "blocks/_user-infomation.liquid",
+   "size": "1043"
+  },
+  {
+   "filename": "blocks/_variant-info.liquid",
+   "size": "1866"
+  },
+  {
+   "filename": "blocks/_view-all-heading.liquid",
+   "size": "5520"
+  },
+  {
+   "filename": "blocks/_view-all.liquid",
+   "size": "4632"
+  },
+  {
+   "filename": "blocks/_view-product-detail.liquid",
+   "size": "757"
+  },
+  {
+   "filename": "config/settings_data.json",
+   "size": "13088"
+  },
+  {
+   "filename": "config/settings_schema.json",
+   "size": "58339"
+  },
+  {
+   "filename": "layout/password.liquid",
+   "size": "2490"
+  },
+  {
+   "filename": "layout/theme.liquid",
+   "size": "4422"
+  },
+  {
+   "filename": "locales/de.json",
+   "size": "27145"
+  },
+  {
+   "filename": "locales/en.default.json",
+   "size": "30281"
+  },
+  {
+   "filename": "locales/en.default.schema.json",
+   "size": "176771"
+  },
+  {
+   "filename": "sections/404.liquid",
+   "size": "9797"
+  },
+  {
+   "filename": "sections/accordion.liquid",
+   "size": "15781"
+  },
+  {
+   "filename": "sections/accordion_inline.liquid",
+   "size": "11411"
+  },
+  {
+   "filename": "sections/announcement-bar.liquid",
+   "size": "9788"
+  },
+  {
+   "filename": "sections/apps.liquid",
+   "size": "668"
+  },
+  {
+   "filename": "sections/back_top.liquid",
+   "size": "6447"
+  },
+  {
+   "filename": "sections/banner-carousel.liquid",
+   "size": "18582"
+  },
+  {
+   "filename": "sections/banner-masonry.liquid",
+   "size": "7783"
+  },
+  {
+   "filename": "sections/banner-product-grid.liquid",
+   "size": "15321"
+  },
+  {
+   "filename": "sections/banner.liquid",
+   "size": "19661"
+  },
+  {
+   "filename": "sections/blog.liquid",
+   "size": "23151"
+  },
+  {
+   "filename": "sections/blog_new.liquid",
+   "size": "20231"
+  },
+  {
+   "filename": "sections/brands.liquid",
+   "size": "9560"
+  },
+  {
+   "filename": "sections/brc-nav-product.liquid",
+   "size": "9044"
+  },
+  {
+   "filename": "sections/bundle-product.liquid",
+   "size": "21084"
+  },
+  {
+   "filename": "sections/cart-drawer.liquid",
+   "size": "42846"
+  },
+  {
+   "filename": "sections/categories-section.liquid",
+   "size": "7440"
+  },
+  {
+   "filename": "sections/collection-list-simple.liquid",
+   "size": "6739"
+  },
+  {
+   "filename": "sections/collections-list-manual.liquid",
+   "size": "10235"
+  },
+  {
+   "filename": "sections/collections-list-tabs.liquid",
+   "size": "21625"
+  },
+  {
+   "filename": "sections/collections-list.liquid",
+   "size": "27894"
+  },
+  {
+   "filename": "sections/color-swatch.liquid",
+   "size": "9260"
+  },
+  {
+   "filename": "sections/compare-offcanvas.liquid",
+   "size": "5577"
+  },
+  {
+   "filename": "sections/config-group.json",
+   "size": "779"
+  },
+  {
+   "filename": "sections/cookie-popup.liquid",
+   "size": "137"
+  },
+  {
+   "filename": "sections/cookies.liquid",
+   "size": "6747"
+  },
+  {
+   "filename": "sections/custom-line.liquid",
+   "size": "3456"
+  },
+  {
+   "filename": "sections/custom-liquid.liquid",
+   "size": "1956"
+  },
+  {
+   "filename": "sections/custom-section.liquid",
+   "size": "8150"
+  },
+  {
+   "filename": "sections/discount-collection.liquid",
+   "size": "29944"
+  },
+  {
+   "filename": "sections/exit-popup.liquid",
+   "size": "19405"
+  },
+  {
+   "filename": "sections/featured-collection-carousel.liquid",
+   "size": "28401"
+  },
+  {
+   "filename": "sections/featured-collection-grid.liquid",
+   "size": "25136"
+  },
+  {
+   "filename": "sections/featured-product.liquid",
+   "size": "8486"
+  },
+  {
+   "filename": "sections/footer-group.json",
+   "size": "3746"
+  },
+  {
+   "filename": "sections/footer.liquid",
+   "size": "33867"
+  },
+  {
+   "filename": "sections/form_contact-width-text.liquid",
+   "size": "5070"
+  },
+  {
+   "filename": "sections/hdt_predictive-search.liquid",
+   "size": "16261"
+  },
+  {
+   "filename": "sections/hdt_predictive-search2.liquid",
+   "size": "6804"
+  },
+  {
+   "filename": "sections/header-e-commerce.liquid",
+   "size": "30484"
+  },
+  {
+   "filename": "sections/header-group.json",
+   "size": "5053"
+  },
+  {
+   "filename": "sections/header-inline.liquid",
+   "size": "31497"
+  },
+  {
+   "filename": "sections/header-menu-bottom.liquid",
+   "size": "47996"
+  },
+  {
+   "filename": "sections/heading-article.liquid",
+   "size": "4540"
+  },
+  {
+   "filename": "sections/heading-collection.liquid",
+   "size": "13113"
+  },
+  {
+   "filename": "sections/hero-image.liquid",
+   "size": "15247"
+  },
+  {
+   "filename": "sections/icon-box.liquid",
+   "size": "7812"
+  },
+  {
+   "filename": "sections/image-gallery-manual.liquid",
+   "size": "8541"
+  },
+  {
+   "filename": "sections/image-gallery.liquid",
+   "size": "14038"
+  },
+  {
+   "filename": "sections/image-with-tabs-content.liquid",
+   "size": "20140"
+  },
+  {
+   "filename": "sections/image_text.liquid",
+   "size": "6858"
+  },
+  {
+   "filename": "sections/infinite-loop-slider.liquid",
+   "size": "50029"
+  },
+  {
+   "filename": "sections/instagram-feed-api.liquid",
+   "size": "16281"
+  },
+  {
+   "filename": "sections/lookbook-carousel.liquid",
+   "size": "11080"
+  },
+  {
+   "filename": "sections/lookbook-product.liquid",
+   "size": "18811"
+  },
+  {
+   "filename": "sections/main-account.liquid",
+   "size": "8477"
+  },
+  {
+   "filename": "sections/main-activate-account.liquid",
+   "size": "6343"
+  },
+  {
+   "filename": "sections/main-addresses.liquid",
+   "size": "21538"
+  },
+  {
+   "filename": "sections/main-article.liquid",
+   "size": "2936"
+  },
+  {
+   "filename": "sections/main-blog.liquid",
+   "size": "38312"
+  },
+  {
+   "filename": "sections/main-brands.liquid",
+   "size": "17835"
+  },
+  {
+   "filename": "sections/main-cart.liquid",
+   "size": "39917"
+  },
+  {
+   "filename": "sections/main-collection.liquid",
+   "size": "96512"
+  },
+  {
+   "filename": "sections/main-compare.liquid",
+   "size": "16946"
+  },
+  {
+   "filename": "sections/main-gift-cart.liquid",
+   "size": "7601"
+  },
+  {
+   "filename": "sections/main-heading.liquid",
+   "size": "6573"
+  },
+  {
+   "filename": "sections/main-list-collections.liquid",
+   "size": "15460"
+  },
+  {
+   "filename": "sections/main-login.liquid",
+   "size": "17406"
+  },
+  {
+   "filename": "sections/main-order.liquid",
+   "size": "20022"
+  },
+  {
+   "filename": "sections/main-page.liquid",
+   "size": "2603"
+  },
+  {
+   "filename": "sections/main-password-header.liquid",
+   "size": "6507"
+  },
+  {
+   "filename": "sections/main-password.liquid",
+   "size": "10580"
+  },
+  {
+   "filename": "sections/main-product-tabs.liquid",
+   "size": "19785"
+  },
+  {
+   "filename": "sections/main-product.liquid",
+   "size": "9751"
+  },
+  {
+   "filename": "sections/main-quick-add.liquid",
+   "size": "2610"
+  },
+  {
+   "filename": "sections/main-quick-view.liquid",
+   "size": "2132"
+  },
+  {
+   "filename": "sections/main-register.liquid",
+   "size": "8061"
+  },
+  {
+   "filename": "sections/main-reset-password.liquid",
+   "size": "6093"
+  },
+  {
+   "filename": "sections/main-search.liquid",
+   "size": "51582"
+  },
+  {
+   "filename": "sections/main-wishlist.liquid",
+   "size": "18422"
+  },
+  {
+   "filename": "sections/map-pin-info.liquid",
+   "size": "10867"
+  },
+  {
+   "filename": "sections/map-with-text.liquid",
+   "size": "5124"
+  },
+  {
+   "filename": "sections/marquee.liquid",
+   "size": "16246"
+  },
+  {
+   "filename": "sections/newsletter-modal.liquid",
+   "size": "9146"
+  },
+  {
+   "filename": "sections/newsletter-popup.liquid",
+   "size": "145"
+  },
+  {
+   "filename": "sections/newsletter-with-image.liquid",
+   "size": "8389"
+  },
+  {
+   "filename": "sections/newsletter.liquid",
+   "size": "5364"
+  },
+  {
+   "filename": "sections/pickup-availability.liquid",
+   "size": "156"
+  },
+  {
+   "filename": "sections/popover-currencies.liquid",
+   "size": "35"
+  },
+  {
+   "filename": "sections/price_tables.liquid",
+   "size": "8620"
+  },
+  {
+   "filename": "sections/product-group-media.liquid",
+   "size": "8065"
+  },
+  {
+   "filename": "sections/product-video.liquid",
+   "size": "8170"
+  },
+  {
+   "filename": "sections/quick-order-list.liquid",
+   "size": "9093"
+  },
+  {
+   "filename": "sections/recently-products.liquid",
+   "size": "26531"
+  },
+  {
+   "filename": "sections/related-products.liquid",
+   "size": "26730"
+  },
+  {
+   "filename": "sections/sidebar-product.liquid",
+   "size": "37882"
+  },
+  {
+   "filename": "sections/slideshow-center.liquid",
+   "size": "14682"
+  },
+  {
+   "filename": "sections/slideshow-split.liquid",
+   "size": "14199"
+  },
+  {
+   "filename": "sections/slideshow.liquid",
+   "size": "15934"
+  },
+  {
+   "filename": "sections/store-locator.liquid",
+   "size": "10560"
+  },
+  {
+   "filename": "sections/store-tabs.liquid",
+   "size": "16562"
+  },
+  {
+   "filename": "sections/system-group.json",
+   "size": "1672"
+  },
+  {
+   "filename": "sections/tabs-collections-carousel.liquid",
+   "size": "37703"
+  },
+  {
+   "filename": "sections/tabs-collections-grid.liquid",
+   "size": "35323"
+  },
+  {
+   "filename": "sections/testimonial-before-after.liquid",
+   "size": "15922"
+  },
+  {
+   "filename": "sections/testimonial-image.liquid",
+   "size": "14462"
+  },
+  {
+   "filename": "sections/testimonials-2.liquid",
+   "size": "16814"
+  },
+  {
+   "filename": "sections/testimonials-3.liquid",
+   "size": "16848"
+  },
+  {
+   "filename": "sections/testimonials.liquid",
+   "size": "10286"
+  },
+  {
+   "filename": "sections/timeline.liquid",
+   "size": "8329"
+  },
+  {
+   "filename": "sections/toolbar-mobile.liquid",
+   "size": "52189"
+  },
+  {
+   "filename": "sections/top-bar.liquid",
+   "size": "14582"
+  },
+  {
+   "filename": "sections/video-2.liquid",
+   "size": "4487"
+  },
+  {
+   "filename": "sections/video-with-text.liquid",
+   "size": "17334"
+  },
+  {
+   "filename": "sections/video-with-text2.liquid",
+   "size": "33503"
+  },
+  {
+   "filename": "sections/video.liquid",
+   "size": "11113"
+  },
+  {
+   "filename": "snippets/account-sidebar.liquid",
+   "size": "17165"
+  },
+  {
+   "filename": "snippets/active-filters.liquid",
+   "size": "2369"
+  },
+  {
+   "filename": "snippets/article_loop_1.liquid",
+   "size": "5076"
+  },
+  {
+   "filename": "snippets/article_loop_2.liquid",
+   "size": "5137"
+  },
+  {
+   "filename": "snippets/article_loop_item.liquid",
+   "size": "1103"
+  },
+  {
+   "filename": "snippets/article_sidebar.liquid",
+   "size": "2491"
+  },
+  {
+   "filename": "snippets/back-instock.liquid",
+   "size": "5124"
+  },
+  {
+   "filename": "snippets/badges.liquid",
+   "size": "7553"
+  },
+  {
+   "filename": "snippets/blog-post-item.liquid",
+   "size": "5461"
+  },
+  {
+   "filename": "snippets/btn-compare.liquid",
+   "size": "2147"
+  },
+  {
+   "filename": "snippets/btn-quick-view.liquid",
+   "size": "1106"
+  },
+  {
+   "filename": "snippets/btn-ultra.liquid",
+   "size": "5314"
+  },
+  {
+   "filename": "snippets/btn-wishlist.liquid",
+   "size": "3118"
+  },
+  {
+   "filename": "snippets/bundle-product-placeholder.liquid",
+   "size": "1600"
+  },
+  {
+   "filename": "snippets/buy-buttons.liquid",
+   "size": "3922"
+  },
+  {
+   "filename": "snippets/card-price.liquid",
+   "size": "5354"
+  },
+  {
+   "filename": "snippets/card-product-discount2.liquid",
+   "size": "7852"
+  },
+  {
+   "filename": "snippets/card-product-discount3.liquid",
+   "size": "8024"
+  },
+  {
+   "filename": "snippets/card-product-list.liquid",
+   "size": "6627"
+  },
+  {
+   "filename": "snippets/card-product-placeholder.liquid",
+   "size": "1424"
+  },
+  {
+   "filename": "snippets/card-product-price-tables.liquid",
+   "size": "6312"
+  },
+  {
+   "filename": "snippets/card-product-wishlist.liquid",
+   "size": "6444"
+  },
+  {
+   "filename": "snippets/card-product1.liquid",
+   "size": "6664"
+  },
+  {
+   "filename": "snippets/card-product10.liquid",
+   "size": "6786"
+  },
+  {
+   "filename": "snippets/card-product11.liquid",
+   "size": "6665"
+  },
+  {
+   "filename": "snippets/card-product2.liquid",
+   "size": "6673"
+  },
+  {
+   "filename": "snippets/card-product3.liquid",
+   "size": "6667"
+  },
+  {
+   "filename": "snippets/card-product4.liquid",
+   "size": "6667"
+  },
+  {
+   "filename": "snippets/card-product5.liquid",
+   "size": "6526"
+  },
+  {
+   "filename": "snippets/card-product6.liquid",
+   "size": "6727"
+  },
+  {
+   "filename": "snippets/card-product7.liquid",
+   "size": "6736"
+  },
+  {
+   "filename": "snippets/card-product8.liquid",
+   "size": "6713"
+  },
+  {
+   "filename": "snippets/card-product9.liquid",
+   "size": "6448"
+  },
+  {
+   "filename": "snippets/cart-checkbox.liquid",
+   "size": "774"
+  },
+  {
+   "filename": "snippets/cart-complementary.liquid",
+   "size": "5835"
+  },
+  {
+   "filename": "snippets/cart-shipping-bar.liquid",
+   "size": "3254"
+  },
+  {
+   "filename": "snippets/choose_style.liquid",
+   "size": "3840"
+  },
+  {
+   "filename": "snippets/collection_item1.liquid",
+   "size": "2059"
+  },
+  {
+   "filename": "snippets/collection_item2.liquid",
+   "size": "2735"
+  },
+  {
+   "filename": "snippets/collection_item3.liquid",
+   "size": "3791"
+  },
+  {
+   "filename": "snippets/collection_loop_item.liquid",
+   "size": "1475"
+  },
+  {
+   "filename": "snippets/collection_manual_item.liquid",
+   "size": "2212"
+  },
+  {
+   "filename": "snippets/color-list.liquid",
+   "size": "5769"
+  },
+  {
+   "filename": "snippets/comment.liquid",
+   "size": "813"
+  },
+  {
+   "filename": "snippets/compare-color.liquid",
+   "size": "9152"
+  },
+  {
+   "filename": "snippets/compare-offcanvas.liquid",
+   "size": "1559"
+  },
+  {
+   "filename": "snippets/countdown.liquid",
+   "size": "1445"
+  },
+  {
+   "filename": "snippets/countdown2.liquid",
+   "size": "2395"
+  },
+  {
+   "filename": "snippets/css-variables.liquid",
+   "size": "16073"
+  },
+  {
+   "filename": "snippets/exits-card.liquid",
+   "size": "3953"
+  },
+  {
+   "filename": "snippets/facets.liquid",
+   "size": "21635"
+  },
+  {
+   "filename": "snippets/form-status.liquid",
+   "size": "1877"
+  },
+  {
+   "filename": "snippets/gift-card-recipient-form.liquid",
+   "size": "6853"
+  },
+  {
+   "filename": "snippets/hdt-pr-card-rating.liquid",
+   "size": "2085"
+  },
+  {
+   "filename": "snippets/hdt-pr-single-rating.liquid",
+   "size": "0"
+  },
+  {
+   "filename": "snippets/hdt-pr-single-review.liquid",
+   "size": "0"
+  },
+  {
+   "filename": "snippets/hdt-quick-order-list-row.liquid",
+   "size": "6847"
+  },
+  {
+   "filename": "snippets/hdt_currency.liquid",
+   "size": "2679"
+  },
+  {
+   "filename": "snippets/hdt_customer_form_popup.liquid",
+   "size": "7953"
+  },
+  {
+   "filename": "snippets/hdt_language.liquid",
+   "size": "805"
+  },
+  {
+   "filename": "snippets/hdt_logo.liquid",
+   "size": "3945"
+  },
+  {
+   "filename": "snippets/header_group_icons.liquid",
+   "size": "12714"
+  },
+  {
+   "filename": "snippets/heading_page.liquid",
+   "size": "3490"
+  },
+  {
+   "filename": "snippets/icon-error.liquid",
+   "size": "1073"
+  },
+  {
+   "filename": "snippets/icon.liquid",
+   "size": "11706"
+  },
+  {
+   "filename": "snippets/icons.liquid",
+   "size": "50851"
+  },
+  {
+   "filename": "snippets/icon_socials.liquid",
+   "size": "15740"
+  },
+  {
+   "filename": "snippets/icon_theme_svg.liquid",
+   "size": "112050"
+  },
+  {
+   "filename": "snippets/incoming-mess.liquid",
+   "size": "1881"
+  },
+  {
+   "filename": "snippets/inventory.liquid",
+   "size": "7009"
+  },
+  {
+   "filename": "snippets/item-cart-page.liquid",
+   "size": "3781"
+  },
+  {
+   "filename": "snippets/item-cart.liquid",
+   "size": "5707"
+  },
+  {
+   "filename": "snippets/js-head.liquid",
+   "size": "2378"
+  },
+  {
+   "filename": "snippets/layout-switch.liquid",
+   "size": "3423"
+  },
+  {
+   "filename": "snippets/line-item-price.liquid",
+   "size": "3027"
+  },
+  {
+   "filename": "snippets/line-item-properties.liquid",
+   "size": "5973"
+  },
+  {
+   "filename": "snippets/linked-products.liquid",
+   "size": "8372"
+  },
+  {
+   "filename": "snippets/lookbook-card-product.liquid",
+   "size": "4436"
+  },
+  {
+   "filename": "snippets/media-thumb.liquid",
+   "size": "2199"
+  },
+  {
+   "filename": "snippets/media.liquid",
+   "size": "4935"
+  },
+  {
+   "filename": "snippets/mega_menu_blocks.liquid",
+   "size": "35063"
+  },
+  {
+   "filename": "snippets/mega_menu_e_blocks.liquid",
+   "size": "22250"
+  },
+  {
+   "filename": "snippets/menu_blocks.liquid",
+   "size": "5253"
+  },
+  {
+   "filename": "snippets/menu_blocks_ecomerce.liquid",
+   "size": "6006"
+  },
+  {
+   "filename": "snippets/menu_mobile.liquid",
+   "size": "17840"
+  },
+  {
+   "filename": "snippets/meta-tags.liquid",
+   "size": "1776"
+  },
+  {
+   "filename": "snippets/nav_slider.liquid",
+   "size": "1580"
+  },
+  {
+   "filename": "snippets/newsletter.liquid",
+   "size": "4121"
+  },
+  {
+   "filename": "snippets/pagination.liquid",
+   "size": "4573"
+  },
+  {
+   "filename": "snippets/payment-terms.liquid",
+   "size": "404"
+  },
+  {
+   "filename": "snippets/pickup-availability.liquid",
+   "size": "6654"
+  },
+  {
+   "filename": "snippets/pin-product.liquid",
+   "size": "1901"
+  },
+  {
+   "filename": "snippets/popover-currencies.liquid",
+   "size": "3556"
+  },
+  {
+   "filename": "snippets/price.liquid",
+   "size": "7336"
+  },
+  {
+   "filename": "snippets/product-form-bundle.liquid",
+   "size": "9730"
+  },
+  {
+   "filename": "snippets/product-form-bundle2.liquid",
+   "size": "11052"
+  },
+  {
+   "filename": "snippets/product-qty-selector.liquid",
+   "size": "2720"
+  },
+  {
+   "filename": "snippets/product-variant-options.liquid",
+   "size": "11772"
+  },
+  {
+   "filename": "snippets/pr_loop_item.liquid",
+   "size": "1595"
+  },
+  {
+   "filename": "snippets/quote_1.liquid",
+   "size": "6986"
+  },
+  {
+   "filename": "snippets/quote_2.liquid",
+   "size": "5867"
+  },
+  {
+   "filename": "snippets/quote_3.liquid",
+   "size": "3438"
+  },
+  {
+   "filename": "snippets/rating_star.liquid",
+   "size": "8445"
+  },
+  {
+   "filename": "snippets/s-dom-temp.liquid",
+   "size": "6402"
+  },
+  {
+   "filename": "snippets/scrolling_badge.liquid",
+   "size": "2903"
+  },
+  {
+   "filename": "snippets/search-form.liquid",
+   "size": "20487"
+  },
+  {
+   "filename": "snippets/section-layout-design.liquid",
+   "size": "1856"
+  },
+  {
+   "filename": "snippets/section-top-head.liquid",
+   "size": "13406"
+  },
+  {
+   "filename": "snippets/share-buttons.liquid",
+   "size": "5302"
+  },
+  {
+   "filename": "snippets/shipping-calculator.liquid",
+   "size": "5806"
+  },
+  {
+   "filename": "snippets/size-list.liquid",
+   "size": "1556"
+  },
+  {
+   "filename": "snippets/sizes.liquid",
+   "size": "601"
+  },
+  {
+   "filename": "snippets/social-meta-tags.liquid",
+   "size": "1776"
+  },
+  {
+   "filename": "snippets/social_sharing.liquid",
+   "size": "2016"
+  },
+  {
+   "filename": "snippets/sort-by-popover.liquid",
+   "size": "1928"
+  },
+  {
+   "filename": "snippets/structured-data.liquid",
+   "size": "8665"
+  },
+  {
+   "filename": "snippets/sub_menu_blocks.liquid",
+   "size": "5751"
+  },
+  {
+   "filename": "snippets/system-bottom.liquid",
+   "size": "8059"
+  },
+  {
+   "filename": "snippets/type.liquid",
+   "size": "616"
+  },
+  {
+   "filename": "snippets/variant-picker.liquid",
+   "size": "11967"
+  },
+  {
+   "filename": "snippets/var_adm.liquid",
+   "size": "7215"
+  },
+  {
+   "filename": "snippets/vendor.liquid",
+   "size": "657"
+  },
+  {
+   "filename": "templates/404.json",
+   "size": "1659"
+  },
+  {
+   "filename": "templates/article.json",
+   "size": "5224"
+  },
+  {
+   "filename": "templates/blog.json",
+   "size": "4357"
+  },
+  {
+   "filename": "templates/cart.json",
+   "size": "8233"
+  },
+  {
+   "filename": "templates/collection.json",
+   "size": "1347"
+  },
+  {
+   "filename": "templates/customers/account.json",
+   "size": "943"
+  },
+  {
+   "filename": "templates/customers/activate_account.json",
+   "size": "922"
+  },
+  {
+   "filename": "templates/customers/addresses.json",
+   "size": "971"
+  },
+  {
+   "filename": "templates/customers/login.json",
+   "size": "1910"
+  },
+  {
+   "filename": "templates/customers/order.json",
+   "size": "874"
+  },
+  {
+   "filename": "templates/customers/register.json",
+   "size": "1058"
+  },
+  {
+   "filename": "templates/customers/reset_password.json",
+   "size": "920"
+  },
+  {
+   "filename": "templates/gift_card.liquid",
+   "size": "23704"
+  },
+  {
+   "filename": "templates/index.json",
+   "size": "73731"
+  },
+  {
+   "filename": "templates/list-collections.json",
+   "size": "2105"
+  },
+  {
+   "filename": "templates/page.about-us.json",
+   "size": "46019"
+  },
+  {
+   "filename": "templates/page.brand-v2.json",
+   "size": "1527"
+  },
+  {
+   "filename": "templates/page.brands.json",
+   "size": "1422"
+  },
+  {
+   "filename": "templates/page.contact-1.json",
+   "size": "8883"
+  },
+  {
+   "filename": "templates/page.contact-2.json",
+   "size": "5104"
+  },
+  {
+   "filename": "templates/page.faq-01.json",
+   "size": "13622"
+  },
+  {
+   "filename": "templates/page.faq-02.json",
+   "size": "13236"
+  },
+  {
+   "filename": "templates/page.json",
+   "size": "449"
+  },
+  {
+   "filename": "templates/page.kids.json",
+   "size": "63467"
+  },
+  {
+   "filename": "templates/page.men.json",
+   "size": "44748"
+  },
+  {
+   "filename": "templates/page.our-store.json",
+   "size": "29707"
+  },
+  {
+   "filename": "templates/page.store-locations.json",
+   "size": "5731"
+  },
+  {
+   "filename": "templates/page.timeline.json",
+   "size": "13529"
+  },
+  {
+   "filename": "templates/page.women.json",
+   "size": "58743"
+  },
+  {
+   "filename": "templates/password.json",
+   "size": "789"
+  },
+  {
+   "filename": "templates/product.json",
+   "size": "35472"
+  },
+  {
+   "filename": "templates/product.only_config.json",
+   "size": "6808"
+  },
+  {
+   "filename": "templates/search.compare.json",
+   "size": "2682"
+  },
+  {
+   "filename": "templates/search.json",
+   "size": "2259"
+  },
+  {
+   "filename": "templates/search.wishlist.json",
+   "size": "2409"
+  }
+ ],
+ "indexJsonChars": 74088,
+ "indexJson": "/*\n * ------------------------------------------------------------\n * IMPORTANT: The contents of this file are auto-generated.\n *\n * This file may be updated by the Shopify admin theme editor\n * or related systems. Please exercise caution as any changes\n * made to this file may be overwritten.\n * ------------------------------------------------------------\n */\n{\n  \"sections\": {\n    \"hero_image_ML3hHK\": {\n      \"type\": \"hero-image\",\n      \"blocks\": {\n        \"heading_pgNy6Q\": {\n          \"type\": \"heading\",\n          \"settings\": {\n            \"heading\": \"\",\n            \"hidden_br_mobile\": false,\n            \"hidden_on_mobile\": false,\n            \"heading_size\": \"h_custom\",\n            \"text_color\": \"hdt-s-text\",\n            \"font_size_heading_lg\": 50,\n            \"font_size_heading_md\": 30,\n            \"font_size_heading\": 24,\n            \"font_weight_heading\": 600,\n            \"letter_spacing_heading\": 0\n          },\n          \"blocks\": {}\n        },\n        \"spacer_NCyAN9\": {\n          \"type\": \"spacer\",\n          \"settings\": {\n            \"direction\": false,\n            \"space_lg\": 10,\n            \"space_md\": 10,\n            \"space\": 10\n          },\n          \"blocks\": {}\n        },\n        \"paragraph_6HcN6M\": {\n          \"type\": \"paragraph\",\n          \"settings\": {\n            \"text\": \"\",\n            \"ffamily\": \"\",\n            \"lheight\": \"\",\n            \"fsize\": 0,\n            \"fweight\": \"\",\n            \"text_color\": \"\",\n            \"custom\": false,\n            \"color\": \"\",\n            \"class_custom\": \"\"\n          },\n          \"blocks\": {}\n        },\n        \"spacer_PjjH3T\": {\n          \"type\": \"spacer\",\n          \"settings\": {\n            \"direction\": false,\n            \"space_lg\": 10,\n            \"space_md\": 10,\n            \"space\": 10\n          },\n          \"blocks\": {}\n        },\n        \"button_yAkexJ\": {\n          \"type\": \"button\",\n          \"settings\": {\n            \"label\": \"Shop Now\",\n            \"link\": \"shopify://collections/all-products\",\n            \"open_in_new_tab\": false,\n            \"full_width\": false,\n            \"style_class\": \"solid\",\n            \"font_size\": \"xl\",\n            \"font_weight\": \"light\",\n            \"font_size_btn\": 14,\n            \"padding_btn\": 30,\n            \"min_width_btn\": 100,\n            \"min_width_dt_btn\": 100,\n            \"min_height_btn\": 40,\n            \"icon\": \"none\",\n            \"icon_position\": \"after\",\n            \"icon_height\": 14,\n            \"icon_spacing\": 5\n          },\n          \"blocks\": {}\n        },\n        \"spacer_tRHYX6\": {\n          \"type\": \"spacer\",\n          \"settings\": {\n            \"direction\": false,\n            \"space_lg\": 10,\n            \"space_md\": 10,\n            \"space\": 10\n          },\n          \"blocks\": {}\n        }\n      },\n      \"block_order\": [\n        \"heading_pgNy6Q\",\n        \"spacer_NCyAN9\",\n        \"paragraph_6HcN6M\",\n        \"spacer_PjjH3T\",\n        \"button_yAkexJ\",\n        \"spacer_tRHYX6\"\n      ],\n      \"name\": \"t:sections.hero-image.name\",\n      \"settings\": {\n        \"image\": \"shopify://shop_images/894999ab-82f4-40e8-9f3b-3c2e039daeeb_e622e1ce-2e20-40e2-8622-a153ae5096d4.jpg\",\n        \"link_img\": \"\",\n        \"target\": false,\n        \"image_height\": \"adapt_image\",\n        \"fixed_height\": 860,\n        \"image_height_mb\": \"adapt_image\",\n        \"fixed_height_mb\": 300,\n        \"image_behavior\": \"none\",\n        \"use_overlay\": false,\n        \"use_bg_content\": false,\n        \"content_position\": \"start\",\n        \"content_align\": \"center\",\n        \"content_position_mb\": \"start\",\n        \"content_align_mb\": \"center\",\n        \"full_width\": true,\n        \"boxed_fullwidth\": false,\n        \"color_scheme\": \"\",\n        \"padding_top\": 0,\n        \"padding_bottom\": 0,\n        \"padding_rate\": 75\n      }\n    },\n    \"slideshow_tBCD9z\": {\n      \"type\": \"slideshow\",\n      \"blocks\": {\n        \"slide_item_ADdKxA\": {\n          \"type\": \"_slide-item\",\n          \"disabled\": true,\n          \"settings\": {\n            \"image\": \"shopify://shop_images/894999ab-82f4-40e8-9f3b-3c2e039daeeb.jpg\",\n            \"url\": \"\",\n            \"banner_target\": false,\n            \"color_scheme\": \"scheme-672bceb9-5154-411c-8f06-538dd1640832\",\n            \"content_position\": \"center\",\n            \"alignment\": \"center\",\n            \"content_position_mb\": \"center\",\n            \"alignment_mb\": \"center\",\n            \"background_content\": false,\n            \"bg_opacity\": 0,\n            \"box_square\": false,\n            \"content_rounded\": false,\n            \"use_border_content\": false,\n            \"border_opacity\": 0,\n            \"border_style\": \"none\",\n            \"border_pd_dk\": 0,\n            \"padding_vertical\": 0,\n            \"padding_horizontal\": 0,\n            \"min_width_content\": 100,\n            \"border_pd\": 0\n          },\n          \"blocks\": {\n            \"text_9XPd7a\": {\n              \"type\": \"text\",\n              \"name\": \"Text\",\n              \"settings\": {\n                \"text\": \"<h1>Oct.8 - Oct.11, 2026 PDT</h1><h1>Glomyx Big Deal Days Encore</h1><h1>UP TO 50% OFF</h1><h1>One Last Chance to Light Up Halloween.</h1><h1>This Deal Has Ended</h1><h1><strong>00</strong>Days<strong>00</strong>Hours<strong>00</strong>Min<strong>00</strong>Sec</h1>\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"text_size\": \"base\",\n                \"text_color\": \"hdt-s-text\",\n                \"font_size_text_lg\": 16,\n                \"font_size_text_md\": 14,\n                \"font_size_text\": 14,\n                \"font_weight_text\": 400,\n                \"letter_spacing_text\": 0\n              },\n              \"blocks\": {}\n            },\n            \"heading_fyggKC\": {\n              \"type\": \"heading\",\n              \"disabled\": true,\n              \"settings\": {\n                \"heading\": \"\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"heading_size\": \"h1\",\n                \"text_color\": \"hdt-s-text\",\n                \"font_size_heading_lg\": 80,\n                \"font_size_heading_md\": 30,\n                \"font_size_heading\": 24,\n                \"font_weight_heading\": 400,\n                \"letter_spacing_heading\": 0\n              },\n              \"blocks\": {}\n            },\n            \"spacer_YEbP8T\": {\n              \"type\": \"spacer\",\n              \"disabled\": true,\n              \"settings\": {\n                \"direction\": false,\n                \"space_lg\": 18,\n                \"space_md\": 18,\n                \"space\": 18\n              },\n              \"blocks\": {}\n            },\n            \"text_ctCQqj\": {\n              \"type\": \"text\",\n              \"settings\": {\n                \"text\": \"\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"text_size\": \"xl\",\n                \"text_color\": \"hdt-s-text\",\n                \"font_size_text_lg\": 46,\n                \"font_size_text_md\": 14,\n                \"font_size_text\": 16,\n                \"font_weight_text\": 400,\n                \"letter_spacing_text\": 0\n              },\n              \"blocks\": {}\n            },\n            \"spacer_Lm3Je8\": {\n              \"type\": \"spacer\",\n              \"disabled\": true,\n              \"settings\": {\n                \"direction\": false,\n                \"space_lg\": 48,\n                \"space_md\": 30,\n                \"space\": 20\n              },\n              \"blocks\": {}\n            },\n            \"button_cm6WNK\": {\n              \"type\": \"button\",\n              \"disabled\": true,\n              \"settings\": {\n                \"label\": \"\",\n                \"link\": \"shopify://collections/new-arrival\",\n                \"open_in_new_tab\": false,\n                \"full_width\": false,\n                \"style_class\": \"solid\",\n                \"font_size\": \"custom custom-inline\",\n                \"font_weight\": \"medium\",\n                \"font_size_btn\": 18,\n                \"padding_btn\": 30,\n                \"min_width_btn\": 100,\n                \"min_width_dt_btn\": 216,\n                \"min_height_btn\": 51,\n                \"icon\": \"arrow_simple\",\n                \"icon_position\": \"after\",\n                \"icon_height\": 10,\n                \"icon_spacing\": 5\n              },\n              \"blocks\": {}\n            }\n          },\n          \"block_order\": [\n            \"text_9XPd7a\",\n            \"heading_fyggKC\",\n            \"spacer_YEbP8T\",\n            \"text_ctCQqj\",\n            \"spacer_Lm3Je8\",\n            \"button_cm6WNK\"\n          ]\n        },\n        \"slide_item_pA3jjx\": {\n          \"type\": \"_slide-item\",\n          \"disabled\": true,\n          \"settings\": {\n            \"url\": \"\",\n            \"banner_target\": false,\n            \"color_scheme\": \"scheme-672bceb9-5154-411c-8f06-538dd1640832\",\n            \"content_position\": \"center\",\n            \"alignment\": \"center\",\n            \"content_position_mb\": \"center\",\n            \"alignment_mb\": \"center\",\n            \"background_content\": false,\n            \"bg_opacity\": 0,\n            \"box_square\": false,\n            \"content_rounded\": false,\n            \"use_border_content\": false,\n            \"border_opacity\": 0,\n            \"border_style\": \"none\",\n            \"border_pd_dk\": 0,\n            \"padding_vertical\": 30,\n            \"padding_horizontal\": 30,\n            \"min_width_content\": 350,\n            \"border_pd\": 0\n          },\n          \"blocks\": {\n            \"heading_jDwDgm\": {\n              \"type\": \"heading\",\n              \"settings\": {\n                \"heading\": \"<p>The mystery behind</p>\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"heading_size\": \"h1\",\n                \"text_color\": \"hdt-s-text\",\n                \"font_size_heading_lg\": 80,\n                \"font_size_heading_md\": 30,\n                \"font_size_heading\": 24,\n                \"font_weight_heading\": 400,\n                \"letter_spacing_heading\": 0\n              },\n              \"blocks\": {}\n            },\n            \"spacer_pVWnWz\": {\n              \"type\": \"spacer\",\n              \"settings\": {\n                \"direction\": false,\n                \"space_lg\": 18,\n                \"space_md\": 18,\n                \"space\": 18\n              },\n              \"blocks\": {}\n            },\n            \"text_WTVKay\": {\n              \"type\": \"text\",\n              \"settings\": {\n                \"text\": \"<p>From casual to formal, we've got you covered</p>\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"text_size\": \"custom\",\n                \"text_color\": \"hdt-s-text\",\n                \"font_size_text_lg\": 20,\n                \"font_size_text_md\": 14,\n                \"font_size_text\": 16,\n                \"font_weight_text\": 400,\n                \"letter_spacing_text\": 0\n              },\n              \"blocks\": {}\n            },\n            \"spacer_qMELPx\": {\n              \"type\": \"spacer\",\n              \"settings\": {\n                \"direction\": false,\n                \"space_lg\": 48,\n                \"space_md\": 30,\n                \"space\": 20\n              },\n              \"blocks\": {}\n            },\n            \"button_KCmapF\": {\n              \"type\": \"button\",\n              \"settings\": {\n                \"label\": \"Shop collection\",\n                \"link\": \"shopify://collections/new-arrival\",\n                \"open_in_new_tab\": false,\n                \"full_width\": false,\n                \"style_class\": \"solid\",\n                \"font_size\": \"custom custom-inline\",\n                \"font_weight\": \"medium\",\n                \"font_size_btn\": 18,\n                \"padding_btn\": 30,\n                \"min_width_btn\": 100,\n                \"min_width_dt_btn\": 216,\n                \"min_height_btn\": 51,\n                \"icon\": \"arrow_simple\",\n                \"icon_position\": \"after\",\n                \"icon_height\": 10,\n                \"icon_spacing\": 5\n              },\n              \"blocks\": {}\n            }\n          },\n          \"block_order\": [\n            \"heading_jDwDgm\",\n            \"spacer_pVWnWz\",\n            \"text_WTVKay\",\n            \"spacer_qMELPx\",\n            \"button_KCmapF\"\n          ]\n        },\n        \"slide_item_HFWFfc\": {\n          \"type\": \"_slide-item\",\n          \"disabled\": true,\n          \"settings\": {\n            \"url\": \"\",\n            \"banner_target\": false,\n            \"color_scheme\": \"scheme-672bceb9-5154-411c-8f06-538dd1640832\",\n            \"content_position\": \"center\",\n            \"alignment\": \"center\",\n            \"content_position_mb\": \"center\",\n            \"alignment_mb\": \"center\",\n            \"background_content\": false,\n            \"bg_opacity\": 0,\n            \"box_square\": false,\n            \"content_rounded\": false,\n            \"use_border_content\": false,\n            \"border_opacity\": 0,\n            \"border_style\": \"none\",\n            \"border_pd_dk\": 0,\n            \"padding_vertical\": 30,\n            \"padding_horizontal\": 30,\n            \"min_width_content\": 350,\n            \"border_pd\": 0\n          },\n          \"blocks\": {\n            \"heading_3fweJE\": {\n              \"type\": \"heading\",\n              \"settings\": {\n                \"heading\": \"<p>Multi - faceted Beauty</p>\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"heading_size\": \"h1\",\n                \"text_color\": \"hdt-s-text\",\n                \"font_size_heading_lg\": 80,\n                \"font_size_heading_md\": 30,\n                \"font_size_heading\": 24,\n                \"font_weight_heading\": 400,\n                \"letter_spacing_heading\": 0\n              },\n              \"blocks\": {}\n            },\n            \"spacer_DtyHMg\": {\n              \"type\": \"spacer\",\n              \"settings\": {\n                \"direction\": false,\n                \"space_lg\": 18,\n                \"space_md\": 18,\n                \"space\": 18\n              },\n              \"blocks\": {}\n            },\n            \"text_eznkTL\": {\n              \"type\": \"text\",\n              \"settings\": {\n                \"text\": \"<p>From casual to formal, we've got you covered</p>\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"text_size\": \"custom\",\n                \"text_color\": \"hdt-s-text\",\n                \"font_size_text_lg\": 20,\n                \"font_size_text_md\": 14,\n                \"font_size_text\": 16,\n                \"font_weight_text\": 400,\n                \"letter_spacing_text\": 0\n              },\n              \"blocks\": {}\n            },\n            \"spacer_cRtKfJ\": {\n              \"type\": \"spacer\",\n              \"settings\": {\n                \"direction\": false,\n                \"space_lg\": 48,\n                \"space_md\": 30,\n                \"space\": 20\n              },\n              \"blocks\": {}\n            },\n            \"button_g3D6Gj\": {\n              \"type\": \"button\",\n              \"settings\": {\n                \"label\": \"Shop collection\",\n                \"link\": \"shopify://collections/new-arrival\",\n                \"open_in_new_tab\": false,\n                \"full_width\": false,\n                \"style_class\": \"solid\",\n                \"font_size\": \"custom custom-inline\",\n                \"font_weight\": \"medium\",\n                \"font_size_btn\": 18,\n                \"padding_btn\": 20,\n                \"min_width_btn\": 100,\n                \"min_width_dt_btn\": 216,\n                \"min_height_btn\": 51,\n                \"icon\": \"arrow_simple\",\n                \"icon_position\": \"after\",\n                \"icon_height\": 10,\n                \"icon_spacing\": 5\n              },\n              \"blocks\": {}\n            }\n          },\n          \"block_order\": [\n            \"heading_3fweJE\",\n            \"spacer_DtyHMg\",\n            \"text_eznkTL\",\n            \"spacer_cRtKfJ\",\n            \"button_g3D6Gj\"\n          ]\n        }\n      },\n      \"block_order\": [\n        \"slide_item_ADdKxA\",\n        \"slide_item_pA3jjx\",\n        \"slide_item_HFWFfc\"\n      ],\n      \"disabled\": true,\n      \"custom_css\": [],\n      \"settings\": {\n        \"image_height\": \"adapt_image\",\n        \"fixed_height\": 860,\n        \"image_height_mb\": \"fixed\",\n        \"fixed_height_mb\": 450,\n        \"is_fade\": false,\n        \"loop\": true,\n        \"auto_play\": 7,\n        \"pause_hover\": true,\n        \"navUI\": false,\n        \"nav_des\": \"default\",\n        \"nav_rounded_full\": false,\n        \"dotUI\": true,\n        \"dot_vertical\": false,\n        \"dot_style\": \"outline\",\n        \"dot_align\": \"center\",\n        \"dot_space\": 50,\n        \"color_scheme\": \"scheme-67a7ca9f-3333-4245-b79f-2e9849d7e615\",\n        \"full_width\": true,\n        \"rounded\": \"none\",\n        \"padding_top\": 0,\n        \"padding_bottom\": 25,\n        \"padding_rate\": 22\n      }\n    },\n    \"featured_product_UFcY8K\": {\n      \"type\": \"featured-product\",\n      \"blocks\": {\n        \"group_product_c6JyTz\": {\n          \"type\": \"_group-product\",\n          \"settings\": {},\n          \"blocks\": {\n            \"product_title_h8hQCU\": {\n              \"type\": \"_product-title\",\n              \"settings\": {\n                \"hdt_pr_title_size\": \"h5\"\n              },\n              \"blocks\": {}\n            },\n            \"product_badges_PA3AkH\": {\n              \"type\": \"_product-badges\",\n              \"settings\": {\n                \"special\": \"\",\n                \"min\": 10,\n                \"max\": 80,\n                \"content\": \"Selling fast! [count] people have this in their carts.\",\n                \"icon_svg\": \"flash\",\n                \"ani\": \"none\"\n              },\n              \"blocks\": {}\n            },\n            \"product_price_BMFeGU\": {\n              \"type\": \"_product-price\",\n              \"settings\": {},\n              \"blocks\": {}\n            },\n            \"product_countdown_Qq6FYq\": {\n              \"type\": \"_product-countdown\",\n              \"settings\": {\n                \"color_scheme\": \"\",\n                \"icon\": \"none\",\n                \"svg_upload\": \"<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" class=\\\"hdt-ani-tada is--infinite hdt-inine-block\\\" width=\\\"14\\\" height=\\\"14\\\" viewBox=\\\"0 0 14 14\\\"><path d=\\\"M6.7796 0.828412C3.1501 0.828412 0.193808 3.7847 0.193808 7.41421C0.193808 11.0437 3.1501 14 6.7796 14C10.4091 14 13.3654 11.0437 13.3654 7.41421C13.3654 3.7847 10.4091 0.828412 6.7796 0.828412ZM6.7796 12.5365C3.95503 12.5365 1.65732 10.2388 1.65732 7.41421C1.65732 4.58963 3.95503 2.29192 6.7796 2.29192C9.60418 2.29192 11.9019 4.58963 11.9019 7.41421C11.9019 10.2388 9.60418 12.5365 6.7796 12.5365ZM0.252349 2.65048C-0.0549885 2.38705 -0.0842587 1.91873 0.179173 1.61871C0.669449 1.05526 1.24754 0.550345 1.88416 0.125928C2.22077 -0.100916 2.67446 -0.0131058 2.9013 0.323501C3.12814 0.660109 3.04033 1.1138 2.70373 1.34064C2.17686 1.69188 1.70122 2.1163 1.29144 2.58462C1.14509 2.75293 0.947516 2.83342 0.742624 2.83342C0.564631 2.83384 0.392712 2.76872 0.259666 2.65048H0.252349ZM10.8555 1.34064C10.5189 1.1138 10.4311 0.660109 10.6579 0.323501C10.8847 -0.0131058 11.3384 -0.100916 11.675 0.125928C12.3117 0.550345 12.8824 1.05526 13.38 1.61871C13.6435 1.92604 13.6142 2.38705 13.3069 2.65048C13.2349 2.71418 13.1511 2.76303 13.0602 2.79421C12.9693 2.82539 12.8732 2.83829 12.7773 2.83217C12.6814 2.82605 12.5876 2.80102 12.5015 2.75854C12.4153 2.71606 12.3383 2.65695 12.2751 2.58462C11.859 2.1117 11.3844 1.69368 10.8628 1.34064H10.8555ZM8.71875 8.1606C9.01877 8.43135 9.04804 8.89235 8.77729 9.19237C8.63094 9.35336 8.43337 9.44117 8.22848 9.44117C8.05286 9.44117 7.88455 9.38263 7.74552 9.25823L6.28933 7.96302C6.13566 7.82399 6.04053 7.62642 6.04053 7.41421V4.48719C6.04053 4.08472 6.36982 3.75543 6.77228 3.75543C7.17475 3.75543 7.50404 4.08472 7.50404 4.48719V7.08492L8.71875 8.1606Z\\\"></path></svg>\",\n                \"ani\": \"hdt-ani-flash\",\n                \"content\": \"HURRY UP! SALE ENDS IN:\",\n                \"alignment\": \"center\",\n                \"effect_cd\": \"move_top\"\n              },\n              \"blocks\": {}\n            },\n            \"product_variant_picker_RQNGzY\": {\n              \"type\": \"_product-variant-picker\",\n              \"settings\": {\n                \"enable_historystate\": false,\n                \"color_picker_type\": \"color_rounded\",\n                \"color_size\": \"small\",\n                \"picker_type\": \"block\",\n                \"size_chart_source\": \"page\",\n                \"size_chart_page\": \"\",\n                \"title\": \"Variant picker\"\n              },\n              \"blocks\": {}\n            },\n            \"quantity_selector_diAR93\": {\n              \"type\": \"_quantity-selector\",\n              \"settings\": {},\n              \"blocks\": {}\n            },\n            \"product_buy_button_DiFRtt\": {\n              \"type\": \"_product-buy-button\",\n              \"settings\": {\n                \"show_dynamic_checkout\": true,\n                \"show_gift_card_recipient\": true,\n                \"show_wishlist\": true,\n                \"show_compare\": false,\n                \"show_price_variant\": true\n              },\n              \"blocks\": {}\n            },\n            \"product_back_instock_YfVxPG\": {\n              \"type\": \"_product_back_instock\",\n              \"settings\": {\n                \"only_show_soldout\": true\n              },\n              \"blocks\": {}\n            },\n            \"delivery_return_GYkWVa\": {\n              \"type\": \"_delivery_return\",\n              \"disabled\": true,\n              \"settings\": {\n                \"icon_delivery\": \"ship\",\n                \"content_devivery\": \"<p>Estimate delivery times:<strong> 10–17 business days</strong> (Europe).</p>\",\n                \"icon_return\": \"return_order\",\n                \"content_return\": \"<p>Return within <strong>30 days</strong> of purchase. Duties & taxes are non-refundable.</p>\"\n              },\n              \"blocks\": {}\n            },\n            \"product_trust_badge_Etp8Tt\": {\n              \"type\": \"_product-trust-badge\",\n              \"disabled\": true,\n              \"settings\": {\n                \"show_icon\": true,\n                \"mess\": \"Guaranteed Safe Checkout\",\n                \"source\": \"1\",\n                \"wimg\": 350,\n                \"svg\": \"visa,master,maestro,jcb,american_express,diners_club,discover,klarna\",\n                \"height\": 30\n              },\n              \"blocks\": {}\n            }\n          },\n          \"block_order\": [\n            \"product_title_h8hQCU\",\n            \"product_badges_PA3AkH\",\n            \"product_price_BMFeGU\",\n            \"product_countdown_Qq6FYq\",\n            \"product_variant_picker_RQNGzY\",\n            \"quantity_selector_diAR93\",\n            \"product_buy_button_DiFRtt\",\n            \"product_back_instock_YfVxPG\",\n            \"delivery_return_GYkWVa\",\n            \"product_trust_badge_Etp8Tt\"\n          ]\n        },\n        \"featured-product\": {\n          \"type\": \"_product-medias\",\n          \"static\": true,\n          \"settings\": {\n            \"display_by_block\": true,\n            \"color_scheme\": \"scheme-2\",\n            \"desktop_media_layout\": \"thumbnail_left\",\n            \"media_size\": \"medium\",\n            \"mobile_media_layout\": \"thumbnails\",\n            \"enable_thumb_efect\": true,\n            \"show_first_media\": false,\n            \"use_select_varaint_change_media\": true,\n            \"enable_media_autoplay\": false,\n            \"enable_video_looping\": false,\n            \"image_ratio\": \"adapt_image\",\n            \"image_size\": true,\n            \"image_zoom\": \"zoom\",\n            \"image_zoom_type\": \"external\",\n            \"zoom_level\": 2,\n            \"max_zoom_lightbox\": 3,\n            \"navUI\": true,\n            \"nav_des\": \"default\",\n            \"nav_shape\": \"rounded\"\n          },\n          \"blocks\": {}\n        }\n      },\n      \"block_order\": [\n        \"group_product_c6JyTz\"\n      ],\n      \"disabled\": true,\n      \"name\": \"Featured product\",\n      \"settings\": {\n        \"product\": \"womens-v-neck-cashmere-sweater\",\n        \"product_list_fbt\": [],\n        \"color_scheme\": \"\",\n        \"full_width\": false,\n        \"padding_top\": 0,\n        \"padding_bottom\": 52,\n        \"padding_rate\": 75\n      }\n    },\n    \"featured_collection_carousel_7FmHaD\": {\n      \"type\": \"featured-collection-carousel\",\n      \"blocks\": {\n        \"featured-collection-carousel\": {\n          \"type\": \"_collection_heading\",\n          \"static\": true,\n          \"settings\": {\n            \"one_line\": false,\n            \"alignment\": \"center\",\n            \"row_gap\": 15,\n            \"margin_bottom\": 67\n          },\n          \"blocks\": {\n            \"heading_79TDYC\": {\n              \"type\": \"heading\",\n              \"settings\": {\n                \"heading\": \"<h2>Christmas promotion</h2>\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"heading_size\": \"h2\",\n                \"text_color\": \"hdt-s-text\",\n                \"font_size_heading_lg\": 42,\n                \"font_size_heading_md\": 30,\n                \"font_size_heading\": 24,\n                \"font_weight_heading\": 400,\n                \"letter_spacing_heading\": 0\n              },\n              \"blocks\": {}\n            },\n            \"heading_slider_button_9HEWeX\": {\n              \"type\": \"_heading_slider_button\",\n              \"settings\": {\n                \"nav_des\": \"simple\",\n                \"nav_size\": \"large\",\n                \"nav_icon\": \"arrow_right\",\n                \"view_all\": true,\n                \"btn_label\": \"VIEW ALL\",\n                \"view_all_url\": \"shopify://collections/christmas-promotion\"\n              },\n              \"blocks\": {}\n            }\n          },\n          \"block_order\": [\n            \"heading_79TDYC\",\n            \"heading_slider_button_9HEWeX\"\n          ]\n        }\n      },\n      \"disabled\": true,\n      \"settings\": {\n        \"collection\": \"new-trendy-item\",\n        \"product_list\": [],\n        \"product_des\": \"4\",\n        \"image_ratio\": \"asos\",\n        \"image_size\": true,\n        \"show_vendor\": false,\n        \"pr_border\": \"none\",\n        \"products_count\": 50,\n        \"col_dk\": \"4\",\n        \"col_tb\": \"3\",\n        \"col_mb\": \"2\",\n        \"half_item\": true,\n        \"navUI\": true,\n        \"btn_vi\": \"always\",\n        \"nav_des\": \"default\",\n        \"nav_shape\": \"rounded\",\n        \"nav_size\": \"small\",\n        \"nav_pos\": \"on_border\",\n        \"nav_icon\": \"chrvon\",\n        \"dotUI\": false,\n        \"dots_des\": \"default\",\n        \"dots_align\": \"center\",\n        \"dot_distance\": 30,\n        \"section_fullwidth\": false,\n        \"color_scheme\": \"scheme-2\",\n        \"padding_top\": 14,\n        \"padding_bottom\": 100,\n        \"padding_rate\": 50\n      }\n    },\n    \"featured_product_ERzfX9\": {\n      \"type\": \"featured-product\",\n      \"blocks\": {\n        \"group_product_h4feNB\": {\n          \"type\": \"_group-product\",\n          \"settings\": {},\n          \"blocks\": {\n            \"product_title_bVpwRr\": {\n              \"type\": \"_product-title\",\n              \"settings\": {\n                \"hdt_pr_title_size\": \"h5\"\n              },\n              \"blocks\": {}\n            },\n            \"product_badges_VYp8hH\": {\n              \"type\": \"_product-badges\",\n              \"settings\": {\n                \"special\": \"\",\n                \"min\": 10,\n                \"max\": 80,\n                \"content\": \"Selling fast! [count] people have this in their carts.\",\n                \"icon_svg\": \"flash\",\n                \"ani\": \"none\"\n              },\n              \"blocks\": {}\n            },\n            \"product_price_XazKKJ\": {\n              \"type\": \"_product-price\",\n              \"settings\": {},\n              \"blocks\": {}\n            },\n            \"product_countdown_RUBExD\": {\n              \"type\": \"_product-countdown\",\n              \"settings\": {\n                \"color_scheme\": \"\",\n                \"icon\": \"none\",\n                \"svg_upload\": \"<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" class=\\\"hdt-ani-tada is--infinite hdt-inine-block\\\" width=\\\"14\\\" height=\\\"14\\\" viewBox=\\\"0 0 14 14\\\"><path d=\\\"M6.7796 0.828412C3.1501 0.828412 0.193808 3.7847 0.193808 7.41421C0.193808 11.0437 3.1501 14 6.7796 14C10.4091 14 13.3654 11.0437 13.3654 7.41421C13.3654 3.7847 10.4091 0.828412 6.7796 0.828412ZM6.7796 12.5365C3.95503 12.5365 1.65732 10.2388 1.65732 7.41421C1.65732 4.58963 3.95503 2.29192 6.7796 2.29192C9.60418 2.29192 11.9019 4.58963 11.9019 7.41421C11.9019 10.2388 9.60418 12.5365 6.7796 12.5365ZM0.252349 2.65048C-0.0549885 2.38705 -0.0842587 1.91873 0.179173 1.61871C0.669449 1.05526 1.24754 0.550345 1.88416 0.125928C2.22077 -0.100916 2.67446 -0.0131058 2.9013 0.323501C3.12814 0.660109 3.04033 1.1138 2.70373 1.34064C2.17686 1.69188 1.70122 2.1163 1.29144 2.58462C1.14509 2.75293 0.947516 2.83342 0.742624 2.83342C0.564631 2.83384 0.392712 2.76872 0.259666 2.65048H0.252349ZM10.8555 1.34064C10.5189 1.1138 10.4311 0.660109 10.6579 0.323501C10.8847 -0.0131058 11.3384 -0.100916 11.675 0.125928C12.3117 0.550345 12.8824 1.05526 13.38 1.61871C13.6435 1.92604 13.6142 2.38705 13.3069 2.65048C13.2349 2.71418 13.1511 2.76303 13.0602 2.79421C12.9693 2.82539 12.8732 2.83829 12.7773 2.83217C12.6814 2.82605 12.5876 2.80102 12.5015 2.75854C12.4153 2.71606 12.3383 2.65695 12.2751 2.58462C11.859 2.1117 11.3844 1.69368 10.8628 1.34064H10.8555ZM8.71875 8.1606C9.01877 8.43135 9.04804 8.89235 8.77729 9.19237C8.63094 9.35336 8.43337 9.44117 8.22848 9.44117C8.05286 9.44117 7.88455 9.38263 7.74552 9.25823L6.28933 7.96302C6.13566 7.82399 6.04053 7.62642 6.04053 7.41421V4.48719C6.04053 4.08472 6.36982 3.75543 6.77228 3.75543C7.17475 3.75543 7.50404 4.08472 7.50404 4.48719V7.08492L8.71875 8.1606Z\\\"></path></svg>\",\n                \"ani\": \"hdt-ani-flash\",\n                \"content\": \"HURRY UP! SALE ENDS IN:\",\n                \"alignment\": \"center\",\n                \"effect_cd\": \"move_top\"\n              },\n              \"blocks\": {}\n            },\n            \"product_variant_picker_dcdqTY\": {\n              \"type\": \"_product-variant-picker\",\n              \"settings\": {\n                \"enable_historystate\": false,\n                \"color_picker_type\": \"color_rounded\",\n                \"color_size\": \"small\",\n                \"picker_type\": \"block\",\n                \"size_chart_source\": \"page\",\n                \"size_chart_page\": \"\",\n                \"title\": \"Variant picker\"\n              },\n              \"blocks\": {}\n            },\n            \"quantity_selector_ancd4d\": {\n              \"type\": \"_quantity-selector\",\n              \"settings\": {},\n              \"blocks\": {}\n            },\n            \"product_buy_button_jj9eFA\": {\n              \"type\": \"_product-buy-button\",\n              \"settings\": {\n                \"show_dynamic_checkout\": true,\n                \"show_gift_card_recipient\": true,\n                \"show_wishlist\": true,\n                \"show_compare\": false,\n                \"show_price_variant\": true\n              },\n              \"blocks\": {}\n            },\n            \"product_back_instock_JxUqf9\": {\n              \"type\": \"_product_back_instock\",\n              \"settings\": {\n                \"only_show_soldout\": true\n              },\n              \"blocks\": {}\n            },\n            \"delivery_return_FVdGUt\": {\n              \"type\": \"_delivery_return\",\n              \"disabled\": true,\n              \"settings\": {\n                \"icon_delivery\": \"ship\",\n                \"content_devivery\": \"<p>Estimate delivery times:<strong> 10–17 business days</strong> (Europe).</p>\",\n                \"icon_return\": \"return_order\",\n                \"content_return\": \"<p>Return within <strong>30 days</strong> of purchase. Duties & taxes are non-refundable.</p>\"\n              },\n              \"blocks\": {}\n            },\n            \"product_trust_badge_EWX9bk\": {\n              \"type\": \"_product-trust-badge\",\n              \"disabled\": true,\n              \"settings\": {\n                \"show_icon\": true,\n                \"mess\": \"Guaranteed Safe Checkout\",\n                \"source\": \"1\",\n                \"wimg\": 350,\n                \"svg\": \"visa,master,maestro,jcb,american_express,diners_club,discover,klarna\",\n                \"height\": 30\n              },\n              \"blocks\": {}\n            }\n          },\n          \"block_order\": [\n            \"product_title_bVpwRr\",\n            \"product_badges_VYp8hH\",\n            \"product_price_XazKKJ\",\n            \"product_countdown_RUBExD\",\n            \"product_variant_picker_dcdqTY\",\n            \"quantity_selector_ancd4d\",\n            \"product_buy_button_jj9eFA\",\n            \"product_back_instock_JxUqf9\",\n            \"delivery_return_FVdGUt\",\n            \"product_trust_badge_EWX9bk\"\n          ]\n        },\n        \"featured-product\": {\n          \"type\": \"_product-medias\",\n          \"static\": true,\n          \"settings\": {\n            \"display_by_block\": true,\n            \"color_scheme\": \"scheme-2\",\n            \"desktop_media_layout\": \"thumbnail_left\",\n            \"media_size\": \"medium\",\n            \"mobile_media_layout\": \"thumbnails\",\n            \"enable_thumb_efect\": true,\n            \"show_first_media\": false,\n            \"use_select_varaint_change_media\": true,\n            \"enable_media_autoplay\": false,\n            \"enable_video_looping\": false,\n            \"image_ratio\": \"adapt_image\",\n            \"image_size\": true,\n            \"image_zoom\": \"zoom\",\n            \"image_zoom_type\": \"external\",\n            \"zoom_level\": 2,\n            \"max_zoom_lightbox\": 3,\n            \"navUI\": true,\n            \"nav_des\": \"default\",\n            \"nav_shape\": \"rounded\"\n          },\n          \"blocks\": {}\n        }\n      },\n      \"block_order\": [\n        \"group_product_h4feNB\"\n      ],\n      \"disabled\": true,\n      \"name\": \"Featured product\",\n      \"settings\": {\n        \"product\": \"casual-elegant-gold-butterfly-print-loose-two-piece-set\",\n        \"product_list_fbt\": [],\n        \"color_scheme\": \"\",\n        \"full_width\": false,\n        \"padding_top\": 0,\n        \"padding_bottom\": 52,\n        \"padding_rate\": 75\n      }\n    },\n    \"collections_list_6fMjgT\": {\n      \"type\": \"collections-list\",\n      \"blocks\": {\n        \"collection_item_DGnV3j\": {\n          \"type\": \"collection_item\",\n          \"disabled\": true,\n          \"settings\": {\n            \"collection\": \"camp-and-hike\",\n            \"title\": \"Blazers\",\n            \"collection_link\": \"shopify://collections/new-arrival\"\n          }\n        },\n        \"collection_item_APay7z\": {\n          \"type\": \"collection_item\",\n          \"disabled\": true,\n          \"settings\": {\n            \"collection\": \"ceramic\",\n            \"title\": \"Sweaters\",\n            \"collection_link\": \"shopify://collections/new-arrival\"\n          }\n        },\n        \"collection_item_aE6iUh\": {\n          \"type\": \"collection_item\",\n          \"disabled\": true,\n          \"settings\": {\n            \"collection\": \"coastal-serenity\",\n            \"title\": \"Sneakers\",\n            \"collection_link\": \"shopify://collections/new-arrival\"\n          }\n        },\n        \"collection_item_jenKt6\": {\n          \"type\": \"collection_item\",\n          \"disabled\": true,\n          \"settings\": {\n            \"collection\": \"dresses\",\n            \"title\": \"Clothing\",\n            \"collection_link\": \"shopify://collections/new-arrival\"\n          }\n        },\n        \"collection_item_FUEYg7\": {\n          \"type\": \"collection_item\",\n          \"disabled\": true,\n          \"settings\": {\n            \"collection\": \"new-arrival\",\n            \"title\": \"Accessories\",\n            \"collection_link\": \"shopify://collections/new-arrival\"\n          }\n        },\n        \"collection_item_zYtW3T\": {\n          \"type\": \"collection_item\",\n          \"disabled\": true,\n          \"settings\": {\n            \"collection\": \"men\",\n            \"title\": \"Men\",\n            \"collection_link\": \"shopify://collections/new-arrival\"\n          }\n        },\n        \"collection_item_K6H9hy\": {\n          \"type\": \"collection_item\",\n          \"disabled\": true,\n          \"settings\": {\n            \"collection\": \"frontpage\",\n            \"title\": \"Shoes\",\n            \"collection_link\": \"shopify://collections/new-arrival\"\n          }\n        }\n      },\n      \"block_order\": [\n        \"collection_item_DGnV3j\",\n        \"collection_item_APay7z\",\n        \"collection_item_aE6iUh\",\n        \"collection_item_jenKt6\",\n        \"collection_item_FUEYg7\",\n        \"collection_item_zYtW3T\",\n        \"collection_item_K6H9hy\"\n      ],\n      \"disabled\": true,\n      \"custom_css\": [\n        \".hdt-slider__button {border-radius: 50%;}\",\n        \".hdt-collection-link {right: 0;}\"\n      ],\n      \"settings\": {\n        \"heading_align\": \"start\",\n        \"sec_heading\": \"Premium Categories\",\n        \"heading_tag\": \"h4\",\n        \"heading_size\": \"h4\",\n        \"sec_subheading\": \"\",\n        \"subheading_size\": \"base\",\n        \"heading_reverse\": false,\n        \"btn_heading_collection\": false,\n        \"heading_gap\": 18,\n        \"sec_heading_spacing\": 66,\n        \"collection_list\": [\n          \"wdnc-club\",\n          \"long-sleeves-and-sweatshirts\",\n          \"hot-sell-t-shirts\",\n          \"hat\"\n        ],\n        \"collection_des\": \"4\",\n        \"content_size\": \"xl\",\n        \"content_weight\": \"medium\",\n        \"text_transform\": false,\n        \"content_position\": \"end-start\",\n        \"content_padding\": 19,\n        \"image_ratio\": \"asos\",\n        \"image_size\": true,\n        \"col_dk\": \"3\",\n        \"col_tb\": \"3\",\n        \"col_mb\": \"2\",\n        \"space_items\": \"x\",\n        \"half_item\": true,\n        \"navUI\": true,\n        \"btn_vi\": \"always\",\n        \"nav_des\": \"outline\",\n        \"nav_icon\": \"chrvon\",\n        \"nav_pos\": \"ontop_right\",\n        \"dotUI\": false,\n        \"dots_pos\": \"ontop\",\n        \"section_fullwidth\": true,\n        \"boxed_fullwidth\": true,\n        \"boxed_content\": false,\n        \"color_scheme\": \"scheme-2\",\n        \"padding_top\": 78,\n        \"padding_bottom\": 100,\n        \"padding_rate\": 50\n      }\n    },\n    \"lookbook_product_NmegqK\": {\n      \"type\": \"lookbook-product\",\n      \"blocks\": {\n        \"pin_product_ADMFrf\": {\n          \"type\": \"pin_product\",\n          \"settings\": {\n            \"product\": \"womens-america-has-no-kings-printed-casual-t-shirt-3\",\n            \"pos_x\": 23,\n            \"pos_y\": 6\n          }\n        },\n        \"pin_product_km6QHE\": {\n          \"type\": \"pin_product\",\n          \"settings\": {\n            \"product\": \"v-neck-womens-america-has-no-kings-printed-casual-t-shirt\",\n            \"pos_x\": 50,\n            \"pos_y\": 50\n          }\n        },\n        \"pin_product_qafm4i\": {\n          \"type\": \"pin_product\",\n          \"settings\": {\n            \"product\": \"retro-no-kings-baseball-cap\",\n            \"pos_x\": 50,\n            \"pos_y\": 50\n          }\n        },\n        \"pin_product_aJefgx\": {\n          \"type\": \"pin_product\",\n          \"settings\": {\n            \"product\": \"mens-everything-is-fine-trust-your-government-redacted-print-funny-political-meme-t-shirt\",\n            \"pos_x\": 50,\n            \"pos_y\": 50\n          }\n        },\n        \"pin_product_4hzGr6\": {\n          \"type\": \"pin_product\",\n          \"settings\": {\n            \"product\": \"womens-no-kings-in-america-t-shirt\",\n            \"pos_x\": 27,\n            \"pos_y\": 55\n          }\n        },\n        \"pin_product_bKei9m\": {\n          \"type\": \"pin_product\",\n          \"settings\": {\n            \"product\": \"womens-no-kings-in-america-print-t-shirt-2\",\n            \"pos_x\": 50,\n            \"pos_y\": 50\n          }\n        }\n      },\n      \"block_order\": [\n        \"pin_product_ADMFrf\",\n        \"pin_product_km6QHE\",\n        \"pin_product_qafm4i\",\n        \"pin_product_aJefgx\",\n        \"pin_product_4hzGr6\",\n        \"pin_product_bKei9m\"\n      ],\n      \"disabled\": true,\n      \"custom_css\": [\n        \"@media (min-width: 1600px) {.hdt-slider_wrap {margin-inline-start: 2rem; }}\",\n        \".hdt-slider__button {border-radius: 50%;}\",\n        \"@media (min-width: 1150px) {.hdt-card-product .hdt-card-product__info {padding-top: 0; } .hdt-heading {font-size: 5.2rem; }}\"\n      ],\n      \"settings\": {\n        \"label\": \"New product special offer: 49% off\",\n        \"heading\": \"Shop this look\",\n        \"product_des\": \"1\",\n        \"image_ratio\": \"adapt_image\",\n        \"navUI\": true,\n        \"color_scheme\": \"scheme-2\",\n        \"full_width\": false,\n        \"padding_top\": 30,\n        \"padding_bottom\": 65,\n        \"padding_rate\": 50\n      }\n    },\n    \"featured_collection_carousel_ViDM6V\": {\n      \"type\": \"featured-collection-carousel\",\n      \"blocks\": {\n        \"featured-collection-carousel\": {\n          \"type\": \"_collection_heading\",\n          \"static\": true,\n          \"settings\": {\n            \"one_line\": false,\n            \"alignment\": \"center\",\n            \"row_gap\": 15,\n            \"margin_bottom\": 67\n          },\n          \"blocks\": {\n            \"heading_QnyBmQ\": {\n              \"type\": \"heading\",\n              \"settings\": {\n                \"heading\": \"<h2>Christmas promotion</h2>\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"heading_size\": \"h4\",\n                \"text_color\": \"hdt-s-text\",\n                \"font_size_heading_lg\": 42,\n                \"font_size_heading_md\": 30,\n                \"font_size_heading\": 24,\n                \"font_weight_heading\": 400,\n                \"letter_spacing_heading\": 0\n              },\n              \"blocks\": {}\n            },\n            \"heading_slider_button_8d9ntB\": {\n              \"type\": \"_heading_slider_button\",\n              \"settings\": {\n                \"nav_des\": \"simple\",\n                \"nav_size\": \"medium\",\n                \"nav_icon\": \"arrow_right\",\n                \"view_all\": true,\n                \"btn_label\": \"VIEW ALL\",\n                \"view_all_url\": \"\"\n              },\n              \"blocks\": {}\n            }\n          },\n          \"block_order\": [\n            \"heading_QnyBmQ\",\n            \"heading_slider_button_8d9ntB\"\n          ]\n        }\n      },\n      \"settings\": {\n        \"collection\": \"christmas-promotion\",\n        \"product_list\": [],\n        \"product_des\": \"4\",\n        \"image_ratio\": \"asos\",\n        \"image_size\": true,\n        \"show_vendor\": false,\n        \"pr_border\": \"none\",\n        \"products_count\": 50,\n        \"col_dk\": \"4\",\n        \"col_tb\": \"3\",\n        \"col_mb\": \"2\",\n        \"half_item\": true,\n        \"navUI\": true,\n        \"btn_vi\": \"hover\",\n        \"nav_des\": \"default\",\n        \"nav_shape\": \"rounded\",\n        \"nav_size\": \"small\",\n        \"nav_pos\": \"on_border\",\n        \"nav_icon\": \"chrvon\",\n        \"dotUI\": false,\n        \"dots_des\": \"default\",\n        \"dots_align\": \"center\",\n        \"dot_distance\": 30,\n        \"section_fullwidth\": false,\n        \"color_scheme\": \"scheme-2\",\n        \"padding_top\": 14,\n        \"padding_bottom\": 100,\n        \"padding_rate\": 50\n      }\n    },\n    \"featured_collection_carousel_FhgUeU\": {\n      \"type\": \"featured-collection-carousel\",\n      \"blocks\": {\n        \"featured-collection-carousel\": {\n          \"type\": \"_collection_heading\",\n          \"static\": true,\n          \"settings\": {\n            \"one_line\": false,\n            \"alignment\": \"center\",\n            \"row_gap\": 15,\n            \"margin_bottom\": 67\n          },\n          \"blocks\": {\n            \"heading_tFpdUr\": {\n              \"type\": \"heading\",\n              \"settings\": {\n                \"heading\": \"<p>No Kings Women</p>\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"heading_size\": \"h4\",\n                \"text_color\": \"hdt-s-text\",\n                \"font_size_heading_lg\": 42,\n                \"font_size_heading_md\": 30,\n                \"font_size_heading\": 24,\n                \"font_weight_heading\": 400,\n                \"letter_spacing_heading\": 0\n              },\n              \"blocks\": {}\n            },\n            \"heading_slider_button_Ti38Ji\": {\n              \"type\": \"_heading_slider_button\",\n              \"settings\": {\n                \"nav_des\": \"simple\",\n                \"nav_size\": \"medium\",\n                \"nav_icon\": \"arrow_right\",\n                \"view_all\": true,\n                \"btn_label\": \"VIEW ALL\",\n                \"view_all_url\": \"\"\n              },\n              \"blocks\": {}\n            }\n          },\n          \"block_order\": [\n            \"heading_tFpdUr\",\n            \"heading_slider_button_Ti38Ji\"\n          ]\n        }\n      },\n      \"disabled\": true,\n      \"settings\": {\n        \"collection\": \"women-1\",\n        \"product_list\": [],\n        \"product_des\": \"4\",\n        \"image_ratio\": \"asos\",\n        \"image_size\": true,\n        \"show_vendor\": false,\n        \"pr_border\": \"none\",\n        \"products_count\": 50,\n        \"col_dk\": \"4\",\n        \"col_tb\": \"3\",\n        \"col_mb\": \"2\",\n        \"half_item\": true,\n        \"navUI\": true,\n        \"btn_vi\": \"hover\",\n        \"nav_des\": \"default\",\n        \"nav_shape\": \"rounded\",\n        \"nav_size\": \"small\",\n        \"nav_pos\": \"on_border\",\n        \"nav_icon\": \"chrvon\",\n        \"dotUI\": false,\n        \"dots_des\": \"default\",\n        \"dots_align\": \"center\",\n        \"dot_distance\": 30,\n        \"section_fullwidth\": false,\n        \"color_scheme\": \"scheme-2\",\n        \"padding_top\": 14,\n        \"padding_bottom\": 100,\n        \"padding_rate\": 50\n      }\n    },\n    \"hero_image_wbxzqd\": {\n      \"type\": \"hero-image\",\n      \"blocks\": {\n        \"heading_jwExQM\": {\n          \"type\": \"heading\",\n          \"settings\": {\n            \"heading\": \"<p>Last Chance Offers</p>\",\n            \"hidden_br_mobile\": false,\n            \"hidden_on_mobile\": false,\n            \"heading_size\": \"h3\",\n            \"text_color\": \"hdt-s-text\",\n            \"font_size_heading_lg\": 52,\n            \"font_size_heading_md\": 30,\n            \"font_size_heading\": 24,\n            \"font_weight_heading\": 400,\n            \"letter_spacing_heading\": 0\n          },\n          \"blocks\": {}\n        },\n        \"spacer_zYbUJg\": {\n          \"type\": \"spacer\",\n          \"settings\": {\n            \"direction\": false,\n            \"space_lg\": 20,\n            \"space_md\": 20,\n            \"space\": 16\n          },\n          \"blocks\": {}\n        },\n        \"text_yFhyMf\": {\n          \"type\": \"text\",\n          \"settings\": {\n            \"text\": \"<p>Get Them Before They're Gone</p>\",\n            \"hidden_br_mobile\": false,\n            \"hidden_on_mobile\": false,\n            \"text_size\": \"custom\",\n            \"text_color\": \"hdt-s-text\",\n            \"font_size_text_lg\": 20,\n            \"font_size_text_md\": 14,\n            \"font_size_text\": 16,\n            \"font_weight_text\": 400,\n            \"letter_spacing_text\": 0\n          },\n          \"blocks\": {}\n        },\n        \"spacer_BXjLT3\": {\n          \"type\": \"spacer\",\n          \"settings\": {\n            \"direction\": false,\n            \"space_lg\": 20,\n            \"space_md\": 50,\n            \"space\": 20\n          },\n          \"blocks\": {}\n        },\n        \"countdown_jg9333\": {\n          \"type\": \"_countdown\",\n          \"settings\": {\n            \"color_scheme\": \"scheme-2\",\n            \"cd_style\": \"solid\",\n            \"rounded_full\": true,\n            \"space_item\": 20,\n            \"year\": 2030,\n            \"month\": 4,\n            \"day\": 19,\n            \"hour\": 12,\n            \"minute\": 0,\n            \"effect_cd\": \"move_top\",\n            \"uppercase\": true,\n            \"prepend_number\": false,\n            \"hide_on_complete\": false,\n            \"mess_complete\": \"\"\n          },\n          \"blocks\": {}\n        },\n        \"spacer_GKBGXW\": {\n          \"type\": \"spacer\",\n          \"settings\": {\n            \"direction\": false,\n            \"space_lg\": 36,\n            \"space_md\": 50,\n            \"space\": 20\n          },\n          \"blocks\": {}\n        },\n        \"button_y8PdbE\": {\n          \"type\": \"button\",\n          \"settings\": {\n            \"label\": \"Shop now - $129\",\n            \"link\": \"shopify://products/bound-to-things-up-t-shirt\",\n            \"open_in_new_tab\": true,\n            \"full_width\": false,\n            \"style_class\": \"solid\",\n            \"font_size\": \"m\",\n            \"font_weight\": \"semibold\",\n            \"font_size_btn\": 14,\n            \"padding_btn\": 30,\n            \"min_width_btn\": 100,\n            \"min_width_dt_btn\": 100,\n            \"min_height_btn\": 40,\n            \"icon\": \"none\",\n            \"icon_position\": \"after\",\n            \"icon_height\": 14,\n            \"icon_spacing\": 5\n          },\n          \"blocks\": {}\n        }\n      },\n      \"block_order\": [\n        \"heading_jwExQM\",\n        \"spacer_zYbUJg\",\n        \"text_yFhyMf\",\n        \"spacer_BXjLT3\",\n        \"countdown_jg9333\",\n        \"spacer_GKBGXW\",\n        \"button_y8PdbE\"\n      ],\n      \"disabled\": true,\n      \"custom_css\": [],\n      \"settings\": {\n        \"link_img\": \"\",\n        \"target\": false,\n        \"image_height\": \"adapt_image\",\n        \"fixed_height\": 860,\n        \"image_height_mb\": \"fixed\",\n        \"fixed_height_mb\": 300,\n        \"image_behavior\": \"none\",\n        \"use_overlay\": false,\n        \"use_bg_content\": false,\n        \"content_position\": \"center-start\",\n        \"content_align\": \"left\",\n        \"content_position_mb\": \"center\",\n        \"content_align_mb\": \"left\",\n        \"full_width\": true,\n        \"boxed_fullwidth\": false,\n        \"color_scheme\": \"scheme-00a29035-eaa1-46e8-96a5-c2a7eb39a431\",\n        \"padding_top\": 40,\n        \"padding_bottom\": 100,\n        \"padding_rate\": 50\n      }\n    },\n    \"icon_box_dcE8bR\": {\n      \"type\": \"icon-box\",\n      \"blocks\": {\n        \"icon_block_gJHV7C\": {\n          \"type\": \"_icon_block\",\n          \"settings\": {\n            \"icon\": \"car\",\n            \"svg_upload\": \"<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" width=\\\"40\\\" height=\\\"40\\\" viewBox=\\\"0 0 40 40\\\" fill=\\\"none\\\">\\n  <path d=\\\"M2.65596 18.3125C2.24256 21.7473 2.92967 25.3467 4.43932 28.2915C-3.3167 39.5079 1.30657 43.6922 12.3244 36.1638C16.92 38.5861 23.1848 38.6619 27.8457 36.3432C31.2954 38.5939 34.3735 40 36.4923 40C40.2207 39.7958 39.8817 36.3737 37.78 32.1603C37.9339 32.1979 39.111 32.6404 39.2506 32.6127C40.0314 32.6255 40.2313 31.4718 39.4747 31.2307L36.6384 30.2855C36.5501 30.2557 36.4567 30.2437 36.3638 30.2502C36.2708 30.2566 36.18 30.2814 36.0967 30.323C36.0133 30.3647 35.939 30.4224 35.878 30.4928C35.817 30.5633 35.7706 30.6451 35.7414 30.7336L34.7962 33.57C34.5168 34.4556 35.8272 34.9009 36.1413 34.0188L36.5341 32.8389C40.3519 40.6616 35.7563 39.4739 29.2872 35.5732C37.0284 31.2342 40.3972 20.4504 36.1073 12.3803C39.4003 7.40316 40.9815 3.16209 39.2031 1.3837C37.9736 0.154135 35.5861 0.42288 32.1037 2.17504L32.5193 0.927043C32.8001 0.0399718 31.4826 -0.401791 31.1748 0.480316L30.2296 3.31667C30.1703 3.49496 30.1842 3.68949 30.2682 3.85754C30.3523 4.02559 30.4996 4.15342 30.6778 4.21296C30.665 4.21225 33.8828 5.30212 33.7382 5.19434C34.5196 5.2064 34.7196 4.05554 33.9623 3.81233L32.783 3.41949C40.7319 -0.466318 39.3797 4.3718 35.3216 10.9784C30.7423 3.23584 19.8173 0.16548 11.7997 4.74974C1.59162 -3.11122 -4.55193 0.639861 4.15923 12.9312C3.37443 14.6336 2.86694 16.4498 2.65596 18.3125ZM3.98763 21.2751C5.25619 23.1925 7.46713 24.7922 9.23986 25.9388C9.74331 26.2621 10.2652 26.5961 10.512 27.023C11.0282 27.9171 10.3134 29.1736 9.98298 29.6714C9.52491 30.35 9.00799 30.9882 8.61444 31.7178C5.94401 28.9878 4.22234 25.3289 3.98763 21.2751ZM2.3312 38.2563C1.57957 37.5047 1.90716 34.7974 5.20088 29.6508C6.64318 31.9732 8.60069 33.9324 10.9218 35.3767C6.41768 38.2386 3.24876 39.1739 2.3312 38.2563ZM20.2662 36.6311C17.997 36.6324 15.7527 36.1572 13.6788 35.2363C15.4605 33.9744 17.1882 32.6377 18.8572 31.23C18.4995 30.9188 18.144 30.6052 17.7908 30.289C15.8067 31.9483 13.9425 33.3523 12.2386 34.5102C11.3359 33.9973 10.484 33.3997 9.69438 32.7255C10.0262 31.9625 10.6758 31.1903 11.1636 30.4571C12.8215 28.0561 12.2003 25.9012 10.0106 24.7489C7.7529 23.3343 4.81727 21.017 4.08123 18.3423C4.25354 16.9305 4.60596 15.574 5.1165 14.2955C10.5269 21.8161 18.931 30.1607 26.4587 35.4065C24.4947 36.2164 22.3906 36.6325 20.2662 36.6311ZM31.6102 32.0235C31.2656 31.213 30.3672 30.1763 30.5324 29.3927C30.8288 28.3809 32.3668 27.681 32.9561 26.7074C34.3771 24.3178 33.1163 22.9017 36.4817 22.0607C36.0668 25.9522 34.2771 29.4367 31.6102 32.0235ZM32.7774 13.3935C33.3985 12.827 33.685 12.0683 33.8197 11.2613C34.0445 11.5974 34.2551 11.9435 34.4558 12.2966C31.7166 16.471 25.9198 23.0428 21.0122 27.4633C21.371 27.7817 21.7283 28.0979 22.08 28.3993C26.838 24.054 31.7591 18.611 35.1826 13.7389C36.1247 15.8588 36.5983 18.157 36.571 20.4766C35.635 20.956 34.5231 21.0779 33.6758 21.7899C32.8093 22.5089 32.5668 23.4938 32.3526 24.3632C32.2108 24.9375 32.0782 25.4793 31.7839 25.9076C31.0082 26.9691 29.4546 27.6264 29.1461 29.0885C28.8015 30.6195 30.0566 31.7533 30.4842 33.0204C29.6922 33.6595 28.8423 34.2233 27.9456 34.7045C21.3582 30.5627 10.19 19.5031 5.79794 12.81C6.48294 11.4966 7.34286 10.2822 8.35421 9.19999C9.06117 11.7428 11.7862 14.4068 14.4056 12.5589C14.7934 12.2576 15.0806 11.8265 15.4338 11.5563C15.7876 11.3081 16.2577 11.2918 16.5789 11.3195C17.5078 11.3492 17.6468 12.1065 17.9546 12.9121C18.5048 14.4281 19.2763 15.5095 20.252 16.1292C21.5319 16.9475 23.3068 16.822 24.2718 15.6272C24.7484 15.0677 24.9207 14.2615 25.3454 13.7339C25.8758 13.1262 26.8465 13.2461 27.138 13.2985C28.9171 13.7651 31.2755 14.838 32.7774 13.3935ZM20.2662 4.01229C25.1419 4.01229 29.5212 6.1658 32.5122 9.56801C32.6044 14.014 30.2417 12.6447 27.3833 11.9009C26.1126 11.6719 24.9788 12.0002 24.2761 12.8015C23.7556 13.3815 23.5918 14.1672 23.1678 14.7351C21.5362 16.1881 19.9088 14.2778 19.2862 12.4263C19.0182 11.696 18.7686 10.8791 18.0609 10.3679C16.9526 9.65452 15.5664 9.77435 14.6148 10.3983C14.173 10.7061 13.8964 11.1358 13.5213 11.4485C12.7584 12.0555 11.5536 11.6329 10.8736 10.8919C10.2163 10.18 9.82769 9.17588 9.48308 8.1009C12.3599 5.55952 16.1343 4.013 20.2662 4.013V4.01229ZM1.69869 2.38777C2.46664 1.61982 5.26541 1.97224 10.6219 5.45954C8.26849 6.99144 6.31024 9.05757 4.90661 11.4896C1.78804 6.71321 0.744967 3.33936 1.69798 2.38635L1.69869 2.38777Z\\\" fill=\\\"black\\\"></path>\\n</svg>\",\n            \"width_lg\": 30,\n            \"width_md\": 30,\n            \"width\": 30\n          },\n          \"blocks\": {\n            \"heading_V6rFfg\": {\n              \"type\": \"heading\",\n              \"settings\": {\n                \"heading\": \"<p>Free Shipping</p>\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"heading_size\": \"h_custom\",\n                \"text_color\": \"hdt-s-text\",\n                \"font_size_heading_lg\": 18,\n                \"font_size_heading_md\": 18,\n                \"font_size_heading\": 18,\n                \"font_weight_heading\": 400,\n                \"letter_spacing_heading\": 0\n              },\n              \"blocks\": {}\n            },\n            \"spacer_z7hEVc\": {\n              \"type\": \"spacer\",\n              \"disabled\": true,\n              \"settings\": {\n                \"direction\": false,\n                \"space_lg\": 10,\n                \"space_md\": 10,\n                \"space\": 6\n              },\n              \"blocks\": {}\n            },\n            \"text_bHiXMW\": {\n              \"type\": \"text\",\n              \"settings\": {\n                \"text\": \"<p>On orders of €29 or more</p>\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"text_size\": \"custom\",\n                \"text_color\": \"hdt-text-secondary\",\n                \"font_size_text_lg\": 14,\n                \"font_size_text_md\": 14,\n                \"font_size_text\": 14,\n                \"font_weight_text\": 400,\n                \"letter_spacing_text\": 0\n              },\n              \"blocks\": {}\n            }\n          },\n          \"block_order\": [\n            \"heading_V6rFfg\",\n            \"spacer_z7hEVc\",\n            \"text_bHiXMW\"\n          ]\n        },\n        \"icon_block_9kegLH\": {\n          \"type\": \"_icon_block\",\n          \"settings\": {\n            \"icon\": \"car\",\n            \"svg_upload\": \"<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" class=\\\"\\\" width=\\\"34\\\" height=\\\"40\\\" viewBox=\\\"0 0 34 40\\\"><path d=\\\"M33.3333 18.6667H32.6667V10C32.6667 9.82319 32.5964 9.65362 32.4714 9.52859C32.3464 9.40357 32.1768 9.33333 32 9.33333H24V3.33333C23.9989 2.4496 23.6474 1.60237 23.0225 0.97748C22.3976 0.352588 21.5504 0.00105857 20.6667 0H3.33333C2.4496 0.00105857 1.60237 0.352588 0.97748 0.97748C0.352588 1.60237 0.00105857 2.4496 0 3.33333V36.6667C0.00105857 37.5504 0.352588 38.3976 0.97748 39.0225C1.60237 39.6474 2.4496 39.9989 3.33333 40H20.6667C21.5504 39.9989 22.3976 39.6474 23.0225 39.0225C23.6474 38.3976 23.9989 37.5504 24 36.6667V30.6667H32C32.1768 30.6667 32.3464 30.5964 32.4714 30.4714C32.5964 30.3464 32.6667 30.1768 32.6667 30V25.3333H33.3333C33.5101 25.3333 33.6797 25.2631 33.8047 25.1381C33.9298 25.013 34 24.8435 34 24.6667V19.3333C34 19.1565 33.9298 18.987 33.8047 18.8619C33.6797 18.7369 33.5101 18.6667 33.3333 18.6667ZM31.3333 13.3333H11.3333C10.9797 13.3333 10.6406 13.1929 10.3905 12.9428C10.1405 12.6928 10 12.3536 10 12C10 11.6464 10.1405 11.3072 10.3905 11.0572C10.6406 10.8071 10.9797 10.6667 11.3333 10.6667H31.3333V13.3333ZM8 1.33333H16V2C16 2.17681 15.9298 2.34638 15.8047 2.4714C15.6797 2.59643 15.5101 2.66667 15.3333 2.66667H8.66667C8.48986 2.66667 8.32029 2.59643 8.19526 2.4714C8.07024 2.34638 8 2.17681 8 2V1.33333ZM22.6667 36.6667C22.6667 37.1971 22.456 37.7058 22.0809 38.0809C21.7058 38.456 21.1971 38.6667 20.6667 38.6667H3.33333C2.8029 38.6667 2.29419 38.456 1.91912 38.0809C1.54405 37.7058 1.33333 37.1971 1.33333 36.6667V3.33333C1.33333 2.8029 1.54405 2.29419 1.91912 1.91912C2.29419 1.54405 2.8029 1.33333 3.33333 1.33333H6.66667V2C6.66667 2.53043 6.87738 3.03914 7.25245 3.41421C7.62753 3.78929 8.13623 4 8.66667 4H15.3333C15.8638 4 16.3725 3.78929 16.7475 3.41421C17.1226 3.03914 17.3333 2.53043 17.3333 2V1.33333H20.6667C21.1971 1.33333 21.7058 1.54405 22.0809 1.91912C22.456 2.29419 22.6667 2.8029 22.6667 3.33333V9.33333H11.3333C10.6261 9.33333 9.94781 9.61429 9.44772 10.1144C8.94762 10.6145 8.66667 11.2928 8.66667 12V27.3333C8.66773 28.2171 9.01925 29.0643 9.64415 29.6892C10.269 30.3141 11.1163 30.6656 12 30.6667H22.6667V36.6667ZM31.3333 29.3333H12C11.4696 29.3333 10.9609 29.1226 10.5858 28.7475C10.2107 28.3725 10 27.8638 10 27.3333V14.296C10.4036 14.5359 10.8638 14.6639 11.3333 14.6667H31.3333V18.6667H28C27.4696 18.6667 26.9609 18.8774 26.5858 19.2525C26.2107 19.6275 26 20.1362 26 20.6667V23.3333C26 23.8638 26.2107 24.3725 26.5858 24.7475C26.9609 25.1226 27.4696 25.3333 28 25.3333H31.3333V29.3333ZM32.6667 24H28C27.8232 24 27.6536 23.9298 27.5286 23.8047C27.4036 23.6797 27.3333 23.5101 27.3333 23.3333V20.6667C27.3333 20.4899 27.4036 20.3203 27.5286 20.1953C27.6536 20.0702 27.8232 20 28 20H32.6667V24Z\\\"></path><path d=\\\"M28.6667 21.3333H30V22.6667H28.6667V21.3333ZM18.6667 20H20C20.1768 20 20.3464 20.0702 20.4714 20.1953C20.5964 20.3203 20.6667 20.4899 20.6667 20.6667H22C22 20.1362 21.7893 19.6275 21.4142 19.2525C21.0391 18.8774 20.5304 18.6667 20 18.6667V17.3333H18.6667V18.6667C18.1362 18.6667 17.6275 18.8774 17.2525 19.2525C16.8774 19.6275 16.6667 20.1362 16.6667 20.6667C16.6667 21.1971 16.8774 21.7058 17.2525 22.0809C17.6275 22.456 18.1362 22.6667 18.6667 22.6667H20C20.1768 22.6667 20.3464 22.7369 20.4714 22.8619C20.5964 22.987 20.6667 23.1565 20.6667 23.3333C20.6667 23.5101 20.5964 23.6797 20.4714 23.8047C20.3464 23.9298 20.1768 24 20 24H18.6667C18.4899 24 18.3203 23.9298 18.1953 23.8047C18.0702 23.6797 18 23.5101 18 23.3333H16.6667C16.6667 23.8638 16.8774 24.3725 17.2525 24.7475C17.6275 25.1226 18.1362 25.3333 18.6667 25.3333V26.6667H20V25.3333C20.5304 25.3333 21.0391 25.1226 21.4142 24.7475C21.7893 24.3725 22 23.8638 22 23.3333C22 22.8029 21.7893 22.2942 21.4142 21.9191C21.0391 21.544 20.5304 21.3333 20 21.3333H18.6667C18.4899 21.3333 18.3203 21.2631 18.1953 21.1381C18.0702 21.013 18 20.8435 18 20.6667C18 20.4899 18.0702 20.3203 18.1953 20.1953C18.3203 20.0702 18.4899 20 18.6667 20Z\\\"></path></svg>\",\n            \"width_lg\": 30,\n            \"width_md\": 30,\n            \"width\": 30\n          },\n          \"blocks\": {\n            \"heading_ezpMJW\": {\n              \"type\": \"heading\",\n              \"settings\": {\n                \"heading\": \"<p>Flexible Payment</p>\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"heading_size\": \"h_custom\",\n                \"text_color\": \"hdt-s-text\",\n                \"font_size_heading_lg\": 18,\n                \"font_size_heading_md\": 18,\n                \"font_size_heading\": 18,\n                \"font_weight_heading\": 400,\n                \"letter_spacing_heading\": 0\n              },\n              \"blocks\": {}\n            },\n            \"spacer_pwTBXX\": {\n              \"type\": \"spacer\",\n              \"disabled\": true,\n              \"settings\": {\n                \"direction\": false,\n                \"space_lg\": 10,\n                \"space_md\": 10,\n                \"space\": 6\n              },\n              \"blocks\": {}\n            },\n            \"text_UwpqMB\": {\n              \"type\": \"text\",\n              \"settings\": {\n                \"text\": \"<p>Protected Payment Transaction</p>\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"text_size\": \"custom\",\n                \"text_color\": \"hdt-text-secondary\",\n                \"font_size_text_lg\": 14,\n                \"font_size_text_md\": 14,\n                \"font_size_text\": 14,\n                \"font_weight_text\": 400,\n                \"letter_spacing_text\": 0\n              },\n              \"blocks\": {}\n            }\n          },\n          \"block_order\": [\n            \"heading_ezpMJW\",\n            \"spacer_pwTBXX\",\n            \"text_UwpqMB\"\n          ]\n        },\n        \"icon_block_R6qEkY\": {\n          \"type\": \"_icon_block\",\n          \"settings\": {\n            \"icon\": \"car\",\n            \"svg_upload\": \"<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" class=\\\"\\\" width=\\\"37\\\" height=\\\"40\\\" viewBox=\\\"0 0 37 40\\\"><path d=\\\"M35.9785 18.334C35.5959 14.344 33.9017 10.5934 31.1608 7.6687C28.4198 4.74402 24.7869 2.81027 20.8301 2.16992L22.2507 1.13175C22.3178 1.0838 22.3747 1.02302 22.4181 0.952927C22.4616 0.882839 22.4907 0.804832 22.5039 0.723416C22.517 0.642 22.5139 0.55879 22.4946 0.478594C22.4754 0.398398 22.4405 0.322808 22.3919 0.256192C22.3433 0.189576 22.2819 0.133255 22.2114 0.0904861C22.1409 0.0477168 22.0626 0.0193468 21.9811 0.00701582C21.8995 -0.00531517 21.8164 -0.00136257 21.7363 0.0186452C21.6563 0.0386529 21.5811 0.0743189 21.515 0.123582L18.8379 2.0766C18.7714 2.12484 18.7152 2.18569 18.6722 2.25569C18.6293 2.32568 18.6006 2.40345 18.5878 2.48454C18.5749 2.56563 18.5782 2.64846 18.5974 2.72829C18.6166 2.80812 18.6513 2.88339 18.6996 2.9498L20.7909 5.81601C20.8894 5.94785 21.036 6.0355 21.1987 6.05993C21.3615 6.08436 21.5273 6.0436 21.6602 5.94649C21.7931 5.84938 21.8823 5.70377 21.9085 5.54127C21.9346 5.37878 21.8956 5.21253 21.7999 5.07863L20.5734 3.39473C24.2695 3.97923 27.6664 5.77585 30.2298 8.50196C32.7931 11.2281 34.3775 14.729 34.7337 18.454C34.9449 20.6472 34.7221 22.8605 34.078 24.9676C33.4338 27.0746 32.3809 29.0342 30.9794 30.7343C29.578 32.4344 27.8553 33.8419 25.9099 34.8762C23.9644 35.9106 21.8343 36.5516 19.6411 36.7627C19.559 36.7666 19.4785 36.7866 19.4042 36.8216C19.3299 36.8566 19.2632 36.9059 19.2079 36.9667C19.1526 37.0275 19.1098 37.0985 19.082 37.1758C19.0542 37.2531 19.0419 37.3352 19.0458 37.4172C19.0497 37.4993 19.0697 37.5798 19.1047 37.6541C19.1397 37.7284 19.1889 37.7952 19.2497 37.8504C19.3105 37.9057 19.3816 37.9485 19.4589 37.9763C19.5362 38.0041 19.6182 38.0164 19.7003 38.0125C19.7205 38.0138 19.7408 38.0138 19.7611 38.0125C22.1182 37.7857 24.4075 37.0967 26.4983 35.9849C28.5891 34.8731 30.4404 33.3603 31.9464 31.5329C33.4524 29.7055 34.5836 27.5993 35.2755 25.3346C35.9673 23.0699 36.2062 20.6911 35.9785 18.334ZM17.3765 37.051L15.2851 34.1848C15.1873 34.0509 15.0404 33.9613 14.8765 33.9358C14.7127 33.9102 14.5454 33.9508 14.4115 34.0486C14.2776 34.1464 14.188 34.2934 14.1625 34.4572C14.1369 34.621 14.1775 34.7883 14.2753 34.9222L15.5251 36.6286C11.4806 36.0169 7.79916 33.9478 5.17393 30.8108C2.5487 27.6739 1.16073 23.6855 1.27133 19.5965C1.38193 15.5074 2.98347 11.5999 5.77443 8.60944C8.5654 5.61898 12.3533 3.75192 16.4249 3.35973C16.5899 3.34391 16.7418 3.26323 16.8473 3.13541C16.9527 3.0076 17.0031 2.84313 16.9873 2.67818C16.9805 2.59608 16.9573 2.51618 16.919 2.44321C16.8808 2.37024 16.8283 2.30568 16.7647 2.25333C16.7011 2.20098 16.6276 2.16191 16.5487 2.13842C16.4697 2.11494 16.3868 2.10752 16.305 2.1166C11.9371 2.53301 7.87129 4.52924 4.87076 7.7306C1.87023 10.932 0.141231 15.1184 0.00827872 19.5041C-0.124674 23.8897 1.34756 28.1732 4.14866 31.5504C6.94976 34.9277 10.8871 37.1665 15.2218 37.8467L13.8237 38.8682C13.7566 38.9162 13.6997 38.977 13.6562 39.0471C13.6128 39.1172 13.5836 39.1952 13.5705 39.2766C13.5574 39.358 13.5605 39.4412 13.5797 39.5214C13.599 39.6016 13.6339 39.6772 13.6825 39.7438C13.7311 39.8104 13.7924 39.8667 13.863 39.9095C13.9335 39.9523 14.0118 39.9807 14.0933 39.993C14.1748 40.0053 14.258 40.0014 14.338 39.9814C14.418 39.9613 14.4933 39.9257 14.5594 39.8764L17.2365 37.9242C17.3028 37.8759 17.3589 37.8149 17.4017 37.7449C17.4444 37.6748 17.473 37.597 17.4857 37.5159C17.4984 37.4348 17.4949 37.3521 17.4756 37.2723C17.4563 37.1925 17.4215 37.1173 17.3731 37.051H17.3765Z\\\"></path><path d=\\\"M27.2482 10.1603H8.81781C8.65208 10.1603 8.49314 10.2262 8.37594 10.3433C8.25875 10.4605 8.19291 10.6195 8.19291 10.7852V29.2156C8.19291 29.3814 8.25875 29.5403 8.37594 29.6575C8.49314 29.7747 8.65208 29.8405 8.81781 29.8405H27.2482C27.414 29.8405 27.5729 29.7747 27.6901 29.6575C27.8073 29.5403 27.8731 29.3814 27.8731 29.2156V10.7852C27.8731 10.6195 27.8073 10.4605 27.6901 10.3433C27.5729 10.2262 27.414 10.1603 27.2482 10.1603ZM16.1167 11.4101H19.9494V15.6486H16.1167V11.4101ZM26.6233 28.5907H9.44272V11.4101H14.8669V16.2735C14.8669 16.4392 14.9327 16.5982 15.0499 16.7154C15.1671 16.8326 15.326 16.8984 15.4918 16.8984H20.5743C20.74 16.8984 20.899 16.8326 21.0161 16.7154C21.1333 16.5982 21.1992 16.4392 21.1992 16.2735V11.4101H26.6233V28.5907Z\\\"></path></svg>\",\n            \"width_lg\": 30,\n            \"width_md\": 30,\n            \"width\": 30\n          },\n          \"blocks\": {\n            \"heading_E98TKU\": {\n              \"type\": \"heading\",\n              \"settings\": {\n                \"heading\": \"<p>EASY RETURNS</p>\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"heading_size\": \"h_custom\",\n                \"text_color\": \"hdt-s-text\",\n                \"font_size_heading_lg\": 18,\n                \"font_size_heading_md\": 18,\n                \"font_size_heading\": 18,\n                \"font_weight_heading\": 400,\n                \"letter_spacing_heading\": 0\n              },\n              \"blocks\": {}\n            },\n            \"spacer_Amcc9z\": {\n              \"type\": \"spacer\",\n              \"disabled\": true,\n              \"settings\": {\n                \"direction\": false,\n                \"space_lg\": 10,\n                \"space_md\": 10,\n                \"space\": 6\n              },\n              \"blocks\": {}\n            },\n            \"text_zqEE7z\": {\n              \"type\": \"text\",\n              \"settings\": {\n                \"text\": \"<p>30 Days Money Back Guarantee</p>\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"text_size\": \"custom\",\n                \"text_color\": \"hdt-text-secondary\",\n                \"font_size_text_lg\": 14,\n                \"font_size_text_md\": 14,\n                \"font_size_text\": 14,\n                \"font_weight_text\": 400,\n                \"letter_spacing_text\": 0\n              },\n              \"blocks\": {}\n            }\n          },\n          \"block_order\": [\n            \"heading_E98TKU\",\n            \"spacer_Amcc9z\",\n            \"text_zqEE7z\"\n          ]\n        },\n        \"icon-box\": {\n          \"type\": \"section-heading\",\n          \"disabled\": true,\n          \"static\": true,\n          \"settings\": {\n            \"alignment\": \"left\",\n            \"row_gap\": 15,\n            \"margin_bottom\": 30\n          },\n          \"blocks\": {}\n        }\n      },\n      \"block_order\": [\n        \"icon_block_gJHV7C\",\n        \"icon_block_9kegLH\",\n        \"icon_block_R6qEkY\"\n      ],\n      \"settings\": {\n        \"icon_circle\": false,\n        \"border_style\": \"style_2\",\n        \"icon_vertical\": true,\n        \"carousel_mobile\": true,\n        \"col_dk\": \"3\",\n        \"col_tb\": \"3\",\n        \"col_mb\": \"1\",\n        \"spacing_dk\": 30,\n        \"spacing_tb\": 20,\n        \"spacing_mb\": 15,\n        \"color_scheme\": \"scheme-2\",\n        \"color_wrap\": \"container\",\n        \"padding_top\": 0,\n        \"padding_bottom\": 65,\n        \"padding_rate\": 50\n      }\n    },\n    \"image_gallery_DkLwX7\": {\n      \"type\": \"image-gallery\",\n      \"blocks\": {\n        \"gallery_item_cttj4U\": {\n          \"type\": \"_gallery_item\",\n          \"settings\": {\n            \"item_link\": \"shopify://collections/long-sleeves-and-sweatshirts\",\n            \"product_item\": \"regular-fit-polo-shirt\"\n          },\n          \"blocks\": {}\n        },\n        \"gallery_item_ymREGt\": {\n          \"type\": \"_gallery_item\",\n          \"settings\": {\n            \"item_link\": \"shopify://collections/hot-sell-t-shirts\",\n            \"product_item\": \"topo-designs-medium-accessory-bag\"\n          },\n          \"blocks\": {}\n        },\n        \"gallery_item_NRkD3U\": {\n          \"type\": \"_gallery_item\",\n          \"disabled\": true,\n          \"settings\": {\n            \"item_link\": \"\",\n            \"product_item\": \"cotton-twill-cap\"\n          },\n          \"blocks\": {}\n        },\n        \"gallery_item_rUYHrL\": {\n          \"type\": \"_gallery_item\",\n          \"disabled\": true,\n          \"settings\": {\n            \"item_link\": \"\",\n            \"product_item\": \"regular-fit-windbreaker\"\n          },\n          \"blocks\": {}\n        },\n        \"gallery_item_QDk6yB\": {\n          \"type\": \"_gallery_item\",\n          \"disabled\": true,\n          \"settings\": {\n            \"item_link\": \"\",\n            \"product_item\": \"block-heeled-mary-janes\"\n          },\n          \"blocks\": {}\n        },\n        \"categories\": {\n          \"type\": \"section-heading\",\n          \"static\": true,\n          \"settings\": {\n            \"alignment\": \"center\",\n            \"row_gap\": 18,\n            \"margin_bottom\": 55\n          },\n          \"blocks\": {\n            \"heading_PU9m69\": {\n              \"type\": \"heading\",\n              \"settings\": {\n                \"heading\": \"<p>Buy according to the season.</p>\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"heading_size\": \"h4\",\n                \"text_color\": \"hdt-s-text\",\n                \"font_size_heading_lg\": 50,\n                \"font_size_heading_md\": 30,\n                \"font_size_heading\": 24,\n                \"font_weight_heading\": 600,\n                \"letter_spacing_heading\": 0\n              },\n              \"blocks\": {}\n            },\n            \"text_McrFk6\": {\n              \"type\": \"text\",\n              \"disabled\": true,\n              \"settings\": {\n                \"text\": \"\",\n                \"hidden_br_mobile\": false,\n                \"hidden_on_mobile\": false,\n                \"text_size\": \"custom\",\n                \"text_color\": \"hdt-text-secondary\",\n                \"font_size_text_lg\": 16,\n                \"font_size_text_md\": 14,\n                \"font_size_text\": 14,\n                \"font_weight_text\": 400,\n                \"letter_spacing_text\": 0\n              },\n              \"blocks\": {}\n            }\n          },\n          \"block_order\": [\n            \"heading_PU9m69\",\n            \"text_McrFk6\"\n          ]\n        }\n      },\n      \"block_order\": [\n        \"gallery_item_cttj4U\",\n        \"gallery_item_ymREGt\",\n        \"gallery_item_NRkD3U\",\n        \"gallery_item_rUYHrL\",\n        \"gallery_item_QDk6yB\"\n      ],\n      \"disabled\": true,\n      \"settings\": {\n        \"image_ratio\": \"adapt_image\",\n        \"image_size\": true,\n        \"image_action\": \"go_link\",\n        \"col_dk\": \"2\",\n        \"col_tb\": \"2\",\n        \"col_mb\": \"1\",\n        \"spacing_items\": 10,\n        \"navUI\": false,\n        \"btn_vi\": \"hover\",\n        \"nav_des\": \"default\",\n        \"nav_shape\": \"rounded\",\n        \"nav_size\": \"small\",\n        \"nav_pos\": \"on_border\",\n        \"nav_icon\": \"chrvon\",\n        \"dotUI\": false,\n        \"dots_pos\": \"outline\",\n        \"section_fullwidth\": false,\n        \"boxed_fullwidth\": false,\n        \"color_scheme\": \"\",\n        \"padding_top\": 0,\n        \"padding_bottom\": 60,\n        \"padding_rate\": 75\n      }\n    },\n    \"lookbook_product_GpJwtr\": {\n      \"type\": \"lookbook-product\",\n      \"blocks\": {\n        \"pin_product_jxtQYe\": {\n          \"type\": \"pin_product\",\n          \"settings\": {\n            \"product\": \"\",\n            \"pos_x\": 50,\n            \"pos_y\": 50\n          }\n        },\n        \"pin_product_RP9iff\": {\n          \"type\": \"pin_product\",\n          \"settings\": {\n            \"product\": \"\",\n            \"pos_x\": 50,\n            \"pos_y\": 50\n          }\n        }\n      },\n      \"block_order\": [\n        \"pin_product_jxtQYe\",\n        \"pin_product_RP9iff\"\n      ],\n      \"disabled\": true,\n      \"name\": \"t:sections.lookbook_product.name\",\n      \"settings\": {\n        \"label\": \"SPRING SALE 30% OFF\",\n        \"heading\": \"Shop this look\",\n        \"product_des\": \"1\",\n        \"image_ratio\": \"adapt_image\",\n        \"navUI\": true,\n        \"color_scheme\": \"\",\n        \"full_width\": false,\n        \"padding_top\": 50,\n        \"padding_bottom\": 52,\n        \"padding_rate\": 75\n      }\n    },\n    \"17940435076320647f\": {\n      \"type\": \"_blocks\",\n      \"blocks\": {\n        \"ai_gen_block_f849b00_wpqBqk\": {\n          \"type\": \"ai_gen_block_f849b00\",\n          \"settings\": {\n            \"heading\": \"Sign up and save\",\n            \"description\": \"Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.\",\n            \"email_label\": \"\",\n            \"email_placeholder\": \"Enter your email\",\n            \"button_label\": \"Subscribe\",\n            \"success_message\": \"Thank you for subscribing!\",\n            \"desktop_width_percent\": 100,\n            \"background_color\": \"#F5F5F5\",\n            \"text_color\": \"#222222\",\n            \"button_color\": \"#000000\",\n            \"button_text_color\": \"#FFFFFF\",\n            \"corner_radius\": 4\n          },\n          \"blocks\": {}\n        }\n      },\n      \"block_order\": [\n        \"ai_gen_block_f849b00_wpqBqk\"\n      ],\n      \"settings\": {}\n    }\n  },\n  \"order\": [\n    \"hero_image_ML3hHK\",\n    \"slideshow_tBCD9z\",\n    \"featured_product_UFcY8K\",\n    \"featured_collection_carousel_7FmHaD\",\n    \"featured_product_ERzfX9\",\n    \"collections_list_6fMjgT\",\n    \"lookbook_product_NmegqK\",\n    \"featured_collection_carousel_ViDM6V\",\n    \"featured_collection_carousel_FhgUeU\",\n    \"hero_image_wbxzqd\",\n    \"icon_box_dcE8bR\",\n    \"image_gallery_DkLwX7\",\n    \"lookbook_product_GpJwtr\",\n    \"17940435076320647f\"\n  ]\n}"
+}

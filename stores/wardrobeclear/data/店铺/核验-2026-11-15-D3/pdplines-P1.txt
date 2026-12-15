@@ -1,0 +1,859 @@
+1: [[VIEWPORT ]]
+2: Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits
+3: &ndash; wardrobeclear
+4: [[BUTTON aria-controls="Slider-sections--28395280269545__announcement_bar_eyVba7" class="hdt-slider__button hdt-slider__button--prev hdt-inline-flex hdt-align-center hdt]]
+5: Hassle-free returns within 30 days
+6: Enjoy Free Express Shipping on orders over $30
+7: [[BUTTON aria-controls="Slider-sections--28395280269545__announcement_bar_eyVba7" class="hdt-slider__button hdt-slider__button--next hdt-inline-flex hdt-align-center hdt]]
+8: [[BUTTON class="hdt-loc-btn" aria-controls="popover-countries" aria-haspopup="dialog" aria-label="Country/region"]]
+9: US
+10: [[BUTTON class="hdt-loc-btn hdt-loc-btn--currency" aria-controls="popover-currency" aria-haspopup="dialog" aria-label="Currency" title="Currency"]]
+11: USD
+12: [[A href=/]]
+13: Home
+14: [[A href=/collections/all-products]]
+15: All Products
+16: [[BUTTON aria-controls="menu_mobile" class="hdt-push-menu-btn hdt-menu-bar hdt-flex hdt-justify-center hdt-align-center"]]
+17: [[A href=/]]
+18: [[A href=/search]]
+19: [[A href=/account]]
+20: [[A href=/search/?view=wishlist]]
+21: 0
+22: [[A href=/cart]]
+23: 0
+24: [[A href=/search/?view=wishlist]]
+25: Wishlist
+26: [[A href=/search]]
+27: Search
+28: [[A href=/pages/contact-us]]
+29: Need help?
+30: Email: support@wardrobeclear.com
+31: [[A href=/account]]
+32: Login
+33: [[BUTTON class="hdt-loc-btn" aria-controls="popover-countries" aria-haspopup="dialog" aria-label="Country/region"]]
+34: US
+35: [[BUTTON class="hdt-loc-btn hdt-loc-btn--currency" aria-controls="popover-currency" aria-haspopup="dialog" aria-label="Currency" title="Currency"]]
+36: USD
+37: [[A href=/]]
+38: Home
+39: Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits
+40: [[BUTTON aria-controls="slider-AaDdjdU42OE10SU1oM__main-product-15454999314665" class="hdt-slider__button hdt-slider-nav hdt-inline-flex hdt-align-center hdt-justify-cen]]
+41: [[BUTTON aria-controls="slider-AaDdjdU42OE10SU1oM__main-product-15454999314665" class="hdt-slider__button hdt-slider-nav hdt-inline-flex hdt-align-center hdt-justify-cen]]
+42: Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits
+43: 150
+44: People are viewing this right now
+45: 🔥
+46: 0
+47: people adding to cart now
+48: ⚡🔥
+49: 🛍️
+50: 0
+51: items sold this month
+52: 🛒
+53: Regular price
+54: $0.00
+55: Sale price
+56: $19.99
+57: Unit price
+58: /
+59: per
+60: % OFF
+61: Color:: Brown+Apricot+Black
+62: Variant sold out
+63: Brown+Apricot+Black
+64: Variant sold out
+65: Brown+Navy blue+Black
+66: Variant sold out
+67: Wine red+Apricot+Brown
+68: Variant sold out
+69: Pumpkin yellow+Dusty pink+Apricot
+70: Variant sold out
+71: Pumpkin yellow+Brown+Apricot
+72: Variant sold out
+73: Pumpkin yellow+Dark green+Black
+74: Variant sold out
+75: Wine red+Navy blue+Black
+76: Variant sold out
+77: Dusty pink+Navy blue+Apricot
+78: Variant sold out
+79: Dusty pink+Apricot+Brown
+80: Variant sold out
+81: Dusty pink+Wine red+Black
+82: Variant sold out
+83: Dark green+Wine red+Navy blue
+84: Variant sold out
+85: Navy blue+Black+Apricot
+86: Variant sold out
+87: Brown+Apricot
+88: Variant sold out
+89: Brown+Dusty pink
+90: Variant sold out
+91: Brown+Pumpkin yellow
+92: Variant sold out
+93: Brown+Navy blue
+94: Variant sold out
+95: Brown+Black
+96: Variant sold out
+97: Brown+Dark green
+98: Variant sold out
+99: Dusty pink+Apricot
+100: Variant sold out
+101: Dusty pink+Navy blue
+102: Variant sold out
+103: Dusty pink+Black
+104: Variant sold out
+105: Dusty pink+Wine red
+106: Variant sold out
+107: Pumpkin yellow+Apricot
+108: Variant sold out
+109: Pumpkin yellow+Dusty pink
+110: Variant sold out
+111: Pumpkin yellow+Navy blue
+112: Variant sold out
+113: Pumpkin yellow+Black
+114: Variant sold out
+115: Wine red+Apricot
+116: Variant sold out
+117: Wine red+Black
+118: Variant sold out
+119: Wine red+Dark green
+120: Variant sold out
+121: Navy blue+Apricot
+122: Variant sold out
+123: Navy blue+Black
+124: Variant sold out
+125: Black+Apricot
+126: Variant sold out
+127: Dark green+Black
+128: Variant sold out
+129: Brown
+130: Variant sold out
+131: Apricot
+132: Variant sold out
+133: Black
+134: Variant sold out
+135: Wine red
+136: Variant sold out
+137: Dark green
+138: Variant sold out
+139: Dusty pink
+140: Variant sold out
+141: Navy blue
+142: Variant sold out
+143: Pumpkin yellow
+144: Size:: S
+145: Variant sold out
+146: S
+147: Variant sold out
+148: M
+149: Variant sold out
+150: L
+151: Variant sold out
+152: XL
+153: Variant sold out
+154: XXL
+155: Product variants
+156: Brown+Apricot+Black / S - $19.99
+157: Brown+Apricot+Black / M - $19.99
+158: Brown+Apricot+Black / L - $19.99
+159: Brown+Apricot+Black / XL - $19.99
+160: Brown+Apricot+Black / XXL - $19.99
+161: Brown+Navy blue+Black / S - $19.99
+162: Brown+Navy blue+Black / M - $19.99
+163: Brown+Navy blue+Black / L - $19.99
+164: Brown+Navy blue+Black / XL - $19.99
+165: Brown+Navy blue+Black / XXL - $19.99
+166: Wine red+Apricot+Brown / S - $19.99
+167: Wine red+Apricot+Brown / M - $19.99
+168: Wine red+Apricot+Brown / L - $19.99
+169: Wine red+Apricot+Brown / XL - $19.99
+170: Wine red+Apricot+Brown / XXL - $19.99
+171: Pumpkin yellow+Dusty pink+Apricot / S - $19.99
+172: Pumpkin yellow+Dusty pink+Apricot / M - $19.99
+173: Pumpkin yellow+Dusty pink+Apricot / L - $19.99
+174: Pumpkin yellow+Dusty pink+Apricot / XL - $19.99
+175: Pumpkin yellow+Dusty pink+Apricot / XXL - $19.99
+176: Pumpkin yellow+Brown+Apricot / S - $19.99
+177: Pumpkin yellow+Brown+Apricot / M - $19.99
+178: Pumpkin yellow+Brown+Apricot / L - $19.99
+179: Pumpkin yellow+Brown+Apricot / XL - $19.99
+180: Pumpkin yellow+Brown+Apricot / XXL - $19.99
+181: Pumpkin yellow+Dark green+Black / S - $19.99
+182: Pumpkin yellow+Dark green+Black / M - $19.99
+183: Pumpkin yellow+Dark green+Black / L - $19.99
+184: Pumpkin yellow+Dark green+Black / XL - $19.99
+185: Pumpkin yellow+Dark green+Black / XXL - $19.99
+186: Wine red+Navy blue+Black / S - $19.99
+187: Wine red+Navy blue+Black / M - $19.99
+188: Wine red+Navy blue+Black / L - $19.99
+189: Wine red+Navy blue+Black / XL - $19.99
+190: Wine red+Navy blue+Black / XXL - $19.99
+191: Dusty pink+Navy blue+Apricot / S - $19.99
+192: Dusty pink+Navy blue+Apricot / M - $19.99
+193: Dusty pink+Navy blue+Apricot / L - $19.99
+194: Dusty pink+Navy blue+Apricot / XL - $19.99
+195: Dusty pink+Navy blue+Apricot / XXL - $19.99
+196: Dusty pink+Apricot+Brown / S - $19.99
+197: Dusty pink+Apricot+Brown / M - $19.99
+198: Dusty pink+Apricot+Brown / L - $19.99
+199: Dusty pink+Apricot+Brown / XL - $19.99
+200: Dusty pink+Apricot+Brown / XXL - $19.99
+201: Dusty pink+Wine red+Black / S - $19.99
+202: Dusty pink+Wine red+Black / M - $19.99
+203: Dusty pink+Wine red+Black / L - $19.99
+204: Dusty pink+Wine red+Black / XL - $19.99
+205: Dusty pink+Wine red+Black / XXL - $19.99
+206: Dark green+Wine red+Navy blue / S - $19.99
+207: Dark green+Wine red+Navy blue / M - $19.99
+208: Dark green+Wine red+Navy blue / L - $19.99
+209: Dark green+Wine red+Navy blue / XL - $19.99
+210: Dark green+Wine red+Navy blue / XXL - $19.99
+211: Navy blue+Black+Apricot / S - $19.99
+212: Navy blue+Black+Apricot / M - $19.99
+213: Navy blue+Black+Apricot / L - $19.99
+214: Navy blue+Black+Apricot / XL - $19.99
+215: Navy blue+Black+Apricot / XXL - $19.99
+216: Brown+Apricot / S - $14.99
+217: Brown+Apricot / M - $14.99
+218: Brown+Apricot / L - $14.99
+219: Brown+Apricot / XL - $14.99
+220: Brown+Apricot / XXL - $14.99
+221: Brown+Dusty pink / S - $14.99
+222: Brown+Dusty pink / M - $14.99
+223: Brown+Dusty pink / L - $14.99
+224: Brown+Dusty pink / XL - $14.99
+225: Brown+Dusty pink / XXL - $14.99
+226: Brown+Pumpkin yellow / S - $14.99
+227: Brown+Pumpkin yellow / M - $14.99
+228: Brown+Pumpkin yellow / L - $14.99
+229: Brown+Pumpkin yellow / XL - $14.99
+230: Brown+Pumpkin yellow / XXL - $14.99
+231: Brown+Navy blue / S - $14.99
+232: Brown+Navy blue / M - $14.99
+233: Brown+Navy blue / L - $14.99
+234: Brown+Navy blue / XL - $14.99
+235: Brown+Navy blue / XXL - $14.99
+236: Brown+Black / S - $14.99
+237: Brown+Black / M - $14.99
+238: Brown+Black / L - $14.99
+239: Brown+Black / XL - $14.99
+240: Brown+Black / XXL - $14.99
+241: Brown+Dark green / S - $14.99
+242: Brown+Dark green / M - $14.99
+243: Brown+Dark green / L - $14.99
+244: Brown+Dark green / XL - $14.99
+245: Brown+Dark green / XXL - $14.99
+246: Dusty pink+Apricot / S - $14.99
+247: Dusty pink+Apricot / M - $14.99
+248: Dusty pink+Apricot / L - $14.99
+249: Dusty pink+Apricot / XL - $14.99
+250: Dusty pink+Apricot / XXL - $14.99
+251: Dusty pink+Navy blue / S - $14.99
+252: Dusty pink+Navy blue / M - $14.99
+253: Dusty pink+Navy blue / L - $14.99
+254: Dusty pink+Navy blue / XL - $14.99
+255: Dusty pink+Navy blue / XXL - $14.99
+256: Dusty pink+Black / S - $14.99
+257: Dusty pink+Black / M - $14.99
+258: Dusty pink+Black / L - $14.99
+259: Dusty pink+Black / XL - $14.99
+260: Dusty pink+Black / XXL - $14.99
+261: Dusty pink+Wine red / S - $14.99
+262: Dusty pink+Wine red / M - $14.99
+263: Dusty pink+Wine red / L - $14.99
+264: Dusty pink+Wine red / XL - $14.99
+265: Dusty pink+Wine red / XXL - $14.99
+266: Pumpkin yellow+Apricot / S - $14.99
+267: Pumpkin yellow+Apricot / M - $14.99
+268: Pumpkin yellow+Apricot / L - $14.99
+269: Pumpkin yellow+Apricot / XL - $14.99
+270: Pumpkin yellow+Apricot / XXL - $14.99
+271: Pumpkin yellow+Dusty pink / S - $14.99
+272: Pumpkin yellow+Dusty pink / M - $14.99
+273: Pumpkin yellow+Dusty pink / L - $14.99
+274: Pumpkin yellow+Dusty pink / XL - $14.99
+275: Pumpkin yellow+Dusty pink / XXL - $14.99
+276: Pumpkin yellow+Navy blue / S - $14.99
+277: Pumpkin yellow+Navy blue / M - $14.99
+278: Pumpkin yellow+Navy blue / L - $14.99
+279: Pumpkin yellow+Navy blue / XL - $14.99
+280: Pumpkin yellow+Navy blue / XXL - $14.99
+281: Pumpkin yellow+Black / S - $14.99
+282: Pumpkin yellow+Black / M - $14.99
+283: Pumpkin yellow+Black / L - $14.99
+284: Pumpkin yellow+Black / XL - $14.99
+285: Pumpkin yellow+Black / XXL - $14.99
+286: Wine red+Apricot / S - $14.99
+287: Wine red+Apricot / M - $14.99
+288: Wine red+Apricot / L - $14.99
+289: Wine red+Apricot / XL - $14.99
+290: Wine red+Apricot / XXL - $14.99
+291: Wine red+Black / S - $14.99
+292: Wine red+Black / M - $14.99
+293: Wine red+Black / L - $14.99
+294: Wine red+Black / XL - $14.99
+295: Wine red+Black / XXL - $14.99
+296: Wine red+Dark green / S - $14.99
+297: Wine red+Dark green / M - $14.99
+298: Wine red+Dark green / L - $14.99
+299: Wine red+Dark green / XL - $14.99
+300: Wine red+Dark green / XXL - $14.99
+301: Navy blue+Apricot / S - $14.99
+302: Navy blue+Apricot / M - $14.99
+303: Navy blue+Apricot / L - $14.99
+304: Navy blue+Apricot / XL - $14.99
+305: Navy blue+Apricot / XXL - $14.99
+306: Navy blue+Black / S - $14.99
+307: Navy blue+Black / M - $14.99
+308: Navy blue+Black / L - $14.99
+309: Navy blue+Black / XL - $14.99
+310: Navy blue+Black / XXL - $14.99
+311: Black+Apricot / S - $14.99
+312: Black+Apricot / M - $14.99
+313: Black+Apricot / L - $14.99
+314: Black+Apricot / XL - $14.99
+315: Black+Apricot / XXL - $14.99
+316: Dark green+Black / S - $14.99
+317: Dark green+Black / M - $14.99
+318: Dark green+Black / L - $14.99
+319: Dark green+Black / XL - $14.99
+320: Dark green+Black / XXL - $14.99
+321: Brown / S - $9.90
+322: Brown / M - $9.90
+323: Brown / L - $9.90
+324: Brown / XL - $9.90
+325: Brown / XXL - $9.90
+326: Apricot / S - $9.90
+327: Apricot / M - $9.90
+328: Apricot / L - $9.90
+329: Apricot / XL - $9.90
+330: Apricot / XXL - $9.90
+331: Black / S - $9.90
+332: Black / M - $9.90
+333: Black / L - $9.90
+334: Black / XL - $9.90
+335: Black / XXL - $9.90
+336: Wine red / S - $9.90
+337: Wine red / M - $9.90
+338: Wine red / L - $9.90
+339: Wine red / XL - $9.90
+340: Wine red / XXL - $9.90
+341: Dark green / S - $9.90
+342: Dark green / M - $9.90
+343: Dark green / L - $9.90
+344: Dark green / XL - $9.90
+345: Dark green / XXL - $9.90
+346: Dusty pink / S - $9.90
+347: Dusty pink / M - $9.90
+348: Dusty pink / L - $9.90
+349: Dusty pink / XL - $9.90
+350: Dusty pink / XXL - $9.90
+351: Navy blue / S - $9.90
+352: Navy blue / M - $9.90
+353: Navy blue / L - $9.90
+354: Navy blue / XL - $9.90
+355: Navy blue / XXL - $9.90
+356: Pumpkin yellow / S - $9.90
+357: Pumpkin yellow / M - $9.90
+358: Pumpkin yellow / L - $9.90
+359: Pumpkin yellow / XL - $9.90
+360: Pumpkin yellow / XXL - $9.90
+361: Quantity ( 0
+362: in cart)
+363: [[BUTTON class="hdt-quantity__button no-js-hidden disabled is--minus hdt-absolute hdt-p-0 hdt-top-0 hdt-left-0 hdt-text-start" name="minus" type="button"]]
+364: Decrease quantity for Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits
+365: [[BUTTON class="hdt-quantity__button no-js-hidden is--plus hdt-absolute hdt-p-0 hdt-top-0 hdt-right-0 hdt-text-end" name="plus" type="button"]]
+366: Increase quantity for Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits
+367: $59.0 away from free shipping
+368: Free shipping on orders over $59! Add $59.00 to qualify.
+369: [[FORM method="post" action="/cart/add" id="product-form-template--28395287707881__main-product15454999314665" accept-charset="UTF-8" class="hdt-main-product-form" enctype="multipart/form-data" data-gift-card-recipient="false"]]
+370: [[BUTTON type="submit" name="add" class="hdt-product-form__submit hdt-btn hdt-oh hdt-btn-solid hdt-font-semibold hdt-relative hdt-truncate hdt-btn-loading__svg"]]
+371: Add to cart
+372: -
+373: $19.99
+374: Add to Wishlist
+375: Add to Compare
+376: 🎉 Special Offers Available
+377: Limited time only - Don't miss out!
+378: Already have 11278
+379: People participate in this offer
+380: 📦 Buy More Save More!
+381: Buy 2 – Save 8%
+382: Buy 3 – Save 15%
+383: Buy 5 or more – Save 20%
+384: 🎁 Buy 4 Get 1 Free
+385: Add 5 items to your cart and only pay for 4
+386: 🧡 New Customer Coupon
+387: Use code NEW10 at checkout to get 10% off your first order
+388: [[BUTTON class="hdt-pr-popup__ask hdt-s-text hdt-text-base hdt-font-semibold" aria-controls="modal-contactFormAsk"]]
+389: Ask a question
+390: Ask a question
+391: [[FORM method="post" action="/contact#ContactFormAsk15454999314665" id="ContactFormAsk15454999314665" accept-charset="UTF-8" class="contact-form"]]
+392: Name *
+393: Email *
+394: Phone number
+395: Product
+396: Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits - https://wardrobeclear.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits
+397: Message *
+398: [[BUTTON type="submit" class="hdt-inline-flex hdt-align-center hdt-justify-center hdt-relative hdt-btn hdt-oh hdt-btn-solid hdt-font-semibold"]]
+399: Send
+400: [[BUTTON class="hdt-share-button hdt-share-button--native hdt-s-text hdt-inline-flex hdt-align-center" hidden]]
+401: Share
+402: [[BUTTON class="hdt-share-button hdt-inline-flex hdt-align-center hdt-s-text" aria-controls="Popover-Ad3dPR2hzUGlUSGlYV__share_buttons_FAVCWk" aria-haspopup="dialog" ari]]
+403: Share
+404: Share
+405: [[BUTTON aria-label="Close"]]
+406: [[A href=https://www.facebook.com/sharer/sharer.php?u=https://wardrobeclear.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits]]
+407: [[A href=http://x.com/share?text=Corduroy%20Polo%20collar%20sweater%20couple%20autumn%20and%20winter%20style%20plus%20velvet%20thickened%20simple%20fashion%20lamb%20wool%20coat%20Comfort%20Long%20Sleeve%20Clothes%20Vintage%20streetwear%20vacation%20outfits&url=https://wardrobeclear.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits]]
+408: [[A href=http://pinterest.com/pin/create/button/?url=https://wardrobeclear.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits&media=http://wardrobeclear.com/cdn/shop/files/cd30b487ee9a631d03a87381a67d7f40.webp?crop=center&height=1024&v=1793938000&width=1024&description=Corduroy%20Polo%20collar%20sweater%20couple%20autumn%20and%20winter%20style%20plus%20velvet%20thickened%20simple%20fashion%20lamb%20wool%20coat%20Comfort%20Long%20Sleeve%20Clothes%20Vintage%20streetwear%20vacation%20outfits]]
+409: [[A href=//tumblr.com/widgets/share/tool?canonicalUrl=https://wardrobeclear.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits]]
+410: [[A href=https://telegram.me/share/url?url=https://wardrobeclear.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits]]
+411: [[A href=https://wa.me/?text=Corduroy%20Polo%20collar%20sweater%20couple%20autumn%20and%20winter%20style%20plus%20velvet%20thickened%20simple%20fashion%20lamb%20wool%20coat%20Comfort%20Long%20Sleeve%20Clothes%20Vintage%20streetwear%20vacation%20outfits&#x20;https://wardrobeclear.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits]]
+412: [[A href=mailto:?subject=Corduroy%20Polo%20collar%20sweater%20couple%20autumn%20and%20winter%20style%20plus%20velvet%20thickened%20simple%20fashion%20lamb%20wool%20coat%20Comfort%20Long%20Sleeve%20Clothes%20Vintage%20streetwear%20vacation%20outfits&body=https://wardrobeclear.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits]]
+413: [[BUTTON class="hdt-share-button__copy hdt-btn hdt-btn-solid hdt-relative hdt-oh"]]
+414: Copy
+415: Estimate delivery times: 12-26 days (International), 3-6 days (United States).
+416: Return within 30 days of purchase. Duties & taxes are non-refundable.
+417: Guaranteed Safe Checkout
+418: Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits
+419: [[FORM method="post" action="/cart/add" id="form-product-sticky15454999314665" accept-charset="UTF-8" class="hdt-sticky-atc__form hdt-flex hdt-align-center" enctype="multipart/form-data" data-gift-card-recipient="false"]]
+420: Brown+Apricot+Black / S - $19.99
+421: Brown+Apricot+Black / M - $19.99
+422: Brown+Apricot+Black / L - $19.99
+423: Brown+Apricot+Black / XL - $19.99
+424: Brown+Apricot+Black / XXL - $19.99
+425: Brown+Navy blue+Black / S - $19.99
+426: Brown+Navy blue+Black / M - $19.99
+427: Brown+Navy blue+Black / L - $19.99
+428: Brown+Navy blue+Black / XL - $19.99
+429: Brown+Navy blue+Black / XXL - $19.99
+430: Wine red+Apricot+Brown / S - $19.99
+431: Wine red+Apricot+Brown / M - $19.99
+432: Wine red+Apricot+Brown / L - $19.99
+433: Wine red+Apricot+Brown / XL - $19.99
+434: Wine red+Apricot+Brown / XXL - $19.99
+435: Pumpkin yellow+Dusty pink+Apricot / S - $19.99
+436: Pumpkin yellow+Dusty pink+Apricot / M - $19.99
+437: Pumpkin yellow+Dusty pink+Apricot / L - $19.99
+438: Pumpkin yellow+Dusty pink+Apricot / XL - $19.99
+439: Pumpkin yellow+Dusty pink+Apricot / XXL - $19.99
+440: Pumpkin yellow+Brown+Apricot / S - $19.99
+441: Pumpkin yellow+Brown+Apricot / M - $19.99
+442: Pumpkin yellow+Brown+Apricot / L - $19.99
+443: Pumpkin yellow+Brown+Apricot / XL - $19.99
+444: Pumpkin yellow+Brown+Apricot / XXL - $19.99
+445: Pumpkin yellow+Dark green+Black / S - $19.99
+446: Pumpkin yellow+Dark green+Black / M - $19.99
+447: Pumpkin yellow+Dark green+Black / L - $19.99
+448: Pumpkin yellow+Dark green+Black / XL - $19.99
+449: Pumpkin yellow+Dark green+Black / XXL - $19.99
+450: Wine red+Navy blue+Black / S - $19.99
+451: Wine red+Navy blue+Black / M - $19.99
+452: Wine red+Navy blue+Black / L - $19.99
+453: Wine red+Navy blue+Black / XL - $19.99
+454: Wine red+Navy blue+Black / XXL - $19.99
+455: Dusty pink+Navy blue+Apricot / S - $19.99
+456: Dusty pink+Navy blue+Apricot / M - $19.99
+457: Dusty pink+Navy blue+Apricot / L - $19.99
+458: Dusty pink+Navy blue+Apricot / XL - $19.99
+459: Dusty pink+Navy blue+Apricot / XXL - $19.99
+460: Dusty pink+Apricot+Brown / S - $19.99
+461: Dusty pink+Apricot+Brown / M - $19.99
+462: Dusty pink+Apricot+Brown / L - $19.99
+463: Dusty pink+Apricot+Brown / XL - $19.99
+464: Dusty pink+Apricot+Brown / XXL - $19.99
+465: Dusty pink+Wine red+Black / S - $19.99
+466: Dusty pink+Wine red+Black / M - $19.99
+467: Dusty pink+Wine red+Black / L - $19.99
+468: Dusty pink+Wine red+Black / XL - $19.99
+469: Dusty pink+Wine red+Black / XXL - $19.99
+470: Dark green+Wine red+Navy blue / S - $19.99
+471: Dark green+Wine red+Navy blue / M - $19.99
+472: Dark green+Wine red+Navy blue / L - $19.99
+473: Dark green+Wine red+Navy blue / XL - $19.99
+474: Dark green+Wine red+Navy blue / XXL - $19.99
+475: Navy blue+Black+Apricot / S - $19.99
+476: Navy blue+Black+Apricot / M - $19.99
+477: Navy blue+Black+Apricot / L - $19.99
+478: Navy blue+Black+Apricot / XL - $19.99
+479: Navy blue+Black+Apricot / XXL - $19.99
+480: Brown+Apricot / S - $14.99
+481: Brown+Apricot / M - $14.99
+482: Brown+Apricot / L - $14.99
+483: Brown+Apricot / XL - $14.99
+484: Brown+Apricot / XXL - $14.99
+485: Brown+Dusty pink / S - $14.99
+486: Brown+Dusty pink / M - $14.99
+487: Brown+Dusty pink / L - $14.99
+488: Brown+Dusty pink / XL - $14.99
+489: Brown+Dusty pink / XXL - $14.99
+490: Brown+Pumpkin yellow / S - $14.99
+491: Brown+Pumpkin yellow / M - $14.99
+492: Brown+Pumpkin yellow / L - $14.99
+493: Brown+Pumpkin yellow / XL - $14.99
+494: Brown+Pumpkin yellow / XXL - $14.99
+495: Brown+Navy blue / S - $14.99
+496: Brown+Navy blue / M - $14.99
+497: Brown+Navy blue / L - $14.99
+498: Brown+Navy blue / XL - $14.99
+499: Brown+Navy blue / XXL - $14.99
+500: Brown+Black / S - $14.99
+501: Brown+Black / M - $14.99
+502: Brown+Black / L - $14.99
+503: Brown+Black / XL - $14.99
+504: Brown+Black / XXL - $14.99
+505: Brown+Dark green / S - $14.99
+506: Brown+Dark green / M - $14.99
+507: Brown+Dark green / L - $14.99
+508: Brown+Dark green / XL - $14.99
+509: Brown+Dark green / XXL - $14.99
+510: Dusty pink+Apricot / S - $14.99
+511: Dusty pink+Apricot / M - $14.99
+512: Dusty pink+Apricot / L - $14.99
+513: Dusty pink+Apricot / XL - $14.99
+514: Dusty pink+Apricot / XXL - $14.99
+515: Dusty pink+Navy blue / S - $14.99
+516: Dusty pink+Navy blue / M - $14.99
+517: Dusty pink+Navy blue / L - $14.99
+518: Dusty pink+Navy blue / XL - $14.99
+519: Dusty pink+Navy blue / XXL - $14.99
+520: Dusty pink+Black / S - $14.99
+521: Dusty pink+Black / M - $14.99
+522: Dusty pink+Black / L - $14.99
+523: Dusty pink+Black / XL - $14.99
+524: Dusty pink+Black / XXL - $14.99
+525: Dusty pink+Wine red / S - $14.99
+526: Dusty pink+Wine red / M - $14.99
+527: Dusty pink+Wine red / L - $14.99
+528: Dusty pink+Wine red / XL - $14.99
+529: Dusty pink+Wine red / XXL - $14.99
+530: Pumpkin yellow+Apricot / S - $14.99
+531: Pumpkin yellow+Apricot / M - $14.99
+532: Pumpkin yellow+Apricot / L - $14.99
+533: Pumpkin yellow+Apricot / XL - $14.99
+534: Pumpkin yellow+Apricot / XXL - $14.99
+535: Pumpkin yellow+Dusty pink / S - $14.99
+536: Pumpkin yellow+Dusty pink / M - $14.99
+537: Pumpkin yellow+Dusty pink / L - $14.99
+538: Pumpkin yellow+Dusty pink / XL - $14.99
+539: Pumpkin yellow+Dusty pink / XXL - $14.99
+540: Pumpkin yellow+Navy blue / S - $14.99
+541: Pumpkin yellow+Navy blue / M - $14.99
+542: Pumpkin yellow+Navy blue / L - $14.99
+543: Pumpkin yellow+Navy blue / XL - $14.99
+544: Pumpkin yellow+Navy blue / XXL - $14.99
+545: Pumpkin yellow+Black / S - $14.99
+546: Pumpkin yellow+Black / M - $14.99
+547: Pumpkin yellow+Black / L - $14.99
+548: Pumpkin yellow+Black / XL - $14.99
+549: Pumpkin yellow+Black / XXL - $14.99
+550: Wine red+Apricot / S - $14.99
+551: Wine red+Apricot / M - $14.99
+552: Wine red+Apricot / L - $14.99
+553: Wine red+Apricot / XL - $14.99
+554: Wine red+Apricot / XXL - $14.99
+555: Wine red+Black / S - $14.99
+556: Wine red+Black / M - $14.99
+557: Wine red+Black / L - $14.99
+558: Wine red+Black / XL - $14.99
+559: Wine red+Black / XXL - $14.99
+560: Wine red+Dark green / S - $14.99
+561: Wine red+Dark green / M - $14.99
+562: Wine red+Dark green / L - $14.99
+563: Wine red+Dark green / XL - $14.99
+564: Wine red+Dark green / XXL - $14.99
+565: Navy blue+Apricot / S - $14.99
+566: Navy blue+Apricot / M - $14.99
+567: Navy blue+Apricot / L - $14.99
+568: Navy blue+Apricot / XL - $14.99
+569: Navy blue+Apricot / XXL - $14.99
+570: Navy blue+Black / S - $14.99
+571: Navy blue+Black / M - $14.99
+572: Navy blue+Black / L - $14.99
+573: Navy blue+Black / XL - $14.99
+574: Navy blue+Black / XXL - $14.99
+575: Black+Apricot / S - $14.99
+576: Black+Apricot / M - $14.99
+577: Black+Apricot / L - $14.99
+578: Black+Apricot / XL - $14.99
+579: Black+Apricot / XXL - $14.99
+580: Dark green+Black / S - $14.99
+581: Dark green+Black / M - $14.99
+582: Dark green+Black / L - $14.99
+583: Dark green+Black / XL - $14.99
+584: Dark green+Black / XXL - $14.99
+585: Brown / S - $9.90
+586: Brown / M - $9.90
+587: Brown / L - $9.90
+588: Brown / XL - $9.90
+589: Brown / XXL - $9.90
+590: Apricot / S - $9.90
+591: Apricot / M - $9.90
+592: Apricot / L - $9.90
+593: Apricot / XL - $9.90
+594: Apricot / XXL - $9.90
+595: Black / S - $9.90
+596: Black / M - $9.90
+597: Black / L - $9.90
+598: Black / XL - $9.90
+599: Black / XXL - $9.90
+600: Wine red / S - $9.90
+601: Wine red / M - $9.90
+602: Wine red / L - $9.90
+603: Wine red / XL - $9.90
+604: Wine red / XXL - $9.90
+605: Dark green / S - $9.90
+606: Dark green / M - $9.90
+607: Dark green / L - $9.90
+608: Dark green / XL - $9.90
+609: Dark green / XXL - $9.90
+610: Dusty pink / S - $9.90
+611: Dusty pink / M - $9.90
+612: Dusty pink / L - $9.90
+613: Dusty pink / XL - $9.90
+614: Dusty pink / XXL - $9.90
+615: Navy blue / S - $9.90
+616: Navy blue / M - $9.90
+617: Navy blue / L - $9.90
+618: Navy blue / XL - $9.90
+619: Navy blue / XXL - $9.90
+620: Pumpkin yellow / S - $9.90
+621: Pumpkin yellow / M - $9.90
+622: Pumpkin yellow / L - $9.90
+623: Pumpkin yellow / XL - $9.90
+624: Pumpkin yellow / XXL - $9.90
+625: Quantity ( 0
+626: in cart)
+627: [[BUTTON class="hdt-quantity__button no-js-hidden disabled is--minus hdt-absolute hdt-p-0 hdt-top-0 hdt-left-0 hdt-text-start" name="minus" type="button"]]
+628: I18n Error: Missing interpolation value "product" for "Decrease quantity for {{ product }}"
+629: [[BUTTON class="hdt-quantity__button no-js-hidden is--plus hdt-absolute hdt-p-0 hdt-top-0 hdt-right-0 hdt-text-end" name="plus" type="button"]]
+630: I18n Error: Missing interpolation value "product" for "Increase quantity for {{ product }}"
+631: [[BUTTON type="submit" name="add" class="hdt-sticky-atc__submit hdt-btn hdt-oh hdt-btn-solid hdt-font-semibold hdt-relative hdt-truncate hdt-btn-loading__svg"]]
+632: Add to cart
+633: [[BUTTON aria-current="true" class="hdt-s-text hdt-relative hdt-font-semibold"]]
+634: Description
+635: [[BUTTON aria-current="" class="hdt-s-text hdt-relative hdt-font-semibold"]]
+636: Additional Information
+637: [[BUTTON aria-current="" class="hdt-s-text hdt-relative hdt-font-semibold"]]
+638: Return Policies
+639: Description
+640: About this product
+641: Highlights
+642: •
+643: Corduroy fabric creates a retro, textured look.
+644: •
+645: Polo collar design adds a classic, polished finish.
+646: •
+647: Plus velvet thickened interior helps provide extra warmth.
+648: •
+649: Long sleeves offer full-coverage comfort for cooler days.
+650: •
+651: Machine washable care makes everyday maintenance easier.
+652: This information is AI generated
+653: Details
+654: CA prop 65: repro. chems
+655: No
+656: CA prop 65: carcinogens
+657: No
+658: Contains batteries or cells?
+659: None
+660: Dangerous goods or hazardous materials
+661: No
+662: Other dangerous goods or hazardous materials
+663: No
+664: Material
+665: Corduroy
+666: View more
+667: Product description
+668: Corduroy Polo Collar Sweater – Couples Autumn & Winter Style Plus Velvet Thickened Lamb Wool Coat, Comfortable Long Sleeve
+669: Stay warm and stylish this autumn and winter with the Corduroy Polo Collar Sweater. Perfect for couples who want to stay cozy together, this thickened lamb wool coat features a timeless corduroy texture and a classic polo collar design. Crafted for ultimate comfort, this long-sleeve sweater will keep you snug and fashionable all season long.
+670: Key Features:
+671: ·Corduroy Fabric: The rich corduroy material offers a soft and textured finish, giving the sweater a retro yet modern look. It’s the perfect combination of vintage and contemporary style.
+672: ·Polo Collar Design: The polo collar adds a sophisticated touch, elevating the overall look of this cozy sweater. Whether you're dressing it up or down, this feature brings a refined touch to your casual wear.
+673: ·Plus Velvet Thickened Interior: Designed for colder days, the sweater is lined with plus velvet, making it ultra-warm and cozy. The thickened fabric ensures you stay toasty even on chilly autumn or winter days.
+674: ·Lamb Wool Coat: The added lamb wool coat lining gives the sweater a plush, luxurious feel. It’s perfect for layering over other outfits, offering extra warmth without compromising on style.
+675: ·Comfortable Long Sleeves: The long sleeves provide full coverage and warmth, while the soft fabric ensures all-day comfort. Perfect for both casual outings and cozy indoor lounging.
+676: Why Choose This Sweater?
+677: ·Perfect for Couples: With its timeless design and comfortable fit, this sweater is great for couples who want to coordinate their style while staying warm and stylish.
+678: ·All-Day Comfort: The plus velvet lining and soft corduroy fabric make this sweater comfortable for all-day wear, whether you’re running errands or enjoying a cozy night in.
+679: ·Versatile for Any Occasion: The classic design makes this sweater perfect for casual get-togethers, relaxed weekends, or even as a layering piece under a jacket.
+680: ·Warm & Stylish: Stay warm without sacrificing style—this sweater blends fashion and function, keeping you comfortable while looking chic.
+681: Important Notes:
+682: ·Available in various sizes for both men and women.
+683: ·Machine wash cold and hang dry for easy care and lasting quality.
+684: Stay cozy and chic with the Corduroy Polo Collar Sweater—your go-to autumn and winter style companion.
+685: View more
+686: Video
+687: Introduction
+688: This corduroy polo collar sweater is designed for autumn and winter wear, combining a vintage streetwear look with practical everyday comfort. The medium-length, long-sleeve design features a collared neck, button closure, and a fitted H-type contour for a clean and structured appearance. Available in colors including black, apricot, and brown, it offers a simple and versatile style that works for casual outings, parties, and outdoor use.Made with corduroy materials and a cotton composition, the sweater is designed with a plush plus velvet thickened interior and lamb wool coat lining for added warmth during colder seasons. It is machine washable for easy care and comes in multiple sizes, including S, M, L, XL, and XXL. Suitable for couples looking for coordinated seasonal styling, this piece balances comfort, warmth, and a timeless retro feel.
+689: This information is AI generated
+690: Q&A
+691: •
+692: What type of product is this?A:It is a corduroy polo collar sweater coat designed for autumn and winter wear.
+693: •
+694: What materials are listed for this sweater?A:The product information lists corduroy materials and a cotton composition.
+695: •
+696: What colors are available?A:The listed colors are black, apricot, and brown.
+697: •
+698: What sizes are available?A:The available sizes listed are S, M, L, XL, and XXL.
+699: •
+700: How should it be cared for?A:The product is machine washable, and the description also notes machine wash cold and hang dry.
+701: This information is AI generated
+702: Safety & compliance
+703: Seller info
+704: •
+705: Business name: Quanzhou Galaxy Era E-commerce Co., Ltd.
+706: •
+707: Business address: Room D1602, Building D, Donghai Building, No. 100 Haixing Street, Quanzhou, Fujian, China
+708: Color:
+709: Brown+Apricot+Black, Brown+Navy blue+Black, Wine red+Apricot+Brown, Pumpkin yellow+Dusty pink+Apricot, Pumpkin yellow+Brown+Apricot, Pumpkin yellow+Dark green+Black, Wine red+Navy blue+Black, Dusty pink+Navy blue+Apricot, Dusty pink+Apricot+Brown, Dusty pink+Wine red+Black, Dark green+Wine red+Navy blue, Navy blue+Black+Apricot, Brown+Apricot, Brown+Dusty pink, Brown+Pumpkin yellow, Brown+Navy blue, Brown+Black, Brown+Dark green, Dusty pink+Apricot, Dusty pink+Navy blue, Dusty pink+Black, Dusty pink+Wine red, Pumpkin yellow+Apricot, Pumpkin yellow+Dusty pink, Pumpkin yellow+Navy blue, Pumpkin yellow+Black, Wine red+Apricot, Wine red+Black, Wine red+Dark green, Navy blue+Apricot, Navy blue+Black, Black+Apricot, Dark green+Black, Brown, Apricot, Black, Wine red, Dark green, Dusty pink, Navy blue, Pumpkin yellow
+710: Size:
+711: S, M, L, XL, XXL
+712: WardrobeClear is a brand operated by Winway International Trade Co., Limited. In this policy, "we", "us" and "our" refer to WardrobeClear as operated by Winway International Trade Co., Limited. This policy applies to all orders placed on this website.
+713: This Privacy Policy explains what personal data we collect, how we use it, how we share it, and the rights you have over it.
+714: Contents
+715: [[A href=#data-we-collect]]
+716: 1. Data We Collect
+717: [[A href=#how-we-use-your-data]]
+718: 2. How We Use Your Data
+719: [[A href=#how-we-share-your-data]]
+720: 3. How We Share Your Data
+721: [[A href=#cookies]]
+722: 4. Cookies
+723: [[A href=#your-rights]]
+724: 5. Your Rights
+725: [[A href=#data-retention]]
+726: 6. Data Retention
+727: [[A href=#contact]]
+728: 7. Contact
+729: 1. Data We Collect
+730: We collect the following categories of personal data:
+731: Data you give us: your name, email address, shipping and billing address, telephone number, order details and payment confirmation, and any information you send to our customer support team.
+732: Data collected automatically: your IP address, device type and unique identifier, operating system, browser type, pages viewed, and other usage and diagnostic information.
+733: Cookies and similar technologies: identifiers and preferences stored on your browser or device, as described in section 4.
+734: 2. How We Use Your Data
+735: We use personal data to:
+736: process and deliver your orders, including payment processing and shipping;
+737: communicate with you about your orders and respond to your enquiries;
+738: provide customer support and handle returns and refunds;
+739: prevent fraud, verify transactions and keep our website secure;
+740: improve our website, products and services;
+741: send marketing communications where you have given your consent, which you may withdraw at any time;
+742: comply with our legal obligations and enforce our terms and policies.
+743: 3. How We Share Your Data
+744: We share personal data only where necessary to provide our products and services, and never sell it. We may share it with:
+745: service providers that process payments, ship orders, deliver emails, host our website and provide analytics;
+746: professional advisers and authorities where required by law or to protect our rights;
+747: a buyer or successor in connection with a merger, acquisition or sale of our business.
+748: These recipients are required to protect your personal data and to use it only for the purposes for which it was shared. Some of them may process data outside your country of residence; in that case we take reasonable steps to ensure your data remains protected.
+749: 4. Cookies
+750: Cookies are small text files stored on your browser or device. We use them to keep your cart and preferences working, understand how visitors use our website, and measure and improve our advertising. You can disable or delete cookies in your browser settings; some parts of the website may not work properly if you do.
+751: 5. Your Rights
+752: Subject to applicable law, including the GDPR where it applies, you have the right to:
+753: access the personal data we hold about you and receive a copy of it;
+754: correct inaccurate or incomplete personal data;
+755: request deletion of your personal data;
+756: restrict or object to our processing of your personal data;
+757: receive your personal data in a structured, commonly used and machine-readable format;
+758: withdraw any consent you have given at any time.
+759: You may also lodge a complaint with the competent data protection authority. To exercise your rights, email
+760: [[A href=mailto:support@wardrobeclear.com]]
+761: support@wardrobeclear.com . We may ask you to confirm your identity before responding, and we will respond within a reasonable timeframe and in any event within 30 days.
+762: 6. Data Retention
+763: We retain personal data for as long as necessary to fulfil the purposes described in this Privacy Policy, including any legal, tax or accounting requirements, and then delete or anonymise it.
+764: 7. Contact
+765: If you have any questions about this Privacy Policy or how we handle your personal data, email
+766: [[A href=mailto:support@wardrobeclear.com]]
+767: support@wardrobeclear.com . We reply within 1 business day on weekdays.
+768: If you have any questions or require further assistance, please contact us:
+769: Mon – Fri : 09:00 AM-18:00 PM
+770: Weekend : 09:00 AM-17:00 PM
+771: Email Us：support@wardrobeclear.com
+772: [[A href=/pages/contact-us]]
+773: Get direction
+774: HELP
+775: [[A href=/pages/about-us]]
+776: About Us
+777: [[A href=/pages/terms-of-service]]
+778: Terms of Service
+779: [[A href=/pages/contact-us]]
+780: Contact Us
+781: [[A href=/pages/return-policy]]
+782: Return Policy
+783: [[A href=/pages/shipping-policy]]
+784: Shipping Policy
+785: [[A href=/pages/privacy-policy]]
+786: Privacy Policy
+787: [[A href=/pages/intellectual-property-rights]]
+788: Intellectual Property Rights
+789: Sign Up for Email
+790: Sign up to get first dibs on new arrivals, sales, exclusive content, events and more!
+791: [[FORM method="post" action="/contact#hdt-form-sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-newsletter-1" id="hdt-form-sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-newsletter-1" accept-charset="UTF-8" class="hdt-pr hdt-z-100 hdt-newsletter__form" data-form-mail-agree="" data-id="sections--28395280072937__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43"]]
+792: [[BUTTON data-agreeMail-btn type="submit" class="hdt-w-100 hdt-newsletter__submit hdt-truncate hdt-btn-loading__svg hdt-flex hdt-align-center hdt-btn hdt-btn-solid hdt-b]]
+793: Subscribe
+794: © 2026 WardrobeClear. All rights reserved. Powered by Shopify.
+795: Winway International Trade Co., Limited
+796: [[BUTTON part="outside-close-button" aria-label="Close"]]
+797: [[BUTTON part="close-button" aria-label="Close"]]
+798: [[BUTTON part="close-button" aria-label="Close"]]
+799: [[BUTTON part="outside-close-button" aria-label="Close"]]
+800: [[BUTTON part="close-button" aria-label="Close"]]
+801: [[A href=#MainContent]]
+802: Skip to content
+803: Shopping cart
+804: Your cart is empty
+805: You may check out all the available products and buy some in the shop
+806: [[A href=/collections/all]]
+807: Return to shop
+808: [[FORM will-change-cart action="/cart" id="CartDrawer-Form" method="POST"]]
+809: [[A href=/collections/all]]
+810: Shop
+811: [[A href=/search/?view=wishlist]]
+812: 0
+813: Wishlist
+814: [[A href=/cart]]
+815: 0
+816: Cart
+817: [[A href=/account]]
+818: Account
+819: [[A href=/search]]
+820: Search
+821: Compare Products
+822: [[A href=/search/?view=compare]]
+823: Compare
+824: Clear All
+825: Choosing a selection results in a full page refresh.
+826: Opens in a new tab.
+827: Opens external website.
+828: Opens external website in a new window.
+829: Search our site
+830: [[FORM data-frm-search action="/search" method="get" class="hdt-mini-search__frm hdt-pr" role="search"]]
+831: [[BUTTON data-submit-search class="hdt-hidden hdt-mini-search__submit" type="submit"]]
+832: Reset your password
+833: [[FORM method="post" action="/account/recover" id="recover-customer-password-modal-0" accept-charset="UTF-8"]]
+834: We will send you an email to reset your password
+835: Email *
+836: [[A href=#login-modal]]
+837: Cancel
+838: [[BUTTON class="hdt-inline-flex hdt-align-center hdt-justify-center hdt-relative hdt-btn hdt-oh hdt-btn-solid hdt-font-semibold"]]
+839: Reset password
+840: Log in
+841: [[FORM method="post" action="/account/login" id="customer-login-modal-0" accept-charset="UTF-8" data-login-with-shop-sign-in="true" novalidate="novalidate"]]
+842: Email *
+843: Password *
+844: [[A href=#recover-modal]]
+845: Forgot your password?
+846: [[BUTTON class="hdt-login-form__submit hdt-inline-flex hdt-align-center hdt-justify-center hdt-relative hdt-btn hdt-oh hdt-btn-solid hdt-font-semibold"]]
+847: Log in
+848: [[A href=https://shopify.com/85252604137/account?locale=en&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ4aGo4cGctaXIubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk1MjkyMjcxLCJuYmYiOjE3OTQ2ODc0NzF9.jmAzjijh7aOt0oR39hPZpdmd0NAf1h2OfWBgrnBeKCc]]
+849: New customer? Create your account
+850: Register
+851: [[FORM method="post" action="/account" id="create-customer-modal-0" accept-charset="UTF-8" data-login-with-shop-sign-up="true" novalidate="novalidate"]]
+852: First name
+853: Last name
+854: Email *
+855: Password *
+856: [[BUTTON class="hdt-login-form__submit hdt-inline-flex hdt-align-center hdt-justify-center hdt-relative hdt-btn hdt-oh hdt-btn-solid hdt-font-semibold"]]
+857: Register
+858: [[A href=https://wardrobeclear.com/customer_authentication/redirect?locale=en&region_country=US]]
+859: Already have an account? Log in here

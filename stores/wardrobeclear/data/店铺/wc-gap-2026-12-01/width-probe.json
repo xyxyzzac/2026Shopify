@@ -1,0 +1,563 @@
+{
+ "1440": {
+  "panel": {
+   "top": 2503,
+   "bottom": 8747,
+   "h": 6244
+  },
+  "rte": {
+   "top": 2539,
+   "bottom": 8712,
+   "h": 6173
+  },
+  "rvTop": 8884,
+  "gapSection": 35,
+  "tailGap": 0,
+  "big": [
+   {
+    "tag": "DIV",
+    "cls": "hdt-tab-item hdt-rte",
+    "top": 2539,
+    "bottom": 8712,
+    "h": 6173,
+    "txt": "Description            \n\n\nElev"
+   },
+   {
+    "tag": "SECTION",
+    "cls": "",
+    "top": 2539,
+    "bottom": 7709,
+    "h": 5170,
+    "txt": "Description            \n\n\nElev"
+   },
+   {
+    "tag": "DIV",
+    "cls": "",
+    "top": 2602,
+    "bottom": 7709,
+    "h": 5107,
+    "txt": "Elevate your athletic style\nUp"
+   },
+   {
+    "tag": "DIV",
+    "cls": "",
+    "top": 2602,
+    "bottom": 7526,
+    "h": 4924,
+    "txt": "Elevate your athletic style\nUp"
+   },
+   {
+    "tag": "DIV",
+    "cls": "",
+    "top": 2602,
+    "bottom": 7526,
+    "h": 4924,
+    "txt": "Elevate your athletic style\nUp"
+   },
+   {
+    "tag": "DIV",
+    "cls": "",
+    "top": 2602,
+    "bottom": 7526,
+    "h": 4924,
+    "txt": "Elevate your athletic style\nUp"
+   },
+   {
+    "tag": "DIV",
+    "cls": "",
+    "top": 2602,
+    "bottom": 7526,
+    "h": 4924,
+    "txt": "Elevate your athletic style\nUp"
+   },
+   {
+    "tag": "IMG",
+    "cls": "",
+    "top": 2602,
+    "bottom": 3060,
+    "h": 458,
+    "txt": ""
+   },
+   {
+    "tag": "IMG",
+    "cls": "",
+    "top": 3502,
+    "bottom": 4302,
+    "h": 800,
+    "txt": ""
+   },
+   {
+    "tag": "IMG",
+    "cls": "",
+    "top": 4318,
+    "bottom": 5118,
+    "h": 800,
+    "txt": ""
+   },
+   {
+    "tag": "IMG",
+    "cls": "",
+    "top": 5134,
+    "bottom": 5934,
+    "h": 800,
+    "txt": ""
+   },
+   {
+    "tag": "IMG",
+    "cls": "",
+    "top": 5950,
+    "bottom": 6750,
+    "h": 800,
+    "txt": ""
+   }
+  ],
+  "tail": [
+   {
+    "tag": "P",
+    "cls": "",
+    "top": 8558,
+    "bottom": 8609,
+    "h": 51,
+    "disp": "block",
+    "txt": "This style has a wide leg and "
+   },
+   {
+    "tag": "STRONG",
+    "cls": "",
+    "top": 8561,
+    "bottom": 8579,
+    "h": 18,
+    "disp": "inline",
+    "txt": "wide leg"
+   },
+   {
+    "tag": "STRONG",
+    "cls": "",
+    "top": 8561,
+    "bottom": 8579,
+    "h": 18,
+    "disp": "inline",
+    "txt": "loose-fitting cut"
+   },
+   {
+    "tag": "STRONG",
+    "cls": "",
+    "top": 8561,
+    "bottom": 8579,
+    "h": 18,
+    "disp": "inline",
+    "txt": "straight pants inseam"
+   },
+   {
+    "tag": "STRONG",
+    "cls": "",
+    "top": 8561,
+    "bottom": 8579,
+    "h": 18,
+    "disp": "inline",
+    "txt": "drawstring closure"
+   },
+   {
+    "tag": "H3",
+    "cls": "",
+    "top": 8624,
+    "bottom": 8672,
+    "h": 48,
+    "disp": "block",
+    "txt": "Not sure which size?"
+   },
+   {
+    "tag": "P",
+    "cls": "",
+    "top": 8687,
+    "bottom": 8712,
+    "h": 26,
+    "disp": "block",
+    "txt": "Not sure which size? Email sup"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "top": 8690,
+    "bottom": 8708,
+    "h": 18,
+    "disp": "inline",
+    "txt": "support@wardrobeclear.com"
+   }
+  ]
+ },
+ "1750": {
+  "panel": {
+   "top": 2297,
+   "bottom": 8490,
+   "h": 6193
+  },
+  "rte": {
+   "top": 2333,
+   "bottom": 8455,
+   "h": 6122
+  },
+  "rvTop": 8627,
+  "gapSection": 35,
+  "tailGap": 0,
+  "big": [
+   {
+    "tag": "DIV",
+    "cls": "hdt-tab-item hdt-rte",
+    "top": 2333,
+    "bottom": 8455,
+    "h": 6122,
+    "txt": "Description            \n\n\nElev"
+   },
+   {
+    "tag": "SECTION",
+    "cls": "",
+    "top": 2333,
+    "bottom": 7477,
+    "h": 5145,
+    "txt": "Description            \n\n\nElev"
+   },
+   {
+    "tag": "DIV",
+    "cls": "",
+    "top": 2396,
+    "bottom": 7477,
+    "h": 5082,
+    "txt": "Elevate your athletic style\nUp"
+   },
+   {
+    "tag": "DIV",
+    "cls": "",
+    "top": 2396,
+    "bottom": 7320,
+    "h": 4924,
+    "txt": "Elevate your athletic style\nUp"
+   },
+   {
+    "tag": "DIV",
+    "cls": "",
+    "top": 2396,
+    "bottom": 7320,
+    "h": 4924,
+    "txt": "Elevate your athletic style\nUp"
+   },
+   {
+    "tag": "DIV",
+    "cls": "",
+    "top": 2396,
+    "bottom": 7320,
+    "h": 4924,
+    "txt": "Elevate your athletic style\nUp"
+   },
+   {
+    "tag": "DIV",
+    "cls": "",
+    "top": 2396,
+    "bottom": 7320,
+    "h": 4924,
+    "txt": "Elevate your athletic style\nUp"
+   },
+   {
+    "tag": "IMG",
+    "cls": "",
+    "top": 2396,
+    "bottom": 2854,
+    "h": 458,
+    "txt": ""
+   },
+   {
+    "tag": "IMG",
+    "cls": "",
+    "top": 3296,
+    "bottom": 4096,
+    "h": 800,
+    "txt": ""
+   },
+   {
+    "tag": "IMG",
+    "cls": "",
+    "top": 4112,
+    "bottom": 4912,
+    "h": 800,
+    "txt": ""
+   },
+   {
+    "tag": "IMG",
+    "cls": "",
+    "top": 4928,
+    "bottom": 5728,
+    "h": 800,
+    "txt": ""
+   },
+   {
+    "tag": "IMG",
+    "cls": "",
+    "top": 5744,
+    "bottom": 6544,
+    "h": 800,
+    "txt": ""
+   }
+  ],
+  "tail": [
+   {
+    "tag": "P",
+    "cls": "",
+    "top": 8301,
+    "bottom": 8352,
+    "h": 51,
+    "disp": "block",
+    "txt": "This style has a wide leg and "
+   },
+   {
+    "tag": "STRONG",
+    "cls": "",
+    "top": 8304,
+    "bottom": 8322,
+    "h": 18,
+    "disp": "inline",
+    "txt": "wide leg"
+   },
+   {
+    "tag": "STRONG",
+    "cls": "",
+    "top": 8304,
+    "bottom": 8322,
+    "h": 18,
+    "disp": "inline",
+    "txt": "loose-fitting cut"
+   },
+   {
+    "tag": "STRONG",
+    "cls": "",
+    "top": 8304,
+    "bottom": 8322,
+    "h": 18,
+    "disp": "inline",
+    "txt": "straight pants inseam"
+   },
+   {
+    "tag": "STRONG",
+    "cls": "",
+    "top": 8304,
+    "bottom": 8322,
+    "h": 18,
+    "disp": "inline",
+    "txt": "drawstring closure"
+   },
+   {
+    "tag": "H3",
+    "cls": "",
+    "top": 8367,
+    "bottom": 8415,
+    "h": 48,
+    "disp": "block",
+    "txt": "Not sure which size?"
+   },
+   {
+    "tag": "P",
+    "cls": "",
+    "top": 8430,
+    "bottom": 8455,
+    "h": 26,
+    "disp": "block",
+    "txt": "Not sure which size? Email sup"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "top": 8433,
+    "bottom": 8451,
+    "h": 18,
+    "disp": "inline",
+    "txt": "support@wardrobeclear.com"
+   }
+  ]
+ },
+ "1920": {
+  "panel": {
+   "top": 2297,
+   "bottom": 8490,
+   "h": 6193
+  },
+  "rte": {
+   "top": 2333,
+   "bottom": 8455,
+   "h": 6122
+  },
+  "rvTop": 8627,
+  "gapSection": 35,
+  "tailGap": 0,
+  "big": [
+   {
+    "tag": "DIV",
+    "cls": "hdt-tab-item hdt-rte",
+    "top": 2333,
+    "bottom": 8455,
+    "h": 6122,
+    "txt": "Description            \n\n\nElev"
+   },
+   {
+    "tag": "SECTION",
+    "cls": "",
+    "top": 2333,
+    "bottom": 7477,
+    "h": 5145,
+    "txt": "Description            \n\n\nElev"
+   },
+   {
+    "tag": "DIV",
+    "cls": "",
+    "top": 2396,
+    "bottom": 7477,
+    "h": 5082,
+    "txt": "Elevate your athletic style\nUp"
+   },
+   {
+    "tag": "DIV",
+    "cls": "",
+    "top": 2396,
+    "bottom": 7320,
+    "h": 4924,
+    "txt": "Elevate your athletic style\nUp"
+   },
+   {
+    "tag": "DIV",
+    "cls": "",
+    "top": 2396,
+    "bottom": 7320,
+    "h": 4924,
+    "txt": "Elevate your athletic style\nUp"
+   },
+   {
+    "tag": "DIV",
+    "cls": "",
+    "top": 2396,
+    "bottom": 7320,
+    "h": 4924,
+    "txt": "Elevate your athletic style\nUp"
+   },
+   {
+    "tag": "DIV",
+    "cls": "",
+    "top": 2396,
+    "bottom": 7320,
+    "h": 4924,
+    "txt": "Elevate your athletic style\nUp"
+   },
+   {
+    "tag": "IMG",
+    "cls": "",
+    "top": 2396,
+    "bottom": 2854,
+    "h": 458,
+    "txt": ""
+   },
+   {
+    "tag": "IMG",
+    "cls": "",
+    "top": 3296,
+    "bottom": 4096,
+    "h": 800,
+    "txt": ""
+   },
+   {
+    "tag": "IMG",
+    "cls": "",
+    "top": 4112,
+    "bottom": 4912,
+    "h": 800,
+    "txt": ""
+   },
+   {
+    "tag": "IMG",
+    "cls": "",
+    "top": 4928,
+    "bottom": 5728,
+    "h": 800,
+    "txt": ""
+   },
+   {
+    "tag": "IMG",
+    "cls": "",
+    "top": 5744,
+    "bottom": 6544,
+    "h": 800,
+    "txt": ""
+   }
+  ],
+  "tail": [
+   {
+    "tag": "P",
+    "cls": "",
+    "top": 8301,
+    "bottom": 8352,
+    "h": 51,
+    "disp": "block",
+    "txt": "This style has a wide leg and "
+   },
+   {
+    "tag": "STRONG",
+    "cls": "",
+    "top": 8304,
+    "bottom": 8322,
+    "h": 18,
+    "disp": "inline",
+    "txt": "wide leg"
+   },
+   {
+    "tag": "STRONG",
+    "cls": "",
+    "top": 8304,
+    "bottom": 8322,
+    "h": 18,
+    "disp": "inline",
+    "txt": "loose-fitting cut"
+   },
+   {
+    "tag": "STRONG",
+    "cls": "",
+    "top": 8304,
+    "bottom": 8322,
+    "h": 18,
+    "disp": "inline",
+    "txt": "straight pants inseam"
+   },
+   {
+    "tag": "STRONG",
+    "cls": "",
+    "top": 8304,
+    "bottom": 8322,
+    "h": 18,
+    "disp": "inline",
+    "txt": "drawstring closure"
+   },
+   {
+    "tag": "H3",
+    "cls": "",
+    "top": 8367,
+    "bottom": 8415,
+    "h": 48,
+    "disp": "block",
+    "txt": "Not sure which size?"
+   },
+   {
+    "tag": "P",
+    "cls": "",
+    "top": 8430,
+    "bottom": 8455,
+    "h": 26,
+    "disp": "block",
+    "txt": "Not sure which size? Email sup"
+   },
+   {
+    "tag": "A",
+    "cls": "",
+    "top": 8433,
+    "bottom": 8451,
+    "h": 18,
+    "disp": "inline",
+    "txt": "support@wardrobeclear.com"
+   }
+  ]
+ }
+}

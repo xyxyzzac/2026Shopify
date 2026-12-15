@@ -1,0 +1,534 @@
+[
+ {
+  "policy": "return-policy",
+  "locale": "de",
+  "chars": 4284,
+  "digestChanged": false,
+  "digest": "df02cd66c6dee08a543e2d902ff2b778219cc5a6d19cd85fc10b9011d4f9b9d4",
+  "userErrors": [],
+  "registered": [
+   "de:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "de",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "return-policy",
+  "locale": "fr",
+  "chars": 4194,
+  "digestChanged": false,
+  "digest": "df02cd66c6dee08a543e2d902ff2b778219cc5a6d19cd85fc10b9011d4f9b9d4",
+  "userErrors": [],
+  "registered": [
+   "fr:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "fr",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "return-policy",
+  "locale": "es",
+  "chars": 4018,
+  "digestChanged": false,
+  "digest": "df02cd66c6dee08a543e2d902ff2b778219cc5a6d19cd85fc10b9011d4f9b9d4",
+  "userErrors": [],
+  "registered": [
+   "es:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "es",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "return-policy",
+  "locale": "it",
+  "chars": 3917,
+  "digestChanged": false,
+  "digest": "df02cd66c6dee08a543e2d902ff2b778219cc5a6d19cd85fc10b9011d4f9b9d4",
+  "userErrors": [],
+  "registered": [
+   "it:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "it",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "return-policy",
+  "locale": "pl",
+  "chars": 3884,
+  "digestChanged": false,
+  "digest": "df02cd66c6dee08a543e2d902ff2b778219cc5a6d19cd85fc10b9011d4f9b9d4",
+  "userErrors": [],
+  "registered": [
+   "pl:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "pl",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "return-policy",
+  "locale": "nl",
+  "chars": 4156,
+  "digestChanged": false,
+  "digest": "df02cd66c6dee08a543e2d902ff2b778219cc5a6d19cd85fc10b9011d4f9b9d4",
+  "userErrors": [],
+  "registered": [
+   "nl:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "nl",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "return-policy",
+  "locale": "sv",
+  "chars": 3775,
+  "digestChanged": false,
+  "digest": "df02cd66c6dee08a543e2d902ff2b778219cc5a6d19cd85fc10b9011d4f9b9d4",
+  "userErrors": [],
+  "registered": [
+   "sv:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "sv",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "shipping-policy",
+  "locale": "de",
+  "chars": 3374,
+  "digestChanged": false,
+  "digest": "663c56358fa3cc1524505218f1265425b91bca1f86f1627474c106663a50394f",
+  "userErrors": [],
+  "registered": [
+   "de:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "de",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "shipping-policy",
+  "locale": "fr",
+  "chars": 3574,
+  "digestChanged": false,
+  "digest": "663c56358fa3cc1524505218f1265425b91bca1f86f1627474c106663a50394f",
+  "userErrors": [],
+  "registered": [
+   "fr:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "fr",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "shipping-policy",
+  "locale": "es",
+  "chars": 3359,
+  "digestChanged": false,
+  "digest": "663c56358fa3cc1524505218f1265425b91bca1f86f1627474c106663a50394f",
+  "userErrors": [],
+  "registered": [
+   "es:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "es",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "shipping-policy",
+  "locale": "it",
+  "chars": 3435,
+  "digestChanged": false,
+  "digest": "663c56358fa3cc1524505218f1265425b91bca1f86f1627474c106663a50394f",
+  "userErrors": [],
+  "registered": [
+   "it:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "it",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "shipping-policy",
+  "locale": "pl",
+  "chars": 3373,
+  "digestChanged": false,
+  "digest": "663c56358fa3cc1524505218f1265425b91bca1f86f1627474c106663a50394f",
+  "userErrors": [],
+  "registered": [
+   "pl:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "pl",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "shipping-policy",
+  "locale": "nl",
+  "chars": 3359,
+  "digestChanged": false,
+  "digest": "663c56358fa3cc1524505218f1265425b91bca1f86f1627474c106663a50394f",
+  "userErrors": [],
+  "registered": [
+   "nl:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "nl",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "shipping-policy",
+  "locale": "sv",
+  "chars": 3016,
+  "digestChanged": false,
+  "digest": "663c56358fa3cc1524505218f1265425b91bca1f86f1627474c106663a50394f",
+  "userErrors": [],
+  "registered": [
+   "sv:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "sv",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "terms-of-service",
+  "locale": "de",
+  "chars": 6690,
+  "digestChanged": false,
+  "digest": "8c5a569bffe035865423aab1594660ba6aa2441b61b9813c012348d09149cf51",
+  "userErrors": [],
+  "registered": [
+   "de:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "de",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "terms-of-service",
+  "locale": "fr",
+  "chars": 6778,
+  "digestChanged": false,
+  "digest": "8c5a569bffe035865423aab1594660ba6aa2441b61b9813c012348d09149cf51",
+  "userErrors": [],
+  "registered": [
+   "fr:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "fr",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "terms-of-service",
+  "locale": "es",
+  "chars": 6472,
+  "digestChanged": false,
+  "digest": "8c5a569bffe035865423aab1594660ba6aa2441b61b9813c012348d09149cf51",
+  "userErrors": [],
+  "registered": [
+   "es:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "es",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "terms-of-service",
+  "locale": "it",
+  "chars": 6550,
+  "digestChanged": false,
+  "digest": "8c5a569bffe035865423aab1594660ba6aa2441b61b9813c012348d09149cf51",
+  "userErrors": [],
+  "registered": [
+   "it:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "it",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "terms-of-service",
+  "locale": "pl",
+  "chars": 6504,
+  "digestChanged": false,
+  "digest": "8c5a569bffe035865423aab1594660ba6aa2441b61b9813c012348d09149cf51",
+  "userErrors": [],
+  "registered": [
+   "pl:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "pl",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "terms-of-service",
+  "locale": "nl",
+  "chars": 6495,
+  "digestChanged": false,
+  "digest": "8c5a569bffe035865423aab1594660ba6aa2441b61b9813c012348d09149cf51",
+  "userErrors": [],
+  "registered": [
+   "nl:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "nl",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "terms-of-service",
+  "locale": "sv",
+  "chars": 6017,
+  "digestChanged": false,
+  "digest": "8c5a569bffe035865423aab1594660ba6aa2441b61b9813c012348d09149cf51",
+  "userErrors": [],
+  "registered": [
+   "sv:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "sv",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "privacy-policy",
+  "locale": "de",
+  "chars": 20860,
+  "digestChanged": false,
+  "digest": "ce882ba7984101c6e1475735b229c63bb39883983e3a3cc612bc8037853d1d2d",
+  "userErrors": [],
+  "registered": [
+   "de:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "de",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "privacy-policy",
+  "locale": "fr",
+  "chars": 21110,
+  "digestChanged": false,
+  "digest": "ce882ba7984101c6e1475735b229c63bb39883983e3a3cc612bc8037853d1d2d",
+  "userErrors": [],
+  "registered": [
+   "fr:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "fr",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "privacy-policy",
+  "locale": "es",
+  "chars": 19487,
+  "digestChanged": false,
+  "digest": "ce882ba7984101c6e1475735b229c63bb39883983e3a3cc612bc8037853d1d2d",
+  "userErrors": [],
+  "registered": [
+   "es:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "es",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "privacy-policy",
+  "locale": "it",
+  "chars": 19146,
+  "digestChanged": false,
+  "digest": "ce882ba7984101c6e1475735b229c63bb39883983e3a3cc612bc8037853d1d2d",
+  "userErrors": [],
+  "registered": [
+   "it:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "it",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "privacy-policy",
+  "locale": "pl",
+  "chars": 19517,
+  "digestChanged": false,
+  "digest": "ce882ba7984101c6e1475735b229c63bb39883983e3a3cc612bc8037853d1d2d",
+  "userErrors": [],
+  "registered": [
+   "pl:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "pl",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "privacy-policy",
+  "locale": "nl",
+  "chars": 19598,
+  "digestChanged": false,
+  "digest": "ce882ba7984101c6e1475735b229c63bb39883983e3a3cc612bc8037853d1d2d",
+  "userErrors": [],
+  "registered": [
+   "nl:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "nl",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ },
+ {
+  "policy": "privacy-policy",
+  "locale": "sv",
+  "chars": 18606,
+  "digestChanged": false,
+  "digest": "ce882ba7984101c6e1475735b229c63bb39883983e3a3cc612bc8037853d1d2d",
+  "userErrors": [],
+  "registered": [
+   "sv:body"
+  ],
+  "readbackCount": 1,
+  "readback": [
+   {
+    "locale": "sv",
+    "key": "body",
+    "outdated": false
+   }
+  ]
+ }
+]

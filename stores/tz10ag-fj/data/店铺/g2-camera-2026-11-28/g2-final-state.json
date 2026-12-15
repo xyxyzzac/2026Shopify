@@ -1,0 +1,226 @@
+{
+  "at": "2026-11-27T16:38:59.091Z",
+  "productId": "gid://shopify/Product/15581384867928",
+  "readback": {
+    "id": "gid://shopify/Product/15581384867928",
+    "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+    "status": "DRAFT",
+    "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+    "vendor": "Glomyx",
+    "productType": "Digital Cameras",
+    "tags": [
+      "4K",
+      "64MP",
+      "camera",
+      "digital camera",
+      "vlog"
+    ],
+    "options": [
+      {
+        "name": "Color",
+        "values": [
+          "Black",
+          "Pink",
+          "White"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "t": "Black",
+        "p": "36.90",
+        "c": "139.90",
+        "img": "gid://shopify/ProductImage/53961819291736",
+        "w": {
+          "value": 0.39,
+          "unit": "KILOGRAMS"
+        }
+      },
+      {
+        "t": "Pink",
+        "p": "36.90",
+        "c": "139.90",
+        "img": "gid://shopify/ProductImage/53961819324504",
+        "w": {
+          "value": 0.39,
+          "unit": "KILOGRAMS"
+        }
+      },
+      {
+        "t": "White",
+        "p": "36.90",
+        "c": "139.90",
+        "img": "gid://shopify/ProductImage/53961819357272",
+        "w": {
+          "value": 0.39,
+          "unit": "KILOGRAMS"
+        }
+      }
+    ],
+    "media": [
+      {
+        "alt": "Black Glomyx 4K 64MP flip-screen digital camera on a marble table, with included accessories labelled below",
+        "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-black-no-logo.png?v=1795797525"
+      },
+      {
+        "alt": "Pink Glomyx 4K 64MP flip-screen digital camera beside fruit on a table, with included accessories labelled below",
+        "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-pink-no-logo.png?v=1795797525"
+      },
+      {
+        "alt": "White Glomyx 4K 64MP flip-screen digital camera on a marble table beside a laptop, accessories labelled below",
+        "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-white-no-logo.png?v=1795797525"
+      }
+    ]
+  },
+  "log": [
+    {
+      "s": "state",
+      "ok": true,
+      "d": {
+        "variants": [
+          "Black",
+          "Pink",
+          "White"
+        ],
+        "media": [
+          "Black Glomyx 4K 64MP fli",
+          "Pink Glomyx 4K 64MP flip",
+          "White Glomyx 4K 64MP fli"
+        ]
+      }
+    },
+    {
+      "s": "append media",
+      "ok": false,
+      "d": [
+        {
+          "field": [
+            "variantMedia",
+            "0",
+            "variantId"
+          ],
+          "message": "The given variant already has attached media."
+        },
+        {
+          "field": [
+            "variantMedia",
+            "1",
+            "variantId"
+          ],
+          "message": "The given variant already has attached media."
+        },
+        {
+          "field": [
+            "variantMedia",
+            "2",
+            "variantId"
+          ],
+          "message": "The given variant already has attached media."
+        }
+      ]
+    },
+    {
+      "s": "inventoryLevels",
+      "ok": false,
+      "d": [
+        {
+          "message": "Access denied for inventoryLevels field. Required access: `read_inventory` access scope.",
+          "locations": [
+            {
+              "line": 1,
+              "column": 88
+            }
+          ],
+          "extensions": {
+            "code": "ACCESS_DENIED",
+            "documentation": "https://shopify.dev/api/usage/access-scopes",
+            "requiredAccess": "`read_inventory` access scope."
+          },
+          "path": [
+            "product",
+            "variants",
+            "nodes",
+            0,
+            "inventoryItem",
+            "inventoryLevels"
+          ]
+        }
+      ]
+    },
+    {
+      "s": "READBACK",
+      "ok": true,
+      "d": {
+        "id": "gid://shopify/Product/15581384867928",
+        "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+        "status": "DRAFT",
+        "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+        "vendor": "Glomyx",
+        "productType": "Digital Cameras",
+        "tags": [
+          "4K",
+          "64MP",
+          "camera",
+          "digital camera",
+          "vlog"
+        ],
+        "options": [
+          {
+            "name": "Color",
+            "values": [
+              "Black",
+              "Pink",
+              "White"
+            ]
+          }
+        ],
+        "variants": [
+          {
+            "t": "Black",
+            "p": "36.90",
+            "c": "139.90",
+            "img": "gid://shopify/ProductImage/53961819291736",
+            "w": {
+              "value": 0.39,
+              "unit": "KILOGRAMS"
+            }
+          },
+          {
+            "t": "Pink",
+            "p": "36.90",
+            "c": "139.90",
+            "img": "gid://shopify/ProductImage/53961819324504",
+            "w": {
+              "value": 0.39,
+              "unit": "KILOGRAMS"
+            }
+          },
+          {
+            "t": "White",
+            "p": "36.90",
+            "c": "139.90",
+            "img": "gid://shopify/ProductImage/53961819357272",
+            "w": {
+              "value": 0.39,
+              "unit": "KILOGRAMS"
+            }
+          }
+        ],
+        "media": [
+          {
+            "alt": "Black Glomyx 4K 64MP flip-screen digital camera on a marble table, with included accessories labelled below",
+            "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-black-no-logo.png?v=1795797525"
+          },
+          {
+            "alt": "Pink Glomyx 4K 64MP flip-screen digital camera beside fruit on a table, with included accessories labelled below",
+            "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-pink-no-logo.png?v=1795797525"
+          },
+          {
+            "alt": "White Glomyx 4K 64MP flip-screen digital camera on a marble table beside a laptop, accessories labelled below",
+            "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-white-no-logo.png?v=1795797525"
+          }
+        ]
+      }
+    }
+  ]
+}

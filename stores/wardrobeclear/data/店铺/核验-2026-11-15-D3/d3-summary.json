@@ -1,0 +1,110 @@
+{
+  "measuredAt": "2026-11-14T19:46:41.139Z",
+  "all": [
+    {
+      "code": "P1",
+      "handle": "corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits",
+      "url": "https://wardrobeclear.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits?country=US",
+      "status": 429,
+      "htmlBytes": 1568,
+      "textLines": 3,
+      "priceHits": [],
+      "compareAtHtml": [],
+      "selector": {
+        "selects": 0,
+        "options": 0,
+        "sizeInputs": 0,
+        "sizeLabelHits": [],
+        "unavailableHits": 0
+      },
+      "sizeChart": {
+        "chartWords": [],
+        "tables": 0,
+        "cmHits": []
+      },
+      "shipping": {
+        "hits699": [],
+        "freeShip": [],
+        "days": []
+      },
+      "policyLinks": [],
+      "policyAnchors": [],
+      "cart": {
+        "addToCart": 0,
+        "soldOut": 0,
+        "viewport": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+        "cartJs": 0
+      }
+    },
+    {
+      "code": "P2",
+      "handle": "men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1",
+      "url": "https://wardrobeclear.com/products/men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1?country=US",
+      "status": 429,
+      "htmlBytes": 1568,
+      "textLines": 3,
+      "priceHits": [],
+      "compareAtHtml": [],
+      "selector": {
+        "selects": 0,
+        "options": 0,
+        "sizeInputs": 0,
+        "sizeLabelHits": [],
+        "unavailableHits": 0
+      },
+      "sizeChart": {
+        "chartWords": [],
+        "tables": 0,
+        "cmHits": []
+      },
+      "shipping": {
+        "hits699": [],
+        "freeShip": [],
+        "days": []
+      },
+      "policyLinks": [],
+      "policyAnchors": [],
+      "cart": {
+        "addToCart": 0,
+        "soldOut": 0,
+        "viewport": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+        "cartJs": 0
+      }
+    },
+    {
+      "code": "P3",
+      "handle": "5-packoversized-unisex-vintage-heavyweight-cotton-t-shirts-2196492748344",
+      "url": "https://wardrobeclear.com/products/5-packoversized-unisex-vintage-heavyweight-cotton-t-shirts-2196492748344?country=US",
+      "status": 429,
+      "htmlBytes": 1568,
+      "textLines": 3,
+      "priceHits": [],
+      "compareAtHtml": [],
+      "selector": {
+        "selects": 0,
+        "options": 0,
+        "sizeInputs": 0,
+        "sizeLabelHits": [],
+        "unavailableHits": 0
+      },
+      "sizeChart": {
+        "chartWords": [],
+        "tables": 0,
+        "cmHits": []
+      },
+      "shipping": {
+        "hits699": [],
+        "freeShip": [],
+        "days": []
+      },
+      "policyLinks": [],
+      "policyAnchors": [],
+      "cart": {
+        "addToCart": 0,
+        "soldOut": 0,
+        "viewport": "<meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">",
+        "cartJs": 0
+      }
+    }
+  ]
+}

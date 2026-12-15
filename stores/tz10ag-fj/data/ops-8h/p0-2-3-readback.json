@@ -1,0 +1,32 @@
+[
+ {
+  "filename": "templates/product.1to1-cam.json",
+  "size": "10121",
+  "sticky_atc": true,
+  "show_price_variant": true,
+  "shipLine": 1,
+  "splitSecond": 1,
+  "oldCombined": 1,
+  "shipped24": 0
+ },
+ {
+  "filename": "templates/product.1to1.json",
+  "size": "7444",
+  "sticky_atc": true,
+  "show_price_variant": true,
+  "shipLine": 2,
+  "splitSecond": 1,
+  "oldCombined": 0,
+  "shipped24": 0
+ },
+ {
+  "filename": "templates/product.christmas.json",
+  "size": "4784",
+  "sticky_atc": true,
+  "show_price_variant": true,
+  "shipLine": 1,
+  "splitSecond": 1,
+  "oldCombined": 0,
+  "shipped24": 0
+ }
+]

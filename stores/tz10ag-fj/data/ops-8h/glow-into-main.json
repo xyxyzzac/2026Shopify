@@ -1,0 +1,64 @@
+{
+  "src": {
+    "theme": "189096034392",
+    "size": 8905,
+    "checksum": "0161be86f57397d6cab5d2eb5bb178a0",
+    "len": 8903
+  },
+  "upsert": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/product.1to1-glow.json",
+        "size": "8905"
+      }
+    ],
+    "userErrors": []
+  },
+  "upsertErrors": [],
+  "dst": {
+    "theme": "189095772248",
+    "size": 8905,
+    "checksum": "0161be86f57397d6cab5d2eb5bb178a0",
+    "same": true,
+    "len": 8903
+  },
+  "tpl": {
+    "order": [
+      "main-product",
+      "desc",
+      "sidebar"
+    ],
+    "hasPriceLine": true,
+    "hasBadge": true,
+    "showPriceVariant": {
+      "show_dynamic_checkout": true,
+      "show_gift_card_recipient": false,
+      "show_wishlist": false,
+      "show_compare": false,
+      "show_price_variant": false
+    }
+  },
+  "priceLine": {
+    "glow": true,
+    "w9000": true,
+    "w5998": true,
+    "motorLeft": false
+  },
+  "live": {
+    "curtain": {
+      "status": 429,
+      "bytes": 18,
+      "hits": null
+    },
+    "glow": {
+      "status": 429,
+      "bytes": 18,
+      "hits": null
+    },
+    "motor": {
+      "status": 429,
+      "bytes": 18,
+      "hits": null
+    }
+  }
+}

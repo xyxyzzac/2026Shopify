@@ -1,0 +1,101 @@
+{
+ "docH": 9339,
+ "vh": 844,
+ "h1": {
+  "sel": "h1",
+  "tag": "H1",
+  "cls": "hdt-product__title hdt-h5",
+  "top": 580,
+  "h": 101,
+  "w": 358,
+  "fs": "26px",
+  "fs2": "rgb(17, 17, 17)"
+ },
+ "out": {
+  ".hdt-product__media": {
+   "sel": ".hdt-product__media",
+   "tag": "DIV",
+   "cls": "hdt-ratio hdt-product__media",
+   "top": 137,
+   "h": 358,
+   "w": 358,
+   "fs": "16px",
+   "fs2": "rgb(134, 134, 134)"
+  },
+  ".hdt-product-media": {
+   "sel": ".hdt-product-media",
+   "tag": "HDT-PRODUCT-MEDIA",
+   "cls": "hdt-product-media hdt-product-media__layout-thumbnail_bottom hdt-product-thumb-size__mediu",
+   "top": 137,
+   "h": 432,
+   "w": 358,
+   "fs": "16px",
+   "fs2": "rgb(134, 134, 134)"
+  },
+  ".hdt-product__gallery": null,
+  ".hdt-product-gallery": null,
+  ".hdt-product__thumbnail": null,
+  ".hdt-product__main-media": null,
+  ".hdt-media-wrapper": null,
+  ".hdt-product__image": null,
+  ".hdt-product-info__item.hdt-product__title": null,
+  "h1": {
+   "sel": "h1",
+   "tag": "H1",
+   "cls": "hdt-product__title hdt-h5",
+   "top": 580,
+   "h": 101,
+   "w": 358,
+   "fs": "26px",
+   "fs2": "rgb(17, 17, 17)"
+  },
+  ".hdt-price": null,
+  ".hdt-price-wrapp": null,
+  ".hdt-product-form": null,
+  ".hdt-product__form": null
+ },
+ "bigImgs": [
+  {
+   "src": "n/shop/files/camera-black-no-logo.png?v=1795797525&width=823",
+   "w": 358,
+   "h": 358,
+   "top": 137,
+   "parent": "hdt-ratio hdt-product__media"
+  },
+  {
+   "src": "dn/shop/files/camera-pink-no-logo.png?v=1795797525&width=823",
+   "w": 358,
+   "h": 358,
+   "top": 137,
+   "parent": "hdt-ratio hdt-product__media"
+  },
+  {
+   "src": "n/shop/files/camera-white-no-logo.png?v=1795797525&width=823",
+   "w": 358,
+   "h": 358,
+   "top": 137,
+   "parent": "hdt-ratio hdt-product__media"
+  },
+  {
+   "src": "1/0866/4947/1064/files/camera-black-no-logo.png?v=1795797525",
+   "w": 358,
+   "h": 358,
+   "top": 2715,
+   "parent": ""
+  },
+  {
+   "src": "/1/0866/4947/1064/files/camera-pink-no-logo.png?v=1795797525",
+   "w": 358,
+   "h": 358,
+   "top": 3087,
+   "parent": ""
+  },
+  {
+   "src": "1/0866/4947/1064/files/camera-white-no-logo.png?v=1795797525",
+   "w": 358,
+   "h": 358,
+   "top": 3459,
+   "parent": ""
+  }
+ ]
+}

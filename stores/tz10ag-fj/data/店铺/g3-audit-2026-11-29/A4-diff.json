@@ -1,0 +1,14 @@
+{
+ "liveChars": 71900,
+ "expectChars": 71537,
+ "liveSha16": "ae704432f3bac071",
+ "expectSha16": "320892a5700618f5",
+ "firstDiff": 0,
+ "liveCtx": "\"/*\\n * ------------------------------------------------------\"",
+ "expectCtx": "\"{\\n  \\\"sections\\\": {\\n    \\\"hero_image_ML3hHK\\\": {\\n      \\\"type\\\": \\\"\"",
+ "liveHead": "\"/*\\n * ------------------------------------------------------\"",
+ "liveTail": "\"\\\"image_gallery_DkLwX7\\\",\\n    \\\"lookbook_product_GpJwtr\\\"\\n  ]\\n}\\n\"",
+ "expectTail": "\"\\\"image_gallery_DkLwX7\\\",\\n    \\\"lookbook_product_GpJwtr\\\"\\n  ]\\n}\\n\"",
+ "liveWithoutHeaderSha16": "320892a5700618f5",
+ "matchIgnoringHeader": true
+}

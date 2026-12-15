@@ -1,0 +1,47 @@
+{
+  "id": "gid://shopify/Product/15521516421208",
+  "title": "Smart Pixel Curtain Lights with APP Control, Remote & Custom DIY Designs— Buy 1, Get 1 Free",
+  "options": [
+    {
+      "name": "Length",
+      "values": [
+        "1 Metres (S)",
+        "2 Metres (M)",
+        "3 Metres (L)",
+        "4 Metres (XL)"
+      ]
+    }
+  ],
+  "variants": {
+    "nodes": [
+      {
+        "id": "gid://shopify/ProductVariant/68123671887960",
+        "title": "1 Metres (S)",
+        "sku": "BOE100153-AB",
+        "price": "29.99",
+        "compareAtPrice": "99.00"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/68123671920728",
+        "title": "2 Metres (M)",
+        "sku": "BOE100153-AC",
+        "price": "35.99",
+        "compareAtPrice": "119.00"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/68123671953496",
+        "title": "3 Metres (L)",
+        "sku": "BOE100153-AC-1",
+        "price": "39.99",
+        "compareAtPrice": "129.00"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/68391977091160",
+        "title": "4 Metres (XL)",
+        "sku": "GLX-BALCONY-4M",
+        "price": "45.99",
+        "compareAtPrice": "139.00"
+      }
+    ]
+  }
+}

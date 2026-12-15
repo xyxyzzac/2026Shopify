@@ -1,0 +1,82 @@
+{
+ "at": "2026-11-24T07:57:24.795Z",
+ "raw": {
+  "data": {
+   "fin": {
+    "inputFields": [
+     {
+      "name": "trackingInfo",
+      "type": {
+       "kind": "INPUT_OBJECT",
+       "name": "FulfillmentTrackingInput",
+       "ofType": null
+      }
+     },
+     {
+      "name": "notifyCustomer",
+      "type": {
+       "kind": "SCALAR",
+       "name": "Boolean",
+       "ofType": null
+      }
+     },
+     {
+      "name": "lineItemsByFulfillmentOrder",
+      "type": {
+       "kind": "NON_NULL",
+       "name": null,
+       "ofType": {
+        "kind": "LIST",
+        "name": null,
+        "ofType": {
+         "kind": "NON_NULL",
+         "name": null,
+         "ofType": {
+          "kind": "INPUT_OBJECT",
+          "name": "FulfillmentOrderLineItemsInput",
+          "ofType": null
+         }
+        }
+       }
+      }
+     },
+     {
+      "name": "originAddress",
+      "type": {
+       "kind": "INPUT_OBJECT",
+       "name": "FulfillmentOriginAddressInput",
+       "ofType": null
+      }
+     }
+    ]
+   }
+  },
+  "extensions": {
+   "cost": {
+    "requestedQueryCost": 7,
+    "actualQueryCost": 7,
+    "throttleStatus": {
+     "maximumAvailable": 2000,
+     "currentlyAvailable": 1993,
+     "restoreRate": 100
+    }
+   }
+  }
+ },
+ "trackingInfo": [
+  "INPUT_OBJECT:FulfillmentTrackingInput"
+ ],
+ "notifyCustomer": [
+  "SCALAR:Boolean"
+ ],
+ "lineItemsByFulfillmentOrder": [
+  "NON_NULL",
+  "LIST",
+  "NON_NULL",
+  "INPUT_OBJECT:FulfillmentOrderLineItemsInput"
+ ],
+ "originAddress": [
+  "INPUT_OBJECT:FulfillmentOriginAddressInput"
+ ],
+ "elementType": []
+}

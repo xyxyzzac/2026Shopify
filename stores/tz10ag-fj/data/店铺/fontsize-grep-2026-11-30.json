@@ -1,0 +1,105 @@
+{
+  "GM": {
+    "assets/hdt-countdown.css": {
+      "saved": "stores\\tz10ag-fj\\data\\店铺\\fontsize-2026-11-30\\assets__hdt-countdown.css",
+      "size": "3607",
+      "fontLines": [
+        "3: .hdt-countdown {",
+        "9: .hdt-countdown.hdt-cd-rounded-full{",
+        "13: .hdt-countdown hdt-countdown-amount {",
+        "17: .hdt-countdown .hdt-countdown__item {",
+        "31: .hdt-countdown .hdt-countdown__item * {",
+        "35: .hdt-countdown-solid {",
+        "41: .hdt-countdown-outline {",
+        "47: .hdt-countdown .hdt-countdown__inner{",
+        "50: .hdt-countdown.hdt-uppercase-true .hdt-countdown__inner {",
+        "56: .hdt-countdown-text .hdt-col-content>*:nth-child(n+3) {",
+        "60: .hdt-countdown-text .hdt-col-content>*:nth-child(2) {",
+        "64: .hdt-countdown-text .hdt-col-content>*:nth-child(3) {",
+        "68: .hdt-countdown-text hdt-countdown-amount {",
+        "69: font-size: 1.6rem;",
+        "74: .hdt-countdown-text hdt-countdown-text {",
+        "75: font-size: 1.2rem;",
+        "79: .hdt-countdown-text .hdt-uppercase-true hdt-countdown-text {",
+        "83: .hdt-countdown .hdt-countdown__inner {",
+        "90: .hdt-countdown {",
+        "97: .hdt-countdown-text .hdt-countdown {",
+        "101: .hdt-countdown-text hdt-countdown-amount {",
+        "102: font-size: 2.6rem;",
+        "105: .hdt-countdown-text hdt-countdown-text {",
+        "106: font-size: 1.6rem;",
+        "109: .hdt-countdown-text .hdt-uppercase-true hdt-countdown-text {",
+        "110: font-size: 1.4rem;",
+        "115: .hdt-countdown-text .hdt-container .hdt-row-flex {",
+        "120: .hdt-countdown-text hdt-countdown-amount {",
+        "121: font-size: 3.2rem;",
+        "126: .hdt-countdown-text .hdt-countdown__inner {",
+        "132: .hdt-countdown-text .hdt-countdown {",
+        "138: .hdt-countdown .hdt-countdown__inner {",
+        "145: .hdt-countdown-text .hdt-countdown {",
+        "151: .hdt-countdown .hdt-countdown__inner {",
+        "158: .hdt-cd--complete.hdt-countdown .hdt-countdown__message {",
+        "162: .hdt-cd--hide.hdt-countdown .hdt-countdown__inner {",
+        "166: .hdt-cd--hide.hdt-countdown .hdt-cd-heading {"
+      ]
+    },
+    "snippets/countdown.liquid": {
+      "saved": "stores\\tz10ag-fj\\data\\店铺\\fontsize-2026-11-30\\snippets__countdown.liquid",
+      "size": "1445",
+      "fontLines": []
+    },
+    "snippets/countdown2.liquid": {
+      "saved": "stores\\tz10ag-fj\\data\\店铺\\fontsize-2026-11-30\\snippets__countdown2.liquid",
+      "size": "2395",
+      "fontLines": []
+    },
+    "blocks/_countdown.liquid": {
+      "saved": "stores\\tz10ag-fj\\data\\店铺\\fontsize-2026-11-30\\blocks___countdown.liquid",
+      "size": "6566",
+      "fontLines": [
+        "33: \"label\": \"t:sections.countdown_text.settings.color.label\"",
+        "38: \"label\": \"Style\",",
+        "42: \"label\": \"Solid\"",
+        "46: \"label\": \"Outline\"",
+        "54: \"label\": \"Rounded full\",",
+        "64: \"label\": \"Space between items\",",
+        "71: \"label\": \"t:sections.countdown-bar.blocks.countdown.settings.year.label\",",
+        "81: \"label\": \"t:sections.countdown-bar.blocks.countdown.settings.month.label\"",
+        "90: \"label\": \"t:sections.countdown-bar.blocks.countdown.settings.day.label\"",
+        "99: \"label\": \"t:sections.countdown-bar.blocks.countdown.settings.hour.label\"",
+        "108: \"label\": \"t:sections.countdown-bar.blocks.countdown.settings.minute.label\"",
+        "113: \"label\": \"t:sections.countdown-bar.blocks.countdown.settings.animate_num.label\",",
+        "117: \"label\": \"t:sections.countdown-bar.blocks.countdown.settings.animate_num.options__1.label\"",
+        "121: \"label\": \"t:sections.countdown-bar.blocks.countdown.settings.animate_num.options__2.label\"",
+        "125: \"label\": \"t:sections.countdown-bar.blocks.countdown.settings.animate_num.options__3.label\"",
+        "129: \"label\": \"t:sections.countdown-bar.blocks.countdown.settings.animate_num.options__4.label\"",
+        "133: \"label\": \"t:sections.countdown-bar.blocks.countdown.settings.animate_num.options__5.label\"",
+        "141: \"label\": \"t:sections.countdown_text.settings.uppercase_text.label\",",
+        "147: \"label\": \"t:sections.countdown-bar.blocks.countdown.settings.prepend_number.label\",",
+        "154: \"label\": \"t:sections.countdown-bar.blocks.countdown.settings.hide_on_complete.label\"",
+        "159: \"label\": \"t:sections.countdown-bar.blocks.countdown.settings.mess_complete.label\""
+      ]
+    }
+  },
+  "WC": {
+    "sections/footer.liquid": {
+      "saved": "stores\\wardrobeclear\\data\\店铺\\fontsize-2026-11-30\\sections__footer.liquid",
+      "size": "33223",
+      "hitLines": [
+        "115: <div class=\" hdt-footer-copyright hdt-flex hdt-flex-col {% if section.settings.text_copR != blank and section.settings.svg != blank or section.settings.text_copR != blank and section.settings.image-svg_list != blank %} m"
+      ]
+    },
+    "assets/base.css": {
+      "saved": "stores\\wardrobeclear\\data\\店铺\\fontsize-2026-11-30\\assets__base.css",
+      "size": "130645",
+      "hitLines": []
+    },
+    "assets/theme.css": {
+      "saved": "stores\\wardrobeclear\\data\\店铺\\fontsize-2026-11-30\\assets__theme.css",
+      "size": "205017",
+      "hitLines": [
+        "1180: .hdt-footer-copyright{"
+      ]
+    }
+  }
+}

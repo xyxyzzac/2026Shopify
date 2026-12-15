@@ -1,0 +1,32 @@
+query PDP($handle: String!) {
+  product(handle: $handle) {
+    id
+    title
+    handle
+    status
+    templateSuffix
+    onlineStorePreviewUrl
+    descriptionHtml
+    description
+    seo { title description }
+    productType
+    vendor
+    tags
+    options { name values }
+    variantsCount { count }
+    mediaCount { count }
+    images(first: 50) { nodes { id url altText width height } }
+    priceRangeV2 { minVariantPrice { amount currencyCode } maxVariantPrice { amount currencyCode } }
+    compareAtPriceRange { minVariantCompareAtPrice { amount currencyCode } }
+    publishedAt
+    createdAt
+  }
+  shop {
+    name
+    currencyCode
+    customerAccountsV2 { customerAccountsVersion customerAccountsSetting }
+    checkoutApiSupported
+    paymentSettings { supportedDigitalWallets }
+    brand { logo { image { url } } }
+  }
+}

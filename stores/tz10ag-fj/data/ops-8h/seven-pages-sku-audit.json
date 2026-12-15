@@ -1,0 +1,337 @@
+{
+  "brightmas-smart-balcony-lights": {
+    "status": "ACTIVE",
+    "media": 7,
+    "variants": [
+      {
+        "t": "1x1m (3'3\"x3'3\")",
+        "sku": "BOE100153-AB",
+        "p": "29.99",
+        "c": "159.99",
+        "q": 1000
+      },
+      {
+        "t": "2x2m (6'7\"x6'7\")",
+        "sku": "BOE100153-AC",
+        "p": "34.99",
+        "c": null,
+        "q": 1000
+      },
+      {
+        "t": "3x3m (9'10\"x9'10\")",
+        "sku": "BOE100153-AC-1",
+        "p": "39.99",
+        "c": null,
+        "q": 1000
+      }
+    ]
+  },
+  "diy-led-pixel-curtain-lights": {
+    "status": "ACTIVE",
+    "media": 10,
+    "variants": [
+      {
+        "t": "3.3 ft x 3.3 ft (1m x 1m)",
+        "sku": "BOE100153-AB",
+        "p": "29.98",
+        "c": "59.96",
+        "q": 1000
+      },
+      {
+        "t": "5.5 ft x 5.5 ft (2m x 2m)",
+        "sku": "BOE100153-AC",
+        "p": "36.98",
+        "c": "73.96",
+        "q": 1000
+      },
+      {
+        "t": "9.8 ft x 9.8 ft (3m x 3m)",
+        "sku": "BOE100153-AC-1",
+        "p": "44.98",
+        "c": "89.96",
+        "q": 1000
+      }
+    ]
+  },
+  "glowlume-lights": {
+    "status": "ACTIVE",
+    "media": 5,
+    "variants": [
+      {
+        "t": "2.1m-400leds",
+        "sku": "GLX-GLOW-2100",
+        "p": "45.00",
+        "c": "90.00",
+        "q": 1000
+      },
+      {
+        "t": "1.8m-400leds",
+        "sku": "GLX-GLOW-1800",
+        "p": "29.99",
+        "c": "59.98",
+        "q": 1000
+      },
+      {
+        "t": "1.5m-400leds",
+        "sku": "GLX-GLOW-1500",
+        "p": "29.99",
+        "c": "59.98",
+        "q": 1000
+      }
+    ]
+  },
+  "christmas": {
+    "status": "ACTIVE",
+    "media": 9,
+    "variants": [
+      {
+        "t": "BUY 3 + Mystery Gift",
+        "sku": null,
+        "p": "45.00",
+        "c": "90.00",
+        "q": 1000
+      },
+      {
+        "t": "BUY 2",
+        "sku": null,
+        "p": "39.99",
+        "c": "79.98",
+        "q": 1000
+      },
+      {
+        "t": "BUY 1",
+        "sku": null,
+        "p": "29.99",
+        "c": "59.98",
+        "q": 1000
+      }
+    ]
+  },
+  "merryglow-christmas-sky-projector-220307684601": {
+    "status": "ACTIVE",
+    "media": 11,
+    "variants": [
+      {
+        "t": "2 Projectors",
+        "sku": "2203076846032-2 Projectors",
+        "p": "36.99",
+        "c": "184.95",
+        "q": 1000
+      },
+      {
+        "t": "4 Projectors",
+        "sku": "2203076846043-4 Projectors",
+        "p": "39.99",
+        "c": "199.95",
+        "q": 1000
+      },
+      {
+        "t": "6 Projectors",
+        "sku": "2203076846054-6 Projectors",
+        "p": "44.99",
+        "c": "224.95",
+        "q": 1000
+      }
+    ]
+  },
+  "glomyx-motor-scent": {
+    "status": "ACTIVE",
+    "media": 16,
+    "variants": [
+      {
+        "t": "Black 911 GT3 RS",
+        "sku": "MS-BLACK-911-GT3-RS",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Olive Green 911 GT3 RS",
+        "sku": "MS-OLIVE-GREEN-911-GT3-RS",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Pink 911 GT3 RS",
+        "sku": "MS-PINK-911-GT3-RS",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Black RS6 Avant",
+        "sku": "MS-BLACK-RS6-AVANT",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Grey RS6 Avant",
+        "sku": "MS-GREY-RS6-AVANT",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "British Green R8 V10 GT RWD",
+        "sku": "MS-BRITISH-GREEN-R8-V10-G",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Red R8 V10 GT RWD",
+        "sku": "MS-RED-R8-V10-GT-RWD",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Grey Audi R8",
+        "sku": "MS-GREY-AUDI-R8",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Red Bull F1",
+        "sku": "MS-RED-BULL-F1",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Green M4",
+        "sku": "MS-GREEN-M4",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Orange Raptor",
+        "sku": "MS-ORANGE-RAPTOR",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Blue Raptor",
+        "sku": "MS-BLUE-RAPTOR",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Red Raptor",
+        "sku": "MS-RED-RAPTOR",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Green Aventador SVJ",
+        "sku": "MS-GREEN-AVENTADOR-SVJ",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Orange Aventador SVJ",
+        "sku": "MS-ORANGE-AVENTADOR-SVJ",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Black C63 AMG",
+        "sku": "MS-BLACK-C63-AMG",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Black G-Wagon",
+        "sku": "MS-BLACK-G-WAGON",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Silver AMG GT Black Series",
+        "sku": "MS-SILVER-AMG-GT-BLACK-SE",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Black Corvette Z06",
+        "sku": "MS-BLACK-CORVETTE-Z06",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Purple Hellcat",
+        "sku": "MS-PURPLE-HELLCAT",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Black Ram TRX",
+        "sku": "MS-BLACK-RAM-TRX",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      },
+      {
+        "t": "Grey Shelby GT500",
+        "sku": "MS-GREY-SHELBY-GT500",
+        "p": "29.99",
+        "c": "99.90",
+        "q": 1000
+      }
+    ]
+  },
+  "glomyx-4k-64mp-flip-screen-digital-camera": {
+    "status": "ACTIVE",
+    "media": 5,
+    "variants": [
+      {
+        "t": "Black",
+        "sku": "GLX-CAM-BK",
+        "p": "36.90",
+        "c": "139.90",
+        "q": 1000
+      },
+      {
+        "t": "Pink",
+        "sku": "GLX-CAM-PK",
+        "p": "36.90",
+        "c": "139.90",
+        "q": 1000
+      },
+      {
+        "t": "White",
+        "sku": "GLX-CAM-WH",
+        "p": "36.90",
+        "c": "139.90",
+        "q": 1000
+      }
+    ]
+  },
+  "motor-scent": {
+    "status": "DRAFT",
+    "media": 1,
+    "variants": [
+      {
+        "t": "Blue X6 M",
+        "sku": null,
+        "p": "9.99",
+        "c": "49.95",
+        "q": 1000
+      }
+    ]
+  }
+}

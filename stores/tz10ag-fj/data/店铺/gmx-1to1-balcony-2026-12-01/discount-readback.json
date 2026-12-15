@@ -1,0 +1,102 @@
+{
+  "automaticDiscountNodes": {
+    "nodes": [
+      {
+        "id": "gid://shopify/DiscountAutomaticNode/1563171487832",
+        "automaticDiscount": {
+          "title": "Motor Scent - Buy 2 (30% off)",
+          "status": "ACTIVE",
+          "startsAt": "2026-11-28T14:48:51Z",
+          "endsAt": null,
+          "customerGets": {
+            "value": {
+              "percentage": 0.3
+            },
+            "items": {
+              "products": {
+                "nodes": [
+                  {
+                    "id": "gid://shopify/Product/15581340008536",
+                    "title": "Glomyx™ Motor-Scent"
+                  }
+                ]
+              }
+            }
+          },
+          "minimumRequirement": {
+            "greaterThanOrEqualToQuantity": "2"
+          },
+          "combinesWith": {
+            "productDiscounts": false,
+            "orderDiscounts": false,
+            "shippingDiscounts": false
+          }
+        }
+      },
+      {
+        "id": "gid://shopify/DiscountAutomaticNode/1563171520600",
+        "automaticDiscount": {
+          "title": "Motor Scent - Buy 3 (40% off)",
+          "status": "ACTIVE",
+          "startsAt": "2026-11-28T14:48:52Z",
+          "endsAt": null,
+          "customerGets": {
+            "value": {
+              "percentage": 0.4
+            },
+            "items": {
+              "products": {
+                "nodes": [
+                  {
+                    "id": "gid://shopify/Product/15581340008536",
+                    "title": "Glomyx™ Motor-Scent"
+                  }
+                ]
+              }
+            }
+          },
+          "minimumRequirement": {
+            "greaterThanOrEqualToQuantity": "3"
+          },
+          "combinesWith": {
+            "productDiscounts": false,
+            "orderDiscounts": false,
+            "shippingDiscounts": false
+          }
+        }
+      },
+      {
+        "id": "gid://shopify/DiscountAutomaticNode/1565075013720",
+        "automaticDiscount": {
+          "title": "Brightmas 2-pack 30% off",
+          "status": "ACTIVE",
+          "startsAt": "2026-12-01T16:44:16Z",
+          "endsAt": null,
+          "customerGets": {
+            "value": {
+              "percentage": 0.3
+            },
+            "items": {
+              "products": {
+                "nodes": [
+                  {
+                    "id": "gid://shopify/Product/15521516421208",
+                    "title": "Smart Pixel Curtain Lights with APP Control, Remote & Custom DIY Designs— Buy 1, Get 1 Free"
+                  }
+                ]
+              }
+            }
+          },
+          "minimumRequirement": {
+            "greaterThanOrEqualToQuantity": "2"
+          },
+          "combinesWith": {
+            "productDiscounts": false,
+            "orderDiscounts": false,
+            "shippingDiscounts": false
+          }
+        }
+      }
+    ]
+  }
+}

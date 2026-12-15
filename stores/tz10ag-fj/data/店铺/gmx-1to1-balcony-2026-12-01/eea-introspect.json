@@ -1,0 +1,175 @@
+{
+ "mutations": 440,
+ "candidates": {
+  "compare": [],
+  "market": [
+   "customerEmailMarketingConsentUpdate",
+   "customerSmsMarketingConsentUpdate",
+   "marketCreate",
+   "marketDelete",
+   "marketLocalizationsRegister",
+   "marketLocalizationsRemove",
+   "marketUpdate",
+   "marketingActivitiesDeleteAllExternal",
+   "marketingActivityCreate",
+   "marketingActivityDeleteExternal",
+   "marketingActivityUpdate",
+   "marketingActivityUpdateExternal",
+   "marketingActivityUpsertExternal",
+   "marketingEngagementCreate"
+  ],
+  "hide": []
+ },
+ "types": {
+  "MarketUpdateInput": {
+   "inputFields": [
+    "name",
+    "handle",
+    "conditions",
+    "catalogsToAdd",
+    "catalogsToDelete",
+    "webPresencesToAdd",
+    "webPresencesToDelete",
+    "makeDuplicateUniqueMarketsDraft",
+    "status",
+    "currencySettings",
+    "removeCurrencySettings",
+    "removePriceInclusions",
+    "priceInclusions"
+   ],
+   "fields": []
+  },
+  "MarketCreateInput": {
+   "inputFields": [
+    "name",
+    "handle",
+    "conditions",
+    "catalogs",
+    "makeDuplicateUniqueMarketsDraft",
+    "status",
+    "webPresences",
+    "currencySettings",
+    "priceInclusions"
+   ],
+   "fields": []
+  },
+  "Market": {
+   "inputFields": [],
+   "fields": [
+    "assignedCustomization",
+    "catalogs",
+    "catalogsCount",
+    "conditions",
+    "createdAt",
+    "currencySettings",
+    "handle",
+    "id",
+    "metafield",
+    "metafields",
+    "name",
+    "priceInclusions",
+    "status",
+    "type",
+    "webPresences"
+   ]
+  },
+  "Shop": {
+   "inputFields": [],
+   "fields": [
+    "accountOwner",
+    "alerts",
+    "allProductCategoriesList",
+    "availableChannelApps",
+    "checkoutApiSupported",
+    "contactEmail",
+    "countriesInShippingZones",
+    "createdAt",
+    "currencyCode",
+    "currencyFormats",
+    "currencySettings",
+    "customerAccounts",
+    "customerAccountsV2",
+    "customerTags",
+    "description",
+    "draftOrderTags",
+    "email",
+    "enabledPresentmentCurrencies",
+    "entitlements",
+    "features",
+    "fulfillmentServices",
+    "ianaTimezone",
+    "id",
+    "marketingSmsConsentEnabledAtCheckout",
+    "merchantApprovalSignals",
+    "metafield",
+    "metafields",
+    "myshopifyDomain",
+    "name",
+    "navigationSettings",
+    "orderNumberFormatPrefix",
+    "orderNumberFormatSuffix",
+    "orderTags",
+    "paymentSettings",
+    "plan",
+    "primaryDomain",
+    "resourceLimits",
+    "richTextEditorUrl",
+    "search",
+    "searchFilters",
+    "setupRequired",
+    "shipsToCountries",
+    "shopAddress",
+    "shopOwnerName",
+    "shopPolicies",
+    "storefrontAccessTokens",
+    "taxShipping",
+    "taxesIncluded",
+    "timezoneAbbreviation",
+    "timezoneOffset",
+    "timezoneOffsetMinutes",
+    "transactionalSmsDisabled",
+    "translations",
+    "unitSystem",
+    "updatedAt",
+    "url",
+    "weightUnit"
+   ]
+  },
+  "ProductVariantInput": {
+   "inputFields": [
+    "requiresComponents",
+    "barcode",
+    "compareAtPrice",
+    "id",
+    "mediaId",
+    "mediaSrc",
+    "inventoryPolicy",
+    "inventoryQuantities",
+    "inventoryItem",
+    "metafields",
+    "options",
+    "position",
+    "price",
+    "productId",
+    "taxable",
+    "taxCode",
+    "unitPriceMeasurement",
+    "showUnitPrice"
+   ],
+   "fields": []
+  },
+  "PriceListAdjustmentSettingsInput": {
+   "inputFields": [
+    "compareAtMode"
+   ],
+   "fields": []
+  },
+  "MarketPriceInclusionsInput": {
+   "inputFields": [
+    "taxPricingStrategy",
+    "dutiesPricingStrategy"
+   ],
+   "fields": []
+  }
+ }
+}

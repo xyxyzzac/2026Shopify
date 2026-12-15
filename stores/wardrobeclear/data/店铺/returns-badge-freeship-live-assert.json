@@ -1,0 +1,72 @@
+{
+ "generated": "2026-11-28T16:20+08:00",
+ "glomyx": {
+  "home": {
+   "http": 200,
+   "bytes": 238009,
+   "returns30": 1,
+   "pill": 2,
+   "savedAt": "16:07"
+  },
+  "christmas": {
+   "http": 200,
+   "bytes": 222703,
+   "returns30": 2,
+   "freeReturns": 0,
+   "savedAt": "16:10"
+  },
+  "brightmas": {
+   "http": 429,
+   "note": "4 attempts x ~25s cooldown, all 429"
+  },
+  "camera": {
+   "http": 429,
+   "note": "4 attempts all 429"
+  },
+  "motorScent": {
+   "http": 429,
+   "note": "4 attempts all 429"
+  },
+  "themeReadback": {
+   "file1": "8,680 B",
+   "fileCam": "11,382 B",
+   "fileXmas": "5,993 B",
+   "identical": true,
+   "returns30Each": 2,
+   "freeReturnsEach": 0
+  }
+ },
+ "wc": {
+  "home": {
+   "http": 200,
+   "bytes": 232022,
+   "returns30": 1,
+   "badgeSectionNodes": 2,
+   "fsBar": 4,
+   "dollar30": 3
+  },
+  "cart": {
+   "http": 200,
+   "bytes": 180562,
+   "progressMsg": 1,
+   "message": "Free Shipping for all orders of $30.00"
+  },
+  "pdp": {
+   "url": "https://wardrobeclear.com/products/unisex-acid-wash-tank-top-vintage-cotton-tee-219197557818",
+   "http": 200,
+   "bytes": 375362,
+   "returns30": 1,
+   "awayFromFreeShipping": 1,
+   "fsBar": 4,
+   "note": "fixed \"$30.0\" -> money filter after this snapshot"
+  },
+  "themeReadback": {
+   "settingsData": "18,170 B, 173 keys (added free_shipping_amount, removed 0)",
+   "schema": "58,757 B",
+   "index": "72,142 B",
+   "product": "36,201 B",
+   "drawer": "42,884 B",
+   "mainCart": "39,951 B"
+  }
+ }
+}

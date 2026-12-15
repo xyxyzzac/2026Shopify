@@ -1,0 +1,161 @@
+{
+ "checkedAt": "2026-11-29T17:21:17.569Z",
+ "store": "glomyx",
+ "shop": {
+  "name": "glomyx",
+  "myshopifyDomain": "tz10ag-fj.myshopify.com",
+  "primaryDomain": {
+   "url": "https://glomyx.com"
+  }
+ },
+ "apiVersion": "2025-07",
+ "source": "Admin API pages(first:250) 全量分页",
+ "pagesTotal": 9,
+ "pagesPublished": 8,
+ "pagesUnpublished": 1,
+ "groups": {
+  "政策条款类": 4,
+  "普通页": 5
+ },
+ "templateSuffixCounts": {
+  "about-us-hero": 1,
+  "page": 4,
+  "(default: page)": 3,
+  "shop": 1
+ },
+ "pages": [
+  {
+   "handle": "about-us",
+   "url": "https://glomyx.com/pages/about-us",
+   "title": "ABOUT US",
+   "templateSuffix": "about-us-hero",
+   "isPublished": true,
+   "group": "普通页",
+   "id": "gid://shopify/Page/167995179096",
+   "updatedAt": "2026-11-29T15:34:57Z"
+  },
+  {
+   "handle": "contact-us",
+   "url": "https://glomyx.com/pages/contact-us",
+   "title": "CONTACT US",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "group": "普通页",
+   "id": "gid://shopify/Page/167995277400",
+   "updatedAt": "2026-11-11T19:57:21Z"
+  },
+  {
+   "handle": "data-sharing-opt-out",
+   "url": "https://glomyx.com/pages/data-sharing-opt-out",
+   "title": "Your Privacy Choices",
+   "templateSuffix": "(default: page)",
+   "isPublished": false,
+   "group": "普通页",
+   "id": "gid://shopify/Page/167941210200",
+   "updatedAt": "2026-11-12T15:26:42Z"
+  },
+  {
+   "handle": "intellectual-property-rights",
+   "url": "https://glomyx.com/pages/intellectual-property-rights",
+   "title": "Intellectual Property Rights",
+   "templateSuffix": "(default: page)",
+   "isPublished": true,
+   "group": "普通页",
+   "id": "gid://shopify/Page/168213053528",
+   "updatedAt": "2026-11-11T19:58:45Z"
+  },
+  {
+   "handle": "privacy-policy",
+   "url": "https://glomyx.com/pages/privacy-policy",
+   "title": "Privacy Policy",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "group": "政策/条款类页面",
+   "id": "gid://shopify/Page/167995408472",
+   "updatedAt": "2026-11-11T19:58:53Z"
+  },
+  {
+   "handle": "return-policy",
+   "url": "https://glomyx.com/pages/return-policy",
+   "title": "Return Policy",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "group": "政策/条款类页面",
+   "id": "gid://shopify/Page/167995441240",
+   "updatedAt": "2026-11-27T21:22:22Z"
+  },
+  {
+   "handle": "shipping-delivery",
+   "url": "https://glomyx.com/pages/shipping-delivery",
+   "title": "SHIPPING & DELIVERY",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "group": "政策/条款类页面",
+   "id": "gid://shopify/Page/167995703384",
+   "updatedAt": "2026-11-25T16:10:57Z"
+  },
+  {
+   "handle": "shop",
+   "url": "https://glomyx.com/pages/shop",
+   "title": "Shop",
+   "templateSuffix": "shop",
+   "isPublished": true,
+   "group": "普通页",
+   "id": "gid://shopify/Page/169058992216",
+   "updatedAt": "2026-11-28T14:32:52Z"
+  },
+  {
+   "handle": "terms-of-service",
+   "url": "https://glomyx.com/pages/terms-of-service",
+   "title": "Terms of Service",
+   "templateSuffix": "(default: page)",
+   "isPublished": true,
+   "group": "政策/条款类页面",
+   "id": "gid://shopify/Page/168211415128",
+   "updatedAt": "2026-11-11T19:58:44Z"
+  }
+ ],
+ "policiesTotal": 4,
+ "policies": [
+  {
+   "handle": "privacy-policy",
+   "title": "Privacy policy",
+   "url": "https://glomyx.com/policies/privacy-policy",
+   "chars": 18306,
+   "styleTagHits": 0,
+   "opPageRuleHits": 0,
+   "opPageClassHits": 0,
+   "escapedStyleHits": 0
+  },
+  {
+   "handle": "refund-policy",
+   "title": "Refund policy",
+   "url": "https://glomyx.com/policies/refund-policy",
+   "chars": 5705,
+   "styleTagHits": 0,
+   "opPageRuleHits": 0,
+   "opPageClassHits": 0,
+   "escapedStyleHits": 0
+  },
+  {
+   "handle": "shipping-policy",
+   "title": "Shipping",
+   "url": "https://glomyx.com/policies/shipping-policy",
+   "chars": 2806,
+   "styleTagHits": 0,
+   "opPageRuleHits": 0,
+   "opPageClassHits": 1,
+   "escapedStyleHits": 0
+  },
+  {
+   "handle": "terms-of-service",
+   "title": "Terms of service",
+   "url": "https://glomyx.com/policies/terms-of-service",
+   "chars": 2836,
+   "styleTagHits": 0,
+   "opPageRuleHits": 0,
+   "opPageClassHits": 0,
+   "escapedStyleHits": 0
+  }
+ ]
+}

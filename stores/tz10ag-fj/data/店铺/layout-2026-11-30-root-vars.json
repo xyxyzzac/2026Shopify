@@ -1,0 +1,54 @@
+{
+ "gm": {
+  "url": "https://glomyx.com/",
+  "htmlBytes": 205416,
+  "rootBlocks": 3,
+  "vars": {
+   "--text-sm": "1.3rem",
+   "--text-base": "1.5rem",
+   "--text-lg": "1.7rem",
+   "--text-xl": "1.9rem",
+   "--text-2xl": "2.1rem",
+   "--text-4xl": "2.3rem",
+   "--spacing-x": "24px",
+   "--spacing-y": "24px",
+   "--container-max-width": "144rem",
+   "--container-max-width-padding-md": "150rem",
+   "--container-max-width-padding-lg": "154rem",
+   "--font-body-line-height": "1.7",
+   "--font-heading-line-height": "1.2",
+   "--font-heading-scale": "1.0"
+  },
+  "footerInline": [
+   "class=\"hdt-footer-main hdt-border_top-bottom hdt-border_container hdt-relative\" style=\"--padding-t-main:40px; --padding-bt-main:40px;\"",
+   "class=\"hdt-footer-newsletter hdt-border-column-false hdt-footer-news hdt-col-block hdt-col hdt-relative\" id=\"hdt-sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-newsletter-1\"style=\"--cus-width:25%;--pd-top: 0;--pd-right: 0;--pd-bottom: 0;--pd-left: 0;\""
+  ],
+  "sectionSpacingHits": []
+ },
+ "wc": {
+  "url": "https://wardrobeclear.com/",
+  "htmlBytes": 230806,
+  "rootBlocks": 3,
+  "vars": {
+   "--text-sm": "1.3rem",
+   "--text-base": "1.5rem",
+   "--text-lg": "1.7rem",
+   "--text-xl": "1.9rem",
+   "--text-2xl": "2.1rem",
+   "--text-4xl": "2.3rem",
+   "--spacing-x": "24px",
+   "--spacing-y": "24px",
+   "--container-max-width": "144rem",
+   "--container-max-width-padding-md": "150rem",
+   "--container-max-width-padding-lg": "154rem",
+   "--font-body-line-height": "1.7",
+   "--font-heading-line-height": "1.2",
+   "--font-heading-scale": "1.0"
+  },
+  "footerInline": [
+   "class=\"hdt-footer-main hdt-border_top-bottom hdt-border_container hdt-relative\" style=\"--padding-t-main:40px; --padding-bt-main:40px;\"",
+   "class=\"hdt-footer-newsletter hdt-border-column-false hdt-footer-news hdt-col-block hdt-col hdt-relative\" id=\"hdt-sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-newsletter-1\"style=\"--cus-width:25%;--pd-top: 0;--pd-right: 0;--pd-bottom: 0;--pd-left: 0;\""
+  ],
+  "sectionSpacingHits": []
+ }
+}

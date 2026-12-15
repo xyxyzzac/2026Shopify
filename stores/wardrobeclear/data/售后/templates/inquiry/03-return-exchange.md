@@ -31,7 +31,7 @@ Return shipping:
 - If the return is due to a reason on your side (for example, you changed your mind or ordered the wrong size), you are responsible for the return shipping cost. The cost is the actual amount charged by the carrier you choose.
 - If the item arrived damaged, defective or incorrect, we cover the return shipping cost. Please email us a photo of the item and we will arrange a replacement or a full refund; in these cases we may not require the item to be returned.
 
-Refund timing: once we receive your returned item, we will issue your refund within 10 business days. Refunds are issued to the original payment method only. Your bank or card issuer may need another 3–5 business days to post the credit to your statement.
+Refund timing: once we receive your returned item, we will issue your refund within 10 business days. Refunds are issued to the original payment method only. Your bank or card issuer may take up to 7 business days to post the credit to your statement.
 
 You can read the full policy here:
 https://wardrobeclear.com/pages/return-policy
@@ -39,7 +39,8 @@ https://wardrobeclear.com/pages/return-policy
 If you would like a different size and the item is eligible, the simplest way is to place a new order for the size you want and return the original item for a refund. [待老板确认：换货政策未在政策页写明]
 
 Best regards,
-WardrobeClear Support Team
+{{agent_name}}
+WardrobeClear Support
 ~~~
 
 ## 3. 中文注释（依据对照）
@@ -51,7 +52,7 @@ WardrobeClear Support Team
 | 邮件申请、1 个工作日内回复地址 | #how-to-start-a-return：「Email support@wardrobeclear.com with your order number and the reason... We reply within **1 business day**, Monday to Friday, with the return address and instructions.」 |
 | 未确认前不要寄回 | #how-to-start-a-return：「Please do not ship items back before receiving our confirmation.」 |
 | 客户原因客户付运费；损坏/错发我方付 | #return-shipping 两条 bullet |
-| 收到退货后 10 个工作日退款；银行另 3–5 天 | #refund-timing |
+| 收到退货后 10 个工作日退款；银行入账 up to 7 business days | #refund-timing |
 | 部分退款 | #partial-refunds |
 | 不适用商品 | #items-not-eligible-for-refund |
 
@@ -71,4 +72,4 @@ WardrobeClear Support Team
 |---|---|
 | {{customer_name}} | 客户名 |
 | {{order_number}} | 订单号 |
-| {{agent_name}} | 署名 |
+| {{agent_name}} | 署名：按班次填 `Emma`（白班 08:00–20:00 CST）/ `Lucas`（夜班 20:00–08:00 CST）；同一线程不换人 |

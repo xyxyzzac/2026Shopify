@@ -1,0 +1,16 @@
+[
+ {
+  "key": "motor",
+  "handle": "glomyx-motor-scent",
+  "charsBefore": 35079,
+  "alreadyApplied": false,
+  "charsAfter": 35603
+ },
+ {
+  "key": "balcony",
+  "handle": "brightmas-smart-balcony-lights",
+  "charsBefore": 21939,
+  "alreadyApplied": false,
+  "charsAfter": 22472
+ }
+]

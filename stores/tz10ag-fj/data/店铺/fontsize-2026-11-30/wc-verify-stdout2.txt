@@ -1,0 +1,126 @@
+﻿{
+  "copy_desktop": {
+    "url": "https://wardrobeclear.com/?preview_theme_id=190849974505",
+    "status": "ok",
+    "data": {
+      "hits": [
+        {
+          "text": "© 2026 WardrobeClear. All rights reserved. Powered",
+          "fontSize": "12px",
+          "whiteSpace": "nowrap",
+          "lineHeight": "19.2px",
+          "w": 353,
+          "h": 19,
+          "overflowX": "visible"
+        },
+        {
+          "text": "Winway International Trade Co., Limited",
+          "fontSize": "11px",
+          "whiteSpace": "nowrap",
+          "lineHeight": "16.5px",
+          "w": 353,
+          "h": 17,
+          "overflowX": "visible"
+        }
+      ],
+      "count": 2,
+      "copyrightHeight": 36,
+      "docScrollWidth": 1440,
+      "docClientWidth": 1440,
+      "hscroll": false
+    }
+  },
+  "live_desktop": {
+    "url": "https://wardrobeclear.com/",
+    "status": "ok",
+    "data": {
+      "hits": [
+        {
+          "text": "© 2026 WardrobeClear. All rights reserved. Powered",
+          "fontSize": "12px",
+          "whiteSpace": "nowrap",
+          "lineHeight": "19.2px",
+          "w": 353,
+          "h": 19,
+          "overflowX": "visible"
+        },
+        {
+          "text": "Winway International Trade Co., Limited",
+          "fontSize": "11px",
+          "whiteSpace": "nowrap",
+          "lineHeight": "16.5px",
+          "w": 353,
+          "h": 17,
+          "overflowX": "visible"
+        }
+      ],
+      "count": 2,
+      "copyrightHeight": 36,
+      "docScrollWidth": 1440,
+      "docClientWidth": 1440,
+      "hscroll": false
+    }
+  },
+  "copy_mobile": {
+    "url": "https://wardrobeclear.com/?preview_theme_id=190849974505",
+    "status": "ok",
+    "data": {
+      "hits": [
+        {
+          "text": "© 2026 WardrobeClear. All rights reserved. Powered",
+          "fontSize": "12px",
+          "whiteSpace": "normal",
+          "lineHeight": "18px",
+          "w": 353,
+          "h": 18,
+          "overflowX": "visible"
+        },
+        {
+          "text": "Winway International Trade Co., Limited",
+          "fontSize": "12px",
+          "whiteSpace": "normal",
+          "lineHeight": "18px",
+          "w": 353,
+          "h": 18,
+          "overflowX": "visible"
+        }
+      ],
+      "count": 2,
+      "copyrightHeight": 36,
+      "docScrollWidth": 393,
+      "docClientWidth": 393,
+      "hscroll": false
+    }
+  },
+  "live_mobile": {
+    "url": "https://wardrobeclear.com/",
+    "status": "ok",
+    "data": {
+      "hits": [
+        {
+          "text": "© 2026 WardrobeClear. All rights reserved. Powered",
+          "fontSize": "10.0215px",
+          "whiteSpace": "nowrap",
+          "lineHeight": "16.0344px",
+          "w": 294,
+          "h": 16,
+          "overflowX": "visible"
+        },
+        {
+          "text": "Winway International Trade Co., Limited",
+          "fontSize": "8.646px",
+          "whiteSpace": "nowrap",
+          "lineHeight": "12.969px",
+          "w": 294,
+          "h": 13,
+          "overflowX": "visible"
+        }
+      ],
+      "count": 2,
+      "copyrightHeight": 29,
+      "docScrollWidth": 393,
+      "docClientWidth": 393,
+      "hscroll": false
+    }
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "head": {
+    "url": "https://glomyx.com/products/brightmas-smart-balcony-lights?cb=1796143520692&variant=68123671887960",
+    "h1": "Smart Pixel Curtain Lights with APP Control, Remote & Custom DIY Designs— Buy 1,",
+    "now": "€29,99",
+    "was": "",
+    "wasVisible": false,
+    "bundle": {
+      "total": "€41,98",
+      "was": "€59,98",
+      "save": "€18,00",
+      "rows": [
+        "€20,99",
+        "€20,99"
+      ],
+      "opts": [
+        [
+          "1m (S):2999",
+          "2m (M):3599",
+          "3m (L):3999",
+          "4m (XL):4599"
+        ],
+        [
+          "1m (S):2999",
+          "2m (M):3599",
+          "3m (L):3999",
+          "4m (XL):4599"
+        ]
+      ]
+    }
+  },
+  "cartResults": [
+    {
+      "pair": "2m+3m",
+      "shown": {
+        "rows": [
+          "€25,19",
+          "€27,99"
+        ],
+        "total": "€53,18",
+        "was": "€75,98",
+        "save": "€22,80",
+        "sel": [
+          "2m (M)",
+          "3m (L)"
+        ]
+      },
+      "cart": {
+        "url": "/cart",
+        "count": 2,
+        "items": [
+          {
+            "title": "Smart Pixel Curtain Lights with APP Control, Remote &amp; Custom DIY Designs— Buy 1, Get 1 Free - 3 Metres (L)",
+            "qty": 1,
+            "price": 3999,
+            "line": 2800,
+            "disc": 1199,
+            "final_line": 2800
+          },
+          {
+            "title": "Smart Pixel Curtain Lights with APP Control, Remote &amp; Custom DIY Designs— Buy 1, Get 1 Free - 2 Metres (M)",
+            "qty": 1,
+            "price": 3599,
+            "line": 2520,
+            "disc": 1079,
+            "final_line": 2520
+          }
+        ],
+        "total": 5320,
+        "discount": 2278,
+        "cur": "EUR"
+      }
+    },
+    {
+      "pair": "4m+4m",
+      "shown": {
+        "rows": [
+          "€32,19",
+          "€32,19"
+        ],
+        "total": "€64,38",
+        "was": "€91,98",
+        "save": "€27,60",
+        "sel": [
+          "4m (XL)",
+          "4m (XL)"
+        ]
+      },
+      "cart": {
+        "url": "/cart",
+        "count": 4,
+        "items": [
+          {
+            "title": "Smart Pixel Curtain Lights with APP Control, Remote &amp; Custom DIY Designs— Buy 1, Get 1 Free - 4 Metres (XL)",
+            "qty": 2,
+            "price": 4599,
+            "line": 6440,
+            "disc": 2758,
+            "final_line": 6440
+          },
+          {
+            "title": "Smart Pixel Curtain Lights with APP Control, Remote &amp; Custom DIY Designs— Buy 1, Get 1 Free - 3 Metres (L)",
+            "qty": 1,
+            "price": 3999,
+            "line": 2800,
+            "disc": 1199,
+            "final_line": 2800
+          },
+          {
+            "title": "Smart Pixel Curtain Lights with APP Control, Remote &amp; Custom DIY Designs— Buy 1, Get 1 Free - 2 Metres (M)",
+            "qty": 1,
+            "price": 3599,
+            "line": 2520,
+            "disc": 1079,
+            "final_line": 2520
+          }
+        ],
+        "total": 11760,
+        "discount": 5036,
+        "cur": "EUR"
+      }
+    },
+    {
+      "pair": "1m+4m",
+      "shown": {
+        "rows": [
+          "€20,99",
+          "€32,19"
+        ],
+        "total": "€53,18",
+        "was": "€75,98",
+        "save": "€22,80",
+        "sel": [
+          "1m (S)",
+          "4m (XL)"
+        ]
+      },
+      "cart": {
+        "url": "/cart",
+        "count": 6,
+        "items": [
+          {
+            "title": "Smart Pixel Curtain Lights with APP Control, Remote &amp; Custom DIY Designs— Buy 1, Get 1 Free - 1 Metres (S)",
+            "qty": 1,
+            "price": 2999,
+            "line": 2100,
+            "disc": 899,
+            "final_line": 2100
+          },
+          {
+            "title": "Smart Pixel Curtain Lights with APP Control, Remote &amp; Custom DIY Designs— Buy 1, Get 1 Free - 4 Metres (XL)",
+            "qty": 3,
+            "price": 4599,
+            "line": 9660,
+            "disc": 4137,
+            "final_line": 9660
+          },
+          {
+            "title": "Smart Pixel Curtain Lights with APP Control, Remote &amp; Custom DIY Designs— Buy 1, Get 1 Free - 3 Metres (L)",
+            "qty": 1,
+            "price": 3999,
+            "line": 2800,
+            "disc": 1199,
+            "final_line": 2800
+          },
+          {
+            "title": "Smart Pixel Curtain Lights with APP Control, Remote &amp; Custom DIY Designs— Buy 1, Get 1 Free - 2 Metres (M)",
+            "qty": 1,
+            "price": 3599,
+            "line": 2520,
+            "disc": 1079,
+            "final_line": 2520
+          }
+        ],
+        "total": 17080,
+        "discount": 7314,
+        "cur": "EUR"
+      }
+    }
+  ]
+}

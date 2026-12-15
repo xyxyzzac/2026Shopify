@@ -1,0 +1,2240 @@
+[
+  {
+    "shop": "WC",
+    "url": "https://wardrobeclear.com/",
+    "ok": true,
+    "docH": 5157,
+    "bodyH": 5157,
+    "footerCount": 22,
+    "footers": [
+      {
+        "tag": "DIV",
+        "cls": "shopify-section shopify-section-group-footer-group hdt-section-group hdt-footer-",
+        "h": 453,
+        "top": 4705,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-section-inner hdt-section-sections--28629358379241__8b1cf2b6-9e6b-4ace-85e5-",
+        "h": 453,
+        "top": 4705,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-main hdt-border_top-bottom hdt-border_container hdt-relative",
+        "h": 371,
+        "top": 4705,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-flex lg:hdt-flex-cols-3 hdt-custom_width hdt-footer-collapse-true md:hdt",
+        "h": 291,
+        "top": 4745,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-button",
+        "h": 26,
+        "top": 4899,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-menu hdt-border-column-false hdt-col-block hdt-col hdt-relative",
+        "h": 291,
+        "top": 4745,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "UL",
+        "cls": "hdt-collapse-content hdt-footer-menu-list",
+        "h": 239,
+        "top": 4797,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 4800,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 4836,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 4871,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 4907,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 4942,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 4978,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 5013,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter hdt-border-column-false hdt-footer-news hdt-col-block hdt-",
+        "h": 291,
+        "top": 4745,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter ",
+        "h": 54,
+        "top": 4875,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-bottom",
+        "h": 36,
+        "top": 5099,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-content-bottom",
+        "h": 36,
+        "top": 5099,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-grid md:hdt-grid-cols-2 hdt-grid-cols-1  hdt-align-center hdt-footer-bt-",
+        "h": 36,
+        "top": 5099,
+        "display": "grid",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": " hdt-footer-copyright hdt-flex hdt-flex-col  md:hdt-align-start hdt-align-center",
+        "h": 36,
+        "top": 5099,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-payments hdt-flex hdt-flex-col  md:hdt-align-end hdt-align-center ",
+        "h": 30,
+        "top": 5102,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-payment-footer-svg hdt-pr hdt-flex lg:hdt-justify-end hdt-justify-center",
+        "h": 30,
+        "top": 5102,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      }
+    ],
+    "emptyTallBlocks": [
+      {
+        "tag": "IMG",
+        "cls": "hdt-object-pos-mb",
+        "h": 960,
+        "top": 145,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-full-width-link",
+        "h": 960,
+        "top": 145,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-grid hdt-h-full hdt-pe-none",
+        "h": 860,
+        "top": 195,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "ai-staggered-img-awfvytgtutvvovgjadaigenblocka4eda67vr7xhf a",
+        "h": 453,
+        "top": 1346,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "ai-staggered-img-second-awfvytgtutvvovgjadaigenblocka4eda67v",
+        "h": 453,
+        "top": 1346,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "ai-staggered-img-awfvytgtutvvovgjadaigenblocka4eda67vr7xhf a",
+        "h": 453,
+        "top": 1373,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "ai-staggered-img-second-awfvytgtutvvovgjadaigenblocka4eda67v",
+        "h": 453,
+        "top": 1373,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "ai-staggered-img-awfvytgtutvvovgjadaigenblocka4eda67vr7xhf a",
+        "h": 453,
+        "top": 1356,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "ai-staggered-img-second-awfvytgtutvvovgjadaigenblocka4eda67v",
+        "h": 453,
+        "top": 1356,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "ai-staggered-img-awfvytgtutvvovgjadaigenblocka4eda67vr7xhf a",
+        "h": 453,
+        "top": 1383,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "ai-staggered-img-second-awfvytgtutvvovgjadaigenblocka4eda67v",
+        "h": 453,
+        "top": 1383,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "ai-staggered-img-awfvytgtutvvovgjadaigenblocka4eda67vr7xhf a",
+        "h": 453,
+        "top": 1937,
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "tail": "sive content, events and more!\n\nSubscribe\n© 2026 WardrobeClear. All rights reserved. Powered by Shopify.\nWinway International Trade Co., Limited\nSkip to content"
+  },
+  {
+    "shop": "WC",
+    "url": "https://wardrobeclear.com/collections/all-products",
+    "ok": true,
+    "docH": 6280,
+    "bodyH": 6280,
+    "footerCount": 22,
+    "footers": [
+      {
+        "tag": "DIV",
+        "cls": "shopify-section shopify-section-group-footer-group hdt-section-group hdt-footer-",
+        "h": 453,
+        "top": 5827,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-section-inner hdt-section-sections--28629358379241__8b1cf2b6-9e6b-4ace-85e5-",
+        "h": 453,
+        "top": 5827,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-main hdt-border_top-bottom hdt-border_container hdt-relative",
+        "h": 371,
+        "top": 5827,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-flex lg:hdt-flex-cols-3 hdt-custom_width hdt-footer-collapse-true md:hdt",
+        "h": 291,
+        "top": 5867,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-button",
+        "h": 26,
+        "top": 6021,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-menu hdt-border-column-false hdt-col-block hdt-col hdt-relative",
+        "h": 291,
+        "top": 5867,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "UL",
+        "cls": "hdt-collapse-content hdt-footer-menu-list",
+        "h": 239,
+        "top": 5920,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 5923,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 5958,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 5994,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 6029,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 6065,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 6100,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 6136,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter hdt-border-column-false hdt-footer-news hdt-col-block hdt-",
+        "h": 291,
+        "top": 5867,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter ",
+        "h": 54,
+        "top": 5998,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-bottom",
+        "h": 36,
+        "top": 6221,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-content-bottom",
+        "h": 36,
+        "top": 6221,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-grid md:hdt-grid-cols-2 hdt-grid-cols-1  hdt-align-center hdt-footer-bt-",
+        "h": 36,
+        "top": 6221,
+        "display": "grid",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": " hdt-footer-copyright hdt-flex hdt-flex-col  md:hdt-align-start hdt-align-center",
+        "h": 36,
+        "top": 6221,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-payments hdt-flex hdt-flex-col  md:hdt-align-end hdt-align-center ",
+        "h": 30,
+        "top": 6224,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-payment-footer-svg hdt-pr hdt-flex lg:hdt-justify-end hdt-justify-center",
+        "h": 30,
+        "top": 6224,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      }
+    ],
+    "emptyTallBlocks": [
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 443,
+        "top": 425,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--hover",
+        "h": 443,
+        "top": 425,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 443,
+        "top": 425,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--hover",
+        "h": 443,
+        "top": 425,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 443,
+        "top": 425,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--hover",
+        "h": 443,
+        "top": 425,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 443,
+        "top": 425,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--hover",
+        "h": 443,
+        "top": 425,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 443,
+        "top": 1021,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--hover",
+        "h": 443,
+        "top": 1021,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 443,
+        "top": 1021,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--hover",
+        "h": 443,
+        "top": 1021,
+        "bg": "rgb(255, 255, 255)"
+      }
+    ],
+    "tail": "sive content, events and more!\n\nSubscribe\n© 2026 WardrobeClear. All rights reserved. Powered by Shopify.\nWinway International Trade Co., Limited\nSkip to content"
+  },
+  {
+    "shop": "WC",
+    "url": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+    "ok": true,
+    "docH": 10209,
+    "bodyH": 10209,
+    "footerCount": 22,
+    "footers": [
+      {
+        "tag": "DIV",
+        "cls": "shopify-section shopify-section-group-footer-group hdt-section-group hdt-footer-",
+        "h": 453,
+        "top": 9656,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-section-inner hdt-section-sections--28629358379241__8b1cf2b6-9e6b-4ace-85e5-",
+        "h": 453,
+        "top": 9656,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "0.01"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-main hdt-border_top-bottom hdt-border_container hdt-relative",
+        "h": 371,
+        "top": 9656,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-flex lg:hdt-flex-cols-3 hdt-custom_width hdt-footer-collapse-true md:hdt",
+        "h": 291,
+        "top": 9696,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-button",
+        "h": 26,
+        "top": 9851,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-menu hdt-border-column-false hdt-col-block hdt-col hdt-relative",
+        "h": 291,
+        "top": 9696,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "UL",
+        "cls": "hdt-collapse-content hdt-footer-menu-list",
+        "h": 239,
+        "top": 9749,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 9752,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 9788,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 9823,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 9859,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 9894,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 9930,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 9965,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter hdt-border-column-false hdt-footer-news hdt-col-block hdt-",
+        "h": 291,
+        "top": 9696,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter ",
+        "h": 54,
+        "top": 9827,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-bottom",
+        "h": 36,
+        "top": 10051,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-content-bottom",
+        "h": 36,
+        "top": 10051,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-grid md:hdt-grid-cols-2 hdt-grid-cols-1  hdt-align-center hdt-footer-bt-",
+        "h": 36,
+        "top": 10051,
+        "display": "grid",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": " hdt-footer-copyright hdt-flex hdt-flex-col  md:hdt-align-start hdt-align-center",
+        "h": 36,
+        "top": 10051,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-payments hdt-flex hdt-flex-col  md:hdt-align-end hdt-align-center ",
+        "h": 30,
+        "top": 10054,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-payment-footer-svg hdt-pr hdt-flex lg:hdt-justify-end hdt-justify-center",
+        "h": 30,
+        "top": 10054,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      }
+    ],
+    "emptyTallBlocks": [
+      {
+        "tag": "IMG",
+        "cls": "",
+        "h": 559,
+        "top": 2384,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "h": 559,
+        "top": 2384,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "h": 559,
+        "top": 2384,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "h": 559,
+        "top": 2384,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "h": 559,
+        "top": 2384,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "h": 559,
+        "top": 2384,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "h": 559,
+        "top": 2384,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "h": 559,
+        "top": 2384,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "h": 559,
+        "top": 2384,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "h": 559,
+        "top": 2384,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "h": 559,
+        "top": 2384,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "h": 559,
+        "top": 2384,
+        "bg": "rgba(0, 0, 0, 0)"
+      }
+    ],
+    "tail": "sive content, events and more!\n\nSubscribe\n© 2026 WardrobeClear. All rights reserved. Powered by Shopify.\nWinway International Trade Co., Limited\nSkip to content"
+  },
+  {
+    "shop": "WC",
+    "url": "https://wardrobeclear.com/cart",
+    "ok": true,
+    "docH": 2789,
+    "bodyH": 2789,
+    "footerCount": 22,
+    "footers": [
+      {
+        "tag": "DIV",
+        "cls": "shopify-section shopify-section-group-footer-group hdt-section-group hdt-footer-",
+        "h": 453,
+        "top": 2336,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-section-inner hdt-section-sections--28629358379241__8b1cf2b6-9e6b-4ace-85e5-",
+        "h": 453,
+        "top": 2336,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-main hdt-border_top-bottom hdt-border_container hdt-relative",
+        "h": 371,
+        "top": 2336,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-flex lg:hdt-flex-cols-3 hdt-custom_width hdt-footer-collapse-true md:hdt",
+        "h": 291,
+        "top": 2376,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-button",
+        "h": 26,
+        "top": 2530,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-menu hdt-border-column-false hdt-col-block hdt-col hdt-relative",
+        "h": 291,
+        "top": 2376,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "UL",
+        "cls": "hdt-collapse-content hdt-footer-menu-list",
+        "h": 239,
+        "top": 2428,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2431,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2467,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2502,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2538,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2573,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2609,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2644,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter hdt-border-column-false hdt-footer-news hdt-col-block hdt-",
+        "h": 291,
+        "top": 2376,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter ",
+        "h": 54,
+        "top": 2506,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-bottom",
+        "h": 36,
+        "top": 2730,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-content-bottom",
+        "h": 36,
+        "top": 2730,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-grid md:hdt-grid-cols-2 hdt-grid-cols-1  hdt-align-center hdt-footer-bt-",
+        "h": 36,
+        "top": 2730,
+        "display": "grid",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": " hdt-footer-copyright hdt-flex hdt-flex-col  md:hdt-align-start hdt-align-center",
+        "h": 36,
+        "top": 2730,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-payments hdt-flex hdt-flex-col  md:hdt-align-end hdt-align-center ",
+        "h": 30,
+        "top": 2733,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-payment-footer-svg hdt-pr hdt-flex lg:hdt-justify-end hdt-justify-center",
+        "h": 30,
+        "top": 2733,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      }
+    ],
+    "emptyTallBlocks": [
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 441,
+        "top": 1708,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--hover",
+        "h": 441,
+        "top": 1708,
+        "bg": "rgb(255, 255, 255)"
+      }
+    ],
+    "tail": "sive content, events and more!\n\nSubscribe\n© 2026 WardrobeClear. All rights reserved. Powered by Shopify.\nWinway International Trade Co., Limited\nSkip to content"
+  },
+  {
+    "shop": "WC",
+    "url": "https://wardrobeclear.com/pages/shipping-policy",
+    "ok": true,
+    "docH": 3053,
+    "bodyH": 3053,
+    "footerCount": 22,
+    "footers": [
+      {
+        "tag": "DIV",
+        "cls": "shopify-section shopify-section-group-footer-group hdt-section-group hdt-footer-",
+        "h": 453,
+        "top": 2600,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-section-inner hdt-section-sections--28629358379241__8b1cf2b6-9e6b-4ace-85e5-",
+        "h": 453,
+        "top": 2600,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-main hdt-border_top-bottom hdt-border_container hdt-relative",
+        "h": 371,
+        "top": 2600,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-flex lg:hdt-flex-cols-3 hdt-custom_width hdt-footer-collapse-true md:hdt",
+        "h": 291,
+        "top": 2640,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-button",
+        "h": 26,
+        "top": 2794,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-menu hdt-border-column-false hdt-col-block hdt-col hdt-relative",
+        "h": 291,
+        "top": 2640,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "UL",
+        "cls": "hdt-collapse-content hdt-footer-menu-list",
+        "h": 239,
+        "top": 2693,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2696,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2731,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2767,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2802,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2838,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2873,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2909,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter hdt-border-column-false hdt-footer-news hdt-col-block hdt-",
+        "h": 291,
+        "top": 2640,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter ",
+        "h": 54,
+        "top": 2771,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-bottom",
+        "h": 36,
+        "top": 2994,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-content-bottom",
+        "h": 36,
+        "top": 2994,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-grid md:hdt-grid-cols-2 hdt-grid-cols-1  hdt-align-center hdt-footer-bt-",
+        "h": 36,
+        "top": 2994,
+        "display": "grid",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": " hdt-footer-copyright hdt-flex hdt-flex-col  md:hdt-align-start hdt-align-center",
+        "h": 36,
+        "top": 2994,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-payments hdt-flex hdt-flex-col  md:hdt-align-end hdt-align-center ",
+        "h": 30,
+        "top": 2997,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-payment-footer-svg hdt-pr hdt-flex lg:hdt-justify-end hdt-justify-center",
+        "h": 30,
+        "top": 2997,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      }
+    ],
+    "emptyTallBlocks": [],
+    "tail": "sive content, events and more!\n\nSubscribe\n© 2026 WardrobeClear. All rights reserved. Powered by Shopify.\nWinway International Trade Co., Limited\nSkip to content"
+  },
+  {
+    "shop": "GM",
+    "url": "https://glomyx.com/",
+    "ok": true,
+    "docH": 2729,
+    "bodyH": 2729,
+    "footerCount": 21,
+    "footers": [
+      {
+        "tag": "DIV",
+        "cls": "shopify-section shopify-section-group-footer-group hdt-section-group hdt-footer-",
+        "h": 447,
+        "top": 2282,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-section-inner hdt-section-sections--28005628772440__8b1cf2b6-9e6b-4ace-85e5-",
+        "h": 447,
+        "top": 2282,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-main hdt-border_top-bottom hdt-border_container hdt-relative",
+        "h": 371,
+        "top": 2282,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-flex lg:hdt-flex-cols-3 hdt-custom_width hdt-footer-collapse-true md:hdt",
+        "h": 291,
+        "top": 2322,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-menu hdt-border-column-false hdt-col-block hdt-col hdt-relative",
+        "h": 291,
+        "top": 2322,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "UL",
+        "cls": "hdt-collapse-content hdt-footer-menu-list",
+        "h": 239,
+        "top": 2375,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2378,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2413,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2449,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2484,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2520,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2555,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2591,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter hdt-border-column-false hdt-footer-news hdt-col-block hdt-",
+        "h": 291,
+        "top": 2322,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter ",
+        "h": 54,
+        "top": 2453,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-bottom",
+        "h": 30,
+        "top": 2676,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-content-bottom",
+        "h": 30,
+        "top": 2676,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-grid md:hdt-grid-cols-2 hdt-grid-cols-1  hdt-align-center hdt-footer-bt-",
+        "h": 30,
+        "top": 2676,
+        "display": "grid",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": " hdt-footer-copyright hdt-flex hdt-flex-col  md:hdt-align-start hdt-align-center",
+        "h": 26,
+        "top": 2678,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-payments hdt-flex hdt-flex-col  md:hdt-align-end hdt-align-center ",
+        "h": 30,
+        "top": 2676,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-payment-footer-svg hdt-pr hdt-flex lg:hdt-justify-end hdt-justify-center",
+        "h": 30,
+        "top": 2676,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      }
+    ],
+    "emptyTallBlocks": [
+      {
+        "tag": "IMG",
+        "cls": "",
+        "h": 414,
+        "top": 145,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "DIV",
+        "cls": "gmx-hero__scrim",
+        "h": 414,
+        "top": 145,
+        "bg": "rgba(0, 0, 0, 0)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 405,
+        "top": 641,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 405,
+        "top": 641,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 405,
+        "top": 641,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 405,
+        "top": 641,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 550,
+        "top": 1166,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 550,
+        "top": 1166,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 550,
+        "top": 1166,
+        "bg": "rgb(255, 255, 255)"
+      }
+    ],
+    "tail": "nal offers — straight to your inbox.\n\nSubscribe\n© 2026 Glomyx. All rights reserved. Powered by Shopify. Phonixtech Co., Limited Terms of Service\nSkip to content"
+  },
+  {
+    "shop": "GM",
+    "url": "https://glomyx.com/pages/shop",
+    "ok": true,
+    "docH": 1942,
+    "bodyH": 1942,
+    "footerCount": 21,
+    "footers": [
+      {
+        "tag": "DIV",
+        "cls": "shopify-section shopify-section-group-footer-group hdt-section-group hdt-footer-",
+        "h": 447,
+        "top": 1494,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-section-inner hdt-section-sections--28005628772440__8b1cf2b6-9e6b-4ace-85e5-",
+        "h": 447,
+        "top": 1494,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-main hdt-border_top-bottom hdt-border_container hdt-relative",
+        "h": 371,
+        "top": 1494,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-flex lg:hdt-flex-cols-3 hdt-custom_width hdt-footer-collapse-true md:hdt",
+        "h": 291,
+        "top": 1534,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-menu hdt-border-column-false hdt-col-block hdt-col hdt-relative",
+        "h": 291,
+        "top": 1534,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "UL",
+        "cls": "hdt-collapse-content hdt-footer-menu-list",
+        "h": 239,
+        "top": 1587,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 1590,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 1626,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 1661,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 1697,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 1732,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 1768,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 1803,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter hdt-border-column-false hdt-footer-news hdt-col-block hdt-",
+        "h": 291,
+        "top": 1534,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter ",
+        "h": 54,
+        "top": 1665,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-bottom",
+        "h": 30,
+        "top": 1889,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-content-bottom",
+        "h": 30,
+        "top": 1889,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-grid md:hdt-grid-cols-2 hdt-grid-cols-1  hdt-align-center hdt-footer-bt-",
+        "h": 30,
+        "top": 1889,
+        "display": "grid",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": " hdt-footer-copyright hdt-flex hdt-flex-col  md:hdt-align-start hdt-align-center",
+        "h": 26,
+        "top": 1891,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-payments hdt-flex hdt-flex-col  md:hdt-align-end hdt-align-center ",
+        "h": 30,
+        "top": 1889,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-payment-footer-svg hdt-pr hdt-flex lg:hdt-justify-end hdt-justify-center",
+        "h": 30,
+        "top": 1889,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      }
+    ],
+    "emptyTallBlocks": [
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 405,
+        "top": 229,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 405,
+        "top": 229,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 405,
+        "top": 229,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 405,
+        "top": 229,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 550,
+        "top": 754,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 550,
+        "top": 754,
+        "bg": "rgb(255, 255, 255)"
+      },
+      {
+        "tag": "IMG",
+        "cls": "hdt-card-product__media--main",
+        "h": 550,
+        "top": 754,
+        "bg": "rgb(255, 255, 255)"
+      }
+    ],
+    "tail": "nal offers — straight to your inbox.\n\nSubscribe\n© 2026 Glomyx. All rights reserved. Powered by Shopify. Phonixtech Co., Limited Terms of Service\nSkip to content"
+  },
+  {
+    "shop": "GM",
+    "url": "https://glomyx.com/cart",
+    "ok": true,
+    "docH": 2591,
+    "bodyH": 2591,
+    "footerCount": 21,
+    "footers": [
+      {
+        "tag": "DIV",
+        "cls": "shopify-section shopify-section-group-footer-group hdt-section-group hdt-footer-",
+        "h": 447,
+        "top": 2143,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-section-inner hdt-section-sections--28005628772440__8b1cf2b6-9e6b-4ace-85e5-",
+        "h": 447,
+        "top": 2143,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-main hdt-border_top-bottom hdt-border_container hdt-relative",
+        "h": 371,
+        "top": 2143,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-flex lg:hdt-flex-cols-3 hdt-custom_width hdt-footer-collapse-true md:hdt",
+        "h": 291,
+        "top": 2183,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-menu hdt-border-column-false hdt-col-block hdt-col hdt-relative",
+        "h": 291,
+        "top": 2183,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "UL",
+        "cls": "hdt-collapse-content hdt-footer-menu-list",
+        "h": 239,
+        "top": 2236,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2239,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2275,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2310,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2346,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2381,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2417,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2452,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter hdt-border-column-false hdt-footer-news hdt-col-block hdt-",
+        "h": 291,
+        "top": 2183,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter ",
+        "h": 54,
+        "top": 2314,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-bottom",
+        "h": 30,
+        "top": 2538,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-content-bottom",
+        "h": 30,
+        "top": 2538,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-grid md:hdt-grid-cols-2 hdt-grid-cols-1  hdt-align-center hdt-footer-bt-",
+        "h": 30,
+        "top": 2538,
+        "display": "grid",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": " hdt-footer-copyright hdt-flex hdt-flex-col  md:hdt-align-start hdt-align-center",
+        "h": 26,
+        "top": 2540,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-payments hdt-flex hdt-flex-col  md:hdt-align-end hdt-align-center ",
+        "h": 30,
+        "top": 2538,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-payment-footer-svg hdt-pr hdt-flex lg:hdt-justify-end hdt-justify-center",
+        "h": 30,
+        "top": 2538,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      }
+    ],
+    "emptyTallBlocks": [],
+    "tail": "nal offers — straight to your inbox.\n\nSubscribe\n© 2026 Glomyx. All rights reserved. Powered by Shopify. Phonixtech Co., Limited Terms of Service\nSkip to content"
+  },
+  {
+    "shop": "GM",
+    "url": "https://glomyx.com/pages/shipping-delivery",
+    "ok": true,
+    "docH": 2726,
+    "bodyH": 2726,
+    "footerCount": 21,
+    "footers": [
+      {
+        "tag": "DIV",
+        "cls": "shopify-section shopify-section-group-footer-group hdt-section-group hdt-footer-",
+        "h": 447,
+        "top": 2279,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-section-inner hdt-section-sections--28005628772440__8b1cf2b6-9e6b-4ace-85e5-",
+        "h": 447,
+        "top": 2279,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-main hdt-border_top-bottom hdt-border_container hdt-relative",
+        "h": 371,
+        "top": 2279,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-flex lg:hdt-flex-cols-3 hdt-custom_width hdt-footer-collapse-true md:hdt",
+        "h": 291,
+        "top": 2319,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-menu hdt-border-column-false hdt-col-block hdt-col hdt-relative",
+        "h": 291,
+        "top": 2319,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "UL",
+        "cls": "hdt-collapse-content hdt-footer-menu-list",
+        "h": 239,
+        "top": 2371,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2374,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2410,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2445,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2481,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2516,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2552,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "A",
+        "cls": "hdt-footer-menu_item hdt-s-text2 hdt-text-base",
+        "h": 18,
+        "top": 2587,
+        "display": "inline",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter hdt-border-column-false hdt-footer-news hdt-col-block hdt-",
+        "h": 291,
+        "top": 2319,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-newsletter ",
+        "h": 54,
+        "top": 2449,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-bottom",
+        "h": 30,
+        "top": 2673,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-content-bottom",
+        "h": 30,
+        "top": 2673,
+        "display": "block",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-row-grid md:hdt-grid-cols-2 hdt-grid-cols-1  hdt-align-center hdt-footer-bt-",
+        "h": 30,
+        "top": 2673,
+        "display": "grid",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": " hdt-footer-copyright hdt-flex hdt-flex-col  md:hdt-align-start hdt-align-center",
+        "h": 26,
+        "top": 2675,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-footer-payments hdt-flex hdt-flex-col  md:hdt-align-end hdt-align-center ",
+        "h": 30,
+        "top": 2673,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-payment-footer-svg hdt-pr hdt-flex lg:hdt-justify-end hdt-justify-center",
+        "h": 30,
+        "top": 2673,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1"
+      }
+    ],
+    "emptyTallBlocks": [],
+    "tail": "nal offers — straight to your inbox.\n\nSubscribe\n© 2026 Glomyx. All rights reserved. Powered by Shopify. Phonixtech Co., Limited Terms of Service\nSkip to content"
+  }
+]

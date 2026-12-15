@@ -1,0 +1,646 @@
+1: [[VIEWPORT ]]
+2: Men's Cotton Blend Hoodie Long Sleeve Regular Fit
+3: &ndash; wardrobeclear
+4: [[BUTTON aria-controls="Slider-sections--28395280269545__announcement_bar_eyVba7" class="hdt-slider__button hdt-slider__button--prev hdt-inline-flex hdt-align-center hdt]]
+5: Hassle-free returns within 30 days
+6: Enjoy Free Express Shipping on orders over $30
+7: [[BUTTON aria-controls="Slider-sections--28395280269545__announcement_bar_eyVba7" class="hdt-slider__button hdt-slider__button--next hdt-inline-flex hdt-align-center hdt]]
+8: [[BUTTON class="hdt-loc-btn" aria-controls="popover-countries" aria-haspopup="dialog" aria-label="Country/region"]]
+9: US
+10: [[BUTTON class="hdt-loc-btn hdt-loc-btn--currency" aria-controls="popover-currency" aria-haspopup="dialog" aria-label="Currency" title="Currency"]]
+11: USD
+12: [[A href=/]]
+13: Home
+14: [[A href=/collections/all-products]]
+15: All Products
+16: [[BUTTON aria-controls="menu_mobile" class="hdt-push-menu-btn hdt-menu-bar hdt-flex hdt-justify-center hdt-align-center"]]
+17: [[A href=/]]
+18: [[A href=/search]]
+19: [[A href=/account]]
+20: [[A href=/search/?view=wishlist]]
+21: 0
+22: [[A href=/cart]]
+23: 0
+24: [[A href=/search/?view=wishlist]]
+25: Wishlist
+26: [[A href=/search]]
+27: Search
+28: [[A href=/pages/contact-us]]
+29: Need help?
+30: Email: support@wardrobeclear.com
+31: [[A href=/account]]
+32: Login
+33: [[BUTTON class="hdt-loc-btn" aria-controls="popover-countries" aria-haspopup="dialog" aria-label="Country/region"]]
+34: US
+35: [[BUTTON class="hdt-loc-btn hdt-loc-btn--currency" aria-controls="popover-currency" aria-haspopup="dialog" aria-label="Currency" title="Currency"]]
+36: USD
+37: [[A href=/]]
+38: Home
+39: Men's Cotton Blend Hoodie Long Sleeve Regular Fit
+40: [[BUTTON aria-controls="slider-AaDdjdU42OE10SU1oM__main-product-15454998298857" class="hdt-slider__button hdt-slider-nav hdt-inline-flex hdt-align-center hdt-justify-cen]]
+41: [[BUTTON aria-controls="slider-AaDdjdU42OE10SU1oM__main-product-15454998298857" class="hdt-slider__button hdt-slider-nav hdt-inline-flex hdt-align-center hdt-justify-cen]]
+42: Men's Cotton Blend Hoodie Long Sleeve Regular Fit
+43: 150
+44: People are viewing this right now
+45: 🔥
+46: 0
+47: people adding to cart now
+48: ⚡🔥
+49: 🛍️
+50: 0
+51: items sold this month
+52: 🛒
+53: Regular price
+54: $0.00
+55: Sale price
+56: $19.99
+57: Unit price
+58: /
+59: per
+60: % OFF
+61: Color:: Light gray+Dark gray+Black
+62: Variant sold out
+63: Light gray+Dark gray+Black
+64: Variant sold out
+65: Black+Light gray+Light blue
+66: Variant sold out
+67: Black+Light gray+Beige
+68: Variant sold out
+69: Black+Light gray+Light Ash Gray
+70: Variant sold out
+71: Black+Rose red+Dark gray
+72: Variant sold out
+73: Black+Light gray+Rose red
+74: Variant sold out
+75: Black+Light Ash Gray+Dark gray
+76: Variant sold out
+77: Black+Light Gray+Cream
+78: Variant sold out
+79: Black+Light Gray+Dark blue
+80: Variant sold out
+81: Light Ash Gray+Light Gray+Beige
+82: Variant sold out
+83: Light Ash Gray+Light Gray+Dark blue
+84: Variant sold out
+85: Light Ash Gray+Light Gray+Cream
+86: Variant sold out
+87: Light Ash Gray+Light Gray+Light blue
+88: Variant sold out
+89: Light Ash Gray+Light Gray+Rose red
+90: Variant sold out
+91: Light Ash Gray+Light Gray+Dark gray
+92: Variant sold out
+93: Light Ash Gray+Light blue+Rose red
+94: Variant sold out
+95: Cream+Light blue+Rose red
+96: Variant sold out
+97: Cream+Light gray+Rose red
+98: Variant sold out
+99: Cream+Light gray+Light blue
+100: Variant sold out
+101: Cream+Light gray+Dark blue
+102: Variant sold out
+103: Cream+Light gray+Dark gray
+104: Variant sold out
+105: Dark gray+Light blue+Rose red
+106: Size:: XS
+107: Variant sold out
+108: XS
+109: Variant sold out
+110: S
+111: Variant sold out
+112: M
+113: Variant sold out
+114: L
+115: Variant sold out
+116: XL
+117: Variant sold out
+118: 2XL
+119: Product variants
+120: Light gray+Dark gray+Black / XS - $19.99
+121: Light gray+Dark gray+Black / S - $19.99
+122: Light gray+Dark gray+Black / M - $19.99
+123: Light gray+Dark gray+Black / L - $19.99
+124: Light gray+Dark gray+Black / XL - $19.99
+125: Light gray+Dark gray+Black / 2XL - $19.99
+126: Black+Light gray+Light blue / XS - $19.99
+127: Black+Light gray+Light blue / S - $19.99
+128: Black+Light gray+Light blue / M - $19.99
+129: Black+Light gray+Light blue / L - $19.99
+130: Black+Light gray+Light blue / XL - $19.99
+131: Black+Light gray+Light blue / 2XL - $19.99
+132: Black+Light gray+Beige / XS - $19.99
+133: Black+Light gray+Beige / S - $19.99
+134: Black+Light gray+Beige / M - $19.99
+135: Black+Light gray+Beige / L - $19.99
+136: Black+Light gray+Beige / XL - $19.99
+137: Black+Light gray+Beige / 2XL - $19.99
+138: Black+Light gray+Light Ash Gray / XS - $19.99
+139: Black+Light gray+Light Ash Gray / S - $19.99
+140: Black+Light gray+Light Ash Gray / M - $19.99
+141: Black+Light gray+Light Ash Gray / L - $19.99
+142: Black+Light gray+Light Ash Gray / XL - $19.99
+143: Black+Light gray+Light Ash Gray / 2XL - $19.99
+144: Black+Rose red+Dark gray / XS - $19.99
+145: Black+Rose red+Dark gray / S - $19.99
+146: Black+Rose red+Dark gray / M - $19.99
+147: Black+Rose red+Dark gray / L - $19.99
+148: Black+Rose red+Dark gray / XL - $19.99
+149: Black+Rose red+Dark gray / 2XL - $19.99
+150: Black+Light gray+Rose red / XS - $19.99
+151: Black+Light gray+Rose red / S - $19.99
+152: Black+Light gray+Rose red / M - $19.99
+153: Black+Light gray+Rose red / L - $19.99
+154: Black+Light gray+Rose red / XL - $19.99
+155: Black+Light gray+Rose red / 2XL - $19.99
+156: Black+Light Ash Gray+Dark gray / XS - $19.99
+157: Black+Light Ash Gray+Dark gray / S - $19.99
+158: Black+Light Ash Gray+Dark gray / M - $19.99
+159: Black+Light Ash Gray+Dark gray / L - $19.99
+160: Black+Light Ash Gray+Dark gray / XL - $19.99
+161: Black+Light Ash Gray+Dark gray / 2XL - $19.99
+162: Black+Light Gray+Cream / XS - $19.99
+163: Black+Light Gray+Cream / S - $19.99
+164: Black+Light Gray+Cream / M - $19.99
+165: Black+Light Gray+Cream / L - $19.99
+166: Black+Light Gray+Cream / XL - $19.99
+167: Black+Light Gray+Cream / 2XL - $19.99
+168: Black+Light Gray+Dark blue / XS - $19.99
+169: Black+Light Gray+Dark blue / S - $19.99
+170: Black+Light Gray+Dark blue / M - $19.99
+171: Black+Light Gray+Dark blue / L - $19.99
+172: Black+Light Gray+Dark blue / XL - $19.99
+173: Black+Light Gray+Dark blue / 2XL - $19.99
+174: Light Ash Gray+Light Gray+Beige / XS - $19.99
+175: Light Ash Gray+Light Gray+Beige / S - $19.99
+176: Light Ash Gray+Light Gray+Beige / M - $19.99
+177: Light Ash Gray+Light Gray+Beige / L - $19.99
+178: Light Ash Gray+Light Gray+Beige / XL - $19.99
+179: Light Ash Gray+Light Gray+Beige / 2XL - $19.99
+180: Light Ash Gray+Light Gray+Dark blue / XS - $19.99
+181: Light Ash Gray+Light Gray+Dark blue / S - $19.99
+182: Light Ash Gray+Light Gray+Dark blue / M - $19.99
+183: Light Ash Gray+Light Gray+Dark blue / L - $19.99
+184: Light Ash Gray+Light Gray+Dark blue / XL - $19.99
+185: Light Ash Gray+Light Gray+Dark blue / 2XL - $19.99
+186: Light Ash Gray+Light Gray+Cream / XS - $19.99
+187: Light Ash Gray+Light Gray+Cream / S - $19.99
+188: Light Ash Gray+Light Gray+Cream / M - $19.99
+189: Light Ash Gray+Light Gray+Cream / L - $19.99
+190: Light Ash Gray+Light Gray+Cream / XL - $19.99
+191: Light Ash Gray+Light Gray+Cream / 2XL - $19.99
+192: Light Ash Gray+Light Gray+Light blue / XS - $19.99
+193: Light Ash Gray+Light Gray+Light blue / S - $19.99
+194: Light Ash Gray+Light Gray+Light blue / M - $19.99
+195: Light Ash Gray+Light Gray+Light blue / L - $19.99
+196: Light Ash Gray+Light Gray+Light blue / XL - $19.99
+197: Light Ash Gray+Light Gray+Light blue / 2XL - $19.99
+198: Light Ash Gray+Light Gray+Rose red / XS - $19.99
+199: Light Ash Gray+Light Gray+Rose red / S - $19.99
+200: Light Ash Gray+Light Gray+Rose red / M - $19.99
+201: Light Ash Gray+Light Gray+Rose red / L - $19.99
+202: Light Ash Gray+Light Gray+Rose red / XL - $19.99
+203: Light Ash Gray+Light Gray+Rose red / 2XL - $19.99
+204: Light Ash Gray+Light Gray+Dark gray / XS - $19.99
+205: Light Ash Gray+Light Gray+Dark gray / S - $19.99
+206: Light Ash Gray+Light Gray+Dark gray / M - $19.99
+207: Light Ash Gray+Light Gray+Dark gray / L - $19.99
+208: Light Ash Gray+Light Gray+Dark gray / XL - $19.99
+209: Light Ash Gray+Light Gray+Dark gray / 2XL - $19.99
+210: Light Ash Gray+Light blue+Rose red / XS - $19.99
+211: Light Ash Gray+Light blue+Rose red / S - $19.99
+212: Light Ash Gray+Light blue+Rose red / M - $19.99
+213: Light Ash Gray+Light blue+Rose red / L - $19.99
+214: Light Ash Gray+Light blue+Rose red / XL - $19.99
+215: Light Ash Gray+Light blue+Rose red / 2XL - $19.99
+216: Cream+Light blue+Rose red / XS - $19.99
+217: Cream+Light blue+Rose red / S - $19.99
+218: Cream+Light blue+Rose red / M - $19.99
+219: Cream+Light blue+Rose red / L - $19.99
+220: Cream+Light blue+Rose red / XL - $19.99
+221: Cream+Light blue+Rose red / 2XL - $19.99
+222: Cream+Light gray+Rose red / XS - $19.99
+223: Cream+Light gray+Rose red / S - $19.99
+224: Cream+Light gray+Rose red / M - $19.99
+225: Cream+Light gray+Rose red / L - $19.99
+226: Cream+Light gray+Rose red / XL - $19.99
+227: Cream+Light gray+Rose red / 2XL - $19.99
+228: Cream+Light gray+Light blue / XS - $19.99
+229: Cream+Light gray+Light blue / S - $19.99
+230: Cream+Light gray+Light blue / M - $19.99
+231: Cream+Light gray+Light blue / L - $19.99
+232: Cream+Light gray+Light blue / XL - $19.99
+233: Cream+Light gray+Light blue / 2XL - $19.99
+234: Cream+Light gray+Dark blue / XS - $19.99
+235: Cream+Light gray+Dark blue / S - $19.99
+236: Cream+Light gray+Dark blue / M - $19.99
+237: Cream+Light gray+Dark blue / L - $19.99
+238: Cream+Light gray+Dark blue / XL - $19.99
+239: Cream+Light gray+Dark blue / 2XL - $19.99
+240: Cream+Light gray+Dark gray / XS - $19.99
+241: Cream+Light gray+Dark gray / S - $19.99
+242: Cream+Light gray+Dark gray / M - $19.99
+243: Cream+Light gray+Dark gray / L - $19.99
+244: Cream+Light gray+Dark gray / XL - $19.99
+245: Cream+Light gray+Dark gray / 2XL - $19.99
+246: Dark gray+Light blue+Rose red / XS - $19.99
+247: Dark gray+Light blue+Rose red / S - $19.99
+248: Dark gray+Light blue+Rose red / M - $19.99
+249: Dark gray+Light blue+Rose red / L - $19.99
+250: Dark gray+Light blue+Rose red / XL - $19.99
+251: Dark gray+Light blue+Rose red / 2XL - $19.99
+252: Quantity ( 0
+253: in cart)
+254: [[BUTTON class="hdt-quantity__button no-js-hidden disabled is--minus hdt-absolute hdt-p-0 hdt-top-0 hdt-left-0 hdt-text-start" name="minus" type="button"]]
+255: Decrease quantity for Men's Cotton Blend Hoodie Long Sleeve Regular Fit
+256: [[BUTTON class="hdt-quantity__button no-js-hidden is--plus hdt-absolute hdt-p-0 hdt-top-0 hdt-right-0 hdt-text-end" name="plus" type="button"]]
+257: Increase quantity for Men's Cotton Blend Hoodie Long Sleeve Regular Fit
+258: $59.0 away from free shipping
+259: Free shipping on orders over $59! Add $59.00 to qualify.
+260: [[FORM method="post" action="/cart/add" id="product-form-template--28395287707881__main-product15454998298857" accept-charset="UTF-8" class="hdt-main-product-form" enctype="multipart/form-data" data-gift-card-recipient="false"]]
+261: [[BUTTON type="submit" name="add" class="hdt-product-form__submit hdt-btn hdt-oh hdt-btn-solid hdt-font-semibold hdt-relative hdt-truncate hdt-btn-loading__svg"]]
+262: Add to cart
+263: -
+264: $19.99
+265: Add to Wishlist
+266: Add to Compare
+267: 🎉 Special Offers Available
+268: Limited time only - Don't miss out!
+269: Already have 11278
+270: People participate in this offer
+271: 📦 Buy More Save More!
+272: Buy 2 – Save 8%
+273: Buy 3 – Save 15%
+274: Buy 5 or more – Save 20%
+275: 🎁 Buy 4 Get 1 Free
+276: Add 5 items to your cart and only pay for 4
+277: 🧡 New Customer Coupon
+278: Use code NEW10 at checkout to get 10% off your first order
+279: [[BUTTON class="hdt-pr-popup__ask hdt-s-text hdt-text-base hdt-font-semibold" aria-controls="modal-contactFormAsk"]]
+280: Ask a question
+281: Ask a question
+282: [[FORM method="post" action="/contact#ContactFormAsk15454998298857" id="ContactFormAsk15454998298857" accept-charset="UTF-8" class="contact-form"]]
+283: Name *
+284: Email *
+285: Phone number
+286: Product
+287: Men's Cotton Blend Hoodie Long Sleeve Regular Fit - https://wardrobeclear.com/products/men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1
+288: Message *
+289: [[BUTTON type="submit" class="hdt-inline-flex hdt-align-center hdt-justify-center hdt-relative hdt-btn hdt-oh hdt-btn-solid hdt-font-semibold"]]
+290: Send
+291: [[BUTTON class="hdt-share-button hdt-share-button--native hdt-s-text hdt-inline-flex hdt-align-center" hidden]]
+292: Share
+293: [[BUTTON class="hdt-share-button hdt-inline-flex hdt-align-center hdt-s-text" aria-controls="Popover-Ad3dPR2hzUGlUSGlYV__share_buttons_FAVCWk" aria-haspopup="dialog" ari]]
+294: Share
+295: Share
+296: [[BUTTON aria-label="Close"]]
+297: [[A href=https://www.facebook.com/sharer/sharer.php?u=https://wardrobeclear.com/products/men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1]]
+298: [[A href=http://x.com/share?text=Men's%20Cotton%20Blend%20Hoodie%20Long%20Sleeve%20Regular%20Fit&url=https://wardrobeclear.com/products/men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1]]
+299: [[A href=http://pinterest.com/pin/create/button/?url=https://wardrobeclear.com/products/men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1&media=http://wardrobeclear.com/cdn/shop/files/e749a6f1ac6a29b0c49a3c49d1ad5232.webp?crop=center&height=1024&v=1793937977&width=1024&description=Men's%20Cotton%20Blend%20Hoodie%20Long%20Sleeve%20Regular%20Fit]]
+300: [[A href=//tumblr.com/widgets/share/tool?canonicalUrl=https://wardrobeclear.com/products/men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1]]
+301: [[A href=https://telegram.me/share/url?url=https://wardrobeclear.com/products/men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1]]
+302: [[A href=https://wa.me/?text=Men's%20Cotton%20Blend%20Hoodie%20Long%20Sleeve%20Regular%20Fit&#x20;https://wardrobeclear.com/products/men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1]]
+303: [[A href=mailto:?subject=Men's%20Cotton%20Blend%20Hoodie%20Long%20Sleeve%20Regular%20Fit&body=https://wardrobeclear.com/products/men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1]]
+304: [[BUTTON class="hdt-share-button__copy hdt-btn hdt-btn-solid hdt-relative hdt-oh"]]
+305: Copy
+306: Estimate delivery times: 12-26 days (International), 3-6 days (United States).
+307: Return within 30 days of purchase. Duties & taxes are non-refundable.
+308: Guaranteed Safe Checkout
+309: Men's Cotton Blend Hoodie Long Sleeve Regular Fit
+310: [[FORM method="post" action="/cart/add" id="form-product-sticky15454998298857" accept-charset="UTF-8" class="hdt-sticky-atc__form hdt-flex hdt-align-center" enctype="multipart/form-data" data-gift-card-recipient="false"]]
+311: Light gray+Dark gray+Black / XS - $19.99
+312: Light gray+Dark gray+Black / S - $19.99
+313: Light gray+Dark gray+Black / M - $19.99
+314: Light gray+Dark gray+Black / L - $19.99
+315: Light gray+Dark gray+Black / XL - $19.99
+316: Light gray+Dark gray+Black / 2XL - $19.99
+317: Black+Light gray+Light blue / XS - $19.99
+318: Black+Light gray+Light blue / S - $19.99
+319: Black+Light gray+Light blue / M - $19.99
+320: Black+Light gray+Light blue / L - $19.99
+321: Black+Light gray+Light blue / XL - $19.99
+322: Black+Light gray+Light blue / 2XL - $19.99
+323: Black+Light gray+Beige / XS - $19.99
+324: Black+Light gray+Beige / S - $19.99
+325: Black+Light gray+Beige / M - $19.99
+326: Black+Light gray+Beige / L - $19.99
+327: Black+Light gray+Beige / XL - $19.99
+328: Black+Light gray+Beige / 2XL - $19.99
+329: Black+Light gray+Light Ash Gray / XS - $19.99
+330: Black+Light gray+Light Ash Gray / S - $19.99
+331: Black+Light gray+Light Ash Gray / M - $19.99
+332: Black+Light gray+Light Ash Gray / L - $19.99
+333: Black+Light gray+Light Ash Gray / XL - $19.99
+334: Black+Light gray+Light Ash Gray / 2XL - $19.99
+335: Black+Rose red+Dark gray / XS - $19.99
+336: Black+Rose red+Dark gray / S - $19.99
+337: Black+Rose red+Dark gray / M - $19.99
+338: Black+Rose red+Dark gray / L - $19.99
+339: Black+Rose red+Dark gray / XL - $19.99
+340: Black+Rose red+Dark gray / 2XL - $19.99
+341: Black+Light gray+Rose red / XS - $19.99
+342: Black+Light gray+Rose red / S - $19.99
+343: Black+Light gray+Rose red / M - $19.99
+344: Black+Light gray+Rose red / L - $19.99
+345: Black+Light gray+Rose red / XL - $19.99
+346: Black+Light gray+Rose red / 2XL - $19.99
+347: Black+Light Ash Gray+Dark gray / XS - $19.99
+348: Black+Light Ash Gray+Dark gray / S - $19.99
+349: Black+Light Ash Gray+Dark gray / M - $19.99
+350: Black+Light Ash Gray+Dark gray / L - $19.99
+351: Black+Light Ash Gray+Dark gray / XL - $19.99
+352: Black+Light Ash Gray+Dark gray / 2XL - $19.99
+353: Black+Light Gray+Cream / XS - $19.99
+354: Black+Light Gray+Cream / S - $19.99
+355: Black+Light Gray+Cream / M - $19.99
+356: Black+Light Gray+Cream / L - $19.99
+357: Black+Light Gray+Cream / XL - $19.99
+358: Black+Light Gray+Cream / 2XL - $19.99
+359: Black+Light Gray+Dark blue / XS - $19.99
+360: Black+Light Gray+Dark blue / S - $19.99
+361: Black+Light Gray+Dark blue / M - $19.99
+362: Black+Light Gray+Dark blue / L - $19.99
+363: Black+Light Gray+Dark blue / XL - $19.99
+364: Black+Light Gray+Dark blue / 2XL - $19.99
+365: Light Ash Gray+Light Gray+Beige / XS - $19.99
+366: Light Ash Gray+Light Gray+Beige / S - $19.99
+367: Light Ash Gray+Light Gray+Beige / M - $19.99
+368: Light Ash Gray+Light Gray+Beige / L - $19.99
+369: Light Ash Gray+Light Gray+Beige / XL - $19.99
+370: Light Ash Gray+Light Gray+Beige / 2XL - $19.99
+371: Light Ash Gray+Light Gray+Dark blue / XS - $19.99
+372: Light Ash Gray+Light Gray+Dark blue / S - $19.99
+373: Light Ash Gray+Light Gray+Dark blue / M - $19.99
+374: Light Ash Gray+Light Gray+Dark blue / L - $19.99
+375: Light Ash Gray+Light Gray+Dark blue / XL - $19.99
+376: Light Ash Gray+Light Gray+Dark blue / 2XL - $19.99
+377: Light Ash Gray+Light Gray+Cream / XS - $19.99
+378: Light Ash Gray+Light Gray+Cream / S - $19.99
+379: Light Ash Gray+Light Gray+Cream / M - $19.99
+380: Light Ash Gray+Light Gray+Cream / L - $19.99
+381: Light Ash Gray+Light Gray+Cream / XL - $19.99
+382: Light Ash Gray+Light Gray+Cream / 2XL - $19.99
+383: Light Ash Gray+Light Gray+Light blue / XS - $19.99
+384: Light Ash Gray+Light Gray+Light blue / S - $19.99
+385: Light Ash Gray+Light Gray+Light blue / M - $19.99
+386: Light Ash Gray+Light Gray+Light blue / L - $19.99
+387: Light Ash Gray+Light Gray+Light blue / XL - $19.99
+388: Light Ash Gray+Light Gray+Light blue / 2XL - $19.99
+389: Light Ash Gray+Light Gray+Rose red / XS - $19.99
+390: Light Ash Gray+Light Gray+Rose red / S - $19.99
+391: Light Ash Gray+Light Gray+Rose red / M - $19.99
+392: Light Ash Gray+Light Gray+Rose red / L - $19.99
+393: Light Ash Gray+Light Gray+Rose red / XL - $19.99
+394: Light Ash Gray+Light Gray+Rose red / 2XL - $19.99
+395: Light Ash Gray+Light Gray+Dark gray / XS - $19.99
+396: Light Ash Gray+Light Gray+Dark gray / S - $19.99
+397: Light Ash Gray+Light Gray+Dark gray / M - $19.99
+398: Light Ash Gray+Light Gray+Dark gray / L - $19.99
+399: Light Ash Gray+Light Gray+Dark gray / XL - $19.99
+400: Light Ash Gray+Light Gray+Dark gray / 2XL - $19.99
+401: Light Ash Gray+Light blue+Rose red / XS - $19.99
+402: Light Ash Gray+Light blue+Rose red / S - $19.99
+403: Light Ash Gray+Light blue+Rose red / M - $19.99
+404: Light Ash Gray+Light blue+Rose red / L - $19.99
+405: Light Ash Gray+Light blue+Rose red / XL - $19.99
+406: Light Ash Gray+Light blue+Rose red / 2XL - $19.99
+407: Cream+Light blue+Rose red / XS - $19.99
+408: Cream+Light blue+Rose red / S - $19.99
+409: Cream+Light blue+Rose red / M - $19.99
+410: Cream+Light blue+Rose red / L - $19.99
+411: Cream+Light blue+Rose red / XL - $19.99
+412: Cream+Light blue+Rose red / 2XL - $19.99
+413: Cream+Light gray+Rose red / XS - $19.99
+414: Cream+Light gray+Rose red / S - $19.99
+415: Cream+Light gray+Rose red / M - $19.99
+416: Cream+Light gray+Rose red / L - $19.99
+417: Cream+Light gray+Rose red / XL - $19.99
+418: Cream+Light gray+Rose red / 2XL - $19.99
+419: Cream+Light gray+Light blue / XS - $19.99
+420: Cream+Light gray+Light blue / S - $19.99
+421: Cream+Light gray+Light blue / M - $19.99
+422: Cream+Light gray+Light blue / L - $19.99
+423: Cream+Light gray+Light blue / XL - $19.99
+424: Cream+Light gray+Light blue / 2XL - $19.99
+425: Cream+Light gray+Dark blue / XS - $19.99
+426: Cream+Light gray+Dark blue / S - $19.99
+427: Cream+Light gray+Dark blue / M - $19.99
+428: Cream+Light gray+Dark blue / L - $19.99
+429: Cream+Light gray+Dark blue / XL - $19.99
+430: Cream+Light gray+Dark blue / 2XL - $19.99
+431: Cream+Light gray+Dark gray / XS - $19.99
+432: Cream+Light gray+Dark gray / S - $19.99
+433: Cream+Light gray+Dark gray / M - $19.99
+434: Cream+Light gray+Dark gray / L - $19.99
+435: Cream+Light gray+Dark gray / XL - $19.99
+436: Cream+Light gray+Dark gray / 2XL - $19.99
+437: Dark gray+Light blue+Rose red / XS - $19.99
+438: Dark gray+Light blue+Rose red / S - $19.99
+439: Dark gray+Light blue+Rose red / M - $19.99
+440: Dark gray+Light blue+Rose red / L - $19.99
+441: Dark gray+Light blue+Rose red / XL - $19.99
+442: Dark gray+Light blue+Rose red / 2XL - $19.99
+443: Quantity ( 0
+444: in cart)
+445: [[BUTTON class="hdt-quantity__button no-js-hidden disabled is--minus hdt-absolute hdt-p-0 hdt-top-0 hdt-left-0 hdt-text-start" name="minus" type="button"]]
+446: I18n Error: Missing interpolation value "product" for "Decrease quantity for {{ product }}"
+447: [[BUTTON class="hdt-quantity__button no-js-hidden is--plus hdt-absolute hdt-p-0 hdt-top-0 hdt-right-0 hdt-text-end" name="plus" type="button"]]
+448: I18n Error: Missing interpolation value "product" for "Increase quantity for {{ product }}"
+449: [[BUTTON type="submit" name="add" class="hdt-sticky-atc__submit hdt-btn hdt-oh hdt-btn-solid hdt-font-semibold hdt-relative hdt-truncate hdt-btn-loading__svg"]]
+450: Add to cart
+451: [[BUTTON aria-current="true" class="hdt-s-text hdt-relative hdt-font-semibold"]]
+452: Description
+453: [[BUTTON aria-current="" class="hdt-s-text hdt-relative hdt-font-semibold"]]
+454: Additional Information
+455: [[BUTTON aria-current="" class="hdt-s-text hdt-relative hdt-font-semibold"]]
+456: Return Policies
+457: Description
+458: About this product
+459: Highlights：
+460: •
+461: Soft cotton blend for all-day comfort.
+462: • Regular fit ensures a relaxed, stylish look.
+463: • Machine washable—easy care for busy lifestyles.
+464: • Ideal for casual outings and urban street style.
+465: • Durable construction withstands everyday wear.
+466: Details：
+467: Dangerous Goods Or Hazardous Materials
+468: No
+469: Clothing Length
+470: Long
+471: Sleeve Length
+472: Long Sleeve
+473: Washing Instructions
+474: Machine Washable
+475: Top Length
+476: Medium
+477: Weaving Method
+478: Woven
+479: Men's Hoodie Overview 📌
+480: This men's hoodie is crafted from a cotton blend, ensuring softness and breathability. It features long sleeves and a regular fit, making it perfect for everyday wear. The hoodie is durable and machine washable, offering convenience for casual outings. Ideal for urban street wear, it combines comfort with style.
+481: Key Features 🌟
+482: ·Material: 50% cotton, 50% polyester fiber,Fabric weight 280g
+483: ·Fit: Regular fit for comfortable wear.
+484: ·Care: Machine washable for easy maintenance.
+485: ·Usage: Suitable for casual outings and urban street wear.
+486: Versatility and Comfort 🛍️
+487: This hoodie is versatile, suitable for various casual occasions. Its long sleeves and regular fit provide comfort throughout the day. The cotton blend ensures breathability, making it a great choice for everyday wear. Perfect for urban street wear, it adds a stylish touch to your outfit.
+488: Introduction
+489: Looking for the perfect hoodie to elevate your casual wardrobe? This men's cotton blend pullover is your go-to for everyday comfort! With its soft and breathable fabric, you'll feel great whether you're lounging at home or out on the town. The regular fit offers a relaxed look that pairs perfectly with jeans or joggers, making it versatile for any occasion. Plus, it's machine washable, so you can easily keep it fresh and clean without any hassle. You'll love the structured hood that maintains its shape, and the reinforced pocket edges add extra durability for your essentials. Whether you're hitting the streets or just hanging out, this hoodie brings together style and functionality. Grab yours today and experience the comfort for yourself!
+490: Question and answer
+491: Q:Is this hoodie machine washable?
+492: A: Yes, it's machine washable for easy maintenance!
+493: Q: What occasions is this hoodie suitable for?
+494: A: Perfect for casual outings and urban street wear.
+495: Color:
+496: Light gray+Dark gray+Black, Black+Light gray+Light blue, Black+Light gray+Beige, Black+Light gray+Light Ash Gray, Black+Rose red+Dark gray, Black+Light gray+Rose red, Black+Light Ash Gray+Dark gray, Black+Light Gray+Cream, Black+Light Gray+Dark blue, Light Ash Gray+Light Gray+Beige, Light Ash Gray+Light Gray+Dark blue, Light Ash Gray+Light Gray+Cream, Light Ash Gray+Light Gray+Light blue, Light Ash Gray+Light Gray+Rose red, Light Ash Gray+Light Gray+Dark gray, Light Ash Gray+Light blue+Rose red, Cream+Light blue+Rose red, Cream+Light gray+Rose red, Cream+Light gray+Light blue, Cream+Light gray+Dark blue, Cream+Light gray+Dark gray, Dark gray+Light blue+Rose red
+497: Size:
+498: XS, S, M, L, XL, 2XL
+499: WardrobeClear is a brand operated by Winway International Trade Co., Limited. In this policy, "we", "us" and "our" refer to WardrobeClear as operated by Winway International Trade Co., Limited. This policy applies to all orders placed on this website.
+500: This Privacy Policy explains what personal data we collect, how we use it, how we share it, and the rights you have over it.
+501: Contents
+502: [[A href=#data-we-collect]]
+503: 1. Data We Collect
+504: [[A href=#how-we-use-your-data]]
+505: 2. How We Use Your Data
+506: [[A href=#how-we-share-your-data]]
+507: 3. How We Share Your Data
+508: [[A href=#cookies]]
+509: 4. Cookies
+510: [[A href=#your-rights]]
+511: 5. Your Rights
+512: [[A href=#data-retention]]
+513: 6. Data Retention
+514: [[A href=#contact]]
+515: 7. Contact
+516: 1. Data We Collect
+517: We collect the following categories of personal data:
+518: Data you give us: your name, email address, shipping and billing address, telephone number, order details and payment confirmation, and any information you send to our customer support team.
+519: Data collected automatically: your IP address, device type and unique identifier, operating system, browser type, pages viewed, and other usage and diagnostic information.
+520: Cookies and similar technologies: identifiers and preferences stored on your browser or device, as described in section 4.
+521: 2. How We Use Your Data
+522: We use personal data to:
+523: process and deliver your orders, including payment processing and shipping;
+524: communicate with you about your orders and respond to your enquiries;
+525: provide customer support and handle returns and refunds;
+526: prevent fraud, verify transactions and keep our website secure;
+527: improve our website, products and services;
+528: send marketing communications where you have given your consent, which you may withdraw at any time;
+529: comply with our legal obligations and enforce our terms and policies.
+530: 3. How We Share Your Data
+531: We share personal data only where necessary to provide our products and services, and never sell it. We may share it with:
+532: service providers that process payments, ship orders, deliver emails, host our website and provide analytics;
+533: professional advisers and authorities where required by law or to protect our rights;
+534: a buyer or successor in connection with a merger, acquisition or sale of our business.
+535: These recipients are required to protect your personal data and to use it only for the purposes for which it was shared. Some of them may process data outside your country of residence; in that case we take reasonable steps to ensure your data remains protected.
+536: 4. Cookies
+537: Cookies are small text files stored on your browser or device. We use them to keep your cart and preferences working, understand how visitors use our website, and measure and improve our advertising. You can disable or delete cookies in your browser settings; some parts of the website may not work properly if you do.
+538: 5. Your Rights
+539: Subject to applicable law, including the GDPR where it applies, you have the right to:
+540: access the personal data we hold about you and receive a copy of it;
+541: correct inaccurate or incomplete personal data;
+542: request deletion of your personal data;
+543: restrict or object to our processing of your personal data;
+544: receive your personal data in a structured, commonly used and machine-readable format;
+545: withdraw any consent you have given at any time.
+546: You may also lodge a complaint with the competent data protection authority. To exercise your rights, email
+547: [[A href=mailto:support@wardrobeclear.com]]
+548: support@wardrobeclear.com . We may ask you to confirm your identity before responding, and we will respond within a reasonable timeframe and in any event within 30 days.
+549: 6. Data Retention
+550: We retain personal data for as long as necessary to fulfil the purposes described in this Privacy Policy, including any legal, tax or accounting requirements, and then delete or anonymise it.
+551: 7. Contact
+552: If you have any questions about this Privacy Policy or how we handle your personal data, email
+553: [[A href=mailto:support@wardrobeclear.com]]
+554: support@wardrobeclear.com . We reply within 1 business day on weekdays.
+555: If you have any questions or require further assistance, please contact us:
+556: Mon – Fri : 09:00 AM-18:00 PM
+557: Weekend : 09:00 AM-17:00 PM
+558: Email Us：support@wardrobeclear.com
+559: [[A href=/pages/contact-us]]
+560: Get direction
+561: HELP
+562: [[A href=/pages/about-us]]
+563: About Us
+564: [[A href=/pages/terms-of-service]]
+565: Terms of Service
+566: [[A href=/pages/contact-us]]
+567: Contact Us
+568: [[A href=/pages/return-policy]]
+569: Return Policy
+570: [[A href=/pages/shipping-policy]]
+571: Shipping Policy
+572: [[A href=/pages/privacy-policy]]
+573: Privacy Policy
+574: [[A href=/pages/intellectual-property-rights]]
+575: Intellectual Property Rights
+576: Sign Up for Email
+577: Sign up to get first dibs on new arrivals, sales, exclusive content, events and more!
+578: [[FORM method="post" action="/contact#hdt-form-sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-newsletter-1" id="hdt-form-sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-newsletter-1" accept-charset="UTF-8" class="hdt-pr hdt-z-100 hdt-newsletter__form" data-form-mail-agree="" data-id="sections--28395280072937__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43"]]
+579: [[BUTTON data-agreeMail-btn type="submit" class="hdt-w-100 hdt-newsletter__submit hdt-truncate hdt-btn-loading__svg hdt-flex hdt-align-center hdt-btn hdt-btn-solid hdt-b]]
+580: Subscribe
+581: © 2026 WardrobeClear. All rights reserved. Powered by Shopify.
+582: Winway International Trade Co., Limited
+583: [[BUTTON part="outside-close-button" aria-label="Close"]]
+584: [[BUTTON part="close-button" aria-label="Close"]]
+585: [[BUTTON part="close-button" aria-label="Close"]]
+586: [[BUTTON part="outside-close-button" aria-label="Close"]]
+587: [[BUTTON part="close-button" aria-label="Close"]]
+588: [[A href=#MainContent]]
+589: Skip to content
+590: Shopping cart
+591: Your cart is empty
+592: You may check out all the available products and buy some in the shop
+593: [[A href=/collections/all]]
+594: Return to shop
+595: [[FORM will-change-cart action="/cart" id="CartDrawer-Form" method="POST"]]
+596: [[A href=/collections/all]]
+597: Shop
+598: [[A href=/search/?view=wishlist]]
+599: 0
+600: Wishlist
+601: [[A href=/cart]]
+602: 0
+603: Cart
+604: [[A href=/account]]
+605: Account
+606: [[A href=/search]]
+607: Search
+608: Compare Products
+609: [[A href=/search/?view=compare]]
+610: Compare
+611: Clear All
+612: Choosing a selection results in a full page refresh.
+613: Opens in a new tab.
+614: Opens external website.
+615: Opens external website in a new window.
+616: Search our site
+617: [[FORM data-frm-search action="/search" method="get" class="hdt-mini-search__frm hdt-pr" role="search"]]
+618: [[BUTTON data-submit-search class="hdt-hidden hdt-mini-search__submit" type="submit"]]
+619: Reset your password
+620: [[FORM method="post" action="/account/recover" id="recover-customer-password-modal-0" accept-charset="UTF-8"]]
+621: We will send you an email to reset your password
+622: Email *
+623: [[A href=#login-modal]]
+624: Cancel
+625: [[BUTTON class="hdt-inline-flex hdt-align-center hdt-justify-center hdt-relative hdt-btn hdt-oh hdt-btn-solid hdt-font-semibold"]]
+626: Reset password
+627: Log in
+628: [[FORM method="post" action="/account/login" id="customer-login-modal-0" accept-charset="UTF-8" data-login-with-shop-sign-in="true" novalidate="novalidate"]]
+629: Email *
+630: Password *
+631: [[A href=#recover-modal]]
+632: Forgot your password?
+633: [[BUTTON class="hdt-login-form__submit hdt-inline-flex hdt-align-center hdt-justify-center hdt-relative hdt-btn hdt-oh hdt-btn-solid hdt-font-semibold"]]
+634: Log in
+635: [[A href=https://shopify.com/85252604137/account?locale=en&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ4aGo4cGctaXIubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk1MjkzMjM0LCJuYmYiOjE3OTQ2ODg0MzR9.qzxYnmLWOye6iDQM4eA75Fp0WUKuw8mYlp3yD1aOEnw]]
+636: New customer? Create your account
+637: Register
+638: [[FORM method="post" action="/account" id="create-customer-modal-0" accept-charset="UTF-8" data-login-with-shop-sign-up="true" novalidate="novalidate"]]
+639: First name
+640: Last name
+641: Email *
+642: Password *
+643: [[BUTTON class="hdt-login-form__submit hdt-inline-flex hdt-align-center hdt-justify-center hdt-relative hdt-btn hdt-oh hdt-btn-solid hdt-font-semibold"]]
+644: Register
+645: [[A href=https://wardrobeclear.com/customer_authentication/redirect?locale=en&region_country=US]]
+646: Already have an account? Log in here

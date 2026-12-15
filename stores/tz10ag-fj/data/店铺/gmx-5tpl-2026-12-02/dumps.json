@@ -1,0 +1,134 @@
+[
+ {
+  "tag": "curtain",
+  "file": "templates/product.1to1-curtain.json",
+  "size": 9134,
+  "checksum": "380b3e9316cee3159a9d91b41ada54d7",
+  "hits": [
+   {
+    "id": "custom_liquid_promoBar",
+    "type": "_custom-liquid",
+    "len": 820,
+    "fetchJs": false
+   },
+   {
+    "id": "custom_liquid_priceLine",
+    "type": "_custom-liquid",
+    "len": 2884,
+    "fetchJs": true
+   }
+  ]
+ },
+ {
+  "tag": "glow",
+  "file": "templates/product.1to1-glow.json",
+  "size": 8967,
+  "checksum": "48465a48026d743c793497be269bd684",
+  "hits": [
+   {
+    "id": "custom_liquid_promoBar",
+    "type": "_custom-liquid",
+    "len": 820,
+    "fetchJs": false
+   },
+   {
+    "id": "custom_liquid_priceLine",
+    "type": "_custom-liquid",
+    "len": 2719,
+    "fetchJs": true
+   }
+  ]
+ },
+ {
+  "tag": "motor",
+  "file": "templates/product.1to1-motor.json",
+  "size": 24071,
+  "checksum": "dab3ffc5d0c603d0c957e6d922911205",
+  "hits": [
+   {
+    "id": "custom_liquid_promoBar",
+    "type": "_custom-liquid",
+    "len": 820,
+    "fetchJs": false
+   },
+   {
+    "id": "custom_liquid_priceLine",
+    "type": "_custom-liquid",
+    "len": 2626,
+    "fetchJs": true
+   },
+   {
+    "id": "custom_liquid_bundle",
+    "type": "_custom-liquid",
+    "len": 6445,
+    "fetchJs": false
+   },
+   {
+    "id": "custom_liquid_oil",
+    "type": "_custom-liquid",
+    "len": 6167,
+    "fetchJs": true
+   }
+  ]
+ },
+ {
+  "tag": "proj",
+  "file": "templates/product.1to1-proj.json",
+  "size": 8608,
+  "checksum": "e863833323a82cf0a49d1d2c3714e478",
+  "hits": [
+   {
+    "id": "custom_liquid_promoBar",
+    "type": "_custom-liquid",
+    "len": 820,
+    "fetchJs": false
+   },
+   {
+    "id": "custom_liquid_priceLine",
+    "type": "_custom-liquid",
+    "len": 2369,
+    "fetchJs": true
+   }
+  ]
+ },
+ {
+  "tag": "xmas",
+  "file": "templates/product.1to1-xmas.json",
+  "size": 9013,
+  "checksum": "eccbbe05846f4937e876a35a781079fa",
+  "hits": [
+   {
+    "id": "custom_liquid_promoBar",
+    "type": "_custom-liquid",
+    "len": 820,
+    "fetchJs": false
+   },
+   {
+    "id": "custom_liquid_priceLine",
+    "type": "_custom-liquid",
+    "len": 2763,
+    "fetchJs": true
+   }
+  ]
+ },
+ {
+  "tag": "cam",
+  "file": "templates/product.1to1-cam.json",
+  "size": 38391,
+  "checksum": "d6539ebb173666942faed1f393ad2f35",
+  "hits": [
+   {
+    "id": "custom_liquid_priceLine",
+    "type": "_custom-liquid",
+    "len": 3005,
+    "fetchJs": true
+   },
+   {
+    "id": "gmx-reviews",
+    "type": "custom-liquid",
+    "len": 20590,
+    "fetchJs": false
+   }
+  ]
+ }
+]

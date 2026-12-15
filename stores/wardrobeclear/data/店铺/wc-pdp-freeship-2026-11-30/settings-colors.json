@@ -1,0 +1,283 @@
+{
+ "free_shipping_amount": 30,
+ "keys": {
+  "color_scheme_dialog": "scheme-1",
+  "color_background": "#ffffff",
+  "color_focus": "#d53a3d",
+  "button_radius": 3,
+  "color_shape": "square",
+  "color_style": "style-2",
+  "color_event": "hover",
+  "enable_color_limit": true,
+  "predictive_search_enabled": true,
+  "predictive_search_show_vendor": false,
+  "predictive_search_show_price": true,
+  "color_accent": "#db1215",
+  "buttons_border_thickness": 1,
+  "buttons_border_opacity": 100,
+  "buttons_radius": 0,
+  "buttons_shadow_opacity": 0,
+  "buttons_shadow_horizontal_offset": 0,
+  "buttons_shadow_vertical_offset": 4,
+  "buttons_shadow_blur": 5,
+  "card_color_scheme": "background-2",
+  "collection_card_color_scheme": "background-2",
+  "blog_card_color_scheme": "background-2",
+  "sale_badge_color_scheme": "accent-2",
+  "sold_out_badge_color_scheme": "inverse",
+  "color_schemes": {
+   "scheme-1": {
+    "settings": {
+     "text": "#111111",
+     "text2": "#5A5A5A",
+     "background": "#ffffff",
+     "background_gradient": "",
+     "background2": "#f2f2f2",
+     "button": "#000000",
+     "button_label": "#ffffff",
+     "button_border": "#000000",
+     "secondary_button_label": "#000000",
+     "accent_color": "#db1215",
+     "line_border": "#e6e6e6",
+     "overlay": "#000000",
+     "pr_text": "#000000",
+     "price": "#000000",
+     "sale_price": "#db1215",
+     "input_primary": "#ffffff",
+     "input_secondary": "#909090"
+    }
+   },
+   "scheme-2": {
+    "settings": {
+     "text": "#111111",
+     "text2": "#5A5A5A",
+     "background": "#ffffff",
+     "background_gradient": "",
+     "background2": "#ffffff",
+     "button": "#ffffff",
+     "button_label": "#000000",
+     "button_border": "#e6e6e6",
+     "secondary_button_label": "#000000",
+     "accent_color": "#db1215",
+     "line_border": "#e6e6e6",
+     "overlay": "#000000",
+     "pr_text": "#000000",
+     "price": "#000000",
+     "sale_price": "#db1215",
+     "input_primary": "#ffffff",
+     "input_secondary": "#000000"
+    }
+   },
+   "scheme-3": {
+    "settings": {
+     "text": "#111111",
+     "text2": "#000000",
+     "background": "#ffffff",
+     "background_gradient": "",
+     "background2": "#ffffff",
+     "button": "#f2f2f2",
+     "button_label": "#000000",
+     "button_border": "#f2f2f2",
+     "secondary_button_label": "#000000",
+     "accent_color": "#db1215",
+     "line_border": "#e6e6e6",
+     "overlay": "#000000",
+     "pr_text": "#000000",
+     "price": "#000000",
+     "sale_price": "#db1215",
+     "input_primary": "#ffffff",
+     "input_secondary": "#000000"
+    }
+   },
+   "scheme-4": {
+    "settings": {
+     "text": "#111111",
+     "text2": "#5A5A5A",
+     "background": "#f5f5f5",
+     "background_gradient": "",
+     "background2": "#ffffff",
+     "button": "#000000",
+     "button_label": "#ffffff",
+     "button_border": "#000000",
+     "secondary_button_label": "#000000",
+     "accent_color": "#db1215",
+     "line_border": "#e6e6e6",
+     "overlay": "#000000",
+     "pr_text": "#000000",
+     "price": "#000000",
+     "sale_price": "#db1215",
+     "input_primary": "#ffffff",
+     "input_secondary": "#909090"
+    }
+   },
+   "scheme-5": {
+    "settings": {
+     "text": "#111111",
+     "text2": "#45535e",
+     "background": "#fbf7f0",
+     "background_gradient": "",
+     "background2": "#fbf7f0",
+     "button": "#000000",
+     "button_label": "#ffffff",
+     "button_border": "#000000",
+     "secondary_button_label": "#000000",
+     "accent_color": "#db1215",
+     "line_border": "#000000",
+     "overlay": "#000000",
+     "pr_text": "#000000",
+     "price": "#000000",
+     "sale_price": "#db1215",
+     "input_primary": "#ffffff",
+     "input_secondary": "#686868"
+    }
+   },
+   "scheme-67a7ca9f-3333-4245-b79f-2e9849d7e615": {
+    "settings": {
+     "text": "#ffffff",
+     "text2": "#e7e7e7",
+     "background": "#000000",
+     "background_gradient": "",
+     "background2": "#444444",
+     "button": "#ffffff",
+     "button_label": "#000000",
+     "button_border": "#ffffff",
+     "secondary_button_label": "#ffffff",
+     "accent_color": "#db1215",
+     "line_border": "#444444",
+     "overlay": "#000000",
+     "pr_text": "#ffffff",
+     "price": "#ffffff",
+     "sale_price": "#db1215",
+     "input_primary": "#ffffff",
+     "input_secondary": "#909090"
+    }
+   },
+   "scheme-4f7d5921-8567-40ac-8211-ef87792674d6": {
+    "settings": {
+     "text": "#111111",
+     "text2": "#5A5A5A",
+     "background": "#fcffb2",
+     "background_gradient": "",
+     "background2": "#ffffff",
+     "button": "#000000",
+     "button_label": "#ffffff",
+     "button_border": "#000000",
+     "secondary_button_label": "#000000",
+     "accent_color": "#db1215",
+     "line_border": "#e6e6e6",
+     "overlay": "#ffffff",
+     "pr_text": "#000000",
+     "price": "#000000",
+     "sale_price": "#db1215",
+     "input_primary": "#ffffff",
+     "input_secondary": "#909090"
+    }
+   },
+   "scheme-4f7d5921-8567-40ac-8211-ef87792674d3": {
+    "settings": {
+     "text": "#111111",
+     "text2": "#ffffff",
+     "background": "#ffffff",
+     "background_gradient": "",
+     "background2": "#f2f2f2",
+     "button": "#db1215",
+     "button_label": "#ffffff",
+     "button_border": "#db1215",
+     "secondary_button_label": "#000000",
+     "accent_color": "#db1215",
+     "line_border": "#e6e6e6",
+     "overlay": "#000000",
+     "pr_text": "#000000",
+     "price": "#000000",
+     "sale_price": "#db1215",
+     "input_primary": "#ffffff",
+     "input_secondary": "#909090"
+    }
+   },
+   "scheme-0b3511d3-ef41-4e37-b0eb-42ef14af208b": {
+    "settings": {
+     "text": "#ffffff",
+     "text2": "#5A5A5A",
+     "background": "#c38361",
+     "background_gradient": "",
+     "background2": "#ffffff",
+     "button": "#ffffff",
+     "button_label": "#000000",
+     "button_border": "#efefef",
+     "secondary_button_label": "#000000",
+     "accent_color": "#db1215",
+     "line_border": "#e6e6e6",
+     "overlay": "#000000",
+     "pr_text": "#000000",
+     "price": "#000000",
+     "sale_price": "#db1215",
+     "input_primary": "#ffffff",
+     "input_secondary": "#909090"
+    }
+   },
+   "scheme-672bceb9-5154-411c-8f06-538dd1640832": {
+    "settings": {
+     "text": "#ffffff",
+     "text2": "#ffffff",
+     "background": "#000000",
+     "background_gradient": "",
+     "background2": "#f2f2f2",
+     "button": "#ffffff",
+     "button_label": "#000000",
+     "button_border": "#ffffff",
+     "secondary_button_label": "#000000",
+     "accent_color": "#db1215",
+     "line_border": "#e6e6e6",
+     "overlay": "#000000",
+     "pr_text": "#000000",
+     "price": "#000000",
+     "sale_price": "#db1215",
+     "input_primary": "#ffffff",
+     "input_secondary": "#909090"
+    }
+   },
+   "scheme-00a29035-eaa1-46e8-96a5-c2a7eb39a431": {
+    "settings": {
+     "text": "#111111",
+     "text2": "#5A5A5A",
+     "background": "#ffffff",
+     "background_gradient": "",
+     "background2": "#f2f2f2",
+     "button": "#000000",
+     "button_label": "#ffffff",
+     "button_border": "#000000",
+     "secondary_button_label": "#000000",
+     "accent_color": "#db1215",
+     "line_border": "#e6e6e6",
+     "overlay": "#000000",
+     "pr_text": "#000000",
+     "price": "#000000",
+     "sale_price": "#db1215",
+     "input_primary": "#ffffff",
+     "input_secondary": "#909090"
+    }
+   },
+   "scheme-edc2b340-d732-4ec8-a819-105f5a05ffd6": {
+    "settings": {
+     "text": "#ffffff",
+     "text2": "#5A5A5A",
+     "background": "#ffffff",
+     "background_gradient": "",
+     "background2": "#f2f2f2",
+     "button": "#000000",
+     "button_label": "#ffffff",
+     "button_border": "#000000",
+     "secondary_button_label": "#000000",
+     "accent_color": "#db1215",
+     "line_border": "#e6e6e6",
+     "overlay": "#000000",
+     "pr_text": "#000000",
+     "price": "#000000",
+     "sale_price": "#db1215",
+     "input_primary": "#ffffff",
+     "input_secondary": "#909090"
+    }
+   }
+  }
+ }
+}

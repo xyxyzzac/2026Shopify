@@ -1,0 +1,40 @@
+{
+  "upsertedThemeFiles": [
+    {
+      "filename": "assets/ops-cro.css"
+    },
+    {
+      "filename": "assets/ops-cro.js"
+    },
+    {
+      "filename": "templates/product.-2.json"
+    },
+    {
+      "filename": "config/settings_data.json"
+    },
+    {
+      "filename": "sections/main-product.liquid"
+    },
+    {
+      "filename": "sections/heading-collection.liquid"
+    },
+    {
+      "filename": "sections/ops-reviews.liquid"
+    },
+    {
+      "filename": "sections/ops-cart-recs.liquid"
+    }
+  ],
+  "userErrors": [
+    {
+      "filename": "templates/product.json",
+      "code": "FILE_VALIDATION_ERROR",
+      "message": "Section type 'ops-reviews' does not refer to an existing section file"
+    },
+    {
+      "filename": "templates/cart.json",
+      "code": "FILE_VALIDATION_ERROR",
+      "message": "Section type 'ops-cart-recs' does not refer to an existing section file"
+    }
+  ]
+}

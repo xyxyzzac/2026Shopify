@@ -1,0 +1,65 @@
+{
+ "item": "A2",
+ "mode": "dry",
+ "rule": "只删渲染图标串 discover,klarna；schema 可选项与页面文案不动",
+ "shops": {
+  "glomyx": {
+   "per": {
+    "sections/footer-group.json": {
+     "before": 1,
+     "expect": 1,
+     "klarnaTotalBefore": 1
+    },
+    "templates/cart.json": {
+     "before": 1,
+     "expect": 1,
+     "klarnaTotalBefore": 1
+    },
+    "templates/index.json": {
+     "before": 2,
+     "expect": 2,
+     "klarnaTotalBefore": 2
+    },
+    "templates/product.json": {
+     "before": 1,
+     "expect": 1,
+     "klarnaTotalBefore": 1
+    }
+   },
+   "totalKlarnaBefore": 5,
+   "pending": true
+  },
+  "wc": {
+   "per": {
+    "sections/footer-group.json": {
+     "before": 1,
+     "expect": 1,
+     "klarnaTotalBefore": 1
+    },
+    "templates/cart.json": {
+     "before": 1,
+     "expect": 1,
+     "klarnaTotalBefore": 1
+    },
+    "templates/index.json": {
+     "before": 2,
+     "expect": 2,
+     "klarnaTotalBefore": 2
+    },
+    "templates/product.json": {
+     "before": 1,
+     "expect": 1,
+     "klarnaTotalBefore": 1
+    },
+    "templates/product.-2.json": {
+     "before": 1,
+     "expect": 1,
+     "klarnaTotalBefore": 1
+    }
+   },
+   "totalKlarnaBefore": 6,
+   "pending": true
+  }
+ },
+ "errors": []
+}

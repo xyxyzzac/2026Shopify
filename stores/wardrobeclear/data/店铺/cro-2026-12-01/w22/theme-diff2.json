@@ -1,0 +1,80 @@
+{
+  "copy": "190861705449",
+  "main": "190849974505",
+  "counts": {
+    "copy": 462,
+    "main": 458,
+    "total": 462
+  },
+  "onlyCopy": [
+    "assets/ops-cro.css",
+    "assets/ops-cro.js",
+    "sections/ops-cart-recs.liquid",
+    "sections/ops-reviews.liquid"
+  ],
+  "onlyMain": [],
+  "changed": [
+    "config/settings_data.json",
+    "sections/heading-collection.liquid",
+    "sections/main-product.liquid",
+    "templates/cart.json",
+    "templates/product.-2.json",
+    "templates/product.json"
+  ],
+  "rows": [
+    {
+      "key": "config/settings_data.json",
+      "reason": "size",
+      "copySize": 18265,
+      "mainSize": 18242,
+      "copySha": "255cda108594335875f37a8dad092bdf4e7bec90fb7838169218cbb9deb24c1b",
+      "mainSha": "9ce686b094a4ce9417e23962b0f9b392299e5152e1eaac8ed5e93cd9c758cb93",
+      "same": false
+    },
+    {
+      "key": "sections/heading-collection.liquid",
+      "reason": "size",
+      "copySize": 13286,
+      "mainSize": 13113,
+      "copySha": "c07f62ac8299a53519b5a24b6df184ad946a218c75b2fd2e7ea43d7995ab0773",
+      "mainSha": "d4134bacb82a307c046c06b31eb5856f95a560b103c83855a0db379c5b66adc8",
+      "same": false
+    },
+    {
+      "key": "sections/main-product.liquid",
+      "reason": "size",
+      "copySize": 10363,
+      "mainSize": 10086,
+      "copySha": "94558dc3557d42b75ac51356ddd73eadfa3cdb6c9d7fe5992d8e6e3e9099e99a",
+      "mainSha": "8796b318b127d64ce49f11c20d65ba1df1aae2a26bcf6bcd48e88fd6ed3a6bdc",
+      "same": false
+    },
+    {
+      "key": "templates/cart.json",
+      "reason": "size",
+      "copySize": 8335,
+      "mainSize": 8232,
+      "copySha": "defb6b98b61966a8b03486e2b123134ba399a7cde02667098746ed88a279ca4c",
+      "mainSha": "86eca83ad97b319734e6363fb233f063d2b9ded3a55463995d19861fbf293b81",
+      "same": false
+    },
+    {
+      "key": "templates/product.-2.json",
+      "reason": "size",
+      "copySize": 28108,
+      "mainSize": 35485,
+      "copySha": "ccc2a8eb9d11d5fa130fd85ba2e43e4585bdaa51bb185bbef310838be4dd87b9",
+      "mainSha": "35b7384f22bb2ef43276e44374c584a1272a22ff80e092935d1fcd042b83872b",
+      "same": false
+    },
+    {
+      "key": "templates/product.json",
+      "reason": "size",
+      "copySize": 33810,
+      "mainSize": 41187,
+      "copySha": "31a69bd528945f257986b94b2bdd722ad98b4e49c99f6d1ba08d3d48e36f0ecb",
+      "mainSha": "d1871ef0af6e9204e4ab607557dab61c12f13cdd5794394ba9058255b78d2f0b",
+      "same": false
+    }
+  ]
+}

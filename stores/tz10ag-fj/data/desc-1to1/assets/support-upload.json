@@ -1,0 +1,16 @@
+{
+ "emma-720.jpg": {
+  "id": "gid://shopify/MediaImage/47398592544856",
+  "bytes": 84655,
+  "cdn": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/emma-720.jpg?v=1795805421",
+  "w": 720,
+  "h": 720
+ },
+ "lucas-720.jpg": {
+  "id": "gid://shopify/MediaImage/47398592610392",
+  "bytes": 76195,
+  "cdn": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/lucas-720.jpg?v=1795805423",
+  "w": 720,
+  "h": 720
+ }
+}

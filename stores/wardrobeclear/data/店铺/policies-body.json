@@ -1,0 +1,61 @@
+{
+ "errors": [
+  {
+   "message": "Field 'shippingPolicy' doesn't exist on type 'Shop'",
+   "locations": [
+    {
+     "line": 1,
+     "column": 7
+    }
+   ],
+   "path": [
+    "query",
+    "shop",
+    "shippingPolicy"
+   ],
+   "extensions": {
+    "code": "undefinedField",
+    "typeName": "Shop",
+    "fieldName": "shippingPolicy"
+   }
+  },
+  {
+   "message": "Field 'refundPolicy' doesn't exist on type 'Shop'",
+   "locations": [
+    {
+     "line": 1,
+     "column": 28
+    }
+   ],
+   "path": [
+    "query",
+    "shop",
+    "refundPolicy"
+   ],
+   "extensions": {
+    "code": "undefinedField",
+    "typeName": "Shop",
+    "fieldName": "refundPolicy"
+   }
+  },
+  {
+   "message": "Field 'privacyPolicy' doesn't exist on type 'Shop'",
+   "locations": [
+    {
+     "line": 1,
+     "column": 47
+    }
+   ],
+   "path": [
+    "query",
+    "shop",
+    "privacyPolicy"
+   ],
+   "extensions": {
+    "code": "undefinedField",
+    "typeName": "Shop",
+    "fieldName": "privacyPolicy"
+   }
+  }
+ ]
+}

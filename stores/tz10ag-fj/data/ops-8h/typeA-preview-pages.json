@@ -1,0 +1,45 @@
+{
+ "note": "本轮未能渲染三个 1:1 商品页：glomyx.com/products/* 对本机 IP 连续 429；副本为 UNPUBLISHED，匿名 ?preview_theme_id= 也不渲染。下列为失败记录，不作验收证据。",
+ "checkedAt": "2026-11-28T09:49:21.704Z",
+ "attempts": [
+  {
+   "host": "glomyx.com",
+   "path": "/products/<handle>?preview_theme_id=189088039000",
+   "status": 429,
+   "bytes": 1568,
+   "result": "rate limited"
+  },
+  {
+   "host": "tz10ag-fj.myshopify.com",
+   "path": "/products/christmas?preview_theme_id=189088039000",
+   "status": 429,
+   "bytes": 18,
+   "result": "rate limited"
+  },
+  {
+   "host": "glomyx.com",
+   "path": "/collections/all/products/christmas?preview_theme_id=189088039000",
+   "status": 429,
+   "bytes": 1568,
+   "result": "rate limited"
+  },
+  {
+   "host": "r.jina.ai",
+   "path": "https://r.jina.ai/https://glomyx.com/products/...",
+   "status": -1,
+   "bytes": 16,
+   "result": "fetch failed（外网仅放行店铺域名）"
+  }
+ ],
+ "control": {
+  "url": "https://glomyx.com/",
+  "status": 200,
+  "bytes": 237071,
+  "note": "同刻首页 200，说明不是整站封禁，而是 /products/ 端点限流"
+ },
+ "substituteEvidence": [
+  "stores/tz10ag-fj/data/ops-8h/typeA-theme-diff-main-vs-copy.json",
+  "stores/tz10ag-fj/data/ops-8h/typeA-template-markers.json",
+  "stores/tz10ag-fj/data/ops-8h/typeA-settings-readback.json"
+ ]
+}

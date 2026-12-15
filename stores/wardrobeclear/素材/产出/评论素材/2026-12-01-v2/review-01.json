@@ -1,0 +1,49 @@
+{
+  "review_id": "review-01",
+  "version": "v2",
+  "product_handle": "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+  "product_id": "15454997283049",
+  "name": "Daniel R.",
+  "avatar": "stores/wardrobeclear/素材/产出/评论素材/2026-12-01-v2/avatars/avatar-01.jpg",
+  "avatar_file": "avatars/avatar-01.jpg",
+  "avatar_source": {
+    "provider": "flickr",
+    "landing_url": "https://www.flickr.com/photos/37996646802@N01/7403767568",
+    "image_url": "https://live.staticflickr.com/5458/7403767568_0e006cabd9_b.jpg",
+    "creator": "cogdogblog",
+    "license": "CC0 1.0 (Public Domain Dedication)",
+    "attribution_required": false,
+    "model_release": "none"
+  },
+  "rating": 5,
+  "text": "Bought the 4-pack for winter runs. Soft, wide leg, and the drawstring keeps them up. Phone fits in the pocket with no bouncing.",
+  "word_count": 23,
+  "sentence_count": 3,
+  "images": [
+    "stores/wardrobeclear/素材/产出/评论素材/2026-12-01-v2/images/review-01-img.jpg"
+  ],
+  "images_file": [
+    "images/review-01-img.jpg"
+  ],
+  "image_source": {
+    "type": "ai_generated",
+    "subtype": "flat_lay",
+    "generated_by": "easytec-img/nx-gpt-image-2.5-sunburst",
+    "requested_size": "1024x1024",
+    "delivered_size": "1024x1024",
+    "generated_at": "2026-12-01 03:00:04",
+    "prompt": "Casual phone snapshot, top-down, two pairs of black wide-leg straight sweatpants with drawstring waist and side pockets laid flat on light wood floor, one pair slightly crumpled, white sneakers and a coffee mug at the edge of frame, soft afternoon window light, slight shadow, mild blur, unfiltered, no text, no logos.",
+    "prompt_words": 51,
+    "colorway": "Black + Black",
+    "colorway_fact_ref": "产品事实库 :56 `Light gray + light gray + black + black`",
+    "disclosure": "AI 生成图，非真实买家拍摄；上线需按平台规则标注或不用于宣称真实评价（董事长已选定方案 4）。"
+  },
+  "colorway_in_text": "grey",
+  "fact_basis": [
+    "一单 4 条 = 事实库 :13",
+    "soft / wide-leg / straight / drawstring / breathable / machine washable / pockets = 事实库 :92-95",
+    "篮球/跑步/健身 = 事实库 :95",
+    "配色（事实库原名）= 产品事实库 :56 `Light gray + light gray + black + black`，图中可见 Black + Black"
+  ],
+  "created": "2026-12-01"
+}

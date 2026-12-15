@@ -1,0 +1,41 @@
+{
+ "status": "complete",
+ "docH": 15416,
+ "scrollW": 1440,
+ "innerW": 1440,
+ "h2": [
+  "Make Your Home Holiday Ready",
+  "Smart LED Curtain Lights 1M, 2M & 3M",
+  "Holiday magic for your home.",
+  "From Simple Setup to Holiday Magic",
+  "See Lights In Action",
+  "Magical balcony displays for your home",
+  "Make your balcony a bright holiday wonderland for the whole family",
+  "One Set. So Many Christmas Moments.",
+  "Why Customers Choose This Festive Display",
+  "What People Are Saying",
+  "Create Christmas Magic at Home"
+ ],
+ "h3n": 9,
+ "reviews": 6,
+ "stars": 6,
+ "tableRows": 5,
+ "checks": 3,
+ "steps": 8,
+ "imgs": 10,
+ "broken": 0,
+ "hosts": {
+  "cdn.shopify.com": 10
+ },
+ "keepClear": true,
+ "keepFaq": true,
+ "keepSupport": true,
+ "keepImgs": 3,
+ "baSlider": true,
+ "secH": {
+  "hero": 1212,
+  "keep": 3404
+ },
+ "fontSizeH2": "38px",
+ "bodyFont": "12px"
+}

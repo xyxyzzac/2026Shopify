@@ -1,0 +1,53 @@
+[
+ {
+  "filename": "templates/product.json",
+  "charsB": 40775,
+  "charsN": 40777,
+  "apiSizeB": "40957",
+  "showCompareBefore": 1,
+  "showCompareAfter": 0,
+  "deliveryBefore": 1,
+  "deliveryAfter": 1,
+  "nineTo13Left": 0,
+  "nineTo14Left": 0,
+  "tenTo18Left": 0,
+  "jsonOk": true,
+  "applied": true,
+  "userErrors": [],
+  "upserted": [
+   {
+    "filename": "templates/product.json",
+    "size": "41322"
+   }
+  ],
+  "readback": {
+   "chars": 40777,
+   "showCompare": 1,
+   "newDelivery": 1,
+   "oldNumbers": 0,
+   "jsonOk": "Unexpected token '/', \"/*\n * ----\"... is not valid JSON"
+  }
+ },
+ {
+  "filename": "blocks/_quantity-selector.liquid",
+  "charsB": 4207,
+  "charsN": 4274,
+  "tHitsBefore": 2,
+  "tHitsAfter": 0,
+  "assignAfter": 1,
+  "applied": true,
+  "userErrors": [],
+  "upserted": [
+   {
+    "filename": "blocks/_quantity-selector.liquid",
+    "size": "4274"
+   }
+  ],
+  "readback": {
+   "chars": 4274,
+   "assign": 1,
+   "tHits": 0,
+   "usesTitle": 2
+  }
+ }
+]

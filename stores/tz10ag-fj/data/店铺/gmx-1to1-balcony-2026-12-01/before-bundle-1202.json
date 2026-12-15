@@ -1,0 +1,106 @@
+[
+  {
+    "tag": "1440",
+    "w": 1440,
+    "ok": true,
+    "file": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\tz10ag-fj\\data\\店铺\\gmx-1to1-balcony-2026-12-01\\before-bundle-1440.png",
+    "box": {
+      "x": 751.984375,
+      "y": 307.0625,
+      "width": 638.015625,
+      "height": 399.375
+    },
+    "data": {
+      "rows": [
+        {
+          "now": "€21,00",
+          "nowBox": {
+            "x": 1344,
+            "y": 414,
+            "w": 46,
+            "h": 17
+          },
+          "was": "",
+          "wasDisplay": "none",
+          "wasBox": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "now": "€21,00",
+          "nowBox": {
+            "x": 1344,
+            "y": 508,
+            "w": 46,
+            "h": 17
+          },
+          "was": "",
+          "wasDisplay": "none",
+          "wasBox": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        }
+      ],
+      "scrollW": 1440,
+      "innerW": 1440
+    }
+  },
+  {
+    "tag": "390",
+    "w": 390,
+    "ok": true,
+    "file": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\tz10ag-fj\\data\\店铺\\gmx-1to1-balcony-2026-12-01\\before-bundle-390.png",
+    "box": {
+      "x": 16,
+      "y": 233.3125,
+      "width": 358,
+      "height": 522.421875
+    },
+    "data": {
+      "rows": [
+        {
+          "now": "€21,00",
+          "nowBox": {
+            "x": 74,
+            "y": 435,
+            "w": 46,
+            "h": 17
+          },
+          "was": "",
+          "wasDisplay": "none",
+          "wasBox": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        },
+        {
+          "now": "€21,00",
+          "nowBox": {
+            "x": 74,
+            "y": 584,
+            "w": 46,
+            "h": 17
+          },
+          "was": "",
+          "wasDisplay": "none",
+          "wasBox": {
+            "x": 0,
+            "y": 0,
+            "w": 0,
+            "h": 0
+          }
+        }
+      ],
+      "scrollW": 390,
+      "innerW": 390
+    }
+  }
+]

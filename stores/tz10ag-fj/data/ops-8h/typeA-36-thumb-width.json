@@ -1,0 +1,761 @@
+{
+  "at": "2026-11-28T13:28:17.479Z",
+  "rule": "card 357px desktop-4col @1600 container -> 2x = 714, cap 720",
+  "files": [
+    "snippets/card-product1.liquid",
+    "snippets/card-product2.liquid",
+    "snippets/card-product3.liquid",
+    "snippets/card-product4.liquid",
+    "snippets/card-product5.liquid",
+    "snippets/card-product6.liquid",
+    "snippets/card-product7.liquid",
+    "snippets/card-product8.liquid",
+    "snippets/card-product9.liquid",
+    "snippets/card-product10.liquid",
+    "snippets/card-product11.liquid"
+  ],
+  "targets": [
+    {
+      "theme": "gmxRed",
+      "id": 189088039000,
+      "files": {
+        "snippets/card-product1.liquid": {
+          "noop": true,
+          "chars": 6535,
+          "sha8": "edecaa55"
+        },
+        "snippets/card-product2.liquid": {
+          "noop": true,
+          "chars": 6544,
+          "sha8": "96aa993e"
+        },
+        "snippets/card-product3.liquid": {
+          "noop": true,
+          "chars": 6538,
+          "sha8": "931ca4ab"
+        },
+        "snippets/card-product4.liquid": {
+          "noop": true,
+          "chars": 6538,
+          "sha8": "fb19efb1"
+        },
+        "snippets/card-product5.liquid": {
+          "noop": true,
+          "chars": 6397,
+          "sha8": "434260b6"
+        },
+        "snippets/card-product6.liquid": {
+          "noop": true,
+          "chars": 6598,
+          "sha8": "0a0739cb"
+        },
+        "snippets/card-product7.liquid": {
+          "noop": true,
+          "chars": 6607,
+          "sha8": "a2f41aeb"
+        },
+        "snippets/card-product8.liquid": {
+          "noop": true,
+          "chars": 6584,
+          "sha8": "1076f196"
+        },
+        "snippets/card-product9.liquid": {
+          "noop": true,
+          "chars": 6319,
+          "sha8": "24ba90fc"
+        },
+        "snippets/card-product10.liquid": {
+          "noop": true,
+          "chars": 6657,
+          "sha8": "0985117c"
+        },
+        "snippets/card-product11.liquid": {
+          "noop": true,
+          "chars": 6536,
+          "sha8": "ef2fb126"
+        }
+      },
+      "verify": {
+        "snippets/card-product1.liquid": {
+          "chars": 6535,
+          "sha8": "edecaa55",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product2.liquid": {
+          "chars": 6544,
+          "sha8": "96aa993e",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product3.liquid": {
+          "chars": 6538,
+          "sha8": "931ca4ab",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product4.liquid": {
+          "chars": 6538,
+          "sha8": "fb19efb1",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product5.liquid": {
+          "chars": 6397,
+          "sha8": "434260b6",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product6.liquid": {
+          "chars": 6598,
+          "sha8": "0a0739cb",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product7.liquid": {
+          "chars": 6607,
+          "sha8": "a2f41aeb",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product8.liquid": {
+          "chars": 6584,
+          "sha8": "1076f196",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product9.liquid": {
+          "chars": 6319,
+          "sha8": "24ba90fc",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product10.liquid": {
+          "chars": 6657,
+          "sha8": "0985117c",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product11.liquid": {
+          "chars": 6536,
+          "sha8": "ef2fb126",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        }
+      },
+      "verifySummary": {
+        "filesChanged": 11,
+        "allExpected": true,
+        "widths720Total": 22,
+        "oldWidthExprLeft": 0,
+        "oldLadderLeft": 0,
+        "newLadderTotal": 22,
+        "charCounts": [
+          6535,
+          6544,
+          6538,
+          6397,
+          6598,
+          6607,
+          6584,
+          6319,
+          6657,
+          6536
+        ]
+      }
+    },
+    {
+      "theme": "gmxOrange",
+      "id": 189088202840,
+      "files": {
+        "snippets/card-product1.liquid": {
+          "noop": true,
+          "chars": 6535,
+          "sha8": "edecaa55"
+        },
+        "snippets/card-product2.liquid": {
+          "noop": true,
+          "chars": 6544,
+          "sha8": "96aa993e"
+        },
+        "snippets/card-product3.liquid": {
+          "noop": true,
+          "chars": 6538,
+          "sha8": "931ca4ab"
+        },
+        "snippets/card-product4.liquid": {
+          "noop": true,
+          "chars": 6538,
+          "sha8": "fb19efb1"
+        },
+        "snippets/card-product5.liquid": {
+          "noop": true,
+          "chars": 6397,
+          "sha8": "434260b6"
+        },
+        "snippets/card-product6.liquid": {
+          "noop": true,
+          "chars": 6598,
+          "sha8": "0a0739cb"
+        },
+        "snippets/card-product7.liquid": {
+          "noop": true,
+          "chars": 6607,
+          "sha8": "a2f41aeb"
+        },
+        "snippets/card-product8.liquid": {
+          "noop": true,
+          "chars": 6584,
+          "sha8": "1076f196"
+        },
+        "snippets/card-product9.liquid": {
+          "noop": true,
+          "chars": 6319,
+          "sha8": "24ba90fc"
+        },
+        "snippets/card-product10.liquid": {
+          "noop": true,
+          "chars": 6657,
+          "sha8": "0985117c"
+        },
+        "snippets/card-product11.liquid": {
+          "noop": true,
+          "chars": 6536,
+          "sha8": "ef2fb126"
+        }
+      },
+      "verify": {
+        "snippets/card-product1.liquid": {
+          "chars": 6535,
+          "sha8": "edecaa55",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product2.liquid": {
+          "chars": 6544,
+          "sha8": "96aa993e",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product3.liquid": {
+          "chars": 6538,
+          "sha8": "931ca4ab",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product4.liquid": {
+          "chars": 6538,
+          "sha8": "fb19efb1",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product5.liquid": {
+          "chars": 6397,
+          "sha8": "434260b6",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product6.liquid": {
+          "chars": 6598,
+          "sha8": "0a0739cb",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product7.liquid": {
+          "chars": 6607,
+          "sha8": "a2f41aeb",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product8.liquid": {
+          "chars": 6584,
+          "sha8": "1076f196",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product9.liquid": {
+          "chars": 6319,
+          "sha8": "24ba90fc",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product10.liquid": {
+          "chars": 6657,
+          "sha8": "0985117c",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product11.liquid": {
+          "chars": 6536,
+          "sha8": "ef2fb126",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        }
+      },
+      "verifySummary": {
+        "filesChanged": 11,
+        "allExpected": true,
+        "widths720Total": 22,
+        "oldWidthExprLeft": 0,
+        "oldLadderLeft": 0,
+        "newLadderTotal": 22,
+        "charCounts": [
+          6535,
+          6544,
+          6538,
+          6397,
+          6598,
+          6607,
+          6584,
+          6319,
+          6657,
+          6536
+        ]
+      }
+    },
+    {
+      "theme": "wcRed",
+      "id": 190777622761,
+      "files": {
+        "snippets/card-product1.liquid": {
+          "noop": true,
+          "chars": 6535,
+          "sha8": "edecaa55"
+        },
+        "snippets/card-product2.liquid": {
+          "noop": true,
+          "chars": 6544,
+          "sha8": "96aa993e"
+        },
+        "snippets/card-product3.liquid": {
+          "noop": true,
+          "chars": 6538,
+          "sha8": "931ca4ab"
+        },
+        "snippets/card-product4.liquid": {
+          "noop": true,
+          "chars": 6538,
+          "sha8": "fb19efb1"
+        },
+        "snippets/card-product5.liquid": {
+          "noop": true,
+          "chars": 6397,
+          "sha8": "434260b6"
+        },
+        "snippets/card-product6.liquid": {
+          "noop": true,
+          "chars": 6598,
+          "sha8": "0a0739cb"
+        },
+        "snippets/card-product7.liquid": {
+          "noop": true,
+          "chars": 6607,
+          "sha8": "a2f41aeb"
+        },
+        "snippets/card-product8.liquid": {
+          "noop": true,
+          "chars": 6584,
+          "sha8": "1076f196"
+        },
+        "snippets/card-product9.liquid": {
+          "noop": true,
+          "chars": 6319,
+          "sha8": "24ba90fc"
+        },
+        "snippets/card-product10.liquid": {
+          "noop": true,
+          "chars": 6657,
+          "sha8": "0985117c"
+        },
+        "snippets/card-product11.liquid": {
+          "noop": true,
+          "chars": 6536,
+          "sha8": "ef2fb126"
+        }
+      },
+      "verify": {
+        "snippets/card-product1.liquid": {
+          "chars": 6535,
+          "sha8": "edecaa55",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product2.liquid": {
+          "chars": 6544,
+          "sha8": "96aa993e",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product3.liquid": {
+          "chars": 6538,
+          "sha8": "931ca4ab",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product4.liquid": {
+          "chars": 6538,
+          "sha8": "fb19efb1",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product5.liquid": {
+          "chars": 6397,
+          "sha8": "434260b6",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product6.liquid": {
+          "chars": 6598,
+          "sha8": "0a0739cb",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product7.liquid": {
+          "chars": 6607,
+          "sha8": "a2f41aeb",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product8.liquid": {
+          "chars": 6584,
+          "sha8": "1076f196",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product9.liquid": {
+          "chars": 6319,
+          "sha8": "24ba90fc",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product10.liquid": {
+          "chars": 6657,
+          "sha8": "0985117c",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product11.liquid": {
+          "chars": 6536,
+          "sha8": "ef2fb126",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        }
+      },
+      "verifySummary": {
+        "filesChanged": 11,
+        "allExpected": true,
+        "widths720Total": 22,
+        "oldWidthExprLeft": 0,
+        "oldLadderLeft": 0,
+        "newLadderTotal": 22,
+        "charCounts": [
+          6535,
+          6544,
+          6538,
+          6397,
+          6598,
+          6607,
+          6584,
+          6319,
+          6657,
+          6536
+        ]
+      }
+    },
+    {
+      "theme": "wcOrange",
+      "id": 190777721065,
+      "files": {
+        "snippets/card-product1.liquid": {
+          "noop": true,
+          "chars": 6535,
+          "sha8": "edecaa55"
+        },
+        "snippets/card-product2.liquid": {
+          "noop": true,
+          "chars": 6544,
+          "sha8": "96aa993e"
+        },
+        "snippets/card-product3.liquid": {
+          "noop": true,
+          "chars": 6538,
+          "sha8": "931ca4ab"
+        },
+        "snippets/card-product4.liquid": {
+          "noop": true,
+          "chars": 6538,
+          "sha8": "fb19efb1"
+        },
+        "snippets/card-product5.liquid": {
+          "noop": true,
+          "chars": 6397,
+          "sha8": "434260b6"
+        },
+        "snippets/card-product6.liquid": {
+          "noop": true,
+          "chars": 6598,
+          "sha8": "0a0739cb"
+        },
+        "snippets/card-product7.liquid": {
+          "noop": true,
+          "chars": 6607,
+          "sha8": "a2f41aeb"
+        },
+        "snippets/card-product8.liquid": {
+          "noop": true,
+          "chars": 6584,
+          "sha8": "1076f196"
+        },
+        "snippets/card-product9.liquid": {
+          "noop": true,
+          "chars": 6319,
+          "sha8": "24ba90fc"
+        },
+        "snippets/card-product10.liquid": {
+          "noop": true,
+          "chars": 6657,
+          "sha8": "0985117c"
+        },
+        "snippets/card-product11.liquid": {
+          "noop": true,
+          "chars": 6536,
+          "sha8": "ef2fb126"
+        }
+      },
+      "verify": {
+        "snippets/card-product1.liquid": {
+          "chars": 6535,
+          "sha8": "edecaa55",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product2.liquid": {
+          "chars": 6544,
+          "sha8": "96aa993e",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product3.liquid": {
+          "chars": 6538,
+          "sha8": "931ca4ab",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product4.liquid": {
+          "chars": 6538,
+          "sha8": "fb19efb1",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product5.liquid": {
+          "chars": 6397,
+          "sha8": "434260b6",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product6.liquid": {
+          "chars": 6598,
+          "sha8": "0a0739cb",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product7.liquid": {
+          "chars": 6607,
+          "sha8": "a2f41aeb",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product8.liquid": {
+          "chars": 6584,
+          "sha8": "1076f196",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product9.liquid": {
+          "chars": 6319,
+          "sha8": "24ba90fc",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product10.liquid": {
+          "chars": 6657,
+          "sha8": "0985117c",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        },
+        "snippets/card-product11.liquid": {
+          "chars": 6536,
+          "sha8": "ef2fb126",
+          "width720": 2,
+          "oldWidthExpr": 0,
+          "oldLadder": 0,
+          "newLadder": 2,
+          "matchesExpected": true
+        }
+      },
+      "verifySummary": {
+        "filesChanged": 11,
+        "allExpected": true,
+        "widths720Total": 22,
+        "oldWidthExprLeft": 0,
+        "oldLadderLeft": 0,
+        "newLadderTotal": 22,
+        "charCounts": [
+          6535,
+          6544,
+          6538,
+          6397,
+          6598,
+          6607,
+          6584,
+          6319,
+          6657,
+          6536
+        ]
+      }
+    }
+  ],
+  "mains": {
+    "gmxMain": {
+      "chars": 6664,
+      "sha8": "91c5566c",
+      "width720": 0,
+      "oldWidthExpr": 1
+    },
+    "wcMain": {
+      "chars": 6664,
+      "sha8": "91c5566c",
+      "width720": 0,
+      "oldWidthExpr": 1
+    }
+  }
+}

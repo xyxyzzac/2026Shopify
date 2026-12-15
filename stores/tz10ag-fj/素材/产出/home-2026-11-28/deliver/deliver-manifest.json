@@ -1,0 +1,163 @@
+[
+ {
+  "file": "home-hero-desktop-2560x1200.jpg",
+  "src": "home-hero-desktop-2048x960.png",
+  "size": [
+   2560,
+   1200
+  ],
+  "bytes": 630723,
+  "jpeg_q": 85,
+  "cdn_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-hero-desktop-2560x1200.jpg?v=1795821423",
+  "cdn_v": 1795821423,
+  "cdn_status": 200,
+  "cdn_bytes": 458631,
+  "cdn_ok": true,
+  "cdn_size": [
+   2560,
+   1200
+  ],
+  "cdn_ahash_dist": 0
+ },
+ {
+  "file": "home-cat-01-960x1226.jpg",
+  "src": "home-cat-01-pixel-curtain-960x1226.png",
+  "size": [
+   960,
+   1226
+  ],
+  "bytes": 352300,
+  "jpeg_q": 85,
+  "cdn_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-01-960x1226.jpg?v=1795821407",
+  "cdn_v": 1795821407,
+  "cdn_status": 200,
+  "cdn_bytes": 332015,
+  "cdn_ok": true,
+  "cdn_size": [
+   960,
+   1226
+  ],
+  "cdn_ahash_dist": 0
+ },
+ {
+  "file": "home-cat-02-960x1226.jpg",
+  "src": "home-cat-02-car-display-960x1226.png",
+  "size": [
+   960,
+   1226
+  ],
+  "bytes": 154647,
+  "jpeg_q": 85,
+  "cdn_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-02-960x1226.jpg?v=1795821409",
+  "cdn_v": 1795821409,
+  "cdn_status": 200,
+  "cdn_bytes": 144683,
+  "cdn_ok": true,
+  "cdn_size": [
+   960,
+   1226
+  ],
+  "cdn_ahash_dist": 0
+ },
+ {
+  "file": "home-cat-03-960x1226.jpg",
+  "src": "home-cat-03-tree-lights-960x1226.png",
+  "size": [
+   960,
+   1226
+  ],
+  "bytes": 379354,
+  "jpeg_q": 85,
+  "cdn_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-03-960x1226.jpg?v=1795821411",
+  "cdn_v": 1795821411,
+  "cdn_status": 200,
+  "cdn_bytes": 370544,
+  "cdn_ok": true,
+  "cdn_size": [
+   960,
+   1226
+  ],
+  "cdn_ahash_dist": 0
+ },
+ {
+  "file": "home-cat-04-960x1226.jpg",
+  "src": "home-cat-04-sky-projector-960x1226.png",
+  "size": [
+   960,
+   1226
+  ],
+  "bytes": 169112,
+  "jpeg_q": 85,
+  "cdn_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-04-960x1226.jpg?v=1795821414",
+  "cdn_v": 1795821414,
+  "cdn_status": 200,
+  "cdn_bytes": 162497,
+  "cdn_ok": true,
+  "cdn_size": [
+   960,
+   1226
+  ],
+  "cdn_ahash_dist": 0
+ },
+ {
+  "file": "home-cat-05-960x1226.jpg",
+  "src": "home-cat-05-balcony-lights-960x1226.png",
+  "size": [
+   960,
+   1226
+  ],
+  "bytes": 427688,
+  "jpeg_q": 85,
+  "version": "v2 屏幕板",
+  "cdn_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-05-960x1226.jpg?v=1795821416",
+  "cdn_v": 1795821416,
+  "cdn_status": 200,
+  "cdn_bytes": 411930,
+  "cdn_ok": true,
+  "cdn_size": [
+   960,
+   1226
+  ],
+  "cdn_ahash_dist": 0
+ },
+ {
+  "file": "home-cat-06-960x1226.jpg",
+  "src": "home-cat-06-animated-balcony-960x1226.png",
+  "size": [
+   960,
+   1226
+  ],
+  "bytes": 411552,
+  "jpeg_q": 85,
+  "cdn_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-06-960x1226.jpg?v=1795821419",
+  "cdn_v": 1795821419,
+  "cdn_status": 200,
+  "cdn_bytes": 390456,
+  "cdn_ok": true,
+  "cdn_size": [
+   960,
+   1226
+  ],
+  "cdn_ahash_dist": 0
+ },
+ {
+  "file": "home-hero-mobile-1080x1350.jpg",
+  "src": "home-hero-mobile-1080x1350.png",
+  "size": [
+   1080,
+   1350
+  ],
+  "bytes": 249665,
+  "jpeg_q": 85,
+  "cdn_url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-hero-mobile-1080x1350.jpg?v=1795821425",
+  "cdn_v": 1795821425,
+  "cdn_status": 200,
+  "cdn_bytes": 237501,
+  "cdn_ok": true,
+  "cdn_size": [
+   1080,
+   1350
+  ],
+  "cdn_ahash_dist": 0
+ }
+]

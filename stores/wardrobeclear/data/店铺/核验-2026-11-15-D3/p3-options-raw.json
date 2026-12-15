@@ -1,0 +1,120 @@
+{
+  "measuredAt": "2026-11-14T19:51:24.400Z",
+  "productId": "gid://shopify/Product/15454997807337",
+  "options": [
+    {
+      "id": "gid://shopify/ProductOption/17930544251113",
+      "name": "Size",
+      "position": 1,
+      "values": [
+        "Grey+coffee+apricot+purple+rose",
+        "Grey+coffee+apricot+purple+blue",
+        "Black+grey+coffee+apricot+blue",
+        "Grey+coffee+apricot+purple+green",
+        "Black+grey+coffee+apricot+purple",
+        "Rose+purple+blue+green+apricot",
+        "Apricot+grey+army Green+purple+rose",
+        "Black+grey+coffee+apricot+army Green",
+        "Grey+coffee+apricot+purple+army Green",
+        "Black+grey+coffee+apricot+rose",
+        "Black+grey+coffee+apricot+green"
+      ],
+      "optionValues": [
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213349097",
+          "name": "Grey+coffee+apricot+purple+rose",
+          "hasVariants": true
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213381865",
+          "name": "Grey+coffee+apricot+purple+blue",
+          "hasVariants": true
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213414633",
+          "name": "Black+grey+coffee+apricot+blue",
+          "hasVariants": true
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213447401",
+          "name": "Grey+coffee+apricot+purple+green",
+          "hasVariants": true
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213480169",
+          "name": "Black+grey+coffee+apricot+purple",
+          "hasVariants": true
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213512937",
+          "name": "Rose+purple+blue+green+apricot",
+          "hasVariants": true
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213545705",
+          "name": "Apricot+grey+army Green+purple+rose",
+          "hasVariants": true
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213578473",
+          "name": "Black+grey+coffee+apricot+army Green",
+          "hasVariants": true
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213611241",
+          "name": "Grey+coffee+apricot+purple+army Green",
+          "hasVariants": true
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213644009",
+          "name": "Black+grey+coffee+apricot+rose",
+          "hasVariants": true
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213676777",
+          "name": "Black+grey+coffee+apricot+green",
+          "hasVariants": true
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/ProductOption/17930544283881",
+      "name": "Color",
+      "position": 2,
+      "values": [
+        "Small",
+        "Medium",
+        "Large",
+        "X-Large",
+        "XX-Large"
+      ],
+      "optionValues": [
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213709545",
+          "name": "Small",
+          "hasVariants": true
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213742313",
+          "name": "Medium",
+          "hasVariants": true
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213775081",
+          "name": "Large",
+          "hasVariants": true
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213807849",
+          "name": "X-Large",
+          "hasVariants": true
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213840617",
+          "name": "XX-Large",
+          "hasVariants": true
+        }
+      ]
+    }
+  ]
+}

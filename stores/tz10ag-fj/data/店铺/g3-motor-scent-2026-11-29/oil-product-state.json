@@ -1,0 +1,18 @@
+{
+ "id": "gid://shopify/Product/15583092113496",
+ "handle": "essential-oil-5-pack",
+ "title": "5 bottles of essential oil",
+ "status": "ACTIVE",
+ "publishedAt": "2026-11-28T15:27:00Z",
+ "variant": {
+  "id": "gid://shopify/ProductVariant/68360644690008",
+  "title": "Default Title",
+  "price": "7.99",
+  "sku": "GLX-OIL-5",
+  "inv": 1000,
+  "policy": "DENY",
+  "tracked": true
+ },
+ "collections": [],
+ "img": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/oil-5-pack.png?v=1795879293"
+}

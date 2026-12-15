@@ -1,0 +1,72 @@
+{
+  "template": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/page.shop.json",
+        "size": "835"
+      }
+    ],
+    "userErrors": []
+  },
+  "templateAfter": {
+    "size": 835,
+    "checksum": "53cfdb7ab486c52685a2806718da3dcb",
+    "same": true
+  },
+  "existing": {
+    "nodes": []
+  },
+  "pageCreate": {
+    "page": {
+      "id": "gid://shopify/Page/169058992216",
+      "handle": "shop",
+      "title": "Shop",
+      "templateSuffix": "shop"
+    },
+    "userErrors": []
+  },
+  "menuBefore": {
+    "id": "gid://shopify/Menu/276753350744",
+    "handle": "main-menu",
+    "items": [
+      {
+        "id": "gid://shopify/MenuItem/671504793688",
+        "title": "Home",
+        "type": "FRONTPAGE",
+        "resourceId": null,
+        "url": "/",
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/671504826456",
+        "title": "Shop",
+        "type": "COLLECTION",
+        "resourceId": "gid://shopify/Collection/515636527192",
+        "url": "/collections/shop",
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/671504859224",
+        "title": "Contact Us",
+        "type": "PAGE",
+        "resourceId": "gid://shopify/Page/167995277400",
+        "url": "/pages/contact-us",
+        "items": []
+      }
+    ]
+  },
+  "systemGroup": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "sections/system-group.json",
+        "size": "2749"
+      }
+    ],
+    "userErrors": []
+  },
+  "systemGroupAfter": {
+    "size": 2749,
+    "checksum": "aaceaf044d0411c3fcb468709861210d",
+    "link": "/pages/shop"
+  }
+}

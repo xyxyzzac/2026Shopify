@@ -1,0 +1,74 @@
+{
+ "builtAt": "2026-11-28T17:02:58.084Z",
+ "note": "live 抓取受前台 429 限流阻断；source 缺失项为源站 403 时未落地",
+ "pages": [
+  {
+   "handle": "brightmas-smart-balcony-lights",
+   "sourceBytes": 15958,
+   "liveBytes": 239754,
+   "liveStatus": 200,
+   "cb": "早期抓取（限流前）",
+   "capturedAt": "2026-11-28",
+   "note": "源页只有描述区片段（无 <html> 整页），整页未取得；",
+   "sourceFile": "source-brightmas-smart-balcony-lights.html",
+   "liveFile": "live-brightmas-smart-balcony-lights.html"
+  },
+  {
+   "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+   "sourceBytes": 98705,
+   "liveBytes": null,
+   "liveStatus": 429,
+   "cb": null,
+   "capturedAt": null,
+   "note": "线上 HTML 未取得：前台全站 429（返回 18 B 空体），冷却 300 秒复测仍 429，未用缓存/jina 冒充；",
+   "sourceFile": "source-glomyx-4k-64mp-flip-screen-digital-camera.html"
+  },
+  {
+   "handle": "merryglow-christmas-sky-projector-220307684601",
+   "sourceBytes": null,
+   "liveBytes": null,
+   "liveStatus": 429,
+   "cb": null,
+   "capturedAt": null,
+   "note": "源页快照未取得（源站 403 / 当时未存）；线上 HTML 未取得：前台全站 429（返回 18 B 空体），冷却 300 秒复测仍 429，未用缓存/jina 冒充；"
+  },
+  {
+   "handle": "glomyx-motor-scent",
+   "sourceBytes": 33774,
+   "liveBytes": null,
+   "liveStatus": 429,
+   "cb": null,
+   "capturedAt": null,
+   "note": "线上 HTML 未取得：前台全站 429（返回 18 B 空体），冷却 300 秒复测仍 429，未用缓存/jina 冒充；",
+   "sourceFile": "source-glomyx-motor-scent.html"
+  },
+  {
+   "handle": "diy-led-pixel-curtain-lights",
+   "sourceBytes": null,
+   "liveBytes": null,
+   "liveStatus": 429,
+   "cb": null,
+   "capturedAt": null,
+   "note": "源页快照未取得（源站 403 / 当时未存）；线上 HTML 未取得：前台全站 429（返回 18 B 空体），冷却 300 秒复测仍 429，未用缓存/jina 冒充；"
+  },
+  {
+   "handle": "glowlume-lights",
+   "sourceBytes": null,
+   "liveBytes": null,
+   "liveStatus": 429,
+   "cb": null,
+   "capturedAt": null,
+   "note": "源页快照未取得（源站 403 / 当时未存）；线上 HTML 未取得：前台全站 429（返回 18 B 空体），冷却 300 秒复测仍 429，未用缓存/jina 冒充；"
+  },
+  {
+   "handle": "christmas",
+   "sourceBytes": 674311,
+   "liveBytes": null,
+   "liveStatus": 429,
+   "cb": null,
+   "capturedAt": null,
+   "note": "线上 HTML 未取得：前台全站 429（返回 18 B 空体），冷却 300 秒复测仍 429，未用缓存/jina 冒充；",
+   "sourceFile": "source-christmas.html"
+  }
+ ]
+}

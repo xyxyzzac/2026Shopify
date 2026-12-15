@@ -1,0 +1,42 @@
+{
+ "apply": false,
+ "before": {
+  "optionName": "Color",
+  "values": 22,
+  "variantCount": 22,
+  "withImage": 22
+ },
+ "after": {
+  "optionName": "Color",
+  "values": [
+   "Orange Raptor",
+   "Black 911 GT3 RS",
+   "Olive Green 911 GT3 RS",
+   "Pink 911 GT3 RS",
+   "Black RS6 Avant",
+   "Grey RS6 Avant",
+   "British Green R8 V10 GT RWD",
+   "Red R8 V10 GT RWD",
+   "Grey Audi R8",
+   "Red Bull F1",
+   "Green M4",
+   "Blue Raptor",
+   "Red Raptor",
+   "Green Aventador SVJ",
+   "Orange Aventador SVJ",
+   "Black C63 AMG",
+   "Black G-Wagon",
+   "Silver AMG GT Black Series",
+   "Black Corvette Z06",
+   "Purple Hellcat",
+   "Black Ram TRX",
+   "Grey Shelby GT500"
+  ],
+  "variantCount": 22,
+  "withImage": 22,
+  "selectedOptionName": "Color"
+ },
+ "variantDiff": "empty",
+ "valuesSameOrder": true,
+ "firstVariant": "Orange Raptor"
+}

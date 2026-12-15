@@ -1,0 +1,34 @@
+﻿HEADER ['��', '��Ʒhandle', '��Դ', '���', '�����ļ�', 'ͼURL', 'ԭʼ�ߴ�', '�������ֱ�', '�ֱ�������λ��', '�ж�֤��', '�������']
+local col 4 n 31 c 11
+MAPPED 10 of 31
+gallery 1 motor-scent-0.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+gallery 2 motor-scent-1.png -> final/motor-scent/gallery/motor-scent-gallery-2.png | ���ػ�
+gallery 3 motor-scent-2.png -> final/motor-scent/gallery/motor-scent-gallery-3.png | ���ػ�
+gallery 4 motor-scent-3.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+gallery 5 motor-scent-4.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+gallery 6 motor-scent-5.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+gallery 7 motor-scent-6.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+gallery 8 motor-scent-7.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+gallery 9 motor-scent-8.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+gallery 10 motor-scent-9.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+gallery 11 motor-scent-10.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+gallery 12 motor-scent-11.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+gallery 13 motor-scent-12.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+gallery 14 motor-scent-13.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+gallery 15 motor-scent-14.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+gallery 16 motor-scent-15.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+description 1 desc-01-motor-scent-f1.webp -> final/motor-scent/desc/motor-scent-desc-01.png | ���ػ�
+description 2 desc-02-motor-scent-gt3-_1_.webp -> final/motor-scent/desc/motor-scent-desc-02.png | ���ػ�
+description 3 desc-03-motor-scent-rev1-f1-v2.webp -> �� | ����ԭͼ����ȷ�ϸɾ���
+description 4 desc-04-motor-scent-rev2-gt3-v2.webp -> final/motor-scent/desc/motor-scent-desc-04.png | ���ػ�
+description 5 desc-05-motor-scent-rev3-m4-v2.webp -> �� | δ���뱾����ֻ��ͼ�α꣬�����ֱ꣩
+description 6 desc-06-motor-scent-rev4-raptor-v2.webp -> final/motor-scent/desc/motor-scent-desc-06.png | ���ػ�
+description 7 desc-07-motor-scent-rev6-greensvj-v2.webp -> �� | δ���뱾����ֻ��ͼ�α꣬�����ֱ꣩
+description 8 desc-08-motor-scent-rev7-orangesvj-v2.webp -> �� | δ���뱾����ֻ��ͼ�α꣬�����ֱ꣩
+description 9 desc-09-motor-scent-rev8-hellcat-v2.webp -> final/motor-scent/desc/motor-scent-desc-09.png | ���ػ�
+gallery 1 camera-black-no-logo.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+gallery 2 camera-pink-no-logo.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+gallery 3 camera-white-no-logo.png -> �� | ����ԭͼ����ȷ�ϸɾ���
+source-rejected 4 a3e9072763174509ae2ccee6fc431cb1.png -> final/camera/glomyx-camera-whitecard.png | ���ػ�
+source-rejected 5 c591457a2efd48528c5d71a489b38bd1.png -> final/camera/glomyx-camera-darkcard.png | ���ػ�
+source-rejected 6 848d78f52b2343afad0cd419131b3da5.png -> �� | ����

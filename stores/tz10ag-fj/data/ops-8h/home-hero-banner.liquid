@@ -1,0 +1,31 @@
+{%- comment -%}
+  Glomyx home hero banner (fixed brand art, CDN hosted).
+  Desktop 2560x1200 (2.13:1), mobile 1080x1350 (4:5) — specs: stores/tz10ag-fj/报告/店铺-2026-11-28-首页与分类卡图尺寸清单.md
+{%- endcomment -%}
+{%- assign img_dk = 'https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-hero-desktop-2560x1200.jpg?v=1795821423' -%}
+{%- assign img_mb = 'https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-hero-mobile-1080x1350.jpg?v=1795821425' -%}
+
+<style>
+  #shopify-section-{{ section.id }} .gmx-hero { position: relative; display: block; width: 100%; overflow: hidden; }
+  #shopify-section-{{ section.id }} .gmx-hero img { display: block; width: 100%; height: auto; }
+  #shopify-section-{{ section.id }} .gmx-hero--mb { display: none; }
+  @media (max-width: 749px) {
+    #shopify-section-{{ section.id }} .gmx-hero--dk { display: none; }
+    #shopify-section-{{ section.id }} .gmx-hero--mb { display: block; }
+  }
+</style>
+
+<div class="gmx-hero">
+  <img class="gmx-hero--dk" src="{{ img_dk }}" width="2560" height="1200" alt="Glomyx smart lights — holiday collection" loading="eager" fetchpriority="high">
+  <img class="gmx-hero--mb" src="{{ img_mb }}" width="1080" height="1350" alt="Glomyx smart lights — holiday collection" loading="eager" fetchpriority="high">
+</div>
+
+{% schema %}
+{
+  "name": "Home hero banner",
+  "tag": "section",
+  "class": "gmx-hero-section",
+  "settings": [],
+  "presets": [{ "name": "Home hero banner" }]
+}
+{% endschema %}

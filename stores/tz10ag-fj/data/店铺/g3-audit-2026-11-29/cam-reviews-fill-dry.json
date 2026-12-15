@@ -1,0 +1,164 @@
+{
+  "generatedAt": "2026-11-29T16:23:58.314Z",
+  "mode": "dry",
+  "file": "templates/product.1to1-cam.json",
+  "source": "stores/tz10ag-fj/data/live-audit-2026-11-30/src-cam-reviews.json",
+  "before": {
+    "apiSize": "22512",
+    "rawChars": 22450,
+    "sha1_16": "a86af4c0e18ce1e7",
+    "liquidChars": 3200
+  },
+  "after": {
+    "rawChars": 39369,
+    "deltaChars": 16919,
+    "sha1_16": "1a073595d2c3592d",
+    "liquidChars": 19474
+  },
+  "checks": {
+    "cards": 12,
+    "headerCount": 12,
+    "headerHit": 1,
+    "starGroupsTop": 1,
+    "cardStarRows": 12,
+    "qualifiedBadges": 6,
+    "dates": 12,
+    "filters": 3,
+    "imagePlaceholders": 7,
+    "imgTags": 0,
+    "buvoraqAny": 0,
+    "imgVaHostHits": 7,
+    "liquidBraces": 0,
+    "scriptTags": 1,
+    "dataTotal": "12"
+  },
+  "ratingMath": {
+    "sum": 59,
+    "n": 12,
+    "avg": "4.917"
+  },
+  "perReview": [
+    {
+      "i": 1,
+      "nick": "S**a",
+      "date": "2026/10/09",
+      "stars": 5,
+      "qualified": true,
+      "imgs": 1,
+      "brandReplaced": false,
+      "titleUsed": true
+    },
+    {
+      "i": 2,
+      "nick": "C**n",
+      "date": "2026/01/03",
+      "stars": 5,
+      "qualified": true,
+      "imgs": 1,
+      "brandReplaced": false,
+      "titleUsed": true
+    },
+    {
+      "i": 3,
+      "nick": "A**r",
+      "date": "2026/09/27",
+      "stars": 5,
+      "qualified": false,
+      "imgs": 0,
+      "brandReplaced": true,
+      "titleUsed": false
+    },
+    {
+      "i": 4,
+      "nick": "A**r",
+      "date": "2026/06/13",
+      "stars": 5,
+      "qualified": true,
+      "imgs": 1,
+      "brandReplaced": false,
+      "titleUsed": true
+    },
+    {
+      "i": 5,
+      "nick": "H**n",
+      "date": "2025/06/05",
+      "stars": 5,
+      "qualified": true,
+      "imgs": 1,
+      "brandReplaced": false,
+      "titleUsed": true
+    },
+    {
+      "i": 6,
+      "nick": "M**s",
+      "date": "2026/09/03",
+      "stars": 5,
+      "qualified": true,
+      "imgs": 1,
+      "brandReplaced": false,
+      "titleUsed": true
+    },
+    {
+      "i": 7,
+      "nick": "S**y",
+      "date": "2025/08/11",
+      "stars": 5,
+      "qualified": false,
+      "imgs": 1,
+      "brandReplaced": false,
+      "titleUsed": true
+    },
+    {
+      "i": 8,
+      "nick": "J**h",
+      "date": "2026/06/14",
+      "stars": 5,
+      "qualified": false,
+      "imgs": 0,
+      "brandReplaced": true,
+      "titleUsed": false
+    },
+    {
+      "i": 9,
+      "nick": "A**r",
+      "date": "2026/06/07",
+      "stars": 5,
+      "qualified": false,
+      "imgs": 0,
+      "brandReplaced": true,
+      "titleUsed": false
+    },
+    {
+      "i": 10,
+      "nick": "J**z",
+      "date": "2026/04/14",
+      "stars": 5,
+      "qualified": false,
+      "imgs": 0,
+      "brandReplaced": true,
+      "titleUsed": false
+    },
+    {
+      "i": 11,
+      "nick": "J**e",
+      "date": "2026/03/15",
+      "stars": 5,
+      "qualified": false,
+      "imgs": 0,
+      "brandReplaced": false,
+      "titleUsed": false
+    },
+    {
+      "i": 12,
+      "nick": "T**y",
+      "date": "2025/07/06",
+      "stars": 4,
+      "qualified": true,
+      "imgs": 1,
+      "brandReplaced": false,
+      "titleUsed": true
+    }
+  ],
+  "sectionDisabled": true,
+  "parsedOk": true
+}

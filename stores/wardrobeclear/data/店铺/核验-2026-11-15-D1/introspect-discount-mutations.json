@@ -1,0 +1,469 @@
+{
+  "apiVersion": "2024-10",
+  "measuredAt": "2026-11-14T19:36:35.754Z",
+  "schemaStatus": 200,
+  "discountMutationFields": [
+    {
+      "name": "discountAutomaticActivate",
+      "args": [
+        "id:ID"
+      ]
+    },
+    {
+      "name": "discountAutomaticAppCreate",
+      "args": [
+        "automaticAppDiscount:DiscountAutomaticAppInput"
+      ]
+    },
+    {
+      "name": "discountAutomaticAppUpdate",
+      "args": [
+        "id:ID",
+        "automaticAppDiscount:DiscountAutomaticAppInput"
+      ]
+    },
+    {
+      "name": "discountAutomaticBasicCreate",
+      "args": [
+        "automaticBasicDiscount:DiscountAutomaticBasicInput"
+      ]
+    },
+    {
+      "name": "discountAutomaticBasicUpdate",
+      "args": [
+        "id:ID",
+        "automaticBasicDiscount:DiscountAutomaticBasicInput"
+      ]
+    },
+    {
+      "name": "discountAutomaticBulkDelete",
+      "args": [
+        "search:String",
+        "savedSearchId:ID",
+        "ids:null"
+      ]
+    },
+    {
+      "name": "discountAutomaticBxgyCreate",
+      "args": [
+        "automaticBxgyDiscount:DiscountAutomaticBxgyInput"
+      ]
+    },
+    {
+      "name": "discountAutomaticBxgyUpdate",
+      "args": [
+        "id:ID",
+        "automaticBxgyDiscount:DiscountAutomaticBxgyInput"
+      ]
+    },
+    {
+      "name": "discountAutomaticDeactivate",
+      "args": [
+        "id:ID"
+      ]
+    },
+    {
+      "name": "discountAutomaticDelete",
+      "args": [
+        "id:ID"
+      ]
+    },
+    {
+      "name": "discountAutomaticFreeShippingCreate",
+      "args": [
+        "freeShippingAutomaticDiscount:DiscountAutomaticFreeShippingInput"
+      ]
+    },
+    {
+      "name": "discountAutomaticFreeShippingUpdate",
+      "args": [
+        "id:ID",
+        "freeShippingAutomaticDiscount:DiscountAutomaticFreeShippingInput"
+      ]
+    },
+    {
+      "name": "discountCodeActivate",
+      "args": [
+        "id:ID"
+      ]
+    },
+    {
+      "name": "discountCodeAppCreate",
+      "args": [
+        "codeAppDiscount:DiscountCodeAppInput"
+      ]
+    },
+    {
+      "name": "discountCodeAppUpdate",
+      "args": [
+        "id:ID",
+        "codeAppDiscount:DiscountCodeAppInput"
+      ]
+    },
+    {
+      "name": "discountCodeBasicCreate",
+      "args": [
+        "basicCodeDiscount:DiscountCodeBasicInput"
+      ]
+    },
+    {
+      "name": "discountCodeBasicUpdate",
+      "args": [
+        "id:ID",
+        "basicCodeDiscount:DiscountCodeBasicInput"
+      ]
+    },
+    {
+      "name": "discountCodeBulkActivate",
+      "args": [
+        "search:String",
+        "savedSearchId:ID",
+        "ids:null"
+      ]
+    },
+    {
+      "name": "discountCodeBulkDeactivate",
+      "args": [
+        "search:String",
+        "savedSearchId:ID",
+        "ids:null"
+      ]
+    },
+    {
+      "name": "discountCodeBulkDelete",
+      "args": [
+        "search:String",
+        "savedSearchId:ID",
+        "ids:null"
+      ]
+    },
+    {
+      "name": "discountCodeBxgyCreate",
+      "args": [
+        "bxgyCodeDiscount:DiscountCodeBxgyInput"
+      ]
+    },
+    {
+      "name": "discountCodeBxgyUpdate",
+      "args": [
+        "id:ID",
+        "bxgyCodeDiscount:DiscountCodeBxgyInput"
+      ]
+    },
+    {
+      "name": "discountCodeDeactivate",
+      "args": [
+        "id:ID"
+      ]
+    },
+    {
+      "name": "discountCodeDelete",
+      "args": [
+        "id:ID"
+      ]
+    },
+    {
+      "name": "discountCodeFreeShippingCreate",
+      "args": [
+        "freeShippingCodeDiscount:DiscountCodeFreeShippingInput"
+      ]
+    },
+    {
+      "name": "discountCodeFreeShippingUpdate",
+      "args": [
+        "id:ID",
+        "freeShippingCodeDiscount:DiscountCodeFreeShippingInput"
+      ]
+    },
+    {
+      "name": "discountCodeRedeemCodeBulkDelete",
+      "args": [
+        "discountId:ID",
+        "search:String",
+        "savedSearchId:ID",
+        "ids:null"
+      ]
+    },
+    {
+      "name": "discountRedeemCodeBulkAdd",
+      "args": [
+        "discountId:ID",
+        "codes:null"
+      ]
+    },
+    {
+      "name": "orderEditAddLineItemDiscount",
+      "args": [
+        "id:ID",
+        "lineItemId:ID",
+        "discount:OrderEditAppliedDiscountInput"
+      ]
+    },
+    {
+      "name": "orderEditRemoveDiscount",
+      "args": [
+        "id:ID",
+        "discountApplicationId:ID"
+      ]
+    },
+    {
+      "name": "orderEditUpdateDiscount",
+      "args": [
+        "id:ID",
+        "discount:OrderEditAppliedDiscountInput",
+        "discountApplicationId:ID"
+      ]
+    }
+  ],
+  "discountTypeNames": [
+    "AllDiscountItems",
+    "AppDiscountType",
+    "AppDiscountTypeConnection",
+    "AppDiscountTypeEdge",
+    "AppSubscriptionDiscount",
+    "AppSubscriptionDiscountAmount",
+    "AppSubscriptionDiscountInput",
+    "AppSubscriptionDiscountPercentage",
+    "AppSubscriptionDiscountValue",
+    "AppSubscriptionDiscountValueInput",
+    "AutomaticDiscountApplication",
+    "AutomaticDiscountSortKeys",
+    "CalculatedAutomaticDiscountApplication",
+    "CalculatedDiscountAllocation",
+    "CalculatedDiscountApplication",
+    "CalculatedDiscountApplicationConnection",
+    "CalculatedDiscountApplicationEdge",
+    "CalculatedDiscountCodeApplication",
+    "CalculatedManualDiscountApplication",
+    "CalculatedScriptDiscountApplication",
+    "CodeDiscountSortKeys",
+    "Discount",
+    "DiscountAllocation",
+    "DiscountAllocationConnection",
+    "DiscountAllocationEdge",
+    "DiscountAmount",
+    "DiscountAmountInput",
+    "DiscountApplication",
+    "DiscountApplicationAllocationMethod",
+    "DiscountApplicationConnection",
+    "DiscountApplicationEdge",
+    "DiscountApplicationLevel",
+    "DiscountApplicationTargetSelection",
+    "DiscountApplicationTargetType",
+    "DiscountAutomatic",
+    "DiscountAutomaticActivatePayload",
+    "DiscountAutomaticApp",
+    "DiscountAutomaticAppCreatePayload",
+    "DiscountAutomaticAppInput",
+    "DiscountAutomaticAppUpdatePayload",
+    "DiscountAutomaticBasic",
+    "DiscountAutomaticBasicCreatePayload",
+    "DiscountAutomaticBasicInput",
+    "DiscountAutomaticBasicUpdatePayload",
+    "DiscountAutomaticBulkDeletePayload",
+    "DiscountAutomaticBxgy",
+    "DiscountAutomaticBxgyCreatePayload",
+    "DiscountAutomaticBxgyInput",
+    "DiscountAutomaticBxgyUpdatePayload",
+    "DiscountAutomaticConnection",
+    "DiscountAutomaticDeactivatePayload",
+    "DiscountAutomaticDeletePayload",
+    "DiscountAutomaticEdge",
+    "DiscountAutomaticFreeShipping",
+    "DiscountAutomaticFreeShippingCreatePayload",
+    "DiscountAutomaticFreeShippingInput",
+    "DiscountAutomaticFreeShippingUpdatePayload",
+    "DiscountAutomaticNode",
+    "DiscountAutomaticNodeConnection",
+    "DiscountAutomaticNodeEdge",
+    "DiscountBuyerSelection",
+    "DiscountBuyerSelectionAll",
+    "DiscountClass",
+    "DiscountCode",
+    "DiscountCodeActivatePayload",
+    "DiscountCodeApp",
+    "DiscountCodeAppCreatePayload",
+    "DiscountCodeAppInput",
+    "DiscountCodeAppUpdatePayload",
+    "DiscountCodeApplication",
+    "DiscountCodeBasic",
+    "DiscountCodeBasicCreatePayload",
+    "DiscountCodeBasicInput",
+    "DiscountCodeBasicUpdatePayload",
+    "DiscountCodeBulkActivatePayload",
+    "DiscountCodeBulkDeactivatePayload",
+    "DiscountCodeBulkDeletePayload",
+    "DiscountCodeBxgy",
+    "DiscountCodeBxgyCreatePayload",
+    "DiscountCodeBxgyInput",
+    "DiscountCodeBxgyUpdatePayload",
+    "DiscountCodeDeactivatePayload",
+    "DiscountCodeDeletePayload",
+    "DiscountCodeFreeShipping",
+    "DiscountCodeFreeShippingCreatePayload",
+    "DiscountCodeFreeShippingInput",
+    "DiscountCodeFreeShippingUpdatePayload",
+    "DiscountCodeNode",
+    "DiscountCodeNodeConnection",
+    "DiscountCodeNodeEdge",
+    "DiscountCodeRedeemCodeBulkDeletePayload",
+    "DiscountCodeSortKeys",
+    "DiscountCollections",
+    "DiscountCollectionsInput",
+    "DiscountCombinesWith",
+    "DiscountCombinesWithInput",
+    "DiscountContext",
+    "DiscountContextInput",
+    "DiscountCountries",
+    "DiscountCountriesInput",
+    "DiscountCountryAll",
+    "DiscountCustomerAll",
+    "DiscountCustomerBuys",
+    "DiscountCustomerBuysInput",
+    "DiscountCustomerBuysValue",
+    "DiscountCustomerBuysValueInput",
+    "DiscountCustomerGets",
+    "DiscountCustomerGetsInput",
+    "DiscountCustomerGetsValue",
+    "DiscountCustomerGetsValueInput",
+    "DiscountCustomerSegments",
+    "DiscountCustomerSegmentsInput",
+    "DiscountCustomerSelection",
+    "DiscountCustomerSelectionInput",
+    "DiscountCustomers",
+    "DiscountCustomersInput",
+    "DiscountEffect",
+    "DiscountEffectInput",
+    "DiscountErrorCode",
+    "DiscountItems",
+    "DiscountItemsInput",
+    "DiscountMinimumQuantity",
+    "DiscountMinimumQuantityInput",
+    "DiscountMinimumRequirement",
+    "DiscountMinimumRequirementInput",
+    "DiscountMinimumSubtotal",
+    "DiscountMinimumSubtotalInput",
+    "DiscountNode",
+    "DiscountNodeConnection",
+    "DiscountNodeEdge",
+    "DiscountOnQuantity",
+    "DiscountOnQuantityInput",
+    "DiscountPercentage",
+    "DiscountProducts",
+    "DiscountProductsInput",
+    "DiscountPurchaseAmount",
+    "DiscountQuantity",
+    "DiscountRedeemCode",
+    "DiscountRedeemCodeBulkAddPayload",
+    "DiscountRedeemCodeBulkCreation",
+    "DiscountRedeemCodeBulkCreationCode",
+    "DiscountRedeemCodeBulkCreationCodeConnection",
+    "DiscountRedeemCodeBulkCreationCodeEdge",
+    "DiscountRedeemCodeConnection",
+    "DiscountRedeemCodeEdge",
+    "DiscountRedeemCodeInput",
+    "DiscountShareableUrl",
+    "DiscountShareableUrlTargetType",
+    "DiscountShippingDestinationSelection",
+    "DiscountShippingDestinationSelectionInput",
+    "DiscountSortKeys",
+    "DiscountStatus",
+    "DiscountTargetType",
+    "DiscountType",
+    "DiscountUserError",
+    "DraftOrderAppliedDiscount",
+    "DraftOrderAppliedDiscountInput",
+    "DraftOrderAppliedDiscountType",
+    "DraftOrderDiscountNotAppliedWarning",
+    "DraftOrderPlatformDiscount",
+    "DraftOrderPlatformDiscountAllocation",
+    "DraftOrderPlatformDiscountAllocationTarget",
+    "ExchangeLineItemAppliedDiscountInput",
+    "ExchangeLineItemAppliedDiscountValueInput",
+    "FinancialSummaryDiscountAllocation",
+    "FinancialSummaryDiscountApplication",
+    "ManualDiscountApplication",
+    "MerchandiseDiscountClass",
+    "OrderCreateDiscountCodeInput",
+    "OrderCreateFixedDiscountCodeAttributesInput",
+    "OrderCreateFreeShippingDiscountCodeAttributesInput",
+    "OrderCreatePercentageDiscountCodeAttributesInput",
+    "OrderEditAddLineItemDiscountPayload",
+    "OrderEditAppliedDiscountInput",
+    "OrderEditRemoveDiscountPayload",
+    "OrderEditRemoveDiscountUserError",
+    "OrderEditRemoveDiscountUserErrorCode",
+    "OrderEditRemoveLineItemDiscountPayload",
+    "OrderEditUpdateDiscountPayload",
+    "OrderEditUpdateDiscountUserError",
+    "OrderEditUpdateDiscountUserErrorCode",
+    "OrderStagedChangeAddLineItemDiscount",
+    "OrderStagedChangeRemoveDiscount",
+    "PriceRuleDiscountCode",
+    "PriceRuleDiscountCodeConnection",
+    "PriceRuleDiscountCodeEdge",
+    "ScriptDiscountApplication",
+    "ShippingDiscountClass",
+    "ShopPayPaymentRequestDiscount",
+    "SubscriptionAppliedCodeDiscount",
+    "SubscriptionAtomicManualDiscountInput",
+    "SubscriptionDiscount",
+    "SubscriptionDiscountAllocation",
+    "SubscriptionDiscountConnection",
+    "SubscriptionDiscountEdge",
+    "SubscriptionDiscountEntitledLines",
+    "SubscriptionDiscountFixedAmountValue",
+    "SubscriptionDiscountPercentageValue",
+    "SubscriptionDiscountRejectionReason",
+    "SubscriptionDiscountValue",
+    "SubscriptionDraftDiscountAddPayload",
+    "SubscriptionDraftDiscountCodeApplyPayload",
+    "SubscriptionDraftDiscountRemovePayload",
+    "SubscriptionDraftDiscountUpdatePayload",
+    "SubscriptionDraftFreeShippingDiscountAddPayload",
+    "SubscriptionDraftFreeShippingDiscountUpdatePayload",
+    "SubscriptionFreeShippingDiscountInput",
+    "SubscriptionManualDiscount",
+    "SubscriptionManualDiscountConnection",
+    "SubscriptionManualDiscountEdge",
+    "SubscriptionManualDiscountEntitledLinesInput",
+    "SubscriptionManualDiscountFixedAmountInput",
+    "SubscriptionManualDiscountInput",
+    "SubscriptionManualDiscountLinesInput",
+    "SubscriptionManualDiscountValueInput",
+    "SubscriptionPricingPolicyCycleDiscountsInput"
+  ],
+  "DiscountCodeBasicInput": {
+    "fields": [
+      "combinesWith:DiscountCombinesWithInput",
+      "title:String",
+      "startsAt:DateTime",
+      "endsAt:DateTime",
+      "appliesOncePerCustomer:Boolean",
+      "code:String",
+      "usageLimit:Int",
+      "context:DiscountContextInput",
+      "minimumRequirement:DiscountMinimumRequirementInput",
+      "customerGets:DiscountCustomerGetsInput",
+      "recurringCycleLimit:Int"
+    ]
+  },
+  "DiscountCodeFreeShippingInput": {
+    "fields": [
+      "combinesWith:DiscountCombinesWithInput",
+      "title:String",
+      "startsAt:DateTime",
+      "endsAt:DateTime",
+      "appliesOncePerCustomer:Boolean",
+      "code:String",
+      "usageLimit:Int",
+      "context:DiscountContextInput",
+      "minimumRequirement:DiscountMinimumRequirementInput",
+      "destination:DiscountShippingDestinationSelectionInput",
+      "maximumShippingPrice:Decimal",
+      "recurringCycleLimit:Int",
+      "appliesOnOneTimePurchase:Boolean",
+      "appliesOnSubscription:Boolean"
+    ]
+  }
+}

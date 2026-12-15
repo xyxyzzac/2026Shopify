@@ -1,0 +1,44 @@
+{
+ "cartAdd": {
+  "status": 200
+ },
+ "page": {
+  "url": "https://glomyx.com/products/glomyx-motor-scent?cb=...",
+  "status": 200,
+  "bytes": 378627,
+  "select": 2,
+  "option": 44,
+  "chooseModel": 1,
+  "completeSetup": 1,
+  "oilName": 2,
+  "oilSub": 1,
+  "yourSelection": 1,
+  "modelLine": "Orange Raptor",
+  "dataVid": "68360644690008",
+  "oilImg": "//glomyx.com/cdn/shop/files/oil-5-pack.png?v=1795879293&width=200",
+  "wasBlock": "<span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">€99,90 EUR",
+  "swatchImg": 0,
+  "pickerOptionBtns": 22,
+  "bundleHint": "Pick your model above &mdash; the 30% / 40% bundle discount is applied automatically at checkout.",
+  "bundleBuy1": "Standard price &middot; no bundle discount",
+  "order_ok": true,
+  "idx": {
+   "iH1": 203169,
+   "iPrice": 203330,
+   "iVpLabel": 205542,
+   "iPicker": 205982,
+   "iBundle": 218413,
+   "iSetup": 223719,
+   "iQty": 221440,
+   "iBuy": 232090
+  },
+  "order_detail": {
+   "h1_first": true,
+   "price_before_picker": true,
+   "label_before_picker": true,
+   "picker_before_bundle": true,
+   "bundle_before_setup": true,
+   "setup_after_picker": true
+  }
+ }
+}

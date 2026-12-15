@@ -1,0 +1,20 @@
+{
+ "out": {
+  "label": "MAIN_189060284504",
+  "blocks": 11,
+  "block_order": 11,
+  "threshold": "2900",
+  "dollar_literal_in_ship": false,
+  "b6cTB9_exists": false,
+  "JCkTRG": false,
+  "M84j8r": false,
+  "badges": false,
+  "Fq6rGT": false,
+  "has_lang_currency_header": true,
+  "settings_keys": [
+   "currency_code_enabled",
+   "auto_currency"
+  ]
+ },
+ "productJson": ""
+}

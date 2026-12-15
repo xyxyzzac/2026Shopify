@@ -1,0 +1,41 @@
+{
+ "item": "A1",
+ "title": "页脚：Mon – Fri 破折号后补空格、Weekend 同款、Email Us 全角冒号改半角",
+ "mode": "dry",
+ "generatedAt": "2026-11-29T15:23:28.195Z",
+ "shops": {
+  "glomyx": {
+   "ok": true,
+   "before": {
+    "bytes": 4102,
+    "am18": 1,
+    "amDash": 0,
+    "colon": 1
+   },
+   "after": {
+    "bytes": 4107,
+    "am18": 0,
+    "amDash": 2,
+    "colon": 0
+   },
+   "pending": true
+  },
+  "wc": {
+   "ok": true,
+   "before": {
+    "bytes": 3966,
+    "am18": 1,
+    "amDash": 0,
+    "colon": 1
+   },
+   "after": {
+    "bytes": 3971,
+    "am18": 0,
+    "amDash": 2,
+    "colon": 0
+   },
+   "pending": true
+  }
+ },
+ "errors": []
+}

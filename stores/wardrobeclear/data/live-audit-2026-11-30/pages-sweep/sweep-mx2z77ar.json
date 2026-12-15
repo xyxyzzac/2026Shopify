@@ -1,0 +1,302 @@
+[
+ {
+  "page": "/collections/all-products?page=1",
+  "url": "https://wardrobeclear.com/collections/all-products?page=1&cb=mx2z77ar",
+  "status": 200,
+  "file": "collections_all_products_page_1.html",
+  "checks": {
+   "gluedPmWeekend": 0,
+   "doubleColon": 0,
+   "i18nError": 0,
+   "liquidLeak": 3,
+   "undefinedStr": 0,
+   "lastUpdated": 0,
+   "cjk": 2,
+   "nbspVisible": 0,
+   "imgNoAlt": 0,
+   "imgEmptyAlt": 0,
+   "emptySrc": 0,
+   "dupAlt": {
+    "max": 2,
+    "sample": "wardrobeclear"
+   },
+   "title": "All Products\n &ndash; wardrobeclear",
+   "h2": [],
+   "chars": 882880
+  }
+ },
+ {
+  "page": "/cart",
+  "url": "https://wardrobeclear.com/cart?cb=mx2z77ar",
+  "status": 200,
+  "file": "cart.html",
+  "checks": {
+   "gluedPmWeekend": 0,
+   "doubleColon": 0,
+   "i18nError": 0,
+   "liquidLeak": 3,
+   "undefinedStr": 0,
+   "lastUpdated": 0,
+   "cjk": 0,
+   "nbspVisible": 0,
+   "imgNoAlt": 0,
+   "imgEmptyAlt": 0,
+   "emptySrc": 0,
+   "dupAlt": {
+    "max": 2,
+    "sample": "wardrobeclear"
+   },
+   "title": "Your Shopping Cart\n &ndash; wardrobeclear",
+   "h2": [],
+   "chars": 181231
+  }
+ },
+ {
+  "page": "/search?q=sweatpants",
+  "url": "https://wardrobeclear.com/search?q=sweatpants&cb=mx2z77ar",
+  "status": 200,
+  "file": "search_q_sweatpants.html",
+  "checks": {
+   "gluedPmWeekend": 0,
+   "doubleColon": 0,
+   "i18nError": 0,
+   "liquidLeak": 3,
+   "undefinedStr": 0,
+   "lastUpdated": 0,
+   "cjk": 0,
+   "nbspVisible": 0,
+   "imgNoAlt": 0,
+   "imgEmptyAlt": 0,
+   "emptySrc": 0,
+   "dupAlt": {
+    "max": 2,
+    "sample": "wardrobeclear"
+   },
+   "title": "Search: 13 results found for &quot;sweatpants&quot;\n &ndash; wardrobeclear",
+   "h2": [],
+   "chars": 432811
+  }
+ },
+ {
+  "page": "/pages/about-us",
+  "url": "https://wardrobeclear.com/pages/about-us?cb=mx2z77ar",
+  "status": 200,
+  "file": "pages_about_us.html",
+  "checks": {
+   "gluedPmWeekend": 0,
+   "doubleColon": 0,
+   "i18nError": 0,
+   "liquidLeak": 3,
+   "undefinedStr": 0,
+   "lastUpdated": 0,
+   "cjk": 0,
+   "nbspVisible": 0,
+   "imgNoAlt": 0,
+   "imgEmptyAlt": 0,
+   "emptySrc": 0,
+   "dupAlt": {
+    "max": 2,
+    "sample": "wardrobeclear"
+   },
+   "title": "About Us\n &ndash; wardrobeclear",
+   "h2": [],
+   "chars": 160694
+  }
+ },
+ {
+  "page": "/pages/contact-us",
+  "url": "https://wardrobeclear.com/pages/contact-us?cb=mx2z77ar",
+  "status": 200,
+  "file": "pages_contact_us.html",
+  "checks": {
+   "gluedPmWeekend": 0,
+   "doubleColon": 0,
+   "i18nError": 0,
+   "liquidLeak": 3,
+   "undefinedStr": 0,
+   "lastUpdated": 0,
+   "cjk": 0,
+   "nbspVisible": 0,
+   "imgNoAlt": 0,
+   "imgEmptyAlt": 0,
+   "emptySrc": 0,
+   "dupAlt": {
+    "max": 2,
+    "sample": "wardrobeclear"
+   },
+   "title": "Contact Us\n &ndash; wardrobeclear",
+   "h2": [
+    "1. Customer Support",
+    "2. Response Time",
+    "3. Business Hours",
+    "4. Company Information"
+   ],
+   "chars": 161944
+  }
+ },
+ {
+  "page": "/pages/return-policy",
+  "url": "https://wardrobeclear.com/pages/return-policy?cb=mx2z77ar",
+  "status": 200,
+  "file": "pages_return_policy.html",
+  "checks": {
+   "gluedPmWeekend": 0,
+   "doubleColon": 0,
+   "i18nError": 0,
+   "liquidLeak": 3,
+   "undefinedStr": 0,
+   "lastUpdated": 0,
+   "cjk": 0,
+   "nbspVisible": 0,
+   "imgNoAlt": 0,
+   "imgEmptyAlt": 0,
+   "emptySrc": 0,
+   "dupAlt": {
+    "max": 2,
+    "sample": "wardrobeclear"
+   },
+   "title": "Return Policy\n &ndash; wardrobeclear",
+   "h2": [
+    "1. Return Window",
+    "2. Return Eligibility",
+    "3. How to Start a Return",
+    "4. Return Shipping",
+    "5. Refund Timing",
+    "6. Partial Refunds"
+   ],
+   "chars": 164596
+  }
+ },
+ {
+  "page": "/pages/shipping-policy",
+  "url": "https://wardrobeclear.com/pages/shipping-policy?cb=mx2z77ar",
+  "status": 200,
+  "file": "pages_shipping_policy.html",
+  "checks": {
+   "gluedPmWeekend": 0,
+   "doubleColon": 0,
+   "i18nError": 0,
+   "liquidLeak": 3,
+   "undefinedStr": 0,
+   "lastUpdated": 0,
+   "cjk": 0,
+   "nbspVisible": 0,
+   "imgNoAlt": 0,
+   "imgEmptyAlt": 0,
+   "emptySrc": 0,
+   "dupAlt": {
+    "max": 2,
+    "sample": "wardrobeclear"
+   },
+   "title": "Shipping Policy\n &ndash; wardrobeclear",
+   "h2": [
+    "1. Worldwide Shipping",
+    "2. Processing Time",
+    "3. Shipping Rates",
+    "4. Estimated Shipping Time",
+    "5. Shipping Method",
+    "6. Tracking"
+   ],
+   "chars": 164563
+  }
+ },
+ {
+  "page": "/pages/privacy-policy",
+  "url": "https://wardrobeclear.com/pages/privacy-policy?cb=mx2z77ar",
+  "status": 200,
+  "file": "pages_privacy_policy.html",
+  "checks": {
+   "gluedPmWeekend": 0,
+   "doubleColon": 0,
+   "i18nError": 0,
+   "liquidLeak": 3,
+   "undefinedStr": 0,
+   "lastUpdated": 0,
+   "cjk": 0,
+   "nbspVisible": 0,
+   "imgNoAlt": 0,
+   "imgEmptyAlt": 0,
+   "emptySrc": 0,
+   "dupAlt": {
+    "max": 2,
+    "sample": "wardrobeclear"
+   },
+   "title": "Privacy Policy\n &ndash; wardrobeclear",
+   "h2": [
+    "Contents",
+    "1. Data We Collect",
+    "2. How We Use Your Data",
+    "3. How We Share Your Data",
+    "4. Cookies",
+    "5. Your Rights"
+   ],
+   "chars": 165877
+  }
+ },
+ {
+  "page": "/pages/terms-of-service",
+  "url": "https://wardrobeclear.com/pages/terms-of-service?cb=mx2z77ar",
+  "status": 200,
+  "file": "pages_terms_of_service.html",
+  "checks": {
+   "gluedPmWeekend": 0,
+   "doubleColon": 0,
+   "i18nError": 0,
+   "liquidLeak": 3,
+   "undefinedStr": 0,
+   "lastUpdated": 0,
+   "cjk": 0,
+   "nbspVisible": 0,
+   "imgNoAlt": 0,
+   "imgEmptyAlt": 0,
+   "emptySrc": 0,
+   "dupAlt": {
+    "max": 2,
+    "sample": "wardrobeclear"
+   },
+   "title": "Terms of Service\n &ndash; wardrobeclear",
+   "h2": [
+    "Contents",
+    "1. About These Terms",
+    "2. Contract and Order Acceptance",
+    "3. Pricing and Payment",
+    "4. Delivery",
+    "5. Returns and Refunds"
+   ],
+   "chars": 166975
+  }
+ },
+ {
+  "page": "/pages/intellectual-property-rights",
+  "url": "https://wardrobeclear.com/pages/intellectual-property-rights?cb=mx2z77ar",
+  "status": 200,
+  "file": "pages_intellectual_property_rights.html",
+  "checks": {
+   "gluedPmWeekend": 0,
+   "doubleColon": 0,
+   "i18nError": 0,
+   "liquidLeak": 3,
+   "undefinedStr": 0,
+   "lastUpdated": 0,
+   "cjk": 0,
+   "nbspVisible": 0,
+   "imgNoAlt": 0,
+   "imgEmptyAlt": 0,
+   "emptySrc": 0,
+   "dupAlt": {
+    "max": 2,
+    "sample": "wardrobeclear"
+   },
+   "title": "Intellectual Property Rights\n &ndash; wardrobeclear",
+   "h2": [
+    "1. Ownership of Website Content",
+    "2. Trademarks and Brand Names",
+    "3. Limited Licence",
+    "4. Prohibited Use",
+    "5. Product Images and Descriptions",
+    "6. Reporting Infringement"
+   ],
+   "chars": 166008
+  }
+ }
+]

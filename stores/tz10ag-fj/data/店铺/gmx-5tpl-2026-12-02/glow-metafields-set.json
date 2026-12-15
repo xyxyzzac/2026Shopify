@@ -1,0 +1,26 @@
+{
+ "metafields": [
+  {
+   "id": "gid://shopify/Metafield/193486142603352",
+   "key": "compare_at_price",
+   "namespace": "custom",
+   "value": "90.0",
+   "type": "number_decimal"
+  },
+  {
+   "id": "gid://shopify/Metafield/193486142636120",
+   "key": "compare_at_price",
+   "namespace": "custom",
+   "value": "59.98",
+   "type": "number_decimal"
+  },
+  {
+   "id": "gid://shopify/Metafield/193486142668888",
+   "key": "compare_at_price",
+   "namespace": "custom",
+   "value": "59.98",
+   "type": "number_decimal"
+  }
+ ],
+ "userErrors": []
+}

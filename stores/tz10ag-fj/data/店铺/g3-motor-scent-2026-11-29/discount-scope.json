@@ -1,0 +1,67 @@
+{
+ "data": {
+  "automaticDiscountNodes": {
+   "nodes": [
+    {
+     "id": "gid://shopify/DiscountAutomaticNode/1563171487832",
+     "automaticDiscount": {
+      "title": "Motor Scent - Buy 2 (30% off)",
+      "status": "ACTIVE",
+      "startsAt": "2026-11-28T14:48:51Z",
+      "endsAt": null,
+      "customerGets": {
+       "value": {
+        "percentage": 0.3
+       },
+       "items": {
+        "products": {
+         "nodes": [
+          {
+           "id": "gid://shopify/Product/15581340008536",
+           "handle": "glomyx-motor-scent"
+          }
+         ]
+        }
+       }
+      }
+     }
+    },
+    {
+     "id": "gid://shopify/DiscountAutomaticNode/1563171520600",
+     "automaticDiscount": {
+      "title": "Motor Scent - Buy 3 (40% off)",
+      "status": "ACTIVE",
+      "startsAt": "2026-11-28T14:48:52Z",
+      "endsAt": null,
+      "customerGets": {
+       "value": {
+        "percentage": 0.4
+       },
+       "items": {
+        "products": {
+         "nodes": [
+          {
+           "id": "gid://shopify/Product/15581340008536",
+           "handle": "glomyx-motor-scent"
+          }
+         ]
+        }
+       }
+      }
+     }
+    }
+   ]
+  }
+ },
+ "extensions": {
+  "cost": {
+   "requestedQueryCost": 52,
+   "actualQueryCost": 6,
+   "throttleStatus": {
+    "maximumAvailable": 2000,
+    "currentlyAvailable": 1994,
+    "restoreRate": 100
+   }
+  }
+ }
+}

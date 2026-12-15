@@ -1,0 +1,43 @@
+{
+ "total": 196,
+ "onesuffix": [
+  {
+   "handle": "brightmas-smart-balcony-lights",
+   "suffix": "1to1",
+   "status": "ACTIVE"
+  },
+  {
+   "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+   "suffix": "1to1",
+   "status": "ACTIVE"
+  }
+ ],
+ "othersample": [
+  {
+   "handle": "starbucks-bearista-surprise-box-1",
+   "suffix": null,
+   "status": "DRAFT"
+  },
+  {
+   "handle": "hanging-santa",
+   "suffix": null,
+   "status": "ACTIVE"
+  },
+  {
+   "handle": "console",
+   "suffix": null,
+   "status": "DRAFT"
+  },
+  {
+   "handle": "starbucks-bearista-surprise-box",
+   "suffix": null,
+   "status": "DRAFT"
+  },
+  {
+   "handle": "drawstring-push-up-bra",
+   "suffix": null,
+   "status": "ACTIVE"
+  }
+ ],
+ "othersWithSuffix": 0
+}

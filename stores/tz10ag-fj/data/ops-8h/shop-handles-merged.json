@@ -1,0 +1,63 @@
+{
+ "schemaRoundTrip": true,
+ "dataRoundTrip": true,
+ "secOrigLen": 5205,
+ "headPatched": true,
+ "branchPatched": true,
+ "secNewLen": 6102,
+ "secHasSettingRef": 2,
+ "secHasNewBranch": true,
+ "userErrors": [
+  {
+   "field": [
+    "files"
+   ],
+   "message": "Section 20: setting with id=\"shop_grid_handles\" default can't be blank"
+  }
+ ],
+ "upserted": [
+  {
+   "filename": "config/settings_data.json"
+  },
+  {
+   "filename": "sections/gmx-product-grid.liquid"
+  }
+ ],
+ "readback": {
+  "schema": {
+   "size": 58339,
+   "checksum": "e380e1b1826eebda8257ef031e1f36cb",
+   "len": 58459,
+   "hasKey": false,
+   "hasLabel": false,
+   "groupName": false
+  },
+  "data": {
+   "size": 13379,
+   "checksum": "a51ddc3e34898ebcf3283f91020a1ca8",
+   "len": 18332,
+   "keys": 177,
+   "keysBefore": 176,
+   "handles": [
+    "brightmas-smart-balcony-lights",
+    "diy-led-pixel-curtain-lights",
+    "glowlume-lights",
+    "christmas",
+    "merryglow-christmas-sky-projector-220307684601",
+    "glomyx-motor-scent",
+    "glomyx-4k-64mp-flip-screen-digital-camera"
+   ],
+   "count": 7,
+   "bareMotor": 0,
+   "bareMotorAnywhere": 0,
+   "orderOk": true
+  },
+  "section": {
+   "size": 6246,
+   "checksum": "7f942813c64ebe272f25c8d1d9500ef1",
+   "len": 6102,
+   "settingRefs": 2,
+   "allProductsRef": 1
+  }
+ }
+}

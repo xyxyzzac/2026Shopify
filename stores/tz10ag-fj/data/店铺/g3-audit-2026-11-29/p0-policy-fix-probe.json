@@ -1,0 +1,70 @@
+{
+ "generatedAt": "2026-11-29T17:13:14.530Z",
+ "policiesQueryErr": "Error: GQL [{\"message\":\"Selections can't be made on scalars (field 'body' returns HTML but has selections [\\\"... on OnlineStorePolicyUrl { ... }\\\"])\",\"locations\":[{\"line\":1,\"column\":36}],\"path\":[\"query\",\"shop\",\"shopPolicies\",\"body\"],\"extensions\":{\"code\":\"selectionMismatch\",\"nodeName\":\"field 'body'\",\"typeName\":\"HTML\"}}]",
+ "policyTypes": null,
+ "policies": [
+  {
+   "handle": "privacy-policy",
+   "title": "Privacy policy",
+   "chars": 18306,
+   "styleOpen": -1,
+   "styleClose": -1,
+   "styleTags": 0,
+   "opPageHits": 0,
+   "first40": "<div>\n  <p>Last updated: {{ last_updated",
+   "afterStyleHead": null,
+   "tail": "}. {% if selling_to_europe %}For the purpose of applicable data protection laws, we are the data controller of your personal information. {% endif %}</p>\n</div>"
+  },
+  {
+   "handle": "refund-policy",
+   "title": "Refund policy",
+   "chars": 5705,
+   "styleOpen": -1,
+   "styleClose": -1,
+   "styleTags": 0,
+   "opPageHits": 0,
+   "first40": "<p><strong>Return &amp; Refund Policy</s",
+   "afterStyleHead": null,
+   "tail": ".</p>\n<p><strong>9. Contact us</strong></p>\n<p>Email: <a href=\"mailto:support@glomyx.com\">support@glomyx.com</a>. We usually reply within 1–2 business days.</p>"
+  },
+  {
+   "handle": "shipping-policy",
+   "title": "Shipping",
+   "chars": 3851,
+   "styleOpen": 0,
+   "styleClose": 1036,
+   "styleTags": 1,
+   "opPageHits": 2,
+   "first40": "<style>\n.op-page{max-width:860px;margin:",
+   "afterStyleHead": "\n<div class=\"op-page\">\n<p><strong>Shipping &amp; Delivery</strong></p>\n<p>Last updated: 12 November 2026</p>\n<p>We ship <strong>worldwide</strong>. The exact list of destination countries available is shown at checkout, and shipping charges",
+   "tail": "</p>\n<h2>8. Questions</h2>\n<p>If you have any questions about shipping or delivery, email <a href=\"mailto:support@glomyx.com\">support@glomyx.com</a>.</p>\n</div>"
+  },
+  {
+   "handle": "terms-of-service",
+   "title": "Terms of service",
+   "chars": 2836,
+   "styleOpen": -1,
+   "styleClose": -1,
+   "styleTags": 0,
+   "opPageHits": 0,
+   "first40": "<p>Last updated: 10 November 2026</p>\n<p",
+   "afterStyleHead": null,
+   "tail": "rong><br>\nRM509, 5/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong</p>\n<object data=\"https://www.9-bill.com/index/text\" style=\"width:100%\"></object>"
+  }
+ ],
+ "fileSizes": {
+  "config/settings_data.json": "13379",
+  "layout/theme.liquid": "4422",
+  "sections/main-heading.liquid": "6573"
+ },
+ "layoutMainHeadingContext": [
+  "ss.css' | asset_url | stylesheet_tag\n      if request.page_type == \"policy\"\n      echo 'hdt-policy.css' | asset_url | stylesheet_tag\n      endif\n    -%}\n    {{ content_for_header }}\n    {%- endunless -%}\n\n  </head>\n\n  <body class=\"hdt-page-type-{{ request.page_type }}{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_",
+  "less -%}\n    <main id=\"MainContent\" class=\"content-for-layout focus-none\" role=\"main\" tabindex=\"-1\">\n      {%- if request.page_type == \"policy\" -%}\n        {%- section 'main-heading' -%}\n      {%- endif -%}\n      {{ content_for_layout }}\n    </main>\n\n    {%- unless template == 'product.only_config' and request.design_mode == false -%}\n    {%- sections 'foote",
+  "    <main id=\"MainContent\" class=\"content-for-layout focus-none\" role=\"main\" tabindex=\"-1\">\n      {%- if request.page_type == \"policy\" -%}\n        {%- section 'main-heading' -%}\n      {%- endif -%}\n      {{ content_for_layout }}\n    </main>\n\n    {%- unless template == 'product.only_config' and request.design_mode == false -%}\n    {%- sections 'footer-group' ",
+  "ayout focus-none\" role=\"main\" tabindex=\"-1\">\n      {%- if request.page_type == \"policy\" -%}\n        {%- section 'main-heading' -%}\n      {%- endif -%}\n      {{ content_for_layout }}\n    </main>\n\n    {%- unless template == 'product.only_config' and request.design_mode == false -%}\n    {%- sections 'footer-group' -%}\n    {%- if request.page_type == \"index\" or "
+ ],
+ "mainHeadingHead": "<!-- sections/main-heading.liquid -->\n{%- liquid\n  assign page_type = request.page_type\n  if page_type contains 'customers'\n    assign page_type = 'customers'\n  endif\n-%}\n{%- style -%}#shopify-section-{{ section.id }} { --section-pt:{{ section.settings.padding_top }}px; --section-pb:{{ section.settings.padding_bottom }}px; --section-prate:{{ section.settings.padding_rate }}; }.hdt-spacing_hd{gap:{{section.settings.spacing_hd}}px}.hdt-heading-template .hdt-heading-banner img{width:100%;height:100%;object-fit:cover;object-position:center}.hdt-heading-template .hdt-main-heading{z-index:2}.hdt-breadcrumb ul svg{margin:0 10px}{%- if section.settings.spacing_hd>=30 -%}@media(max-width:767px){.section-{{section.id}}.hdt-spacing_hd{gap:20px}}{%- endif -%}{%- endstyle -%}\n<div class=\"hdt-heading-template hdt-section-spacing hdt-s-gradient section-{{ section.id }} hdt-relative\" color-scheme=\"{{ section.settings.color_scheme }}\">\n  <div class=\"hdt-heading-banner hdt-full-width-link\">\n    {%- if section.settings.image != blank -%}\n      {{ section.settings.image | image_url: width: section.settings.image.width | image_tag: loading: 'lazy', width: section.settings.image.width, height: section.s",
+ "mainHeadingHasStyle": 0,
+ "mixAndMatchContext": ",\n    \"brand_headline\": \"\",\n    \"brand_description\": \"<p></p>\",\n    \"brand_image_width\": 100,\n    \"cart_type\": \"notification\",\n    \"show_vendor\": false,\n    \"show_cart_note\": false,\n    \"cart_drawer_collection\": \"\",\n    \"sections\": {\n      \"toolbar-mobile\": {\n        \"type\": \"toolbar-mobile\",\n        \"settings\": {\n          \"color_scheme\": \"\",\n          \"show_txt\": true\n        }\n      },\n      \"main-heading\": {\n        \"type\": \"main-heading\",\n        \"blocks\": {\n          \"a2b9d1bd-89e6-4e78-be44-a308d6472156\": {\n            \"type\": \"1\",\n            \"settings\": {\n              \"heading\": \"<p>Mix and Match</p>\",\n              \"heading_size\": \"h4\"\n            }\n          },\n          \"ae2f8f42-c195-4bd9-99c3-d52095ce0902\": {\n            \"type\": \"2\",\n            \"settings\": {}\n          }\n        },\n        \"block_order\": [\n          \"a2b9d1bd-89e6-4e78-be44-a308d6472156\",\n          \"ae2f8",
+ "settingsDataSize": 18667
+}

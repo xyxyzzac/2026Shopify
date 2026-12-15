@@ -1,0 +1,152 @@
+{
+  "#1003": [
+    {
+      "id": "gid://shopify/Order/19032839127273",
+      "name": "#1003",
+      "createdAt": "2026-11-23T11:51:11Z",
+      "updatedAt": "2026-11-25T07:09:34Z",
+      "cancelledAt": null,
+      "closedAt": "2026-11-25T07:09:34Z",
+      "displayFulfillmentStatus": "FULFILLED",
+      "displayFinancialStatus": "PAID",
+      "totalPriceSet": {
+        "shopMoney": {
+          "amount": "26.98"
+        }
+      },
+      "fulfillments": [
+        {
+          "id": "gid://shopify/Fulfillment/7376721346793",
+          "status": "SUCCESS",
+          "createdAt": "2026-11-25T07:09:33Z",
+          "updatedAt": "2026-11-25T07:09:33Z",
+          "trackingInfo": [
+            {
+              "number": "SYD8382750516YQ",
+              "url": "https://t.17track.net/#nums=SYD8382750516YQ",
+              "company": "4PX"
+            }
+          ],
+          "fulfillmentLineItems": {
+            "nodes": [
+              {
+                "quantity": 1,
+                "lineItem": {
+                  "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants"
+                }
+              }
+            ]
+          },
+          "events": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  ],
+  "#1004": [
+    {
+      "id": "gid://shopify/Order/19033901007081",
+      "name": "#1004",
+      "createdAt": "2026-11-23T20:57:23Z",
+      "updatedAt": "2026-11-25T07:10:15Z",
+      "cancelledAt": null,
+      "closedAt": "2026-11-25T07:10:15Z",
+      "displayFulfillmentStatus": "FULFILLED",
+      "displayFinancialStatus": "PAID",
+      "totalPriceSet": {
+        "shopMoney": {
+          "amount": "39.98"
+        }
+      },
+      "fulfillments": [
+        {
+          "id": "gid://shopify/Fulfillment/7376722264297",
+          "status": "SUCCESS",
+          "createdAt": "2026-11-25T07:10:14Z",
+          "updatedAt": "2026-11-25T07:10:14Z",
+          "trackingInfo": [
+            {
+              "number": "SYD8382727455YQ",
+              "url": "https://t.17track.net/#nums=SYD8382727455YQ",
+              "company": "4PX"
+            }
+          ],
+          "fulfillmentLineItems": {
+            "nodes": [
+              {
+                "quantity": 1,
+                "lineItem": {
+                  "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants"
+                }
+              },
+              {
+                "quantity": 1,
+                "lineItem": {
+                  "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants"
+                }
+              }
+            ]
+          },
+          "events": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  ],
+  "#1005": [
+    {
+      "id": "gid://shopify/Order/19034238353641",
+      "name": "#1005",
+      "createdAt": "2026-11-24T00:02:42Z",
+      "updatedAt": "2026-11-25T07:10:17Z",
+      "cancelledAt": null,
+      "closedAt": "2026-11-25T07:10:17Z",
+      "displayFulfillmentStatus": "FULFILLED",
+      "displayFinancialStatus": "PAID",
+      "totalPriceSet": {
+        "shopMoney": {
+          "amount": "26.98"
+        }
+      },
+      "fulfillments": [
+        {
+          "id": "gid://shopify/Fulfillment/7376722362601",
+          "status": "SUCCESS",
+          "createdAt": "2026-11-25T07:10:16Z",
+          "updatedAt": "2026-11-25T07:10:16Z",
+          "trackingInfo": [
+            {
+              "number": "SYD8382691608YQ",
+              "url": "https://t.17track.net/#nums=SYD8382691608YQ",
+              "company": "4PX"
+            }
+          ],
+          "fulfillmentLineItems": {
+            "nodes": [
+              {
+                "quantity": 1,
+                "lineItem": {
+                  "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants"
+                }
+              }
+            ]
+          },
+          "events": {
+            "nodes": []
+          }
+        }
+      ]
+    }
+  ],
+  "_window": {
+    "ordersCountPaidOrRefunded": 53,
+    "windowSize": 50,
+    "oldestInWindow": "#1006",
+    "newestInWindow": "wardrobeclear1055",
+    "has1003": false,
+    "has1004": false,
+    "has1005": false
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "before": {
+    "status": 200,
+    "published_at": null,
+    "scope": "web"
+  },
+  "putStatus": 406,
+  "putBody": "",
+  "afterPut": {
+    "status": 200,
+    "published_at": null,
+    "scope": "web"
+  },
+  "publications": {
+    "status": 200,
+    "json": {
+      "errors": [
+        {
+          "message": "Access denied for publications field. Required access: `read_publications` access scope.",
+          "locations": [
+            {
+              "line": 1,
+              "column": 3
+            }
+          ],
+          "extensions": {
+            "code": "ACCESS_DENIED",
+            "documentation": "https://shopify.dev/api/usage/access-scopes",
+            "requiredAccess": "`read_publications` access scope."
+          },
+          "path": [
+            "publications"
+          ]
+        }
+      ],
+      "data": null,
+      "extensions": {
+        "cost": {
+          "requestedQueryCost": 6,
+          "actualQueryCost": 2,
+          "throttleStatus": {
+            "maximumAvailable": 2000,
+            "currentlyAvailable": 1998,
+            "restoreRate": 100
+          }
+        }
+      }
+    }
+  },
+  "publishable": {
+    "status": 200,
+    "json": {
+      "errors": [
+        {
+          "message": "Access denied for publishablePublish field. Required access: `write_publications` access scope. Also: The user must have permission to create and edit products or create and edit catalogs.",
+          "locations": [
+            {
+              "line": 1,
+              "column": 48
+            }
+          ],
+          "extensions": {
+            "code": "ACCESS_DENIED",
+            "documentation": "https://shopify.dev/api/usage/access-scopes",
+            "requiredAccess": "`write_publications` access scope. Also: The user must have permission to create and edit products or create and edit catalogs."
+          },
+          "path": [
+            "publishablePublish"
+          ]
+        }
+      ],
+      "data": {
+        "publishablePublish": null
+      },
+      "extensions": {
+        "cost": {
+          "requestedQueryCost": 10,
+          "actualQueryCost": 10,
+          "throttleStatus": {
+            "maximumAvailable": 2000,
+            "currentlyAvailable": 1990,
+            "restoreRate": 100
+          }
+        }
+      }
+    }
+  }
+}

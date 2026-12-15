@@ -1,0 +1,166 @@
+[
+  {
+    "id": "gid://shopify/Menu/276753350744",
+    "handle": "main-menu",
+    "title": "Main menu",
+    "items": [
+      {
+        "id": "gid://shopify/MenuItem/671504793688",
+        "title": "Home",
+        "type": "FRONTPAGE",
+        "url": "/",
+        "resourceId": null,
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/671504826456",
+        "title": "Catalog",
+        "type": "CATALOG",
+        "url": "/collections/all",
+        "resourceId": null,
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/671504859224",
+        "title": "Contact Us",
+        "type": "PAGE",
+        "url": "/pages/contact-us",
+        "resourceId": "gid://shopify/Page/167995277400",
+        "items": []
+      }
+    ]
+  },
+  {
+    "id": "gid://shopify/Menu/276753383512",
+    "handle": "footer",
+    "title": "Footer menu",
+    "items": [
+      {
+        "id": "gid://shopify/MenuItem/671504891992",
+        "title": "Search",
+        "type": "SEARCH",
+        "url": "/search",
+        "resourceId": null,
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/671504990296",
+        "title": "Your Privacy Choices",
+        "type": "PAGE",
+        "url": "/pages/data-sharing-opt-out",
+        "resourceId": "gid://shopify/Page/167941210200",
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/672824819800",
+        "title": "Terms & Conditions",
+        "type": "PAGE",
+        "url": "/pages/terms-of-service",
+        "resourceId": "gid://shopify/Page/168211415128",
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/672824852568",
+        "title": "Intellectual Property Rights",
+        "type": "PAGE",
+        "url": "/pages/intellectual-property-rights",
+        "resourceId": "gid://shopify/Page/168213053528",
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/672826097752",
+        "title": "Contact Us",
+        "type": "PAGE",
+        "url": "/pages/contact-us",
+        "resourceId": "gid://shopify/Page/167995277400",
+        "items": []
+      }
+    ]
+  },
+  {
+    "id": "gid://shopify/Menu/276753416280",
+    "handle": "customer-account-main-menu",
+    "title": "main menu-1",
+    "items": [
+      {
+        "id": "gid://shopify/MenuItem/671504924760",
+        "title": "Home",
+        "type": "FRONTPAGE",
+        "url": "/",
+        "resourceId": null,
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/671504957528",
+        "title": "HOT SALE",
+        "type": "COLLECTION",
+        "url": "/collections/hot-sale",
+        "resourceId": "gid://shopify/Collection/514189328472",
+        "items": []
+      }
+    ]
+  },
+  {
+    "id": "gid://shopify/Menu/276850245720",
+    "handle": "info",
+    "title": "INFO",
+    "items": [
+      {
+        "id": "gid://shopify/MenuItem/671802589272",
+        "title": "ABOUT US",
+        "type": "PAGE",
+        "url": "/pages/about-us",
+        "resourceId": "gid://shopify/Page/167995179096",
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/671802622040",
+        "title": "CONTACT US",
+        "type": "PAGE",
+        "url": "/pages/contact-us",
+        "resourceId": "gid://shopify/Page/167995277400",
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/671802654808",
+        "title": "Privacy Policy",
+        "type": "PAGE",
+        "url": "/pages/privacy-policy",
+        "resourceId": "gid://shopify/Page/167995408472",
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/671802687576",
+        "title": "Return Policy",
+        "type": "PAGE",
+        "url": "/pages/return-policy",
+        "resourceId": "gid://shopify/Page/167995441240",
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/671802720344",
+        "title": "SHIPPING & DELIVERY",
+        "type": "PAGE",
+        "url": "/pages/shipping-delivery",
+        "resourceId": "gid://shopify/Page/167995703384",
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/672824885336",
+        "title": "Terms & Conditions",
+        "type": "PAGE",
+        "url": "/pages/terms-of-service",
+        "resourceId": "gid://shopify/Page/168211415128",
+        "items": []
+      },
+      {
+        "id": "gid://shopify/MenuItem/672824918104",
+        "title": "Intellectual Property Rights",
+        "type": "PAGE",
+        "url": "/pages/intellectual-property-rights",
+        "resourceId": "gid://shopify/Page/168213053528",
+        "items": []
+      }
+    ]
+  }
+]

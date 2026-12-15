@@ -1,0 +1,38 @@
+{
+ "scrollW": 390,
+ "innerW": 390,
+ "country": "AT",
+ "now": {
+  "display": "block",
+  "text": "€29,99",
+  "fs": "26px",
+  "box": [
+   16,
+   105.6
+  ],
+  "y": [
+   450.9,
+   482.1
+  ]
+ },
+ "was": {
+  "display": "block",
+  "text": "€99,00",
+  "fs": "16px",
+  "box": [
+   113.6,
+   169.7
+  ],
+  "y": [
+   459.9,
+   479.1
+  ]
+ },
+ "variantsInDom": [
+  "1m (S)",
+  "2m (M)",
+  "3m (L)",
+  "4m (XL)"
+ ],
+ "priceText": "€29,99 €99,00"
+}

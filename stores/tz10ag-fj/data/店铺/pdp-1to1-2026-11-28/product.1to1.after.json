@@ -1,0 +1,269 @@
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "brc-nav-product",
+      "settings": {
+        "back_next_pr": true,
+        "color_scheme": "scheme-c9476b69-abc7-454f-a946-2d5a9f5f3a37",
+        "padding_top": 30,
+        "padding_bottom": 30,
+        "padding_rate": 75
+      }
+    },
+    "main-product": {
+      "type": "main-product",
+      "blocks": {
+        "group_product_rjwCiM": {
+          "type": "_group-product",
+          "settings": {},
+          "blocks": {
+            "product_title_JjxmKw": {
+              "type": "_product-title",
+              "settings": {
+                "hdt_pr_title_size": "h5"
+              },
+              "blocks": {}
+            },
+            "product_price_VhBaXe": {
+              "type": "_product-price",
+              "settings": {},
+              "blocks": {}
+            },
+            "product_variant_picker_RJxUVf": {
+              "type": "_product-variant-picker",
+              "settings": {
+                "enable_historystate": true,
+                "color_picker_type": "image",
+                "color_size": "small",
+                "picker_type": "block",
+                "size_chart_source": "page",
+                "size_chart_page": "size-chart",
+                "title": "Variant picker"
+              },
+              "blocks": {}
+            },
+            "quantity_selector_6zJAfX": {
+              "type": "_quantity-selector",
+              "settings": {},
+              "blocks": {}
+            },
+            "product_buy_button_9gRLMx": {
+              "type": "_product-buy-button",
+              "settings": {
+                "show_dynamic_checkout": true,
+                "show_gift_card_recipient": true,
+                "show_wishlist": true,
+                "show_compare": true,
+                "show_price_variant": true
+              },
+              "blocks": {}
+            },
+            "custom_liquid_promoBar": {
+              "type": "_custom-liquid",
+              "settings": {
+                "liquid": "<div class=\"gmx-offer\" style=\"border:1px solid #f3dede;border-radius:10px;padding:12px 14px;margin:2px 0 12px\">\n  <div style=\"display:flex;justify-content:space-between;align-items:center\">\n    <span style=\"color:#e5484d;font-weight:700;font-size:12px;letter-spacing:.06em\">&#9679; LIMITED OFFER</span>\n    <span style=\"color:#9a9a9a;font-size:12px\">Ending soon</span>\n  </div>\n  <div style=\"margin-top:6px;font-size:13px;color:#1a1a1a\">Only <span style=\"color:#e5484d;font-weight:700\">11</span> left at this price</div>\n  <div style=\"height:4px;background:#f2e6e6;border-radius:3px;margin:7px 0 9px;overflow:hidden\">\n    <div style=\"width:78%;height:4px;background:#e5484d;border-radius:3px\"></div>\n  </div>\n  <div style=\"font-size:12px;color:#6d6d6d\">&#128293; High demand &middot; Price may increase soon</div>\n</div>"
+              }
+            },
+            "custom_liquid_trustRows": {
+              "type": "_custom-liquid",
+              "settings": {
+                "liquid": "<div class=\"gmx-trust\" style=\"display:grid;gap:12px;margin-top:16px\">\n  <div style=\"display:flex;align-items:center;gap:12px;font-size:14px\"><span style=\"font-size:17px\">&#128666;</span><b>Shipped with in 24 hours</b></div>\n  <div style=\"display:flex;align-items:center;gap:12px;font-size:14px\"><span style=\"font-size:17px\">&#127760;</span><b>Worldwide delivery</b></div>\n  <div style=\"display:flex;align-items:center;gap:12px;font-size:14px\"><span style=\"font-size:17px\">&#8617;&#65039;</span><b>Free returns</b></div>\n  <div style=\"display:flex;align-items:center;gap:12px;font-size:14px\"><span style=\"font-size:17px\">&#128274;</span><b>Secure payments</b></div>\n</div>"
+              }
+            },
+            "custom_liquid_priceLine": {
+              "type": "_custom-liquid",
+              "settings": {
+                "liquid": "<style>[id*=\"product_price_VhBaXe\"]{display:none!important}</style>\n<div class=\"gmx-price\" style=\"display:flex;align-items:baseline;gap:12px;margin:8px 0 16px\">\n  <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px\">&euro;29,99 EUR</span>\n  <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">&euro;159,99 EUR</span>\n</div>\n<script>\n(function(){\n  var H={{ product.handle | json }};\n  var WAS={ \"BOE100153-AB\":\"\\u20ac159,99 EUR\", \"Black\":\"\\u20ac142,00 EUR\", \"Pink\":\"\\u20ac139,90 EUR\", \"White\":\"\\u20ac139,90 EUR\" };\n  function f(c){ return '\\u20ac' + (c/100).toFixed(2).replace('.',',') + ' EUR'; }\n  function keyOf(cur){ return (cur && cur.sku) ? String(cur.sku) : (cur ? String(cur.title) : ''); }\n  fetch('/products/'+H+'.js').then(function(r){return r.json();}).then(function(p){\n    function upd(){\n      var v = new URLSearchParams(location.search).get('variant');\n      var cur = p.variants.filter(function(x){return String(x.id)===String(v);})[0] || p.variants[0];\n      var n = document.querySelector('.gmx-now'), w = document.querySelector('.gmx-was');\n      if(!n||!w||!cur) return;\n      n.textContent = f(cur.price);\n      var k = keyOf(cur), was = WAS[k];\n      if(was){ w.textContent = was; w.style.display=''; }\n      else { w.style.display='none'; }\n    }\n    upd();\n    document.addEventListener('change', upd, true);\n    document.addEventListener('click', function(){ setTimeout(upd, 400); }, true);\n    setInterval(upd, 900);\n  }).catch(function(){});\n})();\n</script>"
+              }
+            }
+          },
+          "block_order": [
+            "product_title_JjxmKw",
+            "custom_liquid_priceLine",
+            "product_price_VhBaXe",
+            "product_variant_picker_RJxUVf",
+            "custom_liquid_promoBar",
+            "quantity_selector_6zJAfX",
+            "product_buy_button_9gRLMx",
+            "custom_liquid_trustRows"
+          ]
+        },
+        "main-product": {
+          "type": "_product-medias",
+          "static": true,
+          "settings": {
+            "display_by_block": true,
+            "color_scheme": "scheme-2",
+            "desktop_media_layout": "thumbnail_bottom",
+            "media_size": "medium",
+            "mobile_media_layout": "thumbnails",
+            "enable_thumb_efect": true,
+            "show_first_media": false,
+            "use_select_varaint_change_media": true,
+            "enable_media_autoplay": false,
+            "enable_video_looping": false,
+            "image_ratio": "adapt_image",
+            "image_size": true,
+            "image_zoom": "no",
+            "image_zoom_type": "external",
+            "zoom_level": 2,
+            "max_zoom_lightbox": 3,
+            "navUI": true,
+            "nav_des": "default",
+            "nav_shape": "rounded"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "group_product_rjwCiM"
+      ],
+      "settings": {
+        "sticky_atc": true,
+        "product_list_fbt": [],
+        "fbt_color_scheme": "",
+        "color_scheme": "",
+        "full_width": false,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "padding_rate": 50
+      }
+    },
+    "tabs": {
+      "type": "main-product-tabs",
+      "blocks": {
+        "tab_des_tKqkJj": {
+          "type": "tab_des",
+          "settings": {
+            "title": "Description"
+          }
+        },
+        "tab_add_HXf3yk": {
+          "type": "tab_add",
+          "settings": {
+            "title": "Additional Information"
+          }
+        },
+        "tab_html_fjtD4a": {
+          "type": "tab_html",
+          "settings": {
+            "title": "Return Policies",
+            "content": "",
+            "page": "privacy-policy"
+          }
+        },
+        "tab_html_GUBKNW": {
+          "type": "tab_html",
+          "settings": {
+            "title": "Custom tab",
+            "content": "",
+            "page": "wash-care"
+          }
+        }
+      },
+      "block_order": [
+        "tab_des_tKqkJj",
+        "tab_add_HXf3yk",
+        "tab_html_fjtD4a",
+        "tab_html_GUBKNW"
+      ],
+      "settings": {
+        "tabs_design": "tab",
+        "enable_first_tab": false,
+        "color_scheme": "scheme-c9476b69-abc7-454f-a946-2d5a9f5f3a37",
+        "full_width": false,
+        "padding_top": 0,
+        "padding_bottom": 80,
+        "padding_rate": 50
+      }
+    },
+    "sidebar": {
+      "type": "sidebar-product",
+      "disabled": true,
+      "settings": {
+        "color_scheme": "",
+        "space": 50
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "sec_heading": "People Also Bought",
+        "heading_tag": "h3",
+        "heading_size": "h3",
+        "text_color": "hdt-s-text",
+        "heading_align": "center",
+        "sec_subheading": "",
+        "subheading_size": "lg",
+        "heading_reverse": false,
+        "heading_gap": 18,
+        "sec_heading_spacing": 50,
+        "limit": 50,
+        "product_des": "1",
+        "image_ratio": "custom-pr",
+        "image_size": true,
+        "show_vendor": false,
+        "col_dk": "4",
+        "col_tb": "4",
+        "col_mb": "2",
+        "navUI": true,
+        "btn_vi": "hover",
+        "nav_des": "default",
+        "nav_shape": "rounded",
+        "nav_size": "small",
+        "nav_pos": "middle_in",
+        "nav_icon": "chrvon",
+        "dotUI": false,
+        "color_scheme": "scheme-2",
+        "full_width": false,
+        "padding_top": 0,
+        "padding_bottom": 72,
+        "padding_rate": 75
+      }
+    },
+    "recently-products": {
+      "type": "recently-products",
+      "settings": {
+        "sec_heading": "Recently Viewed",
+        "heading_tag": "h3",
+        "heading_size": "h3",
+        "text_color": "hdt-s-text",
+        "heading_align": "center",
+        "sec_subheading": "",
+        "subheading_size": "lg",
+        "heading_reverse": false,
+        "heading_gap": 18,
+        "sec_heading_spacing": 50,
+        "limit": 10,
+        "product_des": "1",
+        "image_ratio": "custom-pr",
+        "image_size": true,
+        "show_vendor": false,
+        "col_dk": "4",
+        "col_tb": "3",
+        "col_mb": "2",
+        "navUI": true,
+        "btn_vi": "hover",
+        "nav_des": "default",
+        "nav_shape": "rounded",
+        "nav_size": "small",
+        "nav_pos": "middle_in",
+        "nav_icon": "chrvon",
+        "dotUI": false,
+        "color_scheme": "scheme-2",
+        "full_width": false,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "padding_rate": 75
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main-product",
+    "tabs",
+    "sidebar",
+    "related-products",
+    "recently-products"
+  ]
+}

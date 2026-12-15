@@ -1,0 +1,189 @@
+{
+  "brightmas-smart-balcony-lights": {
+    "totalSized": 0,
+    "smallCount": 0,
+    "bySize": {},
+    "samples": []
+  },
+  "glomyx-motor-scent": {
+    "totalSized": 0,
+    "smallCount": 0,
+    "bySize": {},
+    "samples": []
+  },
+  "diy-led-pixel-curtain-lights": {
+    "totalSized": 27,
+    "smallCount": 19,
+    "bySize": {
+      "14px": 3,
+      "13px": 13,
+      "12px": 3
+    },
+    "samples": [
+      {
+        "tag": "h3",
+        "size": "14px",
+        "num": 14,
+        "text": "It finally made the wall feel decorated Our usual lights loo"
+      },
+      {
+        "tag": "p",
+        "size": "13px",
+        "num": 13,
+        "text": "Our usual lights looked nice but didn’t do much. The moving "
+      },
+      {
+        "tag": "p",
+        "size": "12px",
+        "num": 12,
+        "text": "— Olivia R. <img src=\"https://cdn.shopify.com/s/files/1/0866"
+      },
+      {
+        "tag": "h3",
+        "size": "14px",
+        "num": 14,
+        "text": "Our garage wall finally stands out We hung it on the garage "
+      },
+      {
+        "tag": "p",
+        "size": "13px",
+        "num": 13,
+        "text": "We hung it on the garage wall, and the animated Christmas im"
+      },
+      {
+        "tag": "p",
+        "size": "12px",
+        "num": 12,
+        "text": "— Daniel P. <img src=\"https://cdn.shopify.com/s/files/1/0866"
+      },
+      {
+        "tag": "h3",
+        "size": "14px",
+        "num": 14,
+        "text": "I can change it without standing up I keep the remote on the"
+      },
+      {
+        "tag": "p",
+        "size": "13px",
+        "num": 13,
+        "text": "I keep the remote on the coffee table and change the brightn"
+      },
+      {
+        "tag": "p",
+        "size": "12px",
+        "num": 12,
+        "text": "— Heather C. <div style=\"padding:52px 55px;display:f"
+      },
+      {
+        "tag": "p",
+        "size": "13px",
+        "num": 13,
+        "text": "Create a festive feature with animated scenes, scrolling gre"
+      },
+      {
+        "tag": "p",
+        "size": "13px",
+        "num": 13,
+        "text": "Personalise your display with a family name, a seasonal gree"
+      },
+      {
+        "tag": "p",
+        "size": "13px",
+        "num": 13,
+        "text": "The perfect pattern shouldn’t require getting up every few m"
+      },
+      {
+        "tag": "div",
+        "size": "13px",
+        "num": 13,
+        "text": "It displays animated images, snowfall, Santa scenes, scrolli"
+      },
+      {
+        "tag": "div",
+        "size": "13px",
+        "num": 13,
+        "text": "Use the Bluetooth app or the included remote to change image"
+      }
+    ]
+  },
+  "glowlume-lights": {
+    "totalSized": 20,
+    "smallCount": 7,
+    "bySize": {
+      "12px": 1,
+      "15px": 4,
+      "13px": 2
+    },
+    "samples": [
+      {
+        "tag": "p",
+        "size": "12px",
+        "num": 12,
+        "text": "SEE IT IN ACTION Watch the tree come alive <div style=\"aspec"
+      },
+      {
+        "tag": "div",
+        "size": "15px",
+        "num": 15,
+        "text": "📱 Choose designs straight from your phone 🎅</span"
+      },
+      {
+        "tag": "div",
+        "size": "15px",
+        "num": 15,
+        "text": "🎅 12+ magical designs to choose from 🎄 <spa"
+      },
+      {
+        "tag": "div",
+        "size": "15px",
+        "num": 15,
+        "text": "🎄 Transform your tree in seconds ✨ <st"
+      },
+      {
+        "tag": "div",
+        "size": "15px",
+        "num": 15,
+        "text": "✨ Animated LED effects the whole family will love"
+      },
+      {
+        "tag": "p",
+        "size": "13px",
+        "num": 13,
+        "text": "Orders are processed within 3 business days and shipped worl"
+      },
+      {
+        "tag": "p",
+        "size": "13px",
+        "num": 13,
+        "text": "30 days. If you are not happy with your order, contact us at"
+      }
+    ]
+  },
+  "christmas": {
+    "totalSized": 13,
+    "smallCount": 3,
+    "bySize": {
+      "12px": 3
+    },
+    "samples": [
+      {
+        "tag": "div",
+        "size": "12px",
+        "num": 12,
+        "text": "Christmas display inspiration <img src=\"https://cdn.shopify."
+      },
+      {
+        "tag": "div",
+        "size": "12px",
+        "num": 12,
+        "text": "Christmas display inspiration <img src=\"https://cdn.shopify."
+      },
+      {
+        "tag": "div",
+        "size": "12px",
+        "num": 12,
+        "text": "Christmas display inspiration <img src=\"https://cdn.shopify."
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+ "data": {
+  "t": {
+   "kind": "INPUT_OBJECT",
+   "inputFields": [
+    {
+     "name": "fulfillmentOrderId",
+     "type": {
+      "kind": "NON_NULL",
+      "name": null,
+      "ofType": {
+       "kind": "SCALAR",
+       "name": "ID",
+       "ofType": null
+      }
+     }
+    },
+    {
+     "name": "fulfillmentOrderLineItems",
+     "type": {
+      "kind": "LIST",
+      "name": null,
+      "ofType": {
+       "kind": "NON_NULL",
+       "name": null,
+       "ofType": {
+        "kind": "INPUT_OBJECT",
+        "name": "FulfillmentOrderLineItemInput"
+       }
+      }
+     }
+    }
+   ]
+  }
+ },
+ "extensions": {
+  "cost": {
+   "requestedQueryCost": 5,
+   "actualQueryCost": 5,
+   "throttleStatus": {
+    "maximumAvailable": 2000,
+    "currentlyAvailable": 1995,
+    "restoreRate": 100
+   }
+  }
+ }
+}

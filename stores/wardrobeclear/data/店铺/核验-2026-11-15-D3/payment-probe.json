@@ -1,0 +1,238 @@
+{
+  "measuredAt": "2026-11-14T19:52:00.829Z",
+  "base": "https://wardrobeclear.com",
+  "variant": 67879858176233,
+  "countries": {
+    "US": {
+      "country": "US",
+      "hops": [
+        {
+          "url": "https://wardrobeclear.com/checkout?country=US",
+          "status": 302,
+          "location": "https://wardrobeclear.com/checkouts/cn/hWNJ9J1pc8J1VXDndsBr6XiS/en-us?_r=AQABfW48e9mpGLzBHuVgXpGz0pU9Qs7JRZBH81C2okI24ErN1qro&country=US",
+          "bytes": 0
+        },
+        {
+          "url": "https://wardrobeclear.com/checkouts/cn/hWNJ9J1pc8J1VXDndsBr6XiS/en-us?_r=AQABfW48e9mpGLzBHuVgXpGz0pU9Qs7JRZBH81C2okI24ErN1qro&country=US",
+          "status": 403,
+          "location": null,
+          "bytes": 51
+        }
+      ],
+      "final": {
+        "url": "https://wardrobeclear.com/checkouts/cn/hWNJ9J1pc8J1VXDndsBr6XiS/en-us?_r=AQABfW48e9mpGLzBHuVgXpGz0pU9Qs7JRZBH81C2okI24ErN1qro&country=US",
+        "status": 403,
+        "marks": {
+          "applePay": false,
+          "googlePay": false,
+          "klarna": false,
+          "afterpay": false,
+          "diners": false,
+          "discover": false,
+          "jcb": false,
+          "maestro": false,
+          "amex": false,
+          "paypal": false,
+          "shopPay": false,
+          "creditCard": false,
+          "oceanpayment": false,
+          "gatewayTags": [],
+          "methodLabels": [],
+          "redirectedTo": null
+        },
+        "lower": 51
+      },
+      "statuses": [
+        {
+          "url": "/cart/add.js?country=US",
+          "status": 200
+        },
+        {
+          "url": "https://wardrobeclear.com/checkout?country=US",
+          "status": 302
+        },
+        {
+          "url": "https://wardrobeclear.com/checkouts/cn/hWNJ9J1pc8J1VXDndsBr6XiS/en-us?_r=AQABfW48e9mpGLzBHuVgXpGz0pU9Qs7JRZBH81C2okI24ErN1qro&country=US",
+          "status": 403
+        }
+      ]
+    },
+    "CA": {
+      "country": "CA",
+      "hops": [
+        {
+          "url": "https://wardrobeclear.com/checkout?country=CA",
+          "status": 302,
+          "location": "https://wardrobeclear.com/checkouts/cn/hWNJ9J1pc8J1VXDndsBr6XiS/en-ca?_r=AQAB9-Vv4Rm8V6eUiYQ2cpkBg7pe88U942VnBg2XPljv5liwlxTf&country=CA",
+          "bytes": 0
+        },
+        {
+          "url": "https://wardrobeclear.com/checkouts/cn/hWNJ9J1pc8J1VXDndsBr6XiS/en-ca?_r=AQAB9-Vv4Rm8V6eUiYQ2cpkBg7pe88U942VnBg2XPljv5liwlxTf&country=CA",
+          "status": 403,
+          "location": null,
+          "bytes": 51
+        }
+      ],
+      "final": {
+        "url": "https://wardrobeclear.com/checkouts/cn/hWNJ9J1pc8J1VXDndsBr6XiS/en-ca?_r=AQAB9-Vv4Rm8V6eUiYQ2cpkBg7pe88U942VnBg2XPljv5liwlxTf&country=CA",
+        "status": 403,
+        "marks": {
+          "applePay": false,
+          "googlePay": false,
+          "klarna": false,
+          "afterpay": false,
+          "diners": false,
+          "discover": false,
+          "jcb": false,
+          "maestro": false,
+          "amex": false,
+          "paypal": false,
+          "shopPay": false,
+          "creditCard": false,
+          "oceanpayment": false,
+          "gatewayTags": [],
+          "methodLabels": [],
+          "redirectedTo": null
+        },
+        "lower": 51
+      },
+      "statuses": [
+        {
+          "url": "/cart/add.js?country=CA",
+          "status": 200
+        },
+        {
+          "url": "https://wardrobeclear.com/checkout?country=CA",
+          "status": 302
+        },
+        {
+          "url": "https://wardrobeclear.com/checkouts/cn/hWNJ9J1pc8J1VXDndsBr6XiS/en-ca?_r=AQAB9-Vv4Rm8V6eUiYQ2cpkBg7pe88U942VnBg2XPljv5liwlxTf&country=CA",
+          "status": 403
+        }
+      ]
+    },
+    "UK": {
+      "country": "UK",
+      "hops": [
+        {
+          "url": "https://wardrobeclear.com/checkout?country=GB",
+          "status": 302,
+          "location": "https://wardrobeclear.com/checkouts/cn/hWNJ9J1pc8J1VXDndsBr6XiS/en-gb?_r=AQABLogjME5RRg25G9peInCEhGtcshiPs7w97qDfM8oi8E43viFG&country=GB",
+          "bytes": 0
+        },
+        {
+          "url": "https://wardrobeclear.com/checkouts/cn/hWNJ9J1pc8J1VXDndsBr6XiS/en-gb?_r=AQABLogjME5RRg25G9peInCEhGtcshiPs7w97qDfM8oi8E43viFG&country=GB",
+          "status": 403,
+          "location": null,
+          "bytes": 51
+        }
+      ],
+      "final": {
+        "url": "https://wardrobeclear.com/checkouts/cn/hWNJ9J1pc8J1VXDndsBr6XiS/en-gb?_r=AQABLogjME5RRg25G9peInCEhGtcshiPs7w97qDfM8oi8E43viFG&country=GB",
+        "status": 403,
+        "marks": {
+          "applePay": false,
+          "googlePay": false,
+          "klarna": false,
+          "afterpay": false,
+          "diners": false,
+          "discover": false,
+          "jcb": false,
+          "maestro": false,
+          "amex": false,
+          "paypal": false,
+          "shopPay": false,
+          "creditCard": false,
+          "oceanpayment": false,
+          "gatewayTags": [],
+          "methodLabels": [],
+          "redirectedTo": null
+        },
+        "lower": 51
+      },
+      "statuses": [
+        {
+          "url": "/cart/add.js?country=GB",
+          "status": 200
+        },
+        {
+          "url": "https://wardrobeclear.com/checkout?country=GB",
+          "status": 302
+        },
+        {
+          "url": "https://wardrobeclear.com/checkouts/cn/hWNJ9J1pc8J1VXDndsBr6XiS/en-gb?_r=AQABLogjME5RRg25G9peInCEhGtcshiPs7w97qDfM8oi8E43viFG&country=GB",
+          "status": 403
+        }
+      ]
+    },
+    "DE": {
+      "country": "DE",
+      "hops": [
+        {
+          "url": "https://wardrobeclear.com/checkout?country=DE",
+          "status": 302,
+          "location": "https://wardrobeclear.com/checkouts/cn/hWNJ9J1pc8J1VXDndsBr6XiS/en-de?_r=AQAB5JlWXeKoZ6-XZJPrm2oCOXlH5Li3hvPZTboMXMtEtz4tXsSN&country=DE",
+          "bytes": 0
+        },
+        {
+          "url": "https://wardrobeclear.com/checkouts/cn/hWNJ9J1pc8J1VXDndsBr6XiS/en-de?_r=AQAB5JlWXeKoZ6-XZJPrm2oCOXlH5Li3hvPZTboMXMtEtz4tXsSN&country=DE",
+          "status": 403,
+          "location": null,
+          "bytes": 51
+        }
+      ],
+      "final": {
+        "url": "https://wardrobeclear.com/checkouts/cn/hWNJ9J1pc8J1VXDndsBr6XiS/en-de?_r=AQAB5JlWXeKoZ6-XZJPrm2oCOXlH5Li3hvPZTboMXMtEtz4tXsSN&country=DE",
+        "status": 403,
+        "marks": {
+          "applePay": false,
+          "googlePay": false,
+          "klarna": false,
+          "afterpay": false,
+          "diners": false,
+          "discover": false,
+          "jcb": false,
+          "maestro": false,
+          "amex": false,
+          "paypal": false,
+          "shopPay": false,
+          "creditCard": false,
+          "oceanpayment": false,
+          "gatewayTags": [],
+          "methodLabels": [],
+          "redirectedTo": null
+        },
+        "lower": 51
+      },
+      "statuses": [
+        {
+          "url": "/cart/add.js?country=DE",
+          "status": 200
+        },
+        {
+          "url": "https://wardrobeclear.com/checkout?country=DE",
+          "status": 302
+        },
+        {
+          "url": "https://wardrobeclear.com/checkouts/cn/hWNJ9J1pc8J1VXDndsBr6XiS/en-de?_r=AQAB5JlWXeKoZ6-XZJPrm2oCOXlH5Li3hvPZTboMXMtEtz4tXsSN&country=DE",
+          "status": 403
+        }
+      ]
+    }
+  },
+  "steps": [
+    {
+      "at": "2026-11-14T19:52:01.945Z",
+      "step": "cart_clear",
+      "status": 200,
+      "bytes": 332
+    },
+    {
+      "at": "2026-11-14T19:52:02.666Z",
+      "step": "cart_add",
+      "status": 200,
+      "bytes": 7281,
+      "body": "{\"id\":67879858176233,\"properties\":{},\"quantity\":1,\"variant_id\":67879858176233,\"key\":\"67879858176233:cae77a28d419c63505b00025d11e9266\",\"title\":\"Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwea"
+    }
+  ]
+}

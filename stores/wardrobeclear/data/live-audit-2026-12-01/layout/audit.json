@@ -1,0 +1,2784 @@
+[
+ {
+  "name": "home",
+  "path": "/",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-announcement-bar__slider-item",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-announcement-bar__slider-content",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "P",
+      "cls": "hdt-announcement-bar__text  hdt-inline-block hdt-tag-list",
+      "right": 696,
+      "w": 332
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-col hdt-snap-center",
+      "right": 744,
+      "w": 358
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-wrap hdt-flex hdt-align-center hdt-flex-col hdt-text-center",
+      "right": 729,
+      "w": 328
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-icon_wrap hdt-reveal--offscreen",
+      "right": 580,
+      "w": 30
+     },
+     {
+      "tag": "svg",
+      "cls": "[object SVGAnimatedString]",
+      "right": 580,
+      "w": 30
+     },
+     {
+      "tag": "path",
+      "cls": "[object SVGAnimatedString]",
+      "right": 578,
+      "w": 26
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      14,
+      43
+     ],
+     [
+      13,
+      5
+     ],
+     [
+      11,
+      4
+     ],
+     [
+      18,
+      3
+     ],
+     [
+      15,
+      1
+     ],
+     [
+      22,
+      1
+     ]
+    ],
+    "minEl": {
+     "tag": "SPAN",
+     "cls": "ai-staggered-badge-av253tghvntmzk0rvaaigenblocka4eda67vr7xhf",
+     "fs": 11,
+     "txt": "Sale"
+    },
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Best Sellers"
+     }
+    ],
+    "broken": [],
+    "distorted": [
+     {
+      "alt": "",
+      "nat": "390x260",
+      "box": "390x450"
+     },
+     {
+      "alt": "Four pairs of wide-leg drawstring sweatpants in bl",
+      "nat": "800x800",
+      "box": "168x224"
+     },
+     {
+      "alt": "Four wide-leg sweatpants with a 4-Pack label and b",
+      "nat": "800x800",
+      "box": "168x224"
+     },
+     {
+      "alt": "Model wearing a brown shapewear bodysuit, back vie",
+      "nat": "800x800",
+      "box": "168x224"
+     },
+     {
+      "alt": "A 3-Pack Value Set of bodysuits in black, brown an",
+      "nat": "800x800",
+      "box": "168x224"
+     },
+     {
+      "alt": "Four pairs of knee-length drawstring sweat shorts ",
+      "nat": "800x800",
+      "box": "168x224"
+     }
+    ],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 5098
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      14,
+      43
+     ],
+     [
+      13,
+      5
+     ],
+     [
+      11,
+      4
+     ],
+     [
+      18,
+      3
+     ],
+     [
+      17,
+      2
+     ],
+     [
+      15,
+      1
+     ],
+     [
+      28,
+      1
+     ]
+    ],
+    "minEl": {
+     "tag": "SPAN",
+     "cls": "ai-staggered-badge-av253tghvntmzk0rvaaigenblocka4eda67vr7xhf",
+     "fs": 11,
+     "txt": "Sale"
+    },
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H2",
+      "fs": 28,
+      "txt": "Best Sellers"
+     }
+    ],
+    "broken": [],
+    "distorted": [
+     {
+      "alt": "Four pairs of wide-leg drawstring sweatpants in bl",
+      "nat": "800x800",
+      "box": "340x453"
+     },
+     {
+      "alt": "Four wide-leg sweatpants with a 4-Pack label and b",
+      "nat": "800x800",
+      "box": "340x453"
+     },
+     {
+      "alt": "Model wearing a brown shapewear bodysuit, back vie",
+      "nat": "800x800",
+      "box": "340x453"
+     },
+     {
+      "alt": "A 3-Pack Value Set of bodysuits in black, brown an",
+      "nat": "800x800",
+      "box": "340x453"
+     },
+     {
+      "alt": "Four pairs of knee-length drawstring sweat shorts ",
+      "nat": "800x800",
+      "box": "340x453"
+     },
+     {
+      "alt": "Charcoal, navy, black and light gray knee-length s",
+      "nat": "800x800",
+      "box": "340x453"
+     }
+    ],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 5157
+   }
+  }
+ },
+ {
+  "name": "collection-all",
+  "path": "/collections/all-products",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-announcement-bar__slider-item",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-announcement-bar__slider-content",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "P",
+      "cls": "hdt-announcement-bar__text  hdt-inline-block hdt-tag-list",
+      "right": 696,
+      "w": 332
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      113
+     ],
+     [
+      14,
+      68
+     ],
+     [
+      17,
+      34
+     ],
+     [
+      13,
+      1
+     ],
+     [
+      26,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "All Products"
+     }
+    ],
+    "broken": [],
+    "distorted": [
+     {
+      "alt": "Four pairs of wide-leg drawstring sweatpants in bl",
+      "nat": "165x165",
+      "box": "174x243"
+     },
+     {
+      "alt": "Four wide-leg sweatpants with a 4-Pack label and b",
+      "nat": "165x165",
+      "box": "174x243"
+     },
+     {
+      "alt": "Model wearing a brown shapewear bodysuit, back vie",
+      "nat": "165x165",
+      "box": "174x243"
+     },
+     {
+      "alt": "A 3-Pack Value Set of bodysuits in black, brown an",
+      "nat": "165x165",
+      "box": "174x243"
+     },
+     {
+      "alt": "Four pairs of knee-length drawstring sweat shorts ",
+      "nat": "165x165",
+      "box": "174x243"
+     },
+     {
+      "alt": "Charcoal, navy, black and light gray knee-length s",
+      "nat": "165x165",
+      "box": "174x243"
+     }
+    ],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 7062
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      136
+     ],
+     [
+      15,
+      122
+     ],
+     [
+      17,
+      36
+     ],
+     [
+      13,
+      18
+     ],
+     [
+      32,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 32,
+      "txt": "All Products"
+     }
+    ],
+    "broken": [],
+    "distorted": [
+     {
+      "alt": "Four pairs of wide-leg drawstring sweatpants in bl",
+      "nat": "317x317",
+      "box": "317x443"
+     },
+     {
+      "alt": "Four wide-leg sweatpants with a 4-Pack label and b",
+      "nat": "317x317",
+      "box": "317x443"
+     },
+     {
+      "alt": "Model wearing a brown shapewear bodysuit, back vie",
+      "nat": "317x317",
+      "box": "317x443"
+     },
+     {
+      "alt": "A 3-Pack Value Set of bodysuits in black, brown an",
+      "nat": "317x317",
+      "box": "317x443"
+     },
+     {
+      "alt": "Four pairs of knee-length drawstring sweat shorts ",
+      "nat": "317x317",
+      "box": "317x443"
+     },
+     {
+      "alt": "Charcoal, navy, black and light gray knee-length s",
+      "nat": "317x317",
+      "box": "317x443"
+     }
+    ],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 6280
+   }
+  }
+ },
+ {
+  "name": "pdp-sweatpants",
+  "path": "/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-announcement-bar__slider-item",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-announcement-bar__slider-content",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "P",
+      "cls": "hdt-announcement-bar__text  hdt-inline-block hdt-tag-list",
+      "right": 696,
+      "w": 332
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 735,
+      "w": 360
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 735,
+      "w": 360
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 735,
+      "w": 360
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 1095,
+      "w": 360
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 1095,
+      "w": 360
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      43
+     ],
+     [
+      13,
+      22
+     ],
+     [
+      17,
+      13
+     ],
+     [
+      20,
+      5
+     ],
+     [
+      16,
+      4
+     ],
+     [
+      10,
+      2
+     ],
+     [
+      22,
+      2
+     ],
+     [
+      27,
+      2
+     ]
+    ],
+    "minEl": {
+     "tag": "SPAN",
+     "cls": "hot-icon",
+     "fs": 10,
+     "txt": "⚡🔥"
+    },
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathabl"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Find Your Fit"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Customer Reviews"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [
+     {
+      "w": 0,
+      "scroll": false
+     },
+     {
+      "w": 0,
+      "scroll": false
+     },
+     {
+      "w": 326,
+      "scroll": false
+     },
+     {
+      "w": 0,
+      "scroll": false
+     }
+    ],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 11218
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 1827,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 1827,
+      "w": 559
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 1827,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 2386,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 2386,
+      "w": 559
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 2386,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 2945,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 2945,
+      "w": 559
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      51
+     ],
+     [
+      17,
+      17
+     ],
+     [
+      13,
+      10
+     ],
+     [
+      40,
+      5
+     ],
+     [
+      16,
+      4
+     ],
+     [
+      19,
+      3
+     ],
+     [
+      12,
+      2
+     ],
+     [
+      29,
+      2
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H3",
+     "cls": "",
+     "fs": 40,
+     "txt": "Description"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 24,
+      "txt": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathabl"
+     },
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "Find Your Fit"
+     },
+     {
+      "tag": "H2",
+      "fs": 28,
+      "txt": "Customer Reviews"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [
+     {
+      "w": 0,
+      "scroll": false
+     },
+     {
+      "w": 0,
+      "scroll": false
+     },
+     {
+      "w": 1266,
+      "scroll": false
+     },
+     {
+      "w": 0,
+      "scroll": false
+     }
+    ],
+    "longLines": [
+     {
+      "chars": 144,
+      "w": 1268,
+      "txt": "To check against a pair you already own: lay them "
+     }
+    ],
+    "bad": [],
+    "cjk": 0,
+    "docH": 6432
+   }
+  }
+ },
+ {
+  "name": "pdp-leopard",
+  "path": "/products/cotton-2-piece-all-over-leopard-print-streetwear-set",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-announcement-bar__slider-item",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-announcement-bar__slider-content",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "P",
+      "cls": "hdt-announcement-bar__text  hdt-inline-block hdt-tag-list",
+      "right": 696,
+      "w": 332
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 735,
+      "w": 360
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 735,
+      "w": 360
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 735,
+      "w": 360
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 1095,
+      "w": 360
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 1095,
+      "w": 360
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      34
+     ],
+     [
+      15,
+      22
+     ],
+     [
+      10,
+      2
+     ],
+     [
+      13,
+      2
+     ],
+     [
+      27,
+      2
+     ],
+     [
+      14,
+      1
+     ],
+     [
+      20,
+      1
+     ],
+     [
+      26,
+      1
+     ]
+    ],
+    "minEl": {
+     "tag": "SPAN",
+     "cls": "hot-icon",
+     "fs": 10,
+     "txt": "⚡🔥"
+    },
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "Cotton 2-Piece All-Over Leopard Print Streetwear S"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [
+     {
+      "w": 0,
+      "scroll": false
+     },
+     {
+      "w": 0,
+      "scroll": false
+     },
+     {
+      "w": 326,
+      "scroll": false
+     },
+     {
+      "w": 0,
+      "scroll": false
+     }
+    ],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 7272
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 1827,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 1827,
+      "w": 559
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 1827,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 2386,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 2386,
+      "w": 559
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 2386,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 2945,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 2945,
+      "w": 559
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      34
+     ],
+     [
+      15,
+      18
+     ],
+     [
+      17,
+      4
+     ],
+     [
+      19,
+      3
+     ],
+     [
+      12,
+      2
+     ],
+     [
+      13,
+      2
+     ],
+     [
+      29,
+      2
+     ],
+     [
+      14,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H3",
+     "cls": "",
+     "fs": 40,
+     "txt": "Description"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 24,
+      "txt": "Cotton 2-Piece All-Over Leopard Print Streetwear S"
+     }
+    ],
+    "broken": [],
+    "distorted": [
+     {
+      "alt": "Hot pink hoodie and matching leopard-print joggers",
+      "nat": "80x107",
+      "box": "80x80"
+     }
+    ],
+    "tables": [
+     {
+      "w": 0,
+      "scroll": false
+     },
+     {
+      "w": 0,
+      "scroll": false
+     },
+     {
+      "w": 1266,
+      "scroll": false
+     },
+     {
+      "w": 0,
+      "scroll": false
+     }
+    ],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 5337
+   }
+  }
+ },
+ {
+  "name": "pdp-faja",
+  "path": "/products/shecurve-faja-shapewear-bodysuit-for-women-1732131533229822183e1c4e5ae-4c5b-4a91-91d5-511dca77c855",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-announcement-bar__slider-item",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-announcement-bar__slider-content",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "P",
+      "cls": "hdt-announcement-bar__text  hdt-inline-block hdt-tag-list",
+      "right": 696,
+      "w": 332
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 735,
+      "w": 360
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 735,
+      "w": 360
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 735,
+      "w": 360
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 1095,
+      "w": 360
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 1095,
+      "w": 360
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      47
+     ],
+     [
+      16,
+      46
+     ],
+     [
+      10,
+      2
+     ],
+     [
+      13,
+      2
+     ],
+     [
+      27,
+      2
+     ],
+     [
+      14,
+      1
+     ],
+     [
+      20,
+      1
+     ],
+     [
+      26,
+      1
+     ]
+    ],
+    "minEl": {
+     "tag": "SPAN",
+     "cls": "hot-icon",
+     "fs": 10,
+     "txt": "⚡🔥"
+    },
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "Faja Shapewear Bodysuit for Women"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [
+     {
+      "w": 0,
+      "scroll": false
+     },
+     {
+      "w": 0,
+      "scroll": false
+     },
+     {
+      "w": 326,
+      "scroll": false
+     },
+     {
+      "w": 0,
+      "scroll": false
+     }
+    ],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 6683
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 1827,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 1827,
+      "w": 559
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 1827,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 2386,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 2386,
+      "w": 559
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 2386,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 2945,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 2945,
+      "w": 559
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      46
+     ],
+     [
+      15,
+      43
+     ],
+     [
+      17,
+      4
+     ],
+     [
+      19,
+      3
+     ],
+     [
+      12,
+      2
+     ],
+     [
+      13,
+      2
+     ],
+     [
+      29,
+      2
+     ],
+     [
+      14,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H3",
+     "cls": "",
+     "fs": 40,
+     "txt": "Description"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 24,
+      "txt": "Faja Shapewear Bodysuit for Women"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [
+     {
+      "w": 0,
+      "scroll": false
+     },
+     {
+      "w": 0,
+      "scroll": false
+     },
+     {
+      "w": 1266,
+      "scroll": false
+     },
+     {
+      "w": 0,
+      "scroll": false
+     }
+    ],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 4822
+   }
+  }
+ },
+ {
+  "name": "pdp-emptydesc",
+  "path": "/products/homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-announcement-bar__slider-item",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-announcement-bar__slider-content",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "P",
+      "cls": "hdt-announcement-bar__text  hdt-inline-block hdt-tag-list",
+      "right": 696,
+      "w": 332
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 735,
+      "w": 360
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 735,
+      "w": 360
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 735,
+      "w": 360
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 1095,
+      "w": 360
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 1095,
+      "w": 360
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      35
+     ],
+     [
+      22,
+      10
+     ],
+     [
+      16,
+      4
+     ],
+     [
+      10,
+      2
+     ],
+     [
+      13,
+      2
+     ],
+     [
+      27,
+      2
+     ],
+     [
+      14,
+      1
+     ],
+     [
+      17,
+      1
+     ]
+    ],
+    "minEl": {
+     "tag": "SPAN",
+     "cls": "hot-icon",
+     "fs": 10,
+     "txt": "⚡🔥"
+    },
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "4-Packs Men's Tactical Sport Pants Soft Shell Flee"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "1. Return Window"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "2. Return Eligibility"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "3. How to Start a Return"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "4. Return Shipping"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "5. Refund Timing"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [
+     {
+      "w": 0,
+      "scroll": false
+     },
+     {
+      "w": 0,
+      "scroll": false
+     }
+    ],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 5599
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 1827,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 1827,
+      "w": 559
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 1827,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 2386,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 2386,
+      "w": 559
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 2386,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 2945,
+      "w": 559
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 2945,
+      "w": 559
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      24
+     ],
+     [
+      15,
+      12
+     ],
+     [
+      24,
+      11
+     ],
+     [
+      17,
+      6
+     ],
+     [
+      12,
+      2
+     ],
+     [
+      13,
+      2
+     ],
+     [
+      29,
+      2
+     ],
+     [
+      14,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 24,
+      "txt": "4-Packs Men's Tactical Sport Pants Soft Shell Flee"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "1. Return Window"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "2. Return Eligibility"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "3. How to Start a Return"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "4. Return Shipping"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "5. Refund Timing"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [
+     {
+      "w": 0,
+      "scroll": false
+     },
+     {
+      "w": 0,
+      "scroll": false
+     }
+    ],
+    "longLines": [
+     {
+      "chars": 112,
+      "w": 838,
+      "txt": "If the return is due to a reason on your side (for"
+     }
+    ],
+    "bad": [],
+    "cjk": 0,
+    "docH": 4309
+   }
+  }
+ },
+ {
+  "name": "cart",
+  "path": "/cart",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-announcement-bar__slider-item",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-announcement-bar__slider-content",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "P",
+      "cls": "hdt-announcement-bar__text  hdt-inline-block hdt-tag-list",
+      "right": 696,
+      "w": 332
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-tetimonials-item hdt-slider__slide hdt-reveal--offscreen",
+      "right": 750,
+      "w": 375
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-testimonial-inner hdt-flex hdt-justify-start hdt-rounded",
+      "right": 750,
+      "w": 360
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-col-wrap hdt-testimonial-info hdt-flex hdt-flex-col hdt-text-start",
+      "right": 729,
+      "w": 318
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-testimonial-rating hdt-flex hdt-justify-start",
+      "right": 729,
+      "w": 318
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-rating-wapper",
+      "right": 529,
+      "w": 118
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      11
+     ],
+     [
+      17,
+      4
+     ],
+     [
+      19,
+      4
+     ],
+     [
+      20,
+      1
+     ],
+     [
+      26,
+      1
+     ],
+     [
+      31,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "Shopping Cart"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 2003
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-tetimonials-item hdt-slider__slide hdt-reveal--offscreen",
+      "right": 1846,
+      "w": 456
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-testimonial-inner hdt-flex hdt-justify-start hdt-rounded",
+      "right": 1846,
+      "w": 426
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-col-wrap hdt-testimonial-info hdt-flex hdt-flex-col hdt-text-start",
+      "right": 1809,
+      "w": 352
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-testimonial-rating hdt-flex hdt-justify-start",
+      "right": 1809,
+      "w": 352
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-rating-wapper",
+      "right": 1575,
+      "w": 118
+     },
+     {
+      "tag": "DIV",
+      "cls": "rating rating_5 hdt-flex",
+      "right": 1575,
+      "w": 118
+     },
+     {
+      "tag": "svg",
+      "cls": "[object SVGAnimatedString]",
+      "right": 1475,
+      "w": 18
+     },
+     {
+      "tag": "path",
+      "cls": "[object SVGAnimatedString]",
+      "right": 1474,
+      "w": 17
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      11
+     ],
+     [
+      19,
+      8
+     ],
+     [
+      17,
+      2
+     ],
+     [
+      40,
+      2
+     ],
+     [
+      31,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H1",
+     "cls": "hdt-h3 hdt-s-text hdt-s-text",
+     "fs": 40,
+     "txt": "Shopping Cart"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 40,
+      "txt": "Shopping Cart"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 2198
+   }
+  }
+ },
+ {
+  "name": "search",
+  "path": "/search?q=shirt",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-announcement-bar__slider-item",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-announcement-bar__slider-content",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "P",
+      "cls": "hdt-announcement-bar__text  hdt-inline-block hdt-tag-list",
+      "right": 696,
+      "w": 332
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      40
+     ],
+     [
+      16,
+      32
+     ],
+     [
+      13,
+      9
+     ],
+     [
+      17,
+      8
+     ],
+     [
+      20,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [],
+    "broken": [],
+    "distorted": [
+     {
+      "alt": "Model wearing a cream crew neck t-shirt with relax",
+      "nat": "390x520",
+      "box": "360x360"
+     }
+    ],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 4962
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      39
+     ],
+     [
+      16,
+      32
+     ],
+     [
+      17,
+      10
+     ],
+     [
+      13,
+      9
+     ],
+     [
+      40,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "DIV",
+     "cls": "hdt-collection-heading hdt-text-warry hdt-rte hdt-s-text hdt-h3",
+     "fs": 40,
+     "txt": "Translation missing: en.templates.search.results_with_count"
+    },
+    "heads": [],
+    "broken": [],
+    "distorted": [
+     {
+      "alt": "Model wearing a cream crew neck t-shirt with relax",
+      "nat": "337x449",
+      "box": "317x317"
+     }
+    ],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 2113
+   }
+  }
+ },
+ {
+  "name": "page-contact",
+  "path": "/pages/contact-us",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-announcement-bar__slider-item",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-announcement-bar__slider-content",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "P",
+      "cls": "hdt-announcement-bar__text  hdt-inline-block hdt-tag-list",
+      "right": 696,
+      "w": 332
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      6
+     ],
+     [
+      22,
+      4
+     ],
+     [
+      26,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "Contact Us"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "1. Customer Support"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "2. Response Time"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "3. Business Hours"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "4. Company Information"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 1764
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      6
+     ],
+     [
+      24,
+      4
+     ],
+     [
+      17,
+      2
+     ],
+     [
+      40,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H1",
+     "cls": "hdt-h3 hdt-s-text hdt-s-text",
+     "fs": 40,
+     "txt": "Contact Us"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 40,
+      "txt": "Contact Us"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "1. Customer Support"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "2. Response Time"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "3. Business Hours"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "4. Company Information"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 1572
+   }
+  }
+ },
+ {
+  "name": "page-about",
+  "path": "/pages/about-us",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-announcement-bar__slider-item",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-announcement-bar__slider-content",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "P",
+      "cls": "hdt-announcement-bar__text  hdt-inline-block hdt-tag-list",
+      "right": 696,
+      "w": 332
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      3
+     ],
+     [
+      20,
+      1
+     ],
+     [
+      26,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "About Us"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 1347
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      3
+     ],
+     [
+      17,
+      2
+     ],
+     [
+      40,
+      2
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H1",
+     "cls": "hdt-h3 hdt-s-text hdt-s-text",
+     "fs": 40,
+     "txt": "About Us"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 40,
+      "txt": "About Us"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [
+     {
+      "chars": 118,
+      "w": 1340,
+      "txt": "Customer satisfaction is our top priority. From br"
+     }
+    ],
+    "bad": [],
+    "cjk": 0,
+    "docH": 1152
+   }
+  }
+ },
+ {
+  "name": "policy-shipping",
+  "path": "/policies/shipping-policy",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-announcement-bar__slider-item",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-announcement-bar__slider-content",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "P",
+      "cls": "hdt-announcement-bar__text  hdt-inline-block hdt-tag-list",
+      "right": 696,
+      "w": 332
+     }
+    ],
+    "gaps": [
+     {
+      "from": "shopify-section hdt-section hdt-section-heading hdt-main-hea",
+      "to": "shopify-section shopify-section-group-footer-group hdt-secti",
+      "gap": 2611
+     }
+    ],
+    "fontSizes": [
+     [
+      13,
+      27
+     ],
+     [
+      15,
+      16
+     ],
+     [
+      22,
+      9
+     ],
+     [
+      20,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "1. Worldwide Shipping"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "2. Processing Time"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "3. Shipping Rates"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "4. Estimated Shipping Time"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "5. Shipping Method"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "6. Tracking"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [
+     {
+      "w": 350,
+      "scroll": false
+     },
+     {
+      "w": 350,
+      "scroll": false
+     }
+    ],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 3496
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [
+     {
+      "from": "shopify-section hdt-section hdt-section-heading hdt-main-hea",
+      "to": "shopify-section shopify-section-group-footer-group hdt-secti",
+      "gap": 2608
+     }
+    ],
+    "fontSizes": [
+     [
+      15,
+      43
+     ],
+     [
+      52,
+      9
+     ],
+     [
+      17,
+      2
+     ],
+     [
+      32,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H2",
+     "cls": "",
+     "fs": 52,
+     "txt": "1. Worldwide Shipping"
+    },
+    "heads": [
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "1. Worldwide Shipping"
+     },
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "2. Processing Time"
+     },
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "3. Shipping Rates"
+     },
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "4. Estimated Shipping Time"
+     },
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "5. Shipping Method"
+     },
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "6. Tracking"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [
+     {
+      "w": 573,
+      "scroll": false
+     },
+     {
+      "w": 573,
+      "scroll": false
+     }
+    ],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 3450
+   }
+  }
+ },
+ {
+  "name": "policy-refund",
+  "path": "/policies/refund-policy",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-announcement-bar__slider-item",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-announcement-bar__slider-content",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "P",
+      "cls": "hdt-announcement-bar__text  hdt-inline-block hdt-tag-list",
+      "right": 696,
+      "w": 332
+     }
+    ],
+    "gaps": [
+     {
+      "from": "shopify-section hdt-section hdt-section-heading hdt-main-hea",
+      "to": "shopify-section shopify-section-group-footer-group hdt-secti",
+      "gap": 2348
+     }
+    ],
+    "fontSizes": [
+     [
+      15,
+      21
+     ],
+     [
+      22,
+      10
+     ],
+     [
+      20,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "1. Return Window"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "2. Return Eligibility"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "3. How to Start a Return"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "4. Return Shipping"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "5. Refund Timing"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "6. Partial Refunds"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 3232
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [
+     {
+      "from": "shopify-section hdt-section hdt-section-heading hdt-main-hea",
+      "to": "shopify-section shopify-section-group-footer-group hdt-secti",
+      "gap": 2250
+     }
+    ],
+    "fontSizes": [
+     [
+      15,
+      21
+     ],
+     [
+      52,
+      10
+     ],
+     [
+      17,
+      2
+     ],
+     [
+      32,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H2",
+     "cls": "",
+     "fs": 52,
+     "txt": "1. Return Window"
+    },
+    "heads": [
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "1. Return Window"
+     },
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "2. Return Eligibility"
+     },
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "3. How to Start a Return"
+     },
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "4. Return Shipping"
+     },
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "5. Refund Timing"
+     },
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "6. Partial Refunds"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 3092
+   }
+  }
+ },
+ {
+  "name": "policy-privacy",
+  "path": "/policies/privacy-policy",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-announcement-bar__slider-item",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-announcement-bar__slider-content",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "P",
+      "cls": "hdt-announcement-bar__text  hdt-inline-block hdt-tag-list",
+      "right": 696,
+      "w": 332
+     }
+    ],
+    "gaps": [
+     {
+      "from": "shopify-section hdt-section hdt-section-heading hdt-main-hea",
+      "to": "shopify-section shopify-section-group-footer-group hdt-secti",
+      "gap": 10797
+     }
+    ],
+    "fontSizes": [
+     [
+      15,
+      53
+     ],
+     [
+      22,
+      13
+     ],
+     [
+      20,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Personal Information We Collect or Process"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Personal Information Sources"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "How We Use Your Personal Information"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "How We Disclose Personal Information"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Relationship with Shopify"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Third Party Websites and Links"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 11681
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [
+     {
+      "from": "shopify-section hdt-section hdt-section-heading hdt-main-hea",
+      "to": "shopify-section shopify-section-group-footer-group hdt-secti",
+      "gap": 8146
+     }
+    ],
+    "fontSizes": [
+     [
+      15,
+      53
+     ],
+     [
+      52,
+      13
+     ],
+     [
+      17,
+      2
+     ],
+     [
+      32,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H2",
+     "cls": "",
+     "fs": 52,
+     "txt": "Personal Information We Collect or Process"
+    },
+    "heads": [
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "Personal Information We Collect or Process"
+     },
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "Personal Information Sources"
+     },
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "How We Use Your Personal Information"
+     },
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "How We Disclose Personal Information"
+     },
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "Relationship with Shopify"
+     },
+     {
+      "tag": "H2",
+      "fs": 52,
+      "txt": "Third Party Websites and Links"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 8988
+   }
+  }
+ },
+ {
+  "name": "policy-terms",
+  "path": "/policies/terms-of-service",
+  "viewports": {
+   "390": {
+    "error": "page.goto: net::ERR_CONNECTION_TIMED_OUT at https://wardrobeclear.com/policies/terms-of-service?cb=1796070187510\nCall log:\n\u001b[2m  - navigating to \"https://wardrobeclear.com/policies/terms-of-service?cb"
+   },
+   "1440": {
+    "error": "page.goto: net::ERR_CONNECTION_TIMED_OUT at https://wardrobeclear.com/policies/terms-of-service?cb=1796070166220\nCall log:\n\u001b[2m  - navigating to \"https://wardrobeclear.com/policies/terms-of-service?cb"
+   }
+  }
+ },
+ {
+  "name": "404",
+  "path": "/pages/this-page-does-not-exist-xyz",
+  "viewports": {
+   "390": {
+    "status": 404,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-announcement-bar__slider-item",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-announcement-bar__slider-content",
+      "right": 701,
+      "w": 343
+     },
+     {
+      "tag": "P",
+      "cls": "hdt-announcement-bar__text  hdt-inline-block hdt-tag-list",
+      "right": 696,
+      "w": 332
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      2
+     ],
+     [
+      20,
+      1
+     ],
+     [
+      26,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "404"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 1014
+   },
+   "1440": {
+    "status": 404,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      2
+     ],
+     [
+      17,
+      2
+     ],
+     [
+      40,
+      1
+     ],
+     [
+      120,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H1",
+     "cls": "hdt-h1",
+     "fs": 120,
+     "txt": "404"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 120,
+      "txt": "404"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 1061
+   }
+  }
+ }
+]

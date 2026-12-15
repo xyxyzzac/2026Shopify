@@ -1,0 +1,110 @@
+{
+  "camera": {
+    "before": 5,
+    "deleteIds": [
+      "gid://shopify/MediaImage/47398539001944",
+      "gid://shopify/MediaImage/47398539034712"
+    ],
+    "referencedByVariant": [],
+    "deleteResult": {
+      "data": {
+        "productDeleteMedia": {
+          "deletedMediaIds": [
+            "gid://shopify/MediaImage/47398539001944",
+            "gid://shopify/MediaImage/47398539034712"
+          ],
+          "mediaUserErrors": [],
+          "product": {
+            "mediaCount": {
+              "count": 3
+            }
+          }
+        }
+      },
+      "extensions": {
+        "cost": {
+          "requestedQueryCost": 11,
+          "actualQueryCost": 11,
+          "throttleStatus": {
+            "maximumAvailable": 2000,
+            "currentlyAvailable": 1989,
+            "restoreRate": 100
+          }
+        }
+      }
+    },
+    "after": {
+      "media": 3,
+      "variants": 3,
+      "withImage": 3
+    }
+  },
+  "motor": {
+    "before": 38,
+    "deleteIds": [
+      "gid://shopify/MediaImage/47398004424792",
+      "gid://shopify/MediaImage/47398531432536",
+      "gid://shopify/MediaImage/47398531465304",
+      "gid://shopify/MediaImage/47398005178456",
+      "gid://shopify/MediaImage/47398005473368",
+      "gid://shopify/MediaImage/47398006653016",
+      "gid://shopify/MediaImage/47398006915160",
+      "gid://shopify/MediaImage/47398007177304",
+      "gid://shopify/MediaImage/47398008029272",
+      "gid://shopify/MediaImage/47398008356952",
+      "gid://shopify/MediaImage/47398008782936",
+      "gid://shopify/MediaImage/47398009045080",
+      "gid://shopify/MediaImage/47398009471064",
+      "gid://shopify/MediaImage/47398009765976",
+      "gid://shopify/MediaImage/47398010552408",
+      "gid://shopify/MediaImage/47398010978392"
+    ],
+    "referencedByVariant": [],
+    "deleteResult": {
+      "data": {
+        "productDeleteMedia": {
+          "deletedMediaIds": [
+            "gid://shopify/MediaImage/47398004424792",
+            "gid://shopify/MediaImage/47398531432536",
+            "gid://shopify/MediaImage/47398531465304",
+            "gid://shopify/MediaImage/47398005178456",
+            "gid://shopify/MediaImage/47398005473368",
+            "gid://shopify/MediaImage/47398006653016",
+            "gid://shopify/MediaImage/47398006915160",
+            "gid://shopify/MediaImage/47398007177304",
+            "gid://shopify/MediaImage/47398008029272",
+            "gid://shopify/MediaImage/47398008356952",
+            "gid://shopify/MediaImage/47398008782936",
+            "gid://shopify/MediaImage/47398009045080",
+            "gid://shopify/MediaImage/47398009471064",
+            "gid://shopify/MediaImage/47398009765976",
+            "gid://shopify/MediaImage/47398010552408",
+            "gid://shopify/MediaImage/47398010978392"
+          ],
+          "mediaUserErrors": [],
+          "product": {
+            "mediaCount": {
+              "count": 22
+            }
+          }
+        }
+      },
+      "extensions": {
+        "cost": {
+          "requestedQueryCost": 11,
+          "actualQueryCost": 11,
+          "throttleStatus": {
+            "maximumAvailable": 2000,
+            "currentlyAvailable": 1984,
+            "restoreRate": 100
+          }
+        }
+      }
+    },
+    "after": {
+      "media": 22,
+      "variants": 22,
+      "withImage": 22
+    }
+  }
+}

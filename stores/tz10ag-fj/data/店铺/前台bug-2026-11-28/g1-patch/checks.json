@@ -1,0 +1,42 @@
+{
+  "steps": [
+    {
+      "step": "1-delete-viewers-block",
+      "removed_lines": 8,
+      "block": "custom_liquid_b6cTB9",
+      "first_removed_line": 36
+    },
+    {
+      "step": "1b-delete-block-order-entry",
+      "removed_line": 189,
+      "entry": "custom_liquid_b6cTB9"
+    },
+    {
+      "step": "2-color-picker",
+      "from": "image",
+      "to": "block"
+    },
+    {
+      "step": "3-free-shipping",
+      "threshold": "5900 -> 2900",
+      "amount_format": "divided_by/round -> money filter",
+      "headline": "$59 -> {{ free_shipping_threshold | money }}"
+    }
+  ],
+  "checks": {
+    "json_parses": true,
+    "blocks_before": 15,
+    "blocks_after": 14,
+    "block_order_before": 15,
+    "block_order_after": 14,
+    "b6cTB9_gone": true,
+    "color_picker_type": "block",
+    "free_ship_threshold": true,
+    "no_dollar_literal": true,
+    "other_blocks_untouched": true,
+    "fq6rGT_absent_in_copy": true,
+    "lines_before": 391,
+    "lines_after": 382
+  },
+  "src_theme": "gid://shopify/OnlineStoreTheme/189060284504"
+}

@@ -1,0 +1,41 @@
+{
+ "mode": "dry",
+ "generatedAt": "2026-11-29T17:14:14.614Z",
+ "steps": [
+  {
+   "file": "policy:shipping-policy",
+   "beforeChars": 3851,
+   "afterChars": 2806,
+   "removedChars": 1045,
+   "removedStartsWith": "<style>\n.op-page{max",
+   "newStartsWith": "<div class=\"op-page\">\n<p><strong>Shippin",
+   "newEndsWithDivClose": true,
+   "cssRules": 21,
+   "textPreserved": true
+  },
+  {
+   "file": "assets/hdt-policy.css",
+   "beforeChars": 1730,
+   "afterChars": 3580,
+   "alreadyApplied": false,
+   "scopedHits": 25,
+   "unscopedOpPage": 2
+  },
+  {
+   "file": "config/settings_data.json",
+   "beforeChars": 18667,
+   "afterChars": 18647,
+   "mixHitsBefore": 1,
+   "mixHitsAfter": 0,
+   "replaced": 1,
+   "validJson": "SyntaxError: Unexpected token '/', \"/*\n * ----\"... is not valid JSON"
+  },
+  {
+   "file": "snippets/heading_page.liquid",
+   "beforeChars": 3490,
+   "afterChars": 3607,
+   "anchorFound": true,
+   "alreadyApplied": false
+  }
+ ]
+}

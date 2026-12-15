@@ -1,0 +1,154 @@
+{
+ "media": [
+  {
+   "id": "gid://shopify/MediaImage/46961354309720",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-2026-10-5-23-39-43.png?v=1794037049",
+    "width": 1254,
+    "height": 1254
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/46961354342488",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-29-2026-03-44-46-PM.png?v=1794037050",
+    "width": 1254,
+    "height": 1254
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/46961354375256",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-29-2026-03-44-52-PM.png?v=1794037049",
+    "width": 1254,
+    "height": 1254
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/46961354408024",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-29-2026-03-44-58-PM.png?v=1794037049",
+    "width": 1254,
+    "height": 1254
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/46961354440792",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-29-2026-03-45-05-PM.png?v=1794037049",
+    "width": 1254,
+    "height": 1254
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/46961354473560",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-29-2026-09-42-45-PM.png?v=1794037049",
+    "width": 1254,
+    "height": 1254
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/46961354506328",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-29-2026-03-45-23-PM.png?v=1794037049",
+    "width": 1254,
+    "height": 1254
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/46961354539096",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-28-2026-10-41-05-PM.png?v=1794037050",
+    "width": 1254,
+    "height": 1254
+   }
+  },
+  {
+   "id": "gid://shopify/MediaImage/46961354571864",
+   "mediaContentType": "IMAGE",
+   "image": {
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-29-2026-01-37-39-AM.png?v=1794037049",
+    "width": 1254,
+    "height": 1254
+   }
+  }
+ ],
+ "remote": [
+  {
+   "url": "ChatGPT-2026-10-5-23-39-43.png",
+   "sha16": "616ea6cfcf6405ae",
+   "bytes": 572219
+  },
+  {
+   "url": "ChatGPT-Image-Sep-29-2026-03-44-46-PM.png",
+   "sha16": "c0efc8aafcaae66d",
+   "bytes": 400824
+  },
+  {
+   "url": "ChatGPT-Image-Sep-29-2026-03-44-52-PM.png",
+   "sha16": "8ae89f6e7b4179ac",
+   "bytes": 308217
+  },
+  {
+   "url": "ChatGPT-Image-Sep-29-2026-03-44-58-PM.png",
+   "sha16": "896d71564c1cc390",
+   "bytes": 497539
+  },
+  {
+   "url": "ChatGPT-Image-Sep-29-2026-03-45-05-PM.png",
+   "sha16": "42794968fc657a8d",
+   "bytes": 647122
+  },
+  {
+   "url": "ChatGPT-Image-Sep-29-2026-09-42-45-PM.png",
+   "sha16": "92a81e5a00f24da9",
+   "bytes": 445815
+  },
+  {
+   "url": "ChatGPT-Image-Sep-29-2026-03-45-23-PM.png",
+   "sha16": "75df5c600b80e4f4",
+   "bytes": 278204
+  },
+  {
+   "url": "ChatGPT-Image-Sep-28-2026-10-41-05-PM.png",
+   "sha16": "a27a16610fbda236",
+   "bytes": 505571
+  },
+  {
+   "url": "ChatGPT-Image-Sep-29-2026-01-37-39-AM.png",
+   "sha16": "7f16f04d4f87eeba",
+   "bytes": 239213
+  }
+ ],
+ "localHash": {
+  "gallery-01.png": "9029e98e5dee659d",
+  "gallery-02.png": "da94ef386470068b",
+  "gallery-03.png": "d2e95458d0fc32ba",
+  "gallery-04.png": "177003cdeba3b8ac",
+  "gallery-05.png": "fa74aaf9eb787383",
+  "gallery-06.png": "34dae7360c16f049",
+  "gallery-07.png": "a486db48126f1402",
+  "gallery-08.png": "4c600cce527c5817",
+  "gallery-09.png": "085ca1e57aa5815b"
+ },
+ "missing": [
+  "gallery-01.png",
+  "gallery-02.png",
+  "gallery-03.png",
+  "gallery-04.png",
+  "gallery-05.png",
+  "gallery-06.png",
+  "gallery-07.png",
+  "gallery-08.png",
+  "gallery-09.png"
+ ]
+}

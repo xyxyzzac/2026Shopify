@@ -1,0 +1,59 @@
+{
+ "at": "2026-11-16T16:01:11.586Z",
+ "shopLocales": [
+  {
+   "locale": "de",
+   "primary": false,
+   "published": false,
+   "name": "德语"
+  },
+  {
+   "locale": "en",
+   "primary": true,
+   "published": true,
+   "name": "英语"
+  },
+  {
+   "locale": "es",
+   "primary": false,
+   "published": false,
+   "name": "西班牙语"
+  },
+  {
+   "locale": "fr",
+   "primary": false,
+   "published": false,
+   "name": "法语"
+  },
+  {
+   "locale": "it",
+   "primary": false,
+   "published": false,
+   "name": "意大利语"
+  },
+  {
+   "locale": "nl",
+   "primary": false,
+   "published": false,
+   "name": "荷兰语"
+  },
+  {
+   "locale": "pl",
+   "primary": false,
+   "published": false,
+   "name": "波兰语"
+  },
+  {
+   "locale": "sv",
+   "primary": false,
+   "published": false,
+   "name": "瑞典语"
+  }
+ ],
+ "shop": {
+  "currencyCode": "USD",
+  "enabledPresentmentCurrencies": [
+   "USD"
+  ]
+ }
+}

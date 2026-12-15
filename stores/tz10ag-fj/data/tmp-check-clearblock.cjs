@@ -1,0 +1,3 @@
+﻿const fs=require('fs');
+const G=JSON.parse(fs.readFileSync('.tools/secrets/store-token-glomyx.json','utf8')).access_token;
+(async()=>{const r=await fetch('https://tz10ag-fj.myshopify.com/admin/api/2025-07/graphql.json',{method:'POST',headers:{'Content-Type':'application/json','X-Shopify-Access-Token':G},body:JSON.stringify({query:'{ productByHandle(handle:"brightmas-smart-balcony-lights"){ descriptionHtml updatedAt } }'})});const j=await r.json();const d=j.data.productByHandle;console.log('LIVE len='+d.descriptionHtml.length,'fb-clear='+(d.descriptionHtml.split('fb-clear').length-1),'updatedAt='+d.updatedAt);})();

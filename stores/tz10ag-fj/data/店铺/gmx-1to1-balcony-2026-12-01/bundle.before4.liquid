@@ -1,0 +1,114 @@
+<style>
+.gmx-bundle{margin:18px 0 6px;border-top:1px solid #ddd;padding-top:16px}
+.gmx-bundle h2.gmx-bundle-title{font-size:16px;font-weight:500;line-height:1.35;margin:0 0 4px;color:#29252c}
+.gmx-bundle-hint{font-size:12px;line-height:1.4;color:#6d6d6d;margin:0 0 10px}
+.gmx-bundle-item{display:grid;grid-template-columns:56px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #eee}
+.gmx-bundle-item img{width:56px;height:56px;object-fit:cover;border-radius:6px;background:#f8f8f8}
+.gmx-bundle-name{font-size:13px;line-height:1.35;color:#29252c;margin:0 0 6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.gmx-bundle-opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;max-width:280px}
+.gmx-opt{height:32px;padding:0 4px;border:1px solid #cfcfcf;border-radius:4px;background:#fff;color:#29252c;font-size:11px;font-weight:600;line-height:1;white-space:nowrap;cursor:pointer;font-family:inherit}
+.gmx-opt:hover{border-color:#141414}
+.gmx-opt.is-on{background:#141414;border-color:#141414;color:#fff}
+.gmx-bundle-price{display:flex;align-items:center;justify-content:flex-end;font-size:18px;font-weight:600;color:#29252c;white-space:nowrap}
+.gmx-bundle-price .p-now{font-size:18px;margin-right:6px}
+.gmx-bundle-price .p-was{font-size:12px;font-style:normal;font-weight:300;line-height:1.6;text-decoration:line-through;color:rgba(41,37,44,.6);white-space:nowrap}
+.gmx-bundle-total{display:flex;justify-content:space-between;align-items:center;gap:10px;background:rgba(41,37,44,.03);border-radius:6px;padding:12px 14px;margin:12px 0}
+.gmx-bundle-total .t-label{font-size:14px;font-weight:600;color:#29252c}
+.gmx-bundle-total .t-label s{font-weight:400;color:rgba(41,37,44,.6);margin-left:8px}
+.gmx-bundle-total .t-save{font-size:13px;color:#ee4700;white-space:nowrap}
+.gmx-bundle-btn{display:block;width:100%;height:46px;border:0;border-radius:4px;background:#000;color:#fff;font-size:15px;font-weight:600;cursor:pointer}
+.gmx-bundle-btn[disabled]{opacity:.55;cursor:not-allowed}
+.gmx-bundle-msg{font-size:12px;color:#1d6b3f;margin-top:8px;min-height:16px}
+@media (max-width:749px){.gmx-bundle-item{grid-template-columns:48px 1fr}.gmx-bundle-price{grid-column:2;justify-content:flex-start;margin-top:6px}.gmx-bundle-item img{width:48px;height:48px}.gmx-bundle-opts{max-width:none}}
+</style>
+<div class="gmx-bundle" id="gmx-bundle" data-handle="{{ product.handle }}">
+  <h2 class="gmx-bundle-title">2Pack-30%Off:</h2>
+  <p class="gmx-bundle-hint">Choose a length for each item:</p>
+  <div class="gmx-bundle-item" data-idx="0">
+    <img src="{{ product.featured_image | image_url: width: 160 }}" alt="{{ product.title | escape }}" loading="lazy">
+    <div>
+      <p class="gmx-bundle-name">{{ product.title }}</p>
+      <div class="gmx-bundle-opts" role="radiogroup" aria-label="Length for item 1">
+        {%- for v in product.variants -%}
+          <button type="button" class="gmx-opt{% if forloop.first %} is-on{% endif %}" role="radio" aria-checked="{% if forloop.first %}true{% else %}false{% endif %}" data-id="{{ v.id }}" data-price="{{ v.price }}" title="{{ v.title }}">{{ v.title | replace: ' Metres', 'm' }}</button>
+        {%- endfor -%}
+      </div>
+    </div>
+    <div class="gmx-bundle-price"><span class="p-now"></span><s class="p-was"></s></div>
+  </div>
+  <div class="gmx-bundle-item" data-idx="1">
+    <img src="{{ product.featured_image | image_url: width: 160 }}" alt="{{ product.title | escape }}" loading="lazy">
+    <div>
+      <p class="gmx-bundle-name">{{ product.title }}</p>
+      <div class="gmx-bundle-opts" role="radiogroup" aria-label="Length for item 2">
+        {%- for v in product.variants -%}
+          <button type="button" class="gmx-opt{% if forloop.first %} is-on{% endif %}" role="radio" aria-checked="{% if forloop.first %}true{% else %}false{% endif %}" data-id="{{ v.id }}" data-price="{{ v.price }}" title="{{ v.title }}">{{ v.title | replace: ' Metres', 'm' }}</button>
+        {%- endfor -%}
+      </div>
+    </div>
+    <div class="gmx-bundle-price"><span class="p-now"></span><s class="p-was"></s></div>
+  </div>
+  <div class="gmx-bundle-total">
+    <div class="t-label">Total: <span class="gmx-total"></span><s class="gmx-total-was"></s></div>
+    <div class="t-save">Save <span class="gmx-total-save"></span></div>
+  </div>
+  <button type="button" class="gmx-bundle-btn" id="gmx-buy-together">Buy Together</button>
+  <div class="gmx-bundle-msg" id="gmx-bundle-msg" role="status"></div>
+</div>
+<script>
+(function(){
+  var DISCOUNT = 0.7;
+  var root = document.getElementById('gmx-bundle');
+  if(!root) return;
+  function f(c){ return '\u20ac' + (c/100).toFixed(2).replace('.',',') ; }
+  function rows(){ return [].slice.call(root.querySelectorAll('.gmx-bundle-item')); }
+  function picked(row){ return row.querySelector('.gmx-opt.is-on') || row.querySelector('.gmx-opt'); }
+  function calc(){
+    var was = 0, grand = 0;
+    rows().forEach(function(row){
+      var b = picked(row);
+      if(!b) return;
+      var p = parseFloat(b.getAttribute('data-price'));
+      // match Shopify's own rounding: the discount amount is floored to the cent,
+      // so the charged line price is p - floor(p * (1 - DISCOUNT)).
+      var dp = p - Math.floor(p * (1 - DISCOUNT));
+      row.querySelector('.p-now').textContent = f(dp);
+      var wEl = row.querySelector('.p-was');
+      if (wEl) { wEl.textContent = f(p); }
+      was += p;
+      grand += dp;
+    });
+    grand = Math.round(grand);
+    root.querySelector('.gmx-total').textContent = f(grand);
+    root.querySelector('.gmx-total-was').textContent = f(was);
+    root.querySelector('.gmx-total-save').textContent = f(Math.round((was - grand) * 100) / 100);
+  }
+  root.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('.gmx-opt') : null;
+    if(!b) return;
+    var row = b.closest('.gmx-bundle-item');
+    if(!row) return;
+    [].slice.call(row.querySelectorAll('.gmx-opt')).forEach(function(x){ x.classList.remove('is-on'); x.setAttribute('aria-checked','false'); });
+    b.classList.add('is-on'); b.setAttribute('aria-checked','true');
+    calc();
+  });
+  calc();
+  var btn = document.getElementById('gmx-buy-together');
+  btn.addEventListener('click', function(){
+    var items = rows().map(function(row){
+      var b = picked(row);
+      return { id: parseInt(b.getAttribute('data-id'), 10), quantity: 1 };
+    });
+    btn.disabled = true;
+    var msg = document.getElementById('gmx-bundle-msg');
+    msg.textContent = '';
+    fetch('/cart/add.js', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ items: items }) })
+      .then(function(r){ return r.json(); })
+      .then(function(d){
+        if (d && d.status) { msg.style.color = '#b3261e'; msg.textContent = d.description || 'Could not add to cart.'; btn.disabled = false; return; }
+        window.location.href = '/cart';
+      })
+      .catch(function(){ msg.style.color = '#b3261e'; msg.textContent = 'Could not add to cart.'; btn.disabled = false; });
+  });
+})();
+</script>

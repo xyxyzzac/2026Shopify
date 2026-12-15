@@ -1,0 +1,141 @@
+{
+  "at": "2026-11-28T13:34:12.753Z",
+  "channel": "graphql themeFilesUpsert",
+  "note": "REST PUT /assets.json 返回 200 但把 value 存成空（本机 PUT body 被剥离），已弃用",
+  "writes": {
+    "gmxRed": {
+      "status": "ok",
+      "userErrors": [],
+      "sentChars": 2197,
+      "sentSha8": "6cbd1716"
+    },
+    "gmxOrange": {
+      "status": "ok",
+      "userErrors": [],
+      "sentChars": 2197,
+      "sentSha8": "6cbd1716"
+    },
+    "wcRed": {
+      "status": "ok",
+      "userErrors": [],
+      "sentChars": 2197,
+      "sentSha8": "6cbd1716"
+    },
+    "wcOrange": {
+      "status": "ok",
+      "userErrors": [],
+      "sentChars": 2197,
+      "sentSha8": "6cbd1716"
+    }
+  },
+  "readback": {
+    "gmxRed": {
+      "chars": 2197,
+      "sha8": "6cbd1716",
+      "exact": true,
+      "count": {
+        "image_url: width: 172": 1,
+        "image_url: width: 300": 0,
+        "widths: '86, 172, 344'": 1,
+        "widths: '100, 200, 300'": 0,
+        "sizes: '86px'": 1,
+        "data-widths": 0
+      }
+    },
+    "gmxOrange": {
+      "chars": 2197,
+      "sha8": "6cbd1716",
+      "exact": true,
+      "count": {
+        "image_url: width: 172": 1,
+        "image_url: width: 300": 0,
+        "widths: '86, 172, 344'": 1,
+        "widths: '100, 200, 300'": 0,
+        "sizes: '86px'": 1,
+        "data-widths": 0
+      }
+    },
+    "wcRed": {
+      "chars": 2197,
+      "sha8": "6cbd1716",
+      "exact": true,
+      "count": {
+        "image_url: width: 172": 1,
+        "image_url: width: 300": 0,
+        "widths: '86, 172, 344'": 1,
+        "widths: '100, 200, 300'": 0,
+        "sizes: '86px'": 1,
+        "data-widths": 0
+      }
+    },
+    "wcOrange": {
+      "chars": 2197,
+      "sha8": "6cbd1716",
+      "exact": true,
+      "count": {
+        "image_url: width: 172": 1,
+        "image_url: width: 300": 0,
+        "widths: '86, 172, 344'": 1,
+        "widths: '100, 200, 300'": 0,
+        "sizes: '86px'": 1,
+        "data-widths": 0
+      }
+    }
+  },
+  "mains": {
+    "gmxMain": {
+      "chars": 2199,
+      "sha8": "01166232"
+    },
+    "wcMain": {
+      "chars": 2199,
+      "sha8": "01166232"
+    }
+  },
+  "mainProduct": {
+    "gmxRed": {
+      "now": "10628/878f3ca8",
+      "want": "10628/878f3ca8",
+      "same": true
+    },
+    "gmxOrange": {
+      "now": "10628/878f3ca8",
+      "want": "10628/878f3ca8",
+      "same": true
+    },
+    "wcRed": {
+      "now": "10060/8796b318",
+      "want": "10060/8796b318",
+      "same": true
+    },
+    "wcOrange": {
+      "now": "10060/8796b318",
+      "want": "10060/8796b318",
+      "same": true
+    }
+  },
+  "writeErrors": [],
+  "probeDeleted": {
+    "errors": [
+      {
+        "message": "Variable `$filenames` of required type `[String!]!` was not provided.",
+        "locations": [
+          {
+            "line": 1,
+            "column": 25
+          }
+        ],
+        "extensions": {
+          "value": null,
+          "problems": [
+            {
+              "path": [],
+              "explanation": "Expected value to not be null"
+            }
+          ],
+          "code": "INVALID_VARIABLE"
+        }
+      }
+    ]
+  }
+}

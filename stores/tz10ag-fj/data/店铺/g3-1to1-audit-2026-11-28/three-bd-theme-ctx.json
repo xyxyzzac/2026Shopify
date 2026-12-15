@@ -1,0 +1,94 @@
+{
+  "blocks/_delivery_return.liquid": {
+    "size": "10228",
+    "chars": 10220,
+    "hits": 2,
+    "ctx": [
+      " { \"type\": \"richtext\", \"id\": \"content_devivery\", \"label\": \"Content\", \"default\": \"<p>Delivery: <strong>9–13 business days</strong> after dispatch ",
+      "days</strong> after dispatch (Europe &amp; UK). USA &amp; Canada 9–14, Australia &amp; NZ 10–18, rest of world 15–30. Processing: 3 business days.</p>\" }, { "
+    ]
+  },
+  "sections/featured-product.liquid": {
+    "size": "8599",
+    "chars": 8591,
+    "hits": 2,
+    "ctx": [
+      " \"settings\": { \"icon_delivery\": \"ship\", \"content_devivery\": \"<p>Delivery: <strong>9–13 business days</strong> after dispatch ",
+      "days</strong> after dispatch (Europe &amp; UK). USA &amp; Canada 9–14, Australia &amp; NZ 10–18, rest of world 15–30. Processing: 3 business days.</p>\", \""
+    ]
+  },
+  "templates/product.json": {
+    "size": "29244",
+    "chars": 28927,
+    "hits": 2,
+    "ctx": [
+      " \"settings\": { \"icon_delivery\": \"ship\", \"content_devivery\": \"<p>Delivery: <strong>9–13 business days</strong> after dispatch ",
+      "days</strong> after dispatch (Europe &amp; UK). USA &amp; Canada 9–14, Australia &amp; NZ 10–18, rest of world 15–30. Processing: 3 business days.</p>\", \""
+    ]
+  },
+  "templates/product.1to1-motor.json": {
+    "size": "20772",
+    "chars": 21029,
+    "hits": 2,
+    "ctx": [
+      "style=\\\"display:flex;align-items:center;gap:12px;font-size:14px\\\"><span style=\\\"font-size:17px\\\">&#128666;<\\/span><b>Ships within 3 business days<\\/b><\\/div>\\n <div styl",
+      "}} EUR{% endif %}<\\/span>\\n<\\/div>\\n<div class=\\\"gmx-ship\\\" style=\\\"font-size:13px;color:#1a1a1a;margin:-8px 0 4px\\\">Ships within 3 business days<\\/div>\\n<div class=\\\"gmx"
+    ]
+  },
+  "templates/product.1to1-curtain.json": {
+    "size": "9435",
+    "chars": 9433,
+    "hits": 2,
+    "ctx": [
+      "style=\\\"display:flex;align-items:center;gap:12px;font-size:14px\\\"><span style=\\\"font-size:17px\\\">&#128666;<\\/span><b>Ships within 3 business days<\\/b><\\/div>\\n <div styl",
+      "}} EUR{% endif %}<\\/span>\\n<\\/div>\\n<div class=\\\"gmx-ship\\\" style=\\\"font-size:13px;color:#1a1a1a;margin:-8px 0 4px\\\">Ships within 3 business days<\\/div>\\n<div class=\\\"gmx"
+    ]
+  },
+  "templates/product.1to1-glow.json": {
+    "size": "8905",
+    "chars": 9266,
+    "hits": 2,
+    "ctx": [
+      "style=\\\"display:flex;align-items:center;gap:12px;font-size:14px\\\"><span style=\\\"font-size:17px\\\">&#128666;<\\/span><b>Ships within 3 business days<\\/b><\\/div>\\n <div styl",
+      "}} EUR{% endif %}<\\/span>\\n<\\/div>\\n<div class=\\\"gmx-ship\\\" style=\\\"font-size:13px;color:#1a1a1a;margin:-8px 0 4px\\\">Ships within 3 business days<\\/div>\\n<div class=\\\"gmx"
+    ]
+  },
+  "templates/product.1to1-xmas.json": {
+    "size": "8951",
+    "chars": 9312,
+    "hits": 2,
+    "ctx": [
+      "style=\\\"display:flex;align-items:center;gap:12px;font-size:14px\\\"><span style=\\\"font-size:17px\\\">&#128666;<\\/span><b>Ships within 3 business days<\\/b><\\/div>\\n <div styl",
+      "}} EUR{% endif %}<\\/span>\\n<\\/div>\\n<div class=\\\"gmx-ship\\\" style=\\\"font-size:13px;color:#1a1a1a;margin:-8px 0 4px\\\">Ships within 3 business days<\\/div>\\n<div class=\\\"gmx"
+    ]
+  },
+  "templates/product.1to1-proj.json": {
+    "size": "8546",
+    "chars": 8907,
+    "hits": 2,
+    "ctx": [
+      "style=\\\"display:flex;align-items:center;gap:12px;font-size:14px\\\"><span style=\\\"font-size:17px\\\">&#128666;<\\/span><b>Ships within 3 business days<\\/b><\\/div>\\n <div styl",
+      "}} EUR{% endif %}<\\/span>\\n<\\/div>\\n<div class=\\\"gmx-ship\\\" style=\\\"font-size:13px;color:#1a1a1a;margin:-8px 0 4px\\\">Ships within 3 business days<\\/div>\\n<div class=\\\"gmx"
+    ]
+  },
+  "templates/product.1to1.json": {
+    "size": "8682",
+    "chars": 9043,
+    "hits": 2,
+    "ctx": [
+      "style=\\\"display:flex;align-items:center;gap:12px;font-size:14px\\\"><span style=\\\"font-size:17px\\\">&#128666;<\\/span><b>Ships within 3 business days<\\/b><\\/div>\\n <div styl",
+      "}} EUR{% endif %}<\\/span>\\n<\\/div>\\n<div class=\\\"gmx-ship\\\" style=\\\"font-size:13px;color:#1a1a1a;margin:-8px 0 4px\\\">Ships within 3 business days<\\/div>\\n<div class=\\\"gmx"
+    ]
+  },
+  "templates/product.1to1-cam.json": {
+    "size": "11384",
+    "chars": 11745,
+    "hits": 4,
+    "ctx": [
+      "R{% endif %}<\\/span>\\n<\\/div>\\n<div class=\\\"gmx-freeship\\\" style=\\\"font-size:13px;color:#1a1a1a;margin:-4px 0 14px\\\">Ships within 3 business days<\\/div>\\n<div class=\\\"gmx",
+      "played at checkout before you pay.<\\/p>\\n <p style=\\\"margin:0 0 10px\\\"><b>Order processing.<\\/b> Orders are processed within 3 business days after payment is confirm",
+      " been dispatched.<\\/p>\\n <p style=\\\"margin:0 0 8px\\\"><b>Delivery times<\\/b> (counted from dispatch, estimates, excluding the 3 business days processing time):<\\/p>\\n",
+      "ness days processing time):<\\/p>\\n <ul style=\\\"margin:0 0 10px;padding-left:18px\\\">\\n <li>Europe, UK &mdash; 9&ndash;13 business days<\\/li>\\n <li>Canad"
+    ]
+  }
+}

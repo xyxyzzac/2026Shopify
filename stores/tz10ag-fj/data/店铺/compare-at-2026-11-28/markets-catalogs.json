@@ -1,0 +1,100 @@
+{
+ "data": {
+  "shop": {
+   "currencyCode": "EUR",
+   "currencyFormats": {
+    "moneyFormat": "€{{amount_with_comma_separator}}"
+   }
+  },
+  "markets": {
+   "nodes": [
+    {
+     "id": "gid://shopify/Market/65584988248",
+     "name": "International",
+     "enabled": true,
+     "primary": true,
+     "currencySettings": null,
+     "catalogs": {
+      "nodes": []
+     }
+    }
+   ]
+  },
+  "catalogs": {
+   "nodes": [
+    {
+     "id": "gid://shopify/AppCatalog/130091188312",
+     "title": "Channel Catalog 232127758424 for Online Store",
+     "status": "ACTIVE",
+     "priceList": null
+    },
+    {
+     "id": "gid://shopify/AppCatalog/130091221080",
+     "title": "Channel Catalog 232127791192 for Point of Sale",
+     "status": "ACTIVE",
+     "priceList": null
+    },
+    {
+     "id": "gid://shopify/AppCatalog/130091253848",
+     "title": "Channel Catalog 232127823960 for Shop",
+     "status": "ACTIVE",
+     "priceList": null
+    },
+    {
+     "id": "gid://shopify/AppCatalog/138684727384",
+     "title": "Channel Catalog 240733782104 for TikTok",
+     "status": "ACTIVE",
+     "priceList": null
+    }
+   ]
+  },
+  "product": {
+   "id": "gid://shopify/Product/15581384867928",
+   "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+   "compareAtPriceRange": {
+    "minVariantCompareAtPrice": {
+     "amount": "139.9",
+     "currencyCode": "EUR"
+    },
+    "maxVariantCompareAtPrice": {
+     "amount": "142.0",
+     "currencyCode": "EUR"
+    }
+   },
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/68351697387608",
+      "title": "Black",
+      "price": "36.90",
+      "compareAtPrice": "142.00"
+     },
+     {
+      "id": "gid://shopify/ProductVariant/68351699779672",
+      "title": "Pink",
+      "price": "36.90",
+      "compareAtPrice": "139.90"
+     },
+     {
+      "id": "gid://shopify/ProductVariant/68351699812440",
+      "title": "White",
+      "price": "36.90",
+      "compareAtPrice": "139.90"
+     }
+    ]
+   },
+   "publishedAt": "2026-11-27T17:04:59Z"
+  }
+ },
+ "extensions": {
+  "cost": {
+   "requestedQueryCost": 63,
+   "actualQueryCost": 20,
+   "throttleStatus": {
+    "maximumAvailable": 2000,
+    "currentlyAvailable": 1980,
+    "restoreRate": 100
+   }
+  }
+ }
+}

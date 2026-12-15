@@ -1,0 +1,15 @@
+{
+ "themeFilesUpsert": {
+  "upsertedThemeFiles": [
+   {
+    "filename": "snippets/card-price.liquid",
+    "size": "5442"
+   },
+   {
+    "filename": "snippets/card-product1.liquid",
+    "size": "7117"
+   }
+  ],
+  "userErrors": []
+ }
+}

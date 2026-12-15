@@ -1,0 +1,102 @@
+{
+  "descLen": 10006,
+  "descStats": {
+    "h2": 5,
+    "h3": 3,
+    "img": 4,
+    "video": 2,
+    "cdn": 6,
+    "myshopline": 0,
+    "bdzuml": 0,
+    "stycove": 0,
+    "googleFonts": 0,
+    "script": 0,
+    "shippingOurs": 2
+  },
+  "copy": {
+    "id": "gid://shopify/OnlineStoreTheme/189095968856",
+    "name": "pdp-curtain-1to1-2026-11-28",
+    "role": "UNPUBLISHED"
+  },
+  "copyErrors": [],
+  "priceLine": {
+    "hasCurtain": true,
+    "hasMotor": false,
+    "w5996": true,
+    "w7396": true,
+    "w8996": true
+  },
+  "upsert": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/product.1to1-curtain.json",
+        "size": "9072"
+      }
+    ],
+    "userErrors": []
+  },
+  "before": [
+    {
+      "t": "3.3 ft x 3.3 ft (1m x 1m)",
+      "p": "29.98",
+      "c": "59.96"
+    },
+    {
+      "t": "5.5 ft x 5.5 ft (2m x 2m)",
+      "p": "36.98",
+      "c": "73.96"
+    },
+    {
+      "t": "9.8 ft x 9.8 ft (3m x 3m)",
+      "p": "44.98",
+      "c": "89.96"
+    }
+  ],
+  "bulkErrors": [],
+  "productUpdate": [],
+  "readback": {
+    "handle": "diy-led-pixel-curtain-lights",
+    "title": "DIY LED Pixel Curtain Lights – App-Controlled Animated Christmas Display Screen",
+    "suffix": "1to1-curtain",
+    "descLen": 9955,
+    "h2": 5,
+    "img": 4,
+    "video": 2,
+    "cdn": 6,
+    "myshopline": 0,
+    "bdzuml": 0,
+    "variants": [
+      {
+        "t": "3.3 ft x 3.3 ft (1m x 1m)",
+        "p": "29.98",
+        "c": "59.96",
+        "q": 1000,
+        "sku": "BOE100153-AB"
+      },
+      {
+        "t": "5.5 ft x 5.5 ft (2m x 2m)",
+        "p": "36.98",
+        "c": "73.96",
+        "q": 1000,
+        "sku": "BOE100153-AC"
+      },
+      {
+        "t": "9.8 ft x 9.8 ft (3m x 3m)",
+        "p": "44.98",
+        "c": "89.96",
+        "q": 1000,
+        "sku": "BOE100153-AC-1"
+      }
+    ]
+  },
+  "theme": {
+    "copy": "189095968856",
+    "size": 9072,
+    "checksum": "de7954e53d47849e119e2ef1f77c293b",
+    "sections": [
+      "main-product",
+      "desc",
+      "sidebar"
+    ]
+  }
+}

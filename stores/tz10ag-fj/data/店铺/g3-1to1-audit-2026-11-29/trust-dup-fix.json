@@ -1,0 +1,299 @@
+{
+ "at": "2026-11-28T17:41:10.466Z",
+ "plan": [
+  {
+   "filename": "templates/product.1to1.json",
+   "before": {
+    "chars": 8870,
+    "trust48": 1,
+    "trust30": 2,
+    "gmxTrust": 1,
+    "clock": 0,
+    "free": 1
+   },
+   "after": {
+    "chars": 8758,
+    "trust48": 1,
+    "trust30": 1,
+    "gmxTrust": 1,
+    "clock": 1,
+    "free": 1
+   }
+  },
+  {
+   "filename": "templates/product.1to1-curtain.json",
+   "before": {
+    "chars": 9260,
+    "trust48": 1,
+    "trust30": 2,
+    "gmxTrust": 1,
+    "clock": 0,
+    "free": 1
+   },
+   "after": {
+    "chars": 9148,
+    "trust48": 1,
+    "trust30": 1,
+    "gmxTrust": 1,
+    "clock": 1,
+    "free": 1
+   }
+  },
+  {
+   "filename": "templates/product.1to1-glow.json",
+   "before": {
+    "chars": 9093,
+    "trust48": 1,
+    "trust30": 2,
+    "gmxTrust": 1,
+    "clock": 0,
+    "free": 1
+   },
+   "after": {
+    "chars": 8981,
+    "trust48": 1,
+    "trust30": 1,
+    "gmxTrust": 1,
+    "clock": 1,
+    "free": 1
+   }
+  },
+  {
+   "filename": "templates/product.1to1-xmas.json",
+   "before": {
+    "chars": 9139,
+    "trust48": 1,
+    "trust30": 2,
+    "gmxTrust": 1,
+    "clock": 0,
+    "free": 1
+   },
+   "after": {
+    "chars": 9027,
+    "trust48": 1,
+    "trust30": 1,
+    "gmxTrust": 1,
+    "clock": 1,
+    "free": 1
+   }
+  },
+  {
+   "filename": "templates/product.1to1-proj.json",
+   "before": {
+    "chars": 8734,
+    "trust48": 1,
+    "trust30": 2,
+    "gmxTrust": 1,
+    "clock": 0,
+    "free": 1
+   },
+   "after": {
+    "chars": 8622,
+    "trust48": 1,
+    "trust30": 1,
+    "gmxTrust": 1,
+    "clock": 1,
+    "free": 1
+   }
+  },
+  {
+   "filename": "templates/product.1to1-motor.json",
+   "before": {
+    "chars": 23547,
+    "trust48": 1,
+    "trust30": 2,
+    "gmxTrust": 1,
+    "clock": 0,
+    "free": 1
+   },
+   "after": {
+    "chars": 23435,
+    "trust48": 1,
+    "trust30": 1,
+    "gmxTrust": 1,
+    "clock": 1,
+    "free": 1
+   }
+  }
+ ],
+ "readback": [
+  {
+   "filename": "templates/product.1to1.json",
+   "size": 8760,
+   "sha16": "60413052346867d6",
+   "whole": {
+    "chars": 8758,
+    "trust48": 1,
+    "trust30": 1,
+    "gmxTrust": 1,
+    "clock": 1,
+    "free": 1
+   },
+   "trustRowsShips48": 1,
+   "priceLineShips48": 0,
+   "trustRows30": 0,
+   "badge30": 1,
+   "trustRowsRows": 3,
+   "freeInPriceLine": 1,
+   "order": [
+    "product_title_JjxmKw",
+    "custom_liquid_priceLine",
+    "product_variant_picker_RJxUVf",
+    "custom_liquid_promoBar",
+    "quantity_selector_6zJAfX",
+    "product_buy_button_9gRLMx",
+    "custom_liquid_trustRows",
+    "custom_liquid_returnsBadge"
+   ]
+  },
+  {
+   "filename": "templates/product.1to1-curtain.json",
+   "size": 9150,
+   "sha16": "fc096d3c76553928",
+   "whole": {
+    "chars": 9148,
+    "trust48": 1,
+    "trust30": 1,
+    "gmxTrust": 1,
+    "clock": 1,
+    "free": 1
+   },
+   "trustRowsShips48": 1,
+   "priceLineShips48": 0,
+   "trustRows30": 0,
+   "badge30": 1,
+   "trustRowsRows": 3,
+   "freeInPriceLine": 1,
+   "order": [
+    "product_title_JjxmKw",
+    "custom_liquid_priceLine",
+    "custom_liquid_trustRows",
+    "product_variant_picker_RJxUVf",
+    "quantity_selector_6zJAfX",
+    "product_buy_button_9gRLMx",
+    "custom_liquid_promoBar",
+    "custom_liquid_returnsBadge"
+   ]
+  },
+  {
+   "filename": "templates/product.1to1-glow.json",
+   "size": 8983,
+   "sha16": "fbc77e3986f2be17",
+   "whole": {
+    "chars": 8981,
+    "trust48": 1,
+    "trust30": 1,
+    "gmxTrust": 1,
+    "clock": 1,
+    "free": 1
+   },
+   "trustRowsShips48": 1,
+   "priceLineShips48": 0,
+   "trustRows30": 0,
+   "badge30": 1,
+   "trustRowsRows": 3,
+   "freeInPriceLine": 1,
+   "order": [
+    "product_title_JjxmKw",
+    "custom_liquid_priceLine",
+    "custom_liquid_trustRows",
+    "product_variant_picker_RJxUVf",
+    "quantity_selector_6zJAfX",
+    "product_buy_button_9gRLMx",
+    "custom_liquid_promoBar",
+    "custom_liquid_returnsBadge"
+   ]
+  },
+  {
+   "filename": "templates/product.1to1-xmas.json",
+   "size": 9029,
+   "sha16": "7d3729cf907c51d9",
+   "whole": {
+    "chars": 9027,
+    "trust48": 1,
+    "trust30": 1,
+    "gmxTrust": 1,
+    "clock": 1,
+    "free": 1
+   },
+   "trustRowsShips48": 1,
+   "priceLineShips48": 0,
+   "trustRows30": 0,
+   "badge30": 1,
+   "trustRowsRows": 3,
+   "freeInPriceLine": 1,
+   "order": [
+    "product_title_JjxmKw",
+    "custom_liquid_priceLine",
+    "custom_liquid_trustRows",
+    "product_variant_picker_RJxUVf",
+    "quantity_selector_6zJAfX",
+    "product_buy_button_9gRLMx",
+    "custom_liquid_promoBar",
+    "custom_liquid_returnsBadge"
+   ]
+  },
+  {
+   "filename": "templates/product.1to1-proj.json",
+   "size": 8624,
+   "sha16": "b13643e1209bca2f",
+   "whole": {
+    "chars": 8622,
+    "trust48": 1,
+    "trust30": 1,
+    "gmxTrust": 1,
+    "clock": 1,
+    "free": 1
+   },
+   "trustRowsShips48": 1,
+   "priceLineShips48": 0,
+   "trustRows30": 0,
+   "badge30": 1,
+   "trustRowsRows": 3,
+   "freeInPriceLine": 1,
+   "order": [
+    "product_title_JjxmKw",
+    "custom_liquid_priceLine",
+    "custom_liquid_trustRows",
+    "product_variant_picker_RJxUVf",
+    "quantity_selector_6zJAfX",
+    "product_buy_button_9gRLMx",
+    "custom_liquid_promoBar",
+    "custom_liquid_returnsBadge"
+   ]
+  },
+  {
+   "filename": "templates/product.1to1-motor.json",
+   "size": 23687,
+   "sha16": "32e5e4c317b178de",
+   "whole": {
+    "chars": 23435,
+    "trust48": 1,
+    "trust30": 1,
+    "gmxTrust": 1,
+    "clock": 1,
+    "free": 1
+   },
+   "trustRowsShips48": 1,
+   "priceLineShips48": 0,
+   "trustRows30": 0,
+   "badge30": 1,
+   "trustRowsRows": 3,
+   "freeInPriceLine": 1,
+   "order": [
+    "product_title_JjxmKw",
+    "custom_liquid_priceLine",
+    "custom_liquid_vpLabel",
+    "product_variant_picker_RJxUVf",
+    "custom_liquid_bundle",
+    "custom_liquid_oil",
+    "quantity_selector_6zJAfX",
+    "product_buy_button_9gRLMx",
+    "custom_liquid_promoBar",
+    "custom_liquid_trustRows",
+    "custom_liquid_returnsBadge"
+   ]
+  }
+ ],
+ "userErrors": []
+}

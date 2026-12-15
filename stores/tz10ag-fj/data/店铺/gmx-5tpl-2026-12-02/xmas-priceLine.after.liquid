@@ -1,0 +1,55 @@
+<style>[data-type="_product-price"]{display:none!important}.gmx-price,.gmx-now,.gmx-now *{color:#141414!important}</style>
+{%- liquid
+  assign v = product.selected_or_first_available_variant
+  assign was = v.compare_at_price
+  if was == blank
+    assign was = 0
+  endif
+  if was <= v.price
+    assign mf_was = v.metafields.custom.compare_at_price.value
+    if mf_was != blank
+      assign mf_cents = mf_was | times: 100 | round
+      if mf_cents > v.price
+        assign was = mf_cents
+      endif
+    endif
+  endif
+-%}
+<div class="gmx-price" style="display:flex;align-items:baseline;gap:12px;margin:8px 0 16px">
+  <span class="gmx-now" style="font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414">{{ v.price | money }}</span>
+  <span class="gmx-was" style="font-size:18px;color:#9a9a9a;text-decoration:line-through{% if was <= v.price %};display:none{% endif %}">{% if was > v.price %}{{ was | money }}{% endif %}</span>
+</div>
+<div class="gmx-freeship" style="font-size:13px;color:#1a1a1a;margin:0 0 14px">Free shipping &mdash; this order qualifies</div>
+<script>
+(function(){
+  var MAP = { {%- for vv in product.variants -%}"{{ vv.id }}":[{{ vv.price }},{%- liquid
+      assign w2 = vv.compare_at_price
+      if w2 == blank
+        assign w2 = 0
+      endif
+      if w2 <= vv.price
+        assign m2 = vv.metafields.custom.compare_at_price.value
+        if m2 != blank
+          assign m2c = m2 | times: 100 | round
+          if m2c > vv.price
+            assign w2 = m2c
+          endif
+        endif
+      endif
+    -%}{% if w2 > vv.price %}{{ w2 }}{% else %}0{% endif %}]{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%} };
+  function f(c){ return '\u20ac' + (c/100).toFixed(2).replace('.',','); }
+  function upd(){
+    var vid = new URLSearchParams(location.search).get('variant');
+    var keys = Object.keys(MAP);
+    var pair = MAP[String(vid)] || MAP[keys[0]];
+    var n = document.querySelector('.gmx-now'), w = document.querySelector('.gmx-was');
+    if(!n || !w || !pair) return;
+    n.textContent = f(pair[0]);
+    if(pair[1] > pair[0]){ w.textContent = f(pair[1]); w.style.display = ''; }
+    else { w.style.display = 'none'; }
+  }
+  upd();
+  document.addEventListener('change', upd, true);
+  document.addEventListener('click', function(){ setTimeout(upd, 300); }, true);
+})();
+</script>

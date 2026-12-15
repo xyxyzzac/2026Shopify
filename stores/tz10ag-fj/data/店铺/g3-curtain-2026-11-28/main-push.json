@@ -1,0 +1,63 @@
+{
+ "mainBefore": [
+  {
+   "filename": "templates/product.1to1-curtain.json",
+   "size": "9072"
+  },
+  {
+   "filename": "templates/product.1to1-glow.json",
+   "size": "8905"
+  },
+  {
+   "filename": "templates/product.1to1-motor.json",
+   "size": "20772"
+  }
+ ],
+ "copyCurtain": [
+  {
+   "filename": "templates/product.1to1-curtain.json",
+   "size": "9072"
+  }
+ ],
+ "source": {
+  "size": "9072",
+  "chars": 9433
+ },
+ "upsert": {
+  "upsertedThemeFiles": [
+   {
+    "filename": "templates/product.1to1-curtain.json",
+    "size": "9435"
+   }
+  ],
+  "userErrors": []
+ },
+ "productUpdate": {
+  "product": {
+   "id": "gid://shopify/Product/15521516126296",
+   "handle": "diy-led-pixel-curtain-lights",
+   "templateSuffix": "1to1-curtain"
+  },
+  "userErrors": []
+ },
+ "mainAfter": [
+  {
+   "filename": "templates/product.1to1-curtain.json",
+   "size": "9435"
+  },
+  {
+   "filename": "templates/product.1to1-glow.json",
+   "size": "8905"
+  },
+  {
+   "filename": "templates/product.1to1-motor.json",
+   "size": "20772"
+  }
+ ],
+ "productReadback": {
+  "id": "gid://shopify/Product/15521516126296",
+  "handle": "diy-led-pixel-curtain-lights",
+  "templateSuffix": "1to1-curtain",
+  "status": "ACTIVE"
+ }
+}

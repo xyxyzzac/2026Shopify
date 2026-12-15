@@ -1,0 +1,273 @@
+{
+ "generatedAt": "2026-11-29T17:12:11.870Z",
+ "pageBodies": [
+  {
+   "handle": "data-sharing-opt-out",
+   "title": "Your Privacy Choices",
+   "templateSuffix": null,
+   "isPublished": false,
+   "bodyChars": 2686,
+   "styleTags": 0,
+   "escapedStyle": 0,
+   "opPage": 0,
+   "pre": 0,
+   "head": "<link rel=\"stylesheet\" type=\"text/css\" href=\"https://cdn.shopify.com/shopifycloud/privacy-banner/dat"
+  },
+  {
+   "handle": "about-us",
+   "title": "ABOUT US",
+   "templateSuffix": "about-us-hero",
+   "isPublished": true,
+   "bodyChars": 1288,
+   "styleTags": 0,
+   "escapedStyle": 0,
+   "opPage": 0,
+   "pre": 0,
+   "head": "<p><strong>About Glomyx</strong></p>\\n<p>Glomyx is an online store focused on <strong>LED holiday and"
+  },
+  {
+   "handle": "contact-us",
+   "title": "CONTACT US",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "bodyChars": 1767,
+   "styleTags": 1,
+   "escapedStyle": 0,
+   "opPage": 2,
+   "pre": 1,
+   "head": "<style>\\n.op-page{max-width:860px;margin:0 auto;font-size:16px;line-height:1.75;color:#333}\\n.op-page "
+  },
+  {
+   "handle": "privacy-policy",
+   "title": "Privacy Policy",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "bodyChars": 4820,
+   "styleTags": 1,
+   "escapedStyle": 0,
+   "opPage": 2,
+   "pre": 1,
+   "head": "<style>\\n.op-page{max-width:860px;margin:0 auto;font-size:16px;line-height:1.75;color:#333}\\n.op-page "
+  },
+  {
+   "handle": "return-policy",
+   "title": "Return Policy",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "bodyChars": 5705,
+   "styleTags": 0,
+   "escapedStyle": 0,
+   "opPage": 0,
+   "pre": 0,
+   "head": "<p><strong>Return &amp; Refund Policy</strong></p>\\n<p>Last updated: 28 November 2026</p>\\n<p>Glomyx i"
+  },
+  {
+   "handle": "shipping-delivery",
+   "title": "SHIPPING & DELIVERY",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "bodyChars": 3869,
+   "styleTags": 1,
+   "escapedStyle": 0,
+   "opPage": 2,
+   "pre": 1,
+   "head": "<style>\\n.op-page{max-width:860px;margin:0 auto;font-size:16px;line-height:1.75;color:#333}\\n.op-page "
+  },
+  {
+   "handle": "terms-of-service",
+   "title": "Terms of Service",
+   "templateSuffix": null,
+   "isPublished": true,
+   "bodyChars": 4362,
+   "styleTags": 1,
+   "escapedStyle": 0,
+   "opPage": 2,
+   "pre": 1,
+   "head": "<style>\\n.op-page{max-width:860px;margin:0 auto;font-size:16px;line-height:1.75;color:#333}\\n.op-page "
+  },
+  {
+   "handle": "intellectual-property-rights",
+   "title": "Intellectual Property Rights",
+   "templateSuffix": null,
+   "isPublished": true,
+   "bodyChars": 4955,
+   "styleTags": 1,
+   "escapedStyle": 0,
+   "opPage": 2,
+   "pre": 1,
+   "head": "<style>\\n.op-page{max-width:860px;margin:0 auto;font-size:16px;line-height:1.75;color:#333}\\n.op-page "
+  },
+  {
+   "handle": "shop",
+   "title": "Shop",
+   "templateSuffix": "shop",
+   "isPublished": true,
+   "bodyChars": 0,
+   "styleTags": 0,
+   "escapedStyle": 0,
+   "opPage": 0,
+   "pre": 0,
+   "head": ""
+  }
+ ],
+ "templates": [
+  "templates/404.json",
+  "templates/article.json",
+  "templates/blog.json",
+  "templates/cart.json",
+  "templates/collection.json",
+  "templates/customers/account.json",
+  "templates/customers/activate_account.json",
+  "templates/customers/addresses.json",
+  "templates/customers/login.json",
+  "templates/customers/order.json",
+  "templates/customers/register.json",
+  "templates/customers/reset_password.json",
+  "templates/gift_card.liquid",
+  "templates/index.json",
+  "templates/list-collections.json",
+  "templates/page.about-us-hero.json",
+  "templates/page.about-us.json",
+  "templates/page.brand-v2.json",
+  "templates/page.brands.json",
+  "templates/page.contact-1.json",
+  "templates/page.contact-2.json",
+  "templates/page.faq-01.json",
+  "templates/page.faq-02.json",
+  "templates/page.json",
+  "templates/page.kids.json",
+  "templates/page.men.json",
+  "templates/page.our-store.json",
+  "templates/page.shop.json",
+  "templates/page.store-locations.json",
+  "templates/page.timeline.json",
+  "templates/page.women.json",
+  "templates/password.json",
+  "templates/product.1to1-cam.json",
+  "templates/product.1to1-curtain.json",
+  "templates/product.1to1-glow.json",
+  "templates/product.1to1-motor.json",
+  "templates/product.1to1-proj.json",
+  "templates/product.1to1-xmas.json",
+  "templates/product.1to1.json",
+  "templates/product.christmas.json",
+  "templates/product.json",
+  "templates/product.only_config.json",
+  "templates/search.compare.json",
+  "templates/search.json",
+  "templates/search.wishlist.json"
+ ],
+ "hasPolicyTemplate": [],
+ "mixAndMatchSources": [
+  {
+   "filename": "config/settings_data.json",
+   "size": "13379",
+   "hits": 1
+  },
+  {
+   "filename": "sections/main-heading.liquid",
+   "size": "6573",
+   "hits": 0
+  },
+  {
+   "filename": "sections/main-page.liquid",
+   "size": "2603",
+   "hits": 0
+  },
+  {
+   "filename": "templates/page.json",
+   "size": "449",
+   "hits": 0
+  }
+ ],
+ "pagesLive": [
+  {
+   "url": "https://glomyx.com/pages/about-us",
+   "status": 200,
+   "bytes": 162159,
+   "opPage": 0,
+   "styleTagLiteralText": 0,
+   "escapedStyle": 0,
+   "mixAndMatch": 0,
+   "h1": "ABOUT US",
+   "crumb": ""
+  },
+  {
+   "url": "https://glomyx.com/pages/contact-us",
+   "status": 200,
+   "bytes": 159079,
+   "opPage": 2,
+   "styleTagLiteralText": 1,
+   "escapedStyle": 0,
+   "mixAndMatch": 0,
+   "h1": "CONTACT US",
+   "crumb": ""
+  },
+  {
+   "url": "https://glomyx.com/pages/privacy-policy",
+   "status": 200,
+   "bytes": 162217,
+   "opPage": 2,
+   "styleTagLiteralText": 1,
+   "escapedStyle": 0,
+   "mixAndMatch": 0,
+   "h1": "Privacy Policy",
+   "crumb": ""
+  },
+  {
+   "url": "https://glomyx.com/pages/return-policy",
+   "status": 200,
+   "bytes": 163119,
+   "opPage": 0,
+   "styleTagLiteralText": 0,
+   "escapedStyle": 0,
+   "mixAndMatch": 0,
+   "h1": "Return Policy",
+   "crumb": ""
+  },
+  {
+   "url": "https://glomyx.com/pages/shipping-delivery",
+   "status": 200,
+   "bytes": 161314,
+   "opPage": 2,
+   "styleTagLiteralText": 1,
+   "escapedStyle": 0,
+   "mixAndMatch": 0,
+   "h1": "SHIPPING &amp; DELIVERY",
+   "crumb": ""
+  },
+  {
+   "url": "https://glomyx.com/pages/terms-of-service",
+   "status": 200,
+   "bytes": 161783,
+   "opPage": 2,
+   "styleTagLiteralText": 1,
+   "escapedStyle": 0,
+   "mixAndMatch": 0,
+   "h1": "Terms of Service",
+   "crumb": ""
+  },
+  {
+   "url": "https://glomyx.com/pages/intellectual-property-rights",
+   "status": 200,
+   "bytes": 162510,
+   "opPage": 2,
+   "styleTagLiteralText": 1,
+   "escapedStyle": 0,
+   "mixAndMatch": 0,
+   "h1": "Intellectual Property Rights",
+   "crumb": ""
+  },
+  {
+   "url": "https://glomyx.com/pages/shop",
+   "status": 200,
+   "bytes": 181874,
+   "opPage": 0,
+   "styleTagLiteralText": 0,
+   "escapedStyle": 0,
+   "mixAndMatch": 0,
+   "h1": "",
+   "crumb": ""
+  }
+ ]
+}

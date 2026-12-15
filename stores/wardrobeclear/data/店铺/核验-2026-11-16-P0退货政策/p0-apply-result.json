@@ -1,0 +1,50 @@
+{
+  "verifiedAt": "2026-11-16T04:42:21.845Z",
+  "copy": "190232166633",
+  "main": "190093623529",
+  "copyAsset": {
+    "size": 35492,
+    "chars": 35066,
+    "lines": 382,
+    "updated_at": "2026-11-16T12:41:42+08:00"
+  },
+  "mainAsset": {
+    "size": 35875,
+    "chars": 35301,
+    "lines": 391,
+    "updated_at": "2026-11-12T01:14:07+08:00"
+  },
+  "checks": [
+    {
+      "label": "① Return Policies tab 指向 /pages/return-policy",
+      "pass": true,
+      "detail": "tab_html_fjtD4a.page = return-policy"
+    },
+    {
+      "label": "② 空 tab（wash-care）已删，tab 顺序 3 项",
+      "pass": true,
+      "detail": "block_order = [\"tab_des_tKqkJj\",\"tab_add_HXf3yk\",\"tab_html_fjtD4a\"]；tab_html_GUBKNW 存在=false"
+    },
+    {
+      "label": "③ product_delivery_return 的 page_delivery 指向 /pages/shipping-policy",
+      "pass": true,
+      "detail": "page_delivery = shipping-policy"
+    },
+    {
+      "label": "④ 时效 10–17 个工作日 + 退货窗口按政策页措辞（收到后 30 天）",
+      "pass": true,
+      "detail": "delivery=\"<p>Delivery: <strong>10–17 business days</strong> after dispatch (International and United States).</p>\" return=\"<p>Return within <strong>30 days</strong> of receiving your order. Duties & taxes are non-refundable.</p>\""
+    },
+    {
+      "label": "残留检查：wash-care / shipping-delivery / 12-26 / $59 阈值 5900 全部为 0",
+      "pass": true,
+      "detail": "wash-care=-1 shipping-delivery=-1 12-26=-1 5900=-1"
+    },
+    {
+      "label": "live main 未被本次改动触碰（仍是 391 行 + 12-26 原文）",
+      "pass": true,
+      "detail": "main lines=391 size=35875 12-26@29082"
+    }
+  ],
+  "allPass": true
+}

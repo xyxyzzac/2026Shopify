@@ -1,0 +1,48 @@
+{
+ "theme": {
+  "name": "pdp-cam-1to1-2026-11-28",
+  "role": "UNPUBLISHED"
+ },
+ "tpl": {
+  "size": "10440",
+  "updatedAt": "2026-11-27T20:43:14Z",
+  "order": [
+   "product_title_JjxmKw",
+   "custom_liquid_priceLine",
+   "custom_liquid_trust3",
+   "product_variant_picker_RJxUVf",
+   "quantity_selector_6zJAfX",
+   "product_buy_button_9gRLMx",
+   "custom_liquid_promoBar",
+   "custom_liquid_details"
+  ],
+  "blocks": [
+   "product_title_JjxmKw",
+   "product_variant_picker_RJxUVf",
+   "quantity_selector_6zJAfX",
+   "product_buy_button_9gRLMx",
+   "custom_liquid_promoBar",
+   "custom_liquid_priceLine",
+   "custom_liquid_trust3",
+   "custom_liquid_details"
+  ],
+  "freeShip": true,
+  "trust3": true,
+  "details": true,
+  "detailsCount": 2,
+  "promoSpots": "-"
+ },
+ "camera": {
+  "suffix": "1to1-cam",
+  "updatedAt": "2026-11-27T20:41:51Z",
+  "chars": 5978,
+  "hasShipThenSecure": false
+ },
+ "brightmas": {
+  "suffix": "1to1",
+  "updatedAt": "2026-11-27T20:44:11Z",
+  "chars": 16921,
+  "within3": 0,
+  "tenTo17": 1
+ }
+}

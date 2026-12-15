@@ -1,0 +1,374 @@
+{
+  "copy_desktop": {
+    "url": "https://glomyx.com/?preview_theme_id=189172285528",
+    "status": "ok",
+    "data": {
+      "labels": [
+        {
+          "text": "Days",
+          "fontSize": "12px",
+          "letterSpacing": "1.2px",
+          "cliW": 35,
+          "scrollW": 35,
+          "overflows": false,
+          "box": {
+            "l": 72,
+            "t": 361,
+            "w": 35,
+            "h": 20,
+            "r": 107,
+            "b": 382
+          }
+        },
+        {
+          "text": "Hrs",
+          "fontSize": "12px",
+          "letterSpacing": "1.2px",
+          "cliW": 34,
+          "scrollW": 34,
+          "overflows": false,
+          "box": {
+            "l": 126,
+            "t": 361,
+            "w": 34,
+            "h": 20,
+            "r": 160,
+            "b": 382
+          }
+        },
+        {
+          "text": "Min",
+          "fontSize": "12px",
+          "letterSpacing": "1.2px",
+          "cliW": 34,
+          "scrollW": 34,
+          "overflows": false,
+          "box": {
+            "l": 178,
+            "t": 361,
+            "w": 34,
+            "h": 20,
+            "r": 212,
+            "b": 382
+          }
+        },
+        {
+          "text": "Sec",
+          "fontSize": "12px",
+          "letterSpacing": "1.2px",
+          "cliW": 34,
+          "scrollW": 34,
+          "overflows": false,
+          "box": {
+            "l": 230,
+            "t": 361,
+            "w": 34,
+            "h": 20,
+            "r": 264,
+            "b": 382
+          }
+        }
+      ],
+      "labelOverlaps": [],
+      "pillOverlap": [],
+      "pillBox": {
+        "l": 72,
+        "t": 394,
+        "w": 108,
+        "h": 31,
+        "r": 180,
+        "b": 424
+      },
+      "cdRow": {
+        "l": 72,
+        "t": 336,
+        "w": 317,
+        "h": 45,
+        "r": 389,
+        "b": 382
+      },
+      "docScrollWidth": 1440,
+      "docClientWidth": 1440,
+      "hscroll": false
+    }
+  },
+  "live_desktop": {
+    "url": "https://glomyx.com/",
+    "status": "ok",
+    "data": {
+      "labels": [
+        {
+          "text": "Days",
+          "fontSize": "8px",
+          "letterSpacing": "0.8px",
+          "cliW": 34,
+          "scrollW": 34,
+          "overflows": false,
+          "box": {
+            "l": 72,
+            "t": 365,
+            "w": 34,
+            "h": 14,
+            "r": 106,
+            "b": 378
+          }
+        },
+        {
+          "text": "Hrs",
+          "fontSize": "8px",
+          "letterSpacing": "0.8px",
+          "cliW": 34,
+          "scrollW": 34,
+          "overflows": false,
+          "box": {
+            "l": 124,
+            "t": 365,
+            "w": 34,
+            "h": 14,
+            "r": 158,
+            "b": 378
+          }
+        },
+        {
+          "text": "Min",
+          "fontSize": "8px",
+          "letterSpacing": "0.8px",
+          "cliW": 34,
+          "scrollW": 34,
+          "overflows": false,
+          "box": {
+            "l": 176,
+            "t": 365,
+            "w": 34,
+            "h": 14,
+            "r": 210,
+            "b": 378
+          }
+        },
+        {
+          "text": "Sec",
+          "fontSize": "8px",
+          "letterSpacing": "0.8px",
+          "cliW": 34,
+          "scrollW": 34,
+          "overflows": false,
+          "box": {
+            "l": 228,
+            "t": 365,
+            "w": 34,
+            "h": 14,
+            "r": 262,
+            "b": 378
+          }
+        }
+      ],
+      "labelOverlaps": [],
+      "pillOverlap": [],
+      "pillBox": {
+        "l": 72,
+        "t": 390,
+        "w": 108,
+        "h": 31,
+        "r": 180,
+        "b": 421
+      },
+      "cdRow": {
+        "l": 72,
+        "t": 339,
+        "w": 317,
+        "h": 39,
+        "r": 389,
+        "b": 378
+      },
+      "docScrollWidth": 1440,
+      "docClientWidth": 1440,
+      "hscroll": false
+    }
+  },
+  "copy_mobile": {
+    "url": "https://glomyx.com/?preview_theme_id=189172285528",
+    "status": "ok",
+    "data": {
+      "labels": [
+        {
+          "text": "Days",
+          "fontSize": "11px",
+          "letterSpacing": "0.22px",
+          "cliW": 40,
+          "scrollW": 40,
+          "overflows": false,
+          "box": {
+            "l": 98,
+            "t": 250,
+            "w": 40,
+            "h": 18,
+            "r": 138,
+            "b": 268
+          }
+        },
+        {
+          "text": "Hrs",
+          "fontSize": "11px",
+          "letterSpacing": "0.22px",
+          "cliW": 40,
+          "scrollW": 40,
+          "overflows": false,
+          "box": {
+            "l": 150,
+            "t": 250,
+            "w": 40,
+            "h": 18,
+            "r": 190,
+            "b": 268
+          }
+        },
+        {
+          "text": "Min",
+          "fontSize": "11px",
+          "letterSpacing": "0.22px",
+          "cliW": 40,
+          "scrollW": 40,
+          "overflows": false,
+          "box": {
+            "l": 203,
+            "t": 250,
+            "w": 40,
+            "h": 18,
+            "r": 243,
+            "b": 268
+          }
+        },
+        {
+          "text": "Sec",
+          "fontSize": "11px",
+          "letterSpacing": "0.22px",
+          "cliW": 40,
+          "scrollW": 40,
+          "overflows": false,
+          "box": {
+            "l": 255,
+            "t": 250,
+            "w": 40,
+            "h": 18,
+            "r": 295,
+            "b": 268
+          }
+        }
+      ],
+      "labelOverlaps": [],
+      "pillOverlap": [],
+      "pillBox": {
+        "l": 148,
+        "t": 277,
+        "w": 97,
+        "h": 27,
+        "r": 245,
+        "b": 303
+      },
+      "cdRow": {
+        "l": 24,
+        "t": 231,
+        "w": 346,
+        "h": 37,
+        "r": 369,
+        "b": 268
+      },
+      "docScrollWidth": 393,
+      "docClientWidth": 393,
+      "hscroll": false
+    }
+  },
+  "live_mobile": {
+    "url": "https://glomyx.com/",
+    "status": "ok",
+    "data": {
+      "labels": [
+        {
+          "text": "Days",
+          "fontSize": "7px",
+          "letterSpacing": "0.42px",
+          "cliW": 32,
+          "scrollW": 32,
+          "overflows": false,
+          "box": {
+            "l": 114,
+            "t": 250,
+            "w": 32,
+            "h": 12,
+            "r": 146,
+            "b": 261
+          }
+        },
+        {
+          "text": "Hrs",
+          "fontSize": "7px",
+          "letterSpacing": "0.42px",
+          "cliW": 32,
+          "scrollW": 32,
+          "overflows": false,
+          "box": {
+            "l": 158,
+            "t": 250,
+            "w": 32,
+            "h": 12,
+            "r": 190,
+            "b": 261
+          }
+        },
+        {
+          "text": "Min",
+          "fontSize": "7px",
+          "letterSpacing": "0.42px",
+          "cliW": 32,
+          "scrollW": 32,
+          "overflows": false,
+          "box": {
+            "l": 203,
+            "t": 250,
+            "w": 32,
+            "h": 12,
+            "r": 235,
+            "b": 261
+          }
+        },
+        {
+          "text": "Sec",
+          "fontSize": "7px",
+          "letterSpacing": "0.42px",
+          "cliW": 32,
+          "scrollW": 32,
+          "overflows": false,
+          "box": {
+            "l": 247,
+            "t": 250,
+            "w": 32,
+            "h": 12,
+            "r": 279,
+            "b": 261
+          }
+        }
+      ],
+      "labelOverlaps": [],
+      "pillOverlap": [],
+      "pillBox": {
+        "l": 148,
+        "t": 270,
+        "w": 97,
+        "h": 27,
+        "r": 245,
+        "b": 297
+      },
+      "cdRow": {
+        "l": 24,
+        "t": 231,
+        "w": 346,
+        "h": 31,
+        "r": 369,
+        "b": 261
+      },
+      "docScrollWidth": 393,
+      "docClientWidth": 393,
+      "hscroll": false
+    }
+  }
+}

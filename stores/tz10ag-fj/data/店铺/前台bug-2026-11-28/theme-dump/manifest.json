@@ -1,0 +1,26 @@
+{
+  "theme": {
+    "id": "gid://shopify/OnlineStoreTheme/188964012120",
+    "name": "ship-timing-2026-11-25",
+    "role": "MAIN"
+  },
+  "fetched_at": "2026-11-27T16:29:47.080Z",
+  "files": [
+    {
+      "filename": "config/settings_data.json",
+      "size": "13088",
+      "updatedAt": "2026-11-25T15:54:49Z",
+      "bytes_on_disk": 18346,
+      "lines": 531,
+      "sha256": "e981b17db2c25a95868b62c975f5d71711ebd26e5b501a8049a9492a3ee96673"
+    },
+    {
+      "filename": "templates/product.json",
+      "size": "35797",
+      "updatedAt": "2026-11-25T15:54:53Z",
+      "bytes_on_disk": 36160,
+      "lines": 401,
+      "sha256": "1a4c120eb302b615f852fb0d11c3ba71fb8d36535724f94a493148e80f780242"
+    }
+  ]
+}

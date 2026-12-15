@@ -1,0 +1,31 @@
+{
+ "source": {
+  "p": 1,
+  "h2": 0,
+  "h3": 0,
+  "br": 0,
+  "chars": 1119
+ },
+ "before": {
+  "p": 3,
+  "h2": 0,
+  "h3": 2,
+  "chars": 1507,
+  "len": 1709
+ },
+ "after": {
+  "p": 1,
+  "h2": 0,
+  "h3": 0,
+  "chars": 1517,
+  "len": 1540,
+  "bdzuml": 0,
+  "glomyx": 3,
+  "dotimes": 0,
+  "sameAsSent": false,
+  "suffix": "1to1-proj"
+ },
+ "policyChars": 398,
+ "userErrors": [],
+ "deltaChars": 398
+}

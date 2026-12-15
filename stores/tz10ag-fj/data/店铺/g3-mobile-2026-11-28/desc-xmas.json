@@ -1,0 +1,28 @@
+{
+ "handle": "christmas",
+ "before": {
+  "chars": 5177,
+  "hasMark": false,
+  "wrapped": false
+ },
+ "afterChars": 5947,
+ "mutation": {
+  "product": {
+   "id": "gid://shopify/Product/15521513701464"
+  },
+  "userErrors": []
+ },
+ "readback": {
+  "chars": 5947,
+  "hasMark": true,
+  "wrapped": true,
+  "rulesHit": 7,
+  "rulesTotal": 7,
+  "h2": 3,
+  "h3": 3,
+  "img": 4,
+  "video": 0,
+  "article": 3,
+  "section": 0
+ }
+}

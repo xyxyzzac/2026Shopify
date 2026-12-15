@@ -1,0 +1,93 @@
+{
+  "at": "2026-11-16T05:00:08.980Z",
+  "copy": "190232166633",
+  "themeLocaleContent": {
+    "resources": 1,
+    "strings": 4851,
+    "ids": [
+      "gid://shopify/OnlineStoreThemeLocaleContent/190093623529"
+    ]
+  },
+  "PRODUCT": {
+    "resources": 35,
+    "strings": 210
+  },
+  "PAGE": {
+    "resources": 8,
+    "strings": 24
+  },
+  "SHOP_POLICY": {
+    "resources": 4,
+    "strings": 4
+  },
+  "SHOP": {
+    "resources": 1,
+    "strings": 0
+  },
+  "MENU": {
+    "resources": 4,
+    "strings": 4
+  },
+  "COLLECTION": {
+    "resources": 6,
+    "strings": 24
+  },
+  "ONLINE_STORE_THEME_SETTINGS_DATA_SECTIONS": {
+    "resources": 1,
+    "strings": 6
+  },
+  "ONLINE_STORE_THEME_SECTION_GROUP": {
+    "resources": 3,
+    "strings": 28
+  },
+  "ONLINE_STORE_THEME_JSON_TEMPLATE": {
+    "resources": 34,
+    "strings": 554
+  },
+  "copyLocaleDe": {
+    "translatable": 4851,
+    "deTranslated": 4258
+  },
+  "policies": [
+    "Selections can't be made on scalars (field 'body' returns HTML but has selections [\"length\"])"
+  ],
+  "products": {
+    "count": 35,
+    "titleChars": 2259,
+    "bodyChars": 295565
+  },
+  "pages": [
+    {
+      "handle": "about-us",
+      "chars": 620
+    },
+    {
+      "handle": "terms-of-service",
+      "chars": 6636
+    },
+    {
+      "handle": "return-policy",
+      "chars": 4382
+    },
+    {
+      "handle": "shipping-policy",
+      "chars": 3976
+    },
+    {
+      "handle": "privacy-policy",
+      "chars": 5653
+    },
+    {
+      "handle": "data-sharing-opt-out",
+      "chars": 2686
+    },
+    {
+      "handle": "intellectual-property-rights",
+      "chars": 5644
+    },
+    {
+      "handle": "contact-us",
+      "chars": 1850
+    }
+  ]
+}

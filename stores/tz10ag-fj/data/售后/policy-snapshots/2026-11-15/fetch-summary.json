@@ -1,0 +1,34 @@
+[
+  {
+    "name": "policies-terms",
+    "url": "https://glomyx.com/policies/terms-of-service",
+    "status": 200,
+    "finalUrl": "https://glomyx.com/policies/terms-of-service",
+    "bytes": 162492,
+    "lines": 101
+  },
+  {
+    "name": "policies-refund",
+    "url": "https://glomyx.com/policies/refund-policy",
+    "status": 200,
+    "finalUrl": "https://glomyx.com/policies/refund-policy",
+    "bytes": 164437,
+    "lines": 99
+  },
+  {
+    "name": "policies-privacy",
+    "url": "https://glomyx.com/policies/privacy-policy",
+    "status": 200,
+    "finalUrl": "https://glomyx.com/policies/privacy-policy",
+    "bytes": 176538,
+    "lines": 137
+  },
+  {
+    "name": "pages-shipping-delivery",
+    "url": "https://glomyx.com/pages/shipping-delivery",
+    "status": 200,
+    "finalUrl": "https://glomyx.com/pages/shipping-delivery",
+    "bytes": 163742,
+    "lines": 97
+  }
+]

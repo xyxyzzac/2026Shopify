@@ -1,0 +1,99 @@
+1: Refund policy
+2: – glomyx
+3: Austria Belgium Bulgaria Croatia Cyprus Czechia Denmark Estonia Finland France Germany Greece Hungary Ireland Italy Latvia Lithuania Luxembourg Malta Netherlands Poland Portugal Romania Slovakia Slovenia Spain Sweden United Kingdom
+4: EUR
+5: Free shipping on orders over €29
+6: Home
+7: HOT SALE
+8: 0
+9: 0
+10: Wishlist
+11: Search
+12: Login
+13: EUR
+14: Mix and Match
+15: Home
+16: Refund policy
+17: Refund policy
+18: Return Policy
+19: We want you to be happy with your order. This policy explains your rights when shopping with Glomyx, including your 14-day right of withdrawal as an EU consumer.
+20: 1. Order cancellation (before shipping)
+21: You can cancel your order for a full refund (including any shipping paid) at any time before it is shipped. Email us at support@glomyx.com with your order number. Approved cancellations are refunded within 5–7 business days after approval; your bank may take an additional 3–5 business days to post the refund.
+22: 2. Your 14-day right of withdrawal (EU consumers)
+23: If you are a consumer in the European Union, you have the right to withdraw from this contract within 14 calendar days of receiving the goods, without giving any reason. The withdrawal period ends 14 calendar days after the day on which you (or a third party other than the carrier and indicated by you) receive the goods. To exercise your right, simply notify us at support@glomyx.com with a clear statement (for example, an email) before the period ends. This does not affect your statutory rights.
+24: To be eligible for a return, the goods must be in the condition you received them: unused, with the original packaging, tags and accessories, together with proof of purchase. You may handle and inspect the goods as you would in a shop — reasonable inspection to establish the nature, characteristics and functioning of the goods is allowed. You are liable for any diminished value caused by handling beyond what is reasonably necessary.
+25: Custom-made or personalised items are excluded from the right of withdrawal, in line with EU consumer law.
+26: 3. How to return an item
+27: Please email support@glomyx.com before sending anything back. We will reply with the return address and return instructions. Do not send items back without contacting us first — returns sent without prior contact may be delayed or refused.
+28: 4. Who pays the return shipping cost
+29: If you exercise your 14-day right of withdrawal or change your mind: you are responsible for the cost of returning the goods (the actual cost charged by the carrier you choose).
+30: If the return is due to our fault (damaged, defective or incorrect item): we cover the return shipping cost.
+31: 5. Refunds
+32: After we receive and inspect your return, we will notify you by email. If your return is approved, we will refund the price you paid for the goods (and the standard delivery cost, where you exercised your right of withdrawal) within 10 business days after we receive the returned goods . Your bank may take an additional 3–5 business days to post the refund to your account.
+33: If we approve a refund without requiring you to return the goods (for example, damaged, defective or incorrect items verified by photos, an item that has not arrived, or a cancelled order that has not shipped), we will process the refund within 5–7 business days after approval , plus 3–5 business days for your bank to post it.
+34: Refunds are issued to the original payment method. If only part of your order is affected, we will issue a partial refund for the affected items.
+35: 6. Damaged, defective, incorrect or missing items
+36: If your order arrives damaged, defective or incorrect, please contact us within a reasonable time (we recommend within 7 days of delivery) at support@glomyx.com with your order number and photos. Once we have verified the issue, you can choose between a replacement and a refund. We will not require you to return the item unless we ask you to, and in that case we will cover the return shipping cost.
+37: If an item does not arrive, please contact us and we will investigate with the carrier; once the issue is confirmed, we will arrange a replacement or a refund.
+38: 7. Late or missing refunds
+39: If you have not received your refund within the timelines above, first check your bank account, then contact your card issuer (refunds can take extra business days to post), and then contact us at support@glomyx.com with your order number.
+40: 8. Contact us
+41: Email: support@glomyx.com . We usually reply within 1–2 business days.
+42: If you have any questions or require further assistance, please contact us:
+43: Mon – Fri : 09:00 AM-18:00 PM
+44: Weekend : 09:00 AM-17:00 PM
+45: Email Us：support@glomyx.com
+46: INFO
+47: ABOUT US
+48: CONTACT US
+49: Privacy Policy
+50: Return Policy
+51: SHIPPING & DELIVERY
+52: Terms & Conditions
+53: Intellectual Property Rights
+54: Sign Up for Email
+55: Sign up for festive lighting ideas, new arrivals and seasonal offers — straight to your inbox.
+56: Subscribe
+57: EUR
+58: © 2026 Glomyx. All rights reserved. Powered by Shopify.
+59: Phonixtech Co., Limited · Terms of Service
+60: Refund policy
+61: Skip to content
+62: Shopping cart
+63: Your cart is empty
+64: You may check out all the available products and buy some in the shop
+65: Return to shop
+66: Shop
+67: 0
+68: Wishlist
+69: 0
+70: Cart
+71: Account
+72: Search
+73: Compare Products
+74: Compare
+75: Clear All
+76: Choosing a selection results in a full page refresh.
+77: Opens in a new tab.
+78: Opens external website.
+79: Opens external website in a new window.
+80: Search our site
+81: Reset your password
+82: We will send you an email to reset your password
+83: Email *
+84: Cancel
+85: Reset password
+86: Log in
+87: Email *
+88: Password *
+89: Forgot your password?
+90: Log in
+91: New customer? Create your account
+92: Register
+93: First name
+94: Last name
+95: Email *
+96: Password *
+97: Register
+98: Already have an account? Log in here
+99: English

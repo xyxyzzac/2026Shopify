@@ -1,0 +1,93 @@
+[
+ {
+  "key": "layout/theme.liquid",
+  "mainSize": 7534,
+  "copySize": 7534,
+  "delta": 0,
+  "mainChecksum": "6aeb757aab9a4d85a1eb73ae3cd28e47",
+  "copyChecksum": "6aeb757aab9a4d85a1eb73ae3cd28e47",
+  "sameChecksum": true,
+  "mainValueLen": 7495,
+  "copyValueLen": 7495,
+  "valueEqual": true,
+  "head": "<!doctype html>\\n  {%- liquid\\n    assign "
+ },
+ {
+  "key": "config/settings_data.json",
+  "mainSize": 13381,
+  "copySize": 13381,
+  "delta": 0,
+  "mainChecksum": "4a8a72903f35ccb4f47ea22abb8415f5",
+  "copyChecksum": "4a8a72903f35ccb4f47ea22abb8415f5",
+  "sameChecksum": true,
+  "mainValueLen": 18340,
+  "copyValueLen": 18340,
+  "valueEqual": true,
+  "head": "{\\n  \"current\": {\\n    \"color_scheme_dialo"
+ },
+ {
+  "key": "templates/product.json",
+  "mainSize": 29230,
+  "copySize": 29230,
+  "delta": 0,
+  "mainChecksum": "314fda2de5eea865527756adfadbe505",
+  "copyChecksum": "314fda2de5eea865527756adfadbe505",
+  "sameChecksum": true,
+  "mainValueLen": 28706,
+  "copyValueLen": 28706,
+  "valueEqual": true,
+  "head": "{\\n  \"sections\": {\\n    \"breadcrumb\": {\\n  "
+ },
+ {
+  "key": "templates/index.json",
+  "mainSize": 71918,
+  "copySize": 71918,
+  "delta": 0,
+  "mainChecksum": "b0fbcd8b32fa56118ffef867c9c113c3",
+  "copyChecksum": "b0fbcd8b32fa56118ffef867c9c113c3",
+  "sameChecksum": true,
+  "mainValueLen": 71537,
+  "copyValueLen": 71537,
+  "valueEqual": true,
+  "head": "{\\n  \"sections\": {\\n    \"hero_image_ML3hHK"
+ },
+ {
+  "key": "sections/main-product.liquid",
+  "mainSize": 10628,
+  "copySize": 10628,
+  "delta": 0,
+  "mainChecksum": "39ac021430d2e75c8b6dbd5e36aee8a3",
+  "copyChecksum": "39ac021430d2e75c8b6dbd5e36aee8a3",
+  "sameChecksum": true,
+  "mainValueLen": 10628,
+  "copyValueLen": 10628,
+  "valueEqual": true,
+  "head": "<!-- sections/main-product.liquid -->\\n{%"
+ },
+ {
+  "key": "assets/base.css",
+  "mainSize": 135504,
+  "copySize": 135504,
+  "delta": 0,
+  "mainChecksum": "4851adb3d7422305afd7cbe04e5af42c",
+  "copyChecksum": "4851adb3d7422305afd7cbe04e5af42c",
+  "sameChecksum": true,
+  "mainValueLen": 135212,
+  "copyValueLen": 135212,
+  "valueEqual": true,
+  "head": "/*\\nTheme Name: Core Store\\nAuthor: The4St"
+ },
+ {
+  "key": "templates/product.1to1.json",
+  "mainSize": 52203,
+  "copySize": 51840,
+  "delta": 363,
+  "mainChecksum": "92c9feac5e406d19453d4290a42a7b33",
+  "copyChecksum": "1ab774d6cc77e6095bb88729ef81ab66",
+  "sameChecksum": false,
+  "mainValueLen": 52142,
+  "copyValueLen": 52142,
+  "valueEqual": true,
+  "head": "{\\n  \"sections\": {\\n    \"main-product\": {\\n"
+ }
+]

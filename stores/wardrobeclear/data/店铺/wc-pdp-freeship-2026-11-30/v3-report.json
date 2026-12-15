@@ -1,0 +1,85 @@
+{
+ "at": "2026-11-30T04:28:05.267Z",
+ "beforeChars": 39806,
+ "oldLiquidChars": 6632,
+ "newLiquidChars": 7575,
+ "cases": [
+  {
+   "用例": "空车 + 9.90×1",
+   "base": 990,
+   "remaining": 2010,
+   "显示": "You're $20.10 away from free shipping.",
+   "期望": "差 20.10",
+   "通过": true
+  },
+  {
+   "用例": "空车 + 9.90×3",
+   "base": 2970,
+   "remaining": 30,
+   "显示": "You're $0.30 away from free shipping.",
+   "期望": "差 0.30",
+   "通过": true
+  },
+  {
+   "用例": "空车 + 9.90×4",
+   "base": 3960,
+   "remaining": -960,
+   "显示": "🎉 You've unlocked free shipping!",
+   "期望": "已解锁",
+   "通过": true
+  },
+  {
+   "用例": "空车 + 19.90×1",
+   "base": 1990,
+   "remaining": 1010,
+   "显示": "You're $10.10 away from free shipping.",
+   "期望": "差 10.10",
+   "通过": true
+  },
+  {
+   "用例": "空车 + 19.90×2",
+   "base": 3980,
+   "remaining": -980,
+   "显示": "🎉 You've unlocked free shipping!",
+   "期望": "已解锁",
+   "通过": true
+  },
+  {
+   "用例": "车里另有 $25 其它商品 + 9.90×1",
+   "base": 3490,
+   "remaining": -490,
+   "显示": "🎉 You've unlocked free shipping!",
+   "期望": "已解锁",
+   "通过": true
+  },
+  {
+   "用例": "（反例）车里已有本商品 2 件 9.90 + 页面 1 件",
+   "base": 990,
+   "remaining": 2010,
+   "显示": "You're $20.10 away from free shipping.",
+   "期望": "差 20.10（本商品行被剔除）",
+   "通过": true
+  }
+ ],
+ "upsert": {
+  "upsertedThemeFiles": [
+   {
+    "filename": "templates/product.json",
+    "size": "40957"
+   }
+  ],
+  "userErrors": []
+ },
+ "readback": {
+  "chars": 40775,
+  "apiSize": "40957",
+  "liquidChars": 7575,
+  "orderLen": 17,
+  "debugHits": 2,
+  "productIdExclusionLine": 91,
+  "productIdExclusionLiquidLine": 10,
+  "guardLine": 106,
+  "serverDebugHasAllFields": true,
+  "noDiscountSubtract": true
+ }
+}

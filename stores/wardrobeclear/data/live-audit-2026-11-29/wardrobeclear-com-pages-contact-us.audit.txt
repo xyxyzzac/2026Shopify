@@ -1,0 +1,131 @@
+== FILE C:\Users\zachary.liu\Desktop\6\2026shopify\stores\wardrobeclear\data\live-audit-2026-11-29\wardrobeclear-com-pages-contact-us.html bytes=160847
+== TITLE: Contact Us &ndash; wardrobeclear
+== META DESC: We are here to help with any questions about your order, our products or our services. 1. Customer Support Email support@wardrobeclear.com and include your order number if applicable. Our team is here to assist you with any concerns. 2. Response Time We reply within 1 business day, Monday to Friday. Refund requests may
+
+== HEADINGS
+H1 | Contact Us
+H2 | 1. Customer Support
+H2 | 2. Response Time
+H2 | 3. Business Hours
+H2 | 4. Company Information
+H3 | Shopping cart
+H3 | Your cart is empty
+H3 | Compare Products
+H3 | Reset your password
+H3 | Log in
+H3 | Register
+
+== IMAGES (10 tags)
+hosts: {"(inline/relative)":10}
+missing-alt: 0 / 10
+non-shopify hosts: []
+
+== LINKS (unique paths)
+1x | / :: Home
+1x | /collections/all-products :: All Products
+1x | / :: 
+1x | /search :: 
+1x | /account :: 
+1x | /search/?view=wishlist :: 0
+1x | /cart :: 0
+1x | /search/?view=wishlist :: Wishlist
+2x | /search :: Search
+1x | /pages/contact-us :: Need help?
+1x | /account :: Login
+1x | mailto:support@wardrobeclear.com :: support@wardrobeclear.com
+1x | /pages/contact-us :: Get direction
+1x | /pages/about-us :: About Us
+1x | /pages/terms-of-service :: Terms of Service
+1x | /pages/contact-us :: Contact Us
+1x | /pages/return-policy :: Return Policy
+1x | /pages/shipping-policy :: Shipping Policy
+1x | /pages/privacy-policy :: Privacy Policy
+1x | /pages/intellectual-property-rights :: Intellectual Property Rights
+1x | #MainContent :: Skip to content
+1x | /collections/all :: Return to shop
+1x | /collections/all :: Shop
+1x | /search/?view=wishlist :: 0 Wishlist
+1x | /cart :: 0 Cart
+1x | /account :: Account
+1x | /search/?view=compare :: Compare
+1x | #login-modal :: Cancel
+1x | #recover-modal :: Forgot your password?
+1x | https://shopify.com/85252604137/account?locale=en&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ4aGo4cGctaXIubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk2NTAyNjIxLCJuYmYiOjE3OTU4OTc4MjF9.My-fu3q0Gvl7FMxgSYnGM1r54I6npAwy2-YthAsRg7s :: New customer? Create your account
+1x | https://wardrobeclear.com/customer_authentication/redirect?locale=en&region_country=US :: Already have an account? Log in here
+
+== SUSPICIOUS TEXT PATTERNS
+SHOPIFY WATERMARK: 1x  e.g. ["Powered by Shopify"]
+
+== FULL VISIBLE TEXT (deduped short lines)
+unique segments: 71
+  · Contact Us
+  · &ndash; wardrobeclear
+  · Hassle-free returns within 30 days
+  · Enjoy Free Express Shipping on orders over $30
+  · Home
+  · All Products
+  · Wishlist
+  · Search
+  · Need help?
+  · Email:
+  · support@wardrobeclear.com
+  · Login
+  · We are here to help with any questions about your order, our products or our services.
+  · 1. Customer Support
+  · Email
+  · and include your order number if applicable. Our team is here to assist you with any concerns.
+  · 2. Response Time
+  · We reply within 1 business day, Monday to Friday. Refund requests may take a further business day for approval.
+  · 3. Business Hours
+  · Monday to Friday: 09:00–18:00. Weekends: 09:00–17:00.
+  · 4. Company Information
+  · WardrobeClear is a brand operated by Winway International Trade Co., Limited.
+  · Winway International Trade Co., Limited
+  · Unit 903E, 9/F., Cameron Commercial Centre, 458-468 Hennessy Road, Causeway Bay, Hong Kong
+  · If you have any questions or require further assistance, please contact us:
+  · Mon – Fri : 09:00 AM-18:00 PM
+  · Weekend : 09:00 AM-17:00 PM
+  · Email Us：support@wardrobeclear.com
+  · Get direction
+  · HELP
+  · About Us
+  · Terms of Service
+  · Return Policy
+  · Shipping Policy
+  · Privacy Policy
+  · Intellectual Property Rights
+  · Sign Up for Email
+  · Sign up to get first dibs on new arrivals, sales, exclusive content, events and more!
+  · Subscribe
+  · © 2026 WardrobeClear. All rights reserved. Powered by Shopify.
+  · Skip to content
+  · Shopping cart
+  · Free Shipping
+  · for all orders of
+  · $30.00
+  · Your cart is empty
+  · You may check out all the available products and buy some in the shop
+  · Return to shop
+  · Shop
+  · Cart
+  · Account
+  · Compare Products
+  · Compare
+  · Clear All
+  · Choosing a selection results in a full page refresh.
+  · Opens in a new tab.
+  · Opens external website.
+  · Opens external website in a new window.
+  · Search our site
+  · Reset your password
+  · We will send you an email to reset your password
+  · Cancel
+  · Reset password
+  · Log in
+  · Password
+  · Forgot your password?
+  · New customer? Create your account
+  · Register
+  · First name
+  · Last name
+  · Already have an account? Log in here

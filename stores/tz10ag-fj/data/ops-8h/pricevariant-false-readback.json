@@ -1,0 +1,17 @@
+[
+ {
+  "filename": "templates/product.1to1-cam.json",
+  "size": "10078",
+  "show_price_variant": false
+ },
+ {
+  "filename": "templates/product.1to1.json",
+  "size": "7445",
+  "show_price_variant": false
+ },
+ {
+  "filename": "templates/product.christmas.json",
+  "size": "4785",
+  "show_price_variant": false
+ }
+]

@@ -1,0 +1,130 @@
+{%- comment -%}
+  Glomyx 首页商品网格：普通网格，下滑看全部；无箭头、无自动轮播、无 VIEW ALL。
+  取数优先级：settings.shop_grid_handles（全部网格共用一份，一行一个 handle）→ section.settings.product_list → collection。
+  即使 shop 集合未发布到 Online Store，product_list 仍能直接渲染商品。
+{%- endcomment -%}
+{%- liquid
+  assign settings_handles = settings.shop_grid_handles | strip
+  assign handle_list = settings_handles | newline_to_br | split: '<br />'
+  assign product_list = section.settings.product_list
+  assign product_collection = section.settings.collection.products
+  assign color_list = 'products.theme_settings.color' | t | downcase | strip | replace: ' ,', ',' | replace: ', ', ',' | split: ',' | uniq
+  assign size_list = 'products.theme_settings.size' | t | downcase | strip | replace: ' ,', ',' | replace: ', ', ',' | split: ',' | uniq
+-%}
+{%- capture sizes -%}
+  (min-width: 1150px) calc((var(--page-width, 1440px) - 120px) / 4), (min-width: 768px) calc((100vw - 80px) / 3), calc((100vw - 40px) / 2)
+{%- endcapture -%}
+<div id="{{ section.id }}" class="hdt-section-spacing hdt-s-gradient" style="--section-pt: {{ section.settings.padding_top }}px; --section-pb: {{ section.settings.padding_bottom }}px; --section-prate: {{ section.settings.padding_rate }};" color-scheme="{{ section.settings.color_scheme }}">
+  <div class="hdt-container">
+    {%- if section.settings.heading != blank -%}
+      <h2 class="gmx-grid__title">{{ section.settings.heading }}</h2>
+    {%- endif -%}
+    {%- capture grid_items -%}
+      {%- if settings_handles != blank -%}
+        {%- for item in handle_list limit: section.settings.products_count -%}
+          {%- assign h = item | strip -%}
+          {%- if h != blank -%}
+            {%- assign product = all_products[h] -%}
+            {%- if product != blank -%}
+              {%- assign product_url = product.url -%}
+              {%- render 'card-product1', card_product: product, section_id: section.id, class: 'gmx-grid__item hdt-pr-style1', sizes: sizes, image_ratio: section.settings.image_ratio, color_list: color_list, size_list: size_list, product_url: product_url, show_vendor: section.settings.show_vendor, hide_compare: true, hide_quick_view: true, derive_compare: true, hide_secondary: true -%}
+              {%- assign grid_shown = grid_shown | default: 0 | plus: 1 -%}
+            {%- endif -%}
+          {%- endif -%}
+        {%- endfor -%}
+      {%- elsif product_list != blank -%}
+        {%- for product in product_list limit: section.settings.products_count -%}
+          {%- assign product_url = product.url -%}
+          {%- render 'card-product1', card_product: product, section_id: section.id, class: 'gmx-grid__item hdt-pr-style1', sizes: sizes, image_ratio: section.settings.image_ratio, color_list: color_list, size_list: size_list, product_url: product_url, show_vendor: section.settings.show_vendor, hide_compare: true, hide_quick_view: true, derive_compare: true, hide_secondary: true -%}
+              {%- assign grid_shown = grid_shown | default: 0 | plus: 1 -%}
+        {%- endfor -%}
+      {%- else -%}
+        {%- for product in product_collection limit: section.settings.products_count -%}
+          {%- assign product_url = product.url -%}
+          {%- render 'card-product1', card_product: product, section_id: section.id, class: 'gmx-grid__item hdt-pr-style1', sizes: sizes, image_ratio: section.settings.image_ratio, color_list: color_list, size_list: size_list, product_url: product_url, show_vendor: section.settings.show_vendor, hide_compare: true, hide_quick_view: true, derive_compare: true, hide_secondary: true -%}
+              {%- assign grid_shown = grid_shown | default: 0 | plus: 1 -%}
+        {%- endfor -%}
+      {%- endif -%}
+    {%- endcapture -%}
+    {%- assign grid_mod = grid_shown | default: 0 | modulo: 4 -%}
+    <div class="gmx-grid hdt-collection-products hdt-collection-has-pr1 hdt-pr-border_{{ section.settings.pr_border }} hdt-ratio--{{ section.settings.image_ratio }}{% if grid_mod == 3 %} gmx-grid--tail3{% endif %}">
+      {{- grid_items -}}
+    </div>
+  </div>
+</div>
+<style>
+  #shopify-section-{{ section.id }} .gmx-grid__title{margin:0 0 28px;text-align:center;font-size:clamp(22px,2.4vw,34px);line-height:1.2}
+  #shopify-section-{{ section.id }} .gmx-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:32px 24px;align-items:flex-start}
+  #shopify-section-{{ section.id }} .gmx-grid__item{width:calc((100% - 72px) / 4);min-width:0;flex:0 0 auto}
+  @media (max-width:1149px){
+    #shopify-section-{{ section.id }} .gmx-grid{gap:28px 16px}
+    #shopify-section-{{ section.id }} .gmx-grid__item{width:calc((100% - 32px) / 3)}
+  }
+  /* 卡片价：现价在前、划线灰且小一号（2026-11-29） */
+  #shopify-section-{{ section.id }} .gmx-grid__item .hdt-price-wrapp{display:inline-flex;align-items:baseline;gap:8px}
+  #shopify-section-{{ section.id }} .gmx-grid__item .hdt-price__list{display:inline-flex;align-items:baseline;gap:8px;flex-direction:row-reverse;justify-content:flex-start}
+  #shopify-section-{{ section.id }} .gmx-grid__item hdt-compare-at-price{font-size:.82em;font-weight:400;color:#9a9a9a;text-decoration:line-through}
+  @media (max-width:749px){
+    #shopify-section-{{ section.id }} .gmx-grid__title{margin-bottom:20px}
+    #shopify-section-{{ section.id }} .gmx-grid{gap:24px 10px}
+    #shopify-section-{{ section.id }} .gmx-grid__item{width:calc((100% - 10px) / 2)}
+  }
+  /* 条 25：卡片图整图可见，不横向裁切（只作用于本 section 的商品卡） */
+  #shopify-section-{{ section.id }} .gmx-grid__item .hdt-card-product__media-wrapp > img{
+    object-fit:contain;object-position:center;background:#fff
+  }
+  /* 条 31：同排卡片图等高（用 aspect-ratio 定高，覆盖 padding 撑高，避免带内边距的卡变矮） */
+  #shopify-section-{{ section.id }} .gmx-grid__item .hdt-card-product__media-wrapp{
+    position:relative;padding-bottom:0 !important;height:auto;aspect-ratio:1 / 1.278;overflow:hidden;background:#fff
+  }
+  #shopify-section-{{ section.id }} .gmx-grid__item .hdt-card-product__media-wrapp > img{
+    position:absolute;inset:0;width:100%;height:100%
+  }
+  /* 末行恰好 3 个商品时，3 列收口铺满（只在 4 列断点生效） */
+  @media (min-width:1150px){
+    #shopify-section-{{ section.id }} .gmx-grid--tail3 > .gmx-grid__item:nth-last-child(-n+3){width:calc((100% - 48px) / 3)}
+  }
+</style>
+{% schema %}
+{
+  "name": "Product grid (no slider)",
+  "tag": "section",
+  "class": "hdt-section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Shop the collection" },
+    { "type": "collection", "id": "collection", "label": "Collection (fallback)" },
+    { "type": "product_list", "id": "product_list", "label": "Products (takes priority, in this order)", "limit": 50 },
+    { "type": "range", "id": "products_count", "min": 2, "max": 50, "step": 1, "label": "Products to show", "default": 12 },
+    {
+      "type": "select", "id": "image_ratio", "label": "Image ratio", "default": "asos",
+      "options": [
+        { "value": "square", "label": "Square (1:1)" },
+        { "value": "portrait", "label": "Portrait (3:4)" },
+        { "value": "asos", "label": "ASOS (1:1.278)" },
+        { "value": "landscape", "label": "Landscape (4:3)" }
+      ]
+    },
+    {
+      "type": "select", "id": "pr_border", "label": "Card border", "default": "none",
+      "options": [
+        { "value": "none", "label": "None" },
+        { "value": "true", "label": "Show" }
+      ]
+    },
+    { "type": "checkbox", "id": "show_vendor", "label": "Show vendor", "default": false },
+    {
+      "type": "select", "id": "color_scheme", "label": "Color scheme", "default": "scheme-2",
+      "options": [
+        { "value": "scheme-1", "label": "Scheme 1" },
+        { "value": "scheme-2", "label": "Scheme 2" },
+        { "value": "scheme-3", "label": "Scheme 3" },
+        { "value": "scheme-4", "label": "Scheme 4" }
+      ]
+    },
+    { "type": "range", "id": "padding_top", "min": 0, "max": 100, "step": 1, "unit": "px", "label": "Padding top", "default": 14 },
+    { "type": "range", "id": "padding_bottom", "min": 0, "max": 100, "step": 1, "unit": "px", "label": "Padding bottom", "default": 100 },
+    { "type": "range", "id": "padding_rate", "min": 0, "max": 100, "step": 1, "unit": "%", "label": "Padding rate", "default": 50 }
+  ],
+  "presets": [{ "name": "Product grid (no slider)" }]
+}
+{% endschema %}

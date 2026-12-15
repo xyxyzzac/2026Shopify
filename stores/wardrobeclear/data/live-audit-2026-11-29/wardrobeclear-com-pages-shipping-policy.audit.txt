@@ -1,0 +1,182 @@
+== FILE C:\Users\zachary.liu\Desktop\6\2026shopify\stores\wardrobeclear\data\live-audit-2026-11-29\wardrobeclear-com-pages-shipping-policy.html bytes=163536
+== TITLE: Shipping Policy &ndash; wardrobeclear
+== META DESC: WardrobeClear ships worldwide from our warehouse in China. Wherever you are, we aim to deliver your order with the same care — the exact list of destination countries available is shown at checkout. 1. Worldwide Shipping We ship worldwide. The exact list of available destination countries is shown at checkout. All orde
+
+== HEADINGS
+H1 | Shipping Policy
+H2 | 1. Worldwide Shipping
+H2 | 2. Processing Time
+H2 | 3. Shipping Rates
+H2 | 4. Estimated Shipping Time
+H2 | 5. Shipping Method
+H2 | 6. Tracking
+H2 | 7. Duties and Import Taxes
+H2 | 8. Delays
+H2 | 9. Contact
+H3 | Shopping cart
+H3 | Your cart is empty
+H3 | Compare Products
+H3 | Reset your password
+H3 | Log in
+H3 | Register
+
+== IMAGES (10 tags)
+hosts: {"(inline/relative)":10}
+missing-alt: 0 / 10
+non-shopify hosts: []
+
+== LINKS (unique paths)
+1x | / :: Home
+1x | /collections/all-products :: All Products
+1x | / :: 
+1x | /search :: 
+1x | /account :: 
+1x | /search/?view=wishlist :: 0
+1x | /cart :: 0
+1x | /search/?view=wishlist :: Wishlist
+2x | /search :: Search
+1x | /pages/contact-us :: Need help?
+1x | /account :: Login
+2x | mailto:support@wardrobeclear.com :: support@wardrobeclear.com
+1x | /pages/contact-us :: Get direction
+1x | /pages/about-us :: About Us
+1x | /pages/terms-of-service :: Terms of Service
+1x | /pages/contact-us :: Contact Us
+1x | /pages/return-policy :: Return Policy
+1x | /pages/shipping-policy :: Shipping Policy
+1x | /pages/privacy-policy :: Privacy Policy
+1x | /pages/intellectual-property-rights :: Intellectual Property Rights
+1x | #MainContent :: Skip to content
+1x | /collections/all :: Return to shop
+1x | /collections/all :: Shop
+1x | /search/?view=wishlist :: 0 Wishlist
+1x | /cart :: 0 Cart
+1x | /account :: Account
+1x | /search/?view=compare :: Compare
+1x | #login-modal :: Cancel
+1x | #recover-modal :: Forgot your password?
+1x | https://shopify.com/85252604137/account?locale=en&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ4aGo4cGctaXIubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk2NTAyNjIwLCJuYmYiOjE3OTU4OTc4MjB9.LHDC6ZJp0BQAuxVGwAlbWf47g4elVTSFTSVXEX76VKc :: New customer? Create your account
+1x | https://wardrobeclear.com/customer_authentication/redirect?locale=en&region_country=US :: Already have an account? Log in here
+
+== SUSPICIOUS TEXT PATTERNS
+SHOPIFY WATERMARK: 1x  e.g. ["Powered by Shopify"]
+
+== FULL VISIBLE TEXT (deduped short lines)
+unique segments: 117
+  · Shipping Policy
+  · &ndash; wardrobeclear
+  · Hassle-free returns within 30 days
+  · Enjoy Free Express Shipping on orders over $30
+  · Home
+  · All Products
+  · Wishlist
+  · Search
+  · Need help?
+  · Email:
+  · support@wardrobeclear.com
+  · Login
+  · WardrobeClear ships worldwide from our warehouse in China. Wherever you are, we aim to deliver your order with the same care — the exact list of destination countries available is shown at checkout.
+  · 1. Worldwide Shipping
+  · We ship worldwide. The exact list of available destination countries is shown at checkout.
+  · All orders are dispatched from our warehouse in China by
+  · international air express
+  · 2. Processing Time
+  · Orders are processed within
+  · 3 business days
+  · of being placed. Once your order leaves our warehouse, you will receive a shipping confirmation email.
+  · 3. Shipping Rates
+  · We offer
+  · one shipping service: Express
+  · . The rate is based on your order total.
+  · Currency
+  · Express shipping
+  · Free shipping threshold
+  · USD
+  · $6.99
+  · $30.00
+  · EUR
+  · €6.49
+  · €27.49
+  · GBP
+  · £5.49
+  · £23.49
+  · CAD
+  · C$9.49
+  · C$40.99
+  · Amounts in currencies other than the store currency are approximate and are converted at checkout.
+  · Orders are charged in USD at checkout. The exact rate for your address is shown before you pay.
+  · 4. Estimated Shipping Time
+  · Estimated shipping time after dispatch, by destination:
+  · Location
+  · Estimated shipping time
+  · Europe, UK
+  · 9–13 business days
+  · Canada, USA, EU
+  · 9–14 business days
+  · Australia, New Zealand
+  · 10–18 business days
+  · Mexico, Central America, South America
+  · 15–30 business days
+  · Rest of the world
+  · *This does not include our 3 business days processing time.
+  · Delivery times may vary due to customs processing and local postal services in the destination country.
+  · 5. Shipping Method
+  · . We offer one shipping service: Express.
+  · 6. Tracking
+  · Once your order has been dispatched, you will receive a shipping confirmation email. If your tracking information has not updated for more than 7 business days, email us and we will check with the carrier.
+  · 7. Duties and Import Taxes
+  · All prices include applicable duties and taxes. You will not be asked to pay any additional fees on delivery. If a carrier ever asks you for such a charge, pay it and email
+  · — we will reimburse it.
+  · 8. Delays
+  · Although we aim to meet our delivery estimates, delays caused by weather, natural disasters, customs, public health emergencies (such as the COVID-19 pandemic), or other factors beyond our control may occur. We ask for your understanding during these times, and you can always email us for a status u
+  · 9. Contact
+  · If you have any questions about your order or our shipping policy, email
+  · . We reply within 1 business day, Monday to Friday.
+  · If you have any questions or require further assistance, please contact us:
+  · Mon – Fri : 09:00 AM-18:00 PM
+  · Weekend : 09:00 AM-17:00 PM
+  · Email Us：support@wardrobeclear.com
+  · Get direction
+  · HELP
+  · About Us
+  · Terms of Service
+  · Contact Us
+  · Return Policy
+  · Privacy Policy
+  · Intellectual Property Rights
+  · Sign Up for Email
+  · Sign up to get first dibs on new arrivals, sales, exclusive content, events and more!
+  · Subscribe
+  · © 2026 WardrobeClear. All rights reserved. Powered by Shopify.
+  · Winway International Trade Co., Limited
+  · Skip to content
+  · Shopping cart
+  · Free Shipping
+  · for all orders of
+  · Your cart is empty
+  · You may check out all the available products and buy some in the shop
+  · Return to shop
+  · Shop
+  · Cart
+  · Account
+  · Compare Products
+  · Compare
+  · Clear All
+  · Choosing a selection results in a full page refresh.
+  · Opens in a new tab.
+  · Opens external website.
+  · Opens external website in a new window.
+  · Search our site
+  · Reset your password
+  · We will send you an email to reset your password
+  · Email
+  · Cancel
+  · Reset password
+  · Log in
+  · Password
+  · Forgot your password?
+  · New customer? Create your account
+  · Register
+  · First name
+  · Last name
+  · Already have an account? Log in here

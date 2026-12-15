@@ -1,0 +1,50 @@
+{
+  "theme": "gid://shopify/OnlineStoreTheme/189060284504",
+  "file": "templates/product.json",
+  "at": "2026-11-27T18:07:23.780Z",
+  "killed": [
+    "custom_liquid_JCkTRG",
+    "custom_liquid_M84j8r",
+    "product_badges_3qxfaW"
+  ],
+  "before": {
+    "chars": 19333,
+    "lines": 351,
+    "sha256": "cc99a58acdf8413970886eefddb413690d95a0847b15f1936a969c768e00ebfb",
+    "updatedAt": "2026-11-27T17:29:47Z"
+  },
+  "readback": {
+    "updatedAt": "2026-11-27T17:29:47Z",
+    "size_field": "19379"
+  },
+  "after": {
+    "json_parses": true,
+    "blocks_before": 11,
+    "blocks_after": 11,
+    "block_order_after": 11,
+    "killed_ids_occurrences": [
+      {
+        "id": "custom_liquid_JCkTRG",
+        "count": 0
+      },
+      {
+        "id": "custom_liquid_M84j8r",
+        "count": 0
+      },
+      {
+        "id": "product_badges_3qxfaW",
+        "count": 0
+      }
+    ],
+    "killed_all_gone": true,
+    "untouched_blocks": 11,
+    "all_other_blocks_identical": true,
+    "other_sections_identical": true,
+    "free_shipping_threshold_2900": true,
+    "color_picker_type": "block",
+    "chars": 19333,
+    "lines": 351,
+    "sha256": "cc99a58acdf8413970886eefddb413690d95a0847b15f1936a969c768e00ebfb",
+    "all_ok": true
+  }
+}

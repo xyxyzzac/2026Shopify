@@ -1,0 +1,93 @@
+{
+  "copy": {
+    "templates/product.json": {
+      "localBytes": 33899,
+      "localSha": "60ef51b4149be248ef83fbef406a7baf40204e82b212397119f43f6a2652ac5a",
+      "remoteSha": "60ef51b4149be248ef83fbef406a7baf40204e82b212397119f43f6a2652ac5a",
+      "match": true
+    },
+    "templates/product.-2.json": {
+      "localBytes": 28108,
+      "localSha": "ccc2a8eb9d11d5fa130fd85ba2e43e4585bdaa51bb185bbef310838be4dd87b9",
+      "remoteSha": "ccc2a8eb9d11d5fa130fd85ba2e43e4585bdaa51bb185bbef310838be4dd87b9",
+      "match": true
+    },
+    "config/settings_data.json": {
+      "localBytes": 18265,
+      "localSha": "255cda108594335875f37a8dad092bdf4e7bec90fb7838169218cbb9deb24c1b",
+      "remoteSha": "255cda108594335875f37a8dad092bdf4e7bec90fb7838169218cbb9deb24c1b",
+      "match": true
+    },
+    "sections/main-product.liquid": {
+      "localBytes": 10363,
+      "localSha": "94558dc3557d42b75ac51356ddd73eadfa3cdb6c9d7fe5992d8e6e3e9099e99a",
+      "remoteSha": "94558dc3557d42b75ac51356ddd73eadfa3cdb6c9d7fe5992d8e6e3e9099e99a",
+      "match": true
+    },
+    "sections/heading-collection.liquid": {
+      "localBytes": 13286,
+      "localSha": "c07f62ac8299a53519b5a24b6df184ad946a218c75b2fd2e7ea43d7995ab0773",
+      "remoteSha": "c07f62ac8299a53519b5a24b6df184ad946a218c75b2fd2e7ea43d7995ab0773",
+      "match": true
+    },
+    "templates/cart.json": {
+      "localBytes": 8335,
+      "localSha": "defb6b98b61966a8b03486e2b123134ba399a7cde02667098746ed88a279ca4c",
+      "remoteSha": "defb6b98b61966a8b03486e2b123134ba399a7cde02667098746ed88a279ca4c",
+      "match": true
+    },
+    "sections/ops-reviews.liquid": {
+      "localBytes": 15985,
+      "localSha": "f5843d775d3d4d4b0b0cb6aaa2f88f8d09777d481ac9d5048a4e466e2f4ef058",
+      "remoteSha": "f5843d775d3d4d4b0b0cb6aaa2f88f8d09777d481ac9d5048a4e466e2f4ef058",
+      "match": true
+    },
+    "sections/ops-cart-recs.liquid": {
+      "localBytes": 2060,
+      "localSha": "4e6f8500fcb576cd5d984c6a402792aec87f1de457bdf9bc4d49b23020237dec",
+      "remoteSha": "4e6f8500fcb576cd5d984c6a402792aec87f1de457bdf9bc4d49b23020237dec",
+      "match": true
+    },
+    "assets/ops-cro.css": {
+      "localBytes": 1988,
+      "localSha": "3413014e9e0ed983b6e9e6c6c462ad8fd5408a5461f6d71b53f8dffd28f7c76a",
+      "remoteSha": "3413014e9e0ed983b6e9e6c6c462ad8fd5408a5461f6d71b53f8dffd28f7c76a",
+      "match": true
+    },
+    "assets/ops-cro.js": {
+      "localBytes": 1606,
+      "localSha": "48edf6b4cb3d151b2b1f2bf14eda3160187e8be9e3cf9e2b4b1bc9ef2dc2bced",
+      "remoteSha": "48edf6b4cb3d151b2b1f2bf14eda3160187e8be9e3cf9e2b4b1bc9ef2dc2bced",
+      "match": true
+    }
+  },
+  "main": {
+    "templates/product.json": {
+      "sha": "d1871ef0af6e9204e4ab607557dab61c12f13cdd5794394ba9058255b78d2f0b",
+      "unchanged": true
+    },
+    "templates/product.-2.json": {
+      "sha": "35b7384f22bb2ef43276e44374c584a1272a22ff80e092935d1fcd042b83872b",
+      "unchanged": true
+    },
+    "config/settings_data.json": {
+      "sha": "9ce686b094a4ce9417e23962b0f9b392299e5152e1eaac8ed5e93cd9c758cb93",
+      "unchanged": true
+    },
+    "sections/main-product.liquid": {
+      "sha": "8796b318b127d64ce49f11c20d65ba1df1aae2a26bcf6bcd48e88fd6ed3a6bdc",
+      "unchanged": true
+    },
+    "sections/heading-collection.liquid": {
+      "sha": "d4134bacb82a307c046c06b31eb5856f95a560b103c83855a0db379c5b66adc8",
+      "unchanged": true
+    },
+    "templates/cart.json": {
+      "sha": "86eca83ad97b319734e6363fb233f063d2b9ded3a55463995d19861fbf293b81",
+      "unchanged": true
+    }
+  },
+  "cssHas780": true,
+  "allCopyMatch": true,
+  "allMainUnchanged": true
+}

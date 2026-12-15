@@ -1,0 +1,66 @@
+{
+  "templates/product.json": {
+    "beforeSha": "d1871ef0af6e9204e4ab607557dab61c12f13cdd5794394ba9058255b78d2f0b",
+    "beforeSize": 41187,
+    "afterSize": 33899,
+    "afterSha": "60ef51b4149be248ef83fbef406a7baf40204e82b212397119f43f6a2652ac5a"
+  },
+  "templates/product.-2.json": {
+    "beforeSha": "35b7384f22bb2ef43276e44374c584a1272a22ff80e092935d1fcd042b83872b",
+    "beforeSize": 35485,
+    "afterSize": 28108,
+    "afterSha": "ccc2a8eb9d11d5fa130fd85ba2e43e4585bdaa51bb185bbef310838be4dd87b9"
+  },
+  "config/settings_data.json": {
+    "beforeSha": "9ce686b094a4ce9417e23962b0f9b392299e5152e1eaac8ed5e93cd9c758cb93",
+    "beforeSize": 18242,
+    "afterSize": 18265,
+    "afterSha": "255cda108594335875f37a8dad092bdf4e7bec90fb7838169218cbb9deb24c1b"
+  },
+  "sections/main-product.liquid": {
+    "beforeSha": "8796b318b127d64ce49f11c20d65ba1df1aae2a26bcf6bcd48e88fd6ed3a6bdc",
+    "beforeSize": 10086,
+    "afterSize": 10415,
+    "afterSha": "9d9a898106484ba13b4e6ee440852b441a5c953d587f42f30ca1cf0d0e050d8d"
+  },
+  "sections/heading-collection.liquid": {
+    "beforeSha": "d4134bacb82a307c046c06b31eb5856f95a560b103c83855a0db379c5b66adc8",
+    "beforeSize": 13113,
+    "afterSize": 13286,
+    "afterSha": "c07f62ac8299a53519b5a24b6df184ad946a218c75b2fd2e7ea43d7995ab0773"
+  },
+  "templates/cart.json": {
+    "beforeSha": "86eca83ad97b319734e6363fb233f063d2b9ded3a55463995d19861fbf293b81",
+    "beforeSize": 8232,
+    "afterSize": 8335,
+    "afterSha": "defb6b98b61966a8b03486e2b123134ba399a7cde02667098746ed88a279ca4c"
+  },
+  "sections/ops-reviews.liquid": {
+    "beforeSha": null,
+    "beforeSize": null,
+    "afterSize": 15985,
+    "afterSha": "f5843d775d3d4d4b0b0cb6aaa2f88f8d09777d481ac9d5048a4e466e2f4ef058",
+    "isNew": true
+  },
+  "sections/ops-cart-recs.liquid": {
+    "beforeSha": null,
+    "beforeSize": null,
+    "afterSize": 1276,
+    "afterSha": "5efe06e3f43253f0f52615f7c2b907a0955d1a9061802fe0d9a871da92f5892b",
+    "isNew": true
+  },
+  "assets/ops-cro.css": {
+    "beforeSha": null,
+    "beforeSize": null,
+    "afterSize": 1975,
+    "afterSha": "68592004aeecc95ac5b172366ea090eaaeb7479cebc5313cc2d0a757f9f65bda",
+    "isNew": true
+  },
+  "assets/ops-cro.js": {
+    "beforeSha": null,
+    "beforeSize": null,
+    "afterSize": 1698,
+    "afterSha": "1970e0ea9e10567f00dc173fe88ba040f3975938f6a8f4550a162eb9ea4f0188",
+    "isNew": true
+  }
+}

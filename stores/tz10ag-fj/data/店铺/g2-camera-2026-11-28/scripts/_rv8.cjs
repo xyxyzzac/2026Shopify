@@ -1,0 +1,11 @@
+﻿const fs=require("fs");
+const dir="stores/tz10ag-fj/data/店铺/g2-camera-2026-11-28/";
+const j=fs.readFileSync(dir+"plugin-comment.js","utf8");
+const kws=["fetch(","XMLHttpRequest","comment","list","spu","page","url","import"];
+kws.forEach(k=>console.log(k,"=>",(j.match(new RegExp(k.replace(/[()]/g,"\\$&"),"gi"))||[]).length));
+console.log("--- strings with slash ---");
+[...new Set([...j.matchAll(/["'`]([^"'`\/]*\/[^"'`]*)["'`]/g)].map(m=>m[1]))].slice(0,40).forEach(s=>console.log(s));
+console.log("--- head 800 ---\n"+j.slice(0,800));
+const s=fs.readFileSync(dir+"source.html","utf8");
+const i=s.indexOf("comment_setting");
+console.log("--- setting json region ---\n"+s.slice(i-200,i+2600));

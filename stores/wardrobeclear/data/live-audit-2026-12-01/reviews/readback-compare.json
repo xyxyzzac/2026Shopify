@@ -1,0 +1,35 @@
+{
+ "sections/ops-reviews.liquid": {
+  "bytes": 4859,
+  "localBytes": 4859,
+  "trimmedEqual": true
+ },
+ "templates/product.reviews-sweatpants.json": {
+  "bytes": 38878,
+  "localBytes": 38878,
+  "jsonDeepEqual": true,
+  "sections": [
+   "breadcrumb",
+   "main-product",
+   "tabs",
+   "reviews",
+   "sidebar",
+   "related-products",
+   "recently-products"
+  ],
+  "order": [
+   "breadcrumb",
+   "main-product",
+   "tabs",
+   "reviews",
+   "sidebar",
+   "related-products",
+   "recently-products"
+  ],
+  "reviewBlocks": 6,
+  "reviewImg": [
+   "shopify://shop_images/avatar-01.jpg|shopify://shop_images/review-01.jpg",
+   "shopify://shop_images/avatar-02.jpg|shopify://shop_images/review-02.jpg"
+  ]
+ }
+}

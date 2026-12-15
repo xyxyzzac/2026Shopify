@@ -1,0 +1,74 @@
+{
+  "rev1": {
+    "id": "gid://shopify/MediaImage/47408338894936",
+    "bytes": 66573,
+    "status": "READY",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/rev1.jpg?v=1795876716",
+    "w": 431,
+    "h": 452
+  },
+  "rev2": {
+    "id": "gid://shopify/MediaImage/47408339812440",
+    "bytes": 65183,
+    "status": "READY",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/rev2.jpg?v=1795876722",
+    "w": 550,
+    "h": 512
+  },
+  "rev3": {
+    "id": "gid://shopify/MediaImage/47408340664408",
+    "bytes": 47526,
+    "status": "READY",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/rev3.jpg?v=1795876727",
+    "w": 536,
+    "h": 459
+  },
+  "sofa": {
+    "id": "gid://shopify/MediaImage/47408341483608",
+    "bytes": 176241,
+    "status": "READY",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/sofa.jpg?v=1795876733",
+    "w": 750,
+    "h": 750
+  },
+  "v1": {
+    "id": "gid://shopify/Video/47408343154776",
+    "bytes": 1146442,
+    "status": "READY",
+    "url": "https://cdn.shopify.com/videos/c/vp/79a430f78fde4d54af98a0c995dde8d5/79a430f78fde4d54af98a0c995dde8d5.SD-480p-0.9Mbps-103109543.mp4",
+    "sources": [
+      {
+        "url": "https://cdn.shopify.com/videos/c/vp/79a430f78fde4d54af98a0c995dde8d5/79a430f78fde4d54af98a0c995dde8d5.SD-480p-0.9Mbps-103109543.mp4",
+        "mimeType": "video/mp4"
+      },
+      {
+        "url": "https://cdn.shopify.com/videos/c/vp/79a430f78fde4d54af98a0c995dde8d5/79a430f78fde4d54af98a0c995dde8d5.HD-720p-1.6Mbps-103109543.mp4",
+        "mimeType": "video/mp4"
+      },
+      {
+        "url": "https://cdn.shopify.com/videos/c/vp/79a430f78fde4d54af98a0c995dde8d5/79a430f78fde4d54af98a0c995dde8d5.m3u8",
+        "mimeType": "application/x-mpegURL"
+      }
+    ]
+  },
+  "v2": {
+    "id": "gid://shopify/Video/47408346103896",
+    "bytes": 910361,
+    "status": "READY",
+    "url": "https://cdn.shopify.com/videos/c/vp/5d825be6c11642deb0645058258ea523/5d825be6c11642deb0645058258ea523.SD-480p-0.9Mbps-103109553.mp4",
+    "sources": [
+      {
+        "url": "https://cdn.shopify.com/videos/c/vp/5d825be6c11642deb0645058258ea523/5d825be6c11642deb0645058258ea523.SD-480p-0.9Mbps-103109553.mp4",
+        "mimeType": "video/mp4"
+      },
+      {
+        "url": "https://cdn.shopify.com/videos/c/vp/5d825be6c11642deb0645058258ea523/5d825be6c11642deb0645058258ea523.HD-720p-1.6Mbps-103109553.mp4",
+        "mimeType": "video/mp4"
+      },
+      {
+        "url": "https://cdn.shopify.com/videos/c/vp/5d825be6c11642deb0645058258ea523/5d825be6c11642deb0645058258ea523.m3u8",
+        "mimeType": "application/x-mpegURL"
+      }
+    ]
+  }
+}

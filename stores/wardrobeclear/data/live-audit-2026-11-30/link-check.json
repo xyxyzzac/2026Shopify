@@ -1,0 +1,240 @@
+{
+ "checked": 74,
+ "bad": [
+  {
+   "url": "https://wardrobeclear.com/collections/all-products",
+   "from": "cart.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/account",
+   "from": "cart.html",
+   "status": 406
+  },
+  {
+   "url": "https://wardrobeclear.com/collections/all",
+   "from": "cart.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/collections/all-products.atom",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/collections/frontpage",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/shecurve-faja-shapewear-bodysuit-for-women-1732131533229822183e1c4e5ae-4c5b-4a91-91d5-511dca77c855",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/4-pack-men-s-casual-sweat-shorts-stretchable-breathable-knee-length-shorts-with-elastic-waist-219080791335-1",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/oversized-thermal-fleece-drawstring-winter-daily-mens-sweatpants",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/5-packoversized-unisex-vintage-heavyweight-cotton-t-shirts-2196492748344",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/4-packmens-solid-pocket-lightweight-breathable-casual-workout-shorts-2196492761918",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/4-pack-oversized-cotton-t-shirts-unisex-1731708399597753084",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/unisex-acid-wash-tank-top-vintage-cotton-tee-219197557818",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/homug-mens-windproof-warm-tactical-cargo-pants-for-outdoors-1731640525806539670",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/ekko-lifestyle-beater-true-to-size-soft-fit-everyday-219762637284",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/homug-mens-tactical-cargo-pants-4-pack-1732253266243654550",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/mens-cotton-waffle-knit-henley-thermal-shirt-1729627600250638734",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/mens-solid-polo-shirt-drawstring-waist-shorts-set-219720379035",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/mens-knitted-half-zip-fitted-polo-neck-sweater-1731956691537596603",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/4-packoversized-vintage-washed-cotton-tees-sleeveless-vests-2196492758216",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/5-packmens-dry-fit-moisture-wicking-fabric-polo-collar-shirt-menswear-stylish-ribbed-sleeve-2196492749578",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/mens-zip-up-hoodie-drawstring-sweatpants-set-2-piece-1729468361476706983",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/6-packpremium-crew-neck-t-shirt-2196492764386",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/trailblazer-slim-fit-crewneck-tees-3-pack-1729397879377990041",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/vintage-acid-wash-cotton-elastic-drawstring-pocket-casual-athletic-unisex-shorts",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/trailblazer-slim-fit-white-and-black-tees-crewneck-3-pack-218934847161",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/cotton-linen-wide-leg-pants-for-men-women-summer-comfort-219378434976",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/3-packathletic-shorts-lightweight-moisture-wicking-with-zipper-pockets-2196492759450",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/3-packpremium-ultra-soft-cotton-fitted-tank-2196492755748",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/summervibes-mens-cotton-crew-neck-t-shirt-set-3-pack-219720385308-jx72",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/6-pack-12-packmens-crew-neck-cotton-short-sleeve-tees-2196492753280",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/womens-strapless-front-closure-bra-push-up-padded-add-cup-non-slip-wireless-supportive-seamless-comfortable-tube-jelly-bra-a-b-c-cup-summervibe",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/5-packmens-5-pack-quick-dry-athletic-shorts-2196492752046",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/enchante-floral-lace-plus-size-minimizer-bra-219306657096",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://wardrobeclear.com/products/men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1",
+   "from": "collections_all_products_page_1.html",
+   "status": 429
+  },
+  {
+   "url": "https://glomyx.com/account",
+   "from": "cart.html",
+   "status": 406
+  },
+  {
+   "url": "https://glomyx.com/collections/all",
+   "from": "cart.html",
+   "status": 429
+  },
+  {
+   "url": "https://glomyx.com/products/brightmas-smart-balcony-lights",
+   "from": "search_q_lights.html",
+   "status": 429
+  },
+  {
+   "url": "https://glomyx.com/products/hoodink-900led-295ft-christmas-fairy-string-lights",
+   "from": "search_q_lights.html",
+   "status": 429
+  },
+  {
+   "url": "https://glomyx.com/products/smart-animated-christmas-balcony-lights-1",
+   "from": "search_q_lights.html",
+   "status": 429
+  },
+  {
+   "url": "https://glomyx.com/products/glowlume-lights",
+   "from": "search_q_lights.html",
+   "status": 429
+  },
+  {
+   "url": "https://glomyx.com/products/festilume-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "from": "search_q_lights.html",
+   "status": 429
+  },
+  {
+   "url": "https://glomyx.com/products/smart-led-christmas-tree-lights",
+   "from": "search_q_lights.html",
+   "status": 429
+  },
+  {
+   "url": "https://glomyx.com/products/amberloom-curtain",
+   "from": "search_q_lights.html",
+   "status": 429
+  },
+  {
+   "url": "https://glomyx.com/products/smart-christmas-tree-lights",
+   "from": "search_q_lights.html",
+   "status": 429
+  }
+ ]
+}

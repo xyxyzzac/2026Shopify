@@ -1,0 +1,44 @@
+{
+  "generatedAt": "2026-11-29T16:25:27.428Z",
+  "mode": "dry",
+  "file": "templates/product.1to1-cam.json",
+  "applied": [
+    {
+      "from": "within 48 hours after payment is confirmed",
+      "to": "within 2 business days after payment is confirmed",
+      "hits": 1
+    },
+    {
+      "from": "excluding the 48 hours processing time",
+      "to": "excluding the 2 business days processing time",
+      "hits": 1
+    }
+  ],
+  "before": {
+    "apiSize": "39385",
+    "rawChars": 39369,
+    "sha1_16": "1a073595d2c3592d",
+    "detailsChars": 3196
+  },
+  "after": {
+    "rawChars": 39383,
+    "delta": 14,
+    "sha1_16": "4846cc2358abbb17",
+    "detailsChars": 3210
+  },
+  "counts": {
+    "hours48TemplateWide": 1,
+    "hours48Contexts": [
+      "t-size:14px;font-weight:600;color:#141414\\\">Worldwide shipping within 48 hours</p></li>\\n  <li class=\\\"sell-info\\\" sty"
+    ],
+    "twoBusinessDaysTemplateWide": 2,
+    "twoBusinessDaysInDetails": 2,
+    "trustLine48": 0,
+    "cards": 12,
+    "placeholders": 7,
+    "mailto": 1,
+    "header12": 1
+  },
+  "trustUnchanged": true,
+  "parsedOk": true
+}

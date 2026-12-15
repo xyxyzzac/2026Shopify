@@ -1,0 +1,28 @@
+{
+ "docH": 4708,
+ "imgTotal": 25,
+ "broken": 7,
+ "brokenList": [
+  "be682e2e-e0509101b0e32e494e55d2497053bfb4.avif?v=1794037078&width=1254",
+  "f6fba407-411b4db249c0508bdde69bd2d5dd2d0e.avif?v=1794037078&width=1254",
+  "8669365a-f8658beb7bb0d408e671ea39a0ea054c.avif?v=1794037078&width=1254",
+  "161a7322-44f58d0e3360311988af43d245ff7767.avif?v=1794037078&width=1254",
+  "e8f667d6-22e561058e4c9183be152266ea547efa.avif?v=1794037078&width=1254",
+  "8e18ea84-f7b19c9bbc6925784a5b302a1f6dc619.avif?v=1794037078&width=1254",
+  "es/1/0866/4947/1064/files/4RDPzZ7IzE4grj44.png?v=1794037083&width=2048"
+ ],
+ "gaps": [
+  {
+   "y": 0,
+   "h": 145
+  },
+  {
+   "y": 2389,
+   "h": 72
+  }
+ ],
+ "gapTotal": 217,
+ "rewritten": 36,
+ "blocked": 40,
+ "errors": []
+}

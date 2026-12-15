@@ -1,0 +1,101 @@
+{
+  "publishedAt": "2026-11-30T17:45:52.437Z",
+  "themePublish": {
+    "theme": {
+      "id": "gid://shopify/OnlineStoreTheme/190861705449",
+      "name": "wc-cro-2026-12-01",
+      "role": "MAIN"
+    },
+    "userErrors": []
+  },
+  "before": {
+    "mainId": "190849974505",
+    "mainName": "wc-fontsize-fix-2026-11-30",
+    "files": {
+      "templates/product.json": {
+        "bytes": 41187,
+        "sha": "d1871ef0af6e9204e4ab607557dab61c12f13cdd5794394ba9058255b78d2f0b"
+      },
+      "templates/product.-2.json": {
+        "bytes": 35485,
+        "sha": "35b7384f22bb2ef43276e44374c584a1272a22ff80e092935d1fcd042b83872b"
+      },
+      "config/settings_data.json": {
+        "bytes": 18242,
+        "sha": "9ce686b094a4ce9417e23962b0f9b392299e5152e1eaac8ed5e93cd9c758cb93"
+      },
+      "sections/main-product.liquid": {
+        "bytes": 10086,
+        "sha": "8796b318b127d64ce49f11c20d65ba1df1aae2a26bcf6bcd48e88fd6ed3a6bdc"
+      },
+      "sections/heading-collection.liquid": {
+        "bytes": 13113,
+        "sha": "d4134bacb82a307c046c06b31eb5856f95a560b103c83855a0db379c5b66adc8"
+      },
+      "templates/cart.json": {
+        "bytes": 8232,
+        "sha": "86eca83ad97b319734e6363fb233f063d2b9ded3a55463995d19861fbf293b81"
+      },
+      "assets/ops-cro.css": null,
+      "assets/ops-cro.js": null,
+      "sections/ops-cart-recs.liquid": null,
+      "sections/ops-reviews.liquid": null,
+      "assets/theme.css": {
+        "bytes": 205308,
+        "sha": "724242fb2bdbd0d05fa9c93aa82705636535947a80d6f88ed987f5bb46f60d9f"
+      }
+    }
+  },
+  "after": {
+    "mainId": "190861705449",
+    "mainName": "wc-cro-2026-12-01",
+    "files": {
+      "templates/product.json": {
+        "bytes": 33810,
+        "sha": "31a69bd528945f257986b94b2bdd722ad98b4e49c99f6d1ba08d3d48e36f0ecb"
+      },
+      "templates/product.-2.json": {
+        "bytes": 28108,
+        "sha": "ccc2a8eb9d11d5fa130fd85ba2e43e4585bdaa51bb185bbef310838be4dd87b9"
+      },
+      "config/settings_data.json": {
+        "bytes": 18265,
+        "sha": "255cda108594335875f37a8dad092bdf4e7bec90fb7838169218cbb9deb24c1b"
+      },
+      "sections/main-product.liquid": {
+        "bytes": 10363,
+        "sha": "94558dc3557d42b75ac51356ddd73eadfa3cdb6c9d7fe5992d8e6e3e9099e99a"
+      },
+      "sections/heading-collection.liquid": {
+        "bytes": 13286,
+        "sha": "c07f62ac8299a53519b5a24b6df184ad946a218c75b2fd2e7ea43d7995ab0773"
+      },
+      "templates/cart.json": {
+        "bytes": 8335,
+        "sha": "defb6b98b61966a8b03486e2b123134ba399a7cde02667098746ed88a279ca4c"
+      },
+      "assets/ops-cro.css": {
+        "bytes": 1988,
+        "sha": "3413014e9e0ed983b6e9e6c6c462ad8fd5408a5461f6d71b53f8dffd28f7c76a"
+      },
+      "assets/ops-cro.js": {
+        "bytes": 1606,
+        "sha": "48edf6b4cb3d151b2b1f2bf14eda3160187e8be9e3cf9e2b4b1bc9ef2dc2bced"
+      },
+      "sections/ops-cart-recs.liquid": {
+        "bytes": 2060,
+        "sha": "4e6f8500fcb576cd5d984c6a402792aec87f1de457bdf9bc4d49b23020237dec"
+      },
+      "sections/ops-reviews.liquid": {
+        "bytes": 15985,
+        "sha": "f5843d775d3d4d4b0b0cb6aaa2f88f8d09777d481ac9d5048a4e466e2f4ef058"
+      },
+      "assets/theme.css": {
+        "bytes": 205308,
+        "sha": "724242fb2bdbd0d05fa9c93aa82705636535947a80d6f88ed987f5bb46f60d9f"
+      }
+    }
+  },
+  "rollbackThemeId": "190849974505",
+  "roles": 1
+}

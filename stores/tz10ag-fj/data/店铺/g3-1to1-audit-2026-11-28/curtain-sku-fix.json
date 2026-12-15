@@ -1,0 +1,99 @@
+{
+ "handle": "diy-led-pixel-curtain-lights",
+ "plan": [
+  {
+   "id": "gid://shopify/ProductVariant/68123669692504",
+   "title": "3.3 ft x 3.3 ft (1m x 1m)",
+   "from": "BOE100153-AB",
+   "to": "GLX-CURTAIN-1000",
+   "price": "29.98",
+   "compare": "59.96",
+   "q": 1000
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68123669725272",
+   "title": "5.5 ft x 5.5 ft (2m x 2m)",
+   "from": "BOE100153-AC",
+   "to": "GLX-CURTAIN-2000",
+   "price": "36.98",
+   "compare": "73.96",
+   "q": 1000
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68123669758040",
+   "title": "9.8 ft x 9.8 ft (3m x 3m)",
+   "from": "BOE100153-AC-1",
+   "to": "GLX-CURTAIN-3000",
+   "price": "44.98",
+   "compare": "89.96",
+   "q": 1000
+  }
+ ],
+ "missing": [],
+ "applied": true,
+ "userErrors": [],
+ "result": [
+  {
+   "id": "gid://shopify/ProductVariant/68123669692504",
+   "title": "3.3 ft x 3.3 ft (1m x 1m)",
+   "sku": "GLX-CURTAIN-1000",
+   "price": "29.98",
+   "compareAtPrice": "59.96"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68123669725272",
+   "title": "5.5 ft x 5.5 ft (2m x 2m)",
+   "sku": "GLX-CURTAIN-2000",
+   "price": "36.98",
+   "compareAtPrice": "73.96"
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68123669758040",
+   "title": "9.8 ft x 9.8 ft (3m x 3m)",
+   "sku": "GLX-CURTAIN-3000",
+   "price": "44.98",
+   "compareAtPrice": "89.96"
+  }
+ ],
+ "readback": [
+  {
+   "title": "3.3 ft x 3.3 ft (1m x 1m)",
+   "sku": "GLX-CURTAIN-1000",
+   "price": "29.98",
+   "compareAtPrice": "59.96",
+   "inventoryQuantity": 1000
+  },
+  {
+   "title": "5.5 ft x 5.5 ft (2m x 2m)",
+   "sku": "GLX-CURTAIN-2000",
+   "price": "36.98",
+   "compareAtPrice": "73.96",
+   "inventoryQuantity": 1000
+  },
+  {
+   "title": "9.8 ft x 9.8 ft (3m x 3m)",
+   "sku": "GLX-CURTAIN-3000",
+   "price": "44.98",
+   "compareAtPrice": "89.96",
+   "inventoryQuantity": 1000
+  }
+ ],
+ "crossCheck": [
+  {
+   "handle": "diy-led-pixel-curtain-lights",
+   "skus": [
+    "GLX-CURTAIN-1000",
+    "GLX-CURTAIN-2000",
+    "GLX-CURTAIN-3000"
+   ]
+  },
+  {
+   "handle": "brightmas-smart-balcony-lights",
+   "skus": [
+    "BOE100153-AB",
+    "BOE100153-AC",
+    "BOE100153-AC-1"
+   ]
+  }
+ ]
+}

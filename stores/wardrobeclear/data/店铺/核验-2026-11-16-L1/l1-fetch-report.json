@@ -1,0 +1,57 @@
+{
+  "layout/theme.liquid": {
+    "status": 200,
+    "bytes": 4422,
+    "lines": 93
+  },
+  "sections/header-group.json": {
+    "status": 200,
+    "bytes": 5750,
+    "lines": 178
+  },
+  "sections/header-e-commerce.liquid": {
+    "status": 200,
+    "bytes": 30827,
+    "lines": 859
+  },
+  "sections/header-inline.liquid": {
+    "status": 200,
+    "bytes": 31840,
+    "lines": 822
+  },
+  "sections/header-menu-bottom.liquid": {
+    "status": 200,
+    "bytes": 48164,
+    "lines": 1029
+  },
+  "sections/popover-currencies.liquid": {
+    "status": 200,
+    "bytes": 35,
+    "lines": 1
+  },
+  "snippets/hdt_currency.liquid": {
+    "status": 200,
+    "bytes": 4811,
+    "lines": 69
+  },
+  "snippets/popover-currencies.liquid": {
+    "status": 200,
+    "bytes": 5795,
+    "lines": 79
+  },
+  "sections/footer.liquid": {
+    "status": 200,
+    "bytes": 33223,
+    "lines": 811
+  },
+  "sections/footer-group.json": {
+    "status": 200,
+    "bytes": 3618,
+    "lines": 92
+  },
+  "locales/en.default.json": {
+    "status": 200,
+    "bytes": 29915,
+    "lines": 802
+  }
+}

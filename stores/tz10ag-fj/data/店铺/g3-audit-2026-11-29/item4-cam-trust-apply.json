@@ -1,0 +1,103 @@
+{
+  "mode": "apply",
+  "generatedAt": "2026-11-29T15:36:49.193Z",
+  "file": "templates/product.1to1-cam.json",
+  "before": {
+    "chars": 11245,
+    "apiSize": "11247"
+  },
+  "guards": {
+    "priceLine1Hits": 1,
+    "priceLine2Hits": 1,
+    "trustOldRows": 1
+  },
+  "diff": {
+    "priceBefore": {
+      "lines": 2,
+      "excerpt": "gh{% if was <= v.price %};display:none{% endif %}\">{% if was > v.price %}{{ was | money }} EUR{% endif %}</span>\n</div>\n<div class=\"gmx-freeship\" style=\"font-size:13px;color:#1a1a1a;margin:-4px 0 14px\">Ships within 48 hours</div>\n<div class=\"gmx-freeship\" style=\"font-size:13px;color:#1a1a1a;margin:0 0 14px\">Free shipping &mdash; this order qualifies</div>"
+    },
+    "priceAfter": {
+      "lines": 0,
+      "hasNote": true,
+      "excerpt": "<p class=\"buv-shipping-note gmx-shipnote\" style=\"font-size:13px;color:#1a1a1a;margin:-4px 0 14px\"><a href=\"/pages/shipping-delivery\" style=\"color:inherit;text-decoration:underline\">Free shipping on orders over &euro;29</a> &middot; Ships within 48 hours.</p>"
+    },
+    "trustBefore": {
+      "chars": 556,
+      "rows": 3,
+      "emoji": 3,
+      "excerpt": "<div class=\"gmx-trust\" style=\"display:grid;gap:10px;margin:14px 0 18px\">\n  <div style=\"display:flex;align-items:center;gap:10px;font-size:14px\"><span style=\"font-size:16px\">&#127760;</span><span>World"
+    },
+    "trustAfter": {
+      "chars": 6935,
+      "rows": 3,
+      "svgCount": 3,
+      "texts": [
+        true,
+        true,
+        true
+      ]
+    }
+  },
+  "after": {
+    "chars": 17388
+  },
+  "parseOk": true,
+  "checks": {
+    "klarnaHits": 0,
+    "priceInlineMarker": 0,
+    "note": true,
+    "otherBlocksUnchanged": [
+      {
+        "k": "product_title_JjxmKw",
+        "same": true
+      },
+      {
+        "k": "product_variant_picker_RJxUVf",
+        "same": true
+      },
+      {
+        "k": "quantity_selector_6zJAfX",
+        "same": true
+      },
+      {
+        "k": "product_buy_button_9gRLMx",
+        "same": true
+      },
+      {
+        "k": "custom_liquid_promoBar",
+        "same": true
+      },
+      {
+        "k": "custom_liquid_priceLine",
+        "same": false
+      },
+      {
+        "k": "custom_liquid_trust3",
+        "same": false
+      },
+      {
+        "k": "custom_liquid_details",
+        "same": true
+      }
+    ],
+    "sectionKeysUnchanged": true
+  },
+  "upsert": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/product.1to1-cam.json",
+        "size": "17390"
+      }
+    ],
+    "userErrors": []
+  },
+  "readback": {
+    "apiSize": "17390",
+    "chars": 17751,
+    "sameAsAfter": true,
+    "shipnote": 1,
+    "sellinfoLi": 0,
+    "svgInTrust": 3,
+    "oldFreeship": 0
+  }
+}

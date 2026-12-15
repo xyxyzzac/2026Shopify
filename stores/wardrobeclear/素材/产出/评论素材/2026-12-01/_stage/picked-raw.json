@@ -1,0 +1,92 @@
+[
+ {
+  "slot": "avatar-01",
+  "idx": 3,
+  "name": "Daniel R.",
+  "raw": "stores\\wardrobeclear\\素材\\产出\\评论素材\\2026-12-01\\_stage\\avatar-01-raw.jpg",
+  "size": [
+   1024,
+   683
+  ],
+  "creator": "cogdogblog",
+  "license": "cc0",
+  "source": "flickr",
+  "landing": "https://www.flickr.com/photos/37996646802@N01/7403767568",
+  "bytes": 206047
+ },
+ {
+  "slot": "avatar-02",
+  "idx": 38,
+  "name": "Peter W.",
+  "raw": "stores\\wardrobeclear\\素材\\产出\\评论素材\\2026-12-01\\_stage\\avatar-02-raw.jpg",
+  "size": [
+   1010,
+   1024
+  ],
+  "creator": "Dennis S. Hurd",
+  "license": "cc0",
+  "source": "flickr",
+  "landing": "https://www.flickr.com/photos/43296902@N00/4451892755",
+  "bytes": 224059
+ },
+ {
+  "slot": "avatar-03",
+  "idx": 6,
+  "name": "Marcus J.",
+  "raw": "stores\\wardrobeclear\\素材\\产出\\评论素材\\2026-12-01\\_stage\\avatar-03-raw.jpg",
+  "size": [
+   683,
+   1024
+  ],
+  "creator": "roland",
+  "license": "cc0",
+  "source": "flickr",
+  "landing": "https://www.flickr.com/photos/35034347371@N01/93447440",
+  "bytes": 135483
+ },
+ {
+  "slot": "avatar-04",
+  "idx": 39,
+  "name": "Hannah K.",
+  "raw": "stores\\wardrobeclear\\素材\\产出\\评论素材\\2026-12-01\\_stage\\avatar-04-raw.jpg",
+  "size": [
+   960,
+   640
+  ],
+  "creator": "Matt Moloney",
+  "license": "cc0",
+  "source": "stocksnap",
+  "landing": "https://stocksnap.io/photo/female-portrait-QRVWBXC99Z",
+  "bytes": 202748
+ },
+ {
+  "slot": "avatar-05",
+  "idx": 42,
+  "name": "Elena B.",
+  "raw": "stores\\wardrobeclear\\素材\\产出\\评论素材\\2026-12-01\\_stage\\avatar-05-raw.jpg",
+  "size": [
+   960,
+   1440
+  ],
+  "creator": "Matt Moloney",
+  "license": "cc0",
+  "source": "stocksnap",
+  "landing": "https://stocksnap.io/photo/female-portrait-NHXNG1PRIY",
+  "bytes": 448638
+ },
+ {
+  "slot": "avatar-06",
+  "idx": 34,
+  "name": "Sofia M.",
+  "raw": "stores\\wardrobeclear\\素材\\产出\\评论素材\\2026-12-01\\_stage\\avatar-06-raw.jpg",
+  "size": [
+   960,
+   1489
+  ],
+  "creator": "Alexander Krivitskiy",
+  "license": "cc0",
+  "source": "stocksnap",
+  "landing": "https://stocksnap.io/photo/monochrome-girl-OCLC7O8PGF",
+  "bytes": 554976
+ }
+]

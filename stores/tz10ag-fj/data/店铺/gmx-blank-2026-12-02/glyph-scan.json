@@ -1,0 +1,118 @@
+[
+ {
+  "file": "templates/product.1to1.json",
+  "size": 52688,
+  "checksum": "baf4fb187527c9f3b1186acab87e154f",
+  "symbols": [
+   {
+    "ch": "✨",
+    "cp": "U+2728",
+    "count": 3,
+    "where": [
+     "section:balcony-hero.custom_liquid …liday Ready</h2>⏎  <div class=\"kb-pill\">✨ Now Available in 1M, 2M &amp; 3M — Lig…",
+     "section:balcony-steps.custom_liquid … kb-g4\">⏎    <div><div class=\"kb-emoji\">✨</div><div class=\"kb-label\">ONE AFTERNO…",
+     "section:balcony-cta.custom_liquid …=\"font-size:22px;margin-bottom:10px\">🎄 ✨ 🎁</div>⏎    <h2 class=\"kb-h\">Create C…"
+    ]
+   },
+   {
+    "ch": "️",
+    "cp": "U+FE0F",
+    "count": 1,
+    "where": [
+     "section:balcony-wonder.custom_liquid …class=\"kb-card\"><div class=\"kb-emoji\">🛠️</div><h3 class=\"kb-h3\">Easy Setup</h3>…"
+    ]
+   },
+   {
+    "ch": "✓",
+    "cp": "U+2713",
+    "count": 4,
+    "where": [
+     "section:balcony-why.custom_liquid …      <tr><td>Easy Installation</td><td>✓</td><td>—</td></tr>⏎      <tr><td>Cust…",
+     "section:balcony-why.custom_liquid …      <tr><td>Easy Installation</td><td>✓</td><td>—</td></tr>⏎      <tr><td>Cust…",
+     "section:balcony-why.custom_liquid …      <tr><td>Easy Installation</td><td>✓</td><td>—</td></tr>⏎      <tr><td>Cust…"
+    ]
+   },
+   {
+    "ch": "★",
+    "cp": "U+2605",
+    "count": 30,
+    "where": [
+     "section:balcony-reviews.custom_liquid …kb-stars\" aria-label=\"5 out of 5 stars\">★★★★★</div><p class=\"kb-quote\">\"These li…",
+     "section:balcony-reviews.custom_liquid …kb-stars\" aria-label=\"5 out of 5 stars\">★★★★★</div><p class=\"kb-quote\">\"These li…",
+     "section:balcony-reviews.custom_liquid …kb-stars\" aria-label=\"5 out of 5 stars\">★★★★★</div><p class=\"kb-quote\">\"These li…"
+    ]
+   },
+   {
+    "ch": "↑",
+    "cp": "U+2191",
+    "count": 1,
+    "where": [
+     "section:balcony-cta.custom_liquid …:#fff;color:#141414\">Explore The Lights ↑</a>⏎    <p style=\"font-size:13px;color…"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "templates/product.1to1-curtain.json",
+  "size": 8177,
+  "checksum": "46228bf8442c644a0236efbc509210c4",
+  "symbols": []
+ },
+ {
+  "file": "templates/product.1to1-glow.json",
+  "size": 8177,
+  "checksum": "46228bf8442c644a0236efbc509210c4",
+  "symbols": []
+ },
+ {
+  "file": "templates/product.1to1-motor.json",
+  "size": 23309,
+  "checksum": "0b17669ff1c3c651b533fec07ab361c2",
+  "symbols": [
+   {
+    "ch": "→",
+    "cp": "U+2192",
+    "count": 2,
+    "where": [
+     "section:main-product>group_product_rjwCiM:custom_liquid_bundle …ze:12px;color:#7a6a62}⏎/* 源页 Buy 1 卡：标题 → 灰字 Choose your model → #1 + 下拉框（占满整卡宽度…",
+     "section:main-product>group_product_rjwCiM:custom_liquid_bundle …ze:12px;color:#7a6a62}⏎/* 源页 Buy 1 卡：标题 → 灰字 Choose your model → #1 + 下拉框（占满整卡宽度…"
+    ]
+   }
+  ]
+ },
+ {
+  "file": "templates/product.1to1-proj.json",
+  "size": 8177,
+  "checksum": "46228bf8442c644a0236efbc509210c4",
+  "symbols": []
+ },
+ {
+  "file": "templates/product.1to1-xmas.json",
+  "size": 8177,
+  "checksum": "46228bf8442c644a0236efbc509210c4",
+  "symbols": []
+ },
+ {
+  "file": "templates/product.1to1-cam.json",
+  "size": 38391,
+  "checksum": "d6539ebb173666942faed1f393ad2f35",
+  "symbols": [
+   {
+    "ch": "✉",
+    "cp": "U+2709",
+    "count": 1,
+    "where": [
+     "section:gmx-care.custom_liquid …-camx-card\">⏎<span class=\"gmx-camx-ico\">✉️</span><b>Email us</b><span class=\"gmx…"
+    ]
+   },
+   {
+    "ch": "️",
+    "cp": "U+FE0F",
+    "count": 1,
+    "where": [
+     "section:gmx-care.custom_liquid …camx-card\">⏎<span class=\"gmx-camx-ico\">✉️</span><b>Email us</b><span class=\"gmx-…"
+    ]
+   }
+  ]
+ }
+]

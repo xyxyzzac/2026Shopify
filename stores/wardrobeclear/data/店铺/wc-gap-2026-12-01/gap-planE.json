@@ -1,0 +1,68 @@
+{
+ "1750-current": {
+  "secId": "shopify-section-template--28659542491369__reviews",
+  "secMt": "56px",
+  "rvPt": "64px",
+  "cardToHead": 201,
+  "headToCards": 32,
+  "nextGap": 0,
+  "pageH": 10713,
+  "overflow": 0,
+  "items": 6
+ },
+ "1750-E": {
+  "secId": "shopify-section-template--28659542491369__reviews",
+  "secMt": "0px",
+  "rvPt": "0px",
+  "cardToHead": 81,
+  "headToCards": 32,
+  "nextGap": 0,
+  "pageH": 11295,
+  "overflow": 0,
+  "items": 6
+ },
+ "1440-current": {
+  "secId": "shopify-section-template--28659542491369__reviews",
+  "secMt": "56px",
+  "rvPt": "64px",
+  "cardToHead": 201,
+  "headToCards": 32,
+  "nextGap": 0,
+  "pageH": 11638,
+  "overflow": 0,
+  "items": 6
+ },
+ "1440-E": {
+  "secId": "shopify-section-template--28659542491369__reviews",
+  "secMt": "0px",
+  "rvPt": "0px",
+  "cardToHead": 81,
+  "headToCards": 32,
+  "nextGap": 0,
+  "pageH": 11518,
+  "overflow": 0,
+  "items": 6
+ },
+ "390-current": {
+  "secId": "shopify-section-template--28659542491369__reviews",
+  "secMt": "39px",
+  "rvPt": "40px",
+  "cardToHead": 120,
+  "headToCards": 32,
+  "nextGap": 0,
+  "pageH": 13713,
+  "overflow": 0,
+  "items": 6
+ },
+ "390-E": {
+  "secId": "shopify-section-template--28659542491369__reviews",
+  "secMt": "0px",
+  "rvPt": "0px",
+  "cardToHead": 41,
+  "headToCards": 32,
+  "nextGap": 0,
+  "pageH": 13154,
+  "overflow": 0,
+  "items": 6
+ }
+}

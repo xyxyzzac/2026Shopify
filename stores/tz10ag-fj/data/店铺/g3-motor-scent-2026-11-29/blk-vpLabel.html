@@ -1,0 +1,31 @@
+<style>
+.hdt-product-form__input.is-style-color legend{display:none!important}
+</style>
+<div class="gmx-vp-label" style="display:block;font-size:15px;font-weight:800;color:#6b2f24;margin:4px 0 10px">Choose your model</div>
+<script>
+(function(){
+  try{
+    // 源页默认选中 Orange Raptor；我们变体顺序第一项是 Black 911 GT3 RS，
+    // 这里在客户端把默认切到 Orange Raptor（带 ?variant= 时不动）。
+    if (new URLSearchParams(location.search).get('variant')) return;
+    var tries = 0;
+    var t = setInterval(function(){
+      tries++;
+      var list = document.querySelector('hdt-variant-picker hdt-richlist');
+      var btns = list ? list.querySelectorAll('button[role=option]') : null;
+      if (btns && btns.length) {
+        for (var i = 0; i < btns.length; i++) {
+          if ((btns[i].textContent || '').trim() === 'Orange Raptor') {
+            if (btns[i].getAttribute('aria-selected') !== 'true') { btns[i].click(); }
+            clearInterval(t);
+            return;
+          }
+        }
+        clearInterval(t);
+        return;
+      }
+      if (tries > 24) { clearInterval(t); }
+    }, 250);
+  }catch(e){}
+})();
+</script>

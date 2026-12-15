@@ -1,0 +1,98 @@
+{
+ "suffix": "1to1-cam",
+ "status": "ACTIVE",
+ "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+ "descChars": 7882,
+ "buvoraq": 0,
+ "myshopline": 0,
+ "cdnImages": 5,
+ "keyFeatures": 1,
+ "itemBox": 1,
+ "guide": 1,
+ "care": 1,
+ "emma": 1,
+ "lucas": 1,
+ "links": {
+  "ship": 2,
+  "refund": 2,
+  "contact": 1
+ },
+ "has1017": 0,
+ "has913": 0,
+ "has30day": 1,
+ "eur29": 1,
+ "variants": [
+  {
+   "t": "Black",
+   "sku": "GLX-CAM-BK",
+   "price": "36.90",
+   "cmp": "139.90",
+   "inv": 1000,
+   "avail": true
+  },
+  {
+   "t": "Pink",
+   "sku": "GLX-CAM-PK",
+   "price": "36.90",
+   "cmp": "139.90",
+   "inv": 1000,
+   "avail": true
+  },
+  {
+   "t": "White",
+   "sku": "GLX-CAM-WH",
+   "price": "36.90",
+   "cmp": "139.90",
+   "inv": 1000,
+   "avail": true
+  }
+ ],
+ "brightmas": {
+  "suffix": "1to1",
+  "descChars": 17521
+ },
+ "suffixOwners": [
+  "starbucks-bearista-surprise-box-1",
+  "hanging-santa",
+  "console",
+  "starbucks-bearista-surprise-box",
+  "drawstring-push-up-bra",
+  "starbucks-pink-bearista-cup",
+  "starbucks-bearista-cup",
+  "mr-crimbo-6ft-pop-up-pre-lit-christmas-tree-baubles-flocked-holly-leaf",
+  "retro-lowrider-car-shaped-velvet-lounger",
+  "retrotvpixel-retro-tv-game-console",
+  "amberloom-curtain",
+  "jdm-advent-calendar",
+  "car-head-up-display-hud",
+  "rod-glow-neon-fishing-rod",
+  "star-wars-inspired-spaceship-shower-head",
+  "turf-glow-tractor-led-shower-head",
+  "multiple-colors300leds-fairy-curtain-lights-silver-copper-wire",
+  "toothless-dragon-shower-head",
+  "body-pillow-for-car-travel",
+  "qingsong1-amz-b0bjzs9nmv"
+ ],
+ "suffix1to1Owners": [
+  "starbucks-bearista-surprise-box-1",
+  "hanging-santa",
+  "console",
+  "starbucks-bearista-surprise-box",
+  "drawstring-push-up-bra",
+  "starbucks-pink-bearista-cup",
+  "starbucks-bearista-cup",
+  "mr-crimbo-6ft-pop-up-pre-lit-christmas-tree-baubles-flocked-holly-leaf",
+  "retro-lowrider-car-shaped-velvet-lounger",
+  "retrotvpixel-retro-tv-game-console",
+  "amberloom-curtain",
+  "jdm-advent-calendar",
+  "car-head-up-display-hud",
+  "rod-glow-neon-fishing-rod",
+  "star-wars-inspired-spaceship-shower-head",
+  "turf-glow-tractor-led-shower-head",
+  "multiple-colors300leds-fairy-curtain-lights-silver-copper-wire",
+  "toothless-dragon-shower-head",
+  "body-pillow-for-car-travel",
+  "qingsong1-amz-b0bjzs9nmv"
+ ]
+}

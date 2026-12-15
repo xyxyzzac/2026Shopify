@@ -1,0 +1,88 @@
+{
+  "GM_desktop": {
+    "status": "ok",
+    "data": {
+      "count": 0,
+      "hits": [],
+      "hscroll": false
+    }
+  },
+  "WC_desktop": {
+    "status": "ok",
+    "data": {
+      "count": 2,
+      "out": [
+        {
+          "text": "© 2026 WardrobeClear. All rights reserved. Powered by Shopif",
+          "tag": "span",
+          "cls": "hdt-s-text2 hdt-text-xs",
+          "fontSize": "12px",
+          "w": 353,
+          "chain": [
+            "span.hdt-s-text2.hdt-text-xs = 12px",
+            "div.hdt-coppy-right = 15px",
+            "div.hdt-list-toleft.hdt-flex = 15px",
+            "div.hdt-footer-copyright.hdt-flex = 15px"
+          ]
+        },
+        {
+          "text": "Winway International Trade Co., Limited",
+          "tag": "span",
+          "cls": "hdt-s-text2 hdt-text-xs",
+          "fontSize": "11px",
+          "w": 353,
+          "chain": [
+            "span.hdt-s-text2.hdt-text-xs = 11px",
+            "div.hdt-coppy-right = 15px",
+            "div.hdt-list-toleft.hdt-flex = 15px",
+            "div.hdt-footer-copyright.hdt-flex = 15px"
+          ]
+        }
+      ],
+      "hscroll": false
+    }
+  },
+  "GM_mobile": {
+    "status": "ok",
+    "data": {
+      "count": 0,
+      "hits": [],
+      "hscroll": false
+    }
+  },
+  "WC_mobile": {
+    "status": "ok",
+    "data": {
+      "count": 2,
+      "out": [
+        {
+          "text": "© 2026 WardrobeClear. All rights reserved. Powered by Shopif",
+          "tag": "span",
+          "cls": "hdt-s-text2 hdt-text-xs",
+          "fontSize": "10.0215px",
+          "w": 294,
+          "chain": [
+            "span.hdt-s-text2.hdt-text-xs = 10.0215px",
+            "div.hdt-coppy-right = 15px",
+            "div.hdt-list-toleft.hdt-flex = 15px",
+            "div.hdt-footer-copyright.hdt-flex = 15px"
+          ]
+        },
+        {
+          "text": "Winway International Trade Co., Limited",
+          "tag": "span",
+          "cls": "hdt-s-text2 hdt-text-xs",
+          "fontSize": "8.646px",
+          "w": 294,
+          "chain": [
+            "span.hdt-s-text2.hdt-text-xs = 8.646px",
+            "div.hdt-coppy-right = 15px",
+            "div.hdt-list-toleft.hdt-flex = 15px",
+            "div.hdt-footer-copyright.hdt-flex = 15px"
+          ]
+        }
+      ],
+      "hscroll": false
+    }
+  }
+}

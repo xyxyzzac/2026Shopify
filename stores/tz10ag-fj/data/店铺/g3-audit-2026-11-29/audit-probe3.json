@@ -1,0 +1,27 @@
+{
+ "motorTemplate": {
+  "size": 23435,
+  "dots": [],
+  "commas": [],
+  "dotCount": 0,
+  "commaCount": 0,
+  "hasBestValue": 1,
+  "hasModelSelect": 4
+ },
+ "wcPdp": {
+  "sizes": {
+   "sections/main-product.liquid": 10060,
+   "templates/product.json": 36132
+  },
+  "viewing": [
+   "\\/div> People are viewing this right now\n"
+  ],
+  "adding": [
+   "span>people adding to cart now"
+  ],
+  "itemsSold": [
+   "span>items sold this month"
+  ],
+  "customLiquidInTpl": 0
+ }
+}

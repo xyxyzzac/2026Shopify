@@ -1,0 +1,63 @@
+{
+  "priceLineChanged": true,
+  "hasMotorCase": true,
+  "hasMotorMap": true,
+  "blockOrder": [
+    "product_title_JjxmKw",
+    "custom_liquid_priceLine",
+    "custom_liquid_trustRows",
+    "product_variant_picker_RJxUVf",
+    "quantity_selector_6zJAfX",
+    "product_buy_button_9gRLMx",
+    "custom_liquid_promoBar",
+    "custom_liquid_returnsBadge"
+  ],
+  "upsert": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/product.1to1-motor.json",
+        "size": "8770"
+      }
+    ],
+    "userErrors": []
+  },
+  "productUpdate": [],
+  "readback": {
+    "handle": "glomyx-motor-scent",
+    "title": "Glomyx™Motor-Scent",
+    "templateSuffix": "1to1-motor",
+    "descLen": 5970,
+    "h2": 5,
+    "h4": 16,
+    "img": 9,
+    "cdn": 9,
+    "hljssy": 0,
+    "myshopline": 0,
+    "variants": 22,
+    "price2999": 22,
+    "compare9990": 22
+  },
+  "themeAsset": {
+    "key": "templates/product.1to1-motor.json",
+    "size": 8770,
+    "checksum": "db69caa7f6992ddb3243b6b13cc9d5c6",
+    "blockOrder": [
+      "product_title_JjxmKw",
+      "custom_liquid_priceLine",
+      "custom_liquid_trustRows",
+      "product_variant_picker_RJxUVf",
+      "quantity_selector_6zJAfX",
+      "product_buy_button_9gRLMx",
+      "custom_liquid_promoBar",
+      "custom_liquid_returnsBadge"
+    ],
+    "priceLineHasMotor": true,
+    "showPriceVariant": false,
+    "showDynamic": true,
+    "sections": [
+      "main-product",
+      "desc",
+      "sidebar"
+    ]
+  }
+}

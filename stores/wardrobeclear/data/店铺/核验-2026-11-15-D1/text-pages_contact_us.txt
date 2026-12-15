@@ -1,0 +1,83 @@
+1: Contact Us
+2: – wardrobeclear
+3: Hassle-free returns within 30 days
+4: Enjoy Free Express Shipping on orders over $30
+5: US
+6: USD
+7: Home
+8: All Products
+9: 0
+10: 0
+11: Wishlist
+12: Search
+13: Need help? Email: support@wardrobeclear.com
+14: Login
+15: US
+16: USD
+17: Contact Us
+18: We are here to help with any questions about your order, our products or our services.
+19: 1. Customer Support
+20: Email support@wardrobeclear.com and include your order number if applicable. Our team is here to assist you with any concerns.
+21: 2. Response Time
+22: We reply within 1 business day, Monday to Friday. Refund requests may take a further business day for approval.
+23: 3. Business Hours
+24: Monday to Friday: 09:00–18:00. Weekends: 09:00–17:00.
+25: 4. Company Information
+26: WardrobeClear is a brand operated by Winway International Trade Co., Limited.
+27: Winway International Trade Co., Limited
+28: Unit 903E, 9/F., Cameron Commercial Centre, 458-468 Hennessy Road, Causeway Bay, Hong Kong
+29: If you have any questions or require further assistance, please contact us:
+30: Mon – Fri : 09:00 AM-18:00 PM
+31: Weekend : 09:00 AM-17:00 PM
+32: Email Us：support@wardrobeclear.com
+33: Get direction
+34: HELP
+35: About Us
+36: Terms of Service
+37: Contact Us
+38: Return Policy
+39: Shipping Policy
+40: Privacy Policy
+41: Intellectual Property Rights
+42: Sign Up for Email
+43: Sign up to get first dibs on new arrivals, sales, exclusive content, events and more!
+44: Subscribe
+45: © 2026 WardrobeClear. All rights reserved. Powered by Shopify. Winway International Trade Co., Limited
+46: Skip to content
+47: Shopping cart
+48: Your cart is empty
+49: You may check out all the available products and buy some in the shop
+50: Return to shop
+51: Shop
+52: 0
+53: Wishlist
+54: 0
+55: Cart
+56: Account
+57: Search
+58: Compare Products
+59: Compare
+60: Clear All
+61: Choosing a selection results in a full page refresh.
+62: Opens in a new tab.
+63: Opens external website.
+64: Opens external website in a new window.
+65: Search our site
+66: Reset your password
+67: We will send you an email to reset your password
+68: Email *
+69: Cancel
+70: Reset password
+71: Log in
+72: Email *
+73: Password *
+74: Forgot your password?
+75: Log in
+76: New customer? Create your account
+77: Register
+78: First name
+79: Last name
+80: Email *
+81: Password *
+82: Register
+83: Already have an account? Log in here

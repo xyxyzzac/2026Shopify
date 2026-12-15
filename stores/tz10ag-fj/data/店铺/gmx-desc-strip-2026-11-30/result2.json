@@ -1,0 +1,62 @@
+[
+ {
+  "handle": "whimsical-christmas-elf-tree-decor",
+  "charsB": 18902,
+  "charsN": 18824,
+  "textChars": 11663,
+  "textSame": true,
+  "imgB": 12,
+  "imgN": 12,
+  "urls": 12,
+  "unmapped": 0,
+  "heightB": 8,
+  "heightN": 0,
+  "widthB": 8,
+  "widthN": 0,
+  "classAttrKeep": "80/80",
+  "styleTagKeep": "1/1",
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 18824,
+   "heightAttrs": 0,
+   "widthAttrs": 0,
+   "extUrls": 0,
+   "extSample": [],
+   "spz": 0,
+   "textSame": true,
+   "classAttr": 80,
+   "styleTag": 1
+  }
+ },
+ {
+  "handle": "cordiess",
+  "charsB": 20111,
+  "charsN": 26767,
+  "textChars": 3099,
+  "textSame": true,
+  "imgB": 11,
+  "imgN": 11,
+  "urls": 11,
+  "unmapped": 0,
+  "heightB": 9,
+  "heightN": 0,
+  "widthB": 9,
+  "widthN": 0,
+  "classAttrKeep": "10/10",
+  "styleTagKeep": "0/0",
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 26767,
+   "heightAttrs": 0,
+   "widthAttrs": 0,
+   "extUrls": 0,
+   "extSample": [],
+   "spz": 0,
+   "textSame": true,
+   "classAttr": 10,
+   "styleTag": 0
+  }
+ }
+]

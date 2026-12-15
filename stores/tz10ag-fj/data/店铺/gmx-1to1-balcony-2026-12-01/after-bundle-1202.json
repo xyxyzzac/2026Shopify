@@ -1,0 +1,434 @@
+{
+  "widths": {
+    "390": {
+      "rows": [
+        {
+          "idx": 0,
+          "selected": "1m (S)",
+          "now": "€21,00",
+          "was": "€29,99",
+          "nowBox": {
+            "x": 74,
+            "y": 481.6,
+            "w": 45.8,
+            "h": 23.1
+          },
+          "wasBox": {
+            "x": 125.8,
+            "y": 483.5,
+            "w": 41.2,
+            "h": 19.2
+          },
+          "wasStyle": {
+            "display": "block",
+            "textDecoration": "line-through",
+            "fontSize": "12px",
+            "fontWeight": "300",
+            "color": "rgba(41, 37, 44, 0.6)",
+            "position": "static",
+            "whiteSpace": "nowrap"
+          },
+          "xNoOverlap": true,
+          "yOverlap": true
+        },
+        {
+          "idx": 1,
+          "selected": "1m (S)",
+          "now": "€21,00",
+          "was": "€29,99",
+          "nowBox": {
+            "x": 74,
+            "y": 630.5,
+            "w": 45.8,
+            "h": 23.1
+          },
+          "wasBox": {
+            "x": 125.8,
+            "y": 632.5,
+            "w": 41.2,
+            "h": 19.2
+          },
+          "wasStyle": {
+            "display": "block",
+            "textDecoration": "line-through",
+            "fontSize": "12px",
+            "fontWeight": "300",
+            "color": "rgba(41, 37, 44, 0.6)",
+            "position": "static",
+            "whiteSpace": "nowrap"
+          },
+          "xNoOverlap": true,
+          "yOverlap": true
+        }
+      ],
+      "total": "€42,00",
+      "totalWas": "€59,98",
+      "totalSave": "€17,98",
+      "scrollW": 390,
+      "innerW": 390,
+      "priceBoxes": [
+        {
+          "x": 74,
+          "right": 374,
+          "y": 481.6,
+          "h": 23.1,
+          "hScroll": 300,
+          "wUsed": 300
+        },
+        {
+          "x": 74,
+          "right": 374,
+          "y": 630.5,
+          "h": 23.1,
+          "hScroll": 300,
+          "wUsed": 300
+        }
+      ]
+    },
+    "1440": {
+      "rows": [
+        {
+          "idx": 0,
+          "selected": "1m (S)",
+          "now": "€21,00",
+          "was": "€29,99",
+          "nowBox": {
+            "x": 1354.5,
+            "y": 420.4,
+            "w": 38.5,
+            "h": 16
+          },
+          "wasBox": {
+            "x": 1399,
+            "y": 418.8,
+            "w": 33,
+            "h": 19.2
+          },
+          "wasStyle": {
+            "display": "block",
+            "textDecoration": "line-through",
+            "fontSize": "12px",
+            "fontWeight": "300",
+            "color": "rgba(41, 37, 44, 0.6)",
+            "position": "static",
+            "whiteSpace": "nowrap"
+          },
+          "xNoOverlap": true,
+          "yOverlap": true
+        },
+        {
+          "idx": 1,
+          "selected": "1m (S)",
+          "now": "€21,00",
+          "was": "€29,99",
+          "nowBox": {
+            "x": 1354.5,
+            "y": 497.4,
+            "w": 38.5,
+            "h": 16
+          },
+          "wasBox": {
+            "x": 1399,
+            "y": 495.8,
+            "w": 33,
+            "h": 19.2
+          },
+          "wasStyle": {
+            "display": "block",
+            "textDecoration": "line-through",
+            "fontSize": "12px",
+            "fontWeight": "300",
+            "color": "rgba(41, 37, 44, 0.6)",
+            "position": "static",
+            "whiteSpace": "nowrap"
+          },
+          "xNoOverlap": true,
+          "yOverlap": true
+        }
+      ],
+      "total": "€42,00",
+      "totalWas": "€59,98",
+      "totalSave": "€17,98",
+      "scrollW": 1544,
+      "innerW": 1440,
+      "priceBoxes": [
+        {
+          "x": 1354.5,
+          "right": 1432,
+          "y": 418.8,
+          "h": 19.2,
+          "hScroll": 78,
+          "wUsed": 78
+        },
+        {
+          "x": 1354.5,
+          "right": 1432,
+          "y": 495.8,
+          "h": 19.2,
+          "hScroll": 78,
+          "wUsed": 78
+        }
+      ]
+    },
+    "1680": {
+      "rows": [
+        {
+          "idx": 0,
+          "selected": "1m (S)",
+          "now": "€21,00",
+          "was": "€29,99",
+          "nowBox": {
+            "x": 1467,
+            "y": 461.1,
+            "w": 45.8,
+            "h": 23.8
+          },
+          "wasBox": {
+            "x": 1518.8,
+            "y": 463.4,
+            "w": 41.2,
+            "h": 19.2
+          },
+          "wasStyle": {
+            "display": "block",
+            "textDecoration": "line-through",
+            "fontSize": "12px",
+            "fontWeight": "300",
+            "color": "rgba(41, 37, 44, 0.6)",
+            "position": "static",
+            "whiteSpace": "nowrap"
+          },
+          "xNoOverlap": true,
+          "yOverlap": true
+        },
+        {
+          "idx": 1,
+          "selected": "1m (S)",
+          "now": "€21,00",
+          "was": "€29,99",
+          "nowBox": {
+            "x": 1467,
+            "y": 555.2,
+            "w": 45.8,
+            "h": 23.8
+          },
+          "wasBox": {
+            "x": 1518.8,
+            "y": 557.5,
+            "w": 41.2,
+            "h": 19.2
+          },
+          "wasStyle": {
+            "display": "block",
+            "textDecoration": "line-through",
+            "fontSize": "12px",
+            "fontWeight": "300",
+            "color": "rgba(41, 37, 44, 0.6)",
+            "position": "static",
+            "whiteSpace": "nowrap"
+          },
+          "xNoOverlap": true,
+          "yOverlap": true
+        }
+      ],
+      "total": "€42,00",
+      "totalWas": "€59,98",
+      "totalSave": "€17,98",
+      "scrollW": 1680,
+      "innerW": 1680,
+      "priceBoxes": [
+        {
+          "x": 1467,
+          "right": 1560,
+          "y": 461.1,
+          "h": 23.8,
+          "hScroll": 93,
+          "wUsed": 93
+        },
+        {
+          "x": 1467,
+          "right": 1560,
+          "y": 555.2,
+          "h": 23.8,
+          "hScroll": 93,
+          "wUsed": 93
+        }
+      ]
+    },
+    "1920": {
+      "rows": [
+        {
+          "idx": 0,
+          "selected": "1m (S)",
+          "now": "€21,00",
+          "was": "€29,99",
+          "nowBox": {
+            "x": 1587,
+            "y": 461.1,
+            "w": 45.8,
+            "h": 23.8
+          },
+          "wasBox": {
+            "x": 1638.8,
+            "y": 463.4,
+            "w": 41.2,
+            "h": 19.2
+          },
+          "wasStyle": {
+            "display": "block",
+            "textDecoration": "line-through",
+            "fontSize": "12px",
+            "fontWeight": "300",
+            "color": "rgba(41, 37, 44, 0.6)",
+            "position": "static",
+            "whiteSpace": "nowrap"
+          },
+          "xNoOverlap": true,
+          "yOverlap": true
+        },
+        {
+          "idx": 1,
+          "selected": "1m (S)",
+          "now": "€21,00",
+          "was": "€29,99",
+          "nowBox": {
+            "x": 1587,
+            "y": 555.2,
+            "w": 45.8,
+            "h": 23.8
+          },
+          "wasBox": {
+            "x": 1638.8,
+            "y": 557.5,
+            "w": 41.2,
+            "h": 19.2
+          },
+          "wasStyle": {
+            "display": "block",
+            "textDecoration": "line-through",
+            "fontSize": "12px",
+            "fontWeight": "300",
+            "color": "rgba(41, 37, 44, 0.6)",
+            "position": "static",
+            "whiteSpace": "nowrap"
+          },
+          "xNoOverlap": true,
+          "yOverlap": true
+        }
+      ],
+      "total": "€42,00",
+      "totalWas": "€59,98",
+      "totalSave": "€17,98",
+      "scrollW": 1920,
+      "innerW": 1920,
+      "priceBoxes": [
+        {
+          "x": 1587,
+          "right": 1680,
+          "y": 461.1,
+          "h": 23.8,
+          "hScroll": 93,
+          "wUsed": 93
+        },
+        {
+          "x": 1587,
+          "right": 1680,
+          "y": 555.2,
+          "h": 23.8,
+          "hScroll": 93,
+          "wUsed": 93
+        }
+      ]
+    }
+  },
+  "shots": [
+    "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\tz10ag-fj\\data\\店铺\\gmx-1to1-balcony-2026-12-01\\after-bundle-1440.png",
+    "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\tz10ag-fj\\data\\店铺\\gmx-1to1-balcony-2026-12-01\\after-bundle-2m4m-1440.png",
+    "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\tz10ag-fj\\data\\店铺\\gmx-1to1-balcony-2026-12-01\\after-bundle-390.png"
+  ],
+  "linkage": {
+    "rows": [
+      {
+        "idx": 0,
+        "selected": "2m (M)",
+        "now": "€25,20",
+        "was": "€35,99",
+        "nowBox": {
+          "x": 1293.3,
+          "y": 461.1,
+          "w": 49.3,
+          "h": 23.8
+        },
+        "wasBox": {
+          "x": 1348.6,
+          "y": 463.4,
+          "w": 41.4,
+          "h": 19.2
+        },
+        "wasStyle": {
+          "display": "block",
+          "textDecoration": "line-through",
+          "fontSize": "12px",
+          "fontWeight": "300",
+          "color": "rgba(41, 37, 44, 0.6)",
+          "position": "static",
+          "whiteSpace": "nowrap"
+        },
+        "xNoOverlap": true,
+        "yOverlap": true
+      },
+      {
+        "idx": 1,
+        "selected": "4m (XL)",
+        "now": "€32,20",
+        "was": "€45,99",
+        "nowBox": {
+          "x": 1293,
+          "y": 555.2,
+          "w": 48.9,
+          "h": 23.8
+        },
+        "wasBox": {
+          "x": 1347.9,
+          "y": 557.5,
+          "w": 42.1,
+          "h": 19.2
+        },
+        "wasStyle": {
+          "display": "block",
+          "textDecoration": "line-through",
+          "fontSize": "12px",
+          "fontWeight": "300",
+          "color": "rgba(41, 37, 44, 0.6)",
+          "position": "static",
+          "whiteSpace": "nowrap"
+        },
+        "xNoOverlap": true,
+        "yOverlap": true
+      }
+    ],
+    "total": "€57,40",
+    "totalWas": "€81,98",
+    "totalSave": "€24,58",
+    "scrollW": 1440,
+    "innerW": 1440,
+    "priceBoxes": [
+      {
+        "x": 1293.3,
+        "right": 1390,
+        "y": 461.1,
+        "h": 23.8,
+        "hScroll": 97,
+        "wUsed": 97
+      },
+      {
+        "x": 1293,
+        "right": 1390,
+        "y": 555.2,
+        "h": 23.8,
+        "hScroll": 97,
+        "wUsed": 97
+      }
+    ]
+  }
+}

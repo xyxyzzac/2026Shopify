@@ -1,0 +1,236 @@
+{
+ "motor": [
+  {
+   "media": "@media(min-width:768px) and (max-width:1050px)",
+   "sel": "#motor-scent-feature .ms-subtitle, #motor-scent-feature .ms-text",
+   "dec": "font-size:14px!important;",
+   "fs": 14,
+   "cols": null
+  },
+  {
+   "media": "@media(max-width:767px)",
+   "sel": "#motor-scent-feature .ms-subtitle",
+   "dec": "font-size:15px!important; line-height:1.55!important; margin-bottom:10px!important;",
+   "fs": 15,
+   "cols": null
+  },
+  {
+   "media": "@media(max-width:767px)",
+   "sel": "#motor-scent-feature .ms-text",
+   "dec": "font-size:14px!important; line-height:1.75!important; letter-spacing:.2px; margin-bottom:16px!important;",
+   "fs": 14,
+   "cols": null
+  },
+  {
+   "media": "@media(min-width:768px) and (max-width:1050px)",
+   "sel": "#motor-scent-mist .mm-subtitle, #motor-scent-mist .mm-text",
+   "dec": "font-size:14px!important;",
+   "fs": 14,
+   "cols": null
+  },
+  {
+   "media": "@media(max-width:767px)",
+   "sel": "#motor-scent-mist .mm-subtitle",
+   "dec": "font-size:15px!important; line-height:1.55!important; margin-bottom:10px!important;",
+   "fs": 15,
+   "cols": null
+  },
+  {
+   "media": "@media(max-width:767px)",
+   "sel": "#motor-scent-mist .mm-text",
+   "dec": "font-size:14px!important; line-height:1.75!important; letter-spacing:.2px; margin-bottom:16px!important;",
+   "fs": 14,
+   "cols": null
+  },
+  {
+   "media": "@media(min-width:768px) and (max-width:1100px)",
+   "sel": "#motor-reviews .mr-text",
+   "dec": "font-size:14px!important; line-height:1.7!important;",
+   "fs": 14,
+   "cols": null
+  },
+  {
+   "media": "@media(max-width:767px)",
+   "sel": "#motor-reviews .mr-subheading",
+   "dec": "padding:0 16px!important; font-size:14px!important; margin-bottom:23px!important;",
+   "fs": 14,
+   "cols": null
+  },
+  {
+   "media": "@media(max-width:767px)",
+   "sel": "#motor-reviews .mr-text",
+   "dec": "font-size:14px!important; line-height:1.75!important; margin-bottom:12px!important;",
+   "fs": 14,
+   "cols": null
+  },
+  {
+   "media": "@media(max-width:767px)",
+   "sel": "#motor-reviews .mr-author",
+   "dec": "font-size:12px!important; padding-top:9px!important;",
+   "fs": 12,
+   "cols": null
+  },
+  {
+   "media": "@media(max-width:767px)",
+   "sel": "#motor-scent-faq .faq-question",
+   "dec": "font-size:14px!important; padding:12px 2px!important; gap:10px;",
+   "fs": 14,
+   "cols": null
+  },
+  {
+   "media": "@media(max-width:767px)",
+   "sel": "#hlj-trust-reviews .tr-rating .tr-star",
+   "dec": "flex-basis:17px; width:17px; height:17px; font-size:14px;",
+   "fs": 14,
+   "cols": null
+  },
+  {
+   "media": "@media(max-width:767px)",
+   "sel": "#hlj-trust-reviews .tr-card-text",
+   "dec": "font-size:14px!important; line-height:1.75!important;",
+   "fs": 14,
+   "cols": null
+  },
+  {
+   "media": "@media(max-width:767px)",
+   "sel": "#hlj-trust-reviews .tr-author",
+   "dec": "font-size:12px!important;",
+   "fs": 12,
+   "cols": null
+  },
+  {
+   "media": "@media screen and (max-width:767px)",
+   "sel": "#motor-reviews .mr-text",
+   "dec": "font-size:14px!important;line-height:1.65!important",
+   "fs": 14,
+   "cols": null
+  },
+  {
+   "media": "@media screen and (max-width:767px)",
+   "sel": "#motor-reviews .mr-author",
+   "dec": "font-size:12px!important",
+   "fs": 12,
+   "cols": null
+  },
+  {
+   "media": "@media screen and (max-width:767px)",
+   "sel": "#hlj-trust-reviews .tr-card-text",
+   "dec": "font-size:14px!important;line-height:1.65!important",
+   "fs": 14,
+   "cols": null
+  },
+  {
+   "media": "@media screen and (max-width:767px)",
+   "sel": "#hlj-trust-reviews .tr-author",
+   "dec": "font-size:12px!important",
+   "fs": 12,
+   "cols": null
+  }
+ ],
+ "balcony": [
+  {
+   "media": "@media(max-width:760px)",
+   "sel": "#festive-balcony .fb-sub",
+   "dec": "font-size:14px",
+   "fs": 14,
+   "cols": null
+  },
+  {
+   "media": "@media(max-width:760px)",
+   "sel": "#festive-balcony .fb-proof p",
+   "dec": "font-size:12px",
+   "fs": 12,
+   "cols": null
+  },
+  {
+   "media": "@media(max-width:760px)",
+   "sel": "#festive-balcony .fb-benefit strong",
+   "dec": "font-size:11px",
+   "fs": 11,
+   "cols": null
+  },
+  {
+   "media": "@media(max-width:760px)",
+   "sel": "#festive-balcony .fb-benefit small",
+   "dec": "font-size:10px",
+   "fs": 10,
+   "cols": null
+  },
+  {
+   "media": "@media(max-width:760px)",
+   "sel": "#festive-balcony .fb-clear-cards",
+   "dec": "display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:0 0 24px 24px;overflow:hidden",
+   "fs": null,
+   "cols": 3
+  },
+  {
+   "media": "@media(max-width:760px)",
+   "sel": "#festive-balcony .fb-clear-pill",
+   "dec": "position:absolute;right:24px;bottom:20px;display:inline-block;background:#1f9d5c;color:#fff;font-size:14px;font-weight:700;line-height:1;letter-spacin",
+   "fs": 14,
+   "cols": null
+  },
+  {
+   "media": "@media screen and (max-width:767px)",
+   "sel": "#festive-balcony .fb-feature small",
+   "dec": "font-size:12px!important",
+   "fs": 12,
+   "cols": null
+  },
+  {
+   "media": "@media screen and (max-width:767px)",
+   "sel": "#festive-balcony .fb-benefit small",
+   "dec": "font-size:12px!important",
+   "fs": 12,
+   "cols": null
+  },
+  {
+   "media": "@media screen and (max-width:767px)",
+   "sel": "#festive-balcony .fb-proof p",
+   "dec": "font-size:12px!important",
+   "fs": 12,
+   "cols": null
+  },
+  {
+   "media": "@media screen and (max-width:767px)",
+   "sel": "#festive-balcony .fb-note,#festive-balcony .fb-caption",
+   "dec": "font-size:12px!important",
+   "fs": 12,
+   "cols": null
+  },
+  {
+   "media": "@media screen and (max-width:767px)",
+   "sel": "#festive-balcony .fb-pill,#festive-balcony .fb-tag",
+   "dec": "font-size:12px!important",
+   "fs": 12,
+   "cols": null
+  }
+ ],
+ "glow": [
+  {
+   "media": "@media screen and (max-width:767px)",
+   "sel": ".gmx-d1to1 [style*=\"repeat(3,minmax(0,1fr));gap:14px\"]",
+   "dec": "grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important",
+   "fs": null,
+   "cols": 2
+  }
+ ],
+ "curtain": [],
+ "xmas": [],
+ "cam": [
+  {
+   "media": "@media screen and (max-width:749px)",
+   "sel": ".gmx-camx-txt",
+   "dec": "font-size:14px",
+   "fs": 14,
+   "cols": null
+  },
+  {
+   "media": "@media screen and (max-width:749px)",
+   "sel": ".gmx-camx-links a",
+   "dec": "font-size:15px;min-height:44px;display:inline-flex;align-items:center",
+   "fs": 15,
+   "cols": null
+  }
+ ]
+}

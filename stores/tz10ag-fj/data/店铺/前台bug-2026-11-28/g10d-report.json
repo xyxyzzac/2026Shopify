@@ -1,0 +1,59 @@
+{
+  "theme": "gid://shopify/OnlineStoreTheme/189067198552",
+  "file": "templates/product.1to1-cam.json",
+  "applied": [
+    {
+      "step": "simple",
+      "from": "Ships within 3 business days.",
+      "to": "Ships within 2 business days.",
+      "hits": 1
+    },
+    {
+      "step": "simple",
+      "from": "Orders are processed within 3 business days after payment is confirmed.",
+      "to": "Orders are processed within 2 business days (Monday-Friday).",
+      "hits": 1
+    },
+    {
+      "step": "delivery-list",
+      "from": "<p style=\\\"margin:0 0 8px\\\"><b>Delivery times</b> (counted from dispatch, estimates, excluding the 3 business days processing time):</p>\\n      <ul style=\\\"marg",
+      "to": "<p style=\\\"margin:0 0 10px\\\"><b>Delivery times.</b> Delivery takes 10&ndash;17 business days after dispatch.</p>",
+      "hits": 1
+    },
+    {
+      "step": "refund",
+      "from": "<p style=\\\"margin:0\\\"><b>Refunds.</b> After we receive and inspect your return, approved refunds are issued within 10 business days after we receive the returned goods. If we approve a refund without ",
+      "to": "<p style=\\\"margin:0\\\"><b>Refunds.</b> We process refunds within 10 business days of receiving your return, and it can take up to 7 business days to appear on your statement.</p>",
+      "hits": 1
+    }
+  ],
+  "beforeCounts": {
+    "threeDays": 4,
+    "twoDays": 0,
+    "nine13": 1,
+    "nine14": 1,
+    "ten18": 1,
+    "fifteen30": 2,
+    "ten17": 0,
+    "upto7": 0,
+    "three5": 1,
+    "tenDays": 1,
+    "five7": 1
+  },
+  "afterCounts": {
+    "threeDays": 0,
+    "twoDays": 2,
+    "nine13": 0,
+    "nine14": 0,
+    "ten18": 0,
+    "fifteen30": 0,
+    "ten17": 1,
+    "upto7": 1,
+    "three5": 0,
+    "tenDays": 1,
+    "five7": 0
+  },
+  "beforeLen": 11120,
+  "afterLen": 10436,
+  "readbackEqual": true
+}

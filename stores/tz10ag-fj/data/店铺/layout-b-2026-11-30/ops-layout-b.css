@@ -1,0 +1,48 @@
+/* ===== OPS LAYOUT B · A 段 · 2026-11-30 =====
+   只动排版（字号阶梯 / 区块间距 / 容器留白 / 平板断点），不动结构、不动配色。
+   作用域 body:not(.template-product)：六个 1:1 复刻页与其它商品详情页一律不受影响。 */
+
+/* 1｜平板 768–1023：主题只给了 1 列（hdt-grid-cols-1）和 lg 4 列，中间缺两列，这里补齐 */
+@media (min-width: 768px) and (max-width: 1023.98px) {
+  .hdt-row-products.hdt-row-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+}
+
+/* 2｜容器：1440 → 1200，左右留白 24 → 20（144rem/24px 是本主题的 rem=10px 口径） */
+body:not(.template-product) {
+  --container-max-width: 120rem;
+  --spacing-x: 20px;
+  --spacing-y: 20px;
+  --spacing-sections-desktop: 64px; /* 原 56 */
+  font-size: 17px;   /* 正文基准，原来 15px，否则阶梯会多出 15 这一档 */
+  line-height: 1.6;
+}
+body:not(.template-product) .hdt-container { max-width: 120rem; padding-left: 20px; padding-right: 20px; }
+
+/* 3｜字号阶梯 28 / 22 / 17 / 13（原 13/15/17/19/21/23 六档、相邻比 1.10–1.15） */
+body:not(.template-product) h1 { font-size: 28px !important; line-height: 1.25 !important; }
+body:not(.template-product) h2 { font-size: 22px !important; line-height: 1.3 !important; }
+body:not(.template-product) .hdt-card-product__title { font-size: 17px !important; line-height: 1.35 !important; }
+body:not(.template-product) h3 { font-size: 17px !important; line-height: 1.35 !important; }
+body:not(.template-product) .hdt-price-wrapp { font-size: 17px !important; }
+/* 划线价：直接命中主题的 .hdt-compare-at-price（主题另有一条 .82em，见报告「冲突」一节） */
+body:not(.template-product) .hdt-price-wrapp .hdt-compare-at-price,
+body:not(.template-product) .hdt-compare-at-price { font-size: 13px !important; }
+body:not(.template-product) .hdt-price-item--compare { font-size: 13px !important; }
+body:not(.template-product) .hdt-card-product__info .hdt-text-sm,
+body:not(.template-product) .hdt-card-product__info .hdt-badge { font-size: 13px !important; }
+
+/* 4｜区块上下间距 64（覆盖主题内联写死 40px 的页脚/区块） */
+body:not(.template-product) .hdt-section-spacing { --padding-t-main: 64px; --padding-bt-main: 64px; }
+body:not(.template-product) .hdt-footer { --padding-t-main: 64px; --padding-bt-main: 64px; }
+
+/* 5｜首页 AI 商品区：外层不是 .hdt-container（区块自带 width:100% + padding:40px 20px 60px），
+      所以容器的 max-width 命不中它，这里按同一口径补 1200 内容 + 20 留白，不动它的 grid-template-columns */
+body:not(.template-product) [class*="ai-staggered-section-"] {
+  max-width: 1240px; /* 1200 内容 + 左右各 20 */
+  margin-left: auto;
+  margin-right: auto;
+}
+body:not(.template-product) [class*="ai-staggered-prod-"] { font-size: 17px; }
+body:not(.template-product) [class*="ai-staggered-prices-"] { font-size: 17px; }
+body:not(.template-product) [class*="ai-staggered-btn-"] { font-size: 17px; }
+body:not(.template-product) [class*="ai-staggered-subtitle-"] { font-size: 13px; }

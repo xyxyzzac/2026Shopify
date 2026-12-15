@@ -1,0 +1,217 @@
+{
+  "generatedAt": "2026-11-29T16:08:22.917Z",
+  "mode": "read-only",
+  "theme": "gid://shopify/OnlineStoreTheme/189095772248",
+  "files": [
+    {
+      "filename": "templates/product.1to1-curtain.json",
+      "apiSize": "9150",
+      "parsed": true,
+      "parseNote": null,
+      "blocksWithGmxPrice": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine",
+          "chars": 2900,
+          "hasGmxPrice": true
+        }
+      ],
+      "pricePathHits": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine.settings.liquid",
+          "pattern": "negative letter-spacing",
+          "count": 1,
+          "sample": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">{{ v.price | money }} EUR</span>"
+        }
+      ],
+      "totalPatternHits": 1,
+      "notable": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine.settings.liquid",
+          "pattern": "negative letter-spacing",
+          "count": 1,
+          "sample": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">{{ v.price | money }} EUR</span>"
+        }
+      ]
+    },
+    {
+      "filename": "templates/product.1to1-glow.json",
+      "apiSize": "8983",
+      "parsed": true,
+      "parseNote": null,
+      "blocksWithGmxPrice": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine",
+          "chars": 2735,
+          "hasGmxPrice": true
+        }
+      ],
+      "pricePathHits": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine.settings.liquid",
+          "pattern": "negative letter-spacing",
+          "count": 1,
+          "sample": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">{{ v.price | money }} EUR</span>"
+        }
+      ],
+      "totalPatternHits": 1,
+      "notable": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine.settings.liquid",
+          "pattern": "negative letter-spacing",
+          "count": 1,
+          "sample": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">{{ v.price | money }} EUR</span>"
+        }
+      ]
+    },
+    {
+      "filename": "templates/product.1to1-motor.json",
+      "apiSize": "23724",
+      "parsed": true,
+      "parseNote": null,
+      "blocksWithGmxPrice": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine",
+          "chars": 2642,
+          "hasGmxPrice": true
+        }
+      ],
+      "pricePathHits": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine.settings.liquid",
+          "pattern": "negative letter-spacing",
+          "count": 1,
+          "sample": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">{{ v.price | money }} EUR</span>"
+        }
+      ],
+      "totalPatternHits": 4,
+      "notable": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine.settings.liquid",
+          "pattern": "negative letter-spacing",
+          "count": 1,
+          "sample": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">{{ v.price | money }} EUR</span>"
+        }
+      ]
+    },
+    {
+      "filename": "templates/product.1to1-proj.json",
+      "apiSize": "8624",
+      "parsed": true,
+      "parseNote": null,
+      "blocksWithGmxPrice": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine",
+          "chars": 2385,
+          "hasGmxPrice": true
+        }
+      ],
+      "pricePathHits": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine.settings.liquid",
+          "pattern": "negative letter-spacing",
+          "count": 1,
+          "sample": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">{{ v.price | money }} EUR</span>"
+        }
+      ],
+      "totalPatternHits": 1,
+      "notable": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine.settings.liquid",
+          "pattern": "negative letter-spacing",
+          "count": 1,
+          "sample": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">{{ v.price | money }} EUR</span>"
+        }
+      ]
+    },
+    {
+      "filename": "templates/product.1to1-xmas.json",
+      "apiSize": "9029",
+      "parsed": true,
+      "parseNote": null,
+      "blocksWithGmxPrice": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine",
+          "chars": 2779,
+          "hasGmxPrice": true
+        }
+      ],
+      "pricePathHits": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine.settings.liquid",
+          "pattern": "negative letter-spacing",
+          "count": 1,
+          "sample": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">{{ v.price | money }} EUR</span>"
+        }
+      ],
+      "totalPatternHits": 1,
+      "notable": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine.settings.liquid",
+          "pattern": "negative letter-spacing",
+          "count": 1,
+          "sample": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">{{ v.price | money }} EUR</span>"
+        }
+      ]
+    },
+    {
+      "filename": "templates/product.1to1.json",
+      "apiSize": "8760",
+      "parsed": true,
+      "parseNote": null,
+      "blocksWithGmxPrice": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine",
+          "chars": 2518,
+          "hasGmxPrice": true
+        }
+      ],
+      "pricePathHits": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine.settings.liquid",
+          "pattern": "negative letter-spacing",
+          "count": 1,
+          "sample": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">{{ v.price | money }} EUR</span>"
+        }
+      ],
+      "totalPatternHits": 1,
+      "notable": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine.settings.liquid",
+          "pattern": "negative letter-spacing",
+          "count": 1,
+          "sample": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">{{ v.price | money }} EUR</span>"
+        }
+      ]
+    },
+    {
+      "filename": "templates/product.1to1-cam.json",
+      "apiSize": "18665",
+      "parsed": true,
+      "parseNote": null,
+      "blocksWithGmxPrice": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine",
+          "chars": 3279,
+          "hasGmxPrice": true
+        }
+      ],
+      "pricePathHits": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine.settings.liquid",
+          "pattern": "transform",
+          "count": 2,
+          "sample": "float:none!important;margin:0!important;padding:0!important;transform:none!important;letter-spacing:0!important;white-space:nowrap"
+        }
+      ],
+      "totalPatternHits": 1,
+      "notable": [
+        {
+          "path": "main-product.blocks.group_product_rjwCiM.blocks.custom_liquid_priceLine.settings.liquid",
+          "pattern": "transform",
+          "count": 2,
+          "sample": "float:none!important;margin:0!important;padding:0!important;transform:none!important;letter-spacing:0!important;white-space:nowrap"
+        }
+      ]
+    }
+  ]
+}

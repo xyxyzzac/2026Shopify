@@ -1,0 +1,93 @@
+{
+  "imgs": [
+    {
+      "name": "card-01",
+      "bytes": 2515562,
+      "status": "READY",
+      "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/card-01.png?v=1795877131",
+      "w": 1254,
+      "h": 1254
+    },
+    {
+      "name": "card-02",
+      "bytes": 2204825,
+      "status": "READY",
+      "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/card-02.png?v=1795877138",
+      "w": 1254,
+      "h": 1254
+    },
+    {
+      "name": "card-03",
+      "bytes": 2288414,
+      "status": "READY",
+      "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/card-03.png?v=1795877144",
+      "w": 1254,
+      "h": 1254
+    },
+    {
+      "name": "feature",
+      "bytes": 2016181,
+      "status": "READY",
+      "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/feature.png?v=1795877151",
+      "w": 1536,
+      "h": 1024
+    }
+  ],
+  "desc": {
+    "len": 5210,
+    "img": 4,
+    "h2": 3,
+    "h3": 3,
+    "cdn": 4,
+    "shopline": 0,
+    "style": 0,
+    "bdzuml": 0
+  },
+  "priceLine": {
+    "xmas": true,
+    "w9000": true,
+    "w7998": true,
+    "w5998": true
+  },
+  "upsert": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/product.1to1-xmas.json",
+        "size": "8951"
+      }
+    ],
+    "userErrors": []
+  },
+  "theme": {
+    "size": 8951,
+    "checksum": "53cb39ed6a746a021e6e3ee42595c3c9",
+    "order": [
+      "main-product",
+      "desc",
+      "sidebar"
+    ]
+  },
+  "before": [
+    "BUY 3 + Mystery Gift 45.00 / 90.00",
+    "BUY 2 39.99 / 79.98",
+    "BUY 1 29.99 / 59.98"
+  ],
+  "bulkErrors": [],
+  "productUpdate": [],
+  "readback": {
+    "handle": "christmas",
+    "suffix": "1to1-xmas",
+    "descLen": 5177,
+    "img": 4,
+    "h2": 3,
+    "h3": 3,
+    "cdn": 4,
+    "shopline": 0,
+    "bdzuml": 0,
+    "variants": [
+      "BUY 3 + Mystery Gift 45.00 / 90.00 qty 1000 sku null",
+      "BUY 2 39.99 / 79.98 qty 1000 sku null",
+      "BUY 1 29.99 / 59.98 qty 1000 sku null"
+    ]
+  }
+}

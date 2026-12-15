@@ -1,0 +1,29 @@
+[
+ {
+  "id": "gid://shopify/Collection/514188476504",
+  "handle": "all-products",
+  "title": "All Products",
+  "productsCount": {
+   "count": 194
+  },
+  "image": null
+ },
+ {
+  "id": "gid://shopify/Collection/514188673112",
+  "handle": "christmas-promotion",
+  "title": "Christmas promotion",
+  "productsCount": {
+   "count": 7
+  },
+  "image": null
+ },
+ {
+  "id": "gid://shopify/Collection/514189328472",
+  "handle": "hot-sale",
+  "title": "HOT SALE",
+  "productsCount": {
+   "count": 1
+  },
+  "image": null
+ }
+]

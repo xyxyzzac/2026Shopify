@@ -1,0 +1,28 @@
+[
+ {
+  "file": "config/settings_data.json",
+  "same": true,
+  "a": {
+   "size": 13381,
+   "checksum": "4a8a72903f35ccb4f47ea22abb8415f5"
+  },
+  "b": {
+   "size": 13381,
+   "checksum": "4a8a72903f35ccb4f47ea22abb8415f5"
+  },
+  "hint": ""
+ },
+ {
+  "file": "sections/main-product.liquid",
+  "same": true,
+  "a": {
+   "size": 10628,
+   "checksum": "39ac021430d2e75c8b6dbd5e36aee8a3"
+  },
+  "b": {
+   "size": 10628,
+   "checksum": "39ac021430d2e75c8b6dbd5e36aee8a3"
+  },
+  "hint": ""
+ }
+]

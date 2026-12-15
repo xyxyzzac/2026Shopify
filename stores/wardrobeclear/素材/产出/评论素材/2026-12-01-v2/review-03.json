@@ -1,0 +1,49 @@
+{
+  "review_id": "review-03",
+  "version": "v2",
+  "product_handle": "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+  "product_id": "15454997283049",
+  "name": "Marcus J.",
+  "avatar": "stores/wardrobeclear/素材/产出/评论素材/2026-12-01-v2/avatars/avatar-03.jpg",
+  "avatar_file": "avatars/avatar-03.jpg",
+  "avatar_source": {
+    "provider": "flickr",
+    "landing_url": "https://www.flickr.com/photos/35034347371@N01/93447440",
+    "image_url": "https://live.staticflickr.com/33/93447440_31006cd93f_b.jpg",
+    "creator": "roland",
+    "license": "CC0 1.0 (Public Domain Dedication)",
+    "attribution_required": false,
+    "model_release": "none"
+  },
+  "rating": 5,
+  "text": "Got these for the gym and have already worn three pairs. Breathable on the treadmill and the wide leg does not bunch at the knee.",
+  "word_count": 25,
+  "sentence_count": 2,
+  "images": [
+    "stores/wardrobeclear/素材/产出/评论素材/2026-12-01-v2/images/review-03-img.jpg"
+  ],
+  "images_file": [
+    "images/review-03-img.jpg"
+  ],
+  "image_source": {
+    "type": "ai_generated",
+    "subtype": "flat_lay",
+    "generated_by": "easytec-img/nx-gpt-image-2.5-sunburst",
+    "requested_size": "1254x1254",
+    "delivered_size": "1024x1024",
+    "generated_at": "2026-12-01 03:00:04",
+    "prompt": "Amateur snapshot, one pair of dark gray wide-leg straight sweatpants with drawstring waist half-folded on a rumpled white bedsheet, a light gray pair bunched at the foot of the bed, morning sun through the window casting frame shadows, visible wrinkles and fabric texture, handheld angle, no text, no logos.",
+    "prompt_words": 49,
+    "colorway": "Dark gray + Light gray",
+    "colorway_fact_ref": "产品事实库 :52 `Light gray + White + Black + Dark gray`",
+    "disclosure": "AI 生成图，非真实买家拍摄；上线需按平台规则标注或不用于宣称真实评价（董事长已选定方案 4）。"
+  },
+  "colorway_in_text": "grey",
+  "fact_basis": [
+    "一单 4 条 = 事实库 :13",
+    "soft / wide-leg / straight / drawstring / breathable / machine washable / pockets = 事实库 :92-95",
+    "篮球/跑步/健身 = 事实库 :95",
+    "配色（事实库原名）= 产品事实库 :52 `Light gray + White + Black + Dark gray`，图中可见 Dark gray + Light gray"
+  ],
+  "created": "2026-12-01"
+}

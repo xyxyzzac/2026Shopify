@@ -1,0 +1,55 @@
+{
+ "gm": {
+  "bodyTag": "<body class=\"hdt-page-type-index animate--hover-light_skew template-index\">",
+  "rowProductsClasses": [
+   "hdt-row-grid hdt-row-products xl:hdt-grid-cols-4 lg:hdt-grid-cols-4 hdt-grid-cols-1 hdt-text-start"
+  ],
+  "sectionHeadingClasses": [
+   "shopify-section shopify-section-group-header-group hdt-section-group hdt-top-bar-section",
+   "shopify-section shopify-section-group-header-group hdt-section-group hdt-announcement-hidden hdt-announcement-bar-section",
+   "shopify-section shopify-section-group-header-group hdt-section-group hdt-section-header hdt-header-inline",
+   "shopify-section hdt-section",
+   "hdt-section-spacing hdt-s-gradient",
+   "shopify-section hdt-section hdt-icon-box",
+   " hdt-s-gradient hdt-rounded hdt-section-spacing",
+   "shopify-section shopify-section-group-footer-group hdt-section-group hdt-footer-section",
+   "hdt-section-inner hdt-section-sections--28005628772440__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43 hdt-footer hdt-s-gradient hdt-section-spacing",
+   "shopify-section shopify-section-group-system-group hdt-section-group hdt-section-cart-drawer"
+  ],
+  "collectionTitle": [
+   "class=\"gmx-grid hdt-collection-products hdt-collection-has-pr1 hdt-pr-border_none hdt-ratio--asos\""
+  ],
+  "h1Tags": [
+   "hdt-hidden"
+  ]
+ },
+ "wc": {
+  "bodyTag": "<body class=\"hdt-page-type-index animate--hover-light_skew template-index\">",
+  "rowProductsClasses": [
+   "hdt-row-grid hdt-row-products xl:hdt-grid-cols-4 lg:hdt-grid-cols-4 hdt-grid-cols-1 hdt-text-start"
+  ],
+  "sectionHeadingClasses": [
+   "shopify-section shopify-section-group-header-group hdt-section-group hdt-announcement-hidden hdt-announcement-bar-section",
+   "shopify-section shopify-section-group-header-group hdt-section-group hdt-top-bar-section",
+   "shopify-section shopify-section-group-header-group hdt-section-group hdt-section-header hdt-header-inline",
+   "shopify-section hdt-slideshow hdt-section section-allow-transparent",
+   "hdt-s-inner hdt-section-spacing",
+   "shopify-section hdt-section",
+   "hdt-s-inner hdt-s-gradient hdt-section-spacing",
+   "shopify-section hdt-section hdt-icon-box",
+   " hdt-s-gradient hdt-rounded hdt-section-spacing",
+   "shopify-section shopify-section-group-footer-group hdt-section-group hdt-footer-section"
+  ],
+  "collectionTitle": [],
+  "h1Tags": [
+   "hdt-hidden"
+  ]
+ },
+ "wcCollection": {
+  "bytes": 18,
+  "bodyTag": null,
+  "h1": null,
+  "rowProducts": [],
+  "firstCardTitle": null
+ }
+}

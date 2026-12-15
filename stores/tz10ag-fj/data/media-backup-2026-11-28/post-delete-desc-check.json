@@ -1,0 +1,38 @@
+{
+  "glomyx-4k-64mp-flip-screen-digital-camera": {
+    "imgCount": 3,
+    "chars": 1792,
+    "checks": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-black-no-logo.png?v=1795797525",
+        "status": 200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-pink-no-logo.png?v=1795797525",
+        "status": 200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-white-no-logo.png?v=1795797525",
+        "status": 200
+      }
+    ]
+  },
+  "glomyx-motor-scent": {
+    "imgCount": 9,
+    "chars": 35086,
+    "checks": [
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/body-01.webp?v=1795876501",
+        "status": 200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/body-02.webp?v=1795876506",
+        "status": 200
+      },
+      {
+        "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/body-03.webp?v=1795876510",
+        "status": 200
+      }
+    ]
+  }
+}

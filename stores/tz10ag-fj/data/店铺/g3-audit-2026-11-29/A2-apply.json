@@ -1,0 +1,168 @@
+{
+ "item": "A2",
+ "mode": "apply",
+ "rule": "只删渲染图标串 discover,klarna；schema 可选项与页面文案不动",
+ "shops": {
+  "glomyx": {
+   "per": {
+    "sections/footer-group.json": {
+     "before": 1,
+     "expect": 1,
+     "klarnaTotalBefore": 1
+    },
+    "templates/cart.json": {
+     "before": 1,
+     "expect": 1,
+     "klarnaTotalBefore": 1
+    },
+    "templates/index.json": {
+     "before": 2,
+     "expect": 2,
+     "klarnaTotalBefore": 2
+    },
+    "templates/product.json": {
+     "before": 1,
+     "expect": 1,
+     "klarnaTotalBefore": 1
+    }
+   },
+   "totalKlarnaBefore": 5,
+   "pending": true
+  },
+  "wc": {
+   "per": {
+    "sections/footer-group.json": {
+     "before": 1,
+     "expect": 1,
+     "klarnaTotalBefore": 1
+    },
+    "templates/cart.json": {
+     "before": 1,
+     "expect": 1,
+     "klarnaTotalBefore": 1
+    },
+    "templates/index.json": {
+     "before": 2,
+     "expect": 2,
+     "klarnaTotalBefore": 2
+    },
+    "templates/product.json": {
+     "before": 1,
+     "expect": 1,
+     "klarnaTotalBefore": 1
+    },
+    "templates/product.-2.json": {
+     "before": 1,
+     "expect": 1,
+     "klarnaTotalBefore": 1
+    }
+   },
+   "totalKlarnaBefore": 6,
+   "pending": true
+  }
+ },
+ "errors": [],
+ "readback": {
+  "glomyx": {
+   "per": {
+    "sections/footer-group.json": {
+     "svgKlarna": 0,
+     "klarnaTotal": 0,
+     "bytes": 4110,
+     "sha1_16": "1e186d64d94040ce"
+    },
+    "templates/cart.json": {
+     "svgKlarna": 0,
+     "klarnaTotal": 0,
+     "bytes": 8589,
+     "sha1_16": "4698b227fc691e6e"
+    },
+    "templates/index.json": {
+     "svgKlarna": 0,
+     "klarnaTotal": 0,
+     "bytes": 72849,
+     "sha1_16": "d8836d54730dc2b2"
+    },
+    "templates/product.json": {
+     "svgKlarna": 0,
+     "klarnaTotal": 0,
+     "bytes": 29230,
+     "sha1_16": "279e7f05fb8dc025"
+    }
+   },
+   "keepUntouched": [
+    {
+     "file": "blocks/_product-trust-badge.liquid",
+     "klarnaHits": 2
+    },
+    {
+     "file": "locales/en.default.schema.json",
+     "klarnaHits": 2
+    },
+    {
+     "file": "sections/cart-drawer.liquid",
+     "klarnaHits": 2
+    },
+    {
+     "file": "sections/featured-product.liquid",
+     "klarnaHits": 2
+    }
+   ],
+   "totalKlarnaAfter": 0
+  },
+  "wc": {
+   "per": {
+    "sections/footer-group.json": {
+     "svgKlarna": 0,
+     "klarnaTotal": 0,
+     "bytes": 3971,
+     "sha1_16": "12e40c2d6a345205"
+    },
+    "templates/cart.json": {
+     "svgKlarna": 0,
+     "klarnaTotal": 0,
+     "bytes": 8590,
+     "sha1_16": "b2883eebd8c59a8b"
+    },
+    "templates/index.json": {
+     "svgKlarna": 0,
+     "klarnaTotal": 0,
+     "bytes": 72491,
+     "sha1_16": "2a222bfef656974e"
+    },
+    "templates/product.json": {
+     "svgKlarna": 0,
+     "klarnaTotal": 0,
+     "bytes": 36557,
+     "sha1_16": "4c915a01ae0f6414"
+    },
+    "templates/product.-2.json": {
+     "svgKlarna": 0,
+     "klarnaTotal": 0,
+     "bytes": 35636,
+     "sha1_16": "12cef4e51336c253"
+    }
+   },
+   "keepUntouched": [
+    {
+     "file": "blocks/_product-trust-badge.liquid",
+     "klarnaHits": 2
+    },
+    {
+     "file": "locales/en.default.schema.json",
+     "klarnaHits": 2
+    },
+    {
+     "file": "sections/cart-drawer.liquid",
+     "klarnaHits": 2
+    },
+    {
+     "file": "sections/featured-product.liquid",
+     "klarnaHits": 2
+    }
+   ],
+   "totalKlarnaAfter": 0
+  }
+ },
+ "passed": true
+}

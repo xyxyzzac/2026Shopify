@@ -1,0 +1,94 @@
+{
+  "copy_desktop": {
+    "url": "https://glomyx.com/?preview_theme_id=189172285528",
+    "status": "ok",
+    "data": {
+      "labelCount": 4,
+      "labelTexts": [
+        "Days",
+        "Hrs",
+        "Min",
+        "Sec"
+      ],
+      "labelFontSize": "12px",
+      "labelLineHeight": "20.4px",
+      "labelW": 35,
+      "labelH": 20,
+      "numFontSize": "22px",
+      "cdRowWidth": 317,
+      "cdRowHeight": 45,
+      "docScrollWidth": 1440,
+      "docClientWidth": 1440,
+      "hscroll": false
+    }
+  },
+  "live_desktop": {
+    "url": "https://glomyx.com/",
+    "status": "ok",
+    "data": {
+      "labelCount": 4,
+      "labelTexts": [
+        "Days",
+        "Hrs",
+        "Min",
+        "Sec"
+      ],
+      "labelFontSize": "8px",
+      "labelLineHeight": "13.6px",
+      "labelW": 34,
+      "labelH": 14,
+      "numFontSize": "22px",
+      "cdRowWidth": 317,
+      "cdRowHeight": 39,
+      "docScrollWidth": 1440,
+      "docClientWidth": 1440,
+      "hscroll": false
+    }
+  },
+  "copy_mobile": {
+    "url": "https://glomyx.com/?preview_theme_id=189172285528",
+    "status": "ok",
+    "data": {
+      "labelCount": 4,
+      "labelTexts": [
+        "Days",
+        "Hrs",
+        "Min",
+        "Sec"
+      ],
+      "labelFontSize": "11px",
+      "labelLineHeight": "18.15px",
+      "labelW": 32,
+      "labelH": 18,
+      "numFontSize": "16.506px",
+      "cdRowWidth": 346,
+      "cdRowHeight": 37,
+      "docScrollWidth": 393,
+      "docClientWidth": 393,
+      "hscroll": false
+    }
+  },
+  "live_mobile": {
+    "url": "https://glomyx.com/",
+    "status": "ok",
+    "data": {
+      "labelCount": 4,
+      "labelTexts": [
+        "Days",
+        "Hrs",
+        "Min",
+        "Sec"
+      ],
+      "labelFontSize": "7px",
+      "labelLineHeight": "11.55px",
+      "labelW": 32,
+      "labelH": 12,
+      "numFontSize": "16.506px",
+      "cdRowWidth": 346,
+      "cdRowHeight": 31,
+      "docScrollWidth": 393,
+      "docClientWidth": 393,
+      "hscroll": false
+    }
+  }
+}

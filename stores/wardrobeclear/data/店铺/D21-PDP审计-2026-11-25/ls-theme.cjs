@@ -1,0 +1,10 @@
+﻿const fs=require('fs');
+const j=JSON.parse(fs.readFileSync('stores/wardrobeclear/data/店铺/D21-PDP审计-2026-11-25/theme-files.json','utf8')).data.theme;
+const f=j.files.nodes.map(x=>x.filename);
+console.log('TOTAL',f.length,'THEME',j.name,j.role);
+console.log('--- templates ---');
+console.log(f.filter(x=>x.startsWith('templates/')).join('\n'));
+console.log('--- sections (product/review/trust/ship/size/deliver) ---');
+console.log(f.filter(x=>x.startsWith('sections/')&&/product|review|trust|ship|size|deliver|sticky|guarantee|crumb/i.test(x)).join('\n'));
+console.log('--- snippets ---');
+console.log(f.filter(x=>x.startsWith('snippets/')).join('\n'));

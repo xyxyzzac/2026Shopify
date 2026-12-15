@@ -1,0 +1,173 @@
+{
+ "themes": [
+  {
+   "id": "gid://shopify/OnlineStoreTheme/188078620760",
+   "name": "Horizon",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/188122333272",
+   "name": "c012ad631a8e543ebd09c24a47c861eb",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/188211855448",
+   "name": "ZZ-作废-c012ad631a8e543ebd09c24a47c861eb 的副本-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/188255174744",
+   "name": "ZZ-作废-glomyx-staging-2026-11-10-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/188964012120",
+   "name": "ZZ-作废-ship-timing-2026-11-25-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189060284504",
+   "name": "ZZ-作废-Copy of ship-timing-2026-11-25-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189060415576",
+   "name": "ZZ-作废-Copy of ship-timing-2026-11-25-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189061070936",
+   "name": "ZZ-作废-promo-bar-2026-11-28-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189061136472",
+   "name": "ZZ-作废-pdp-1to1-2026-11-28-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189061333080",
+   "name": "ZZ-作废-Copy of pdp-1to1-2026-11-28-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189061365848",
+   "name": "回滚版-pdp-1to1-2026-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189061595224",
+   "name": "ZZ-作废-pdp-1to1-v2-2026-11-28-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189062381656",
+   "name": "pdp-1to1-v3-2026-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189064249432",
+   "name": "home-cats-2026-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189067198552",
+   "name": "pdp-cam-1to1-2026-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189088039000",
+   "name": "pdp-cam-1to1-2026-11-28-type-A-2026-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189088202840",
+   "name": "pdp-cam-1to1-2026-11-28-type-A-orange-2026-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189095772248",
+   "name": "pdp-motor-1to1-2026-11-28",
+   "role": "MAIN"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189095968856",
+   "name": "pdp-curtain-1to1-2026-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189096034392",
+   "name": "pdp-glow-1to1-2026-11-28",
+   "role": "UNPUBLISHED"
+  }
+ ],
+ "main": "gid://shopify/OnlineStoreTheme/189095772248",
+ "mainTemplatesErr": {
+  "errors": [
+   {
+    "message": "Field 'checksum' doesn't exist on type 'OnlineStoreThemeFile'",
+    "locations": [
+     {
+      "line": 1,
+      "column": 192
+     }
+    ],
+    "path": [
+     "query",
+     "theme",
+     "files",
+     "nodes",
+     "checksum"
+    ],
+    "extensions": {
+     "code": "undefinedField",
+     "typeName": "OnlineStoreThemeFile",
+     "fieldName": "checksum"
+    }
+   }
+  ]
+ },
+ "product": {
+  "id": "gid://shopify/Product/15521514160216",
+  "title": "Glomyx™ — Christmas Tree LED Lights",
+  "templateSuffix": "1to1-glow",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "2.1m-400leds",
+     "1.8m-400leds",
+     "1.5m-400leds"
+    ]
+   }
+  ],
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/68123657338968",
+     "title": "2.1m-400leds",
+     "price": "45.00",
+     "compareAtPrice": "90.00",
+     "sku": "GLX-GLOW-2100",
+     "inventoryQuantity": 1000
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68123657371736",
+     "title": "1.8m-400leds",
+     "price": "29.99",
+     "compareAtPrice": "59.98",
+     "sku": "GLX-GLOW-1800",
+     "inventoryQuantity": 1000
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68123657404504",
+     "title": "1.5m-400leds",
+     "price": "29.99",
+     "compareAtPrice": "59.98",
+     "sku": "GLX-GLOW-1500",
+     "inventoryQuantity": 1000
+    }
+   ]
+  }
+ }
+}

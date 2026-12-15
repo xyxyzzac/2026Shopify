@@ -1,0 +1,41 @@
+{
+  "at": "2026-11-14T23:05:28.208Z",
+  "newThemeId": "190232166633",
+  "newThemeName": "d8-shipping-fix-2026-11-15",
+  "newThemeRole": "unpublished",
+  "previewUrl": "https://wardrobeclear.com/?preview_theme_id=190232166633",
+  "previewProductUrl": "https://wardrobeclear.com/products/corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits?preview_theme_id=190232166633",
+  "backupDir": "stores\\wardrobeclear\\data\\店铺\\核验-2026-11-15-D8\\backup-theme-190232166633",
+  "checks": [
+    {
+      "name": "product.json 内 $59 命中 0",
+      "value": 0,
+      "pass": true
+    },
+    {
+      "name": "product.json 内 5900 命中 0",
+      "value": 0,
+      "pass": true
+    },
+    {
+      "name": "product.json 内 3000 命中 1",
+      "value": 1,
+      "pass": true
+    },
+    {
+      "name": "index.json 内 3-6 days 命中 0",
+      "value": 0,
+      "pass": true
+    },
+    {
+      "name": "header-group.json 公告条仍 orders over $30",
+      "value": 1,
+      "pass": true
+    },
+    {
+      "name": "delivery 文案新句命中 1",
+      "value": 1,
+      "pass": true
+    }
+  ]
+}

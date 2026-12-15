@@ -1,0 +1,17 @@
+{
+ "target": "src",
+ "width": 1440,
+ "url": "https://kavloxel.com/products/smart-pixel-curtain-lights?sku=18078033093124166793500000",
+ "http": 403,
+ "docH": 900,
+ "docW": 1440,
+ "innerW": 1440,
+ "sections": [],
+ "between": [],
+ "totalBlank": 0,
+ "maxGap": null,
+ "counts": {
+  "sections": 0,
+  "gapsOver24": 0
+ }
+}

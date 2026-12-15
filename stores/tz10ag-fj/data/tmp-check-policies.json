@@ -1,0 +1,30 @@
+{
+  "fetchedAt": "2026-11-27T21:25:52.534Z",
+  "refundPolicy": {
+    "len": 5705,
+    "sha256": "d03943198e97eef185ec3d47e7fd9ea14bbb85ecd7c1786f258802d8253c32a7",
+    "has30": 2,
+    "has14": 2,
+    "has10bd": 1,
+    "has57": 2,
+    "has35": 3,
+    "hasVoluntary": 2
+  },
+  "returnPage": {
+    "title": "Return Policy",
+    "len": 5705,
+    "sha256": "d03943198e97eef185ec3d47e7fd9ea14bbb85ecd7c1786f258802d8253c32a7",
+    "has30": 2,
+    "has14": 2,
+    "has10bd": 1,
+    "has57": 2,
+    "has35": 3,
+    "hasVoluntary": 2
+  },
+  "policyTypes": [
+    "PRIVACY_POLICY",
+    "REFUND_POLICY",
+    "SHIPPING_POLICY",
+    "TERMS_OF_SERVICE"
+  ]
+}

@@ -1,0 +1,114 @@
+[
+  {
+    "pair": "1m+1m",
+    "subtotal": "42.0",
+    "total": "42.0",
+    "currency": "EUR",
+    "lines": [
+      {
+        "v": "1 Metres (S)",
+        "qty": 2,
+        "unit": "29.99",
+        "line": "59.98",
+        "after": "42.0",
+        "disc": "17.98"
+      }
+    ]
+  },
+  {
+    "pair": "2m+2m",
+    "subtotal": "50.4",
+    "total": "50.4",
+    "currency": "EUR",
+    "lines": [
+      {
+        "v": "2 Metres (M)",
+        "qty": 2,
+        "unit": "35.99",
+        "line": "71.98",
+        "after": "50.4",
+        "disc": "21.58"
+      }
+    ]
+  },
+  {
+    "pair": "3m+3m",
+    "subtotal": "56.0",
+    "total": "56.0",
+    "currency": "EUR",
+    "lines": [
+      {
+        "v": "3 Metres (L)",
+        "qty": 2,
+        "unit": "39.99",
+        "line": "79.98",
+        "after": "56.0",
+        "disc": "23.98"
+      }
+    ]
+  },
+  {
+    "pair": "4m+4m",
+    "subtotal": "64.4",
+    "total": "64.4",
+    "currency": "EUR",
+    "lines": [
+      {
+        "v": "4 Metres (XL)",
+        "qty": 2,
+        "unit": "45.99",
+        "line": "91.98",
+        "after": "64.4",
+        "disc": "27.58"
+      }
+    ]
+  },
+  {
+    "pair": "2m+3m",
+    "subtotal": "53.2",
+    "total": "53.2",
+    "currency": "EUR",
+    "lines": [
+      {
+        "v": "3 Metres (L)",
+        "qty": 1,
+        "unit": "39.99",
+        "line": "39.99",
+        "after": "28.0",
+        "disc": "11.99"
+      },
+      {
+        "v": "2 Metres (M)",
+        "qty": 1,
+        "unit": "35.99",
+        "line": "35.99",
+        "after": "25.2",
+        "disc": "10.79"
+      }
+    ]
+  },
+  {
+    "pair": "1m+4m",
+    "subtotal": "53.2",
+    "total": "53.2",
+    "currency": "EUR",
+    "lines": [
+      {
+        "v": "4 Metres (XL)",
+        "qty": 1,
+        "unit": "45.99",
+        "line": "45.99",
+        "after": "32.2",
+        "disc": "13.79"
+      },
+      {
+        "v": "1 Metres (S)",
+        "qty": 1,
+        "unit": "29.99",
+        "line": "29.99",
+        "after": "21.0",
+        "disc": "8.99"
+      }
+    ]
+  }
+]

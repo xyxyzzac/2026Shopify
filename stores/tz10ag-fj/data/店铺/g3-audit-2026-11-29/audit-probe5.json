@@ -1,0 +1,50 @@
+{
+ "titles": [
+  {
+   "handle": "merryglow-christmas-sky-projector-220307684601",
+   "title": "Glomyx™️ Christmas Sky Projector"
+  },
+  {
+   "handle": "glomyx-motor-scent",
+   "title": "Glomyx™Motor-Scent"
+  }
+ ],
+ "wcCustomLiquidBlocks": [
+  {
+   "id": "custom_liquid_b6cTB9",
+   "hasViewers": true,
+   "hasAdding": true,
+   "hasSold": false
+  },
+  {
+   "id": "custom_liquid_JCkTRG",
+   "hasViewers": false,
+   "hasAdding": true,
+   "hasSold": true
+  },
+  {
+   "id": "custom_liquid_M84j8r",
+   "hasViewers": false,
+   "hasAdding": false,
+   "hasSold": true
+  },
+  {
+   "id": "custom_liquid_WpKrUN",
+   "hasViewers": false,
+   "hasAdding": false,
+   "hasSold": false
+  },
+  {
+   "id": "custom_liquid_Fq6rGT",
+   "hasViewers": false,
+   "hasAdding": false,
+   "hasSold": false
+  },
+  {
+   "id": "custom_liquid_returnsBadge",
+   "hasViewers": false,
+   "hasAdding": false,
+   "hasSold": false
+  }
+ ]
+}

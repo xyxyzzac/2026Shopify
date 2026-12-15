@@ -1,0 +1,43 @@
+{
+  "id": "gid://shopify/Product/15581384867928",
+  "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+  "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+  "status": "ACTIVE",
+  "onlineStoreUrl": "https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera",
+  "templateSuffix": null,
+  "variants": {
+    "nodes": [
+      {
+        "id": "gid://shopify/ProductVariant/68351697387608",
+        "title": "Black",
+        "price": "36.90",
+        "compareAtPrice": "139.90",
+        "sku": null
+      },
+      {
+        "id": "gid://shopify/ProductVariant/68351699779672",
+        "title": "Pink",
+        "price": "36.90",
+        "compareAtPrice": "139.90",
+        "sku": null
+      },
+      {
+        "id": "gid://shopify/ProductVariant/68351699812440",
+        "title": "White",
+        "price": "36.90",
+        "compareAtPrice": "139.90",
+        "sku": null
+      }
+    ]
+  },
+  "priceRangeV2": {
+    "minVariantPrice": {
+      "amount": "36.9",
+      "currencyCode": "EUR"
+    },
+    "maxVariantPrice": {
+      "amount": "36.9",
+      "currencyCode": "EUR"
+    }
+  }
+}

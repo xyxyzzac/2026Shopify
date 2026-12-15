@@ -1,0 +1,137 @@
+{
+  "at": "2026-11-15T16:47:12.470Z",
+  "profiles": [
+    {
+      "profile": {
+        "id": "gid://shopify/DeliveryProfile/116452196585",
+        "name": "General profile",
+        "default": true,
+        "zoneCountryCount": 31
+      },
+      "zones": [
+        {
+          "locationGroup": "gid://shopify/DeliveryLocationGroup/117920563433",
+          "zoneId": "gid://shopify/DeliveryZone/514957082857",
+          "zoneName": "Domestic",
+          "countries": [
+            "SG"
+          ],
+          "countryNames": [
+            "Singapore"
+          ],
+          "restOfWorld": false,
+          "methodDefinitions": [
+            {
+              "name": "Standard",
+              "active": true
+            },
+            {
+              "name": "Standard",
+              "active": true
+            },
+            {
+              "name": "Express",
+              "active": true
+            }
+          ],
+          "methodCount": 0
+        },
+        {
+          "locationGroup": "gid://shopify/DeliveryLocationGroup/117920563433",
+          "zoneId": "gid://shopify/DeliveryZone/515371008233",
+          "zoneName": "International",
+          "countries": [
+            "US",
+            "AT",
+            "BE",
+            "BG",
+            "CA",
+            "CY",
+            "CZ",
+            "DE",
+            "DK",
+            "EE",
+            "ES",
+            "FI",
+            "FR",
+            "GB",
+            "GR",
+            "HR",
+            "HU",
+            "IE",
+            "IT",
+            "LT",
+            "LU",
+            "LV",
+            "MT",
+            "NL",
+            "PL",
+            "PT",
+            "RO",
+            "SE",
+            "SI",
+            "SK"
+          ],
+          "countryNames": [
+            "United States",
+            "Austria",
+            "Belgium",
+            "Bulgaria",
+            "Canada",
+            "Cyprus",
+            "Czech Republic",
+            "Germany",
+            "Denmark",
+            "Estonia",
+            "Spain",
+            "Finland",
+            "France",
+            "United Kingdom",
+            "Greece",
+            "Croatia",
+            "Hungary",
+            "Ireland",
+            "Italy",
+            "Lithuania",
+            "Luxembourg",
+            "Latvia",
+            "Malta",
+            "Netherlands",
+            "Poland",
+            "Portugal",
+            "Romania",
+            "Sweden",
+            "Slovenia",
+            "Slovakia"
+          ],
+          "restOfWorld": false,
+          "methodDefinitions": [
+            {
+              "name": "Standard",
+              "active": true
+            },
+            {
+              "name": "Express",
+              "active": true
+            },
+            {
+              "name": "Standard",
+              "active": true
+            }
+          ],
+          "methodCount": 0
+        }
+      ]
+    }
+  ],
+  "zoneSummary": [
+    {
+      "profileId": "gid://shopify/DeliveryProfile/116452196585",
+      "profileName": "General profile",
+      "default": true,
+      "zoneCountryCountFromAPI": 31,
+      "zones": 2,
+      "uniqueCountries": 31
+    }
+  ]
+}

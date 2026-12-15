@@ -1,0 +1,35 @@
+[
+ {
+  "name": "brightmas",
+  "status": 200,
+  "chars": 18232,
+  "variantSoldOut": 0,
+  "i18nError": 0,
+  "addToCart": 2,
+  "shipLine": 2,
+  "freeQual": 1,
+  "priceEuro": 34
+ },
+ {
+  "name": "camera",
+  "status": 200,
+  "chars": 15522,
+  "variantSoldOut": 0,
+  "i18nError": 0,
+  "addToCart": 2,
+  "shipLine": 1,
+  "freeQual": 1,
+  "priceEuro": 38
+ },
+ {
+  "name": "christmas",
+  "status": 200,
+  "chars": 15065,
+  "variantSoldOut": 0,
+  "i18nError": 0,
+  "addToCart": 2,
+  "shipLine": 1,
+  "freeQual": 1,
+  "priceEuro": 33
+ }
+]

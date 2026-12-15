@@ -1,0 +1,162 @@
+{
+ "scannedAt": "2026-11-29T17:38:49.543Z",
+ "rows": [
+  {
+   "store": "glomyx",
+   "url": "glomyx.com/policies/privacy-policy",
+   "status": 200,
+   "bytes": 175362,
+   "datedHits": 1,
+   "samples": [
+    "Last updated: November 15, 2026"
+   ],
+   "legalSentence": 3
+  },
+  {
+   "store": "glomyx",
+   "url": "glomyx.com/policies/refund-policy",
+   "status": 200,
+   "bytes": 164269,
+   "datedHits": 0,
+   "samples": [],
+   "legalSentence": 0
+  },
+  {
+   "store": "glomyx",
+   "url": "glomyx.com/policies/shipping-policy",
+   "status": 200,
+   "bytes": 161409,
+   "datedHits": 0,
+   "samples": [],
+   "legalSentence": 0
+  },
+  {
+   "store": "glomyx",
+   "url": "glomyx.com/policies/terms-of-service",
+   "status": 200,
+   "bytes": 161278,
+   "datedHits": 0,
+   "samples": [],
+   "legalSentence": 0
+  },
+  {
+   "store": "glomyx",
+   "url": "glomyx.com/pages/privacy-policy",
+   "status": 200,
+   "bytes": 162192,
+   "datedHits": 0,
+   "samples": [],
+   "legalSentence": 0
+  },
+  {
+   "store": "glomyx",
+   "url": "glomyx.com/pages/return-policy",
+   "status": 200,
+   "bytes": 163078,
+   "datedHits": 0,
+   "samples": [],
+   "legalSentence": 0
+  },
+  {
+   "store": "glomyx",
+   "url": "glomyx.com/pages/shipping-delivery",
+   "status": 200,
+   "bytes": 161224,
+   "datedHits": 0,
+   "samples": [],
+   "legalSentence": 0
+  },
+  {
+   "store": "glomyx",
+   "url": "glomyx.com/pages/terms-of-service",
+   "status": 200,
+   "bytes": 161756,
+   "datedHits": 0,
+   "samples": [],
+   "legalSentence": 0
+  },
+  {
+   "store": "glomyx",
+   "url": "glomyx.com/pages/intellectual-property-rights",
+   "status": 200,
+   "bytes": 162481,
+   "datedHits": 0,
+   "samples": [],
+   "legalSentence": 0
+  },
+  {
+   "store": "wardrobeclear",
+   "url": "wardrobeclear.com/policies/privacy-policy",
+   "status": 200,
+   "bytes": 176941,
+   "datedHits": 1,
+   "samples": [
+    "Last updated: November 9, 2026"
+   ],
+   "legalSentence": 3
+  },
+  {
+   "store": "wardrobeclear",
+   "url": "wardrobeclear.com/policies/refund-policy",
+   "status": 200,
+   "bytes": 162358,
+   "datedHits": 0,
+   "samples": [],
+   "legalSentence": 0
+  },
+  {
+   "store": "wardrobeclear",
+   "url": "wardrobeclear.com/policies/shipping-policy",
+   "status": 200,
+   "bytes": 162702,
+   "datedHits": 0,
+   "samples": [],
+   "legalSentence": 0
+  },
+  {
+   "store": "wardrobeclear",
+   "url": "wardrobeclear.com/policies/terms-of-service",
+   "status": 200,
+   "bytes": 165702,
+   "datedHits": 0,
+   "samples": [],
+   "legalSentence": 0
+  },
+  {
+   "store": "wardrobeclear",
+   "url": "wardrobeclear.com/pages/shipping-policy",
+   "status": 200,
+   "bytes": 163716,
+   "datedHits": 0,
+   "samples": [],
+   "legalSentence": 0
+  },
+  {
+   "store": "wardrobeclear",
+   "url": "wardrobeclear.com/pages/return-policy",
+   "status": 200,
+   "bytes": 163682,
+   "datedHits": 0,
+   "samples": [],
+   "legalSentence": 0
+  },
+  {
+   "store": "wardrobeclear",
+   "url": "wardrobeclear.com/pages/privacy-policy",
+   "status": 200,
+   "bytes": 164963,
+   "datedHits": 0,
+   "samples": [],
+   "legalSentence": 0
+  },
+  {
+   "store": "wardrobeclear",
+   "url": "wardrobeclear.com/pages/contact-us",
+   "status": 200,
+   "bytes": 161030,
+   "datedHits": 0,
+   "samples": [],
+   "legalSentence": 0
+  }
+ ]
+}

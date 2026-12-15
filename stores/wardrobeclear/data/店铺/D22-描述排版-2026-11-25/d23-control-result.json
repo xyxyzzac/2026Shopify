@@ -1,0 +1,19 @@
+{
+ "task": "D23 对照实验",
+ "theme": "190656872681",
+ "theme_name": "d22-pdp-media-fix-2026-11-25",
+ "role": "unpublished",
+ "layout_before": "thumbnail_left",
+ "layout_after": "one_media_size",
+ "put_status": 200,
+ "asset_size": 35279,
+ "asset_checksum": "21ac80fd8fd5fc8376485616ae3b8cb7",
+ "block_static": true,
+ "block_order": ["group_product_rjwCiM"],
+ "image_ratio": "adapt_image",
+ "image_size": true,
+ "pr_media_width_line": "25: --pr-media-width: {{ section.settings.media_width | default: 50 }}%; --section-pt:{{ section.settings.padding_top }}px; --section-pb:{{ section.settings.padding_bottom }}px; --section-prate:{{ section.settings.padding_rate }};",
+ "liquid_total_lines": 256,
+ "note": "main-product.liquid 现为 256 行（我上轮交付时 249 行）：第 1-7 行是 CEO 加的 <style>{align-self:start}</style>，宽度变量从 :18 移到 :25，default: 50 仍在；我未改动这部分。",
+ "main_theme_untouched": "190232166633"
+}

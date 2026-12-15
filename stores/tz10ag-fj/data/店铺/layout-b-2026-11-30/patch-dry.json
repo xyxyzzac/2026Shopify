@@ -1,0 +1,39 @@
+{
+ "cssPath": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\tz10ag-fj\\data\\店铺\\layout-b-2026-11-30\\ops-layout-b.css",
+ "cssChars": 1688,
+ "insertLine": "{{ 'ops-layout-b.css' | asset_url | stylesheet_tag }}",
+ "stores": {
+  "gm": {
+   "themeId": "gid://shopify/OnlineStoreTheme/189095772248",
+   "before": {
+    "apiSize": "6156",
+    "chars": 6117,
+    "headClose": 1,
+    "alreadyHasLink": false
+   },
+   "after": {
+    "chars": 6173,
+    "delta": 56,
+    "linkCount": 1
+   },
+   "ok": true,
+   "preview": null
+  },
+  "wc": {
+   "themeId": "gid://shopify/OnlineStoreTheme/190777622761",
+   "before": {
+    "apiSize": "4422",
+    "chars": 4422,
+    "headClose": 1,
+    "alreadyHasLink": false
+   },
+   "after": {
+    "chars": 4478,
+    "delta": 56,
+    "linkCount": 1
+   },
+   "ok": true,
+   "preview": null
+  }
+ }
+}

@@ -1,0 +1,53 @@
+﻿{
+ "/products/glomyx-4k-64mp-flip-screen-digital-camera.js": {
+  "status": 200,
+  "headers": {
+   "cdn-cache-control": "no-cache, no-store",
+   "cf-cache-status": "DYNAMIC",
+   "content-language": "en-AT",
+   "date": "Fri, 27 Nov 2026 17:12:57 GMT",
+   "etag": "\"sfr:computation:v2:52c7c5ab882bd3e6114a2ea9a2ec20ac673eeaf9bd45fb0e9eea0c38dbff566a\"",
+   "server": "cloudflare",
+   "server-timing": "processing;dur=30, db;dur=25, asn;desc=\"40564\", edge;desc=\"LAX\", country;desc=\"US\", servedBy;desc=\"3895\", requestID;desc=\"dd3fdbc3-ee31-4021-bbd1-d23b8f71a44d-1795799577\", _y;desc=\"16840a63-6d94-4a64-9c37-15549974d61e\", _s;desc=\"d84c5171-cb38-4ef7-9bac-d0fa6148d2de\", _cmp;desc=\"3.AMPS_US_f_f_*l3zXrliTR2UNhT26EigYA_%7B%7D\", _ye;desc=\"1827357177\", _se;desc=\"1795801377\", compressionLevel;desc=\"5\"",
+   "vary": "Accept, accept-encoding",
+   "x-content-type-options": "nosniff",
+   "x-dc": "gcp-us-west1,gcp-us-west1,gcp-us-west1",
+   "x-download-options": "noopen",
+   "x-frame-options": "DENY",
+   "x-permitted-cross-domain-policies": "none",
+   "x-request-id": "dd3fdbc3-ee31-4021-bbd1-d23b8f71a44d-1795799577",
+   "x-xss-protection": "1; mode=block"
+  },
+  "body": {
+   "compare_at_price": null,
+   "price": 3690,
+   "firstVariant": [
+    3690,
+    null
+   ]
+  }
+ },
+ "/products/glomyx-4k-64mp-flip-screen-digital-camera.json": {
+  "status": 200,
+  "headers": {
+   "cdn-cache-control": "no-cache, no-store",
+   "cf-cache-status": "DYNAMIC",
+   "content-language": "en-AT",
+   "date": "Fri, 27 Nov 2026 17:12:59 GMT",
+   "etag": "\"sfr:computation:v2:8863dc0050cf63e595c067236a1bb06993002a817230fb1100d914e3da92cf15\"",
+   "server": "cloudflare",
+   "server-timing": "processing;dur=64, db;dur=57, asn;desc=\"40564\", edge;desc=\"LAX\", country;desc=\"US\", servedBy;desc=\"nkm7\", requestID;desc=\"290633dd-df2c-4232-8c91-6183e414cdb4-1795799579\", _y;desc=\"16840a63-6d94-4a64-9c37-15549974d61e\", _s;desc=\"d84c5171-cb38-4ef7-9bac-d0fa6148d2de\", _cmp;desc=\"3.AMPS_US_f_f_*l3zXrliTR2UNhT26EigYA_%7B%7D\", _ye;desc=\"1827357179\", _se;desc=\"1795801379\", compressionLevel;desc=\"5\", compressionTime;dur=0.387",
+   "vary": "Accept, accept-encoding",
+   "x-content-type-options": "nosniff",
+   "x-dc": "gcp-us-west1,gcp-us-west1,gcp-us-west1",
+   "x-download-options": "noopen",
+   "x-frame-options": "DENY",
+   "x-permitted-cross-domain-policies": "none",
+   "x-request-id": "290633dd-df2c-4232-8c91-6183e414cdb4-1795799579",
+   "x-xss-protection": "1; mode=block"
+  },
+  "body": {
+   "firstVariant": null
+  }
+ }
+}

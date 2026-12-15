@@ -1,0 +1,57 @@
+{
+ "readAt": "2026-11-27T20:49:13.741Z",
+ "MAIN": {
+  "id": "gid://shopify/OnlineStoreTheme/189062381656",
+  "name": "pdp-1to1-v3-2026-11-28"
+ },
+ "brightmas": {
+  "suffix": "1to1",
+  "updatedAt": "2026-11-27T20:45:24Z",
+  "chars": 17495,
+  "within3": 1,
+  "nine13": 1,
+  "tenTo17": 0,
+  "within2": 0,
+  "upTo7": 0,
+  "threePhrases": [
+   1,
+   1,
+   1
+  ],
+  "imgs": 8,
+  "myshopline": 0
+ },
+ "camera": {
+  "suffix": "1to1-cam",
+  "updatedAt": "2026-11-27T20:41:51Z",
+  "chars": 5978,
+  "buvoraq": 0,
+  "myshopline": 0,
+  "imgs": 5,
+  "hasShipHeading": 0,
+  "hasSecure": 1
+ },
+ "camTemplate": {
+  "size": "10761",
+  "updatedAt": "2026-11-27T20:46:00Z",
+  "order": [
+   "product_title_JjxmKw",
+   "custom_liquid_priceLine",
+   "custom_liquid_trust3",
+   "product_variant_picker_RJxUVf",
+   "quantity_selector_6zJAfX",
+   "product_buy_button_9gRLMx",
+   "custom_liquid_promoBar",
+   "custom_liquid_details"
+  ],
+  "within3": 1,
+  "nine13": 1,
+  "five7": 1,
+  "refund10": 1,
+  "tenTo17": 0,
+  "within2": 0,
+  "upTo7": 0,
+  "details": 2,
+  "freeShip": true
+ }
+}

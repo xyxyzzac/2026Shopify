@@ -1,0 +1,101 @@
+1: Terms of service
+2: – glomyx
+3: Austria Belgium Bulgaria Croatia Cyprus Czechia Denmark Estonia Finland France Germany Greece Hungary Ireland Italy Latvia Lithuania Luxembourg Malta Netherlands Poland Portugal Romania Slovakia Slovenia Spain Sweden United Kingdom
+4: EUR
+5: Free shipping on orders over €29
+6: Home
+7: HOT SALE
+8: 0
+9: 0
+10: Wishlist
+11: Search
+12: Login
+13: EUR
+14: Mix and Match
+15: Home
+16: Terms of service
+17: Terms of service
+18: Last updated: 10 November 2026
+19: These Terms of Service govern your access to and use of the Glomyx website and your purchases from us. By placing an order, you agree to these terms.
+20: 1. About us
+21: Glomyx is operated by Phonixtech Co., Limited. Company information is provided at the end of these terms.
+22: 2. Orders, prices and payment
+23: All prices are shown in EUR (€) and include applicable taxes unless stated otherwise. We reserve the right to refuse or cancel an order in case of pricing errors, suspected fraud or unavailability. Payment is processed by our payment provider.
+24: 3. Shipping and delivery
+25: Shipping costs, destinations and estimated delivery times are set out on our Shipping & Delivery page.
+26: 4. Returns and refunds
+27: Our Return Policy explains your rights, including the 14-day right of withdrawal for EU consumers.
+28: 5. Privacy
+29: Our Privacy Policy explains how we collect, use and protect your personal data.
+30: 6. Limitation of liability
+31: To the maximum extent permitted by law, Glomyx is not liable for indirect or consequential losses. Nothing in these terms limits your statutory rights.
+32: 7. Governing law
+33: These terms are governed by the laws applicable to the seller. EU consumers benefit from mandatory consumer-protection rules of their country of residence.
+34: 8. Changes to these terms
+35: We may update these terms from time to time. The version published on this page applies to your order.
+36: INTELLECTUAL PROPERTY RIGHTS
+37: All content published on this website — including but not limited to text, images, logos, product photographs, page layouts and software — is the property of Phonixtech Co., Limited or its licensors and is protected by applicable copyright, trademark and intellectual property laws.
+38: You may not reproduce, distribute, modify, publicly display, or create derivative works from any part of this website without our prior written permission. Any unauthorised use may result in civil and/or criminal liability.
+39: Trademarks, service marks and trade names appearing on this site that are not owned by us are the property of their respective owners. For our full Intellectual Property Rights policy, see this page .
+40: Contact: support@glomyx.com
+41: Company Information
+42: Phonixtech Co., Limited
+43: RM509, 5/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong
+44: If you have any questions or require further assistance, please contact us:
+45: Mon – Fri : 09:00 AM-18:00 PM
+46: Weekend : 09:00 AM-17:00 PM
+47: Email Us：support@glomyx.com
+48: INFO
+49: ABOUT US
+50: CONTACT US
+51: Privacy Policy
+52: Return Policy
+53: SHIPPING & DELIVERY
+54: Terms & Conditions
+55: Intellectual Property Rights
+56: Sign Up for Email
+57: Sign up for festive lighting ideas, new arrivals and seasonal offers — straight to your inbox.
+58: Subscribe
+59: EUR
+60: © 2026 Glomyx. All rights reserved. Powered by Shopify.
+61: Phonixtech Co., Limited · Terms of Service
+62: Terms of service
+63: Skip to content
+64: Shopping cart
+65: Your cart is empty
+66: You may check out all the available products and buy some in the shop
+67: Return to shop
+68: Shop
+69: 0
+70: Wishlist
+71: 0
+72: Cart
+73: Account
+74: Search
+75: Compare Products
+76: Compare
+77: Clear All
+78: Choosing a selection results in a full page refresh.
+79: Opens in a new tab.
+80: Opens external website.
+81: Opens external website in a new window.
+82: Search our site
+83: Reset your password
+84: We will send you an email to reset your password
+85: Email *
+86: Cancel
+87: Reset password
+88: Log in
+89: Email *
+90: Password *
+91: Forgot your password?
+92: Log in
+93: New customer? Create your account
+94: Register
+95: First name
+96: Last name
+97: Email *
+98: Password *
+99: Register
+100: Already have an account? Log in here
+101: English

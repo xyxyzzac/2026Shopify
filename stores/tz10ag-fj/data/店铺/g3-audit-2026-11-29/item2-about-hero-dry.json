@@ -1,0 +1,56 @@
+{
+  "mode": "dry",
+  "generatedAt": "2026-11-29T15:34:19.194Z",
+  "template": "templates/page.about-us-hero.json",
+  "page": "gid://shopify/Page/167995179096",
+  "images": [
+    {
+      "key": "desktop",
+      "status": "missing-would-upload",
+      "local": "stores/tz10ag-fj/素材/产出/about-2026-11-29/deliver/about-hero-desktop-2400x1350.jpg",
+      "bytes": 344905
+    },
+    {
+      "key": "mobile",
+      "status": "missing-would-upload",
+      "local": "stores/tz10ag-fj/素材/产出/about-2026-11-29/deliver/about-hero-mobile-1200x1500.jpg",
+      "bytes": 224225
+    }
+  ],
+  "templateBuild": {
+    "builtPath": "stores\\tz10ag-fj\\data\\店铺\\g3-audit-2026-11-29\\a9-template\\page.about-us-hero.json",
+    "chars": 1621,
+    "orderBefore": [
+      "heading",
+      "main"
+    ],
+    "orderAfter": [
+      "hero_about",
+      "heading",
+      "main"
+    ],
+    "sectionCountBefore": 2,
+    "sectionCountAfter": 3,
+    "preservedSections": [
+      {
+        "id": "heading",
+        "type": "main-heading",
+        "same": true
+      },
+      {
+        "id": "main",
+        "type": "main-page",
+        "same": true
+      }
+    ],
+    "heroHasHeadingBlock": false
+  },
+  "pageBind": {},
+  "live": {},
+  "pageBefore": {
+    "id": "gid://shopify/Page/167995179096",
+    "handle": "about-us",
+    "title": "ABOUT US",
+    "templateSuffix": "page"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "at": "2026-11-28T11:18:39.256Z",
+  "key": "assets/hdt-product-card.scss.css",
+  "blockChars": 1192,
+  "targets": [
+    {
+      "theme": "gmxRed",
+      "id": 189088039000,
+      "base": 189067198552,
+      "store": "glomyx",
+      "color": "red",
+      "before": {
+        "status": 200,
+        "chars": 57568,
+        "sha8": "bc3e41e4",
+        "marker": 1
+      },
+      "skipped": "already applied"
+    },
+    {
+      "theme": "gmxOrange",
+      "id": 189088202840,
+      "base": 189088039000,
+      "store": "glomyx",
+      "color": "orange",
+      "before": {
+        "status": 200,
+        "chars": 57568,
+        "sha8": "bc3e41e4",
+        "marker": 1
+      },
+      "skipped": "already applied"
+    },
+    {
+      "theme": "wcRed",
+      "id": 190777622761,
+      "base": 190755537129,
+      "store": "wc",
+      "color": "red",
+      "before": {
+        "status": 200,
+        "chars": 57568,
+        "sha8": "bc3e41e4",
+        "marker": 1
+      },
+      "skipped": "already applied"
+    },
+    {
+      "theme": "wcOrange",
+      "id": 190777721065,
+      "base": 190777622761,
+      "store": "wc",
+      "color": "orange",
+      "before": {
+        "status": 200,
+        "chars": 57568,
+        "sha8": "bc3e41e4",
+        "marker": 1
+      },
+      "skipped": "already applied"
+    }
+  ]
+}

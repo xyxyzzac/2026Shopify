@@ -1,0 +1,199 @@
+{
+  "recentProducts": [
+    {
+      "handle": "christmas",
+      "suffix": "christmas",
+      "updatedAt": "2026-11-27T22:47:05Z",
+      "descLen": 8735,
+      "v": [
+        {
+          "price": "45.00",
+          "compareAtPrice": "0.00"
+        },
+        {
+          "price": "39.99",
+          "compareAtPrice": "0.00"
+        }
+      ]
+    },
+    {
+      "handle": "brightmas-smart-balcony-lights",
+      "suffix": "1to1",
+      "updatedAt": "2026-11-27T21:16:15Z",
+      "descLen": 20265,
+      "v": [
+        {
+          "price": "29.99",
+          "compareAtPrice": "159.99"
+        },
+        {
+          "price": "34.99",
+          "compareAtPrice": null
+        }
+      ]
+    },
+    {
+      "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+      "suffix": "1to1-cam",
+      "updatedAt": "2026-11-27T20:41:51Z",
+      "descLen": 5978,
+      "v": [
+        {
+          "price": "36.90",
+          "compareAtPrice": "139.90"
+        },
+        {
+          "price": "36.90",
+          "compareAtPrice": "139.90"
+        }
+      ]
+    },
+    {
+      "handle": "glomyx-motor-scent",
+      "suffix": "1to1",
+      "updatedAt": "2026-11-27T18:51:57Z",
+      "descLen": 31562,
+      "v": [
+        {
+          "price": "29.99",
+          "compareAtPrice": null
+        },
+        {
+          "price": "29.99",
+          "compareAtPrice": null
+        }
+      ]
+    },
+    {
+      "handle": "the-coldstart-supercar-humidifier-2",
+      "suffix": null,
+      "updatedAt": "2026-11-27T18:16:04Z",
+      "descLen": 11,
+      "v": [
+        {
+          "price": "29.99",
+          "compareAtPrice": "149.95"
+        },
+        {
+          "price": "29.99",
+          "compareAtPrice": "149.95"
+        }
+      ]
+    },
+    {
+      "handle": "motor-scent",
+      "suffix": null,
+      "updatedAt": "2026-11-27T18:16:03Z",
+      "descLen": 11,
+      "v": [
+        {
+          "price": "9.99",
+          "compareAtPrice": "49.95"
+        }
+      ]
+    },
+    {
+      "handle": "motor-scent-1-1",
+      "suffix": null,
+      "updatedAt": "2026-11-27T18:16:03Z",
+      "descLen": 11,
+      "v": [
+        {
+          "price": "29.99",
+          "compareAtPrice": "99.90"
+        },
+        {
+          "price": "29.99",
+          "compareAtPrice": "99.90"
+        }
+      ]
+    },
+    {
+      "handle": "jovrel-motor-scent-sport-model-mist-diffuser",
+      "suffix": null,
+      "updatedAt": "2026-11-27T18:16:02Z",
+      "descLen": 11,
+      "v": [
+        {
+          "price": "8.99",
+          "compareAtPrice": "0.00"
+        }
+      ]
+    },
+    {
+      "handle": "jovrel-e2-84-a2motor-scent-91698",
+      "suffix": null,
+      "updatedAt": "2026-11-27T18:16:01Z",
+      "descLen": 11,
+      "v": [
+        {
+          "price": "9.99",
+          "compareAtPrice": "49.95"
+        }
+      ]
+    },
+    {
+      "handle": "jovrel-e2-84-a2motor-scent-91698-1",
+      "suffix": null,
+      "updatedAt": "2026-11-27T18:16:01Z",
+      "descLen": 11,
+      "v": [
+        {
+          "price": "29.99",
+          "compareAtPrice": "99.90"
+        }
+      ]
+    },
+    {
+      "handle": "jovrel-e2-84-a2motor-scent-90174-1",
+      "suffix": null,
+      "updatedAt": "2026-11-27T18:16:00Z",
+      "descLen": 11,
+      "v": [
+        {
+          "price": "29.99",
+          "compareAtPrice": "99.90"
+        }
+      ]
+    },
+    {
+      "handle": "jovrel-e2-84-a2motor-scent-90174",
+      "suffix": null,
+      "updatedAt": "2026-11-27T18:15:59Z",
+      "descLen": 11,
+      "v": [
+        {
+          "price": "9.99",
+          "compareAtPrice": "49.95"
+        }
+      ]
+    }
+  ],
+  "christmasPromotionOrder": [
+    "brightmas-smart-balcony-lights",
+    "diy-led-pixel-curtain-lights",
+    "christmas",
+    "glowlume-lights",
+    "merryglow-christmas-sky-projector-220307684601",
+    "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+    "festilume-e2-84-a2-smart-animated-christmas-balcony-lights"
+  ],
+  "themeFiles": [
+    {
+      "filename": "templates/product.1to1.json",
+      "len": 8277,
+      "hasColor141414": true,
+      "only15": false,
+      "christmasSuffix": null,
+      "head": "/* * ------------------------------------------------------------ * IMPORTANT: The contents of this file are auto-gene"
+    },
+    {
+      "filename": "templates/product.christmas.json",
+      "len": 5833,
+      "hasColor141414": true,
+      "only15": true,
+      "christmasSuffix": null,
+      "head": "/* * ------------------------------------------------------------ * IMPORTANT: The contents of this file are auto-gene"
+    }
+  ]
+}

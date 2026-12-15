@@ -1,0 +1,134 @@
+{
+ "store": "glomyx",
+ "domain": "tz10ag-fj.myshopify.com",
+ "currency": "EUR",
+ "iana_timezone": "America/Los_Angeles",
+ "since": "2026-10-15",
+ "until": "2026-12-02",
+ "pulled_at": "2026-12-01T13:59:18.241Z",
+ "count": 7,
+ "orders": [
+  {
+   "id": 19045427642456,
+   "name": "#Glomyx21007",
+   "created_at": "2026-11-30T11:08:39-08:00",
+   "cancelled_at": null,
+   "cancel_reason": null,
+   "currency": "EUR",
+   "total_price": 39.99,
+   "current_total_price": 39.99,
+   "subtotal_price": 39.99,
+   "total_discounts": 0,
+   "financial_status": "paid",
+   "fulfillment_status": null,
+   "refunds": []
+  },
+  {
+   "id": 19044458758232,
+   "name": "#Glomyx21006",
+   "created_at": "2026-11-30T07:09:23-08:00",
+   "cancelled_at": null,
+   "cancel_reason": null,
+   "currency": "EUR",
+   "total_price": 36.9,
+   "current_total_price": 36.9,
+   "subtotal_price": 36.9,
+   "total_discounts": 0,
+   "financial_status": "paid",
+   "fulfillment_status": null,
+   "refunds": []
+  },
+  {
+   "id": 19041426145368,
+   "name": "#Glomyx21005",
+   "created_at": "2026-11-29T11:37:40-08:00",
+   "cancelled_at": null,
+   "cancel_reason": null,
+   "currency": "EUR",
+   "total_price": 36.99,
+   "current_total_price": 36.99,
+   "subtotal_price": 36.99,
+   "total_discounts": 0,
+   "financial_status": "paid",
+   "fulfillment_status": "fulfilled",
+   "refunds": []
+  },
+  {
+   "id": 19040173293656,
+   "name": "#Glomyx21004",
+   "created_at": "2026-11-29T05:28:35-08:00",
+   "cancelled_at": null,
+   "cancel_reason": null,
+   "currency": "EUR",
+   "total_price": 36.9,
+   "current_total_price": 36.9,
+   "subtotal_price": 36.9,
+   "total_discounts": 0,
+   "financial_status": "paid",
+   "fulfillment_status": "fulfilled",
+   "refunds": []
+  },
+  {
+   "id": 19037710254168,
+   "name": "#1003",
+   "created_at": "2026-11-28T11:22:08-08:00",
+   "cancelled_at": null,
+   "cancel_reason": null,
+   "currency": "EUR",
+   "total_price": 39.99,
+   "current_total_price": 39.99,
+   "subtotal_price": 39.99,
+   "total_discounts": 0,
+   "financial_status": "paid",
+   "fulfillment_status": "fulfilled",
+   "refunds": []
+  },
+  {
+   "id": 19037503127640,
+   "name": "#1002",
+   "created_at": "2026-11-28T10:28:16-08:00",
+   "cancelled_at": null,
+   "cancel_reason": null,
+   "currency": "EUR",
+   "total_price": 39.99,
+   "current_total_price": 39.99,
+   "subtotal_price": 39.99,
+   "total_discounts": 0,
+   "financial_status": "paid",
+   "fulfillment_status": "fulfilled",
+   "refunds": []
+  },
+  {
+   "id": 19036428861528,
+   "name": "#1001",
+   "created_at": "2026-11-28T05:31:54-08:00",
+   "cancelled_at": "2026-11-28T05:33:27-08:00",
+   "cancel_reason": "customer",
+   "currency": "EUR",
+   "total_price": 29.99,
+   "current_total_price": 0,
+   "subtotal_price": 29.99,
+   "total_discounts": 0,
+   "financial_status": "refunded",
+   "fulfillment_status": null,
+   "refunds": [
+    {
+     "id": 1121938669656,
+     "created_at": "2026-11-28T05:33:26-08:00",
+     "note": "订单已取消",
+     "transactions": [
+      {
+       "kind": "refund",
+       "status": "success",
+       "amount": 29.99,
+       "gateway": "Oceanpayment(Direct)",
+       "processed_at": "2026-11-28T05:33:26-08:00"
+      }
+     ],
+     "line_subtotal": 29.99,
+     "shipping": 0
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,77 @@
+{
+  "tpl": [
+    {
+      "file": "templates/product.1to1-cam.json",
+      "size": "11726",
+      "chars": 11724,
+      "three": 0,
+      "h48": 3,
+      "sha": "56ca9276e48b9c95"
+    },
+    {
+      "file": "templates/product.1to1-curtain.json",
+      "size": "9421",
+      "chars": 9419,
+      "three": 0,
+      "h48": 2,
+      "sha": "cb077c2e108302b8"
+    },
+    {
+      "file": "templates/product.1to1-glow.json",
+      "size": "9254",
+      "chars": 9252,
+      "three": 0,
+      "h48": 2,
+      "sha": "1cccbfff054d70bd"
+    },
+    {
+      "file": "templates/product.1to1-motor.json",
+      "size": "21121",
+      "chars": 21015,
+      "three": 0,
+      "h48": 2,
+      "sha": "f2bdf1bfd4f09572"
+    },
+    {
+      "file": "templates/product.1to1-proj.json",
+      "size": "8895",
+      "chars": 8893,
+      "three": 0,
+      "h48": 2,
+      "sha": "b32953349870b297"
+    },
+    {
+      "file": "templates/product.1to1-xmas.json",
+      "size": "9300",
+      "chars": 9298,
+      "three": 0,
+      "h48": 2,
+      "sha": "3d5f9018d01447cd"
+    },
+    {
+      "file": "templates/product.1to1.json",
+      "size": "9031",
+      "chars": 9029,
+      "three": 0,
+      "h48": 2,
+      "sha": "2308609c1fcbcd40"
+    },
+    {
+      "file": "templates/product.json",
+      "size": "29237",
+      "chars": 28920,
+      "three": 0,
+      "h48": 1,
+      "sha": "9777fc49fc789d63"
+    }
+  ],
+  "policies": {},
+  "returnPage": {
+    "id": "gid://shopify/Page/167995441240",
+    "handle": "return-policy",
+    "chars": 5705,
+    "three": 0,
+    "twoBiz": 1,
+    "sha": "d03943198e97eef1"
+  }
+}

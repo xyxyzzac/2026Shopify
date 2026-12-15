@@ -1,0 +1,39 @@
+{
+  "review_id": "review-01",
+  "product_handle": "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+  "product_id": "15454997283049",
+  "name": "Daniel R.",
+  "avatar": "stores/wardrobeclear/素材/产出/评论素材/2026-12-01/avatars/avatar-01.jpg",
+  "avatar_file": "avatars/avatar-01.jpg",
+  "avatar_source": {
+    "provider": "flickr",
+    "landing_url": "https://www.flickr.com/photos/37996646802@N01/7403767568",
+    "image_url": "https://live.staticflickr.com/5458/7403767568_0e006cabd9_b.jpg",
+    "creator": "cogdogblog",
+    "license": "CC0 1.0 (Public Domain Dedication)",
+    "attribution_required": false,
+    "model_release": "none"
+  },
+  "rating": 5,
+  "text": "I grabbed the four-pack before the cold set in and I'm surprised how soft the fabric is. Wide leg, no cling, and the drawstring waist sits right. I keep my phone in the side pocket on morning runs and it stays put. My wife claimed the rose red pair. Four pairs for under twenty, I'll take it.",
+  "word_count": 57,
+  "images": [
+    "stores/wardrobeclear/素材/产出/评论素材/2026-12-01/images/review-01.jpg"
+  ],
+  "images_file": [
+    "images/review-01.jpg"
+  ],
+  "image_source": {
+    "type": "product_gallery",
+    "position": 1,
+    "colors_shown": "black, navy, light gray and rose red"
+  },
+  "fact_basis": [
+    "一单 4 条 = 产品标题 (4-Pack) + 事实库 §0",
+    "ultra-soft / wide-leg / straight / drawstring / breathable / machine washable / pockets = 事实库 §5",
+    "polyester（本文未提材质，避免无据）",
+    "尺码 XXS–XXXXL 共 9 码 = 事实库 §1",
+    "颜色组合取自后台选项值 = 事实库 §3"
+  ],
+  "created": "2026-12-01"
+}

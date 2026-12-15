@@ -1,0 +1,36 @@
+{
+ "indexSize": "51760",
+ "sections": 16,
+ "order": [
+  "gmx_hero_banner_a",
+  "hero_image_ML3hHK",
+  "slideshow_tBCD9z",
+  "featured_product_UFcY8K",
+  "featured_collection_carousel_7FmHaD",
+  "featured_product_ERzfX9",
+  "collections_list_6fMjgT",
+  "lookbook_product_NmegqK",
+  "featured_collection_carousel_ViDM6V",
+  "gmx_catcards_a",
+  "featured_collection_carousel_FhgUeU",
+  "hero_image_wbxzqd",
+  "icon_box_dcE8bR",
+  "image_gallery_DkLwX7",
+  "lookbook_product_GpJwtr",
+  "17940435076320647f"
+ ],
+ "heroBannerSection": true,
+ "oldHeroDisabled": true,
+ "catsDisabled": true,
+ "catsBlocks": 6,
+ "catsUrls": [
+  "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-01-960x1226.jpg?v=1795821407",
+  "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-02-960x1226.jpg?v=1795821409",
+  "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-03-960x1226.jpg?v=1795821411",
+  "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-04-960x1226.jpg?v=1795821414",
+  "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-05-960x1226.jpg?v=1795821416",
+  "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-06-960x1226.jpg?v=1795821419"
+ ],
+ "heroFileBytes": "1496",
+ "catsFileBytes": "2919"
+}

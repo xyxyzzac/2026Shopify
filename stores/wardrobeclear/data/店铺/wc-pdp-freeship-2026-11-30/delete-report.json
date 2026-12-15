@@ -1,0 +1,98 @@
+{
+ "at": "2026-11-30T04:16:15.589Z",
+ "before": {
+  "chars": 36125,
+  "apiSize": "36557"
+ },
+ "backupPath": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\wardrobeclear\\data\\backup-2026-11-30\\templates__product.json",
+ "blockChars": 2803,
+ "beforeOrder": {
+  "group": [
+   "product_title_JjxmKw",
+   "custom_liquid_b6cTB9",
+   "custom_liquid_JCkTRG",
+   "custom_liquid_M84j8r",
+   "product_badges_3qxfaW",
+   "product_price_VhBaXe",
+   "product_countdown_kTqkaR",
+   "product_variant_picker_RJxUVf",
+   "quantity_selector_6zJAfX",
+   "custom_liquid_WpKrUN",
+   "product_buy_button_9gRLMx",
+   "custom_liquid_returnsBadge",
+   "custom_liquid_Fq6rGT",
+   "product_back_instock_qNYiT7",
+   "product_extra_link_n7Vykn",
+   "delivery_return_jwgTaG",
+   "product_trust_badge_V8a7Hy"
+  ],
+  "main": [
+   "group_product_rjwCiM"
+  ]
+ },
+ "afterCharsLocal": 32358,
+ "stillHasBlock": false,
+ "freeShippingHits": 0,
+ "afterOrder": {
+  "group": [
+   "product_title_JjxmKw",
+   "custom_liquid_b6cTB9",
+   "custom_liquid_JCkTRG",
+   "custom_liquid_M84j8r",
+   "product_badges_3qxfaW",
+   "product_price_VhBaXe",
+   "product_countdown_kTqkaR",
+   "product_variant_picker_RJxUVf",
+   "quantity_selector_6zJAfX",
+   "product_buy_button_9gRLMx",
+   "custom_liquid_returnsBadge",
+   "custom_liquid_Fq6rGT",
+   "product_back_instock_qNYiT7",
+   "product_extra_link_n7Vykn",
+   "delivery_return_jwgTaG",
+   "product_trust_badge_V8a7Hy"
+  ],
+  "main": [
+   "group_product_rjwCiM"
+  ]
+ },
+ "upsert": {
+  "upsertedThemeFiles": [
+   {
+    "filename": "templates/product.json",
+    "size": "32752"
+   }
+  ],
+  "userErrors": []
+ },
+ "readback": {
+  "chars": 32721,
+  "apiSize": "32752",
+  "blockHits": 0,
+  "freeShippingHits": 0,
+  "freeShippingContext": null
+ },
+ "readbackOrder": {
+  "group": [
+   "product_title_JjxmKw",
+   "custom_liquid_b6cTB9",
+   "custom_liquid_JCkTRG",
+   "custom_liquid_M84j8r",
+   "product_badges_3qxfaW",
+   "product_price_VhBaXe",
+   "product_countdown_kTqkaR",
+   "product_variant_picker_RJxUVf",
+   "quantity_selector_6zJAfX",
+   "product_buy_button_9gRLMx",
+   "custom_liquid_returnsBadge",
+   "custom_liquid_Fq6rGT",
+   "product_back_instock_qNYiT7",
+   "product_extra_link_n7Vykn",
+   "delivery_return_jwgTaG",
+   "product_trust_badge_V8a7Hy"
+  ],
+  "main": [
+   "group_product_rjwCiM"
+  ]
+ }
+}

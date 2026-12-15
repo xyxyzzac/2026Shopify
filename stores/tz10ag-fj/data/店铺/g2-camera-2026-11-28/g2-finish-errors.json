@@ -1,0 +1,18 @@
+{
+  "error": "GQL [{\"message\":\"ProductOptionUpdateInput isn't a defined input type (on $option)\",\"locations\":[{\"line\":1,\"column\":26}],\"path\":[\"mutation\"],\"extensions\":{\"code\":\"variableRequiresValidType\",\"typeName\":\"ProductOptionUpdateInput\",\"variableName\":\"option\"}},{\"message\":\"Field 'productOptionUpdate' is missing required arguments: productId\",\"locations\":[{\"line\":1,\"column\":63}],\"path\":[\"mutation\",\"productOptionUpdate\"],\"extensions\":{\"code\":\"missingRequiredArguments\",\"className\":\"Field\",\"name\":\"productOptionUpdate\",\"arguments\":\"productId\"}},{\"message\":\"Field 'productOptionUpdate' doesn't accept argument 'op",
+  "log": [
+    {
+      "step": "current option",
+      "ok": true,
+      "detail": {
+        "name": "Color",
+        "values": [
+          "Black"
+        ],
+        "variants": [
+          "Black"
+        ]
+      }
+    }
+  ]
+}

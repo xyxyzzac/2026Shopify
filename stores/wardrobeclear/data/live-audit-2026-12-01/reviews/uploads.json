@@ -1,0 +1,86 @@
+[
+ {
+  "name": "ops-rv-avatar-01.jpg",
+  "id": "gid://shopify/MediaImage/47134463328489",
+  "status": "READY",
+  "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/avatar-01.jpg?v=1796063028",
+  "bytes": 51360
+ },
+ {
+  "name": "ops-rv-photo-01.jpg",
+  "id": "gid://shopify/MediaImage/47134463885545",
+  "status": "READY",
+  "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/review-01.jpg?v=1796063034",
+  "bytes": 131739
+ },
+ {
+  "name": "ops-rv-avatar-02.jpg",
+  "id": "gid://shopify/MediaImage/47134464409833",
+  "status": "READY",
+  "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/avatar-02.jpg?v=1796063039",
+  "bytes": 47703
+ },
+ {
+  "name": "ops-rv-photo-02.jpg",
+  "id": "gid://shopify/MediaImage/47134464901353",
+  "status": "READY",
+  "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/review-02.jpg?v=1796063045",
+  "bytes": 71423
+ },
+ {
+  "name": "ops-rv-avatar-03.jpg",
+  "id": "gid://shopify/MediaImage/47134465294569",
+  "status": "READY",
+  "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/avatar-03.jpg?v=1796063050",
+  "bytes": 49746
+ },
+ {
+  "name": "ops-rv-photo-03.jpg",
+  "id": "gid://shopify/MediaImage/47134465327337",
+  "status": "READY",
+  "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/review-03.jpg?v=1796063056",
+  "bytes": 69292
+ },
+ {
+  "name": "ops-rv-avatar-04.jpg",
+  "id": "gid://shopify/MediaImage/47134465589481",
+  "status": "READY",
+  "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/avatar-04.jpg?v=1796063061",
+  "bytes": 30363
+ },
+ {
+  "name": "ops-rv-photo-04.jpg",
+  "id": "gid://shopify/MediaImage/47134466212073",
+  "status": "READY",
+  "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/review-04.jpg?v=1796063067",
+  "bytes": 76740
+ },
+ {
+  "name": "ops-rv-avatar-05.jpg",
+  "id": "gid://shopify/MediaImage/47134466834665",
+  "status": "READY",
+  "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/avatar-05.jpg?v=1796063072",
+  "bytes": 52948
+ },
+ {
+  "name": "ops-rv-photo-05.jpg",
+  "id": "gid://shopify/MediaImage/47134467195113",
+  "status": "READY",
+  "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/review-05.jpg?v=1796063078",
+  "bytes": 75919
+ },
+ {
+  "name": "ops-rv-avatar-06.jpg",
+  "id": "gid://shopify/MediaImage/47134467490025",
+  "status": "READY",
+  "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/avatar-06.jpg?v=1796063083",
+  "bytes": 24990
+ },
+ {
+  "name": "ops-rv-photo-06.jpg",
+  "id": "gid://shopify/MediaImage/47134467883241",
+  "status": "READY",
+  "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/review-06.jpg?v=1796063088",
+  "bytes": 67594
+ }
+]

@@ -1,0 +1,357 @@
+{
+  "at": "2026-11-28T11:18:52.998Z",
+  "blockChars": 1192,
+  "blockSha8": "74aad730",
+  "targets": [
+    {
+      "theme": "gmxRed",
+      "id": 189088039000,
+      "base": 189067198552,
+      "baseName": "gmxMain",
+      "store": "glomyx",
+      "color": "red",
+      "cardCss": {
+        "chars": 57568,
+        "sha8": "bc3e41e4",
+        "markerStart": 1,
+        "markerEnd": 1,
+        "endsWithBlock": true,
+        "ruleHits": {
+          "title14": 1,
+          "price16": 1,
+          "border": 1,
+          "hoverShadow": 1,
+          "infoPad": 1,
+          "gap6": 1,
+          "mobileGutter": 1
+        }
+      },
+      "settings": {
+        "chars": 18104,
+        "keys": 176,
+        "hd_fweight": 600,
+        "h3_size": 40,
+        "h3_size_mb": 20,
+        "h4_size": 32,
+        "h4_size_mb": 20,
+        "body_size": 15,
+        "body_size_md": 15,
+        "body_lh": 1.7,
+        "heading_spacing": -1,
+        "pr_card_radius": 12,
+        "pr_media_radius": 12,
+        "spacing_sections": 56,
+        "spacing_grid_horizontal": 24,
+        "spacing_grid_vertical": 24,
+        "accentColors": [
+          "#db1215"
+        ],
+        "salePrices": [
+          "#db1215"
+        ],
+        "texts": [
+          "#111111",
+          "#ffffff"
+        ],
+        "color_focus": "#d53a3d"
+      },
+      "templates": {
+        "templates/product.1to1.json": {
+          "chars": 8680,
+          "sha8": "bd69e6cd",
+          "show_price_variant_false": 1,
+          "show_price_variant_true": 0,
+          "returnsBadge": 2,
+          "thirtyDay": 2,
+          "freeShipBar": 0
+        },
+        "templates/product.1to1-cam.json": {
+          "chars": 11382,
+          "sha8": "ca22c050",
+          "show_price_variant_false": 1,
+          "show_price_variant_true": 0,
+          "returnsBadge": 2,
+          "thirtyDay": 2,
+          "freeShipBar": 0
+        },
+        "templates/product.christmas.json": {
+          "chars": 5993,
+          "sha8": "ceddb4a6",
+          "show_price_variant_false": 1,
+          "show_price_variant_true": 0,
+          "returnsBadge": 2,
+          "thirtyDay": 2,
+          "freeShipBar": 0
+        }
+      },
+      "diffVsBase": {
+        "assetsA": 467,
+        "assetsB": 467,
+        "missing": [],
+        "extra": [],
+        "changed": [
+          "assets/hdt-product-card.scss.css",
+          "config/settings_data.json"
+        ]
+      }
+    },
+    {
+      "theme": "gmxOrange",
+      "id": 189088202840,
+      "base": 189088039000,
+      "baseName": "gmxRed",
+      "store": "glomyx",
+      "color": "orange",
+      "cardCss": {
+        "chars": 57568,
+        "sha8": "bc3e41e4",
+        "markerStart": 1,
+        "markerEnd": 1,
+        "endsWithBlock": true,
+        "ruleHits": {
+          "title14": 1,
+          "price16": 1,
+          "border": 1,
+          "hoverShadow": 1,
+          "infoPad": 1,
+          "gap6": 1,
+          "mobileGutter": 1
+        }
+      },
+      "settings": {
+        "chars": 18104,
+        "keys": 176,
+        "hd_fweight": 600,
+        "h3_size": 40,
+        "h3_size_mb": 20,
+        "h4_size": 32,
+        "h4_size_mb": 20,
+        "body_size": 15,
+        "body_size_md": 15,
+        "body_lh": 1.7,
+        "heading_spacing": -1,
+        "pr_card_radius": 12,
+        "pr_media_radius": 12,
+        "spacing_sections": 56,
+        "spacing_grid_horizontal": 24,
+        "spacing_grid_vertical": 24,
+        "accentColors": [
+          "#C2410C"
+        ],
+        "salePrices": [
+          "#C2410C"
+        ],
+        "texts": [
+          "#111111",
+          "#ffffff"
+        ],
+        "color_focus": "#9A3412"
+      },
+      "templates": {
+        "templates/product.1to1.json": {
+          "chars": 8680,
+          "sha8": "bd69e6cd",
+          "show_price_variant_false": 1,
+          "show_price_variant_true": 0,
+          "returnsBadge": 2,
+          "thirtyDay": 2,
+          "freeShipBar": 0
+        },
+        "templates/product.1to1-cam.json": {
+          "chars": 11382,
+          "sha8": "ca22c050",
+          "show_price_variant_false": 1,
+          "show_price_variant_true": 0,
+          "returnsBadge": 2,
+          "thirtyDay": 2,
+          "freeShipBar": 0
+        },
+        "templates/product.christmas.json": {
+          "chars": 5993,
+          "sha8": "ceddb4a6",
+          "show_price_variant_false": 1,
+          "show_price_variant_true": 0,
+          "returnsBadge": 2,
+          "thirtyDay": 2,
+          "freeShipBar": 0
+        }
+      },
+      "diffVsBase": {
+        "assetsA": 467,
+        "assetsB": 467,
+        "missing": [],
+        "extra": [],
+        "changed": [
+          "config/settings_data.json"
+        ]
+      }
+    },
+    {
+      "theme": "wcRed",
+      "id": 190777622761,
+      "base": 190755537129,
+      "baseName": "wcMain",
+      "store": "wc",
+      "color": "red",
+      "cardCss": {
+        "chars": 57568,
+        "sha8": "bc3e41e4",
+        "markerStart": 1,
+        "markerEnd": 1,
+        "endsWithBlock": true,
+        "ruleHits": {
+          "title14": 1,
+          "price16": 1,
+          "border": 1,
+          "hoverShadow": 1,
+          "infoPad": 1,
+          "gap6": 1,
+          "mobileGutter": 1
+        }
+      },
+      "settings": {
+        "chars": 18263,
+        "keys": 177,
+        "hd_fweight": 600,
+        "h3_size": 40,
+        "h3_size_mb": 20,
+        "h4_size": 32,
+        "h4_size_mb": 20,
+        "body_size": 15,
+        "body_size_md": 15,
+        "body_lh": 1.7,
+        "heading_spacing": -1,
+        "pr_card_radius": 12,
+        "pr_media_radius": 12,
+        "spacing_sections": 56,
+        "spacing_grid_horizontal": 24,
+        "spacing_grid_vertical": 24,
+        "free_shipping_amount": 30,
+        "accentColors": [
+          "#db1215"
+        ],
+        "salePrices": [
+          "#db1215"
+        ],
+        "texts": [
+          "#111111",
+          "#ffffff"
+        ],
+        "color_focus": "#d53a3d"
+      },
+      "templates": {
+        "templates/product.json": {
+          "chars": 35769,
+          "sha8": "dfb0475b",
+          "show_price_variant_false": 0,
+          "show_price_variant_true": 1,
+          "returnsBadge": 2,
+          "thirtyDay": 1,
+          "freeShipBar": 2
+        },
+        "templates/index.json": {
+          "chars": 72138,
+          "sha8": "b7de3213",
+          "show_price_variant_false": 0,
+          "show_price_variant_true": 2,
+          "returnsBadge": 0,
+          "thirtyDay": 1,
+          "freeShipBar": 0
+        }
+      },
+      "diffVsBase": {
+        "assetsA": 458,
+        "assetsB": 458,
+        "missing": [],
+        "extra": [],
+        "changed": [
+          "assets/hdt-product-card.scss.css",
+          "config/settings_data.json"
+        ]
+      }
+    },
+    {
+      "theme": "wcOrange",
+      "id": 190777721065,
+      "base": 190777622761,
+      "baseName": "wcRed",
+      "store": "wc",
+      "color": "orange",
+      "cardCss": {
+        "chars": 57568,
+        "sha8": "bc3e41e4",
+        "markerStart": 1,
+        "markerEnd": 1,
+        "endsWithBlock": true,
+        "ruleHits": {
+          "title14": 1,
+          "price16": 1,
+          "border": 1,
+          "hoverShadow": 1,
+          "infoPad": 1,
+          "gap6": 1,
+          "mobileGutter": 1
+        }
+      },
+      "settings": {
+        "chars": 18263,
+        "keys": 177,
+        "hd_fweight": 600,
+        "h3_size": 40,
+        "h3_size_mb": 20,
+        "h4_size": 32,
+        "h4_size_mb": 20,
+        "body_size": 15,
+        "body_size_md": 15,
+        "body_lh": 1.7,
+        "heading_spacing": -1,
+        "pr_card_radius": 12,
+        "pr_media_radius": 12,
+        "spacing_sections": 56,
+        "spacing_grid_horizontal": 24,
+        "spacing_grid_vertical": 24,
+        "free_shipping_amount": 30,
+        "accentColors": [
+          "#C2410C"
+        ],
+        "salePrices": [
+          "#C2410C"
+        ],
+        "texts": [
+          "#111111",
+          "#ffffff"
+        ],
+        "color_focus": "#9A3412"
+      },
+      "templates": {
+        "templates/product.json": {
+          "chars": 35769,
+          "sha8": "dfb0475b",
+          "show_price_variant_false": 0,
+          "show_price_variant_true": 1,
+          "returnsBadge": 2,
+          "thirtyDay": 1,
+          "freeShipBar": 2
+        },
+        "templates/index.json": {
+          "chars": 72138,
+          "sha8": "b7de3213",
+          "show_price_variant_false": 0,
+          "show_price_variant_true": 2,
+          "returnsBadge": 0,
+          "thirtyDay": 1,
+          "freeShipBar": 0
+        }
+      },
+      "diffVsBase": {
+        "assetsA": 458,
+        "assetsB": 458,
+        "missing": [],
+        "extra": [],
+        "changed": [
+          "config/settings_data.json"
+        ]
+      }
+    }
+  ]
+}

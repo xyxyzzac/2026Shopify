@@ -1,0 +1,136 @@
+{
+  "measuredAt": "2026-11-14T19:19:52.614Z",
+  "pages": [
+    {
+      "url": "https://wardrobeclear.com/policies/shipping-policy",
+      "status": 200,
+      "location": null,
+      "bytes": 163519,
+      "lines": 114,
+      "hits": [
+        {
+          "line": 4,
+          "text": "Enjoy Free Express Shipping on orders over $30"
+        },
+        {
+          "line": 21,
+          "text": "WardrobeClear ships worldwide from our warehouse in China. Wherever you are, we aim to deliver your order with the same care — the exact list of destination countries available is shown at checkout."
+        },
+        {
+          "line": 22,
+          "text": "1. Worldwide Shipping"
+        },
+        {
+          "line": 23,
+          "text": "We ship worldwide. The exact list of available destination countries is shown at checkout."
+        }
+      ]
+    },
+    {
+      "url": "https://wardrobeclear.com/pages/shipping-policy",
+      "status": 200,
+      "location": null,
+      "bytes": 164756,
+      "lines": 110,
+      "hits": [
+        {
+          "line": 4,
+          "text": "Enjoy Free Express Shipping on orders over $30"
+        },
+        {
+          "line": 18,
+          "text": "WardrobeClear ships worldwide from our warehouse in China. Wherever you are, we aim to deliver your order with the same care — the exact list of destination countries available is shown at checkout."
+        },
+        {
+          "line": 19,
+          "text": "1. Worldwide Shipping"
+        },
+        {
+          "line": 20,
+          "text": "We ship worldwide. The exact list of available destination countries is shown at checkout."
+        }
+      ]
+    },
+    {
+      "url": "https://wardrobeclear.com/policies/refund-policy",
+      "status": 200,
+      "location": null,
+      "bytes": 163907,
+      "lines": 104,
+      "hits": [
+        {
+          "line": 4,
+          "text": "Enjoy Free Express Shipping on orders over $30"
+        }
+      ]
+    },
+    {
+      "url": "https://wardrobeclear.com/policies/terms-of-service",
+      "status": 200,
+      "location": null,
+      "bytes": 166080,
+      "lines": 116,
+      "hits": [
+        {
+          "line": 4,
+          "text": "Enjoy Free Express Shipping on orders over $30"
+        }
+      ]
+    },
+    {
+      "url": "https://wardrobeclear.com/policies/privacy-policy",
+      "status": 200,
+      "location": null,
+      "bytes": 178489,
+      "lines": 139,
+      "hits": [
+        {
+          "line": 4,
+          "text": "Enjoy Free Express Shipping on orders over $30"
+        },
+        {
+          "line": 79,
+          "text": "If we transfer your personal information out of the European Economic Area or the United Kingdom, we will rely on recognized transfer mechanisms like the European Commission's Standard Contractual Clauses, or any equivalent contracts issued by the relevant competent authority of the UK, as relevant, unless the data transfer is to a country that has been determined to provide an adequate level of p"
+        }
+      ]
+    },
+    {
+      "url": "https://wardrobeclear.com/pages/contact-us",
+      "status": 200,
+      "location": null,
+      "bytes": 162580,
+      "lines": 83,
+      "hits": [
+        {
+          "line": 4,
+          "text": "Enjoy Free Express Shipping on orders over $30"
+        }
+      ]
+    },
+    {
+      "url": "https://wardrobeclear.com/",
+      "status": 200,
+      "location": null,
+      "bytes": 231549,
+      "lines": 127,
+      "hits": [
+        {
+          "line": 3,
+          "text": "Enjoy Free Express Shipping on orders over $30"
+        },
+        {
+          "line": 18,
+          "text": "$25.60"
+        },
+        {
+          "line": 22,
+          "text": "$14.99"
+        },
+        {
+          "line": 46,
+          "text": "$14.99"
+        }
+      ]
+    }
+  ]
+}

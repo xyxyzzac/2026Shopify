@@ -1,0 +1,690 @@
+[
+  {
+    "id": "wc-home-m",
+    "url": "https://wardrobeclear.com/",
+    "w": 393,
+    "vw": 393,
+    "sw": 393,
+    "hscroll": false,
+    "items": [
+      {
+        "tag": "DIV",
+        "cls": "hdt-slider__slide hdt-announcement-bar__slide",
+        "right": 707,
+        "w": 346,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-announcement-bar__slider-content",
+        "right": 707,
+        "w": 346,
+        "pos": "static",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "P",
+        "cls": "hdt-announcement-bar__text  hdt-inline-block ",
+        "right": 700,
+        "w": 332,
+        "pos": "static",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-col hdt-snap-center",
+        "right": 750,
+        "w": 361,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-wrap hdt-flex hdt-align-center hdt-flex-c",
+        "right": 735,
+        "w": 331,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-icon_wrap hdt-reveal--offscreen",
+        "right": 585,
+        "w": 30,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "svg",
+        "cls": "[object SVGAnimatedString]",
+        "right": 585,
+        "w": 30,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "path",
+        "cls": "[object SVGAnimatedString]",
+        "right": 582,
+        "w": 26,
+        "pos": "static",
+        "clip": "clipped:svg.[object SVGAnimatedString]"
+      },
+      {
+        "tag": "path",
+        "cls": "[object SVGAnimatedString]",
+        "right": 579,
+        "w": 10,
+        "pos": "static",
+        "clip": "clipped:svg.[object SVGAnimatedString]"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-icons-content",
+        "right": 670,
+        "w": 200,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-text-warry hdt-rte hdt-s-text hdt-h_custo",
+        "right": 670,
+        "w": 200,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "P",
+        "cls": "",
+        "right": 670,
+        "w": 200,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-text-warry hdt-rte hdt-text-secondary hdt",
+        "right": 670,
+        "w": 200,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "P",
+        "cls": "",
+        "right": 670,
+        "w": 200,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      }
+    ],
+    "fixed": [
+      {
+        "tag": "HEADER",
+        "cls": "shopify-section shopify-section-group-header-",
+        "pos": "sticky",
+        "h": 79
+      },
+      {
+        "tag": "HDT-DRAWER",
+        "cls": "hdt-drawer hdt-drawer-not-header hdt-drawer-m",
+        "pos": "fixed",
+        "h": 0
+      },
+      {
+        "tag": "HDT-LOADING-BAR",
+        "cls": "hdt-loading-bar",
+        "pos": "fixed",
+        "h": 2
+      },
+      {
+        "tag": "HDT-CART-DRAWER",
+        "cls": "hdt-drawer hdt-mini-cart hdt-hidden hdt-right",
+        "pos": "fixed",
+        "h": 0
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-toolbar hdt-s-gradient hdt-toolbar-label-",
+        "pos": "fixed",
+        "h": 67
+      },
+      {
+        "tag": "HDT-DRAWER",
+        "cls": "hdt-drawer hdt-hidden hdt-bottom-0 hdt-left-0",
+        "pos": "fixed",
+        "h": 0
+      },
+      {
+        "tag": "HDT-PREDICTIVE-SEARCH",
+        "cls": "hdt-drawer with-slot-sticky hdt-drawer-search",
+        "pos": "fixed",
+        "h": 0
+      },
+      {
+        "tag": "HDT-MODAL",
+        "cls": "hdt-modal-customer hdt-modal hdt-hidden",
+        "pos": "fixed",
+        "h": 0
+      }
+    ]
+  },
+  {
+    "id": "wc-pdp-m",
+    "url": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+    "w": 393,
+    "vw": 393,
+    "sw": 393,
+    "hscroll": false,
+    "items": [
+      {
+        "tag": "DIV",
+        "cls": "hdt-slider__slide hdt-announcement-bar__slide",
+        "right": 707,
+        "w": 346,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-announcement-bar__slider-content",
+        "right": 707,
+        "w": 346,
+        "pos": "static",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "P",
+        "cls": "hdt-announcement-bar__text  hdt-inline-block ",
+        "right": 700,
+        "w": 332,
+        "pos": "static",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-slider__slide hdt-product__media-item",
+        "right": 741,
+        "w": 363,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-ratio hdt-product__media",
+        "right": 741,
+        "w": 363,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "right": 741,
+        "w": 363,
+        "pos": "absolute",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-slider__slide hdt-product__media-item",
+        "right": 1104,
+        "w": 363,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-ratio hdt-product__media",
+        "right": 1104,
+        "w": 363,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "right": 1104,
+        "w": 363,
+        "pos": "absolute",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-slider__slide hdt-product__media-item",
+        "right": 1467,
+        "w": 363,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-ratio hdt-product__media",
+        "right": 1467,
+        "w": 363,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "right": 1467,
+        "w": 363,
+        "pos": "absolute",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-slider__slide hdt-product__media-item",
+        "right": 1830,
+        "w": 363,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-ratio hdt-product__media",
+        "right": 1830,
+        "w": 363,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      }
+    ],
+    "fixed": [
+      {
+        "tag": "HEADER",
+        "cls": "shopify-section shopify-section-group-header-",
+        "pos": "sticky",
+        "h": 79
+      },
+      {
+        "tag": "HDT-DRAWER",
+        "cls": "hdt-drawer hdt-drawer-not-header hdt-drawer-m",
+        "pos": "fixed",
+        "h": 0
+      },
+      {
+        "tag": "HDT-MODAL",
+        "cls": "hdt-modal-popup__ask hdt-product__modal hdt-m",
+        "pos": "fixed",
+        "h": 0
+      },
+      {
+        "tag": "HDT-MODAL",
+        "cls": "hdt-modal hdt-modal__delivery hdt-product__mo",
+        "pos": "fixed",
+        "h": 0
+      },
+      {
+        "tag": "HDT-POPOVER",
+        "cls": "hdt-popover hdt-hidden",
+        "pos": "fixed",
+        "h": 0
+      },
+      {
+        "tag": "HDT-STICKY-BTN-ATC",
+        "cls": "hdt-sticky-btn-atc hdt-sticky_layout_mb--mini",
+        "pos": "fixed",
+        "h": 125
+      },
+      {
+        "tag": "HDT-LOADING-BAR",
+        "cls": "hdt-loading-bar",
+        "pos": "fixed",
+        "h": 2
+      },
+      {
+        "tag": "HDT-CART-DRAWER",
+        "cls": "hdt-drawer hdt-mini-cart hdt-hidden hdt-right",
+        "pos": "fixed",
+        "h": 0
+      }
+    ]
+  },
+  {
+    "id": "gm-home-m",
+    "url": "https://glomyx.com/",
+    "w": 393,
+    "vw": 393,
+    "sw": 393,
+    "hscroll": false,
+    "items": [
+      {
+        "tag": "DIV",
+        "cls": "hdt-col hdt-snap-center",
+        "right": 747,
+        "w": 359,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-wrap hdt-flex hdt-align-center hdt-flex-c",
+        "right": 732,
+        "w": 329,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-icon_wrap hdt-reveal--offscreen",
+        "right": 583,
+        "w": 30,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "svg",
+        "cls": "[object SVGAnimatedString]",
+        "right": 583,
+        "w": 30,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "path",
+        "cls": "[object SVGAnimatedString]",
+        "right": 580,
+        "w": 26,
+        "pos": "static",
+        "clip": "clipped:svg.[object SVGAnimatedString]"
+      },
+      {
+        "tag": "path",
+        "cls": "[object SVGAnimatedString]",
+        "right": 577,
+        "w": 10,
+        "pos": "static",
+        "clip": "clipped:svg.[object SVGAnimatedString]"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-icons-content",
+        "right": 668,
+        "w": 200,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-text-warry hdt-rte hdt-s-text hdt-h_custo",
+        "right": 668,
+        "w": 200,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "P",
+        "cls": "",
+        "right": 668,
+        "w": 200,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-text-warry hdt-rte hdt-text-secondary hdt",
+        "right": 668,
+        "w": 200,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "P",
+        "cls": "",
+        "right": 668,
+        "w": 200,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-col hdt-snap-center",
+        "right": 1118,
+        "w": 359,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-wrap hdt-flex hdt-align-center hdt-flex-c",
+        "right": 1103,
+        "w": 329,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-icon_wrap hdt-reveal--offscreen",
+        "right": 954,
+        "w": 30,
+        "pos": "static",
+        "clip": "scrollable:DIV.hdt-text-  hdt-icon-box__border-style_2 "
+      }
+    ],
+    "fixed": [
+      {
+        "tag": "HEADER",
+        "cls": "shopify-section shopify-section-group-header-",
+        "pos": "sticky",
+        "h": 79
+      },
+      {
+        "tag": "HDT-DRAWER",
+        "cls": "hdt-drawer hdt-drawer-not-header hdt-drawer-m",
+        "pos": "fixed",
+        "h": 0
+      },
+      {
+        "tag": "HDT-LOADING-BAR",
+        "cls": "hdt-loading-bar",
+        "pos": "fixed",
+        "h": 2
+      },
+      {
+        "tag": "HDT-CART-DRAWER",
+        "cls": "hdt-drawer hdt-mini-cart hdt-hidden hdt-right",
+        "pos": "fixed",
+        "h": 0
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-toolbar hdt-s-gradient hdt-toolbar-label-",
+        "pos": "fixed",
+        "h": 67
+      },
+      {
+        "tag": "HDT-DRAWER",
+        "cls": "hdt-drawer hdt-hidden hdt-bottom-0 hdt-left-0",
+        "pos": "fixed",
+        "h": 0
+      },
+      {
+        "tag": "HDT-PREDICTIVE-SEARCH",
+        "cls": "hdt-drawer with-slot-sticky hdt-drawer-search",
+        "pos": "fixed",
+        "h": 0
+      },
+      {
+        "tag": "HDT-MODAL",
+        "cls": "hdt-modal-customer hdt-modal hdt-hidden",
+        "pos": "fixed",
+        "h": 0
+      }
+    ]
+  },
+  {
+    "id": "gm-motor-m",
+    "url": "https://glomyx.com/products/glomyx-motor-scent",
+    "w": 393,
+    "vw": 393,
+    "sw": 393,
+    "hscroll": false,
+    "items": [
+      {
+        "tag": "DIV",
+        "cls": "hdt-slider__slide hdt-product__media-item",
+        "right": 738,
+        "w": 361,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-ratio hdt-product__media",
+        "right": 738,
+        "w": 361,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "right": 738,
+        "w": 361,
+        "pos": "absolute",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-slider__slide hdt-product__media-item",
+        "right": 1099,
+        "w": 361,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-ratio hdt-product__media",
+        "right": 1099,
+        "w": 361,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "right": 1099,
+        "w": 361,
+        "pos": "absolute",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-slider__slide hdt-product__media-item",
+        "right": 1460,
+        "w": 361,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-ratio hdt-product__media",
+        "right": 1460,
+        "w": 361,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "right": 1460,
+        "w": 361,
+        "pos": "absolute",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-slider__slide hdt-product__media-item",
+        "right": 1821,
+        "w": 361,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-ratio hdt-product__media",
+        "right": 1821,
+        "w": 361,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "IMG",
+        "cls": "",
+        "right": 1821,
+        "w": 361,
+        "pos": "absolute",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-slider__slide hdt-product__media-item",
+        "right": 2182,
+        "w": 361,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-ratio hdt-product__media",
+        "right": 2182,
+        "w": 361,
+        "pos": "relative",
+        "clip": "clipped:DIV.hdt-slider__viewport is-draggable"
+      }
+    ],
+    "fixed": [
+      {
+        "tag": "HEADER",
+        "cls": "shopify-section shopify-section-group-header-",
+        "pos": "sticky",
+        "h": 79
+      },
+      {
+        "tag": "HDT-DRAWER",
+        "cls": "hdt-drawer hdt-drawer-not-header hdt-drawer-m",
+        "pos": "fixed",
+        "h": 0
+      },
+      {
+        "tag": "HDT-POPOVER",
+        "cls": "hdt-popover hdt-hidden hdt-popover-variant",
+        "pos": "fixed",
+        "h": 0
+      },
+      {
+        "tag": "HDT-STICKY-BTN-ATC",
+        "cls": "hdt-sticky-btn-atc hdt-sticky_layout_mb--mini",
+        "pos": "fixed",
+        "h": 155
+      },
+      {
+        "tag": "DIV",
+        "cls": "",
+        "pos": "fixed",
+        "h": 0
+      },
+      {
+        "tag": "HDT-LOADING-BAR",
+        "cls": "hdt-loading-bar",
+        "pos": "fixed",
+        "h": 2
+      },
+      {
+        "tag": "HDT-CART-DRAWER",
+        "cls": "hdt-drawer hdt-mini-cart hdt-hidden hdt-right",
+        "pos": "fixed",
+        "h": 0
+      },
+      {
+        "tag": "DIV",
+        "cls": "hdt-toolbar hdt-s-gradient hdt-toolbar-label-",
+        "pos": "fixed",
+        "h": 67
+      }
+    ]
+  }
+]

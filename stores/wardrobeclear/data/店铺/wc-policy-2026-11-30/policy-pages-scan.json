@@ -1,0 +1,111 @@
+[
+ {
+  "url": "https://wardrobeclear.com/policies/shipping-policy",
+  "status": 200,
+  "bytes": 162652,
+  "rawOpPageCss": 0,
+  "rawCssLikeBlocks": 0,
+  "orphanBraceLines": 0,
+  "commentLiterals": 30,
+  "escapedStyleTags": 0,
+  "mixAndMatch": 1,
+  "h1": "Shipping policy",
+  "banner": "<p>Mix and Match</p>"
+ },
+ {
+  "url": "https://wardrobeclear.com/policies/refund-policy",
+  "status": 200,
+  "bytes": 162365,
+  "rawOpPageCss": 0,
+  "rawCssLikeBlocks": 0,
+  "orphanBraceLines": 0,
+  "commentLiterals": 30,
+  "escapedStyleTags": 0,
+  "mixAndMatch": 1,
+  "h1": "Refund policy",
+  "banner": "<p>Mix and Match</p>"
+ },
+ {
+  "url": "https://wardrobeclear.com/policies/privacy-policy",
+  "status": 200,
+  "bytes": 176947,
+  "rawOpPageCss": 0,
+  "rawCssLikeBlocks": 0,
+  "orphanBraceLines": 0,
+  "commentLiterals": 30,
+  "escapedStyleTags": 0,
+  "mixAndMatch": 1,
+  "h1": "Privacy policy",
+  "banner": "<p>Mix and Match</p>"
+ },
+ {
+  "url": "https://wardrobeclear.com/policies/terms-of-service",
+  "status": 200,
+  "bytes": 164538,
+  "rawOpPageCss": 0,
+  "rawCssLikeBlocks": 0,
+  "orphanBraceLines": 0,
+  "commentLiterals": 30,
+  "escapedStyleTags": 0,
+  "mixAndMatch": 1,
+  "h1": "Terms of service",
+  "banner": "<p>Mix and Match</p>"
+ },
+ {
+  "url": "https://wardrobeclear.com/pages/shipping-delivery",
+  "status": 404,
+  "bytes": 158174
+ },
+ {
+  "url": "https://wardrobeclear.com/pages/return-policy",
+  "status": 200,
+  "bytes": 163682,
+  "rawOpPageCss": 0,
+  "rawCssLikeBlocks": 0,
+  "orphanBraceLines": 0,
+  "commentLiterals": 32,
+  "escapedStyleTags": 0,
+  "mixAndMatch": 0,
+  "h1": "Return Policy",
+  "banner": null
+ },
+ {
+  "url": "https://wardrobeclear.com/pages/contact-us",
+  "status": 200,
+  "bytes": 161030,
+  "rawOpPageCss": 0,
+  "rawCssLikeBlocks": 0,
+  "orphanBraceLines": 0,
+  "commentLiterals": 32,
+  "escapedStyleTags": 0,
+  "mixAndMatch": 0,
+  "h1": "Contact Us",
+  "banner": null
+ },
+ {
+  "url": "https://wardrobeclear.com/pages/about-us",
+  "status": 200,
+  "bytes": 159780,
+  "rawOpPageCss": 0,
+  "rawCssLikeBlocks": 0,
+  "orphanBraceLines": 0,
+  "commentLiterals": 32,
+  "escapedStyleTags": 0,
+  "mixAndMatch": 0,
+  "h1": "About Us",
+  "banner": null
+ },
+ {
+  "url": "https://wardrobeclear.com/pages/faq",
+  "status": 200,
+  "bytes": 161030,
+  "rawOpPageCss": 0,
+  "rawCssLikeBlocks": 0,
+  "orphanBraceLines": 0,
+  "commentLiterals": 32,
+  "escapedStyleTags": 0,
+  "mixAndMatch": 0,
+  "h1": "Contact Us",
+  "banner": null
+ }
+]

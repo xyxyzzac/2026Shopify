@@ -1,0 +1,19 @@
+{
+ "policyChars": 5705,
+ "pageChars": 5705,
+ "policySha": "d03943198e97eef185ec3d47e7fd9ea14bbb85ecd7c1786f258802d8253c32a7",
+ "pageSha": "d03943198e97eef185ec3d47e7fd9ea14bbb85ecd7c1786f258802d8253c32a7",
+ "equal": true,
+ "title": "Return Policy",
+ "handle": "return-policy",
+ "isPublished": true,
+ "updatedAt": "2026-11-27T21:22:22Z",
+ "counts": {
+  "thirty": 2,
+  "fourteenCal": 2,
+  "voluntary": 2,
+  "ten": 1,
+  "fs": 2,
+  "tf": 3
+ }
+}

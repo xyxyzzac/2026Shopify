@@ -1,0 +1,40 @@
+{
+ "suffix": "1to1-cam",
+ "chars": 5978,
+ "shipHeadingInDesc": false,
+ "secureInDesc": true,
+ "keyFeatures": true,
+ "accessoryGuide": true,
+ "care": true,
+ "imgs": 5,
+ "myshopline": 0,
+ "buvoraq": 0,
+ "cdn": 5,
+ "variants": [
+  {
+   "sku": "GLX-CAM-BK",
+   "price": "36.90",
+   "cmp": "139.90",
+   "inv": 1000,
+   "pol": "CONTINUE",
+   "color": "Black"
+  },
+  {
+   "sku": "GLX-CAM-PK",
+   "price": "36.90",
+   "cmp": "139.90",
+   "inv": 1000,
+   "pol": "CONTINUE",
+   "color": "Pink"
+  },
+  {
+   "sku": "GLX-CAM-WH",
+   "price": "36.90",
+   "cmp": "139.90",
+   "inv": 1000,
+   "pol": "CONTINUE",
+   "color": "White"
+  }
+ ],
+ "images": 5
+}

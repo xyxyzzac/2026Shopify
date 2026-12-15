@@ -1,0 +1,99 @@
+{
+  "capturedAt": "2026-11-14T23:07:53.762Z",
+  "id": "gid://shopify/Product/15454997807337",
+  "title": "Oversized Unisex Vintage Heavyweight Cotton T-Shirts",
+  "handle": "5-packoversized-unisex-vintage-heavyweight-cotton-t-shirts-2196492748344",
+  "variantsCount": 55,
+  "options": [
+    {
+      "id": "gid://shopify/ProductOption/17930544251113",
+      "name": "Color",
+      "position": 1,
+      "valuesCount": 11,
+      "values": [
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213349097",
+          "name": "Grey+coffee+apricot+purple+rose"
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213381865",
+          "name": "Grey+coffee+apricot+purple+blue"
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213414633",
+          "name": "Black+grey+coffee+apricot+blue"
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213447401",
+          "name": "Grey+coffee+apricot+purple+green"
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213480169",
+          "name": "Black+grey+coffee+apricot+purple"
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213512937",
+          "name": "Rose+purple+blue+green+apricot"
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213545705",
+          "name": "Apricot+grey+army Green+purple+rose"
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213578473",
+          "name": "Black+grey+coffee+apricot+army Green"
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213611241",
+          "name": "Grey+coffee+apricot+purple+army Green"
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213644009",
+          "name": "Black+grey+coffee+apricot+rose"
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213676777",
+          "name": "Black+grey+coffee+apricot+green"
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/ProductOption/17930544283881",
+      "name": "Size",
+      "position": 2,
+      "valuesCount": 5,
+      "values": [
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213709545",
+          "name": "Small"
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213742313",
+          "name": "Medium"
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213775081",
+          "name": "Large"
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213807849",
+          "name": "X-Large"
+        },
+        {
+          "id": "gid://shopify/ProductOptionValue/15163213840617",
+          "name": "XX-Large"
+        }
+      ]
+    }
+  ],
+  "compareAtPrices": [
+    "45.99"
+  ],
+  "prices": [
+    "19.99"
+  ],
+  "selectedOptionNames": [
+    "Color",
+    "Size"
+  ]
+}

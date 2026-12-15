@@ -1,0 +1,357 @@
+{
+  "at": "2026-11-28T13:34:38.976Z",
+  "probeDelete": {
+    "errors": [
+      {
+        "message": "Field 'themeFilesDelete' is missing required arguments: files",
+        "locations": [
+          {
+            "line": 2,
+            "column": 5
+          }
+        ],
+        "path": [
+          "mutation",
+          "themeFilesDelete"
+        ],
+        "extensions": {
+          "code": "missingRequiredArguments",
+          "className": "Field",
+          "name": "themeFilesDelete",
+          "arguments": "files"
+        }
+      },
+      {
+        "message": "Field 'themeFilesDelete' doesn't accept argument 'filenames'",
+        "locations": [
+          {
+            "line": 2,
+            "column": 41
+          }
+        ],
+        "path": [
+          "mutation",
+          "themeFilesDelete",
+          "filenames"
+        ],
+        "extensions": {
+          "code": "argumentNotAccepted",
+          "name": "themeFilesDelete",
+          "typeName": "Field",
+          "argumentName": "filenames"
+        }
+      },
+      {
+        "message": "Variable $filenames is declared by anonymous mutation but not used",
+        "locations": [
+          {
+            "line": 1,
+            "column": 1
+          }
+        ],
+        "path": [
+          "mutation"
+        ],
+        "extensions": {
+          "code": "variableNotUsed",
+          "variableName": "filenames"
+        }
+      }
+    ]
+  },
+  "zeroSized": {
+    "gmxRed": [
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "snippets/_ops-probe-2026-11-28.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "snippets/_ops-probe-2026-11-28.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "snippets/_ops-probe-2026-11-28.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "snippets/_ops-probe-2026-11-28.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "snippets/_ops-probe-2026-11-28.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "snippets/_ops-probe-2026-11-28.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "snippets/_ops-probe-2026-11-28.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "snippets/_ops-probe-2026-11-28.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "snippets/_ops-probe-2026-11-28.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "snippets/_ops-probe-2026-11-28.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "snippets/_ops-probe-2026-11-28.liquid"
+    ],
+    "gmxOrange": [
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid"
+    ],
+    "wcRed": [
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid"
+    ],
+    "wcOrange": [
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid"
+    ],
+    "gmxMain": [
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid"
+    ],
+    "wcMain": [
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid",
+      "assets/hdt-section-password.css",
+      "snippets/hdt-pr-single-rating.liquid",
+      "snippets/hdt-pr-single-review.liquid"
+    ]
+  },
+  "assetCounts": {
+    "gmxRed": 5148,
+    "gmxOrange": 5137,
+    "wcRed": 5038,
+    "wcOrange": 5038,
+    "gmxMain": 5137,
+    "wcMain": 5038
+  },
+  "templates": {
+    "gmxRed": {
+      "templates/product.1to1-cam.json": "ca22c050",
+      "templates/product.1to1.json": "bd69e6cd",
+      "templates/product.christmas.json": "ceddb4a6",
+      "templates/product.json": "301156e0",
+      "templates/product.only_config.json": "1efb23ed"
+    },
+    "gmxOrange": {
+      "templates/product.1to1-cam.json": "ca22c050",
+      "templates/product.1to1.json": "bd69e6cd",
+      "templates/product.christmas.json": "ceddb4a6",
+      "templates/product.json": "301156e0",
+      "templates/product.only_config.json": "1efb23ed"
+    },
+    "wcRed": {
+      "templates/product.-2.json": "a5572d74",
+      "templates/product.json": "dfb0475b",
+      "templates/product.only_config.json": "1efb23ed"
+    },
+    "wcOrange": {
+      "templates/product.-2.json": "a5572d74",
+      "templates/product.json": "dfb0475b",
+      "templates/product.only_config.json": "1efb23ed"
+    },
+    "gmxMain": {
+      "templates/product.1to1-cam.json": "ca22c050",
+      "templates/product.1to1.json": "bd69e6cd",
+      "templates/product.christmas.json": "ceddb4a6",
+      "templates/product.json": "301156e0",
+      "templates/product.only_config.json": "1efb23ed"
+    },
+    "wcMain": {
+      "templates/product.-2.json": "a5572d74",
+      "templates/product.json": "dfb0475b",
+      "templates/product.only_config.json": "1efb23ed"
+    }
+  },
+  "final": {
+    "gmxRed": {
+      "mediaThumb": "2197/6cbd1716",
+      "icon": "11706/15cc13b9"
+    },
+    "gmxOrange": {
+      "mediaThumb": "2197/6cbd1716",
+      "icon": "11706/15cc13b9"
+    },
+    "wcRed": {
+      "mediaThumb": "2197/6cbd1716",
+      "icon": "11706/15cc13b9"
+    },
+    "wcOrange": {
+      "mediaThumb": "2197/6cbd1716",
+      "icon": "11706/15cc13b9"
+    },
+    "gmxMain": {
+      "mediaThumb": "2199/01166232",
+      "icon": "11706/15cc13b9"
+    },
+    "wcMain": {
+      "mediaThumb": "2199/01166232",
+      "icon": "11706/15cc13b9"
+    }
+  }
+}

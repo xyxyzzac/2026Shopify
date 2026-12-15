@@ -1,0 +1,109 @@
+<!-- blocks / custom-liquid.liquid -->
+<div class="hdt-product__liveview-content hdt-s-text">
+  <div class="hdt-product__liveview-count hdt-inline-flex hdt-align-center hdt-justify-center">
+    <span class="live-viewers-count" data-min="300" data-max="500" data-interval="10000" style="opacity: 1; transform: scale(1); background: transparent;">475</span>
+  </div> People are viewing this right now
+</div>
+
+<style>
+  .hdt-product__liveview-content {
+    font-size: 14px;
+    color: #333;
+    margin: 10px 0;
+    margin-bottom: 0 !important; /* 下间距改为0 */
+    font-weight: bold; /* 文字加粗 */
+  }
+  
+  .hdt-inline-flex {
+    display: inline-flex;
+    align-items: center;
+  }
+  
+  .hdt-align-center {
+    align-items: center;
+  }
+  
+  .hdt-justify-center {
+    justify-content: center;
+  }
+  
+  .hdt-product__liveview-count {
+    font-weight: bold;
+    color: #ff4444;
+    margin-right: 4px;
+    background: transparent !important; /* 确保背景透明 */
+  }
+  
+  .live-viewers-count {
+    transition: all 0.3s ease;
+    background: transparent !important; /* 数字本身背景透明 */
+    padding: 0; /* 移除内边距 */
+    border: none; /* 移除边框 */
+    box-shadow: none; /* 移除阴影 */
+    font-weight: bold; /* 数字加粗 */
+  }
+  
+  /* 确保所有相关元素都没有背景色 */
+  .hdt-product__liveview-count * {
+    background: transparent !important;
+  }
+  
+  /* 确保整个文本内容加粗 */
+  .hdt-product__liveview-content,
+  .hdt-product__liveview-content * {
+    font-weight: bold;
+  }
+</style>
+
+<script>
+(function() {
+  function updateViewerCount() {
+    const countElements = document.querySelectorAll('.live-viewers-count');
+    
+    countElements.forEach(element => {
+      const min = parseInt(element.getAttribute('data-min')) || 60;
+      const max = parseInt(element.getAttribute('data-max')) || 500;
+      const interval = parseInt(element.getAttribute('data-interval')) || 10000;
+      
+      // 生成随机人数（在最小值和最大值之间）
+      const randomCount = Math.floor(Math.random() * (max - min + 1)) + min;
+      
+      // 添加动画效果
+      element.style.opacity = '0.5';
+      element.style.transform = 'scale(0.9)';
+      
+      setTimeout(() => {
+        element.textContent = randomCount;
+        element.style.opacity = '1';
+        element.style.transform = 'scale(1)';
+        // 确保JavaScript设置的样式也是透明背景
+        element.style.background = 'transparent';
+        element.style.backgroundColor = 'transparent';
+      }, 150);
+    });
+  }
+  
+  // 初始化函数
+  function initLiveViewers() {
+    // 初始化
+    updateViewerCount();
+    
+    // 设置定时器更新人数
+    const countElements = document.querySelectorAll('.live-viewers-count');
+    if (countElements.length > 0) {
+      const firstElement = countElements[0];
+      const interval = parseInt(firstElement.getAttribute('data-interval')) || 10000;
+      
+      setInterval(updateViewerCount, interval);
+    }
+  }
+  
+  // 检查文档加载状态
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initLiveViewers);
+  } else {
+    initLiveViewers();
+  }
+})();
+</script>
+

@@ -1,0 +1,41 @@
+{
+  "status": 200,
+  "url": "https://wardrobeclear.com/cart/shipping_rates.json?shipping_address[country]=United%20States&shipping_address[province]=California&shipping_address[zip]=90001",
+  "expect_subtotal": "25.60",
+  "body": {
+    "shipping_rates": [
+      {
+        "name": "Express",
+        "presentment_name": "Express",
+        "code": "Express",
+        "price": "6.99",
+        "markup": "0.00",
+        "source": "shopify",
+        "delivery_date": null,
+        "delivery_range": null,
+        "delivery_days": [
+          10,
+          17
+        ],
+        "compare_price": null,
+        "phone_required": false,
+        "currency": "USD",
+        "carrier_identifier": null,
+        "delivery_category": null,
+        "using_merchant_account": null,
+        "carrier_service_id": null,
+        "description": "",
+        "additional_data": null,
+        "incoterm": null,
+        "api_client_id": null,
+        "requested_fulfillment_service_id": null,
+        "shipment_options": null,
+        "charge_items": null,
+        "has_restrictions": null,
+        "rating_classification": null,
+        "accepts_instructions": false,
+        "metafields": null
+      }
+    ]
+  }
+}

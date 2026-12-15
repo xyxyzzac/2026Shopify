@@ -1,0 +1,30 @@
+{
+  "mode": "dry",
+  "generatedAt": "2026-11-29T15:33:38.396Z",
+  "file": "templates/page.men.json",
+  "target": "<p><strong>BUY NOW, PAY LATER WITH KLARNA</strong></p>",
+  "shops": {
+    "glomyx": {
+      "charsBefore": 44748,
+      "charsAfter": 44694,
+      "apiSizeBefore": "44748",
+      "targetHitsBefore": 1,
+      "klarnaBefore": 1,
+      "klarnaAfter": 0,
+      "parseOk": true,
+      "parseErr": "",
+      "userErrors": null
+    },
+    "wc": {
+      "charsBefore": 44748,
+      "charsAfter": 44694,
+      "apiSizeBefore": "44748",
+      "targetHitsBefore": 1,
+      "klarnaBefore": 1,
+      "klarnaAfter": 0,
+      "parseOk": true,
+      "parseErr": "",
+      "userErrors": null
+    }
+  }
+}

@@ -1,0 +1,437 @@
+{
+ "files": 408,
+ "viewport": {
+  "found": true,
+  "line": 24,
+  "raw": "<meta name=\"viewport\" content=\"width=device-width,initial-scale=1\">",
+  "maximumScale": false,
+  "userScalable": false
+ },
+ "media": {
+  "749": 5,
+  "767": 56,
+  "990": 0,
+  "other": 405
+ },
+ "noMobileMultiCol": [],
+ "wide": [
+  {
+   "file": "sections/map-with-text.liquid",
+   "line": 154,
+   "prop": "width",
+   "value": 1920,
+   "snippet": "p\": \"<div style=\\\"overflow:hidden;resize:none;max-width:100%;width:1920px;height:800px;\\\"><div id=\\\"embedded-map-display"
+  },
+  {
+   "file": "assets/hdt-search-form.css",
+   "line": 463,
+   "prop": "width",
+   "value": 1600,
+   "snippet": " calc(100% + 5px);   right: 0;   left: 0;   z-index: 1000;   width: 1600px;   height: auto;   background-color: rgb(var("
+  },
+  {
+   "file": "assets/hdt-image-with-text.css",
+   "line": 306,
+   "prop": "width",
+   "value": 850,
+   "snippet": "x;   border-radius: 10px;  }  .hdt-popup-video-content {     width: 850px;     height: 480px; }  .hdt-popup-video-close:"
+  },
+  {
+   "file": "assets/hdt-slideshow.css",
+   "line": 270,
+   "prop": "min-width",
+   "value": 550,
+   "snippet": "-8);     background-color: rgb(var(--color-background));     min-width: 550px;   }    .hdt-slideshow .hdt-content_main ."
+  },
+  {
+   "file": "assets/hdt-main-blog.css",
+   "line": 52,
+   "prop": "min-width",
+   "value": 421,
+   "snippet": "gs-content .hdt-article-style-des_3 .hdt-article-thumb {     min-width: 421px;   } } @media (-moz-touch-enabled: 0), (ho"
+  }
+ ],
+ "overflowHidden": [],
+ "smallTargets": [
+  {
+   "file": "assets/facets.css",
+   "line": 553,
+   "selector": "/* menu nested */ .hdt-filter .hdt-link_sm",
+   "height": 20
+  },
+  {
+   "file": "assets/facets.css",
+   "line": 576,
+   "selector": ".hdt-filter hdt-accordion[only-click-icon] details>summary>.hdt-btn-open-sub",
+   "height": 24
+  },
+  {
+   "file": "assets/facets.css",
+   "line": 648,
+   "selector": ".hdt-btn-filter-price",
+   "height": 36
+  },
+  {
+   "file": "assets/hdt-accordion.css",
+   "line": 26,
+   "selector": ".hdt-accordion-item span.hdt-accordion-icon",
+   "height": 12
+  },
+  {
+   "file": "assets/hdt-accordion.css",
+   "line": 67,
+   "selector": ".hdt-accordion-item span.hdt-accordion-icon::before",
+   "height": 12
+  },
+  {
+   "file": "assets/hdt-collections-list.css",
+   "line": 281,
+   "selector": ".hdt-collection-style2 .hdt-collection-link",
+   "height": 41
+  },
+  {
+   "file": "assets/hdt-collections-list.css",
+   "line": 295,
+   "selector": ".hdt-grid-collections .hdt-collection-style2 .hdt-collection-link",
+   "height": 22
+  },
+  {
+   "file": "assets/hdt-collections-list.css",
+   "line": 328,
+   "selector": ".hdt-collection-style3 .hdt-collection-link",
+   "height": 35
+  },
+  {
+   "file": "assets/hdt-collections-list.css",
+   "line": 439,
+   "selector": ".hdt-collection-style3 .hdt-collection-link",
+   "height": 35
+  },
+  {
+   "file": "assets/hdt-collections-list.css",
+   "line": 488,
+   "selector": ".hdt-collection-style3 .hdt-collection-link",
+   "height": 40
+  },
+  {
+   "file": "assets/hdt-collections-list.css",
+   "line": 571,
+   "selector": ".hdt-view-all-item .hdt-view-all-btn",
+   "height": 40
+  },
+  {
+   "file": "assets/hdt-list-categories.css",
+   "line": 40,
+   "selector": "#hdt-shop-toolbar-mb.hdt-drawer::part(outside-close-button)",
+   "height": 30
+  },
+  {
+   "file": "assets/hdt-list-categories.css",
+   "line": 146,
+   "selector": ".hdt-btn-open-sub",
+   "height": 30
+  },
+  {
+   "file": "assets/hdt-list-categories.css",
+   "line": 170,
+   "selector": ".hdt-btn-open-sub::before",
+   "height": 12
+  },
+  {
+   "file": "assets/hdt-list-categories.css",
+   "line": 174,
+   "selector": ".hdt-btn-open-sub.active::before",
+   "height": 12
+  },
+  {
+   "file": "assets/hdt-lookbook-products.css",
+   "line": 69,
+   "selector": ".hdt-lookbook-product .hdt-card-product .hdt-group_btns2",
+   "height": 30
+  },
+  {
+   "file": "assets/hdt-lookbook-products.css",
+   "line": 82,
+   "selector": ".hdt-lookbook-product .hdt-card-product .hdt-group_btns2 button",
+   "height": 36
+  },
+  {
+   "file": "assets/hdt-lookbook-products.css",
+   "line": 106,
+   "selector": ".hdt-lookbook-product .hdt-card-product .hdt-group_btns2 button",
+   "height": 42
+  },
+  {
+   "file": "assets/hdt-lookbook-products.css",
+   "line": 255,
+   "selector": ".hdt-lookbook-product .hdt-card-product .hdt-group_btns button",
+   "height": 32
+  },
+  {
+   "file": "assets/hdt-main-article.css",
+   "line": 153,
+   "selector": ".hdt-button-navigation svg",
+   "height": 10
+  },
+  {
+   "file": "assets/hdt-main-article.css",
+   "line": 263,
+   "selector": ".hdt-main-article .hdt-button-navigation svg",
+   "height": 11
+  },
+  {
+   "file": "assets/hdt-main-collection.css",
+   "line": 6,
+   "selector": ".hdt-view-layout-switch button",
+   "height": 34
+  },
+  {
+   "file": "assets/hdt-main-collection.css",
+   "line": 61,
+   "selector": ".hdt-shop-control .hdt-filter_btn",
+   "height": 22
+  },
+  {
+   "file": "assets/hdt-main-collection.css",
+   "line": 80,
+   "selector": ".hdt-popover__sorting > button",
+   "height": 22
+  },
+  {
+   "file": "assets/hdt-main-collection.css",
+   "line": 105,
+   "selector": ".hdt-collection-sorting hdt-richlist button",
+   "height": 30
+  },
+  {
+   "file": "assets/hdt-main-collection.css",
+   "line": 267,
+   "selector": "/*Sidebar*/ .hdt-shop-sidebar-btn",
+   "height": 22
+  },
+  {
+   "file": "assets/hdt-main-collection.css",
+   "line": 294,
+   "selector": ".hdt-shop-sidebar-btn > svg",
+   "height": 22
+  },
+  {
+   "file": "assets/hdt-newsletter-popup.css",
+   "line": 30,
+   "selector": ".sys-newsletter .hdt-modal::part(close-button)",
+   "height": 30
+  },
+  {
+   "file": "assets/hdt-newsletter-popup.css",
+   "line": 47,
+   "selector": ".sys-newsletter .hdt-modal::part(hdt-close-icon)",
+   "height": 10
+  },
+  {
+   "file": "assets/hdt-pagination.css",
+   "line": 1,
+   "selector": ".hdt-pagination .hdt-pagination__list li .hdt-btn",
+   "height": 39
+  },
+  {
+   "file": "assets/hdt-pagination.css",
+   "line": 24,
+   "selector": ".hdt-pagination .hdt-pagination__list li .hdt-pagination__item-arrow svg",
+   "height": 11
+  },
+  {
+   "file": "assets/hdt-price-tables.css",
+   "line": 37,
+   "selector": ".hdt-price-tables .hdt-badge:not(.hdt-badge__sold_out)",
+   "height": 29
+  },
+  {
+   "file": "assets/hdt-product-card.scss.css",
+   "line": 280,
+   "selector": ".hdt-card-product .hdt-quantity__button svg",
+   "height": 10
+  },
+  {
+   "file": "assets/hdt-product-card.scss.css",
+   "line": 337,
+   "selector": ".hdt-card-product .hdt-color-list-item.is--color-link > a",
+   "height": 20
+  },
+  {
+   "file": "assets/hdt-product-card.scss.css",
+   "line": 1258,
+   "selector": ".hdt-pr-btns-group1 .hdt-pr_btn",
+   "height": 42
+  },
+  {
+   "file": "assets/hdt-product-card.scss.css",
+   "line": 1661,
+   "selector": ".hdt-pr-btns-group1 .hdt-pr_btn",
+   "height": 42
+  },
+  {
+   "file": "assets/hdt-search-form.css",
+   "line": 1,
+   "selector": ".hdt-drawer-search::part(close-button)",
+   "height": 30
+  },
+  {
+   "file": "assets/hdt-search-form.css",
+   "line": 62,
+   "selector": "input[type=\"search\" i]::-webkit-search-cancel-button",
+   "height": 22
+  },
+  {
+   "file": "assets/hdt-slideshow.css",
+   "line": 425,
+   "selector": ".hdt-slideshow .hdt-nav-simple .hdt-slider__button svg",
+   "height": 24
+  },
+  {
+   "file": "assets/hdt-tabs-collections.css",
+   "line": 70,
+   "selector": ".hdt-tabs-outline .hdt-tabs-list .hdt-tabs-item-title.hdt-text-12xl svg",
+   "height": 18
+  },
+  {
+   "file": "assets/hdt-tabs-collections.css",
+   "line": 74,
+   "selector": ".hdt-tabs-outline .hdt-tabs-list .hdt-tabs-item-title.hdt-text-14xl svg",
+   "height": 20
+  },
+  {
+   "file": "assets/hdt-widget.css",
+   "line": 153,
+   "selector": ".hdt-widget .hdt-widget-title span[accordion-icon]",
+   "height": 20
+  },
+  {
+   "file": "assets/hdt-widget.css",
+   "line": 171,
+   "selector": ".hdt-categories-list .hdt-cate-item :where(a,.hdt-link_sm)",
+   "height": 20
+  },
+  {
+   "file": "assets/hdt-widget.css",
+   "line": 264,
+   "selector": ".hdt-widget details[only-click-icon]>summary>.hdt-btn-open-sub",
+   "height": 24
+  },
+  {
+   "file": "assets/top-head.css",
+   "line": 26,
+   "selector": ".hdt-top-heading .hdt-image-icon",
+   "height": 30
+  },
+  {
+   "file": "assets/top-head.css",
+   "line": 41,
+   "selector": ".hdt-top-heading .hdt-image-icon",
+   "height": 40
+  },
+  {
+   "file": "assets/top-head.css",
+   "line": 52,
+   "selector": ".hdt-top-heading .hdt-image-icon",
+   "height": 40
+  },
+  {
+   "file": "sections/cookies.liquid",
+   "line": 2,
+   "selector": "#drawerCookies.hdt-drawer::part(content).hdt-icon.hdt-icon-close",
+   "height": 12
+  },
+  {
+   "file": "sections/footer.liquid",
+   "line": 202,
+   "selector": ".hdt-footer-collapse-true .hdt-heading-f .hdt-collapse-icon:after",
+   "height": 12
+  },
+  {
+   "file": "sections/image-gallery-manual.liquid",
+   "line": 14,
+   "selector": ".hdt-gallery-product :where(a,button)",
+   "height": 33
+  },
+  {
+   "file": "sections/image-gallery.liquid",
+   "line": 11,
+   "selector": ".hdt-image-gallery :is(wrapp-hdt-open-modal-btn, hdt-tooltip)",
+   "height": 33
+  },
+  {
+   "file": "sections/image-with-tabs-content.liquid",
+   "line": 65,
+   "selector": ".hdt-col-tabs-content .hdt-content-text",
+   "height": 22
+  },
+  {
+   "file": "sections/toolbar-mobile.liquid",
+   "line": 276,
+   "selector": ".hdt-toolbar-icon svg",
+   "height": 18
+  },
+  {
+   "file": "sections/toolbar-mobile.liquid",
+   "line": 276,
+   "selector": ".hdt-toolbar-item .hdt-toolbar-item-btn img",
+   "height": 18
+  }
+ ],
+ "smallFonts": [
+  {
+   "file": "assets/hdt-search-form.css",
+   "line": 579,
+   "media": "@media (max-width: 1149px)",
+   "selector": "th: 55px; height: 55px; min-width: 55px; padding: 0; line-height: 55px; font-size: 11px; }",
+   "px": 11
+  },
+  {
+   "file": "sections/home-hero-banner.liquid",
+   "line": 73,
+   "media": "@media (max-width: 749px)",
+   "selector": ".gmx-hero__cd-lbl { font-size: 7px; letter-spacing: .06em; } #shopify-section-",
+   "px": 7
+  },
+  {
+   "file": "sections/home-hero-banner.liquid",
+   "line": 75,
+   "media": "@media (max-width: 749px)",
+   "selector": ".gmx-hero__pill { margin-top: 9px; padding: 4px 10px; font-size: 10px; }",
+   "px": 10
+  }
+ ],
+ "headingsMobile": [
+  {
+   "file": "assets/base.css",
+   "line": 4826,
+   "media": "@media screen and (max-width: 749px)",
+   "selector": "*/ h1, .hdt-product__title { font-size: 26px !important; line-height: 1.3 !important; } h2",
+   "px": 26,
+   "level": "h1"
+  },
+  {
+   "file": "assets/base.css",
+   "line": 4827,
+   "media": "@media screen and (max-width: 749px)",
+   "selector": "h2 { font-size: 22px !important; line-height: 1.3 !important; } h3",
+   "px": 22,
+   "level": "h2"
+  }
+ ],
+ "tableStacking": [
+  {
+   "file": "assets/hdt-main-cart.css",
+   "line": 460,
+   "media": "@media (max-width: 767px)",
+   "snippet": " .hdt-table-page-cart thead { display: none; } .hdt-table-page-cart .hdt-page-cart__item { margin-bottom: 1.5rem; padding-inline-start: 9.8rem; min-height: 14re"
+  },
+  {
+   "file": "assets/hdt-quick-order-list.css",
+   "line": 104,
+   "media": "@media (max-width: 767px)",
+   "snippet": " .hdt-qol .hdt-qol-head{ margin-bottom: 1.5rem; padding-bottom: 1rem; } .hdt-qol .hdt-qol-showimage-true tr { padding-inline-start: 9rem; display: block; positi"
+  }
+ ],
+ "rteTables": []
+}

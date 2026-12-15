@@ -1,0 +1,66 @@
+{
+ "first": {
+  "rows": [
+   {
+    "now": "€21,00",
+    "was": "€29,99",
+    "cls": "1m (S)"
+   },
+   {
+    "now": "€21,00",
+    "was": "€29,99",
+    "cls": "1m (S)"
+   }
+  ],
+  "total": "Total: €42,00€59,98 Save €17,98",
+  "msgH": 0,
+  "msgDisplay": "none"
+ },
+ "second": {
+  "rows": [
+   {
+    "now": "€25,20",
+    "was": "€35,99",
+    "cls": "2m (M)"
+   },
+   {
+    "now": "€32,20",
+    "was": "€45,99",
+    "cls": "4m (XL)"
+   }
+  ],
+  "total": "Total: €57,40€81,98 Save €24,58",
+  "msgH": 0,
+  "msgDisplay": "none"
+ },
+ "geo": [
+  {
+   "now": [
+    1280,
+    1343
+   ],
+   "was": [
+    1349,
+    1390
+   ],
+   "overlapX": false,
+   "pos": "static"
+  },
+  {
+   "now": [
+    1280,
+    1342
+   ],
+   "was": [
+    1348,
+    1390
+   ],
+   "overlapX": false,
+   "pos": "static"
+  }
+ ],
+ "scrollW": {
+  "sw": 1440,
+  "iw": 1440
+ }
+}

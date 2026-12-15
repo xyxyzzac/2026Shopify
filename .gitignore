@@ -64,3 +64,38 @@ tools/cli/
 
 # Office 临时锁文件
 ~$*
+
+# ---- 2026-12-15：GitHub 上传前核对（客户 PII / 令牌 / 超限文件，绝不入库）----
+# 客户数据目录（收件箱、已发、草稿、私密、订单台账）
+stores/*/data/售后/sent/
+stores/*/data/售后/drafts-已发/
+stores/*/data/售后/收件箱/
+stores/*/data/售后/私密/
+stores/*/data/售后/订单/
+# 单个文件 100.5MB，超 GitHub 100MB 单文件上限
+stores/wardrobeclear/素材/产出/工具/pylibs/ffmpeg-win-x86_64-v9.0.2.exe
+# 含 Shopify 访问令牌
+stores/wardrobeclear/data/店铺/翻译-2026-11-16/token.json
+# 含真实客户邮箱 / 店主邮箱的逐份文件（2026-12-15 逐文件扫描，本次不提交）
+stores/tz10ag-fj/报告/售后/2026-12-01-值班-0600.md
+stores/wardrobeclear/data/售后/退信待补发-2026-12-14.md
+stores/wardrobeclear/data/售后/黑名单-不回地址.json
+stores/wardrobeclear/data/店铺/翻译-2026-11-27/admin-languages-page.txt
+stores/wardrobeclear/报告/售后/2026-11-27-值班-2328.md
+stores/wardrobeclear/报告/售后/2026-11-29-值班-0000.md
+stores/wardrobeclear/报告/售后/2026-12-02-值班-1200.md
+stores/wardrobeclear/报告/售后/2026-12-02-值班-1800.md
+stores/wardrobeclear/报告/售后/2026-12-04-值班-0000.md
+stores/wardrobeclear/报告/售后/2026-12-04-值班-1052-补跑.md
+stores/wardrobeclear/报告/售后/2026-12-05-值班-0000.md
+stores/wardrobeclear/报告/售后/2026-12-07-值班-1200.md
+stores/wardrobeclear/报告/售后/2026-12-08-值班-0215-补跑.md
+stores/wardrobeclear/报告/售后/2026-12-10-值班-0625-补跑.md
+stores/wardrobeclear/报告/售后/2026-12-14-1800.md
+stores/wardrobeclear/报告/售后/2026-12-14-值班-1422-补跑.md
+stores/wardrobeclear/报告/售后/2026-12-14-值班-1422.md
+stores/wardrobeclear/报告/售后/2026-12-14-值班-1800.md
+stores/wardrobeclear/报告/售后/2026-12-15-0600.md
+stores/wardrobeclear/报告/售后/2026-12-15-值班-0600.md
+stores/wardrobeclear/报告/售后/2026-12-15-1200.md
+stores/wardrobeclear/报告/售后/2026-12-15-值班-1200.md

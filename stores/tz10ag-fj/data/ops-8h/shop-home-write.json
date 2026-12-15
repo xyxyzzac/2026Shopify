@@ -1,0 +1,85 @@
+{
+  "at": "2026-11-28T14:21:51.526Z",
+  "steps": {
+    "index": {
+      "chars": 72204,
+      "sections": 15,
+      "order": 15
+    },
+    "toolbarLiquid": {
+      "charsBefore": 52189,
+      "charsAfter": 52172,
+      "replaced": 1
+    },
+    "toolbarBefore": "",
+    "menuBefore": [
+      {
+        "title": "Home",
+        "type": "FRONTPAGE",
+        "url": "/",
+        "resourceId": null
+      },
+      {
+        "title": "Catalog",
+        "type": "CATALOG",
+        "url": "/collections/all",
+        "resourceId": null
+      },
+      {
+        "title": "Contact Us",
+        "type": "PAGE",
+        "url": "/pages/contact-us",
+        "resourceId": "gid://shopify/Page/167995277400"
+      }
+    ],
+    "menuAfter": [
+      {
+        "title": "Home",
+        "type": "FRONTPAGE",
+        "url": "/",
+        "resourceId": null
+      },
+      {
+        "title": "Shop",
+        "type": "COLLECTION",
+        "url": "/collections/shop",
+        "resourceId": "gid://shopify/Collection/515636527192"
+      },
+      {
+        "title": "Contact Us",
+        "type": "PAGE",
+        "url": "/pages/contact-us",
+        "resourceId": "gid://shopify/Page/167995277400"
+      }
+    ]
+  },
+  "readback": {
+    "section": {
+      "size": 4585,
+      "checksum": "05b448e34a5074c96e8928b08cd43fd7"
+    },
+    "index": {
+      "size": 72204,
+      "checksum": "62a09da058fbcc3d5a0e7b9357e48524"
+    },
+    "systemGroup": {
+      "size": 2755,
+      "checksum": "3a740fef1037413f451cd9b9b924199c"
+    },
+    "toolbar": {
+      "size": 52172,
+      "checksum": "04b1525bf7deb43c13cd2ea55b080ba3",
+      "hasOldExpr": false
+    },
+    "indexParsed": {
+      "sectionCount": 15,
+      "orderCount": 15,
+      "hasOldCarousel": false,
+      "newType": "gmx-product-grid",
+      "newBlocks": 0,
+      "collection": "shop",
+      "orderIdx": 8
+    },
+    "toolbarLink": "/collections/shop"
+  }
+}

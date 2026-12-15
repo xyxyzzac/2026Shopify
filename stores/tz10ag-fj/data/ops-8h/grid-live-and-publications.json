@@ -1,0 +1,78 @@
+{
+  "at": "2026-11-28T14:28:41.454Z",
+  "status": 200,
+  "bytes": 230371,
+  "handles": {
+    "brightmas-smart-balcony-lights": 2,
+    "diy-led-pixel-curtain-lights": 2,
+    "glowlume-lights": 2,
+    "christmas": 2,
+    "merryglow-christmas-sky-projector-220307684601": 2,
+    "glomyx-motor-scent": 3,
+    "glomyx-4k-64mp-flip-screen-digital-camera": 3
+  },
+  "other": {
+    "diy-led-pixel-curtain-lights-1": 0,
+    "glowlume-lights-1": 0,
+    "christmas-promotion": 0,
+    "hot-sale": 2,
+    "womens-v-neck-cashmere-sweater": 0,
+    "casual-elegant-gold-butterfly-print-loose-two-piece-set": 0
+  },
+  "arrow": 0,
+  "viewAll": 0,
+  "sliderSlide": 0,
+  "gridItem": 8,
+  "gridTag": 2,
+  "title": 3,
+  "prices": {
+    "159.99": 0,
+    "139.90": 0,
+    "184.95": 0,
+    "199.95": 0,
+    "224.95": 0,
+    "59.96": 0,
+    "73.96": 0,
+    "89.96": 0,
+    "90.00": 0,
+    "79.98": 0,
+    "59.98": 0
+  },
+  "gridSnippet": "3080765528__gmx_shop_grid_a\" class=\"hdt-section-spacing hdt-s-gradient\" style=\"--section-pt: 14px; --section-pb: 100px; --section-prate: 50;\" color-scheme=\"scheme-2\"> <div class=\"hdt-container\"><h2 class=\"gmx-grid__title\">Shop</h2><div class=\"gmx-grid hdt-collection-products hdt-collection-has-pr1 hdt-pr-border_none hdt-ratio--asos\"><hdt-card-product class=\"hdt-card-product gmx-grid__item hdt-pr-style1\"> <div class=\"hdt-card-product__wrapper\" hdt-reveal=\"slide-in\" timeline> <div class=\"hdt-card-product__media hdt-relative hdt-oh hdt-has-size-list\"> <a data-pr-url href=\"/products/brightmas-smart-balcony-lights\" data-instant calc-nav class=\"hdt-card-product__media-wrapp hdt-ratio\"><img src=\"//glomyx.com/cdn/shop/files/brightmas-smart-balcony-lights-main_4f170bcd-1eee-4deb-bf9d-d11b11a58443.jpg?v=1795804228&amp;width=720\" alt=\"GLOMYX Christmas LED curtain lights across a balcony at night, with app control, music sync, multi design and indoor-outdoor icons, plus the product box, controller, remote and mobile app\" srcset=\"//glomyx.com/cdn/shop/files/brightmas-smart-balcony-lights-main_4f170bcd-1eee-4deb-bf9d-d11b11a58443.jpg?v=1795804228&amp;width=165 165w, //glomyx.com/cdn/shop/files/brightmas-smart-balcony-lights-main_4f170bcd-1eee-4deb-bf9d-d11b11a58443.jpg?v=1795804228&amp;width=360 360w, //glomyx.com/cdn/shop/files/brightmas-smart-balcony-lights-main_4f170bc",
+  "publications": {
+    "status": 200,
+    "json": {
+      "errors": [
+        {
+          "message": "Access denied for publications field. Required access: `read_publications` access scope.",
+          "locations": [
+            {
+              "line": 1,
+              "column": 3
+            }
+          ],
+          "extensions": {
+            "code": "ACCESS_DENIED",
+            "documentation": "https://shopify.dev/api/usage/access-scopes",
+            "requiredAccess": "`read_publications` access scope."
+          },
+          "path": [
+            "publications"
+          ]
+        }
+      ],
+      "data": null,
+      "extensions": {
+        "cost": {
+          "requestedQueryCost": 6,
+          "actualQueryCost": 2,
+          "throttleStatus": {
+            "maximumAvailable": 2000,
+            "currentlyAvailable": 1998,
+            "restoreRate": 100
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "at": "2026-11-16T05:01:29.192Z",
+  "theme": "190232166633",
+  "apply": false,
+  "files": [
+    {
+      "key": "snippets/hdt_currency.liquid",
+      "beforeBytes": 4811,
+      "beforeLines": 69,
+      "afterBytes": 6521,
+      "afterLines": 81
+    },
+    {
+      "key": "snippets/popover-currencies.liquid",
+      "beforeBytes": 5795,
+      "beforeLines": 79,
+      "afterBytes": 6315,
+      "afterLines": 82
+    }
+  ]
+}

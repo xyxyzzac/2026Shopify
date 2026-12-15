@@ -1,0 +1,56 @@
+{
+ "1750-current": {
+  "secMt": "56px",
+  "rvPt": "64px",
+  "cardToHead": 201,
+  "headToCards": 32,
+  "pageH": 11415,
+  "overflow": 0,
+  "items": 6
+ },
+ "1750-D": {
+  "secMt": "56px",
+  "rvPt": "0px",
+  "cardToHead": 137,
+  "headToCards": 32,
+  "pageH": 11351,
+  "overflow": 0,
+  "items": 6
+ },
+ "1440-current": {
+  "secMt": "56px",
+  "rvPt": "64px",
+  "cardToHead": 201,
+  "headToCards": 32,
+  "pageH": 11638,
+  "overflow": 0,
+  "items": 6
+ },
+ "1440-D": {
+  "secMt": "56px",
+  "rvPt": "0px",
+  "cardToHead": 137,
+  "headToCards": 32,
+  "pageH": 10906,
+  "overflow": 0,
+  "items": 6
+ },
+ "390-current": {
+  "secMt": "39px",
+  "rvPt": "40px",
+  "cardToHead": 120,
+  "headToCards": 32,
+  "pageH": 13713,
+  "overflow": 0,
+  "items": 6
+ },
+ "390-D": {
+  "secMt": "39px",
+  "rvPt": "0px",
+  "cardToHead": 80,
+  "headToCards": 32,
+  "pageH": 13193,
+  "overflow": 0,
+  "items": 6
+ }
+}

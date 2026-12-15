@@ -1,0 +1,1763 @@
+{
+  "sections": {
+    "hero_image_ML3hHK": {
+      "type": "hero-image",
+      "blocks": {
+        "heading_pgNy6Q": {
+          "type": "heading",
+          "settings": {
+            "heading": "",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "heading_size": "h_custom",
+            "text_color": "hdt-s-text",
+            "font_size_heading_lg": 50,
+            "font_size_heading_md": 30,
+            "font_size_heading": 24,
+            "font_weight_heading": 600,
+            "letter_spacing_heading": 0
+          },
+          "blocks": {}
+        },
+        "spacer_NCyAN9": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 10,
+            "space_md": 10,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "paragraph_6HcN6M": {
+          "type": "paragraph",
+          "settings": {
+            "text": "",
+            "ffamily": "",
+            "lheight": "",
+            "fsize": 0,
+            "fweight": "",
+            "text_color": "",
+            "custom": false,
+            "color": "",
+            "class_custom": ""
+          },
+          "blocks": {}
+        },
+        "spacer_PjjH3T": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 10,
+            "space_md": 10,
+            "space": 10
+          },
+          "blocks": {}
+        },
+        "button_yAkexJ": {
+          "type": "button",
+          "settings": {
+            "label": "Shop Now",
+            "link": "shopify:\/\/collections\/all-products",
+            "open_in_new_tab": false,
+            "full_width": false,
+            "style_class": "solid",
+            "font_size": "xl",
+            "font_weight": "light",
+            "font_size_btn": 14,
+            "padding_btn": 30,
+            "min_width_btn": 100,
+            "min_width_dt_btn": 100,
+            "min_height_btn": 40,
+            "icon": "none",
+            "icon_position": "after",
+            "icon_height": 14,
+            "icon_spacing": 5
+          },
+          "blocks": {}
+        },
+        "spacer_tRHYX6": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 10,
+            "space_md": 10,
+            "space": 10
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading_pgNy6Q",
+        "spacer_NCyAN9",
+        "paragraph_6HcN6M",
+        "spacer_PjjH3T",
+        "button_yAkexJ",
+        "spacer_tRHYX6"
+      ],
+      "disabled": true,
+      "name": "t:sections.hero-image.name",
+      "settings": {
+        "image": "shopify:\/\/shop_images\/894999ab-82f4-40e8-9f3b-3c2e039daeeb_e622e1ce-2e20-40e2-8622-a153ae5096d4.jpg",
+        "link_img": "",
+        "target": false,
+        "image_height": "adapt_image",
+        "fixed_height": 860,
+        "image_height_mb": "adapt_image",
+        "fixed_height_mb": 300,
+        "image_behavior": "none",
+        "use_overlay": false,
+        "use_bg_content": false,
+        "content_position": "start",
+        "content_align": "center",
+        "content_position_mb": "start",
+        "content_align_mb": "center",
+        "full_width": true,
+        "boxed_fullwidth": false,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_rate": 75
+      }
+    },
+    "slideshow_tBCD9z": {
+      "type": "slideshow",
+      "blocks": {
+        "slide_item_ADdKxA": {
+          "type": "_slide-item",
+          "disabled": true,
+          "settings": {
+            "image": "shopify:\/\/shop_images\/894999ab-82f4-40e8-9f3b-3c2e039daeeb.jpg",
+            "url": "",
+            "banner_target": false,
+            "color_scheme": "scheme-672bceb9-5154-411c-8f06-538dd1640832",
+            "content_position": "center",
+            "alignment": "center",
+            "content_position_mb": "center",
+            "alignment_mb": "center",
+            "background_content": false,
+            "bg_opacity": 0,
+            "box_square": false,
+            "content_rounded": false,
+            "use_border_content": false,
+            "border_opacity": 0,
+            "border_style": "none",
+            "border_pd_dk": 0,
+            "padding_vertical": 0,
+            "padding_horizontal": 0,
+            "min_width_content": 100,
+            "border_pd": 0
+          },
+          "blocks": {
+            "text_9XPd7a": {
+              "type": "text",
+              "name": "Text",
+              "settings": {
+                "text": "<h1>Oct.8 - Oct.11, 2026 PDT<\/h1><h1>Glomyx Big Deal Days Encore<\/h1><h1>UP TO 50% OFF<\/h1><h1>One Last Chance to Light Up Halloween.<\/h1><h1>This Deal Has Ended<\/h1><h1><strong>00<\/strong>Days<strong>00<\/strong>Hours<strong>00<\/strong>Min<strong>00<\/strong>Sec<\/h1>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "text_size": "base",
+                "text_color": "hdt-s-text",
+                "font_size_text_lg": 16,
+                "font_size_text_md": 14,
+                "font_size_text": 14,
+                "font_weight_text": 400,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "heading_fyggKC": {
+              "type": "heading",
+              "disabled": true,
+              "settings": {
+                "heading": "",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "heading_size": "h1",
+                "text_color": "hdt-s-text",
+                "font_size_heading_lg": 80,
+                "font_size_heading_md": 30,
+                "font_size_heading": 24,
+                "font_weight_heading": 400,
+                "letter_spacing_heading": 0
+              },
+              "blocks": {}
+            },
+            "spacer_YEbP8T": {
+              "type": "spacer",
+              "disabled": true,
+              "settings": {
+                "direction": false,
+                "space_lg": 18,
+                "space_md": 18,
+                "space": 18
+              },
+              "blocks": {}
+            },
+            "text_ctCQqj": {
+              "type": "text",
+              "settings": {
+                "text": "",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "text_size": "xl",
+                "text_color": "hdt-s-text",
+                "font_size_text_lg": 46,
+                "font_size_text_md": 14,
+                "font_size_text": 16,
+                "font_weight_text": 400,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "spacer_Lm3Je8": {
+              "type": "spacer",
+              "disabled": true,
+              "settings": {
+                "direction": false,
+                "space_lg": 48,
+                "space_md": 30,
+                "space": 20
+              },
+              "blocks": {}
+            },
+            "button_cm6WNK": {
+              "type": "button",
+              "disabled": true,
+              "settings": {
+                "label": "",
+                "link": "shopify:\/\/collections\/new-arrival",
+                "open_in_new_tab": false,
+                "full_width": false,
+                "style_class": "solid",
+                "font_size": "custom custom-inline",
+                "font_weight": "medium",
+                "font_size_btn": 18,
+                "padding_btn": 30,
+                "min_width_btn": 100,
+                "min_width_dt_btn": 216,
+                "min_height_btn": 51,
+                "icon": "arrow_simple",
+                "icon_position": "after",
+                "icon_height": 10,
+                "icon_spacing": 5
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "text_9XPd7a",
+            "heading_fyggKC",
+            "spacer_YEbP8T",
+            "text_ctCQqj",
+            "spacer_Lm3Je8",
+            "button_cm6WNK"
+          ]
+        },
+        "slide_item_pA3jjx": {
+          "type": "_slide-item",
+          "disabled": true,
+          "settings": {
+            "url": "",
+            "banner_target": false,
+            "color_scheme": "scheme-672bceb9-5154-411c-8f06-538dd1640832",
+            "content_position": "center",
+            "alignment": "center",
+            "content_position_mb": "center",
+            "alignment_mb": "center",
+            "background_content": false,
+            "bg_opacity": 0,
+            "box_square": false,
+            "content_rounded": false,
+            "use_border_content": false,
+            "border_opacity": 0,
+            "border_style": "none",
+            "border_pd_dk": 0,
+            "padding_vertical": 30,
+            "padding_horizontal": 30,
+            "min_width_content": 350,
+            "border_pd": 0
+          },
+          "blocks": {
+            "heading_jDwDgm": {
+              "type": "heading",
+              "settings": {
+                "heading": "<p>The mystery behind<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "heading_size": "h1",
+                "text_color": "hdt-s-text",
+                "font_size_heading_lg": 80,
+                "font_size_heading_md": 30,
+                "font_size_heading": 24,
+                "font_weight_heading": 400,
+                "letter_spacing_heading": 0
+              },
+              "blocks": {}
+            },
+            "spacer_pVWnWz": {
+              "type": "spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 18,
+                "space_md": 18,
+                "space": 18
+              },
+              "blocks": {}
+            },
+            "text_WTVKay": {
+              "type": "text",
+              "settings": {
+                "text": "<p>From casual to formal, we've got you covered<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "text_size": "custom",
+                "text_color": "hdt-s-text",
+                "font_size_text_lg": 20,
+                "font_size_text_md": 14,
+                "font_size_text": 16,
+                "font_weight_text": 400,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "spacer_qMELPx": {
+              "type": "spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 48,
+                "space_md": 30,
+                "space": 20
+              },
+              "blocks": {}
+            },
+            "button_KCmapF": {
+              "type": "button",
+              "settings": {
+                "label": "Shop collection",
+                "link": "shopify:\/\/collections\/new-arrival",
+                "open_in_new_tab": false,
+                "full_width": false,
+                "style_class": "solid",
+                "font_size": "custom custom-inline",
+                "font_weight": "medium",
+                "font_size_btn": 18,
+                "padding_btn": 30,
+                "min_width_btn": 100,
+                "min_width_dt_btn": 216,
+                "min_height_btn": 51,
+                "icon": "arrow_simple",
+                "icon_position": "after",
+                "icon_height": 10,
+                "icon_spacing": 5
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_jDwDgm",
+            "spacer_pVWnWz",
+            "text_WTVKay",
+            "spacer_qMELPx",
+            "button_KCmapF"
+          ]
+        },
+        "slide_item_HFWFfc": {
+          "type": "_slide-item",
+          "disabled": true,
+          "settings": {
+            "url": "",
+            "banner_target": false,
+            "color_scheme": "scheme-672bceb9-5154-411c-8f06-538dd1640832",
+            "content_position": "center",
+            "alignment": "center",
+            "content_position_mb": "center",
+            "alignment_mb": "center",
+            "background_content": false,
+            "bg_opacity": 0,
+            "box_square": false,
+            "content_rounded": false,
+            "use_border_content": false,
+            "border_opacity": 0,
+            "border_style": "none",
+            "border_pd_dk": 0,
+            "padding_vertical": 30,
+            "padding_horizontal": 30,
+            "min_width_content": 350,
+            "border_pd": 0
+          },
+          "blocks": {
+            "heading_3fweJE": {
+              "type": "heading",
+              "settings": {
+                "heading": "<p>Multi - faceted Beauty<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "heading_size": "h1",
+                "text_color": "hdt-s-text",
+                "font_size_heading_lg": 80,
+                "font_size_heading_md": 30,
+                "font_size_heading": 24,
+                "font_weight_heading": 400,
+                "letter_spacing_heading": 0
+              },
+              "blocks": {}
+            },
+            "spacer_DtyHMg": {
+              "type": "spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 18,
+                "space_md": 18,
+                "space": 18
+              },
+              "blocks": {}
+            },
+            "text_eznkTL": {
+              "type": "text",
+              "settings": {
+                "text": "<p>From casual to formal, we've got you covered<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "text_size": "custom",
+                "text_color": "hdt-s-text",
+                "font_size_text_lg": 20,
+                "font_size_text_md": 14,
+                "font_size_text": 16,
+                "font_weight_text": 400,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            },
+            "spacer_cRtKfJ": {
+              "type": "spacer",
+              "settings": {
+                "direction": false,
+                "space_lg": 48,
+                "space_md": 30,
+                "space": 20
+              },
+              "blocks": {}
+            },
+            "button_g3D6Gj": {
+              "type": "button",
+              "settings": {
+                "label": "Shop collection",
+                "link": "shopify:\/\/collections\/new-arrival",
+                "open_in_new_tab": false,
+                "full_width": false,
+                "style_class": "solid",
+                "font_size": "custom custom-inline",
+                "font_weight": "medium",
+                "font_size_btn": 18,
+                "padding_btn": 20,
+                "min_width_btn": 100,
+                "min_width_dt_btn": 216,
+                "min_height_btn": 51,
+                "icon": "arrow_simple",
+                "icon_position": "after",
+                "icon_height": 10,
+                "icon_spacing": 5
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_3fweJE",
+            "spacer_DtyHMg",
+            "text_eznkTL",
+            "spacer_cRtKfJ",
+            "button_g3D6Gj"
+          ]
+        }
+      },
+      "block_order": [
+        "slide_item_ADdKxA",
+        "slide_item_pA3jjx",
+        "slide_item_HFWFfc"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "image_height": "adapt_image",
+        "fixed_height": 860,
+        "image_height_mb": "fixed",
+        "fixed_height_mb": 450,
+        "is_fade": false,
+        "loop": true,
+        "auto_play": 7,
+        "pause_hover": true,
+        "navUI": false,
+        "nav_des": "default",
+        "nav_rounded_full": false,
+        "dotUI": true,
+        "dot_vertical": false,
+        "dot_style": "outline",
+        "dot_align": "center",
+        "dot_space": 50,
+        "color_scheme": "scheme-67a7ca9f-3333-4245-b79f-2e9849d7e615",
+        "full_width": true,
+        "rounded": "none",
+        "padding_top": 0,
+        "padding_bottom": 25,
+        "padding_rate": 22
+      }
+    },
+    "featured_product_UFcY8K": {
+      "type": "featured-product",
+      "blocks": {
+        "group_product_c6JyTz": {
+          "type": "_group-product",
+          "settings": {},
+          "blocks": {
+            "product_title_h8hQCU": {
+              "type": "_product-title",
+              "settings": {
+                "hdt_pr_title_size": "h5"
+              },
+              "blocks": {}
+            },
+            "product_badges_PA3AkH": {
+              "type": "_product-badges",
+              "settings": {
+                "special": "",
+                "min": 10,
+                "max": 80,
+                "content": "Selling fast! [count] people have this in their carts.",
+                "icon_svg": "flash",
+                "ani": "none"
+              },
+              "blocks": {}
+            },
+            "product_price_BMFeGU": {
+              "type": "_product-price",
+              "settings": {},
+              "blocks": {}
+            },
+            "product_countdown_Qq6FYq": {
+              "type": "_product-countdown",
+              "settings": {
+                "color_scheme": "",
+                "icon": "none",
+                "svg_upload": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" class=\"hdt-ani-tada is--infinite hdt-inine-block\" width=\"14\" height=\"14\" viewBox=\"0 0 14 14\"><path d=\"M6.7796 0.828412C3.1501 0.828412 0.193808 3.7847 0.193808 7.41421C0.193808 11.0437 3.1501 14 6.7796 14C10.4091 14 13.3654 11.0437 13.3654 7.41421C13.3654 3.7847 10.4091 0.828412 6.7796 0.828412ZM6.7796 12.5365C3.95503 12.5365 1.65732 10.2388 1.65732 7.41421C1.65732 4.58963 3.95503 2.29192 6.7796 2.29192C9.60418 2.29192 11.9019 4.58963 11.9019 7.41421C11.9019 10.2388 9.60418 12.5365 6.7796 12.5365ZM0.252349 2.65048C-0.0549885 2.38705 -0.0842587 1.91873 0.179173 1.61871C0.669449 1.05526 1.24754 0.550345 1.88416 0.125928C2.22077 -0.100916 2.67446 -0.0131058 2.9013 0.323501C3.12814 0.660109 3.04033 1.1138 2.70373 1.34064C2.17686 1.69188 1.70122 2.1163 1.29144 2.58462C1.14509 2.75293 0.947516 2.83342 0.742624 2.83342C0.564631 2.83384 0.392712 2.76872 0.259666 2.65048H0.252349ZM10.8555 1.34064C10.5189 1.1138 10.4311 0.660109 10.6579 0.323501C10.8847 -0.0131058 11.3384 -0.100916 11.675 0.125928C12.3117 0.550345 12.8824 1.05526 13.38 1.61871C13.6435 1.92604 13.6142 2.38705 13.3069 2.65048C13.2349 2.71418 13.1511 2.76303 13.0602 2.79421C12.9693 2.82539 12.8732 2.83829 12.7773 2.83217C12.6814 2.82605 12.5876 2.80102 12.5015 2.75854C12.4153 2.71606 12.3383 2.65695 12.2751 2.58462C11.859 2.1117 11.3844 1.69368 10.8628 1.34064H10.8555ZM8.71875 8.1606C9.01877 8.43135 9.04804 8.89235 8.77729 9.19237C8.63094 9.35336 8.43337 9.44117 8.22848 9.44117C8.05286 9.44117 7.88455 9.38263 7.74552 9.25823L6.28933 7.96302C6.13566 7.82399 6.04053 7.62642 6.04053 7.41421V4.48719C6.04053 4.08472 6.36982 3.75543 6.77228 3.75543C7.17475 3.75543 7.50404 4.08472 7.50404 4.48719V7.08492L8.71875 8.1606Z\"><\/path><\/svg>",
+                "ani": "hdt-ani-flash",
+                "content": "HURRY UP! SALE ENDS IN:",
+                "alignment": "center",
+                "effect_cd": "move_top"
+              },
+              "blocks": {}
+            },
+            "product_variant_picker_RQNGzY": {
+              "type": "_product-variant-picker",
+              "settings": {
+                "enable_historystate": false,
+                "color_picker_type": "color_rounded",
+                "color_size": "small",
+                "picker_type": "block",
+                "size_chart_source": "page",
+                "size_chart_page": "",
+                "title": "Variant picker"
+              },
+              "blocks": {}
+            },
+            "quantity_selector_diAR93": {
+              "type": "_quantity-selector",
+              "settings": {},
+              "blocks": {}
+            },
+            "product_buy_button_DiFRtt": {
+              "type": "_product-buy-button",
+              "settings": {
+                "show_dynamic_checkout": true,
+                "show_gift_card_recipient": true,
+                "show_wishlist": true,
+                "show_compare": false,
+                "show_price_variant": true
+              },
+              "blocks": {}
+            },
+            "product_back_instock_YfVxPG": {
+              "type": "_product_back_instock",
+              "settings": {
+                "only_show_soldout": true
+              },
+              "blocks": {}
+            },
+            "delivery_return_GYkWVa": {
+              "type": "_delivery_return",
+              "disabled": true,
+              "settings": {
+                "icon_delivery": "ship",
+                "content_devivery": "<p>Delivery: <strong>9–13 business days<\/strong> after dispatch (Europe &amp; UK). USA &amp; Canada 9–14, Australia &amp; NZ 10–18, rest of world 15–30. Processing: 3 business days.<\/p>",
+                "icon_return": "return_order",
+                "content_return": "<p>Return within <strong>30 days<\/strong> of purchase. Duties & taxes are non-refundable.<\/p>"
+              },
+              "blocks": {}
+            },
+            "product_trust_badge_Etp8Tt": {
+              "type": "_product-trust-badge",
+              "disabled": true,
+              "settings": {
+                "show_icon": true,
+                "mess": "Guaranteed Safe Checkout",
+                "source": "1",
+                "wimg": 350,
+                "svg": "visa,master,maestro,jcb,american_express,diners_club,discover,klarna",
+                "height": 30
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "product_title_h8hQCU",
+            "product_badges_PA3AkH",
+            "product_price_BMFeGU",
+            "product_countdown_Qq6FYq",
+            "product_variant_picker_RQNGzY",
+            "quantity_selector_diAR93",
+            "product_buy_button_DiFRtt",
+            "product_back_instock_YfVxPG",
+            "delivery_return_GYkWVa",
+            "product_trust_badge_Etp8Tt"
+          ]
+        },
+        "featured-product": {
+          "type": "_product-medias",
+          "static": true,
+          "settings": {
+            "display_by_block": true,
+            "color_scheme": "scheme-2",
+            "desktop_media_layout": "thumbnail_left",
+            "media_size": "medium",
+            "mobile_media_layout": "thumbnails",
+            "enable_thumb_efect": true,
+            "show_first_media": false,
+            "use_select_varaint_change_media": true,
+            "enable_media_autoplay": false,
+            "enable_video_looping": false,
+            "image_ratio": "adapt_image",
+            "image_size": true,
+            "image_zoom": "zoom",
+            "image_zoom_type": "external",
+            "zoom_level": 2,
+            "max_zoom_lightbox": 3,
+            "navUI": true,
+            "nav_des": "default",
+            "nav_shape": "rounded"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "group_product_c6JyTz"
+      ],
+      "disabled": true,
+      "name": "Featured product",
+      "settings": {
+        "product": "womens-v-neck-cashmere-sweater",
+        "product_list_fbt": [],
+        "color_scheme": "",
+        "full_width": false,
+        "padding_top": 0,
+        "padding_bottom": 52,
+        "padding_rate": 75
+      }
+    },
+    "featured_collection_carousel_7FmHaD": {
+      "type": "featured-collection-carousel",
+      "blocks": {
+        "featured-collection-carousel": {
+          "type": "_collection_heading",
+          "static": true,
+          "settings": {
+            "one_line": false,
+            "alignment": "center",
+            "row_gap": 15,
+            "margin_bottom": 67
+          },
+          "blocks": {
+            "heading_79TDYC": {
+              "type": "heading",
+              "settings": {
+                "heading": "<h2>Christmas promotion<\/h2>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "heading_size": "h2",
+                "text_color": "hdt-s-text",
+                "font_size_heading_lg": 42,
+                "font_size_heading_md": 30,
+                "font_size_heading": 24,
+                "font_weight_heading": 400,
+                "letter_spacing_heading": 0
+              },
+              "blocks": {}
+            },
+            "heading_slider_button_9HEWeX": {
+              "type": "_heading_slider_button",
+              "settings": {
+                "nav_des": "simple",
+                "nav_size": "large",
+                "nav_icon": "arrow_right",
+                "view_all": true,
+                "btn_label": "VIEW ALL",
+                "view_all_url": "shopify:\/\/collections\/christmas-promotion"
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_79TDYC",
+            "heading_slider_button_9HEWeX"
+          ]
+        }
+      },
+      "disabled": true,
+      "settings": {
+        "collection": "new-trendy-item",
+        "product_list": [],
+        "product_des": "4",
+        "image_ratio": "asos",
+        "image_size": true,
+        "show_vendor": false,
+        "pr_border": "none",
+        "products_count": 50,
+        "col_dk": "4",
+        "col_tb": "3",
+        "col_mb": "2",
+        "half_item": true,
+        "navUI": true,
+        "btn_vi": "always",
+        "nav_des": "default",
+        "nav_shape": "rounded",
+        "nav_size": "small",
+        "nav_pos": "on_border",
+        "nav_icon": "chrvon",
+        "dotUI": false,
+        "dots_des": "default",
+        "dots_align": "center",
+        "dot_distance": 30,
+        "section_fullwidth": false,
+        "color_scheme": "scheme-2",
+        "padding_top": 14,
+        "padding_bottom": 100,
+        "padding_rate": 50
+      }
+    },
+    "featured_product_ERzfX9": {
+      "type": "featured-product",
+      "blocks": {
+        "group_product_h4feNB": {
+          "type": "_group-product",
+          "settings": {},
+          "blocks": {
+            "product_title_bVpwRr": {
+              "type": "_product-title",
+              "settings": {
+                "hdt_pr_title_size": "h5"
+              },
+              "blocks": {}
+            },
+            "product_badges_VYp8hH": {
+              "type": "_product-badges",
+              "settings": {
+                "special": "",
+                "min": 10,
+                "max": 80,
+                "content": "Selling fast! [count] people have this in their carts.",
+                "icon_svg": "flash",
+                "ani": "none"
+              },
+              "blocks": {}
+            },
+            "product_price_XazKKJ": {
+              "type": "_product-price",
+              "settings": {},
+              "blocks": {}
+            },
+            "product_countdown_RUBExD": {
+              "type": "_product-countdown",
+              "settings": {
+                "color_scheme": "",
+                "icon": "none",
+                "svg_upload": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" class=\"hdt-ani-tada is--infinite hdt-inine-block\" width=\"14\" height=\"14\" viewBox=\"0 0 14 14\"><path d=\"M6.7796 0.828412C3.1501 0.828412 0.193808 3.7847 0.193808 7.41421C0.193808 11.0437 3.1501 14 6.7796 14C10.4091 14 13.3654 11.0437 13.3654 7.41421C13.3654 3.7847 10.4091 0.828412 6.7796 0.828412ZM6.7796 12.5365C3.95503 12.5365 1.65732 10.2388 1.65732 7.41421C1.65732 4.58963 3.95503 2.29192 6.7796 2.29192C9.60418 2.29192 11.9019 4.58963 11.9019 7.41421C11.9019 10.2388 9.60418 12.5365 6.7796 12.5365ZM0.252349 2.65048C-0.0549885 2.38705 -0.0842587 1.91873 0.179173 1.61871C0.669449 1.05526 1.24754 0.550345 1.88416 0.125928C2.22077 -0.100916 2.67446 -0.0131058 2.9013 0.323501C3.12814 0.660109 3.04033 1.1138 2.70373 1.34064C2.17686 1.69188 1.70122 2.1163 1.29144 2.58462C1.14509 2.75293 0.947516 2.83342 0.742624 2.83342C0.564631 2.83384 0.392712 2.76872 0.259666 2.65048H0.252349ZM10.8555 1.34064C10.5189 1.1138 10.4311 0.660109 10.6579 0.323501C10.8847 -0.0131058 11.3384 -0.100916 11.675 0.125928C12.3117 0.550345 12.8824 1.05526 13.38 1.61871C13.6435 1.92604 13.6142 2.38705 13.3069 2.65048C13.2349 2.71418 13.1511 2.76303 13.0602 2.79421C12.9693 2.82539 12.8732 2.83829 12.7773 2.83217C12.6814 2.82605 12.5876 2.80102 12.5015 2.75854C12.4153 2.71606 12.3383 2.65695 12.2751 2.58462C11.859 2.1117 11.3844 1.69368 10.8628 1.34064H10.8555ZM8.71875 8.1606C9.01877 8.43135 9.04804 8.89235 8.77729 9.19237C8.63094 9.35336 8.43337 9.44117 8.22848 9.44117C8.05286 9.44117 7.88455 9.38263 7.74552 9.25823L6.28933 7.96302C6.13566 7.82399 6.04053 7.62642 6.04053 7.41421V4.48719C6.04053 4.08472 6.36982 3.75543 6.77228 3.75543C7.17475 3.75543 7.50404 4.08472 7.50404 4.48719V7.08492L8.71875 8.1606Z\"><\/path><\/svg>",
+                "ani": "hdt-ani-flash",
+                "content": "HURRY UP! SALE ENDS IN:",
+                "alignment": "center",
+                "effect_cd": "move_top"
+              },
+              "blocks": {}
+            },
+            "product_variant_picker_dcdqTY": {
+              "type": "_product-variant-picker",
+              "settings": {
+                "enable_historystate": false,
+                "color_picker_type": "color_rounded",
+                "color_size": "small",
+                "picker_type": "block",
+                "size_chart_source": "page",
+                "size_chart_page": "",
+                "title": "Variant picker"
+              },
+              "blocks": {}
+            },
+            "quantity_selector_ancd4d": {
+              "type": "_quantity-selector",
+              "settings": {},
+              "blocks": {}
+            },
+            "product_buy_button_jj9eFA": {
+              "type": "_product-buy-button",
+              "settings": {
+                "show_dynamic_checkout": true,
+                "show_gift_card_recipient": true,
+                "show_wishlist": true,
+                "show_compare": false,
+                "show_price_variant": true
+              },
+              "blocks": {}
+            },
+            "product_back_instock_JxUqf9": {
+              "type": "_product_back_instock",
+              "settings": {
+                "only_show_soldout": true
+              },
+              "blocks": {}
+            },
+            "delivery_return_FVdGUt": {
+              "type": "_delivery_return",
+              "disabled": true,
+              "settings": {
+                "icon_delivery": "ship",
+                "content_devivery": "<p>Delivery: <strong>9–13 business days<\/strong> after dispatch (Europe &amp; UK). USA &amp; Canada 9–14, Australia &amp; NZ 10–18, rest of world 15–30. Processing: 3 business days.<\/p>",
+                "icon_return": "return_order",
+                "content_return": "<p>Return within <strong>30 days<\/strong> of purchase. Duties & taxes are non-refundable.<\/p>"
+              },
+              "blocks": {}
+            },
+            "product_trust_badge_EWX9bk": {
+              "type": "_product-trust-badge",
+              "disabled": true,
+              "settings": {
+                "show_icon": true,
+                "mess": "Guaranteed Safe Checkout",
+                "source": "1",
+                "wimg": 350,
+                "svg": "visa,master,maestro,jcb,american_express,diners_club,discover,klarna",
+                "height": 30
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "product_title_bVpwRr",
+            "product_badges_VYp8hH",
+            "product_price_XazKKJ",
+            "product_countdown_RUBExD",
+            "product_variant_picker_dcdqTY",
+            "quantity_selector_ancd4d",
+            "product_buy_button_jj9eFA",
+            "product_back_instock_JxUqf9",
+            "delivery_return_FVdGUt",
+            "product_trust_badge_EWX9bk"
+          ]
+        },
+        "featured-product": {
+          "type": "_product-medias",
+          "static": true,
+          "settings": {
+            "display_by_block": true,
+            "color_scheme": "scheme-2",
+            "desktop_media_layout": "thumbnail_left",
+            "media_size": "medium",
+            "mobile_media_layout": "thumbnails",
+            "enable_thumb_efect": true,
+            "show_first_media": false,
+            "use_select_varaint_change_media": true,
+            "enable_media_autoplay": false,
+            "enable_video_looping": false,
+            "image_ratio": "adapt_image",
+            "image_size": true,
+            "image_zoom": "zoom",
+            "image_zoom_type": "external",
+            "zoom_level": 2,
+            "max_zoom_lightbox": 3,
+            "navUI": true,
+            "nav_des": "default",
+            "nav_shape": "rounded"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "group_product_h4feNB"
+      ],
+      "disabled": true,
+      "name": "Featured product",
+      "settings": {
+        "product": "casual-elegant-gold-butterfly-print-loose-two-piece-set",
+        "product_list_fbt": [],
+        "color_scheme": "",
+        "full_width": false,
+        "padding_top": 0,
+        "padding_bottom": 52,
+        "padding_rate": 75
+      }
+    },
+    "collections_list_6fMjgT": {
+      "type": "collections-list",
+      "blocks": {
+        "collection_item_DGnV3j": {
+          "type": "collection_item",
+          "disabled": true,
+          "settings": {
+            "collection": "camp-and-hike",
+            "title": "Blazers",
+            "collection_link": "shopify:\/\/collections\/new-arrival"
+          }
+        },
+        "collection_item_APay7z": {
+          "type": "collection_item",
+          "disabled": true,
+          "settings": {
+            "collection": "ceramic",
+            "title": "Sweaters",
+            "collection_link": "shopify:\/\/collections\/new-arrival"
+          }
+        },
+        "collection_item_aE6iUh": {
+          "type": "collection_item",
+          "disabled": true,
+          "settings": {
+            "collection": "coastal-serenity",
+            "title": "Sneakers",
+            "collection_link": "shopify:\/\/collections\/new-arrival"
+          }
+        },
+        "collection_item_jenKt6": {
+          "type": "collection_item",
+          "disabled": true,
+          "settings": {
+            "collection": "dresses",
+            "title": "Clothing",
+            "collection_link": "shopify:\/\/collections\/new-arrival"
+          }
+        },
+        "collection_item_FUEYg7": {
+          "type": "collection_item",
+          "disabled": true,
+          "settings": {
+            "collection": "new-arrival",
+            "title": "Accessories",
+            "collection_link": "shopify:\/\/collections\/new-arrival"
+          }
+        },
+        "collection_item_zYtW3T": {
+          "type": "collection_item",
+          "disabled": true,
+          "settings": {
+            "collection": "men",
+            "title": "Men",
+            "collection_link": "shopify:\/\/collections\/new-arrival"
+          }
+        },
+        "collection_item_K6H9hy": {
+          "type": "collection_item",
+          "disabled": true,
+          "settings": {
+            "collection": "frontpage",
+            "title": "Shoes",
+            "collection_link": "shopify:\/\/collections\/new-arrival"
+          }
+        }
+      },
+      "block_order": [
+        "collection_item_DGnV3j",
+        "collection_item_APay7z",
+        "collection_item_aE6iUh",
+        "collection_item_jenKt6",
+        "collection_item_FUEYg7",
+        "collection_item_zYtW3T",
+        "collection_item_K6H9hy"
+      ],
+      "disabled": true,
+      "custom_css": [
+        ".hdt-slider__button {border-radius: 50%;}",
+        ".hdt-collection-link {right: 0;}"
+      ],
+      "settings": {
+        "heading_align": "start",
+        "sec_heading": "Premium Categories",
+        "heading_tag": "h4",
+        "heading_size": "h4",
+        "sec_subheading": "",
+        "subheading_size": "base",
+        "heading_reverse": false,
+        "btn_heading_collection": false,
+        "heading_gap": 18,
+        "sec_heading_spacing": 66,
+        "collection_list": [
+          "wdnc-club",
+          "long-sleeves-and-sweatshirts",
+          "hot-sell-t-shirts",
+          "hat"
+        ],
+        "collection_des": "4",
+        "content_size": "xl",
+        "content_weight": "medium",
+        "text_transform": false,
+        "content_position": "end-start",
+        "content_padding": 19,
+        "image_ratio": "asos",
+        "image_size": true,
+        "col_dk": "3",
+        "col_tb": "3",
+        "col_mb": "2",
+        "space_items": "x",
+        "half_item": true,
+        "navUI": true,
+        "btn_vi": "always",
+        "nav_des": "outline",
+        "nav_icon": "chrvon",
+        "nav_pos": "ontop_right",
+        "dotUI": false,
+        "dots_pos": "ontop",
+        "section_fullwidth": true,
+        "boxed_fullwidth": true,
+        "boxed_content": false,
+        "color_scheme": "scheme-2",
+        "padding_top": 78,
+        "padding_bottom": 100,
+        "padding_rate": 50
+      }
+    },
+    "lookbook_product_NmegqK": {
+      "type": "lookbook-product",
+      "blocks": {
+        "pin_product_ADMFrf": {
+          "type": "pin_product",
+          "settings": {
+            "product": "womens-america-has-no-kings-printed-casual-t-shirt-3",
+            "pos_x": 23,
+            "pos_y": 6
+          }
+        },
+        "pin_product_km6QHE": {
+          "type": "pin_product",
+          "settings": {
+            "product": "v-neck-womens-america-has-no-kings-printed-casual-t-shirt",
+            "pos_x": 50,
+            "pos_y": 50
+          }
+        },
+        "pin_product_qafm4i": {
+          "type": "pin_product",
+          "settings": {
+            "product": "retro-no-kings-baseball-cap",
+            "pos_x": 50,
+            "pos_y": 50
+          }
+        },
+        "pin_product_aJefgx": {
+          "type": "pin_product",
+          "settings": {
+            "product": "mens-everything-is-fine-trust-your-government-redacted-print-funny-political-meme-t-shirt",
+            "pos_x": 50,
+            "pos_y": 50
+          }
+        },
+        "pin_product_4hzGr6": {
+          "type": "pin_product",
+          "settings": {
+            "product": "womens-no-kings-in-america-t-shirt",
+            "pos_x": 27,
+            "pos_y": 55
+          }
+        },
+        "pin_product_bKei9m": {
+          "type": "pin_product",
+          "settings": {
+            "product": "womens-no-kings-in-america-print-t-shirt-2",
+            "pos_x": 50,
+            "pos_y": 50
+          }
+        }
+      },
+      "block_order": [
+        "pin_product_ADMFrf",
+        "pin_product_km6QHE",
+        "pin_product_qafm4i",
+        "pin_product_aJefgx",
+        "pin_product_4hzGr6",
+        "pin_product_bKei9m"
+      ],
+      "disabled": true,
+      "custom_css": [
+        "@media (min-width: 1600px) {.hdt-slider_wrap {margin-inline-start: 2rem; }}",
+        ".hdt-slider__button {border-radius: 50%;}",
+        "@media (min-width: 1150px) {.hdt-card-product .hdt-card-product__info {padding-top: 0; } .hdt-heading {font-size: 5.2rem; }}"
+      ],
+      "settings": {
+        "label": "New product special offer: 49% off",
+        "heading": "Shop this look",
+        "product_des": "1",
+        "image_ratio": "adapt_image",
+        "navUI": true,
+        "color_scheme": "scheme-2",
+        "full_width": false,
+        "padding_top": 30,
+        "padding_bottom": 65,
+        "padding_rate": 50
+      }
+    },
+    "featured_collection_carousel_FhgUeU": {
+      "type": "featured-collection-carousel",
+      "blocks": {
+        "featured-collection-carousel": {
+          "type": "_collection_heading",
+          "static": true,
+          "settings": {
+            "one_line": false,
+            "alignment": "center",
+            "row_gap": 15,
+            "margin_bottom": 67
+          },
+          "blocks": {
+            "heading_tFpdUr": {
+              "type": "heading",
+              "settings": {
+                "heading": "<p>No Kings Women<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "heading_size": "h4",
+                "text_color": "hdt-s-text",
+                "font_size_heading_lg": 42,
+                "font_size_heading_md": 30,
+                "font_size_heading": 24,
+                "font_weight_heading": 400,
+                "letter_spacing_heading": 0
+              },
+              "blocks": {}
+            },
+            "heading_slider_button_Ti38Ji": {
+              "type": "_heading_slider_button",
+              "settings": {
+                "nav_des": "simple",
+                "nav_size": "medium",
+                "nav_icon": "arrow_right",
+                "view_all": true,
+                "btn_label": "VIEW ALL",
+                "view_all_url": ""
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_tFpdUr",
+            "heading_slider_button_Ti38Ji"
+          ]
+        }
+      },
+      "disabled": true,
+      "settings": {
+        "collection": "women-1",
+        "product_list": [],
+        "product_des": "4",
+        "image_ratio": "asos",
+        "image_size": true,
+        "show_vendor": false,
+        "pr_border": "none",
+        "products_count": 50,
+        "col_dk": "4",
+        "col_tb": "3",
+        "col_mb": "2",
+        "half_item": true,
+        "navUI": true,
+        "btn_vi": "hover",
+        "nav_des": "default",
+        "nav_shape": "rounded",
+        "nav_size": "small",
+        "nav_pos": "on_border",
+        "nav_icon": "chrvon",
+        "dotUI": false,
+        "dots_des": "default",
+        "dots_align": "center",
+        "dot_distance": 30,
+        "section_fullwidth": false,
+        "color_scheme": "scheme-2",
+        "padding_top": 14,
+        "padding_bottom": 100,
+        "padding_rate": 50
+      }
+    },
+    "hero_image_wbxzqd": {
+      "type": "hero-image",
+      "blocks": {
+        "heading_jwExQM": {
+          "type": "heading",
+          "settings": {
+            "heading": "<p>Last Chance Offers<\/p>",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "heading_size": "h3",
+            "text_color": "hdt-s-text",
+            "font_size_heading_lg": 52,
+            "font_size_heading_md": 30,
+            "font_size_heading": 24,
+            "font_weight_heading": 400,
+            "letter_spacing_heading": 0
+          },
+          "blocks": {}
+        },
+        "spacer_zYbUJg": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 20,
+            "space_md": 20,
+            "space": 16
+          },
+          "blocks": {}
+        },
+        "text_yFhyMf": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Get Them Before They're Gone<\/p>",
+            "hidden_br_mobile": false,
+            "hidden_on_mobile": false,
+            "text_size": "custom",
+            "text_color": "hdt-s-text",
+            "font_size_text_lg": 20,
+            "font_size_text_md": 14,
+            "font_size_text": 16,
+            "font_weight_text": 400,
+            "letter_spacing_text": 0
+          },
+          "blocks": {}
+        },
+        "spacer_BXjLT3": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 20,
+            "space_md": 50,
+            "space": 20
+          },
+          "blocks": {}
+        },
+        "countdown_jg9333": {
+          "type": "_countdown",
+          "settings": {
+            "color_scheme": "scheme-2",
+            "cd_style": "solid",
+            "rounded_full": true,
+            "space_item": 20,
+            "year": 2030,
+            "month": 4,
+            "day": 19,
+            "hour": 12,
+            "minute": 0,
+            "effect_cd": "move_top",
+            "uppercase": true,
+            "prepend_number": false,
+            "hide_on_complete": false,
+            "mess_complete": ""
+          },
+          "blocks": {}
+        },
+        "spacer_GKBGXW": {
+          "type": "spacer",
+          "settings": {
+            "direction": false,
+            "space_lg": 36,
+            "space_md": 50,
+            "space": 20
+          },
+          "blocks": {}
+        },
+        "button_y8PdbE": {
+          "type": "button",
+          "settings": {
+            "label": "Shop now - $129",
+            "link": "shopify:\/\/products\/bound-to-things-up-t-shirt",
+            "open_in_new_tab": true,
+            "full_width": false,
+            "style_class": "solid",
+            "font_size": "m",
+            "font_weight": "semibold",
+            "font_size_btn": 14,
+            "padding_btn": 30,
+            "min_width_btn": 100,
+            "min_width_dt_btn": 100,
+            "min_height_btn": 40,
+            "icon": "none",
+            "icon_position": "after",
+            "icon_height": 14,
+            "icon_spacing": 5
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "heading_jwExQM",
+        "spacer_zYbUJg",
+        "text_yFhyMf",
+        "spacer_BXjLT3",
+        "countdown_jg9333",
+        "spacer_GKBGXW",
+        "button_y8PdbE"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "settings": {
+        "link_img": "",
+        "target": false,
+        "image_height": "adapt_image",
+        "fixed_height": 860,
+        "image_height_mb": "fixed",
+        "fixed_height_mb": 300,
+        "image_behavior": "none",
+        "use_overlay": false,
+        "use_bg_content": false,
+        "content_position": "center-start",
+        "content_align": "left",
+        "content_position_mb": "center",
+        "content_align_mb": "left",
+        "full_width": true,
+        "boxed_fullwidth": false,
+        "color_scheme": "scheme-00a29035-eaa1-46e8-96a5-c2a7eb39a431",
+        "padding_top": 40,
+        "padding_bottom": 100,
+        "padding_rate": 50
+      }
+    },
+    "icon_box_dcE8bR": {
+      "type": "icon-box",
+      "blocks": {
+        "icon_block_gJHV7C": {
+          "type": "_icon_block",
+          "settings": {
+            "icon": "car",
+            "svg_upload": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"40\" height=\"40\" viewBox=\"0 0 40 40\" fill=\"none\">\n  <path d=\"M2.65596 18.3125C2.24256 21.7473 2.92967 25.3467 4.43932 28.2915C-3.3167 39.5079 1.30657 43.6922 12.3244 36.1638C16.92 38.5861 23.1848 38.6619 27.8457 36.3432C31.2954 38.5939 34.3735 40 36.4923 40C40.2207 39.7958 39.8817 36.3737 37.78 32.1603C37.9339 32.1979 39.111 32.6404 39.2506 32.6127C40.0314 32.6255 40.2313 31.4718 39.4747 31.2307L36.6384 30.2855C36.5501 30.2557 36.4567 30.2437 36.3638 30.2502C36.2708 30.2566 36.18 30.2814 36.0967 30.323C36.0133 30.3647 35.939 30.4224 35.878 30.4928C35.817 30.5633 35.7706 30.6451 35.7414 30.7336L34.7962 33.57C34.5168 34.4556 35.8272 34.9009 36.1413 34.0188L36.5341 32.8389C40.3519 40.6616 35.7563 39.4739 29.2872 35.5732C37.0284 31.2342 40.3972 20.4504 36.1073 12.3803C39.4003 7.40316 40.9815 3.16209 39.2031 1.3837C37.9736 0.154135 35.5861 0.42288 32.1037 2.17504L32.5193 0.927043C32.8001 0.0399718 31.4826 -0.401791 31.1748 0.480316L30.2296 3.31667C30.1703 3.49496 30.1842 3.68949 30.2682 3.85754C30.3523 4.02559 30.4996 4.15342 30.6778 4.21296C30.665 4.21225 33.8828 5.30212 33.7382 5.19434C34.5196 5.2064 34.7196 4.05554 33.9623 3.81233L32.783 3.41949C40.7319 -0.466318 39.3797 4.3718 35.3216 10.9784C30.7423 3.23584 19.8173 0.16548 11.7997 4.74974C1.59162 -3.11122 -4.55193 0.639861 4.15923 12.9312C3.37443 14.6336 2.86694 16.4498 2.65596 18.3125ZM3.98763 21.2751C5.25619 23.1925 7.46713 24.7922 9.23986 25.9388C9.74331 26.2621 10.2652 26.5961 10.512 27.023C11.0282 27.9171 10.3134 29.1736 9.98298 29.6714C9.52491 30.35 9.00799 30.9882 8.61444 31.7178C5.94401 28.9878 4.22234 25.3289 3.98763 21.2751ZM2.3312 38.2563C1.57957 37.5047 1.90716 34.7974 5.20088 29.6508C6.64318 31.9732 8.60069 33.9324 10.9218 35.3767C6.41768 38.2386 3.24876 39.1739 2.3312 38.2563ZM20.2662 36.6311C17.997 36.6324 15.7527 36.1572 13.6788 35.2363C15.4605 33.9744 17.1882 32.6377 18.8572 31.23C18.4995 30.9188 18.144 30.6052 17.7908 30.289C15.8067 31.9483 13.9425 33.3523 12.2386 34.5102C11.3359 33.9973 10.484 33.3997 9.69438 32.7255C10.0262 31.9625 10.6758 31.1903 11.1636 30.4571C12.8215 28.0561 12.2003 25.9012 10.0106 24.7489C7.7529 23.3343 4.81727 21.017 4.08123 18.3423C4.25354 16.9305 4.60596 15.574 5.1165 14.2955C10.5269 21.8161 18.931 30.1607 26.4587 35.4065C24.4947 36.2164 22.3906 36.6325 20.2662 36.6311ZM31.6102 32.0235C31.2656 31.213 30.3672 30.1763 30.5324 29.3927C30.8288 28.3809 32.3668 27.681 32.9561 26.7074C34.3771 24.3178 33.1163 22.9017 36.4817 22.0607C36.0668 25.9522 34.2771 29.4367 31.6102 32.0235ZM32.7774 13.3935C33.3985 12.827 33.685 12.0683 33.8197 11.2613C34.0445 11.5974 34.2551 11.9435 34.4558 12.2966C31.7166 16.471 25.9198 23.0428 21.0122 27.4633C21.371 27.7817 21.7283 28.0979 22.08 28.3993C26.838 24.054 31.7591 18.611 35.1826 13.7389C36.1247 15.8588 36.5983 18.157 36.571 20.4766C35.635 20.956 34.5231 21.0779 33.6758 21.7899C32.8093 22.5089 32.5668 23.4938 32.3526 24.3632C32.2108 24.9375 32.0782 25.4793 31.7839 25.9076C31.0082 26.9691 29.4546 27.6264 29.1461 29.0885C28.8015 30.6195 30.0566 31.7533 30.4842 33.0204C29.6922 33.6595 28.8423 34.2233 27.9456 34.7045C21.3582 30.5627 10.19 19.5031 5.79794 12.81C6.48294 11.4966 7.34286 10.2822 8.35421 9.19999C9.06117 11.7428 11.7862 14.4068 14.4056 12.5589C14.7934 12.2576 15.0806 11.8265 15.4338 11.5563C15.7876 11.3081 16.2577 11.2918 16.5789 11.3195C17.5078 11.3492 17.6468 12.1065 17.9546 12.9121C18.5048 14.4281 19.2763 15.5095 20.252 16.1292C21.5319 16.9475 23.3068 16.822 24.2718 15.6272C24.7484 15.0677 24.9207 14.2615 25.3454 13.7339C25.8758 13.1262 26.8465 13.2461 27.138 13.2985C28.9171 13.7651 31.2755 14.838 32.7774 13.3935ZM20.2662 4.01229C25.1419 4.01229 29.5212 6.1658 32.5122 9.56801C32.6044 14.014 30.2417 12.6447 27.3833 11.9009C26.1126 11.6719 24.9788 12.0002 24.2761 12.8015C23.7556 13.3815 23.5918 14.1672 23.1678 14.7351C21.5362 16.1881 19.9088 14.2778 19.2862 12.4263C19.0182 11.696 18.7686 10.8791 18.0609 10.3679C16.9526 9.65452 15.5664 9.77435 14.6148 10.3983C14.173 10.7061 13.8964 11.1358 13.5213 11.4485C12.7584 12.0555 11.5536 11.6329 10.8736 10.8919C10.2163 10.18 9.82769 9.17588 9.48308 8.1009C12.3599 5.55952 16.1343 4.013 20.2662 4.013V4.01229ZM1.69869 2.38777C2.46664 1.61982 5.26541 1.97224 10.6219 5.45954C8.26849 6.99144 6.31024 9.05757 4.90661 11.4896C1.78804 6.71321 0.744967 3.33936 1.69798 2.38635L1.69869 2.38777Z\" fill=\"black\"><\/path>\n<\/svg>",
+            "width_lg": 30,
+            "width_md": 30,
+            "width": 30
+          },
+          "blocks": {
+            "heading_V6rFfg": {
+              "type": "heading",
+              "settings": {
+                "heading": "<p>Free Shipping<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "heading_size": "h_custom",
+                "text_color": "hdt-s-text",
+                "font_size_heading_lg": 18,
+                "font_size_heading_md": 18,
+                "font_size_heading": 18,
+                "font_weight_heading": 400,
+                "letter_spacing_heading": 0
+              },
+              "blocks": {}
+            },
+            "spacer_z7hEVc": {
+              "type": "spacer",
+              "disabled": true,
+              "settings": {
+                "direction": false,
+                "space_lg": 10,
+                "space_md": 10,
+                "space": 6
+              },
+              "blocks": {}
+            },
+            "text_bHiXMW": {
+              "type": "text",
+              "settings": {
+                "text": "<p>On orders of €29 or more<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "text_size": "custom",
+                "text_color": "hdt-text-secondary",
+                "font_size_text_lg": 14,
+                "font_size_text_md": 14,
+                "font_size_text": 14,
+                "font_weight_text": 400,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_V6rFfg",
+            "spacer_z7hEVc",
+            "text_bHiXMW"
+          ]
+        },
+        "icon_block_9kegLH": {
+          "type": "_icon_block",
+          "settings": {
+            "icon": "car",
+            "svg_upload": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" class=\"\" width=\"34\" height=\"40\" viewBox=\"0 0 34 40\"><path d=\"M33.3333 18.6667H32.6667V10C32.6667 9.82319 32.5964 9.65362 32.4714 9.52859C32.3464 9.40357 32.1768 9.33333 32 9.33333H24V3.33333C23.9989 2.4496 23.6474 1.60237 23.0225 0.97748C22.3976 0.352588 21.5504 0.00105857 20.6667 0H3.33333C2.4496 0.00105857 1.60237 0.352588 0.97748 0.97748C0.352588 1.60237 0.00105857 2.4496 0 3.33333V36.6667C0.00105857 37.5504 0.352588 38.3976 0.97748 39.0225C1.60237 39.6474 2.4496 39.9989 3.33333 40H20.6667C21.5504 39.9989 22.3976 39.6474 23.0225 39.0225C23.6474 38.3976 23.9989 37.5504 24 36.6667V30.6667H32C32.1768 30.6667 32.3464 30.5964 32.4714 30.4714C32.5964 30.3464 32.6667 30.1768 32.6667 30V25.3333H33.3333C33.5101 25.3333 33.6797 25.2631 33.8047 25.1381C33.9298 25.013 34 24.8435 34 24.6667V19.3333C34 19.1565 33.9298 18.987 33.8047 18.8619C33.6797 18.7369 33.5101 18.6667 33.3333 18.6667ZM31.3333 13.3333H11.3333C10.9797 13.3333 10.6406 13.1929 10.3905 12.9428C10.1405 12.6928 10 12.3536 10 12C10 11.6464 10.1405 11.3072 10.3905 11.0572C10.6406 10.8071 10.9797 10.6667 11.3333 10.6667H31.3333V13.3333ZM8 1.33333H16V2C16 2.17681 15.9298 2.34638 15.8047 2.4714C15.6797 2.59643 15.5101 2.66667 15.3333 2.66667H8.66667C8.48986 2.66667 8.32029 2.59643 8.19526 2.4714C8.07024 2.34638 8 2.17681 8 2V1.33333ZM22.6667 36.6667C22.6667 37.1971 22.456 37.7058 22.0809 38.0809C21.7058 38.456 21.1971 38.6667 20.6667 38.6667H3.33333C2.8029 38.6667 2.29419 38.456 1.91912 38.0809C1.54405 37.7058 1.33333 37.1971 1.33333 36.6667V3.33333C1.33333 2.8029 1.54405 2.29419 1.91912 1.91912C2.29419 1.54405 2.8029 1.33333 3.33333 1.33333H6.66667V2C6.66667 2.53043 6.87738 3.03914 7.25245 3.41421C7.62753 3.78929 8.13623 4 8.66667 4H15.3333C15.8638 4 16.3725 3.78929 16.7475 3.41421C17.1226 3.03914 17.3333 2.53043 17.3333 2V1.33333H20.6667C21.1971 1.33333 21.7058 1.54405 22.0809 1.91912C22.456 2.29419 22.6667 2.8029 22.6667 3.33333V9.33333H11.3333C10.6261 9.33333 9.94781 9.61429 9.44772 10.1144C8.94762 10.6145 8.66667 11.2928 8.66667 12V27.3333C8.66773 28.2171 9.01925 29.0643 9.64415 29.6892C10.269 30.3141 11.1163 30.6656 12 30.6667H22.6667V36.6667ZM31.3333 29.3333H12C11.4696 29.3333 10.9609 29.1226 10.5858 28.7475C10.2107 28.3725 10 27.8638 10 27.3333V14.296C10.4036 14.5359 10.8638 14.6639 11.3333 14.6667H31.3333V18.6667H28C27.4696 18.6667 26.9609 18.8774 26.5858 19.2525C26.2107 19.6275 26 20.1362 26 20.6667V23.3333C26 23.8638 26.2107 24.3725 26.5858 24.7475C26.9609 25.1226 27.4696 25.3333 28 25.3333H31.3333V29.3333ZM32.6667 24H28C27.8232 24 27.6536 23.9298 27.5286 23.8047C27.4036 23.6797 27.3333 23.5101 27.3333 23.3333V20.6667C27.3333 20.4899 27.4036 20.3203 27.5286 20.1953C27.6536 20.0702 27.8232 20 28 20H32.6667V24Z\"><\/path><path d=\"M28.6667 21.3333H30V22.6667H28.6667V21.3333ZM18.6667 20H20C20.1768 20 20.3464 20.0702 20.4714 20.1953C20.5964 20.3203 20.6667 20.4899 20.6667 20.6667H22C22 20.1362 21.7893 19.6275 21.4142 19.2525C21.0391 18.8774 20.5304 18.6667 20 18.6667V17.3333H18.6667V18.6667C18.1362 18.6667 17.6275 18.8774 17.2525 19.2525C16.8774 19.6275 16.6667 20.1362 16.6667 20.6667C16.6667 21.1971 16.8774 21.7058 17.2525 22.0809C17.6275 22.456 18.1362 22.6667 18.6667 22.6667H20C20.1768 22.6667 20.3464 22.7369 20.4714 22.8619C20.5964 22.987 20.6667 23.1565 20.6667 23.3333C20.6667 23.5101 20.5964 23.6797 20.4714 23.8047C20.3464 23.9298 20.1768 24 20 24H18.6667C18.4899 24 18.3203 23.9298 18.1953 23.8047C18.0702 23.6797 18 23.5101 18 23.3333H16.6667C16.6667 23.8638 16.8774 24.3725 17.2525 24.7475C17.6275 25.1226 18.1362 25.3333 18.6667 25.3333V26.6667H20V25.3333C20.5304 25.3333 21.0391 25.1226 21.4142 24.7475C21.7893 24.3725 22 23.8638 22 23.3333C22 22.8029 21.7893 22.2942 21.4142 21.9191C21.0391 21.544 20.5304 21.3333 20 21.3333H18.6667C18.4899 21.3333 18.3203 21.2631 18.1953 21.1381C18.0702 21.013 18 20.8435 18 20.6667C18 20.4899 18.0702 20.3203 18.1953 20.1953C18.3203 20.0702 18.4899 20 18.6667 20Z\"><\/path><\/svg>",
+            "width_lg": 30,
+            "width_md": 30,
+            "width": 30
+          },
+          "blocks": {
+            "heading_ezpMJW": {
+              "type": "heading",
+              "settings": {
+                "heading": "<p>Flexible Payment<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "heading_size": "h_custom",
+                "text_color": "hdt-s-text",
+                "font_size_heading_lg": 18,
+                "font_size_heading_md": 18,
+                "font_size_heading": 18,
+                "font_weight_heading": 400,
+                "letter_spacing_heading": 0
+              },
+              "blocks": {}
+            },
+            "spacer_pwTBXX": {
+              "type": "spacer",
+              "disabled": true,
+              "settings": {
+                "direction": false,
+                "space_lg": 10,
+                "space_md": 10,
+                "space": 6
+              },
+              "blocks": {}
+            },
+            "text_UwpqMB": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Protected Payment Transaction<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "text_size": "custom",
+                "text_color": "hdt-text-secondary",
+                "font_size_text_lg": 14,
+                "font_size_text_md": 14,
+                "font_size_text": 14,
+                "font_weight_text": 400,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_ezpMJW",
+            "spacer_pwTBXX",
+            "text_UwpqMB"
+          ]
+        },
+        "icon_block_R6qEkY": {
+          "type": "_icon_block",
+          "settings": {
+            "icon": "car",
+            "svg_upload": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" class=\"\" width=\"37\" height=\"40\" viewBox=\"0 0 37 40\"><path d=\"M35.9785 18.334C35.5959 14.344 33.9017 10.5934 31.1608 7.6687C28.4198 4.74402 24.7869 2.81027 20.8301 2.16992L22.2507 1.13175C22.3178 1.0838 22.3747 1.02302 22.4181 0.952927C22.4616 0.882839 22.4907 0.804832 22.5039 0.723416C22.517 0.642 22.5139 0.55879 22.4946 0.478594C22.4754 0.398398 22.4405 0.322808 22.3919 0.256192C22.3433 0.189576 22.2819 0.133255 22.2114 0.0904861C22.1409 0.0477168 22.0626 0.0193468 21.9811 0.00701582C21.8995 -0.00531517 21.8164 -0.00136257 21.7363 0.0186452C21.6563 0.0386529 21.5811 0.0743189 21.515 0.123582L18.8379 2.0766C18.7714 2.12484 18.7152 2.18569 18.6722 2.25569C18.6293 2.32568 18.6006 2.40345 18.5878 2.48454C18.5749 2.56563 18.5782 2.64846 18.5974 2.72829C18.6166 2.80812 18.6513 2.88339 18.6996 2.9498L20.7909 5.81601C20.8894 5.94785 21.036 6.0355 21.1987 6.05993C21.3615 6.08436 21.5273 6.0436 21.6602 5.94649C21.7931 5.84938 21.8823 5.70377 21.9085 5.54127C21.9346 5.37878 21.8956 5.21253 21.7999 5.07863L20.5734 3.39473C24.2695 3.97923 27.6664 5.77585 30.2298 8.50196C32.7931 11.2281 34.3775 14.729 34.7337 18.454C34.9449 20.6472 34.7221 22.8605 34.078 24.9676C33.4338 27.0746 32.3809 29.0342 30.9794 30.7343C29.578 32.4344 27.8553 33.8419 25.9099 34.8762C23.9644 35.9106 21.8343 36.5516 19.6411 36.7627C19.559 36.7666 19.4785 36.7866 19.4042 36.8216C19.3299 36.8566 19.2632 36.9059 19.2079 36.9667C19.1526 37.0275 19.1098 37.0985 19.082 37.1758C19.0542 37.2531 19.0419 37.3352 19.0458 37.4172C19.0497 37.4993 19.0697 37.5798 19.1047 37.6541C19.1397 37.7284 19.1889 37.7952 19.2497 37.8504C19.3105 37.9057 19.3816 37.9485 19.4589 37.9763C19.5362 38.0041 19.6182 38.0164 19.7003 38.0125C19.7205 38.0138 19.7408 38.0138 19.7611 38.0125C22.1182 37.7857 24.4075 37.0967 26.4983 35.9849C28.5891 34.8731 30.4404 33.3603 31.9464 31.5329C33.4524 29.7055 34.5836 27.5993 35.2755 25.3346C35.9673 23.0699 36.2062 20.6911 35.9785 18.334ZM17.3765 37.051L15.2851 34.1848C15.1873 34.0509 15.0404 33.9613 14.8765 33.9358C14.7127 33.9102 14.5454 33.9508 14.4115 34.0486C14.2776 34.1464 14.188 34.2934 14.1625 34.4572C14.1369 34.621 14.1775 34.7883 14.2753 34.9222L15.5251 36.6286C11.4806 36.0169 7.79916 33.9478 5.17393 30.8108C2.5487 27.6739 1.16073 23.6855 1.27133 19.5965C1.38193 15.5074 2.98347 11.5999 5.77443 8.60944C8.5654 5.61898 12.3533 3.75192 16.4249 3.35973C16.5899 3.34391 16.7418 3.26323 16.8473 3.13541C16.9527 3.0076 17.0031 2.84313 16.9873 2.67818C16.9805 2.59608 16.9573 2.51618 16.919 2.44321C16.8808 2.37024 16.8283 2.30568 16.7647 2.25333C16.7011 2.20098 16.6276 2.16191 16.5487 2.13842C16.4697 2.11494 16.3868 2.10752 16.305 2.1166C11.9371 2.53301 7.87129 4.52924 4.87076 7.7306C1.87023 10.932 0.141231 15.1184 0.00827872 19.5041C-0.124674 23.8897 1.34756 28.1732 4.14866 31.5504C6.94976 34.9277 10.8871 37.1665 15.2218 37.8467L13.8237 38.8682C13.7566 38.9162 13.6997 38.977 13.6562 39.0471C13.6128 39.1172 13.5836 39.1952 13.5705 39.2766C13.5574 39.358 13.5605 39.4412 13.5797 39.5214C13.599 39.6016 13.6339 39.6772 13.6825 39.7438C13.7311 39.8104 13.7924 39.8667 13.863 39.9095C13.9335 39.9523 14.0118 39.9807 14.0933 39.993C14.1748 40.0053 14.258 40.0014 14.338 39.9814C14.418 39.9613 14.4933 39.9257 14.5594 39.8764L17.2365 37.9242C17.3028 37.8759 17.3589 37.8149 17.4017 37.7449C17.4444 37.6748 17.473 37.597 17.4857 37.5159C17.4984 37.4348 17.4949 37.3521 17.4756 37.2723C17.4563 37.1925 17.4215 37.1173 17.3731 37.051H17.3765Z\"><\/path><path d=\"M27.2482 10.1603H8.81781C8.65208 10.1603 8.49314 10.2262 8.37594 10.3433C8.25875 10.4605 8.19291 10.6195 8.19291 10.7852V29.2156C8.19291 29.3814 8.25875 29.5403 8.37594 29.6575C8.49314 29.7747 8.65208 29.8405 8.81781 29.8405H27.2482C27.414 29.8405 27.5729 29.7747 27.6901 29.6575C27.8073 29.5403 27.8731 29.3814 27.8731 29.2156V10.7852C27.8731 10.6195 27.8073 10.4605 27.6901 10.3433C27.5729 10.2262 27.414 10.1603 27.2482 10.1603ZM16.1167 11.4101H19.9494V15.6486H16.1167V11.4101ZM26.6233 28.5907H9.44272V11.4101H14.8669V16.2735C14.8669 16.4392 14.9327 16.5982 15.0499 16.7154C15.1671 16.8326 15.326 16.8984 15.4918 16.8984H20.5743C20.74 16.8984 20.899 16.8326 21.0161 16.7154C21.1333 16.5982 21.1992 16.4392 21.1992 16.2735V11.4101H26.6233V28.5907Z\"><\/path><\/svg>",
+            "width_lg": 30,
+            "width_md": 30,
+            "width": 30
+          },
+          "blocks": {
+            "heading_E98TKU": {
+              "type": "heading",
+              "settings": {
+                "heading": "<p>EASY RETURNS<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "heading_size": "h_custom",
+                "text_color": "hdt-s-text",
+                "font_size_heading_lg": 18,
+                "font_size_heading_md": 18,
+                "font_size_heading": 18,
+                "font_weight_heading": 400,
+                "letter_spacing_heading": 0
+              },
+              "blocks": {}
+            },
+            "spacer_Amcc9z": {
+              "type": "spacer",
+              "disabled": true,
+              "settings": {
+                "direction": false,
+                "space_lg": 10,
+                "space_md": 10,
+                "space": 6
+              },
+              "blocks": {}
+            },
+            "text_zqEE7z": {
+              "type": "text",
+              "settings": {
+                "text": "<p>30 Days Money Back Guarantee<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "text_size": "custom",
+                "text_color": "hdt-text-secondary",
+                "font_size_text_lg": 14,
+                "font_size_text_md": 14,
+                "font_size_text": 14,
+                "font_weight_text": 400,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_E98TKU",
+            "spacer_Amcc9z",
+            "text_zqEE7z"
+          ]
+        },
+        "icon-box": {
+          "type": "section-heading",
+          "disabled": true,
+          "static": true,
+          "settings": {
+            "alignment": "left",
+            "row_gap": 15,
+            "margin_bottom": 30
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "icon_block_gJHV7C",
+        "icon_block_9kegLH",
+        "icon_block_R6qEkY"
+      ],
+      "settings": {
+        "icon_circle": false,
+        "border_style": "style_2",
+        "icon_vertical": true,
+        "carousel_mobile": true,
+        "col_dk": "3",
+        "col_tb": "3",
+        "col_mb": "1",
+        "spacing_dk": 30,
+        "spacing_tb": 20,
+        "spacing_mb": 15,
+        "color_scheme": "scheme-2",
+        "color_wrap": "container",
+        "padding_top": 0,
+        "padding_bottom": 65,
+        "padding_rate": 50
+      }
+    },
+    "image_gallery_DkLwX7": {
+      "type": "image-gallery",
+      "blocks": {
+        "gallery_item_cttj4U": {
+          "type": "_gallery_item",
+          "settings": {
+            "item_link": "shopify:\/\/collections\/long-sleeves-and-sweatshirts",
+            "product_item": "regular-fit-polo-shirt"
+          },
+          "blocks": {}
+        },
+        "gallery_item_ymREGt": {
+          "type": "_gallery_item",
+          "settings": {
+            "item_link": "shopify:\/\/collections\/hot-sell-t-shirts",
+            "product_item": "topo-designs-medium-accessory-bag"
+          },
+          "blocks": {}
+        },
+        "gallery_item_NRkD3U": {
+          "type": "_gallery_item",
+          "disabled": true,
+          "settings": {
+            "item_link": "",
+            "product_item": "cotton-twill-cap"
+          },
+          "blocks": {}
+        },
+        "gallery_item_rUYHrL": {
+          "type": "_gallery_item",
+          "disabled": true,
+          "settings": {
+            "item_link": "",
+            "product_item": "regular-fit-windbreaker"
+          },
+          "blocks": {}
+        },
+        "gallery_item_QDk6yB": {
+          "type": "_gallery_item",
+          "disabled": true,
+          "settings": {
+            "item_link": "",
+            "product_item": "block-heeled-mary-janes"
+          },
+          "blocks": {}
+        },
+        "categories": {
+          "type": "section-heading",
+          "static": true,
+          "settings": {
+            "alignment": "center",
+            "row_gap": 18,
+            "margin_bottom": 55
+          },
+          "blocks": {
+            "heading_PU9m69": {
+              "type": "heading",
+              "settings": {
+                "heading": "<p>Buy according to the season.<\/p>",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "heading_size": "h4",
+                "text_color": "hdt-s-text",
+                "font_size_heading_lg": 50,
+                "font_size_heading_md": 30,
+                "font_size_heading": 24,
+                "font_weight_heading": 600,
+                "letter_spacing_heading": 0
+              },
+              "blocks": {}
+            },
+            "text_McrFk6": {
+              "type": "text",
+              "disabled": true,
+              "settings": {
+                "text": "",
+                "hidden_br_mobile": false,
+                "hidden_on_mobile": false,
+                "text_size": "custom",
+                "text_color": "hdt-text-secondary",
+                "font_size_text_lg": 16,
+                "font_size_text_md": 14,
+                "font_size_text": 14,
+                "font_weight_text": 400,
+                "letter_spacing_text": 0
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "heading_PU9m69",
+            "text_McrFk6"
+          ]
+        }
+      },
+      "block_order": [
+        "gallery_item_cttj4U",
+        "gallery_item_ymREGt",
+        "gallery_item_NRkD3U",
+        "gallery_item_rUYHrL",
+        "gallery_item_QDk6yB"
+      ],
+      "disabled": true,
+      "settings": {
+        "image_ratio": "adapt_image",
+        "image_size": true,
+        "image_action": "go_link",
+        "col_dk": "2",
+        "col_tb": "2",
+        "col_mb": "1",
+        "spacing_items": 10,
+        "navUI": false,
+        "btn_vi": "hover",
+        "nav_des": "default",
+        "nav_shape": "rounded",
+        "nav_size": "small",
+        "nav_pos": "on_border",
+        "nav_icon": "chrvon",
+        "dotUI": false,
+        "dots_pos": "outline",
+        "section_fullwidth": false,
+        "boxed_fullwidth": false,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 60,
+        "padding_rate": 75
+      }
+    },
+    "lookbook_product_GpJwtr": {
+      "type": "lookbook-product",
+      "blocks": {
+        "pin_product_jxtQYe": {
+          "type": "pin_product",
+          "settings": {
+            "product": "",
+            "pos_x": 50,
+            "pos_y": 50
+          }
+        },
+        "pin_product_RP9iff": {
+          "type": "pin_product",
+          "settings": {
+            "product": "",
+            "pos_x": 50,
+            "pos_y": 50
+          }
+        }
+      },
+      "block_order": [
+        "pin_product_jxtQYe",
+        "pin_product_RP9iff"
+      ],
+      "disabled": true,
+      "name": "t:sections.lookbook_product.name",
+      "settings": {
+        "label": "SPRING SALE 30% OFF",
+        "heading": "Shop this look",
+        "product_des": "1",
+        "image_ratio": "adapt_image",
+        "navUI": true,
+        "color_scheme": "",
+        "full_width": false,
+        "padding_top": 50,
+        "padding_bottom": 52,
+        "padding_rate": 75
+      }
+    },
+    "gmx_hero_banner_a": {
+      "type": "home-hero-banner",
+      "settings": {}
+    },
+    "gmx_shop_grid_a": {
+      "type": "gmx-product-grid",
+      "settings": {
+        "heading": "Shop",
+        "collection": "shop",
+        "product_list": [
+          "brightmas-smart-balcony-lights",
+          "diy-led-pixel-curtain-lights",
+          "glowlume-lights",
+          "christmas",
+          "merryglow-christmas-sky-projector-220307684601",
+          "glomyx-motor-scent",
+          "glomyx-4k-64mp-flip-screen-digital-camera"
+        ],
+        "products_count": 12,
+        "image_ratio": "asos",
+        "pr_border": "none",
+        "show_vendor": false,
+        "color_scheme": "scheme-2",
+        "padding_top": 14,
+        "padding_bottom": 100,
+        "padding_rate": 50
+      }
+    }
+  },
+  "order": [
+    "gmx_hero_banner_a",
+    "hero_image_ML3hHK",
+    "slideshow_tBCD9z",
+    "featured_product_UFcY8K",
+    "featured_collection_carousel_7FmHaD",
+    "featured_product_ERzfX9",
+    "collections_list_6fMjgT",
+    "lookbook_product_NmegqK",
+    "gmx_shop_grid_a",
+    "featured_collection_carousel_FhgUeU",
+    "hero_image_wbxzqd",
+    "icon_box_dcE8bR",
+    "image_gallery_DkLwX7",
+    "lookbook_product_GpJwtr"
+  ]
+}

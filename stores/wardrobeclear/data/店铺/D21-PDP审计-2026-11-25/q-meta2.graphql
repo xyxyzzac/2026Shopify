@@ -1,0 +1,6 @@
+query {
+  productByIdentifier(identifier: { handle: "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants" }) {
+    id
+    metafields(first: 30) { nodes { namespace key type value } }
+  }
+}

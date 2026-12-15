@@ -1,0 +1,50 @@
+{
+  "update": {
+    "productVariants": [
+      {
+        "id": "gid://shopify/ProductVariant/68360644690008",
+        "price": "7.99",
+        "sku": "GLX-OIL-5",
+        "inventoryItem": {
+          "id": "gid://shopify/InventoryItem/70348106104920",
+          "sku": "GLX-OIL-5",
+          "tracked": true
+        }
+      }
+    ],
+    "userErrors": []
+  },
+  "setQty": {
+    "userErrors": []
+  },
+  "readback": {
+    "id": "gid://shopify/Product/15583092113496",
+    "handle": "essential-oil-5-pack",
+    "title": "5 bottles of essential oil",
+    "status": "ACTIVE",
+    "tags": [
+      "addon",
+      "not-in-shop"
+    ],
+    "variants": {
+      "nodes": [
+        {
+          "id": "gid://shopify/ProductVariant/68360644690008",
+          "title": "Default Title",
+          "price": "7.99",
+          "compareAtPrice": null,
+          "sku": "GLX-OIL-5",
+          "inventoryQuantity": 1000,
+          "inventoryPolicy": "DENY",
+          "inventoryItem": {
+            "tracked": true,
+            "sku": "GLX-OIL-5"
+          }
+        }
+      ]
+    },
+    "collections": {
+      "nodes": []
+    }
+  }
+}

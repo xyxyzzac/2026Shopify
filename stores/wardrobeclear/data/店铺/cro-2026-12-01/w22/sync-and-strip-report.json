@@ -1,0 +1,38 @@
+{
+  "themeCss": {
+    "mainBytes": 205308,
+    "sha": "724242fb2bdbd0d05fa9c93aa82705636535947a80d6f88ed987f5bb46f60d9f"
+  },
+  "product": {
+    "before": {
+      "bytes": 33899,
+      "sha": "60ef51b4149be248ef83fbef406a7baf40204e82b212397119f43f6a2652ac5a"
+    },
+    "after": {
+      "bytes": 33810,
+      "sha": "31a69bd528945f257986b94b2bdd722ad98b4e49c99f6d1ba08d3d48e36f0ecb"
+    },
+    "hasSection": false,
+    "orderHasIt": false,
+    "sectionCount": 6,
+    "order": [
+      "breadcrumb",
+      "main-product",
+      "tabs",
+      "sidebar",
+      "related-products",
+      "recently-products"
+    ]
+  },
+  "upsert": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "assets/theme.css"
+      },
+      {
+        "filename": "templates/product.json"
+      }
+    ],
+    "userErrors": []
+  }
+}

@@ -1,11 +1,11 @@
 # 01 · 物流时效询问（Shipping Time Inquiry）
 
 > 适用店铺：wardrobeclear.com（英文回复）
-> 版本：v1.2 · 2026-11-13（运输时效统一 10–17 + 预估保护句）
+> 版本：v1.3 · 2026-11-25（运输时效按目的地分档：EU/UK 9–16、CA/USA 10–17、澳新 11–18、墨中美南美及其他 15–30 + 预估保护句）
 > 适用场景：客户问"什么时候发货 / 多久到 / 怎么查跟踪 / 我的包裹到哪了"
 > 依据页面（发送前逐条核对原文）：
-> - https://wardrobeclear.com/pages/shipping-policy
-> - https://wardrobeclear.com/pages/contact-us
+> - https://wardrobeclear.com/policies/shipping-policy（时效表全文以此页为准，2026-11-25 已改版）
+> - https://wardrobeclear.com/pages/shipping-policy（该页已于 2026-11-26 换成同一张表，但仍只以 `/policies/` 为依据）
 > 说明：所有数字/承诺必须来自下列政策页原文；本模板不新增任何承诺。
 
 ## 1. 适用场景
@@ -26,29 +26,30 @@ Hi {{customer_name}},
 Thanks for reaching out. Here is how shipping works for WardrobeClear orders:
 
 - Processing time: orders are processed within 3 business days of being placed.
-- Delivery time: delivery is estimated at 10–17 business days after dispatch (all destinations).
+- Delivery time after dispatch, by destination: Europe and the UK 9–16 business days; Canada and the USA 10–17 business days; Australia and New Zealand 11–18 business days; Mexico, Central and South America and the rest of the world 15–30 business days.
 - Once your order has been dispatched, you will receive a shipping confirmation email.
 
 You can read the full details, including destinations and rates, in our Shipping Policy:
-https://wardrobeclear.com/pages/shipping-policy
+https://wardrobeclear.com/policies/shipping-policy
 
 If your tracking information has not updated for more than 7 business days, please reply to this email and we will check with the carrier.
 
 Delivery times are estimates and may vary depending on destination and customs processing. Please note that delivery times may also vary due to local postal services in the destination country, so we cannot guarantee a specific delivery date.
 
 Best regards,
-WardrobeClear Support Team
+{{agent_name}}
+WardrobeClear Support
 ~~~
 
 ## 3. 中文注释（依据对照）
 
 | 英文承诺/数字 | 依据（政策页 + 原文） |
 |---|---|
-| 处理时间 3 个工作日 | /pages/shipping-policy#processing-time：「Orders are processed within **3 business days** of being placed.」 |
-| 运输时效统一 10–17 个工作日 | /pages/shipping-policy#delivery-time：「Orders are delivered within **10–17 business days** after dispatch.」；「Delivery times may vary due to customs processing and local postal services in the destination country.」 |
-| 预估保护句 | /pages/shipping-policy#delays：「Although we aim to meet our delivery estimates…」；Lead 2026-11-12 要求统一加此句 |
-| 发货后收到 shipping confirmation email | /pages/shipping-policy#tracking：「Once your order has been dispatched, you will receive a shipping confirmation email.」 |
-| 追踪 7 个工作日未更新可联系查询 | /pages/shipping-policy#tracking：「If your tracking information has not updated for more than 7 business days, email us and we will check with the carrier.」 |
+| 处理时间 3 个工作日 | /policies/shipping-policy#processing-time：「Orders are processed within **3 business days** of being placed.」 |
+| 运输时效按目的地分档（发货后） | `/policies/shipping-policy` #delivery-time（2026-11-25 改版）：「Europe, UK 9–16 business days；Canada, USA 10–17 business days；Australia, New Zealand 11–18 business days；Mexico, Central America, South America 15–30 business days；Rest of the world 15–30 business days」；「Delivery times may vary due to customs processing and local postal services in the destination country.」 |
+| 预估保护句 | /policies/shipping-policy#delays：「Although we aim to meet our delivery estimates…」；Lead 2026-11-12 要求统一加此句 |
+| 发货后收到 shipping confirmation email | /policies/shipping-policy#tracking：「Once your order has been dispatched, you will receive a shipping confirmation email.」 |
+| 追踪 7 个工作日未更新可联系查询 | /policies/shipping-policy#tracking：「If your tracking information has not updated for more than 7 business days, email us and we will check with the carrier.」 |
 | 不承诺具体到达日期 | 政策页未给出 guaranteed delivery date；#delivery-time 明确时效可能因清关/当地邮政变化 |
 | 回复时效（如需追加一句） | /pages/contact-us#response-time：「We reply within 1 business day, Monday to Friday.」 |
 
@@ -66,4 +67,4 @@ WardrobeClear Support Team
 |---|---|
 | {{customer_name}} | 客户名（只取名字） |
 | {{order_number}} | 订单号，如 #10234 |
-| {{agent_name}} | 署名，默认 WardrobeClear Support |
+| {{agent_name}} | 署名，按发信时刻班次填 `Emma`（白班 08:00–20:00 CST）或 `Lucas`（夜班 20:00–08:00 CST）；同一线程不换人 |

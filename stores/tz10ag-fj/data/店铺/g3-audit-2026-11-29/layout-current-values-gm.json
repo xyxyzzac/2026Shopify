@@ -1,0 +1,1188 @@
+{
+ "generatedAt": "2026-11-29T18:39:49.388Z",
+ "files": [
+  "base.css",
+  "categories-section.min.css",
+  "facets.css",
+  "hdt-accordion.css",
+  "hdt-announcement-bar.css",
+  "hdt-banner.css",
+  "hdt-blog-post.css",
+  "hdt-bundle-product.css",
+  "hdt-cart-drawer.css",
+  "hdt-collections-list.css",
+  "hdt-compare.css",
+  "hdt-contact.css",
+  "hdt-countdown.css",
+  "hdt-customer.css",
+  "hdt-exit-popup.css",
+  "hdt-hero.css",
+  "hdt-icon-box.css",
+  "hdt-icon-social.css",
+  "hdt-image-with-text.css",
+  "hdt-list-categories.css",
+  "hdt-lookbook-products.css",
+  "hdt-lookbook.css",
+  "hdt-main-article.css",
+  "hdt-main-blog.css",
+  "hdt-main-cart.css",
+  "hdt-main-collection.css",
+  "hdt-main-compare.css",
+  "hdt-newsletter-popup.css",
+  "hdt-pagination.css",
+  "hdt-pickup-availability.css",
+  "hdt-policy.css",
+  "hdt-price-tables.css",
+  "hdt-product-card.scss.css",
+  "hdt-product-tabs.css",
+  "hdt-quick-order-list.css",
+  "hdt-search-form.css",
+  "hdt-section-password.css",
+  "hdt-slideshow.css",
+  "hdt-sticky-atc.css",
+  "hdt-tabs-collections.css",
+  "hdt-top-bar.css",
+  "hdt-widget.css",
+  "heading.css",
+  "newsletter.css",
+  "testimonials.css",
+  "theme.css",
+  "top-head.css"
+ ],
+ "hits": [
+  {
+   "file": "base.css",
+   "line": 62,
+   "sel": "html",
+   "decls": "line-height:1.5",
+   "cat": "body-font"
+  },
+  {
+   "file": "base.css",
+   "line": 244,
+   "sel": "body",
+   "decls": "display:flex; margin:0; color:rgb(var(--color-base-text)); letter-spacing:var(--font-body-spacing); font-size:var(--text-base); font-weight:var(--font-body-weight); line-height:var(--font-body-line-height)",
+   "cat": "body-font"
+  },
+  {
+   "file": "base.css",
+   "line": 267,
+   "sel": ":where(.no-js:not(html),.no-js-inline,html.no-js .no-js-hidden)",
+   "decls": "display:none !important",
+   "cat": "body-font"
+  },
+  {
+   "file": "base.css",
+   "line": 270,
+   "sel": "html.no-js .no-js:not(html)",
+   "decls": "display:block !important",
+   "cat": "body-font"
+  },
+  {
+   "file": "base.css",
+   "line": 273,
+   "sel": "html.no-js .no-js-inline",
+   "decls": "display:inline-block !important",
+   "cat": "body-font"
+  },
+  {
+   "file": "base.css",
+   "line": 2025,
+   "sel": ".hdt-card-product .hdt-cd--complete.hdt-cd--hide",
+   "decls": "display:none",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-bundle-product.css",
+   "line": 12,
+   "sel": ".hdt-bundle-product .hdt-card-product .hdt-card-product__info",
+   "decls": "gap:1rem; padding-top:0",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-bundle-product.css",
+   "line": 240,
+   "sel": "hdt-bundle-product .hdt-card-product__title",
+   "decls": "color:rgb(var(--color-pr-text))",
+   "cat": "card-title"
+  },
+  {
+   "file": "hdt-bundle-product.css",
+   "line": 340,
+   "sel": ".hdt-bundle-product .hdt-card-product .hdt-card-product__info",
+   "decls": "gap:1rem",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-bundle-product.css",
+   "line": 401,
+   "sel": "body:not(.animate--hover-3d-lift) .hdt-bundle-sticky button:hover span.hdt-money",
+   "decls": "color:rgb(var(--color-button))",
+   "cat": "body-font"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 6,
+   "sel": ".hdt-collection-list-wrap",
+   "decls": "gap:var(--spacing-x)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 149,
+   "sel": ".hdt-collection-item .hdt-collection-content",
+   "decls": "max-width:calc(100% - 10px); margin:0 auto",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 162,
+   "sel": ".hdt-collection-title",
+   "decls": "color:rgb(var(--color-foreground)); line-height:var(--font-heading-line-height)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 167,
+   "sel": ".hdt-text-uppercase-true .hdt-collection-title",
+   "decls": "letter-spacing:0.7px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 171,
+   "sel": ".hdt-collection-item .hdt-collection-content .hdt-collection-description",
+   "decls": "color:rgb(var(--color-foreground2))",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 174,
+   "sel": ".hdt-collection-count",
+   "decls": "color:rgb(var(--color-foreground2)); line-height:var(--font-body-line-height)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 181,
+   "sel": ".hdt-collection-style1 .hdt-collection-content.hdt-place-self-end-center, .hdt-collection-style1 .hdt-collection-content.hdt-place-self-end-start, .hdt-collecti",
+   "decls": "margin-bottom:var(--content-pd)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 187,
+   "sel": ".hdt-collection-style1 .hdt-collection-content.hdt-place-self-end, .hdt-collection-style10 .hdt-collection-content.hdt-place-self-end",
+   "decls": "margin-bottom:var(--content-pd)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 198,
+   "sel": ".hdt-collection-style1 .hdt-collection-title, .hdt-collection-style10 .hdt-collection-title",
+   "decls": "padding:var(--spacing-1) var(--spacing-1-4); line-height:var(--font-body-line-height); color:rgb(var(--color-button-text)); max-width:100%",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 217,
+   "sel": ".hdt-collection-style1 .hdt-collection-title",
+   "decls": "padding:0 var(--spacing-1-2); line-height:40px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 222,
+   "sel": ".hdt-slider-collections:not(.hdt-slides-1) .hdt-collection-style1 .hdt-collection-title.hdt-text-xl",
+   "decls": "font-size:15px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 225,
+   "sel": ".hdt-slider-collections:not(.hdt-slides-1) .hdt-collection-style1 .hdt-collection-title.hdt-text-2xl",
+   "decls": "font-size:17px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 228,
+   "sel": ".hdt-slider-collections:not(.hdt-slides-1) .hdt-collection-style1 .hdt-collection-title.hdt-text-4xl",
+   "decls": "font-size:19px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 231,
+   "sel": ".hdt-slider-collections:not(.hdt-slides-1) .hdt-collection-style1 .hdt-collection-title.hdt-text-10xl",
+   "decls": "line-height:42px; font-size:23px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 242,
+   "sel": ".hdt-slider-collections.hdt-slides-1 .hdt-collection-style1 .hdt-collection-title",
+   "decls": "padding:0 var(--spacing-1-6); line-height:44px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 247,
+   "sel": ".hdt-collection-style10 .hdt-collection-title",
+   "decls": "padding:var(--spacing-1) var(--spacing-1-2)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 250,
+   "sel": ".hdt-collection-style10 .hdt-collection-title > span",
+   "decls": "line-height:var(--font-heading-line-height)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 254,
+   "sel": ".hdt-collection-style2 .hdt-collection-content",
+   "decls": "padding:var(--content-pd) 10px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 263,
+   "sel": ".hdt-collection-style2 .hdt-collection-content.hdt-place-self-center",
+   "decls": "padding:0; gap:10px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 281,
+   "sel": ".hdt-collection-style2 .hdt-collection-link",
+   "decls": "padding:0 var(--spacing-2-4); line-height:41px; color:rgb(var(--color-button-text))",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 295,
+   "sel": ".hdt-grid-collections .hdt-collection-style2 .hdt-collection-link",
+   "decls": "color:rgb(var(--color-link)); line-height:22px; padding:0",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 318,
+   "sel": ".hdt-collection-style3 .hdt-collection-title, .hdt-collection-style4 .hdt-collection-title, .hdt-collection-style5 .hdt-collection-title, .hdt-collection-style6",
+   "decls": "margin-bottom:5px; margin-top:var(--content-pd)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 325,
+   "sel": ".hdt-collection-style7 .hdt-collection-title",
+   "decls": "margin-top:20px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 328,
+   "sel": ".hdt-collection-style3 .hdt-collection-link",
+   "decls": "color:rgb(var(--color-button-text)); margin:var(--content-pd)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 337,
+   "sel": ".hdt-collection-style4 .hdt-collection-link",
+   "decls": "display:none",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 348,
+   "sel": ".hdt-collection-style6 .hdt-collection-inner",
+   "decls": "padding:15px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 353,
+   "sel": ".hdt-collection-style6 .hdt-collection-inner .hdt-collection-img",
+   "decls": "max-width:75%",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 358,
+   "sel": ".hdt-collection-style6 .hdt-collection-count",
+   "decls": "display:none",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 361,
+   "sel": ".hdt-collection-style6 .hdt-collection-inner .hdt-collection-title",
+   "decls": "display:block",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 366,
+   "sel": ".hdt-collection-style7 .hdt-collection-img",
+   "decls": "padding:var(--content-pd)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 372,
+   "sel": ".hdt-collection-style8 .hdt-collection-img",
+   "decls": "margin-bottom:var(--content-pd)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 375,
+   "sel": ".hdt-collection-style8 .hdt-collection-link",
+   "decls": "color:rgb(var(--color-link)); margin-top:var(--spacing-1)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 416,
+   "sel": ".hdt-view-all-item .hdt-collection-content",
+   "decls": "padding:var(--content-pd)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 473,
+   "sel": ".hdt-collection-style10 .hdt-collection-title",
+   "decls": "padding:var(--spacing-1-2) var(--spacing-1-4)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 476,
+   "sel": ".hdt-collection-style1 .hdt-collection-title",
+   "decls": "padding:0 var(--spacing-2); line-height:42px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 481,
+   "sel": ".hdt-collection-style1 .hdt-collection-title.hdt-text-10xl",
+   "decls": "line-height:46px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 485,
+   "sel": ".hdt-collection-style2 .hdt-collection-content",
+   "decls": "padding:var(--content-pd) 15px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 492,
+   "sel": ".hdt-collection-style6 .hdt-collection-inner",
+   "decls": "padding:15px 0",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 495,
+   "sel": ".hdt-collection-style6 .hdt-collection-inner .hdt-collection-img",
+   "decls": "max-width:70%",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 498,
+   "sel": ".hdt-collection-style8 .hdt-collection-link",
+   "decls": "margin-top:var(--spacing-1-4)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 506,
+   "sel": ".hdt-collection-style1 .hdt-collection-title",
+   "decls": "padding:0 var(--spacing-3); line-height:46px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 511,
+   "sel": ".hdt-collection-style1 .hdt-collection-title.hdt-text-10xl",
+   "decls": "line-height:52px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 515,
+   "sel": ".hdt-collection-style2 .hdt-collection-content",
+   "decls": "padding:var(--content-pd)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 522,
+   "sel": ".hdt-collection-style6 .hdt-collection-inner",
+   "decls": "padding:20px 0",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 525,
+   "sel": ".hdt-collection-style6 .hdt-collection-inner .hdt-collection-img",
+   "decls": "max-width:80%",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 528,
+   "sel": ".hdt-collection-style8 .hdt-collection-link",
+   "decls": "margin-top:var(--spacing-1-8)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 531,
+   "sel": ".hdt-collection-style10 .hdt-collection-title",
+   "decls": "padding:var(--spacing-1-4) var(--spacing-1-6)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 536,
+   "sel": ".hdt-collection-style10 .hdt-collection-title > span",
+   "decls": "display:flex; margin-top:21px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 543,
+   "sel": ".hdt-view-all-item .hdt-collection-content",
+   "decls": "padding:calc(var(--content-pd) + 7px)",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 548,
+   "sel": ".hdt-collection-style6 .hdt-collection-inner",
+   "decls": "padding:35px 0",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 551,
+   "sel": ".hdt-collection-style6 .hdt-collection-inner .hdt-collection-img",
+   "decls": "max-width:60%",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 556,
+   "sel": ".hdt-view-all-item .hdt-collection-content",
+   "decls": "display:flex; gap:10px; padding:10px 15px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 575,
+   "sel": ".hdt-collection-title.hdt-text-xl",
+   "decls": "font-size:15px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 578,
+   "sel": ".hdt-collection-title.hdt-text-2xl",
+   "decls": "font-size:16px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 581,
+   "sel": ".hdt-collection-title.hdt-text-4xl",
+   "decls": "font-size:18px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 584,
+   "sel": ".hdt-collection-title.hdt-text-10xl",
+   "decls": "font-size:20px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 589,
+   "sel": ".hdt-collection-style1 .hdt-collection-title",
+   "decls": "padding:0 var(--spacing-1-4); line-height:40px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 594,
+   "sel": ".hdt-collection-style1 .hdt-collection-title.hdt-text-xl",
+   "decls": "font-size:16px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 597,
+   "sel": ".hdt-collection-style1 .hdt-collection-title.hdt-text-2xl",
+   "decls": "font-size:18px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 600,
+   "sel": ".hdt-collection-style1 .hdt-collection-title.hdt-text-4xl",
+   "decls": "font-size:20px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 603,
+   "sel": ".hdt-collection-style1 .hdt-collection-title.hdt-text-10xl",
+   "decls": "line-height:42px; font-size:22px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 613,
+   "sel": ".hdt-collection-style1 .hdt-collection-title:hover, .hdt-collection-style2 .hdt-collection-link:hover, .hdt-collection-style3 .hdt-collection-link:hover, .hdt-c",
+   "decls": "color:rgb(var(--color-button))",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 635,
+   "sel": ".hdt-collection-title:hover, .hdt-collections-list .hdt-section-main-heading .hdt-sec-heading a:hover",
+   "decls": "color:rgb(var(--color-accent))",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 639,
+   "sel": ".hdt-collection-style8 .hdt-collection-link:hover",
+   "decls": "color:rgba(var(--color-accent))",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-collections-list.css",
+   "line": 642,
+   "sel": ".hdt-grid-collections .hdt-collection-style2 .hdt-collection-link:hover",
+   "decls": "color:rgba(var(--color-accent))",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-exit-popup.css",
+   "line": 1,
+   "sel": ".sys-exit .hdt-card-product:not(:first-child)",
+   "decls": "margin-top:10px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-exit-popup.css",
+   "line": 1,
+   "sel": ".sys-exit .hdt-card-product .hdt-card-product__info",
+   "decls": "display:block",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-exit-popup.css",
+   "line": 1,
+   "sel": ".sys-exit .hdt-card-product .hdt-card-product__info :where(.hdt-card-product__title,.hdt-price-wrapp)",
+   "decls": "display:block",
+   "cat": "card-title"
+  },
+  {
+   "file": "hdt-exit-popup.css",
+   "line": 1,
+   "sel": ".sys-exit .hdt-card-product :where(.hdt-price-wrapp,.hdt-color-list)",
+   "decls": "margin-top:10px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-exit-popup.css",
+   "line": 1,
+   "sel": ".sys-exit .hdt-card-product .hdt-card-product__info",
+   "decls": "padding-top:13px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-exit-popup.css",
+   "line": 1,
+   "sel": ".sys-exit .hdt-card-product:not(:first-child)",
+   "decls": "margin-top:16px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-lookbook-products.css",
+   "line": 69,
+   "sel": ".hdt-lookbook-product .hdt-card-product .hdt-group_btns2",
+   "decls": "display:flex; gap:10px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-lookbook-products.css",
+   "line": 82,
+   "sel": ".hdt-lookbook-product .hdt-card-product .hdt-group_btns2 button",
+   "decls": "display:inline-flex",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-lookbook-products.css",
+   "line": 111,
+   "sel": ".hdt-lookbook-product .hdt-card-product .hdt-card-product__info",
+   "decls": "padding-top:2.4rem; gap:1rem",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-lookbook-products.css",
+   "line": 205,
+   "sel": ".hdt-lookbook-product .hdt-card-product .hdt-pr_btn:not(.hdt-card-product__btn-quick-view,.hdt-card-product__btn-ultra)",
+   "decls": "display:none",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-lookbook-products.css",
+   "line": 233,
+   "sel": ".hdt-lookbook-product .hdt-card-product .hdt-card-product__media",
+   "decls": "max-width:100px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-lookbook-products.css",
+   "line": 239,
+   "sel": ".hdt-lookbook-product .hdt-card-product .hdt-card-product__info",
+   "decls": "display:flex; margin-top:0",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-lookbook-products.css",
+   "line": 247,
+   "sel": ".hdt-lookbook-product .hdt-card-product.hdt-pr-style11 .hdt-card-product__info",
+   "decls": "padding:0",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-lookbook-products.css",
+   "line": 250,
+   "sel": ".hdt-lookbook-product .hdt-card-product .hdt-group_btns",
+   "decls": "display:block",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-lookbook-products.css",
+   "line": 255,
+   "sel": ".hdt-lookbook-product .hdt-card-product .hdt-group_btns button",
+   "decls": "display:inline-flex",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-lookbook-products.css",
+   "line": 269,
+   "sel": ".hdt-lookbook-product .hdt-card-product .hdt-badge__wrapp",
+   "decls": "display:none",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 105,
+   "sel": ".hdt-collection-sorting hdt-richlist button",
+   "decls": "font-size:var(--text-base); font-weight:var(--font-medium); color:rgba(var(--color-foreground2)); padding:0 20px; display:flex; line-height:30px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 115,
+   "sel": ".hdt-collection-sorting hdt-richlist button[aria-selected=\"true\"]",
+   "decls": "color:rgba(var(--color-foreground))",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 175,
+   "sel": ".hdt-collection-sorting::part(header)",
+   "decls": "display:none; padding:0 15px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 184,
+   "sel": ".hdt-collection-sorting::part(content)",
+   "decls": "padding:0",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 189,
+   "sel": ".hdt-collection-sorting::part(body)",
+   "decls": "padding-top:15px; padding-bottom:15px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 194,
+   "sel": ".hdt-collection-sorting::part(body) button",
+   "decls": "color:rgba(var(--color-foreground2))",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 197,
+   "sel": ".hdt-collection-sorting::part(close-button)",
+   "decls": "display:flex; color:rgba(var(--color-foreground))",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 206,
+   "sel": ".hdt-shop-content > .hdt-row-grid.hdt-grid-cols-0",
+   "decls": "gap:0",
+   "cat": "grid-cols"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 353,
+   "sel": ".hdt-main-search .hdt-pagination .hdt-pagination__list li > .hdt-pagination__item--current, .hdt-main-collection .hdt-pagination .hdt-pagination__list li > .hdt",
+   "decls": "color:rgb(var(--color-button))",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 406,
+   "sel": ".hdt-row-grid.hdt-grid-cols-0 .hdt-search-article-item:not(:last-child), .hdt-row-grid.hdt-grid-cols-0 .hdt-page-item:not(:last-child)",
+   "decls": "padding-bottom:var(--spacing-y); margin-bottom:var(--spacing-y)",
+   "cat": "grid-cols"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 412,
+   "sel": ".hdt-row-grid.hdt-grid-cols-0 .hdt-search-article-item .hdt-article-inner, .hdt-row-grid.hdt-grid-cols-0 .hdt-page-item .hdt-page-item-inner",
+   "decls": "display:flex; gap:var(--spacing-x)",
+   "cat": "grid-cols"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 417,
+   "sel": ".hdt-row-grid.hdt-grid-cols-0 .hdt-search-article-item .hdt-article-thumb, .hdt-row-grid.hdt-grid-cols-0 .hdt-page-item .hdt-page-img",
+   "decls": "max-width:338px",
+   "cat": "grid-cols"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 422,
+   "sel": ".hdt-row-grid.hdt-grid-cols-0 .hdt-page-item .hdt-page-title, .hdt-row-grid.hdt-grid-cols-0 .hdt-search-article-item .hdt-article-info",
+   "decls": "margin-top:0 !important",
+   "cat": "grid-cols"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 426,
+   "sel": ".hdt-shop-content .hdt-row-grid > .hdt-card-product, .hdt-shop-content .hdt-row-grid > div",
+   "decls": "margin-bottom:var(--spacing-y)",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 446,
+   "sel": ".hdt-collection-sorting::part(header), #hdt-shop-sidebar-drawer::part(header)",
+   "decls": "padding:0 20px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 492,
+   "sel": "#hdt-shop-sidebar-drawer::part(header), .hdt-collection-sorting::part(header)",
+   "decls": "display:none",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 544,
+   "sel": ".hdt-collection-sorting hdt-richlist button:hover",
+   "decls": "color:rgba(var(--color-foreground))",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 556,
+   "sel": ".hdt-collection-sorting::part(close-button):hover, .hdt-collection-sorting::part(body) button:hover",
+   "decls": "color:rgba(var(--color-foreground))",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-main-collection.css",
+   "line": 560,
+   "sel": ".hdt-main-search .hdt-pagination .hdt-pagination__list li > a:hover, .hdt-main-collection .hdt-pagination .hdt-pagination__list li > a:hover",
+   "decls": "color:rgb(var(--color-button-text))",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-policy.css",
+   "line": 60,
+   "sel": ".shopify-policy__body",
+   "decls": "padding:40px 0",
+   "cat": "policy"
+  },
+  {
+   "file": "hdt-policy.css",
+   "line": 63,
+   "sel": ".shopify-policy__body strong",
+   "decls": "color:#000",
+   "cat": "policy"
+  },
+  {
+   "file": "hdt-price-tables.css",
+   "line": 31,
+   "sel": ".hdt-price-tables .hdt-card-product__title",
+   "decls": "font-size:var(--text-lg)",
+   "cat": "card-title"
+  },
+  {
+   "file": "hdt-price-tables.css",
+   "line": 78,
+   "sel": ".hdt-price-tables .hdt-card-product .hdt-color-list",
+   "decls": "margin-top:5px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-price-tables.css",
+   "line": 98,
+   "sel": ".hdt-price-tables .hdt-card-product__title",
+   "decls": "font-size:var(--text-2xl)",
+   "cat": "card-title"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 133,
+   "sel": ".hdt-card-product.hdt-pr-sold_out .hdt-badge__wrapp, .hdt-card-product.hdt-pr-sold_out .hdt-card-product__wrapper .hdt-badge__wrapp",
+   "decls": "margin:auto; display:block !important",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 144,
+   "sel": ".hdt-card-product.hdt-pr-sold_out .hdt-badge",
+   "decls": "padding:0 5px; max-width:65px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 151,
+   "sel": ".hdt-card-product.hdt-pr-sold_out .hdt-badge > span",
+   "decls": "line-height:16px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 157,
+   "sel": ".hdt-card-product.hdt-pr-sold_out .hdt-badge::after",
+   "decls": "margin:auto",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 175,
+   "sel": ".hdt-card-product.hdt-pr-sold_out:not(.hdt-pr-wishlist) .hdt-card-product__media > *:not(.hdt-badge__wrapp):not(.hdt-card-product__media-wrapp), .hdt-card-produ",
+   "decls": "display:none",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 303,
+   "sel": ".hdt-card-product .hdt-color-list-color",
+   "decls": "line-height:18px; padding:2px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 331,
+   "sel": ".hdt-card-product .hdt-color-list-style-2 .hdt-color-list-color",
+   "decls": "padding:2px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 337,
+   "sel": ".hdt-card-product .hdt-color-list-item.is--color-link > a",
+   "decls": "line-height:18px; padding:0 3px; display:flex",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 373,
+   "sel": ".hdt-card-product .hdt-size-list",
+   "decls": "display:flex; gap:8.5px; color:rgb(var(--color-button))",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 387,
+   "sel": ".hdt-card-product .hdt-size-list:not(:has(.hdt-size-count))",
+   "decls": "font-size:var(--text-sm); font-weight:var(--font-semibold); line-height:22px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 392,
+   "sel": ".hdt-card-product .hdt-size-list-wrapper",
+   "decls": "display:flex; gap:7px 10px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 402,
+   "sel": ".hdt-card-product .hdt-card-product__media .hdt-size-list-wrapper",
+   "decls": "margin:0 auto; padding:0 10px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 445,
+   "sel": ".hdt-card-product .hdt-countdown__inner",
+   "decls": "color:var(--pr-countdown-color); display:flex; line-height:var(--font-body-line-height); padding:5px 10px; font-size:var(--text-xs)",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 459,
+   "sel": ".hdt-card-product .hdt-countdown__inner > span",
+   "decls": "margin:0 3px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 494,
+   "sel": ".hdt-card-product .hdt-countdown-enabled.expired_cdhdt",
+   "decls": "display:none",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 504,
+   "sel": ".hdt-card-product .hdt-cd-icon",
+   "decls": "display:inline-flex",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 846,
+   "sel": ".hdt-card-product .hdt-size-list",
+   "decls": "color:rgb(var(--color-button-text))",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1157,
+   "sel": ".hdt-card-product .hdt-color-list-color",
+   "decls": "padding:3px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1212,
+   "sel": ".hdt-card-product .hdt-countdown__inner",
+   "decls": "font-size:var(--text-base)",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1616,
+   "sel": ".hdt-card-product.hdt-pr-sold_out .hdt-badge",
+   "decls": "max-width:73px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1639,
+   "sel": ".hdt-card-product .hdt-pr-countdown",
+   "decls": "font-size:var(--text-base)",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1642,
+   "sel": ".hdt-card-product .hdt-countdown__inner",
+   "decls": "padding:10px; max-width:212px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1830,
+   "sel": ".hdt-lookbook-product .hdt-card-product .hdt-pr-btns-group1 .hdt-pr_btn",
+   "decls": "font-size:14px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1834,
+   "sel": ".hdt-lookbook-product :is(.hdt-pr-style1, .hdt-pr-style2, .hdt-pr-style3) .hdt-card-product .hdt-pr-btns-group1 .hdt-pr_btn",
+   "decls": "padding:0",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1839,
+   "sel": ".hdt-lookbook-product .hdt-card-product .hdt-pr-btns-group1 .hdt-pr_btn svg",
+   "decls": "display:block",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1842,
+   "sel": ".hdt-lookbook-product .hdt-card-product .hdt-pr-btns-group1 .hdt-pr_btn span",
+   "decls": "display:none",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1851,
+   "sel": ".hdt-lookbook-product .hdt-card-product .hdt-size-list",
+   "decls": "display:none !important",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1895,
+   "sel": ".hdt-pr-border_on_item .hdt-card-product .hdt-card-product__wrapper",
+   "decls": "padding:10px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1912,
+   "sel": ":where(.hdt-slider.hdt-pr-border_on_item,.hdt-slider.hdt-collection-products) .hdt-slider__viewport",
+   "decls": "padding:1px",
+   "cat": "collection-main"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1922,
+   "sel": ".hdt-pr-border_on_grid:not(.hdt-slider) .hdt-card-product:not(.hdt-pr-style6):not(.hdt-pr-style7)",
+   "decls": "padding:5px 5px 15px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1925,
+   "sel": ".hdt-pr-border_on_item .hdt-card-product:not(.hdt-pr-style6):not(.hdt-pr-style7):not(.hdt-pr-style11, .hdt-pr-style12) .hdt-card-product__info",
+   "decls": "padding-bottom:15px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1928,
+   "sel": ".hdt-pr-border_on_grid:not(.hdt-slider) .hdt-card-product:not(.hdt-pr-style6):not(.hdt-pr-style7) .hdt-card-product__info",
+   "decls": "padding-bottom:10px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1951,
+   "sel": ".hdt-pr-border_on_grid:not(.hdt-slider) > .hdt-card-product:not(.hdt-pr-style6):not(.hdt-pr-style7)",
+   "decls": "margin-top:-1px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-product-card.scss.css",
+   "line": 1962,
+   "sel": ".hdt-hidden-pr-badges .hdt-card-product .hdt-badge__wrapp, .hdt-hidden-products-quickview .hdt-card-product .hdt-product-btns .hdt-card-product__btn-qv, .hdt-mi",
+   "decls": "display:none !important",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-search-form.css",
+   "line": 183,
+   "sel": ".hdt-search-hidden .hdt-row-products .hdt-card-product:not(:last-child)",
+   "decls": "padding-bottom:16px; margin-bottom:16px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-search-form.css",
+   "line": 299,
+   "sel": ".hdt-mini-search__content .hdt-card-product .hdt-card-product__title",
+   "decls": "font-size:var(--text-base)",
+   "cat": "card-title"
+  },
+  {
+   "file": "hdt-search-form.css",
+   "line": 302,
+   "sel": ".hdt-mini-search__content .hdt-card-product .hdt-card-product__info",
+   "decls": "gap:5px; display:flex",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-search-form.css",
+   "line": 423,
+   "sel": ".hdt-row-products.hdt-show-pr-price-false .hdt-price-wrapp, .hdt-mini-search__content.hdt-show-pr-price-false .hdt-card-product .hdt-price-wrapp",
+   "decls": "display:none",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-search-form.css",
+   "line": 490,
+   "sel": ".hdt-header-col-search .hdt-cart-hide-has-results .hdt-card-product:not(:last-child)",
+   "decls": "padding-bottom:10px; margin-bottom:10px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-search-form.css",
+   "line": 556,
+   "sel": ".hdt-search-fullwidth .hdt-row-products .hdt-card-product .hdt-pr-countdown, .hdt-search-fullwidth .hdt-row-products .hdt-card-product__media > div:not(.hdt-pro",
+   "decls": "display:none",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-search-form.css",
+   "line": 563,
+   "sel": ".hdt-search-fullwidth .hdt-row-products .hdt-card-product:not(:last-child)",
+   "decls": "padding-bottom:16px; margin-bottom:16px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-search-form.css",
+   "line": 572,
+   "sel": ".hdt-col-content .hdt-card-product.hdt-pr-sold_out .hdt-badge",
+   "decls": "padding:0; line-height:55px; font-size:11px",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-search-form.css",
+   "line": 645,
+   "sel": ".hdt-search-fullwidth .hdt-card-product .hdt-card-product__title",
+   "decls": "margin-bottom:3px !important",
+   "cat": "card-title"
+  },
+  {
+   "file": "hdt-search-form.css",
+   "line": 664,
+   "sel": ".hdt-row-products .hdt-card-product:nth-child(5)",
+   "decls": "display:none",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-search-form.css",
+   "line": 676,
+   "sel": ".hdt-row-products .hdt-card-product:nth-child(5)",
+   "decls": "display:block",
+   "cat": "card-gap"
+  },
+  {
+   "file": "hdt-sticky-atc.css",
+   "line": 1,
+   "sel": "body",
+   "decls": "padding-bottom:var(--hdt-sticky-atc-height, 99px)",
+   "cat": "body-font"
+  },
+  {
+   "file": "hdt-widget.css",
+   "line": 205,
+   "sel": ".hdt-widget-featured-products .hdt-pr-loop .hdt-card-product__title",
+   "decls": "font-size:var(--text-lg); font-weight:var(--font-normal); margin-bottom:1px !important",
+   "cat": "card-title"
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/15454997283049",
+  "status": "ACTIVE",
+  "templateSuffix": null,
+  "mediaCount": {
+   "count": 28
+  },
+  "images": 20,
+  "descChars": 10526,
+  "featured": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/be2e33460cc69f376eefa8cf0e348737.webp?v=1793937951",
+  "firstImages": [
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/be2e33460cc69f376eefa8cf0e348737.webp?v=1793937951",
+    "altText": "Four pairs of wide-leg drawstring sweatpants in black, heather gray, navy and hot pink, standing flat"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/4c5d747a3c2914618f2c6f704b7ad60d.webp?v=1793937951",
+    "altText": "Four wide-leg sweatpants with a 4-Pack label and breathable, comfortable and stretchy icon badges"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/d8311e0395fd91ad9b0fca46b6047bb2.webp?v=1793937951",
+    "altText": "Gray, white, black and gray wide-leg sweatpants labelled 4-Pack with basketball, fitness and running icons"
+   }
+  ],
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/67879803814121",
+    "title": "Rose red + navy blue + light gray + black / XXS",
+    "price": "19.99",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/4c5d747a3c2914618f2c6f704b7ad60d.webp?v=1793937951"
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/67879803846889",
+    "title": "Rose red + navy blue + light gray + black / XS",
+    "price": "19.99",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/4c5d747a3c2914618f2c6f704b7ad60d.webp?v=1793937951"
+    }
+   },
+   {
+    "id": "gid://shopify/ProductVariant/67879803879657",
+    "title": "Rose red + navy blue + light gray + black / S",
+    "price": "19.99",
+    "image": {
+     "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/4c5d747a3c2914618f2c6f704b7ad60d.webp?v=1793937951"
+    }
+   }
+  ],
+  "mediaTypes": [
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE",
+   "IMAGE"
+  ]
+ },
+ "template": {
+  "sections": [
+   "breadcrumb",
+   "main-product",
+   "tabs",
+   "sidebar",
+   "related-products",
+   "recently-products"
+  ],
+  "order": [
+   "breadcrumb",
+   "main-product",
+   "tabs",
+   "sidebar",
+   "related-products",
+   "recently-products"
+  ],
+  "prodJsonChars": 40775,
+  "hasFreeship": true
+ },
+ "mainSection": {
+  "key": "main-product",
+  "type": "main-product",
+  "blockOrder": [
+   "group_product_rjwCiM"
+  ],
+  "blocks": {
+   "group_product_rjwCiM": {
+    "type": "_group-product",
+    "settingsKeys": [],
+    "chars": 2,
+    "liquidChars": 0,
+    "disabled": false,
+    "heads": "{}"
+   },
+   "main-product": {
+    "type": "_product-medias",
+    "settingsKeys": [
+     "display_by_block",
+     "color_scheme",
+     "desktop_media_layout",
+     "media_size",
+     "mobile_media_layout",
+     "enable_thumb_efect",
+     "show_first_media",
+     "use_select_varaint_change_media",
+     "enable_media_autoplay",
+     "enable_video_looping",
+     "image_ratio",
+     "image_size",
+     "image_zoom",
+     "image_zoom_type",
+     "zoom_level",
+     "max_zoom_lightbox",
+     "navUI",
+     "nav_des",
+     "nav_shape"
+    ],
+    "chars": 482,
+    "liquidChars": 0,
+    "disabled": false,
+    "heads": "{\"display_by_block\":true,\"color_scheme\":\"scheme-2\",\"desktop_media_layout\":\"thumbnail_left\",\"media_size\":\"medium\",\"mobile_media_layout\":\"thumbnails\",\"enable_thum"
+   }
+  }
+ },
+ "suspects": []
+}

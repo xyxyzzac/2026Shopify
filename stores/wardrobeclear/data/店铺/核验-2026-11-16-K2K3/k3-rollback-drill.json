@@ -1,0 +1,49 @@
+{
+  "at": "2026-11-15T16:54:51.990Z",
+  "mode": "dry-run-rollback",
+  "wroteShop": false,
+  "policyOriginal": 3008,
+  "pageOriginal": 3976,
+  "policyForward": 3357,
+  "pageForward": 4325,
+  "policyRolledBack": 3008,
+  "pageRolledBack": 3976,
+  "rows": [
+    {
+      "name": "线上正文 == k3-originals.json（政策）",
+      "ok": true,
+      "detail": "3008 / 3008 bytes"
+    },
+    {
+      "name": "线上正文 == k3-originals.json（页面）",
+      "ok": true,
+      "detail": "3976 / 3976 bytes"
+    },
+    {
+      "name": "前进→回滚 == 原文逐字节（政策）",
+      "ok": true,
+      "detail": "3008 bytes 相等"
+    },
+    {
+      "name": "前进→回滚 == 原文逐字节（页面）",
+      "ok": true,
+      "detail": "3976 bytes 相等"
+    },
+    {
+      "name": "回滚后 worldwide 次数恢复（政策）",
+      "ok": true,
+      "detail": "4 vs 4"
+    },
+    {
+      "name": "回滚后 worldwide 次数恢复（页面）",
+      "ok": true,
+      "detail": "4 vs 4"
+    },
+    {
+      "name": "回滚后锚点 id 恢复为 worldwide-shipping（两处）",
+      "ok": true,
+      "detail": "p1/h2/p3 三段均已换回"
+    }
+  ],
+  "allPass": true
+}

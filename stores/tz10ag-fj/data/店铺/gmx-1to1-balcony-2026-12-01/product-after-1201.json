@@ -1,0 +1,93 @@
+{
+ "id": "gid://shopify/Product/15521516421208",
+ "title": "Smart Pixel Curtain Lights with APP Control, Remote & Custom DIY Designs— Buy 1, Get 1 Free",
+ "handle": "brightmas-smart-balcony-lights",
+ "status": "ACTIVE",
+ "publishedAt": "2026-11-07T07:38:01Z",
+ "templateSuffix": "1to1",
+ "options": [
+  {
+   "id": "gid://shopify/ProductOption/18004202684504",
+   "name": "Length",
+   "position": 1,
+   "optionValues": [
+    {
+     "id": "gid://shopify/ProductOptionValue/15331653025880",
+     "name": "1 Metres (S)"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/15331653058648",
+     "name": "2 Metres (M)"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/15331653091416",
+     "name": "3 Metres (L)"
+    },
+    {
+     "id": "gid://shopify/ProductOptionValue/15558572998744",
+     "name": "4 Metres (XL)"
+    }
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/68123671887960",
+    "title": "1 Metres (S)",
+    "sku": "BOE100153-AB",
+    "price": "29.99",
+    "compareAtPrice": "99.00",
+    "inventoryQuantity": 1000,
+    "selectedOptions": [
+     {
+      "name": "Length",
+      "value": "1 Metres (S)"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123671920728",
+    "title": "2 Metres (M)",
+    "sku": "BOE100153-AC",
+    "price": "29.99",
+    "compareAtPrice": "99.00",
+    "inventoryQuantity": 1000,
+    "selectedOptions": [
+     {
+      "name": "Length",
+      "value": "2 Metres (M)"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123671953496",
+    "title": "3 Metres (L)",
+    "sku": "BOE100153-AC-1",
+    "price": "29.99",
+    "compareAtPrice": "99.00",
+    "inventoryQuantity": 1000,
+    "selectedOptions": [
+     {
+      "name": "Length",
+      "value": "3 Metres (L)"
+     }
+    ]
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68391977091160",
+    "title": "4 Metres (XL)",
+    "sku": null,
+    "price": "29.99",
+    "compareAtPrice": "99.00",
+    "inventoryQuantity": 1000,
+    "selectedOptions": [
+     {
+      "name": "Length",
+      "value": "4 Metres (XL)"
+     }
+    ]
+   }
+  ]
+ }
+}

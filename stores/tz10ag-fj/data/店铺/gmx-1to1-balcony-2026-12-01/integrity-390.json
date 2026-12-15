@@ -1,0 +1,55 @@
+{
+ "http": 200,
+ "country": "AT",
+ "currency": "EUR",
+ "priceNow": "€29,99",
+ "priceNowDisplay": "block",
+ "priceNowFs": "26px",
+ "priceWas": "€99,00",
+ "priceWasDisplay": "block",
+ "priceWasFs": "16px",
+ "priceWasDeco": "line-through",
+ "rows": [
+  {
+   "now": "€21,00",
+   "nowFs": "16px",
+   "was": "€29,99",
+   "wasFs": "12px",
+   "wasDeco": "line-through",
+   "wasDisplay": "block"
+  },
+  {
+   "now": "€21,00",
+   "nowFs": "16px",
+   "was": "€29,99",
+   "wasFs": "12px",
+   "wasDeco": "line-through",
+   "wasDisplay": "block"
+  }
+ ],
+ "total": "€42,00",
+ "totalWas": "€59,98",
+ "totalSave": "€17,98",
+ "optBtns": [
+  "1m (S)|true",
+  "2m (M)|false",
+  "3m (L)|false",
+  "4m (XL)|false",
+  "1m (S)|true",
+  "2m (M)|false",
+  "3m (L)|false",
+  "4m (XL)|false"
+ ],
+ "bundleBtn": "Add to cart",
+ "bundleBtnBox": [
+  16,
+  1027,
+  358,
+  48
+ ],
+ "scrollW": 390,
+ "innerW": 390,
+ "titleFs": "22px",
+ "bodyFs": "16px",
+ "secPad": "40px 16px"
+}

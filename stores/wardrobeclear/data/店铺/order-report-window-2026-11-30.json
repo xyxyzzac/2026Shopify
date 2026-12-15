@@ -1,0 +1,30 @@
+{
+  "windowOldest5": [
+    "#1010 2026-11-24T19:37:23Z",
+    "#1009 2026-11-24T17:18:00Z",
+    "#1008 2026-11-24T15:25:57Z",
+    "#1007 2026-11-24T01:43:37Z",
+    "#1006 2026-11-24T01:19:35Z"
+  ],
+  "windowNewest5": [
+    "wardrobeclear1055 2026-11-29T23:08:08Z",
+    "wardrobeclear1054 2026-11-29T22:39:41Z",
+    "wardrobeclear1053 2026-11-29T22:39:09Z",
+    "wardrobeclear1052 2026-11-29T22:34:06Z",
+    "wardrobeclear1051 2026-11-29T22:10:08Z"
+  ],
+  "paidOrRefundedCreatedSince04CST": 15,
+  "order1006": {
+    "name": "#1006",
+    "createdAt": "2026-11-24T01:19:35Z"
+  },
+  "scriptCopies": [
+    {
+      "path": "tools\\order-report.cjs",
+      "size": 8328,
+      "mtime": "2026-11-26T07:52:47.996Z",
+      "sha256": "c2295b787463fc62",
+      "first50": true
+    }
+  ]
+}

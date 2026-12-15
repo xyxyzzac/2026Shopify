@@ -5,14 +5,14 @@
 > 本文件由脚本从 Shopify 后台自动生成，**所有内容需老板确认后才能用于广告**。
 
 ## 基本信息
-- SKU / 变体：100 个变体（部分缺 SKU）
-- 售价：19.99 SGD　划线价：无
+- SKU / 变体：132 个变体（22 色 × 6 码，部分缺 SKU）　*（CEO 已批 · 11-15 校正；原「100 个变体」为旧值。后台 `variantsCount=132`，证据 `data\店铺\核验-2026-11-15-D3\d3-admin-variants.json` P2）*
+- 售价：19.99 USD（后台币种 USD；前台价未验）　划线价：无　*（CEO 已批 · 11-15 校正；原「19.99 SGD」作废——店铺 currencyCode=USD、consolidate 后后台变体价即 USD，证据 `data\店铺\核验-2026-11-15-D3\d3-admin-variants.json` P2）*
 - 成本（货+头程+尾程）：**待老板补充**
 - 盈亏平衡 ROAS：**待老板补充**（= 售价 / (售价 − 成本 − 支付费率)）
 
 ## 变体
 - 颜色：Light gray+Dark gray+Black、Black+Light gray+Light blue、Black+Light gray+Beige、Black+Light gray+Light Ash Gray、Black+Rose red+Dark gray、Black+Light gray+Rose red、Black+Light Ash Gray+Dark gray、Black+Light Gray+Cream、Black+Light Gray+Dark blue、Light Ash Gray+Light Gray+Beige、Light Ash Gray+Light Gray+Dark blue、Light Ash Gray+Light Gray+Cream、Light Ash Gray+Light Gray+Light blue、Light Ash Gray+Light Gray+Rose red、Light Ash Gray+Light Gray+Dark gray、Light Ash Gray+Light blue+Rose red、Cream+Light blue+Rose red
-- 尺码：XS、S、M、L、XL
+- 尺码：XS、S、M、L、XL、2XL　*（CEO 已批 · 11-15 校正；原只到 XL。后台 6 个尺码值含 2XL，证据 `d3-admin-variants.json` P2）*
 - 库存：132000（CONTINUE）
 
 ## 可以说的卖点（必须可验证）

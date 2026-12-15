@@ -1,0 +1,931 @@
+{
+ "target": "copy",
+ "width": 1440,
+ "url": "https://glomyx.com/products/brightmas-smart-balcony-lights?variant=68123671887960&preview_theme_id=189225238616",
+ "http": 200,
+ "docH": 22208,
+ "docW": 1544,
+ "innerW": 1440,
+ "sections": [
+  {
+   "id": "shopify-section-sections--28049812258904__announcement_bar_eyVba7",
+   "cls": "shopify-section shopify-section-group-header-group hdt-secti",
+   "top": 16,
+   "h": 52,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 2,
+   "bandTop": 16,
+   "bandBot": 64,
+   "innerBlankTop": 0,
+   "innerBlankBot": 4,
+   "gaps": []
+  },
+  {
+   "id": "shopify-section-sections--28049812258904__header",
+   "cls": "shopify-section shopify-section-group-header-group hdt-secti",
+   "top": 84,
+   "h": 458,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 5,
+   "bandTop": 84,
+   "bandBot": 542,
+   "innerBlankTop": 0,
+   "innerBlankBot": 0,
+   "gaps": [
+    {
+     "gap": 45,
+     "fromTxt": "svg",
+     "toTxt": "Home",
+     "y": 352
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__main-product",
+   "cls": "shopify-section hdt-section hdt-section--feature-product",
+   "top": 542,
+   "h": 3690,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 1,
+   "bandTop": 542,
+   "bandBot": 4225,
+   "innerBlankTop": 0,
+   "innerBlankBot": 7,
+   "gaps": []
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-hero",
+   "cls": "shopify-section hdt-section",
+   "top": 4234,
+   "h": 1201,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 2,
+   "bandTop": 4290,
+   "bandBot": 5380,
+   "innerBlankTop": 56,
+   "innerBlankBot": 56,
+   "gaps": []
+  },
+  {
+   "id": "",
+   "cls": "kb-sec",
+   "top": 4234,
+   "h": 1201,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 2,
+   "bandTop": 4290,
+   "bandBot": 5380,
+   "innerBlankTop": 56,
+   "innerBlankBot": 56,
+   "gaps": []
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-smart",
+   "cls": "shopify-section hdt-section",
+   "top": 5436,
+   "h": 1221,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 5,
+   "bandTop": 5492,
+   "bandBot": 6601,
+   "innerBlankTop": 56,
+   "innerBlankBot": 56,
+   "gaps": []
+  },
+  {
+   "id": "",
+   "cls": "kb-sec",
+   "top": 5436,
+   "h": 1221,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 5,
+   "bandTop": 5492,
+   "bandBot": 6601,
+   "innerBlankTop": 56,
+   "innerBlankBot": 56,
+   "gaps": []
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-moment",
+   "cls": "shopify-section hdt-section",
+   "top": 6657,
+   "h": 1194,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 5,
+   "bandTop": 6713,
+   "bandBot": 7795,
+   "innerBlankTop": 56,
+   "innerBlankBot": 56,
+   "gaps": [
+    {
+     "gap": 27,
+     "fromTxt": "Turn your balcony into a festive escape ",
+     "toTxt": "Enjoy glowing Christmas scenes, snowflak",
+     "y": 6826
+    }
+   ]
+  },
+  {
+   "id": "",
+   "cls": "kb-sec",
+   "top": 6657,
+   "h": 1194,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 5,
+   "bandTop": 6713,
+   "bandBot": 7795,
+   "innerBlankTop": 56,
+   "innerBlankBot": 56,
+   "gaps": [
+    {
+     "gap": 27,
+     "fromTxt": "Turn your balcony into a festive escape ",
+     "toTxt": "Enjoy glowing Christmas scenes, snowflak",
+     "y": 6826
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-steps",
+   "cls": "shopify-section hdt-section",
+   "top": 7851,
+   "h": 398,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 7,
+   "bandTop": 7907,
+   "bandBot": 8171,
+   "innerBlankTop": 56,
+   "innerBlankBot": 79,
+   "gaps": []
+  },
+  {
+   "id": "",
+   "cls": "kb-sec",
+   "top": 7851,
+   "h": 398,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 7,
+   "bandTop": 7907,
+   "bandBot": 8171,
+   "innerBlankTop": 56,
+   "innerBlankBot": 79,
+   "gaps": []
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-action",
+   "cls": "shopify-section hdt-section",
+   "top": 8250,
+   "h": 878,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 3,
+   "bandTop": 8306,
+   "bandBot": 9071,
+   "innerBlankTop": 56,
+   "innerBlankBot": 56,
+   "gaps": []
+  },
+  {
+   "id": "",
+   "cls": "kb-sec",
+   "top": 8250,
+   "h": 878,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 3,
+   "bandTop": 8306,
+   "bandBot": 9071,
+   "innerBlankTop": 56,
+   "innerBlankBot": 56,
+   "gaps": []
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-control",
+   "cls": "shopify-section hdt-section",
+   "top": 9127,
+   "h": 1321,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 8,
+   "bandTop": 9183,
+   "bandBot": 10392,
+   "innerBlankTop": 56,
+   "innerBlankBot": 56,
+   "gaps": [
+    {
+     "gap": 27,
+     "fromTxt": "Watch your balcony glow with patterns th",
+     "toTxt": "See snowflakes and festive shapes dance ",
+     "y": 9297
+    },
+    {
+     "gap": 28,
+     "fromTxt": "See snowflakes and festive shapes dance ",
+     "toTxt": "Bright, colorful seasonal patterns",
+     "y": 9343
+    },
+    {
+     "gap": 28,
+     "fromTxt": "Quick, stress-free installation",
+     "toTxt": "img.kb-img",
+     "y": 9464
+    }
+   ]
+  },
+  {
+   "id": "",
+   "cls": "kb-sec",
+   "top": 9127,
+   "h": 1321,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 8,
+   "bandTop": 9183,
+   "bandBot": 10392,
+   "innerBlankTop": 56,
+   "innerBlankBot": 56,
+   "gaps": [
+    {
+     "gap": 27,
+     "fromTxt": "Watch your balcony glow with patterns th",
+     "toTxt": "See snowflakes and festive shapes dance ",
+     "y": 9297
+    },
+    {
+     "gap": 28,
+     "fromTxt": "See snowflakes and festive shapes dance ",
+     "toTxt": "Bright, colorful seasonal patterns",
+     "y": 9343
+    },
+    {
+     "gap": 28,
+     "fromTxt": "Quick, stress-free installation",
+     "toTxt": "img.kb-img",
+     "y": 9464
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-wonder",
+   "cls": "shopify-section hdt-section",
+   "top": 10448,
+   "h": 448,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 7,
+   "bandTop": 10504,
+   "bandBot": 10793,
+   "innerBlankTop": 56,
+   "innerBlankBot": 104,
+   "gaps": [
+    {
+     "gap": 54,
+     "fromTxt": "Bring festive magic to life by customizi",
+     "toTxt": "🛠️",
+     "y": 10589
+    }
+   ]
+  },
+  {
+   "id": "",
+   "cls": "kb-sec",
+   "top": 10448,
+   "h": 448,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 7,
+   "bandTop": 10504,
+   "bandBot": 10793,
+   "innerBlankTop": 56,
+   "innerBlankBot": 104,
+   "gaps": [
+    {
+     "gap": 54,
+     "fromTxt": "Bring festive magic to life by customizi",
+     "toTxt": "🛠️",
+     "y": 10589
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-moments",
+   "cls": "shopify-section hdt-section",
+   "top": 10896,
+   "h": 1149,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 4,
+   "bandTop": 10952,
+   "bandBot": 11989,
+   "innerBlankTop": 56,
+   "innerBlankBot": 56,
+   "gaps": []
+  },
+  {
+   "id": "",
+   "cls": "kb-sec",
+   "top": 10896,
+   "h": 1149,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 4,
+   "bandTop": 10952,
+   "bandBot": 11989,
+   "innerBlankTop": 56,
+   "innerBlankBot": 56,
+   "gaps": []
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-why",
+   "cls": "shopify-section hdt-section",
+   "top": 12045,
+   "h": 661,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 12,
+   "bandTop": 12101,
+   "bandBot": 12637,
+   "innerBlankTop": 56,
+   "innerBlankBot": 70,
+   "gaps": [
+    {
+     "gap": 27,
+     "fromTxt": "Instead of tangled wires and static bulb",
+     "toTxt": "Turn your balcony into a dynamic winter ",
+     "y": 12215
+    },
+    {
+     "gap": 36,
+     "fromTxt": "Turn your balcony into a dynamic winter ",
+     "toTxt": "The Smart Choice for Christmas",
+     "y": 12261
+    },
+    {
+     "gap": 30,
+     "fromTxt": "Our Product",
+     "toTxt": "Easy Installation",
+     "y": 12357
+    },
+    {
+     "gap": 30,
+     "fromTxt": "Easy Installation",
+     "toTxt": "Custom Designs",
+     "y": 12405
+    },
+    {
+     "gap": 30,
+     "fromTxt": "Custom Designs",
+     "toTxt": "Phone Control",
+     "y": 12453
+    },
+    {
+     "gap": 30,
+     "fromTxt": "Phone Control",
+     "toTxt": "Vibrant Displays",
+     "y": 12501
+    },
+    {
+     "gap": 30,
+     "fromTxt": "Vibrant Displays",
+     "toTxt": "Multiple Animations",
+     "y": 12549
+    },
+    {
+     "gap": 25,
+     "fromTxt": "Multiple Animations",
+     "toTxt": "Comparison is against basic non-smart st",
+     "y": 12597
+    }
+   ]
+  },
+  {
+   "id": "",
+   "cls": "kb-sec",
+   "top": 12045,
+   "h": 661,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 12,
+   "bandTop": 12101,
+   "bandBot": 12637,
+   "innerBlankTop": 56,
+   "innerBlankBot": 70,
+   "gaps": [
+    {
+     "gap": 27,
+     "fromTxt": "Instead of tangled wires and static bulb",
+     "toTxt": "Turn your balcony into a dynamic winter ",
+     "y": 12215
+    },
+    {
+     "gap": 36,
+     "fromTxt": "Turn your balcony into a dynamic winter ",
+     "toTxt": "The Smart Choice for Christmas",
+     "y": 12261
+    },
+    {
+     "gap": 30,
+     "fromTxt": "Our Product",
+     "toTxt": "Easy Installation",
+     "y": 12357
+    },
+    {
+     "gap": 30,
+     "fromTxt": "Easy Installation",
+     "toTxt": "Custom Designs",
+     "y": 12405
+    },
+    {
+     "gap": 30,
+     "fromTxt": "Custom Designs",
+     "toTxt": "Phone Control",
+     "y": 12453
+    },
+    {
+     "gap": 30,
+     "fromTxt": "Phone Control",
+     "toTxt": "Vibrant Displays",
+     "y": 12501
+    },
+    {
+     "gap": 30,
+     "fromTxt": "Vibrant Displays",
+     "toTxt": "Multiple Animations",
+     "y": 12549
+    },
+    {
+     "gap": 25,
+     "fromTxt": "Multiple Animations",
+     "toTxt": "Comparison is against basic non-smart st",
+     "y": 12597
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-reviews",
+   "cls": "shopify-section hdt-section",
+   "top": 12707,
+   "h": 579,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 11,
+   "bandTop": 12763,
+   "bandBot": 13205,
+   "innerBlankTop": 56,
+   "innerBlankBot": 80,
+   "gaps": [
+    {
+     "gap": 51,
+     "fromTxt": "Join our growing community of happy deco",
+     "toTxt": "★★★★★",
+     "y": 12840
+    },
+    {
+     "gap": 70,
+     "fromTxt": "Sarah M.",
+     "toTxt": "★★★★★",
+     "y": 13026
+    }
+   ]
+  },
+  {
+   "id": "",
+   "cls": "kb-sec",
+   "top": 12707,
+   "h": 579,
+   "padT": "56px",
+   "padB": "56px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 11,
+   "bandTop": 12763,
+   "bandBot": 13205,
+   "innerBlankTop": 56,
+   "innerBlankBot": 80,
+   "gaps": [
+    {
+     "gap": 51,
+     "fromTxt": "Join our growing community of happy deco",
+     "toTxt": "★★★★★",
+     "y": 12840
+    },
+    {
+     "gap": 70,
+     "fromTxt": "Sarah M.",
+     "toTxt": "★★★★★",
+     "y": 13026
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-cta",
+   "cls": "shopify-section hdt-section",
+   "top": 13285,
+   "h": 449,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 5,
+   "bandTop": 13401,
+   "bandBot": 13614,
+   "innerBlankTop": 116,
+   "innerBlankBot": 121,
+   "gaps": [
+    {
+     "gap": 38,
+     "fromTxt": "Bring your balcony to life with colorful",
+     "toTxt": "Explore The Lights ↑",
+     "y": 13510
+    },
+    {
+     "gap": 34,
+     "fromTxt": "Explore The Lights ↑",
+     "toTxt": "Choose the right size and plug type for ",
+     "y": 13565
+    }
+   ]
+  },
+  {
+   "id": "",
+   "cls": "kb-sec",
+   "top": 13285,
+   "h": 449,
+   "padT": "56px",
+   "padB": "64px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 5,
+   "bandTop": 13401,
+   "bandBot": 13614,
+   "innerBlankTop": 116,
+   "innerBlankBot": 121,
+   "gaps": [
+    {
+     "gap": 38,
+     "fromTxt": "Bring your balcony to life with colorful",
+     "toTxt": "Explore The Lights ↑",
+     "y": 13510
+    },
+    {
+     "gap": 34,
+     "fromTxt": "Explore The Lights ↑",
+     "toTxt": "Choose the right size and plug type for ",
+     "y": 13565
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-template--28049820057688__balcony-keep",
+   "cls": "shopify-section hdt-section",
+   "top": 13735,
+   "h": 4227,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 23,
+   "bandTop": 13799,
+   "bandBot": 17901,
+   "innerBlankTop": 64,
+   "innerBlankBot": 60,
+   "gaps": [
+    {
+     "gap": 28,
+     "fromTxt": "Limited Quantity",
+     "toTxt": "01",
+     "y": 15239
+    },
+    {
+     "gap": 88,
+     "fromTxt": "This batch is brand new in original pack",
+     "toTxt": "FAQ",
+     "y": 15406
+    },
+    {
+     "gap": 34,
+     "fromTxt": "FAQ",
+     "toTxt": "Before Purchase",
+     "y": 15541
+    },
+    {
+     "gap": 34,
+     "fromTxt": "Before Purchase",
+     "toTxt": "Q1 Why are your prices so low?",
+     "y": 15590
+    },
+    {
+     "gap": 45,
+     "fromTxt": "This is a warehouse clearance sale. All ",
+     "toTxt": "Q2 Are the products new or used?",
+     "y": 15665
+    },
+    {
+     "gap": 45,
+     "fromTxt": "All products are brand new, unused and s",
+     "toTxt": "Q3 Which European countries do you ship ",
+     "y": 15771
+    },
+    {
+     "gap": 25,
+     "fromTxt": "We ship to most European countries. The ",
+     "toTxt": "Q4 How long does delivery take?",
+     "y": 15877
+    },
+    {
+     "gap": 25,
+     "fromTxt": "Q4 How long does delivery take?",
+     "toTxt": "Q5 Can I check the product specification",
+     "y": 16003
+    },
+    {
+     "gap": 99,
+     "fromTxt": "Q5 Can I check the product specification",
+     "toTxt": "img",
+     "y": 16109
+    },
+    {
+     "gap": 30,
+     "fromTxt": "img",
+     "toTxt": "Emma",
+     "y": 16927
+    },
+    {
+     "gap": 35,
+     "fromTxt": "Emma",
+     "toTxt": "img",
+     "y": 16972
+    },
+    {
+     "gap": 30,
+     "fromTxt": "img",
+     "toTxt": "Lucas",
+     "y": 17727
+    },
+    {
+     "gap": 27,
+     "fromTxt": "Lucas",
+     "toTxt": "Mon – Fri : 09:00 AM – 18:00 PM",
+     "y": 17772
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-sections--28049812029528__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43",
+   "cls": "shopify-section shopify-section-group-footer-group hdt-secti",
+   "top": 17977,
+   "h": 534,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 9,
+   "bandTop": 17977,
+   "bandBot": 18507,
+   "innerBlankTop": 0,
+   "innerBlankBot": 4,
+   "gaps": [
+    {
+     "gap": 26,
+     "fromTxt": "Email Us: support@glomyx.com",
+     "toTxt": "INFO",
+     "y": 18114
+    },
+    {
+     "gap": 26,
+     "fromTxt": "INFO",
+     "toTxt": "ABOUT US",
+     "y": 18154
+    },
+    {
+     "gap": 26,
+     "fromTxt": "ABOUT US",
+     "toTxt": "Sign Up for Email",
+     "y": 18305
+    },
+    {
+     "gap": 26,
+     "fromTxt": "Sign Up for Email",
+     "toTxt": "Sign up for festive lighting ideas, new ",
+     "y": 18345
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-sections--28049814323288__cart-drawer",
+   "cls": "shopify-section shopify-section-group-system-group hdt-secti",
+   "top": 18665,
+   "h": 803,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 5,
+   "bandTop": 18727,
+   "bandBot": 19465,
+   "innerBlankTop": 62,
+   "innerBlankBot": 4,
+   "gaps": [
+    {
+     "gap": 247,
+     "fromTxt": "Shopping cart",
+     "toTxt": "Your cart is empty",
+     "y": 18748
+    },
+    {
+     "gap": 39,
+     "fromTxt": "Your cart is empty",
+     "toTxt": "You may check out all the available prod",
+     "y": 19015
+    },
+    {
+     "gap": 209,
+     "fromTxt": "Return to shop",
+     "toTxt": "svg",
+     "y": 19106
+    }
+   ]
+  },
+  {
+   "id": "shopify-section-popover-currencies",
+   "cls": "shopify-section",
+   "top": 21930,
+   "h": 153,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandCount": 1,
+   "bandTop": 21951,
+   "bandBot": 22083,
+   "innerBlankTop": 21,
+   "innerBlankBot": 0,
+   "gaps": []
+  }
+ ],
+ "between": [
+  {
+   "gap": 20,
+   "from": "shopify-section-sections--28049812258904__announcement_bar_eyVba7",
+   "to": "shopify-section-sections--28049812258904__header",
+   "y": 64
+  },
+  {
+   "gap": 65,
+   "from": "shopify-section-template--28049820057688__main-product",
+   "to": "shopify-section-template--28049820057688__balcony-hero",
+   "y": 4225
+  },
+  {
+   "gap": 112,
+   "from": "",
+   "to": "shopify-section-template--28049820057688__balcony-smart",
+   "y": 5380
+  },
+  {
+   "gap": 112,
+   "from": "",
+   "to": "shopify-section-template--28049820057688__balcony-moment",
+   "y": 6601
+  },
+  {
+   "gap": 112,
+   "from": "",
+   "to": "shopify-section-template--28049820057688__balcony-steps",
+   "y": 7795
+  },
+  {
+   "gap": 135,
+   "from": "",
+   "to": "shopify-section-template--28049820057688__balcony-action",
+   "y": 8171
+  },
+  {
+   "gap": 112,
+   "from": "",
+   "to": "shopify-section-template--28049820057688__balcony-control",
+   "y": 9071
+  },
+  {
+   "gap": 112,
+   "from": "",
+   "to": "shopify-section-template--28049820057688__balcony-wonder",
+   "y": 10392
+  },
+  {
+   "gap": 159,
+   "from": "",
+   "to": "shopify-section-template--28049820057688__balcony-moments",
+   "y": 10793
+  },
+  {
+   "gap": 112,
+   "from": "",
+   "to": "shopify-section-template--28049820057688__balcony-why",
+   "y": 11989
+  },
+  {
+   "gap": 126,
+   "from": "",
+   "to": "shopify-section-template--28049820057688__balcony-reviews",
+   "y": 12637
+  },
+  {
+   "gap": 196,
+   "from": "",
+   "to": "shopify-section-template--28049820057688__balcony-cta",
+   "y": 13205
+  },
+  {
+   "gap": 185,
+   "from": "",
+   "to": "shopify-section-template--28049820057688__balcony-keep",
+   "y": 13614
+  },
+  {
+   "gap": 76,
+   "from": "shopify-section-template--28049820057688__balcony-keep",
+   "to": "shopify-section-sections--28049812029528__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43",
+   "y": 17901
+  },
+  {
+   "gap": 220,
+   "from": "shopify-section-sections--28049812029528__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43",
+   "to": "shopify-section-sections--28049814323288__cart-drawer",
+   "y": 18507
+  },
+  {
+   "gap": 2486,
+   "from": "shopify-section-sections--28049814323288__cart-drawer",
+   "to": "shopify-section-popover-currencies",
+   "y": 19465
+  }
+ ],
+ "totalBlank": 6719,
+ "maxGap": {
+  "gap": 2486,
+  "fromTxt": "shopify-section-sections--28049814323288__cart-drawer",
+  "toTxt": "shopify-section-popover-currencies",
+  "y": 19465,
+  "loc": "between"
+ },
+ "counts": {
+  "sections": 29,
+  "gapsOver24": 71
+ }
+}

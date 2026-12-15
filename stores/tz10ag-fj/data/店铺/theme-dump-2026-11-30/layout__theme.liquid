@@ -1,0 +1,118 @@
+<!doctype html>
+  {%- liquid
+    assign iso_code  = request.locale.iso_code
+    assign config_rtl  = settings.right_to_left | default: 'enable-with-list'
+    assign is_rtl = false
+    assign dir = 'ltr'
+    if config_rtl == 'enable-with-list'
+      assign iso_code_ck = iso_code | split: '-' | first | append: ';' | prepend: ';'
+      assign lis_rtl = ';ae;ar;arc;bqi;ckb;dv;fa;glk;ha;he;kwh;ks;ku;mzn;nqo;pnb;ps;sd;ug;ur;yi;'
+      if lis_rtl contains iso_code_ck
+        assign is_rtl = true
+        assign dir = 'rtl'
+      endif
+    elsif config_rtl == 'enable'
+      assign is_rtl = true
+      assign dir = 'rtl'
+    endif
+  -%}
+<html class="no-js hdt-pr-img__effect-{{ settings.effect_secondary_image }} hdt-badge__shape-{{ settings.badge_shape }} dir--{{ dir }}{% if request.design_mode %} shopify-design-mode{% endif %}{% if settings.minimal_products %} hdt-minimal-products{% endif %}{% if settings.hidden_badges %} hdt-hidden-pr-badges{% endif %}{% if settings.hidden_quickview %} hdt-hidden-products-quickview{% endif %}{% if settings.hidden_wishlist %} hdt-hidden-products-wishlist{% endif %}{% if settings.hidden_compare %} hdt-hidden-products-compare{% endif %}{% if settings.uppercase_title %} hdt-pr-uppercase_title{% endif %}" lang="{{ request.locale.iso_code }}" dir="{{ dir }}">
+  <head>
+    {%- unless template == 'product.only_config' and request.design_mode == false -%}
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="theme-color" content="">
+    <link rel="canonical" href="{{ canonical_url }}">
+
+    {%- if settings.favicon != blank -%}
+      <link rel="icon" type="image/png" href="{{ settings.favicon | image_url: width: 32, height: 32 }}">
+      <link rel="apple-touch-icon" href="{{ settings.favicon | image_url: width: 48, height: 48 }}">
+    {%- endif -%}
+
+    {%- unless settings.type_header_font.system? and settings.type_body_font.system? -%}
+      <link rel="preconnect" href="https://fonts.shopifycdn.com" crossorigin>
+    {%- endunless -%}
+    {%- if settings.library_font == 'google' -%}{{ settings.embed_google_font }}{%- endif -%}
+
+    <title>
+      {{ page_title }}
+      {%- if current_tags %} &ndash; {{ 'general.meta.tag' | t }} "{{ current_tags | join: ', ' }}"{% endif -%}
+      {%- if current_page != 1 %} &ndash; {{ 'general.meta.page' | t }} {{ current_page }}{% endif -%}
+      {%- unless page_title contains shop.name %} &ndash; {{ shop.name }}{% endunless -%}
+    </title>
+
+    {%- if page_description %}<meta name="description" content="{{ page_description | escape }}">{% endif %}
+
+    {%- liquid
+      render 'social-meta-tags'
+      render 'js-head'
+      render 'css-variables', is_rtl: is_rtl
+      echo 'theme.css' | asset_url | stylesheet_tag
+      echo 'hdt-product-card.scss.css' | asset_url | stylesheet_tag
+      if request.page_type == "policy"
+      echo 'hdt-policy.css' | asset_url | stylesheet_tag
+      endif
+    -%}
+    {{ content_for_header }}
+    {%- endunless -%}
+
+  </head>
+
+  <body class="hdt-page-type-{{ request.page_type }}{% if settings.animations_hover_elements != 'none' %} animate--hover-{{ settings.animations_hover_elements }}{% endif %} template-{{ template.name }}">
+    {%- unless template == 'product.only_config' and request.design_mode == false -%}{%- sections 'header-group' -%}{%- endunless -%}
+    <main id="MainContent" class="content-for-layout focus-none" role="main" tabindex="-1">
+      {%- if request.page_type == "policy" -%}
+        {%- comment -%} OPS POLICY PAGE · 2026-11-30：政策正文样式改为内联，避免外链 CSS 不生效 {%- endcomment -%}
+        <style>
+.shopify-policy__body .op-page{max-width:860px;margin:0 auto;font-size:16px;line-height:1.75;color:#333}
+.shopify-policy__body .op-page h1,.shopify-policy__body .op-page h2,.shopify-policy__body .op-page h3{line-height:1.35;font-weight:600;margin:1.6em 0 .55em}
+.shopify-policy__body .op-page h1{font-size:28px}
+.shopify-policy__body .op-page h2{font-size:24px;margin-top:2em}
+.shopify-policy__body .op-page h3{font-size:19px}
+.shopify-policy__body .op-page p{margin:0 0 1em}
+.shopify-policy__body .op-page ul,.shopify-policy__body .op-page ol{margin:0 0 1em;padding-left:1.4em}
+.shopify-policy__body .op-page li{margin:.4em 0}
+.shopify-policy__body .op-page a{text-decoration:underline}
+.shopify-policy__body .op-page object{display:block;margin:1em 0}
+.shopify-policy__body .op-page strong{font-weight:600}
+.shopify-policy__body .op-page table{width:100%;border-collapse:collapse;margin:1em 0}
+.shopify-policy__body .op-page th,.shopify-policy__body .op-page td{padding:10px 12px;border-bottom:1px solid #e5e5e5;text-align:left;vertical-align:top}
+.shopify-policy__body .op-page thead th{font-weight:600}
+.shopify-policy__body .op-page .op-toc{background:#f7f7f7;border:1px solid #e5e5e5;padding:14px 18px;margin:0 0 2em}
+.shopify-policy__body .op-page .op-toc p{margin:0 0 .5em;font-weight:600}
+.shopify-policy__body .op-page .op-toc ul{margin:0;padding-left:1.2em}
+@media (max-width:749px){
+  .shopify-policy__body .op-page{font-size:15px;line-height:1.7}
+  .shopify-policy__body .op-page h2{font-size:20px}
+  .shopify-policy__body .op-page h3{font-size:17px}
+}
+        </style>
+        {%- section 'main-heading' -%}
+      {%- endif -%}
+      {{ content_for_layout }}
+    </main>
+
+    {%- unless template == 'product.only_config' and request.design_mode == false -%}
+    {%- sections 'footer-group' -%}
+    {%- if request.page_type == "index" or request.page_type == "policy" -%}
+    <h1 class="hdt-hidden">{{ page_title | default: shop.name }}</h1>
+    {%- endif -%}
+    {%- render 's-dom-temp' -%}
+    <a class="skip-to-content-link button sr-only" href="#MainContent">
+      {{ 'accessibility.skip_to_text' | t }}
+    </a>
+
+    {%- liquid
+      sections 'system-group'
+      if settings.enable_compare_popup
+        render 'compare-offcanvas'
+      endif
+      # theme-check-disable NestedSnippet
+      render 'system-bottom'
+      # theme-check-enable NestedSnippet
+      render 'structured-data'
+    -%}
+    {%- endunless -%}
+  </body>
+</html>

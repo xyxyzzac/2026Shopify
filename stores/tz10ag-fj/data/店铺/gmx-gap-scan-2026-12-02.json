@@ -1,0 +1,119 @@
+[
+ {
+  "name": "curtain",
+  "url": "https://glomyx.com/products/diy-led-pixel-curtain-lights",
+  "http": 200,
+  "docH": 4747,
+  "gaps": [
+   {
+    "gap": 74,
+    "where": "desc",
+    "from": "— Daniel P.",
+    "to": "✨ More Than Blinking Lights",
+    "y": 1753
+   },
+   {
+    "gap": 72,
+    "where": "desc",
+    "from": "✨ More Than Blinking Lights",
+    "to": "📱 Your Message In Lights",
+    "y": 2428
+   }
+  ]
+ },
+ {
+  "name": "glow",
+  "url": "https://glomyx.com/products/glowlume-lights",
+  "http": 200,
+  "docH": 3558,
+  "gaps": [
+   {
+    "gap": 73,
+    "where": "desc",
+    "from": "Decrease quantity for Glomyx",
+    "to": "📱",
+    "y": 1667
+   },
+   {
+    "gap": 71,
+    "where": "desc",
+    "from": "✨",
+    "to": "Easy 10-Min",
+    "y": 1917
+   }
+  ]
+ },
+ {
+  "name": "motor",
+  "url": "https://glomyx.com/products/glomyx-motor-scent",
+  "http": 200,
+  "docH": 5322,
+  "gaps": [
+   {
+    "gap": 106,
+    "where": "desc",
+    "from": "Alex M.",
+    "to": "Frequently Asked Questions",
+    "y": 3758
+   },
+   {
+    "gap": 76,
+    "where": "desc",
+    "from": "Real Mist, No Heat",
+    "to": "Real homes, real mist",
+    "y": 3010
+   },
+   {
+    "gap": 75,
+    "where": "desc",
+    "from": "Built For Car Lovers",
+    "to": "Real Mist, No Heat",
+    "y": 2320
+   }
+  ]
+ },
+ {
+  "name": "proj",
+  "url": "https://glomyx.com/products/merryglow-christmas-sky-projector-220307684601",
+  "http": 200,
+  "docH": 1922,
+  "gaps": []
+ },
+ {
+  "name": "xmas",
+  "url": "https://glomyx.com/products/christmas",
+  "http": 200,
+  "docH": 2975,
+  "gaps": [
+   {
+    "gap": 106,
+    "where": "desc",
+    "from": "Christmas display inspiratio",
+    "to": "Turn Your Festive Setup",
+    "y": 1910
+   }
+  ]
+ },
+ {
+  "name": "cam",
+  "url": "https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera",
+  "http": 200,
+  "docH": 9424,
+  "gaps": [
+   {
+    "gap": 74,
+    "where": "gmx-care",
+    "from": "Free standard shipping on el",
+    "to": "CUSTOMER CARE",
+    "y": 8410
+   }
+  ]
+ },
+ {
+  "name": "home",
+  "url": "https://glomyx.com/",
+  "http": 200,
+  "docH": 2729,
+  "gaps": []
+ }
+]

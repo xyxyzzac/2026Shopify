@@ -1,0 +1,17 @@
+# 5 张样张 prompt · 1536x1024 组（2026-11-22）
+# 格式：名字|prompt
+
+# ---------- T2 场景图 · P1 Corduroy Polo（事实库 :46） ----------
+# 依据：Long sleeves / Polo collar design / Corduroy fabric retro textured / Plus velvet thickened interior
+# 扣子数量未写 → not visible in the shot；口袋未写 → not visible；加绒内里是内里，外景不可见
+T2-p1-scene|Editorial lifestyle photo, one person standing outdoors on a quiet autumn city street, wearing a dark brown ribbed corduroy polo collar sweater, LONG sleeves reaching the wrists, polo placket with NO visible buttons (placket button count not visible in the shot), NO visible pockets, plus-velvet interior NOT visible, torso fully visible head-to-hem, head cropped just below the chin so no face is shown, relaxed natural pose, soft late-afternoon side light, blurred brick wall and dry leaves background with shallow depth of field, muted warm autumn color palette, no other people, no text, no watermark, no logo, no hands in frame, commercial fashion e-commerce photography, ultra sharp garment detail
+
+# ---------- T3 细节特写 · P1 Corduroy Polo（事实库 :46 + 标题） ----------
+# 依据：Corduroy fabric creates a retro, textured look / Polo collar design
+# 扣子/口袋/内里在这张特写里都不可见，逐条写死
+T3-p1-macro|Extreme close-up macro of dark brown cotton corduroy fabric showing the raised wale ridges and fine woven texture, garment collar edge visible at the top of frame, NO buttons visible (placket button count not visible in the shot), NO pockets visible, interior and lining NOT visible, raking soft light from the left to bring out the rib depth, shallow depth of field with the fabric texture tack sharp at center, no props, no ruler, no text, no watermark, no logo, no person, no hands, commercial e-commerce fabric detail photography
+
+# ---------- T4 款式对比 · P2 Cotton Blend Hoodie（事实库 :14 / :46） ----------
+# 依据：:14 首组色 Light gray+Dark gray+Black；:46 Long Sleeve / Regular fit / structured hood that maintains its shape / reinforced pocket edges（有前口袋）/ pullover（无拉链）
+# 内里未写 → 不可见；R7 不许叠放（三个分开摆）
+T4-p2-colorway|Three identical men's cotton blend pullover hoodies displayed side by side, standing separately and NOT overlapping, each on its own invisible form, front view, fully visible head-to-hem, colors from left to right: light heather grey, dark grey, black, LONG sleeves, regular fit, structured hood that holds its shape, one front kangaroo pocket with reinforced edges on each hoodie, NO visible zipper, NO visible drawstring ends, NO visible buttons, interior lining NOT visible, pure white seamless background, even soft studio lighting, subtle individual contact shadows, equal spacing and equal margin around each garment, commercial e-commerce product photography, ultra sharp detail, no text, no watermark, no logo, no person, no hands

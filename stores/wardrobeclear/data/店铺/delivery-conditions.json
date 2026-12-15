@@ -1,0 +1,140 @@
+{
+ "data": {
+  "deliveryProfiles": {
+   "nodes": [
+    {
+     "name": "General profile",
+     "profileLocationGroups": [
+      {
+       "locationGroupZones": {
+        "nodes": [
+         {
+          "zone": {
+           "name": "Domestic"
+          },
+          "methodDefinitions": {
+           "nodes": [
+            {
+             "name": "Standard",
+             "active": true,
+             "rateProvider": {
+              "__typename": "DeliveryRateDefinition",
+              "price": {
+               "amount": "6.0",
+               "currencyCode": "SGD"
+              }
+             },
+             "methodConditions": []
+            },
+            {
+             "name": "Standard",
+             "active": true,
+             "rateProvider": {
+              "__typename": "DeliveryRateDefinition",
+              "price": {
+               "amount": "0.0",
+               "currencyCode": "SGD"
+              }
+             },
+             "methodConditions": [
+              {
+               "__typename": "DeliveryCondition",
+               "field": "TOTAL_PRICE",
+               "conditionCriteria": {
+                "__typename": "MoneyV2",
+                "amount": "110.0",
+                "currencyCode": "SGD"
+               }
+              }
+             ]
+            },
+            {
+             "name": "Express",
+             "active": true,
+             "rateProvider": {
+              "__typename": "DeliveryRateDefinition",
+              "price": {
+               "amount": "15.0",
+               "currencyCode": "SGD"
+              }
+             },
+             "methodConditions": []
+            }
+           ]
+          }
+         },
+         {
+          "zone": {
+           "name": "International"
+          },
+          "methodDefinitions": {
+           "nodes": [
+            {
+             "name": "Standard",
+             "active": true,
+             "rateProvider": {
+              "__typename": "DeliveryRateDefinition",
+              "price": {
+               "amount": "4.99",
+               "currencyCode": "SGD"
+              }
+             },
+             "methodConditions": []
+            },
+            {
+             "name": "Express",
+             "active": true,
+             "rateProvider": {
+              "__typename": "DeliveryRateDefinition",
+              "price": {
+               "amount": "25.0",
+               "currencyCode": "SGD"
+              }
+             },
+             "methodConditions": []
+            },
+            {
+             "name": "Standard",
+             "active": true,
+             "rateProvider": {
+              "__typename": "DeliveryRateDefinition",
+              "price": {
+               "amount": "0.0",
+               "currencyCode": "SGD"
+              }
+             },
+             "methodConditions": [
+              {
+               "__typename": "DeliveryCondition",
+               "field": "TOTAL_PRICE",
+               "conditionCriteria": {
+                "__typename": "MoneyV2",
+                "amount": "30.0",
+                "currencyCode": "SGD"
+               }
+              }
+             ]
+            }
+           ]
+          }
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "extensions": {
+  "cost": {
+   "requestedQueryCost": 154,
+   "actualQueryCost": 9,
+   "throttleStatus": {
+    "maximumAvailable": 2000,
+    "currentlyAvailable": 1991,
+    "restoreRate": 100
+   }
+  }
+ }
+}

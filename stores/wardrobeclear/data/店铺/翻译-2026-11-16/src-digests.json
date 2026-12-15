@@ -1,0 +1,282 @@
+{
+ "products": {
+  "gid://shopify/Product/15454999314665": [
+   {
+    "key": "title",
+    "digest": "ca454153fd13ec496a51aaacff08e1b0be72dd4264c555ffeaa0f9ac301082dc",
+    "valueLen": 175
+   },
+   {
+    "key": "body_html",
+    "digest": "a406401e1a1d1b589a8589769dfc1ed416cd4a10179242308560d77ae19074c9",
+    "valueLen": 14097
+   },
+   {
+    "key": "handle",
+    "digest": "c830df2cd5465a0cdb0fc62aeed2fd419c3dba8c8f675ae448bcab506b965c91",
+    "valueLen": 175
+   },
+   {
+    "key": "product_type",
+    "digest": "6bbd6e963ff2c894d8a3f85e3fb48216af513a0aa44a157a7935126ddc6aa753",
+    "valueLen": 12
+   },
+   {
+    "key": "meta_title",
+    "digest": "ca454153fd13ec496a51aaacff08e1b0be72dd4264c555ffeaa0f9ac301082dc",
+    "valueLen": 175
+   },
+   {
+    "key": "meta_description",
+    "digest": "ca454153fd13ec496a51aaacff08e1b0be72dd4264c555ffeaa0f9ac301082dc",
+    "valueLen": 175
+   }
+  ],
+  "gid://shopify/Product/15454998298857": [
+   {
+    "key": "title",
+    "digest": "7959d711f8efa141320bc1e558a70f4e22644338a9242cb7ecf2770bd4d88168",
+    "valueLen": 49
+   },
+   {
+    "key": "body_html",
+    "digest": "f2bb32cef186f2e016f273a798ec5b7cdd3011c985706934a6f968b6ca632f48",
+    "valueLen": 16345
+   },
+   {
+    "key": "handle",
+    "digest": "dc901d6d52e2e468eed4d08994e4800cd2b951d59237c973b9e3e381022769ae",
+    "valueLen": 51
+   },
+   {
+    "key": "product_type",
+    "digest": "6bbd6e963ff2c894d8a3f85e3fb48216af513a0aa44a157a7935126ddc6aa753",
+    "valueLen": 12
+   },
+   {
+    "key": "meta_title",
+    "digest": "7959d711f8efa141320bc1e558a70f4e22644338a9242cb7ecf2770bd4d88168",
+    "valueLen": 49
+   },
+   {
+    "key": "meta_description",
+    "digest": "7959d711f8efa141320bc1e558a70f4e22644338a9242cb7ecf2770bd4d88168",
+    "valueLen": 49
+   }
+  ],
+  "gid://shopify/Product/15454997807337": [
+   {
+    "key": "title",
+    "digest": "e9990a77cf0af4c21357d7e835191ac691c99b5745452c1e30d2a7e8919166c2",
+    "valueLen": 52
+   },
+   {
+    "key": "body_html",
+    "digest": "fcfb67c143cc6428de8bf345efa8c92b4f7e6228de292b7a9b5efdc625fc1714",
+    "valueLen": 7446
+   },
+   {
+    "key": "handle",
+    "digest": "8e1574ea067bd0e918a290e2f6ec92c64d4f5e84b0670e609640af431b9a7dda",
+    "valueLen": 72
+   },
+   {
+    "key": "product_type",
+    "digest": "6bbd6e963ff2c894d8a3f85e3fb48216af513a0aa44a157a7935126ddc6aa753",
+    "valueLen": 12
+   },
+   {
+    "key": "meta_title",
+    "digest": "e9990a77cf0af4c21357d7e835191ac691c99b5745452c1e30d2a7e8919166c2",
+    "valueLen": 52
+   },
+   {
+    "key": "meta_description",
+    "digest": "e9990a77cf0af4c21357d7e835191ac691c99b5745452c1e30d2a7e8919166c2",
+    "valueLen": 52
+   }
+  ]
+ },
+ "collections": {
+  "gid://shopify/Collection/514104066281": [
+   {
+    "key": "title",
+    "digest": "3e0d676d2d85073dbdf636d1e132dbbc3814c6cd906ba198b503e9106c0a32a9",
+    "valueLen": 2
+   },
+   {
+    "key": "handle",
+    "digest": "a80e4934a6f77731eb54b4a3030396bdfe91852466f412dbf7d8e63a2b9a7484",
+    "valueLen": 9
+   }
+  ]
+ },
+ "menus": {
+  "gid://shopify/Menu/295878623465": [
+   {
+    "key": "title",
+    "digest": "1c245141a118f2d0a4d074c86fc432a812641466c856a7ab3ece1dbb7423d4f9",
+    "valueLen": 4
+   }
+  ],
+  "gid://shopify/Menu/295878656233": [
+   {
+    "key": "title",
+    "digest": "af912534d0a972262061815012fe4f97d7276350f28d48b2b80677da0231abfd",
+    "valueLen": 4
+   }
+  ],
+  "gid://shopify/Menu/295878689001": [
+   {
+    "key": "title",
+    "digest": "64a2e9ee9edf6d9544a67fa1cb375bd977c6f1384788aa4d75ed4af4d91f00b6",
+    "valueLen": 7
+   }
+  ],
+  "gid://shopify/Menu/302467055849": [
+   {
+    "key": "title",
+    "digest": "b79cac926e0b2e347e72cc91d5174037c9e17ae7733fd7bdb570f71b10cd7bfc",
+    "valueLen": 4
+   }
+  ]
+ },
+ "pages": {
+  "gid://shopify/Page/166767689961": [
+   {
+    "key": "title",
+    "digest": "5d8c71abc527284cd463aa58f3f48098af5ab2f4225a744aa930a4b0e27d7395",
+    "valueLen": 8
+   },
+   {
+    "key": "body_html",
+    "digest": "b8362737e14b624d486ded856fa3bce9d5d6f1c8b345edbf44f7fa5729959f43",
+    "valueLen": 620
+   },
+   {
+    "key": "handle",
+    "digest": "e98e2ef7b18288256f07c94296fc99161ed889b5b58b45bfbd877fb14dfc62d8",
+    "valueLen": 8
+   }
+  ],
+  "gid://shopify/Page/167011516649": [
+   {
+    "key": "title",
+    "digest": "4afa55bf7aec7ddc5dfb904271f881be278e7629ce258675bf4b62f460017abb",
+    "valueLen": 16
+   },
+   {
+    "key": "body_html",
+    "digest": "b0b9d47fdc48834ac567d933009596d6d6836b67e3e6112f85f401934d9f90e6",
+    "valueLen": 6636
+   },
+   {
+    "key": "handle",
+    "digest": "1f505592ae45f97da23013fd7700afcf450031f1b121b20286166fb23a14e057",
+    "valueLen": 16
+   }
+  ],
+  "gid://shopify/Page/167011713257": [
+   {
+    "key": "title",
+    "digest": "30f47bf4f45a0439cd728d406205941dddb92cdfff6bc74202acde71d5c30115",
+    "valueLen": 13
+   },
+   {
+    "key": "body_html",
+    "digest": "6d702766117e87cabc8a6fa9ce559534fbbd93c9a60a4513c9ba7f3911f8b6c4",
+    "valueLen": 4382
+   },
+   {
+    "key": "handle",
+    "digest": "87e46930e0bed99057b179f5ba2e9520962e8ad158efbdddbf0f2169a049ad25",
+    "valueLen": 13
+   }
+  ],
+  "gid://shopify/Page/167011746025": [
+   {
+    "key": "title",
+    "digest": "5bee6d60d809c03b94e0b67379914edcd395cacbbd0742e053c86452a7e36176",
+    "valueLen": 15
+   },
+   {
+    "key": "body_html",
+    "digest": "3e8ab48266857f3ca4280181369098c6765a5b68ce373999897d06ef900a589e",
+    "valueLen": 3976
+   },
+   {
+    "key": "handle",
+    "digest": "defbedb2bbe289307994d44e04a1c758992fd1a190c186c7d80eedd0e9b67257",
+    "valueLen": 15
+   }
+  ],
+  "gid://shopify/Page/167011877097": [
+   {
+    "key": "title",
+    "digest": "506ff394621596dd88138642eddfc1e41833b3ae92d95e5c77c94327098abd9a",
+    "valueLen": 14
+   },
+   {
+    "key": "body_html",
+    "digest": "836988860f972ac8c2357dd1f5e81b583fef682f2835d2d0b5f8ecb0adaa83f8",
+    "valueLen": 5653
+   },
+   {
+    "key": "handle",
+    "digest": "d92443f92af063b1a5ec8f2261488c1e02a9457e023c14e4e948b1c61a3231d6",
+    "valueLen": 14
+   }
+  ],
+  "gid://shopify/Page/167103627497": [
+   {
+    "key": "title",
+    "digest": "001864d2932255db0a3819bc170a979c88acd17878ac849c0cf1c16994f309a4",
+    "valueLen": 20
+   },
+   {
+    "key": "body_html",
+    "digest": "424509653c58fe62340aa0ffe9d22b5d13ec836f3cb8b0fb858b07ecdbc51ced",
+    "valueLen": 2686
+   },
+   {
+    "key": "handle",
+    "digest": "b532b9dbc0d5ac18ef6e4fdf86cdb15ab994361abf892a7dd9795c7ea73dd186",
+    "valueLen": 20
+   }
+  ],
+  "gid://shopify/Page/167254360297": [
+   {
+    "key": "title",
+    "digest": "d74bf748a472280623e8f5c2012a90dc3b8505603bee6af39cf5aacbbbbf4e15",
+    "valueLen": 28
+   },
+   {
+    "key": "body_html",
+    "digest": "4178b3b8b6b7c0195deecd0c92d0971e0b09be0b18e111c8bd10eda1dd21b8ad",
+    "valueLen": 5644
+   },
+   {
+    "key": "handle",
+    "digest": "d89ba087471ba63a95ae7fcc67774e5fbff8300199c587d5e69e669a64c24a6a",
+    "valueLen": 28
+   }
+  ],
+  "gid://shopify/Page/167254819049": [
+   {
+    "key": "title",
+    "digest": "98b67063cf8e584d75e53b88472ee85473e01e0ea16f29ece9cc98f4a2710494",
+    "valueLen": 10
+   },
+   {
+    "key": "body_html",
+    "digest": "7910ed74b48b2106f3e8c519b30c4924dc862a5d9733bd7158f3d181f9d46d3d",
+    "valueLen": 1850
+   },
+   {
+    "key": "handle",
+    "digest": "b46c3766f5b728b4aceba6ff97e2fbe5b927b62c4cc2c67833778dc400902db5",
+    "valueLen": 10
+   }
+  ]
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "item": "A4",
+ "title": "index.json 删 AI 生成订阅块（连空 section 一起移除）",
+ "file": "templates/index.json",
+ "mode": "apply",
+ "generatedAt": "2026-11-29T15:26:23.651Z",
+ "before": {
+  "sections": 15,
+  "order": 15,
+  "aiHits": 3,
+  "bytes": 72831,
+  "sha1_16": "d8836d54730dc2b2"
+ },
+ "after": {
+  "sections": 14,
+  "order": 14,
+  "aiHits": 0,
+  "bytes": 71537,
+  "sha1_16": "320892a5700618f5"
+ },
+ "detail": {
+  "aiSectionId": "17940435076320647f",
+  "aiBlockId": "ai_gen_block_f849b00_wpqBqk",
+  "secBlocksBefore": 1,
+  "removedSection": true,
+  "sectionType": "_blocks"
+ }
+}

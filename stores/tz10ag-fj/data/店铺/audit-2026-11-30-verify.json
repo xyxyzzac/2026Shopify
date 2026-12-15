@@ -1,0 +1,48 @@
+{
+ "wcVariantRaw": [
+  {
+   "handle": "cotton-2-piece-all-over-leopard-print-streetwear-set",
+   "variants": {
+    "nodes": [
+     {
+      "title": "Dark gray / XXS",
+      "price": "15.00",
+      "compareAtPrice": "0.00"
+     },
+     {
+      "title": "Dark gray / XS",
+      "price": "15.00",
+      "compareAtPrice": "0.00"
+     },
+     {
+      "title": "Dark gray / S",
+      "price": "15.00",
+      "compareAtPrice": "0.00"
+     }
+    ]
+   }
+  }
+ ],
+ "privacyBraces": [
+  "<div>   <p>Last updated: {{ last_updated }}</p>   <p>{{ shop_name }} operates this st",
+  "<div>   <p>Last updated: {{ last_updated }}</p>   <p>{{ shop_name }} operates this store and website, including a",
+  "omer, with a curated shopping experience (the  \"Services\"). {{ shop_name }} is powered by Shopify, which enables us to p",
+  " can exercise your rights to opt-out of those uses <a href=\"{{ data_sale_opt_out_page_url }}\"> here</a> {% endif %}.</li",
+  " can exercise your rights to opt-out of those uses <a href=\"{{ data_sale_opt_out_page_url }}\">here</a>. Please note that",
+  "cise any of the rights available to you, please email us at {{ email }}. You can find our other contact details on our {",
+  " {{ email }}. You can find our other contact details on our {{ contact_information_policy_link }}. {% if selling_to_euro"
+ ],
+ "wcSpz": {
+  "len": 15703,
+  "iSpz": 38,
+  "spzAccordion": 2,
+  "sample": "<spz-accordion animate=\"\" class=\"product-desc-container lg:page-container i-spzhtml-layout-container\" data-full-width=\"true\" i-spzhtml-layout=\"container\" layout=\"container\"><section class=\"relative\" expanded=\"\"><div class=\"product-desc-item-header flex items-center justify-between\"><h3 class=\"m-0 mr-4 font-semibold leading-1.25 body-base lg:body-plus-2\">              Description            </h3></"
+ },
+ "gmAlt": {
+  "prods": 197,
+  "active": 188,
+  "prodsWithEmpty": 193,
+  "images": 1591,
+  "emptyAlt": 1530
+ }
+}

@@ -1,0 +1,10 @@
+﻿const fs=require('fs');
+const T=JSON.parse(fs.readFileSync('.tools/secrets/store-token-glomyx.json','utf8'));const G=T.access_token;
+const q=`query{productByHandle(handle:"glomyx-motor-scent"){descriptionHtml updatedAt}}`;
+(async()=>{const r=await fetch('https://tz10ag-fj.myshopify.com/admin/api/2025-07/graphql.json',{method:'POST',headers:{'Content-Type':'application/json','X-Shopify-Access-Token':G},body:JSON.stringify({query:q})});const j=await r.json();const d=j.data.productByHandle.descriptionHtml;
+const m=re=>(d.match(re)||[]).length;
+console.log('len='+d.length,'updatedAt='+j.data.productByHandle.updatedAt);
+console.log('mr-card='+m(/class="mr-card"/g),'tr-card='+m(/class="tr-card"/g),'details='+m(/<details/g),'h2='+m(/<h2/g),'h3='+m(/<h3/g),'cdn='+m(/cdn\.shopify\.com/g),'hljssy='+m(/hljssy/gi),'myshopline='+m(/myshopline/g));
+console.log('starAmber='+m(/#ffbd00/gi),'starGreen='+m(/#00b67a/gi),'4.8='+m(/4\.8 \/ 5/g),'Excellent='+m(/Excellent/g));
+console.log('titles='+JSON.stringify(['Real homes, real mist','Frequently Asked Questions','Trustpilot Reviews','Built For Car Lovers','Real Mist, No Heat'].map(t=>[t,m(new RegExp(t.replace(/[.*+?^${}()|[\]\\]/g,'\\$&'),'g'))])));
+})();

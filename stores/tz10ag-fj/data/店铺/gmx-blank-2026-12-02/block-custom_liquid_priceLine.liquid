@@ -1,0 +1,47 @@
+<style>[data-type="_product-price"]{display:none!important}.gmx-price,.gmx-now,.gmx-now *{color:#141414!important}</style>
+{%- liquid
+  assign v = product.selected_or_first_available_variant
+  assign was = v.compare_at_price
+  if was == blank or was <= v.price
+    assign mf = v.metafields.custom.compare_at_price.value
+    if mf != blank
+      assign was = mf | times: 100 | round
+    endif
+  endif
+-%}
+<div class="gmx-price" style="display:flex;align-items:baseline;gap:12px;margin:8px 0 16px;white-space:nowrap">
+  <span class="gmx-now" style="font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414">{{ v.price | money }}</span>
+  <span class="gmx-was" style="font-size:18px;color:#9a9a9a;text-decoration:line-through{% unless was > v.price %};display:none{% endunless %}">{% if was > v.price %}{{ was | money }}{% endif %}</span>
+</div>
+<div style="font-size:13px;line-height:1.5;color:#242833;margin:0 0 2px">Free shipping — this order qualifies</div>
+<script>
+(function(){
+  var MAP = {
+  {%- for xv in product.variants -%}
+    {%- assign xw = xv.compare_at_price -%}
+    {%- if xw == blank or xw <= xv.price -%}
+      {%- assign xmf = xv.metafields.custom.compare_at_price.value -%}
+      {%- if xmf != blank -%}{%- assign xw = xmf | times: 100 | round -%}{%- endif -%}
+    {%- endif -%}
+    "{{ xv.id }}": [{{ xv.price }}, {% if xw > xv.price %}{{ xw }}{% else %}0{% endif %}]{% unless forloop.last %},{% endunless %}
+  {%- endfor -%}
+  };
+  function f(c){ return '\u20ac' + (c/100).toFixed(2).replace('.', ','); }
+  function upd(){
+    var el = document.querySelector('.gmx-price');
+    if (!el) return;
+    var vid = new URLSearchParams(location.search).get('variant');
+    var cur = MAP[vid] || MAP["{{ v.id }}"] || null;
+    if (!cur) return;
+    var n = el.querySelector('.gmx-now'), w = el.querySelector('.gmx-was');
+    if (n) { n.textContent = f(cur[0]); }
+    if (!w) return;
+    if (cur[1] && cur[1] > cur[0]) { w.textContent = f(cur[1]); w.style.display = ''; }
+    else { w.style.display = 'none'; w.textContent = ''; }
+  }
+  upd();
+  document.addEventListener('change', upd, true);
+  document.addEventListener('click', function(){ setTimeout(upd, 400); }, true);
+  setInterval(upd, 900);
+})();
+</script>

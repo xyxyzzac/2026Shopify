@@ -1,0 +1,142 @@
+{
+  "docH": 14292,
+  "broken": [],
+  "gaps": [
+    {
+      "gap": 166,
+      "y0": 901,
+      "y1": 1067,
+      "above": [
+        "media:svg.[object SVGAnimatedString]",
+        "text:span.undefined",
+        "text:span.number notranslate"
+      ],
+      "below": [
+        "text:h2.bundle-product-title _title_13rc1_13 smartWrap",
+        "text:h2.bundle-product-title _title_13rc1_13 smartWrap"
+      ]
+    },
+    {
+      "gap": 165,
+      "y0": 13054,
+      "y1": 13219,
+      "above": [
+        "text:p."
+      ],
+      "below": [
+        "media:img."
+      ]
+    },
+    {
+      "gap": 143,
+      "y0": 11823,
+      "y1": 11966,
+      "above": [
+        "text:strong."
+      ],
+      "below": [
+        "text:h2."
+      ]
+    },
+    {
+      "gap": 138,
+      "y0": 5046,
+      "y1": 5184,
+      "above": [
+        "text:p."
+      ],
+      "below": [
+        "text:div."
+      ]
+    },
+    {
+      "gap": 132,
+      "y0": 8330,
+      "y1": 8462,
+      "above": [
+        "text:p."
+      ],
+      "below": [
+        "text:div."
+      ]
+    },
+    {
+      "gap": 117,
+      "y0": 6046,
+      "y1": 6163,
+      "above": [
+        "media:img."
+      ],
+      "below": [
+        "text:div."
+      ]
+    },
+    {
+      "gap": 117,
+      "y0": 7149,
+      "y1": 7266,
+      "above": [
+        "media:img."
+      ],
+      "below": [
+        "text:h2."
+      ]
+    },
+    {
+      "gap": 110,
+      "y0": 10227,
+      "y1": 10337,
+      "above": [
+        "text:p."
+      ],
+      "below": [
+        "text:div."
+      ]
+    },
+    {
+      "gap": 107,
+      "y0": 9676,
+      "y1": 9783,
+      "above": [
+        "text:p."
+      ],
+      "below": [
+        "text:h2."
+      ]
+    },
+    {
+      "gap": 105,
+      "y0": 3762,
+      "y1": 3867,
+      "above": [
+        "text:p."
+      ],
+      "below": [
+        "text:h2."
+      ]
+    },
+    {
+      "gap": 104,
+      "y0": 8955,
+      "y1": 9059,
+      "above": [
+        "media:img."
+      ],
+      "below": [
+        "media:img."
+      ]
+    },
+    {
+      "gap": 95,
+      "y0": 3012,
+      "y1": 3107,
+      "above": [
+        "media:img."
+      ],
+      "below": [
+        "media:img."
+      ]
+    }
+  ],
+  "totalBlank": 1499
+}

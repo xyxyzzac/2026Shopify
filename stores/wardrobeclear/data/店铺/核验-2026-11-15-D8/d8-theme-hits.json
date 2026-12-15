@@ -1,0 +1,203 @@
+{
+  "measuredAt": "2026-11-14T22:06:46.134Z",
+  "theme": {
+    "id": 190093623529,
+    "name": "contact-unify-2026-11-12",
+    "role": "main"
+  },
+  "hits": [
+    {
+      "key": "blocks/_delivery_return.liquid",
+      "size": 10154,
+      "hash": null,
+      "counts": {
+        "delivery_12_26": 1,
+        "delivery_3_6": 1,
+        "estimate_delivery": 1
+      },
+      "ctx": [
+        {
+          "line": 168,
+          "text": "\"default\": \"<p>Estimate delivery times:<strong> 12-26 days</strong> (International),<strong> 3-6 days</strong> (United States).</p>\""
+        }
+      ]
+    },
+    {
+      "key": "blocks/_pin-product.liquid",
+      "size": 15801,
+      "hash": null,
+      "counts": {
+        "dollar59": 1
+      },
+      "ctx": [
+        {
+          "line": 202,
+          "text": "\"default\": \"$59\""
+        }
+      ]
+    },
+    {
+      "key": "blocks/_pin-text.liquid",
+      "size": 5759,
+      "hash": null,
+      "counts": {
+        "dollar59": 1
+      },
+      "ctx": [
+        {
+          "line": 164,
+          "text": "\"default\": \"$59\""
+        }
+      ]
+    },
+    {
+      "key": "blocks/_pin_product_2.liquid",
+      "size": 6447,
+      "hash": null,
+      "counts": {
+        "dollar59": 1
+      },
+      "ctx": [
+        {
+          "line": 115,
+          "text": "\"default\": \"$59\""
+        }
+      ]
+    },
+    {
+      "key": "config/settings_schema.json",
+      "size": 58459,
+      "hash": null,
+      "counts": {
+        "dollar59": 1
+      },
+      "ctx": [
+        {
+          "line": 917,
+          "text": "\"label\": \"$39.00 – $59.00\""
+        }
+      ]
+    },
+    {
+      "key": "sections/featured-product.liquid",
+      "size": 8525,
+      "hash": null,
+      "counts": {
+        "delivery_12_26": 1,
+        "delivery_3_6": 1,
+        "estimate_delivery": 1
+      },
+      "ctx": [
+        {
+          "line": 171,
+          "text": "\"content_devivery\": \"<p>Estimate delivery times:<strong> 12-26 days</strong> (International),<strong> 3-6 days</strong> (United States).</p>\","
+        }
+      ]
+    },
+    {
+      "key": "sections/header-group.json",
+      "size": 5750,
+      "hash": null,
+      "counts": {
+        "free_over_30": 1
+      },
+      "ctx": [
+        {
+          "line": 17,
+          "text": "\"text\": \"&nbsp;Enjoy Free Express Shipping on orders over $30\""
+        }
+      ]
+    },
+    {
+      "key": "templates/index.json",
+      "size": 71644,
+      "hash": null,
+      "counts": {
+        "delivery_12_26": 2,
+        "delivery_3_6": 2,
+        "estimate_delivery": 2
+      },
+      "ctx": [
+        {
+          "line": 452,
+          "text": "\"content_devivery\": \"<p>Estimate delivery times:<strong> 12-26 days<\\/strong> (International),<strong> 3-6 days<\\/strong> (United States).<\\/p>\","
+        },
+        {
+          "line": 692,
+          "text": "\"content_devivery\": \"<p>Estimate delivery times:<strong> 12-26 days<\\/strong> (International),<strong> 3-6 days<\\/strong> (United States).<\\/p>\","
+        }
+      ]
+    },
+    {
+      "key": "templates/page.kids.json",
+      "size": 63234,
+      "hash": null,
+      "counts": {
+        "dollar59": 3
+      },
+      "ctx": [
+        {
+          "line": 1115,
+          "text": "\"text\": \"$59\","
+        },
+        {
+          "line": 1130,
+          "text": "\"text\": \"$59\","
+        },
+        {
+          "line": 1145,
+          "text": "\"text\": \"$59\","
+        }
+      ]
+    },
+    {
+      "key": "templates/page.men.json",
+      "size": 44475,
+      "hash": null,
+      "counts": {
+        "dollar59": 4
+      },
+      "ctx": [
+        {
+          "line": 33,
+          "text": "\"text\": \"$59\","
+        },
+        {
+          "line": 48,
+          "text": "\"text\": \"$59\","
+        },
+        {
+          "line": 77,
+          "text": "\"text\": \"$59\","
+        },
+        {
+          "line": 92,
+          "text": "\"text\": \"$59\","
+        }
+      ]
+    },
+    {
+      "key": "templates/product.json",
+      "size": 35301,
+      "hash": null,
+      "counts": {
+        "away_from_free": 1,
+        "over_59": 1,
+        "dollar59": 1,
+        "delivery_12_26": 1,
+        "delivery_3_6": 1,
+        "estimate_delivery": 1
+      },
+      "ctx": [
+        {
+          "line": 103,
+          "text": "\"liquid\": \"<div class=\\\"hdt-product-info__item\\\" data-type=\\\"custom_liquid\\\">\\n  <div class=\\\"shipping-container\\\">\\n    <!-- 进度条和消息内容 -->\\n    {% assign free_shipping_threshold = 5900 %}\\n    {% assign amount_remaining = free_shipping_threshold | minus: cart.total_price %}\\n    {% assign progress_p"
+        },
+        {
+          "line": 175,
+          "text": "\"content_devivery\": \"<p>Estimate delivery times:<strong> 12-26 days<\\/strong> (International),<strong> 3-6 days<\\/strong> (United States).<\\/p>\","
+        }
+      ]
+    }
+  ]
+}

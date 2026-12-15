@@ -1,0 +1,6 @@
+{
+ "theme": "190656872681",
+ "layout": "thumbnail_left",
+ "liquid18": "--pr-media-width: {{ section.settings.media_width | default: 50 }}%; --section-pt:{{ section.settings.padding_top }}px; --section-pb:{{ section.settings.padding_bottom }}px; --section-prate:{{ section.settings.padding_rate }};",
+ "total": 249
+}

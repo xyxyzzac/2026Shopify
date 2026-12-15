@@ -1,0 +1,116 @@
+.shopify-policy__title h1{
+  font-size: calc(var(--font-heading-scale) * 4.2rem);
+  color: #000;
+}
+.hdt-page-popup-delivery h4 {
+  font-size: 20px;
+  font-weight: 400;
+  display: inline-block;
+  position: relative;
+  line-height: 40px;
+  margin-bottom: 25px;
+  color: #000;
+}
+.hdt-page-popup-delivery h4::after {
+  content: " ";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 1px;
+  background-color: #000;
+}
+
+/*  */
+.hdt-page-privacy-policy h4{
+  font-size: 22px;
+  font-weight: 400;
+  color: #000;
+  margin-bottom: 26px;
+  line-height: 28px; 
+}
+@media (max-width: 750px){
+  .hdt-page-privacy-policy h4{
+    font-size: 20px;
+    line-height: 1.2;
+  }
+}
+.hdt-page-privacy-policy p{margin-bottom: 24px;line-height: 24px;}
+/*  */
+
+
+.hdt-page-terms-conditions h4{
+  font-size: 20px;
+  font-weight: 400;
+  color: #000;
+  margin-bottom: 26px;
+  line-height: 28px;
+}
+.hdt-terms-condition__item{margin-bottom:50px; }
+.hdt-page-terms-conditions p{margin-bottom: 24px;line-height: 24px;}
+
+/*  */
+
+.hdt-page-delivery-return h4{
+  font-size: 20px;
+  font-weight: 400;
+  color: #000;
+  margin-bottom: 20px;
+  line-height: 28px;
+}
+.shopify-policy__body{
+  padding:40px 0;
+}
+.shopify-policy__body strong{
+  color:#000;
+}
+.hdt-page-delivery-return ul{
+  --list-mb: 30px;
+  list-style: disc;
+}
+.hdt-page-delivery-return ul li {
+  line-height: 26px;
+  margin-bottom: 8px
+}
+.hdt-page-delivery-return .hdt-color-second{color:#000;}
+.hdt-page-delivery-return p{margin-bottom: 10px;}
+.dir--rtl .hdt-page-delivery-return ul{
+  padding-left: 0;
+}
+.dir--rtl .hdt-page-delivery-return{text-align:right}
+
+@media(min-width:768px){
+div#hdt-pr-popup__delivery {
+  padding: 43px 45px;
+}
+}
+.hdt-page-popup-delivery p{margin-bottom:10px;}
+
+/* ===== OPS POLICY PAGE · 2026-11-30 =====
+   从 Glomyx 法律政策正文（shipping-policy）里搬出的样式。
+   法律政策编辑器会剥掉 <style> 标签，CSS 被当正文显示；本文件只在
+   request.page_type == "policy" 时加载（见 layout/theme.liquid）。
+   选择器一律限定 .shopify-policy__body .op-page，不影响其它页面。 */
+.shopify-policy__body .op-page{max-width:860px;margin:0 auto;font-size:16px;line-height:1.75;color:#333}
+.shopify-policy__body .op-page h1,.shopify-policy__body .op-page h2,.shopify-policy__body .op-page h3{line-height:1.35;font-weight:600;margin:1.6em 0 .55em}
+.shopify-policy__body .op-page h1{font-size:28px}
+.shopify-policy__body .op-page h2{font-size:24px;margin-top:2em}
+.shopify-policy__body .op-page h3{font-size:19px}
+.shopify-policy__body .op-page p{margin:0 0 1em}
+.shopify-policy__body .op-page ul,.shopify-policy__body .op-page ol{margin:0 0 1em;padding-left:1.4em}
+.shopify-policy__body .op-page li{margin:.4em 0}
+.shopify-policy__body .op-page a{text-decoration:underline}
+.shopify-policy__body .op-page object{display:block;margin:1em 0}
+.shopify-policy__body .op-page strong{font-weight:600}
+.shopify-policy__body .op-page table{width:100%;border-collapse:collapse;margin:1em 0}
+.shopify-policy__body .op-page th,.shopify-policy__body .op-page td{padding:10px 12px;border-bottom:1px solid #e5e5e5;text-align:left;vertical-align:top}
+.shopify-policy__body .op-page thead th{font-weight:600}
+.shopify-policy__body .op-page .op-toc{background:#f7f7f7;border:1px solid #e5e5e5;padding:14px 18px;margin:0 0 2em}
+.shopify-policy__body .op-page .op-toc p{margin:0 0 .5em;font-weight:600}
+.shopify-policy__body .op-page .op-toc ul{margin:0;padding-left:1.2em}
+@media (max-width:749px){
+  .shopify-policy__body .op-page{font-size:15px;line-height:1.7}
+  .shopify-policy__body .op-page h2{font-size:20px}
+  .shopify-policy__body .op-page h3{font-size:17px}
+}
+/* ===== end OPS POLICY PAGE ===== */

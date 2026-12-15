@@ -1,0 +1,198 @@
+{
+ "390": {
+  "panel": {
+   "top": 3604,
+   "bottom": 8801,
+   "h": 5198,
+   "w": 358,
+   "pt": "20px",
+   "pb": "20px",
+   "mb": "0px",
+   "minH": "0px"
+  },
+  "panelParent": {
+   "tag": "DIV",
+   "cls": "hdt-product-tab__wrap hdt-product-tab--default",
+   "top": 3562,
+   "bottom": 8802,
+   "h": 5241,
+   "w": 360,
+   "pb": "0px",
+   "mb": "0px"
+  },
+  "lastContentBottom": 8781,
+  "tailGap": 20,
+  "chain": [
+   {
+    "tag": "H3",
+    "cls": "",
+    "top": 8640,
+    "bottom": 8664,
+    "h": 24,
+    "w": 328,
+    "mt": "15px",
+    "mb": "0px",
+    "pt": "0px",
+    "pb": "0px"
+   },
+   {
+    "tag": "DIV",
+    "cls": "hdt-tab-item hdt-rte",
+    "top": 3625,
+    "bottom": 8781,
+    "h": 5157,
+    "w": 328,
+    "mt": "0px",
+    "mb": "0px",
+    "pt": "0px",
+    "pb": "0px"
+   },
+   {
+    "tag": "DIV",
+    "cls": "hdt-product-tab__content",
+    "top": 3604,
+    "bottom": 8801,
+    "h": 5198,
+    "w": 358,
+    "mt": "-1px",
+    "mb": "0px",
+    "pt": "20px",
+    "pb": "20px"
+   }
+  ],
+  "empties": [],
+  "kids": [
+   {
+    "tag": "DIV",
+    "cls": "hdt-tab-item hdt-rte",
+    "top": 3625,
+    "bottom": 8781,
+    "h": 5157,
+    "w": 328,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Description            \n\n\nElevate your athletic st"
+   },
+   {
+    "tag": "DIV",
+    "cls": "hdt-tab-item",
+    "top": 2027,
+    "bottom": 2027,
+    "h": 0,
+    "w": 0,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Color:\n                              \n            "
+   },
+   {
+    "tag": "DIV",
+    "cls": "hdt-tab-item",
+    "top": 2027,
+    "bottom": 2027,
+    "h": 0,
+    "w": 0,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": ".op-page{max-width:860px;margin:0 auto;font-size:1"
+   }
+  ]
+ },
+ "1440": {
+  "panel": {
+   "top": 2503,
+   "bottom": 8747,
+   "h": 6244,
+   "w": 1338,
+   "pt": "35px",
+   "pb": "35px",
+   "mb": "0px",
+   "minH": "0px"
+  },
+  "panelParent": {
+   "tag": "DIV",
+   "cls": "hdt-product-tab__wrap hdt-product-tab--default",
+   "top": 2443,
+   "bottom": 8748,
+   "h": 6305,
+   "w": 1340,
+   "pb": "0px",
+   "mb": "0px"
+  },
+  "lastContentBottom": 8712,
+  "tailGap": 35,
+  "chain": [
+   {
+    "tag": "H3",
+    "cls": "",
+    "top": 8624,
+    "bottom": 8672,
+    "h": 48,
+    "w": 1268,
+    "mt": "15px",
+    "mb": "0px",
+    "pt": "0px",
+    "pb": "0px"
+   },
+   {
+    "tag": "DIV",
+    "cls": "hdt-tab-item hdt-rte",
+    "top": 2539,
+    "bottom": 8712,
+    "h": 6173,
+    "w": 1268,
+    "mt": "0px",
+    "mb": "0px",
+    "pt": "0px",
+    "pb": "0px"
+   },
+   {
+    "tag": "DIV",
+    "cls": "hdt-product-tab__content",
+    "top": 2503,
+    "bottom": 8747,
+    "h": 6244,
+    "w": 1338,
+    "mt": "-1px",
+    "mb": "0px",
+    "pt": "35px",
+    "pb": "35px"
+   }
+  ],
+  "empties": [],
+  "kids": [
+   {
+    "tag": "DIV",
+    "cls": "hdt-tab-item hdt-rte",
+    "top": 2539,
+    "bottom": 8712,
+    "h": 6173,
+    "w": 1268,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Description            \n\n\nElevate your athletic st"
+   },
+   {
+    "tag": "DIV",
+    "cls": "hdt-tab-item",
+    "top": 2061,
+    "bottom": 2061,
+    "h": 0,
+    "w": 0,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Color:\n                              \n            "
+   },
+   {
+    "tag": "DIV",
+    "cls": "hdt-tab-item",
+    "top": 2061,
+    "bottom": 2061,
+    "h": 0,
+    "w": 0,
+    "mt": "0px",
+    "mb": "0px",
+    "txt": ".op-page{max-width:860px;margin:0 auto;font-size:1"
+   }
+  ]
+ }
+}

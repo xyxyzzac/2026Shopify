@@ -1,0 +1,54 @@
+{
+ "mainMenu": {
+  "handle": "main-menu",
+  "title": "Main menu",
+  "items": [
+   {
+    "title": "Home",
+    "url": "/",
+    "items": []
+   },
+   {
+    "title": "Shop",
+    "url": "/pages/shop",
+    "items": []
+   },
+   {
+    "title": "Contact Us",
+    "url": "/pages/contact-us",
+    "items": []
+   }
+  ]
+ },
+ "cauma": {
+  "handle": "customer-account-main-menu",
+  "title": "main menu-1",
+  "items": [
+   {
+    "title": "Home",
+    "url": "/",
+    "items": []
+   }
+  ]
+ },
+ "live": {
+  "status": 200,
+  "bytes": 221413,
+  "cb": 1795885998746,
+  "hits": {
+   "Shop": 3,
+   "Contact Us": 1,
+   "HOT SALE": 0,
+   "Home": 1
+  },
+  "hotSaleRaw": 0,
+  "shopHref": [
+   "href=\"/pages/shop\"",
+   "href=\"/pages/shop\""
+  ],
+  "contactHref": [
+   "href=\"/pages/contact-us\"",
+   "href=\"/pages/contact-us\""
+  ]
+ }
+}

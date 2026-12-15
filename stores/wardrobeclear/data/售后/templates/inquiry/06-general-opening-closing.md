@@ -31,7 +31,8 @@ To look into this for you, could you please reply with:
 We reply within 1 business day, Monday to Friday. Our business hours are Monday to Friday 09:00–18:00 and weekends 09:00–17:00.
 
 Best regards,
-WardrobeClear Support Team
+{{agent_name}}
+WardrobeClear Support
 ~~~
 
 ### 2.2 结尾（可与其他模板组合）
@@ -40,7 +41,8 @@ WardrobeClear Support Team
 If you have any other questions, simply reply to this email and we will be happy to help.
 
 Best regards,
-WardrobeClear Support Team
+{{agent_name}}
+WardrobeClear Support
 ~~~
 
 ## 3. 中文注释（依据对照）
@@ -58,11 +60,12 @@ WardrobeClear Support Team
 - 不承诺退款、补发、优惠、赔偿。
 - 批发/合作/媒体类询单：不自行报价或承诺，转老板。
 - 客户提到 chargeback / dispute / bank / claim / fraud / 12315 / 差评威胁 → 立即升级，用 09 拒付模板，不用本模板。
-- [待老板确认] 是否需要统一署名格式/职位/公司地址附在签名（当前 Contact 页有公司名+地址，但邮件签名未规定）。
+- ~~[待老板确认] 是否需要统一署名格式/职位/公司地址附在签名~~ → **已定（2026-11-27）**：三行制「致谢 / Emma 或 Lucas / 品牌」，不写职位、不附公司地址；见 `00-模板使用说明.md` §8。
+- **推销/合作/代运营/SEO/冷发信类来信**（董事长 2026-11-28：一封都不回）：**不回**，只在值班报告写「收到 N 封推销，未回」；不点链接、不填表、不回 unsubscribe。`inquiry/07-sales-pitch-reply.md` 只在误判成客户需要收口、或董事长批准时用。判不准 → 按客户对待但先报 CEO。
 
 ## 5. 变量
 
 | 变量 | 含义 |
 |---|---|
 | {{customer_name}} | 客户名 |
-| {{agent_name}} | 署名，默认 WardrobeClear Support |
+| {{agent_name}} | 署名：按发信时刻班次填 `Emma`（白班 08:00–20:00 CST）或 `Lucas`（夜班 20:00–08:00 CST）；同一线程不换人 |

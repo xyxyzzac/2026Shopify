@@ -1,0 +1,76 @@
+{
+ "images": [
+  {
+   "src": "https://img-va.myshopline.com/image/store/1789023882548/blobid0.webp?w=352&h=332",
+   "bytes": 18388,
+   "cdn": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bm-clear-01.webp?v=1795878444"
+  },
+  {
+   "src": "https://img-va.myshopline.com/image/store/1789023882548/blobid1.webp?w=334&h=316",
+   "bytes": 12886,
+   "cdn": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bm-clear-02.webp?v=1795878448"
+  },
+  {
+   "src": "https://img-va.myshopline.com/image/store/1789023882548/blobid2.webp?w=332&h=308",
+   "bytes": 17560,
+   "cdn": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bm-clear-03.webp?v=1795878452"
+  },
+  {
+   "src": "https://img-va.myshopline.com/image/store/1789023882548/blobid3.webp?w=1000&h=1000",
+   "bytes": 211510,
+   "cdn": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bm-clear-04.webp?v=1795878456"
+  },
+  {
+   "src": "https://img-va.myshopline.com/image/store/1789023882548/blobid4.webp?w=1000&h=1000",
+   "bytes": 139470,
+   "cdn": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bm-clear-05.webp?v=1795878461"
+  },
+  {
+   "src": "https://img-va.myshopline.com/image/store/1789023882548/sasdfsafddf.png?w=2048&h=2048",
+   "bytes": 7313859,
+   "cdn": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bm-clear-06.png?v=1795878472"
+  },
+  {
+   "src": "https://img-va.myshopline.com/image/store/1789023882548/Codex-2026-9-15-16-05-59.png?w=1254&h=1254",
+   "bytes": 2162563,
+   "cdn": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bm-clear-07.png?v=1795878479"
+  }
+ ],
+ "policySwaps": [
+  "shipping",
+  "refund"
+ ],
+ "brandBefore": {
+  "Bdzuml": 0,
+  "bdzuml": 0
+ },
+ "brandAfter": {
+  "Bdzuml": 0,
+  "myshopline": 0
+ },
+ "productId": "gid://shopify/Product/15521516421208",
+ "update": [],
+ "readback": {
+  "suffix": "1to1",
+  "chars": 16120,
+  "h2": 5,
+  "h3": 6,
+  "p": 24,
+  "img": 7,
+  "fb_card": 3,
+  "fb_feature": 3,
+  "fb_benefit": 4,
+  "fb_split": 2,
+  "fb_proof": 1,
+  "fb_clear": 1,
+  "fb_q": 10,
+  "stars": 0,
+  "cdn": 7,
+  "myshopline": 0,
+  "bdzuml": 0,
+  "glomyx": 2,
+  "hasPolicyShip": true,
+  "hasPolicyReturn": true,
+  "has17track": true
+ }
+}

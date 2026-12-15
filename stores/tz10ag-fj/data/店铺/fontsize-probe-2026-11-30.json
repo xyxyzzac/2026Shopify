@@ -1,0 +1,56 @@
+{
+  "GM_countdown_desktop": {
+    "status": "ok",
+    "data": []
+  },
+  "WC_footer_desktop": {
+    "status": "ok",
+    "data": [
+      {
+        "sel": "hdt-footer-bottom",
+        "tag": "div",
+        "fontSize": "15px",
+        "textSnippet": "© 2026 WardrobeClear. All rights reserved. Powered by Shopify.Winway International Trade C"
+      },
+      {
+        "sel": " hdt-footer-copyright hdt-flex hdt-flex-col  md:hdt-align-start hdt-align-center hdt-align",
+        "tag": "div",
+        "fontSize": "15px",
+        "textSnippet": "© 2026 WardrobeClear. All rights reserved. Powered by Shopify.Winway International Trade C"
+      },
+      {
+        "sel": "hdt-coppy-right",
+        "tag": "div",
+        "fontSize": "15px",
+        "textSnippet": "© 2026 WardrobeClear. All rights reserved. Powered by Shopify.Winway International Trade C"
+      }
+    ]
+  },
+  "GM_countdown_mobile": {
+    "status": "ok",
+    "data": []
+  },
+  "WC_footer_mobile": {
+    "status": "ok",
+    "data": [
+      {
+        "sel": "hdt-footer-bottom",
+        "tag": "div",
+        "fontSize": "15px",
+        "textSnippet": "© 2026 WardrobeClear. All rights reserved. Powered by Shopify.Winway International Trade C"
+      },
+      {
+        "sel": " hdt-footer-copyright hdt-flex hdt-flex-col  md:hdt-align-start hdt-align-center hdt-align",
+        "tag": "div",
+        "fontSize": "15px",
+        "textSnippet": "© 2026 WardrobeClear. All rights reserved. Powered by Shopify.Winway International Trade C"
+      },
+      {
+        "sel": "hdt-coppy-right",
+        "tag": "div",
+        "fontSize": "15px",
+        "textSnippet": "© 2026 WardrobeClear. All rights reserved. Powered by Shopify.Winway International Trade C"
+      }
+    ]
+  }
+}

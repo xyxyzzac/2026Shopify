@@ -1,0 +1,26 @@
+{
+ "id": "gid://shopify/Product/15581340008536",
+ "before": {
+  "chars": 33421,
+  "hasMark": false
+ },
+ "afterChars": 35086,
+ "mutation": {
+  "product": {
+   "id": "gid://shopify/Product/15581340008536"
+  },
+  "userErrors": []
+ },
+ "readback": {
+  "chars": 35086,
+  "hasMark": true,
+  "faqAnswer16": true,
+  "mrTitle16": true,
+  "styleTags": 6,
+  "h2": 5,
+  "h3": 14,
+  "details": 6,
+  "mrCard": 7,
+  "trCard": 3
+ }
+}

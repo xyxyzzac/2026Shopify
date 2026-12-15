@@ -1,0 +1,268 @@
+{
+  "at": "2026-11-16T04:59:34.658Z",
+  "probes": [
+    {
+      "name": "A 店铺币种",
+      "status": 200,
+      "errors": [],
+      "data": {
+        "shop": {
+          "name": "wardrobeclear",
+          "currencyCode": "USD",
+          "enabledPresentmentCurrencies": [
+            "USD"
+          ]
+        }
+      }
+    },
+    {
+      "name": "B shopLocales（要 read_locales）",
+      "status": 200,
+      "errors": [
+        "Access denied for shopLocales field. Required access: `read_locales` access scope or `read_markets_home` access scope."
+      ],
+      "data": null
+    },
+    {
+      "name": "C 主题串可翻译资源",
+      "status": 200,
+      "errors": [
+        "Argument 'resourceType' on Field 'translatableResources' has an invalid value (ONLINE_STORE_THEME_SECTION). Expected type 'TranslatableResourceType!'."
+      ],
+      "data": null
+    },
+    {
+      "name": "D 主题 JSON 模板可翻译",
+      "status": 200,
+      "errors": [],
+      "data": {
+        "translatableResources": {
+          "nodes": [
+            {
+              "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/404?theme_id=190093623529",
+              "translatableContent": [
+                {
+                  "key": "section.404.json.404.image_ticxjc.image:3ez1rzcqiclvp",
+                  "digest": "54d7f8dcb21f1c7b4e6c8c1e9911549282fa2ce8bd0928ec0ceb84a922a35e58"
+                },
+                {
+                  "key": "section.404.json.404.text_fnq7RX.text:1qdunqrjb4s4u",
+                  "digest": "15209c455b0741c0ccc8e15ea34fc48fd75674a2a1bc30d8c1dfa4372e9c2b24"
+                },
+                {
+                  "key": "section.404.json.404.text_2_yTk6gd.text:1k9lurvwj4xo4",
+                  "digest": "e33be94ebcb515bc3132755c3835b469b9c23235a8392ca4c9f2b447771c25a7"
+                },
+                {
+                  "key": "section.404.json.404.button_qALKey.btn_label:20rx6ssxagwk6",
+                  "digest": "8b9cb1b7a3fc77a60066a17199fa49c15775106dc0f92fecd3830fdd74ca947b"
+                }
+              ]
+            },
+            {
+              "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/article?theme_id=190093623529",
+              "translatableContent": [
+                {
+                  "key": "section.article.json.7cf53d2f-1d77-4fe9-80cc-7242596e17a1.article_related_hPdUPg__heading_tPqPYm.heading:2dhz2tbbuzgmv",
+                  "digest": "bd22eb8adf36fef7680180a23144b2d2d547af5594809734883354fd588d72c5"
+                }
+              ]
+            },
+            {
+              "resourceId": "gid://shopify/OnlineStoreThemeJsonTemplate/blog?theme_id=190093623529",
+              "translatableContent": [
+                {
+                  "key": "section.blog.json.heading-page.image:2881v6jbppli1",
+                  "digest": "296e83fac0122d2ea2f415d2e6aeb23660d0499623e8c04257ffa8cd41d58c60"
+                },
+                {
+                  "key": "section.blog.json.heading-page.b9f31384-d28d-43c3-bab7-7f8793c58f8d.heading:2lgpygd9nf55y",
+                  "digest": "fc43fa5de424c08c34313ff04c867ffccea00790b9210fcbd7e31e39f926b707"
+                },
+                {
+                  "key": "section.blog.json.fd08f6fa-eb87-4fc2-a7e0-3e5d41df907d.template--20958099865904__fd08f6fa-eb87-4fc2-a7e0-3e5d41df907d-blog_cate-1.title:3zd9epdapvc",
+                  "digest": "719535662b8941c6897ddd9625c3eb353257837e1b67c148475480b5fece07f6"
+                },
+                {
+                  "key": "section.blog.json.fd08f6fa-eb87-4fc2-a7e0-3e5d41df907d.template--20958099865904__fd08f6fa-eb87-4fc2-a7e0-3e5d41df907d-post-1.title:2yf031ynzg9ii",
+                  "digest": "c13e01e1e1800a3f7403af8fbaf835683be5fbf62f7815effbf50ddf45009572"
+                },
+                {
+                  "key": "section.blog.json.fd08f6fa-eb87-4fc2-a7e0-3e5d41df907d.template--20958099865904__fd08f6fa-eb87-4fc2-a7e0-3e5d41df907d-tags-1.title:3l0vw63908xsj",
+                  "digest": "f35a166550cb831662d676448da31da0774e28e0bb91353cfc92ce4cb3d45f6c"
+                },
+                {
+                  "key": "section.blog.json.fd08f6fa-eb87-4fc2-a7e0-3e5d41df907d.template--20958099865904__fd08f6fa-eb87-4fc2-a7e0-3e5d41df907d-gallery-1.title:1nycvsfqq6bqy",
+                  "digest": "bad57ef7837c8e6bf99c2a5935cc9d6fe5324a53d88744ad5551db0e46b03cd6"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "E 单商品可翻译键 + de 现有译文",
+      "status": 200,
+      "errors": [],
+      "data": {
+        "translatableResource": {
+          "resourceId": "gid://shopify/Product/15454999314665",
+          "translatableContent": [
+            {
+              "key": "title",
+              "digest": "ca454153fd13ec496a51aaacff08e1b0be72dd4264c555ffeaa0f9ac301082dc"
+            },
+            {
+              "key": "body_html",
+              "digest": "a406401e1a1d1b589a8589769dfc1ed416cd4a10179242308560d77ae19074c9"
+            },
+            {
+              "key": "handle",
+              "digest": "c830df2cd5465a0cdb0fc62aeed2fd419c3dba8c8f675ae448bcab506b965c91"
+            },
+            {
+              "key": "product_type",
+              "digest": "6bbd6e963ff2c894d8a3f85e3fb48216af513a0aa44a157a7935126ddc6aa753"
+            },
+            {
+              "key": "meta_title",
+              "digest": "ca454153fd13ec496a51aaacff08e1b0be72dd4264c555ffeaa0f9ac301082dc"
+            },
+            {
+              "key": "meta_description",
+              "digest": "ca454153fd13ec496a51aaacff08e1b0be72dd4264c555ffeaa0f9ac301082dc"
+            }
+          ],
+          "translations": []
+        }
+      }
+    },
+    {
+      "name": "F 商品总可翻译条目数",
+      "status": 200,
+      "errors": [],
+      "data": {
+        "translatableResources": {
+          "nodes": [
+            {
+              "resourceId": "gid://shopify/Product/15454997283049"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "G Markets 币种设置现状",
+      "status": 200,
+      "errors": [],
+      "data": {
+        "markets": {
+          "nodes": [
+            {
+              "id": "gid://shopify/Market/65458405609",
+              "name": "globalexpress",
+              "handle": "sg",
+              "currencySettings": null
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "H 主题清单 role",
+      "status": 200,
+      "errors": [],
+      "data": {
+        "themes": {
+          "nodes": [
+            {
+              "id": "gid://shopify/OnlineStoreTheme/189617275113",
+              "name": "Horizon",
+              "role": "UNPUBLISHED",
+              "createdAt": "2026-11-01T14:46:33Z",
+              "updatedAt": "2026-11-15T20:22:43Z"
+            },
+            {
+              "id": "gid://shopify/OnlineStoreTheme/189864935657",
+              "name": "11/6",
+              "role": "UNPUBLISHED",
+              "createdAt": "2026-11-06T03:59:03Z",
+              "updatedAt": "2026-11-08T14:57:27Z"
+            },
+            {
+              "id": "gid://shopify/OnlineStoreTheme/189872472297",
+              "name": "New Theme",
+              "role": "UNPUBLISHED",
+              "createdAt": "2026-11-06T08:09:29Z",
+              "updatedAt": "2026-11-06T08:09:33Z"
+            },
+            {
+              "id": "gid://shopify/OnlineStoreTheme/189955801321",
+              "name": "fix-2026-11-08",
+              "role": "UNPUBLISHED",
+              "createdAt": "2026-11-08T13:43:37Z",
+              "updatedAt": "2026-11-10T04:41:28Z"
+            },
+            {
+              "id": "gid://shopify/OnlineStoreTheme/189961601257",
+              "name": "fix-2026-11-09",
+              "role": "UNPUBLISHED",
+              "createdAt": "2026-11-08T16:52:23Z",
+              "updatedAt": "2026-11-10T04:36:18Z"
+            },
+            {
+              "id": "gid://shopify/OnlineStoreTheme/190024319209",
+              "name": "selector-only-2026-11-10",
+              "role": "UNPUBLISHED",
+              "createdAt": "2026-11-10T04:39:23Z",
+              "updatedAt": "2026-11-10T08:01:35Z"
+            },
+            {
+              "id": "gid://shopify/OnlineStoreTheme/190029922537",
+              "name": "copyright-2026-11-10",
+              "role": "UNPUBLISHED",
+              "createdAt": "2026-11-10T07:57:12Z",
+              "updatedAt": "2026-11-10T08:16:20Z"
+            },
+            {
+              "id": "gid://shopify/OnlineStoreTheme/190030381289",
+              "name": "company-copyright-2026-11-10",
+              "role": "UNPUBLISHED",
+              "createdAt": "2026-11-10T08:14:32Z",
+              "updatedAt": "2026-11-10T11:54:19Z"
+            },
+            {
+              "id": "gid://shopify/OnlineStoreTheme/190034870505",
+              "name": "selector-4items-2026-11-10",
+              "role": "UNPUBLISHED",
+              "createdAt": "2026-11-10T11:28:15Z",
+              "updatedAt": "2026-11-11T16:14:42Z"
+            },
+            {
+              "id": "gid://shopify/OnlineStoreTheme/190090936553",
+              "name": "oceanpayment-2026-11-12",
+              "role": "UNPUBLISHED",
+              "createdAt": "2026-11-11T16:11:27Z",
+              "updatedAt": "2026-11-11T17:15:55Z"
+            },
+            {
+              "id": "gid://shopify/OnlineStoreTheme/190093623529",
+              "name": "contact-unify-2026-11-12",
+              "role": "MAIN",
+              "createdAt": "2026-11-11T17:14:04Z",
+              "updatedAt": "2026-11-11T17:15:55Z"
+            },
+            {
+              "id": "gid://shopify/OnlineStoreTheme/190232166633",
+              "name": "d8-shipping-fix-2026-11-15",
+              "role": "UNPUBLISHED",
+              "createdAt": "2026-11-14T23:05:03Z",
+              "updatedAt": "2026-11-16T04:41:42Z"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

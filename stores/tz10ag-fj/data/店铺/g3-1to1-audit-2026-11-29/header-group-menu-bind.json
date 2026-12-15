@@ -1,0 +1,25 @@
+{
+ "before": [
+  {
+   "path": "sections.header.settings.main_menu",
+   "value": "main-menu"
+  },
+  {
+   "path": "sections.header.settings.main_menu_mobile",
+   "value": "main-menu"
+  }
+ ],
+ "patched": 0,
+ "after": [
+  {
+   "path": "sections.header.settings.main_menu",
+   "value": "main-menu"
+  },
+  {
+   "path": "sections.header.settings.main_menu_mobile",
+   "value": "main-menu"
+  }
+ ],
+ "size": "5049",
+ "at": "2026-11-28T17:13:11.854Z"
+}

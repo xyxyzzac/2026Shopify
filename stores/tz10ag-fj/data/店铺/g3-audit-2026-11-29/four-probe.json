@@ -1,0 +1,90 @@
+{
+  "generatedAt": "2026-11-29T15:31:57.648Z",
+  "shops": {
+    "glomyx": {
+      "files": [
+        {
+          "filename": "templates/page.json",
+          "apiSize": "449",
+          "chars": 1074,
+          "klarnaHits": 0,
+          "body": "/*\n * ------------------------------------------------------------\n * IMPORTANT: The contents of this file are auto-generated.\n *\n * This file may be updated by the Shopify admin theme editor\n * or related systems. Please exercise caution as any changes\n * made to this file may be overwritten.\n * ------------------------------------------------------------\n */\n{\n  \"sections\": {\n    \"heading\": {\n      \"type\": \"main-heading\",\n      \"blocks\": {\n        \"5ecb9555-19e4-433b-8817-1ccaa3a41384\": {\n          \"type\": \"1\",\n          \"settings\": {\n            \"heading\": \"\",\n            \"heading_size\": \"h3\"\n          }\n        }\n      },\n      \"block_order\": [\n        \"5ecb9555-19e4-433b-8817-1ccaa3a41384\"\n      ],\n      \"settings\": {\n        \"image\": \"shopify://shop_images/z4683181570507_46fb10fa21da971ae2af71e75431028c.png\",\n        \"color_scheme\": \"\",\n        \"spacing_hd\": 0\n      }\n    },\n    \"main\": {\n      \"type\": \"main-page\",\n      \"settings\": {\n        \"padding_top\": 40,\n        \"padding_rate\": 100\n      }\n    }\n  },\n  \"order\": [\n    \"heading\",\n    \"main\"\n  ]\n}\n"
+        },
+        {
+          "filename": "templates/page.men.json",
+          "apiSize": "44748",
+          "chars": 44748,
+          "klarnaHits": 1,
+          "bodyExcerpt": [
+            "            \"text\": \"<p><strong>BUY NOW, PAY LATER WITH KLARNA</strong></p>\","
+          ]
+        },
+        {
+          "filename": "templates/product.1to1-cam.json",
+          "apiSize": "11247",
+          "chars": 11245,
+          "klarnaHits": 0
+        }
+      ],
+      "products": [
+        {
+          "id": "gid://shopify/Product/15521515536472",
+          "handle": "merryglow-christmas-sky-projector-220307684601",
+          "title": "Glomyx™️ Christmas Sky Projector",
+          "updatedAt": "2026-11-29T02:56:47Z",
+          "variantsCount": {
+            "count": 3
+          }
+        },
+        {
+          "id": "gid://shopify/Product/15581340008536",
+          "handle": "glomyx-motor-scent",
+          "title": "Glomyx™Motor-Scent",
+          "updatedAt": "2026-11-29T02:37:05Z",
+          "variantsCount": {
+            "count": 22
+          }
+        }
+      ],
+      "pages": [
+        {
+          "id": "gid://shopify/Page/167995179096",
+          "handle": "about-us",
+          "title": "ABOUT US",
+          "templateSuffix": "page",
+          "updatedAt": "2026-11-10T08:36:33Z"
+        }
+      ]
+    },
+    "wc": {
+      "files": [
+        {
+          "filename": "templates/page.json",
+          "apiSize": "449",
+          "chars": 1074,
+          "klarnaHits": 0,
+          "body": "/*\n * ------------------------------------------------------------\n * IMPORTANT: The contents of this file are auto-generated.\n *\n * This file may be updated by the Shopify admin theme editor\n * or related systems. Please exercise caution as any changes\n * made to this file may be overwritten.\n * ------------------------------------------------------------\n */\n{\n  \"sections\": {\n    \"heading\": {\n      \"type\": \"main-heading\",\n      \"blocks\": {\n        \"5ecb9555-19e4-433b-8817-1ccaa3a41384\": {\n          \"type\": \"1\",\n          \"settings\": {\n            \"heading\": \"\",\n            \"heading_size\": \"h3\"\n          }\n        }\n      },\n      \"block_order\": [\n        \"5ecb9555-19e4-433b-8817-1ccaa3a41384\"\n      ],\n      \"settings\": {\n        \"image\": \"shopify://shop_images/z4683181570507_46fb10fa21da971ae2af71e75431028c.png\",\n        \"color_scheme\": \"\",\n        \"spacing_hd\": 0\n      }\n    },\n    \"main\": {\n      \"type\": \"main-page\",\n      \"settings\": {\n        \"padding_top\": 40,\n        \"padding_rate\": 100\n      }\n    }\n  },\n  \"order\": [\n    \"heading\",\n    \"main\"\n  ]\n}\n"
+        },
+        {
+          "filename": "templates/page.men.json",
+          "apiSize": "44748",
+          "chars": 44748,
+          "klarnaHits": 1,
+          "bodyExcerpt": [
+            "            \"text\": \"<p><strong>BUY NOW, PAY LATER WITH KLARNA</strong></p>\","
+          ]
+        }
+      ],
+      "products": [],
+      "pages": [
+        {
+          "id": "gid://shopify/Page/166767689961",
+          "handle": "about-us",
+          "title": "About Us",
+          "templateSuffix": "page",
+          "updatedAt": "2026-11-08T08:31:09Z"
+        }
+      ]
+    }
+  }
+}

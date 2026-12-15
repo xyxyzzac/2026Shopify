@@ -1,0 +1,44 @@
+{
+ "home": {
+  "status": 200,
+  "bytes": 235211,
+  "cards": 0,
+  "inList": {
+   "brightmas-smart-balcony-lights": 2,
+   "diy-led-pixel-curtain-lights": 2,
+   "glowlume-lights": 2,
+   "christmas": 2,
+   "merryglow-christmas-sky-projector-220307684601": 2,
+   "glomyx-motor-scent": 3,
+   "glomyx-4k-64mp-flip-screen-digital-camera": 3
+  },
+  "outList": {
+   "womens-v-neck-cashmere-sweater": 0,
+   "casual-elegant-gold-butterfly-print-loose-two-piece-set": 0,
+   "motor-scent": 0
+  },
+  "arrow": 0,
+  "viewAll": 0
+ },
+ "shop": {
+  "status": 200,
+  "bytes": 205482,
+  "cards": 0,
+  "inList": {
+   "brightmas-smart-balcony-lights": 2,
+   "diy-led-pixel-curtain-lights": 2,
+   "glowlume-lights": 2,
+   "christmas": 2,
+   "merryglow-christmas-sky-projector-220307684601": 2,
+   "glomyx-motor-scent": 3,
+   "glomyx-4k-64mp-flip-screen-digital-camera": 3
+  },
+  "outList": {
+   "womens-v-neck-cashmere-sweater": 0,
+   "casual-elegant-gold-butterfly-print-loose-two-piece-set": 0,
+   "motor-scent": 0
+  },
+  "arrow": 0,
+  "viewAll": 0
+ }
+}

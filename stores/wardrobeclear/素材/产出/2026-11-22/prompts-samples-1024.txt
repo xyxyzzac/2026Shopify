@@ -1,0 +1,14 @@
+# 5 张样张 prompt（2026-11-22）· 每个字段都标了事实库出处，没写的写 not visible
+# 格式：名字|prompt
+# 尺寸分组：1024x1024 = 白底主图 + 尺码平铺；1536x1024 = 场景 / 细节 / 款式对比
+
+# ---------- T1 白底主图 · P1 Corduroy Polo（事实库 :46） ----------
+# 事实库依据：corduroy fabric / polo collar / plus velvet thickened interior / long sleeves
+# 扣子数量：事实库没写 → not visible in the shot
+# 口袋：事实库没写 → not visible in the shot
+T1-p1-white-main|Single garment on invisible form, polo collar sweater in dark brown, centered front view, fully visible head-to-hem, LONG sleeves reaching the wrist, polo placket with NO visible buttons (placket button count not visible in the shot), NO visible pockets, plus-velvet interior NOT visible in this exterior shot, ribbed corduroy texture clearly visible, pure white seamless background, even soft studio lighting from top left, subtle natural contact shadow, no mannequin, no props, symmetric framing with generous margin on all sides, commercial e-commerce product photography, ultra sharp detail, no text, no watermark, no logo, no person, no hands
+
+# ---------- T5 尺码示意底图 · P3 Oversized Tee（事实库 :46 有 cm 表） ----------
+# 事实库依据：100% cotton / oversized loose fit / vintage acid-washed faded / Size Chart Sleeve 20-23cm = 短袖
+# 扣子/口袋/内里：T 恤没有，逐条写死 NO
+T5-p3-sizeflat|Flat lay of a single oversized t-shirt in washed black, pure white background, top-down view, garment laid symmetrically and fully flattened, SHORT sleeves (sleeve length 20cm per size chart), crew neck, NO buttons, NO zipper, NO pockets, NO lining, relaxed oversized body with dropped shoulder, faded vintage wash texture, no measuring tape, no ruler, no numbers, no text, generous margin on all four sides, even diffuse lighting, commercial e-commerce product photography, ultra sharp detail, no watermark, no logo, no person

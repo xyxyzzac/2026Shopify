@@ -1,0 +1,20 @@
+{
+ "excellentCtx": "\n/* REDUCE ANIMATION WHEN REQUESTED */\n@media(prefers-reduced-motion:reduce){\n  #hlj-trust-reviews .tr-track{\n    scroll-behavior:auto;\n  }\n}\n</style>\n<section id=\"hlj-trust-reviews\"><!-- SECTION TITLE -->\n<h2 class=\"tr-heading\">Trustpilot Reviews</h2>\n<!-- OVERALL RATING -->\n<div class=\"tr-rating\">Excellent<strong>4.8 / 5</strong> <span class=\"tr-stars\" aria-label=\"5 stars\"> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> </span>\n</div>\n<!-- REVIEW",
+ "starGlyphs": 55,
+ "starSvg": 0,
+ "mrStarClass": 9,
+ "mrCardTitles": [
+  "Desk upgrade",
+  "Night light with attitude",
+  "Looks like a display piece",
+  "Kitchen counter truck",
+  "Better than the TV",
+  "Windowsill hero",
+  "Office conversation starter"
+ ],
+ "trCardNames": [
+  "Alex M.",
+  "Daniel R.",
+  "Marcus T."
+ ]
+}

@@ -1,0 +1,261 @@
+[
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM",
+    "type": "_group-product",
+    "hits": [],
+    "settingKeys": []
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/product_title_JjxmKw",
+    "type": "_product-title",
+    "hits": [],
+    "settingKeys": [
+      "hdt_pr_title_size"
+    ]
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/custom_liquid_b6cTB9",
+    "type": "_custom-liquid",
+    "hits": [
+      "liveview"
+    ],
+    "settingKeys": [
+      "liquid"
+    ]
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/custom_liquid_JCkTRG",
+    "type": "_custom-liquid",
+    "hits": [],
+    "settingKeys": [
+      "liquid"
+    ]
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/custom_liquid_M84j8r",
+    "type": "_custom-liquid",
+    "hits": [],
+    "settingKeys": [
+      "liquid"
+    ]
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/product_badges_3qxfaW",
+    "type": "_product-badges",
+    "hits": [],
+    "settingKeys": [
+      "special",
+      "min",
+      "max",
+      "content",
+      "icon_svg",
+      "ani"
+    ]
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/product_price_VhBaXe",
+    "type": "_product-price",
+    "hits": [],
+    "settingKeys": []
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/product_countdown_kTqkaR",
+    "type": "_product-countdown",
+    "hits": [],
+    "settingKeys": [
+      "color_scheme",
+      "icon",
+      "svg_upload",
+      "ani",
+      "content",
+      "alignment",
+      "effect_cd"
+    ]
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/product_variant_picker_RJxUVf",
+    "type": "_product-variant-picker",
+    "hits": [],
+    "settingKeys": [
+      "enable_historystate",
+      "color_picker_type",
+      "color_size",
+      "picker_type",
+      "size_chart_source",
+      "size_chart_page",
+      "title"
+    ]
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/quantity_selector_6zJAfX",
+    "type": "_quantity-selector",
+    "hits": [],
+    "settingKeys": []
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/custom_liquid_WpKrUN",
+    "type": "_custom-liquid",
+    "hits": [],
+    "settingKeys": [
+      "liquid"
+    ]
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/product_buy_button_9gRLMx",
+    "type": "_product-buy-button",
+    "hits": [],
+    "settingKeys": [
+      "show_dynamic_checkout",
+      "show_gift_card_recipient",
+      "show_wishlist",
+      "show_compare",
+      "show_price_variant"
+    ]
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/custom_liquid_returnsBadge",
+    "type": "_custom-liquid",
+    "hits": [],
+    "settingKeys": [
+      "liquid"
+    ]
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/custom_liquid_Fq6rGT",
+    "type": "_custom-liquid",
+    "hits": [
+      "NEW10",
+      "Buy 2",
+      "Buy 3",
+      "Buy 5",
+      "Buy 4",
+      "Save 8",
+      "Save 15",
+      "Save 20",
+      "Add 5 items",
+      "participant"
+    ],
+    "settingKeys": [
+      "liquid"
+    ]
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/product_back_instock_qNYiT7",
+    "type": "_product_back_instock",
+    "hits": [],
+    "settingKeys": [
+      "only_show_soldout"
+    ]
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/product_extra_link_n7Vykn",
+    "type": "_product-extra-link",
+    "hits": [],
+    "settingKeys": []
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/product_extra_link_n7Vykn/compare_color_Lz6TAK",
+    "type": "_compare_color",
+    "hits": [],
+    "settingKeys": [
+      "html"
+    ]
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/product_extra_link_n7Vykn/product_ask_question_jVhieD",
+    "type": "_product-ask-question",
+    "hits": [],
+    "settingKeys": [
+      "show_phone"
+    ]
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/product_extra_link_n7Vykn/product_delivery_return_YGMXYQ",
+    "type": "_product-delivery-return",
+    "hits": [],
+    "settingKeys": [
+      "page_delivery"
+    ]
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/product_extra_link_n7Vykn/share_buttons_FAVCWk",
+    "type": "_share_buttons",
+    "hits": [],
+    "settingKeys": []
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/delivery_return_jwgTaG",
+    "type": "_delivery_return",
+    "hits": [],
+    "settingKeys": [
+      "icon_delivery",
+      "content_devivery",
+      "icon_return",
+      "content_return"
+    ]
+  },
+  {
+    "section": "main-product",
+    "path": "main-product/group_product_rjwCiM/product_trust_badge_V8a7Hy",
+    "type": "_product-trust-badge",
+    "hits": [],
+    "settingKeys": [
+      "show_icon",
+      "mess",
+      "source",
+      "wimg",
+      "svg",
+      "height"
+    ]
+  },
+  {
+    "section": "tabs",
+    "path": "tabs/tab_des_tKqkJj",
+    "type": "tab_des",
+    "hits": [],
+    "settingKeys": [
+      "title"
+    ]
+  },
+  {
+    "section": "tabs",
+    "path": "tabs/tab_add_HXf3yk",
+    "type": "tab_add",
+    "hits": [],
+    "settingKeys": [
+      "title"
+    ]
+  },
+  {
+    "section": "tabs",
+    "path": "tabs/tab_html_fjtD4a",
+    "type": "tab_html",
+    "hits": [],
+    "settingKeys": [
+      "title",
+      "content",
+      "page"
+    ]
+  }
+]

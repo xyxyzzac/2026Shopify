@@ -1,0 +1,11 @@
+﻿const fs=require('fs');
+const T=JSON.parse(fs.readFileSync('.tools/secrets/store-token-glomyx.json','utf8'));const G=T.access_token;
+const q='{productByHandle(handle:"brightmas-smart-balcony-lights"){descriptionHtml updatedAt}}';
+(async()=>{const r=await fetch('https://tz10ag-fj.myshopify.com/admin/api/2025-07/graphql.json',{method:'POST',headers:{'Content-Type':'application/json','X-Shopify-Access-Token':G},body:JSON.stringify({query:q})});const j=await r.json();const d=j.data.productByHandle.descriptionHtml;
+const c=(re)=>(d.match(re)||[]).length;
+console.log('len='+d.length,'updatedAt='+j.data.productByHandle.updatedAt);
+console.log('cards='+c(/fb-clear-card/g),'pill='+c(/fb-clear-pill/g),'media='+c(/fb-clear-media/g),'svg='+c(/<svg/gi),'fbCardAll='+c(/fb-card/g));
+console.log('faq='+c(/fb-faq/g),'emma='+c(/emma-720/g),'lucas='+c(/lucas-720/g),'oldHours='+c(/8:00 AM to 8:30 PM/g));
+console.log('3bd_substr='+c(/3 business days/g),'3bd_word='+c(/(?<![\d–-])3 business days/g),'48h='+c(/48 hours/g),'2bd='+c(/2 business days/g),'9-13='+c(/9–13 business days/g));
+console.log('css_clear='+c(/\.fb-clear-media\{/g),'style='+c(/<style/gi));
+})();

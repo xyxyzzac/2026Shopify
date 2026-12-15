@@ -1,0 +1,96 @@
+{
+  "products": {
+    "glomyx-motor-scent": {
+      "id": "gid://shopify/Product/15581340008536",
+      "chars": 35086,
+      "threeBiz": 2,
+      "threeBiz2": 2,
+      "twoDays": 0,
+      "tenBiz": 0,
+      "fiveSeven": 0,
+      "threeFive": 0,
+      "processing": 1
+    },
+    "diy-led-pixel-curtain-lights": {
+      "id": "gid://shopify/Product/15521516126296",
+      "chars": 10711,
+      "threeBiz": 2,
+      "threeBiz2": 2,
+      "twoDays": 0,
+      "tenBiz": 0,
+      "fiveSeven": 0,
+      "threeFive": 0,
+      "processing": 1
+    },
+    "glowlume-lights": {
+      "id": "gid://shopify/Product/15521514160216",
+      "chars": 6815,
+      "threeBiz": 2,
+      "threeBiz2": 2,
+      "twoDays": 0,
+      "tenBiz": 0,
+      "fiveSeven": 0,
+      "threeFive": 0,
+      "processing": 1
+    },
+    "christmas": {
+      "id": "gid://shopify/Product/15521513701464",
+      "chars": 5641,
+      "threeBiz": 2,
+      "threeBiz2": 2,
+      "twoDays": 0,
+      "tenBiz": 0,
+      "fiveSeven": 0,
+      "threeFive": 0,
+      "processing": 1
+    },
+    "merryglow-christmas-sky-projector-220307684601": {
+      "id": "gid://shopify/Product/15521515536472",
+      "chars": 1540,
+      "threeBiz": 2,
+      "threeBiz2": 2,
+      "twoDays": 0,
+      "tenBiz": 0,
+      "fiveSeven": 0,
+      "threeFive": 0,
+      "processing": 1
+    },
+    "brightmas-smart-balcony-lights": {
+      "id": "gid://shopify/Product/15521516421208",
+      "chars": 17333,
+      "threeBiz": 2,
+      "threeBiz2": 2,
+      "twoDays": 0,
+      "tenBiz": 1,
+      "fiveSeven": 0,
+      "threeFive": 0,
+      "processing": 2
+    },
+    "glomyx-4k-64mp-flip-screen-digital-camera": {
+      "id": "gid://shopify/Product/15581384867928",
+      "chars": 5487,
+      "threeBiz": 0,
+      "threeBiz2": 0,
+      "twoDays": 0,
+      "tenBiz": 0,
+      "fiveSeven": 0,
+      "threeFive": 0,
+      "processing": 0
+    }
+  },
+  "templates": {
+    "blocks/_delivery_return.liquid": {
+      "size": "10228",
+      "hits": 4,
+      "twoDays": 0,
+      "tenBiz": 0
+    },
+    "sections/featured-product.liquid": {
+      "size": "8599",
+      "hits": 4,
+      "twoDays": 0,
+      "tenBiz": 0
+    }
+  },
+  "assets": {}
+}

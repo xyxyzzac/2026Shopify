@@ -1,0 +1,63 @@
+{
+  "found": {
+    "id": "gid://shopify/Product/15583092113496",
+    "handle": "essential-oil-5-pack",
+    "status": "ACTIVE",
+    "variants": [
+      {
+        "id": "gid://shopify/ProductVariant/68360644690008",
+        "price": "0.00",
+        "sku": null
+      }
+    ]
+  },
+  "invItem": {
+    "id": "gid://shopify/InventoryItem/70348106104920",
+    "sku": null,
+    "tracked": false
+  },
+  "setQty": {
+    "userErrors": []
+  },
+  "readback": {
+    "id": "gid://shopify/Product/15583092113496",
+    "handle": "essential-oil-5-pack",
+    "title": "5 bottles of essential oil",
+    "status": "ACTIVE",
+    "descriptionHtml": "<p>5 bottles of essential oil. Optional add-on for Motor-Scent — price per set.</p>",
+    "tags": [
+      "addon",
+      "not-in-shop"
+    ],
+    "variants": {
+      "nodes": [
+        {
+          "id": "gid://shopify/ProductVariant/68360644690008",
+          "price": "0.00",
+          "compareAtPrice": null,
+          "sku": null,
+          "inventoryQuantity": 1000,
+          "inventoryItem": {
+            "tracked": false,
+            "sku": null
+          }
+        }
+      ]
+    },
+    "media": {
+      "nodes": [
+        {
+          "id": "gid://shopify/MediaImage/47408764256344",
+          "image": {
+            "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/oil-5-pack.png?v=1795879293",
+            "width": 1000,
+            "height": 1000
+          }
+        }
+      ]
+    },
+    "collections": {
+      "nodes": []
+    }
+  }
+}

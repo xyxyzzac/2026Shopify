@@ -1,0 +1,26 @@
+{
+ "at": "2026-11-16T06:40:05.269Z",
+ "theme": "190232166633",
+ "key": "snippets/hdt_currency.liquid",
+ "beforeBytes": 4377,
+ "afterBytes": 4515,
+ "checks": [
+  {
+   "l": "含 cur_count > 1",
+   "ok": true
+  },
+  {
+   "l": "旧门槛已消失",
+   "ok": true
+  },
+  {
+   "l": "仍用 available_languages",
+   "ok": true
+  },
+  {
+   "l": "无 ?country=",
+   "ok": true
+  }
+ ],
+ "updated_at": "2026-11-16T14:40:02+08:00"
+}

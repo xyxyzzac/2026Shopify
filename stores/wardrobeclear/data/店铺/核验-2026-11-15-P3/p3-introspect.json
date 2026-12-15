@@ -1,0 +1,62 @@
+{
+  "ProductUpdateInput": {
+    "data": {
+      "__type": {
+        "name": "ProductUpdateInput",
+        "fields": null
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 1,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1999,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "OptionInput": {
+    "data": {
+      "__type": null
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 1,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1999,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "OptionUpdateInput": {
+    "data": {
+      "__type": {
+        "name": "OptionUpdateInput",
+        "fields": null
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 1,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1999,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "optionMutations": [
+    "productOptionUpdate",
+    "productOptionsCreate",
+    "productOptionsDelete",
+    "productOptionsReorder"
+  ]
+}

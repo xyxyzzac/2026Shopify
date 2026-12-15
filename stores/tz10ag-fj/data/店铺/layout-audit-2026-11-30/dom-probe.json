@@ -1,0 +1,149 @@
+{
+  "wcPdp": {
+    "colorBtnCount": 9,
+    "classes": [
+      "LABEL.hdt-product-form_value..is-type-block"
+    ],
+    "firstW": 313,
+    "firstH": 42,
+    "descW": 0
+  },
+  "wcCollection": {
+    "cardCount": 207,
+    "top": [
+      {
+        "h": 548,
+        "mediaH": 443,
+        "titleH": 41,
+        "priceTop": 516,
+        "titleLines": "(4-Pack) Fall Winter Ultra Soft Wide Leg"
+      },
+      {
+        "h": 531,
+        "mediaH": 443,
+        "titleH": 41,
+        "priceTop": 516,
+        "titleLines": "(4-Pack) Fall Winter Ultra Soft Wide Leg"
+      },
+      {
+        "h": 443,
+        "mediaH": 443,
+        "titleH": null,
+        "priceTop": null,
+        "titleLines": null
+      },
+      {
+        "h": 443,
+        "mediaH": 443,
+        "titleH": null,
+        "priceTop": null,
+        "titleLines": null
+      },
+      {
+        "h": 443,
+        "mediaH": null,
+        "titleH": null,
+        "priceTop": null,
+        "titleLines": null
+      },
+      {
+        "h": 443,
+        "mediaH": null,
+        "titleH": null,
+        "priceTop": null,
+        "titleLines": null
+      },
+      {
+        "h": 548,
+        "mediaH": 443,
+        "titleH": 20,
+        "priceTop": 495,
+        "titleLines": "Faja Shapewear Bodysuit for Women"
+      },
+      {
+        "h": 548,
+        "mediaH": 443,
+        "titleH": 20,
+        "priceTop": 495,
+        "titleLines": "Faja Shapewear Bodysuit for Women"
+      }
+    ],
+    "cardClass": "hdt-card-product hdt-pr-style1"
+  },
+  "gmShop": {
+    "cardCount": 36,
+    "top": [
+      {
+        "h": 473,
+        "mediaH": 405,
+        "titleH": 20,
+        "priceTop": 458,
+        "titleLines": "Glomyx™ Smart Balcony Lights"
+      },
+      {
+        "h": 473,
+        "mediaH": 405,
+        "titleH": 20,
+        "priceTop": 458,
+        "titleLines": "Glomyx™ Smart Balcony Lights"
+      },
+      {
+        "h": 405,
+        "mediaH": 405,
+        "titleH": null,
+        "priceTop": null,
+        "titleLines": null
+      },
+      {
+        "h": 405,
+        "mediaH": 405,
+        "titleH": null,
+        "priceTop": null,
+        "titleLines": null
+      },
+      {
+        "h": 405,
+        "mediaH": null,
+        "titleH": null,
+        "priceTop": null,
+        "titleLines": null
+      },
+      {
+        "h": 493,
+        "mediaH": 405,
+        "titleH": 41,
+        "priceTop": 478,
+        "titleLines": "DIY LED Pixel Curtain Lights – App-Contr"
+      },
+      {
+        "h": 493,
+        "mediaH": 405,
+        "titleH": 41,
+        "priceTop": 478,
+        "titleLines": "DIY LED Pixel Curtain Lights – App-Contr"
+      },
+      {
+        "h": 405,
+        "mediaH": 405,
+        "titleH": null,
+        "priceTop": null,
+        "titleLines": null
+      }
+    ],
+    "cardClass": "hdt-card-product gmx-grid__item hdt-pr-style1"
+  },
+  "gmCart": {
+    "productLinks": [],
+    "titles": [],
+    "sectionTitles": [
+      "#shopify-section-template--28005635653720__heading { --section-pt:80px; --section-pb:86px; --section-prate:75; }.hdt-spacing_hd{gap:5px}.hdt-heading-template .hdt-heading-banner img{width:100%;height:100%;object-fit:cover;object-position:center}.hdt-heading-template .hdt-main-heading{z-index:2}.hdt-breadcrumb ul svg{margin:0 10px}\n  \n  \n    \n               Shopping Cart",
+      "Shopping Cart",
+      "Shopping Cart",
+      "Shopping Cart",
+      "Shopping Cart",
+      "Your cart is empty",
+      "Happy Clients\n\n\n      \n        \n          \n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n            \n            \n            \n            \n            \n          \n          \n            Best Online Fashion Site\n          \n        \n            “I always find something stylish and affordable on this web fashion site”\n        \n              Robert Smith\n            \n              Customer from USA\n             \n    \n\n\n\n\n            \n            \n            \n            \n            \n          \n          \n            Great Selection and Quality\n          \n        \n            \"I love the variety of styles and the high-quality clothing on this web fashion site.\"\n        \n              Allen Lyn\n            \n              Customer from France\n             \n    \n\n\n\n\n            \n            \n            \n            \n            \n          \n          \n            Best Customer Service\n          \n        \n            \"I finally found a web fashion site with stylish and flattering options in my size.\"\n        \n              Peter Rope\n            \n              Customer from USA\n             \n    \n\n\n\n\n            \n            \n            \n            \n            \n          \n          \n            Great Selection and Quality\n          \n        \n            \"I love the variety of styles and the high-quality clothing on this web fashion site.\"\n        \n              Hellen Ase\n            \n              Customer from Japan",
+      "Happy Clients"
+    ]
+  }
+}

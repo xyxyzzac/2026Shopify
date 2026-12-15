@@ -1,0 +1,45 @@
+{
+  "at": "2026-11-27T20:51:01.500Z",
+  "cam": {
+    "status": 200,
+    "counts": {
+      "e3690": 6,
+      "e13990": 1,
+      "buvoraq": 0,
+      "myshopline": 0,
+      "wishlist": 1,
+      "compare": 1,
+      "i18n": 0,
+      "addinfo": 0,
+      "regular": 0,
+      "pctoff": 0,
+      "peopleAlsoBought": 0,
+      "details": 2,
+      "summary": 2,
+      "twoDays": 0,
+      "ten17": 0,
+      "upto7": 0,
+      "threeDays": 4,
+      "nine13": 1
+    }
+  },
+  "bm": {
+    "status": 200,
+    "counts": {
+      "e2999": 8,
+      "e15999": 1,
+      "designs100": 2,
+      "morebasic": 2,
+      "hundreds": 2,
+      "i18n": 0,
+      "wishlist": 1,
+      "myshopline": 0,
+      "threeDays": 6,
+      "nine13": 2,
+      "ten17": 0,
+      "upto7": 0,
+      "twoDays": 0
+    }
+  },
+  "camHtmlSample": "<html class=\"no-js hdt-pr-img__effect-zoom hdt-badge__shape-round dir--ltr hdt-minimal-products hdt-hidden-products-wishlist hdt-hidden-products-compare\" lang=\"en\" dir=\"ltr\">\n  <head><script data-source-attribution=\"shopify.exit_interstitial\">(()=>{var i=Function.prototype.bind.bind(Function.prototy"
+}

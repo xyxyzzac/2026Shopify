@@ -1,0 +1,411 @@
+{
+  "checkedAt": "2026-11-30T17:46:09.426Z",
+  "runs": {
+    "desktop": {
+      "pdp": {
+        "url": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+        "discountHits": 0,
+        "reviewsDom": 0,
+        "demoOnlyInHtml": false,
+        "customerReviews": 0,
+        "h1s": [
+          "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants"
+        ],
+        "hiddenId": "",
+        "mainSelectFirst": "Select size",
+        "mainSelectValue": "",
+        "sticky": {
+          "top": 900,
+          "bottom": 1000,
+          "h": 100,
+          "w": 1440,
+          "visible": true
+        },
+        "stickyTransform": "matrix(1, 0, 0, 1, 0, 100)",
+        "stickyHasSelect": true,
+        "stickyFirst": "Select size",
+        "stickyBtnText": "Select size",
+        "priceRect": null,
+        "cartRecs": 0,
+        "cartRecsCards": 0,
+        "cartEmpty": false,
+        "footerFonts": [
+          "12px",
+          "11px"
+        ],
+        "hscroll": false,
+        "scrollW": 1440,
+        "clientW": 1440,
+        "brokenImgs": 0,
+        "imgCount": 72,
+        "minFont": 10
+      },
+      "clickInfo": {
+        "clicked": true,
+        "text": "Select size",
+        "disabled": false
+      },
+      "guard": {
+        "hint": "Please select a size.",
+        "url": "/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+        "cartCount": null
+      },
+      "coll": {
+        "url": "https://wardrobeclear.com/collections/all-products",
+        "discountHits": 0,
+        "reviewsDom": 0,
+        "demoOnlyInHtml": false,
+        "customerReviews": 0,
+        "h1s": [
+          "All Products"
+        ],
+        "hiddenId": "67879905067241",
+        "mainSelectFirst": null,
+        "mainSelectValue": null,
+        "sticky": null,
+        "stickyTransform": null,
+        "stickyHasSelect": false,
+        "stickyFirst": null,
+        "stickyBtnText": null,
+        "priceRect": null,
+        "cartRecs": 0,
+        "cartRecsCards": 0,
+        "cartEmpty": false,
+        "footerFonts": [
+          "12px",
+          "11px"
+        ],
+        "hscroll": false,
+        "scrollW": 1440,
+        "clientW": 1440,
+        "brokenImgs": 0,
+        "imgCount": 77,
+        "minFont": 10
+      },
+      "cartEmpty": {
+        "url": "https://wardrobeclear.com/cart",
+        "discountHits": 0,
+        "reviewsDom": 0,
+        "demoOnlyInHtml": false,
+        "customerReviews": 0,
+        "h1s": [
+          "Shopping Cart"
+        ],
+        "hiddenId": null,
+        "mainSelectFirst": null,
+        "mainSelectValue": null,
+        "sticky": null,
+        "stickyTransform": null,
+        "stickyHasSelect": false,
+        "stickyFirst": null,
+        "stickyBtnText": null,
+        "priceRect": null,
+        "cartRecs": 0,
+        "cartRecsCards": 0,
+        "cartEmpty": true,
+        "footerFonts": [
+          "12px",
+          "11px"
+        ],
+        "hscroll": false,
+        "scrollW": 1440,
+        "clientW": 1440,
+        "brokenImgs": 0,
+        "imgCount": 9,
+        "minFont": 10
+      },
+      "cartFilled": {
+        "url": "https://wardrobeclear.com/cart",
+        "discountHits": 0,
+        "reviewsDom": 0,
+        "demoOnlyInHtml": false,
+        "customerReviews": 0,
+        "h1s": [
+          "Shopping Cart"
+        ],
+        "hiddenId": null,
+        "mainSelectFirst": null,
+        "mainSelectValue": null,
+        "sticky": null,
+        "stickyTransform": null,
+        "stickyHasSelect": false,
+        "stickyFirst": null,
+        "stickyBtnText": null,
+        "priceRect": null,
+        "cartRecs": 1,
+        "cartRecsCards": 4,
+        "cartEmpty": false,
+        "footerFonts": [
+          "12px",
+          "11px"
+        ],
+        "hscroll": false,
+        "scrollW": 1440,
+        "clientW": 1440,
+        "brokenImgs": 0,
+        "imgCount": 18,
+        "minFont": 10
+      },
+      "errors": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ]
+    },
+    "mobile": {
+      "pdp": {
+        "url": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+        "discountHits": 0,
+        "reviewsDom": 0,
+        "demoOnlyInHtml": false,
+        "customerReviews": 0,
+        "h1s": [
+          "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants"
+        ],
+        "hiddenId": "",
+        "mainSelectFirst": "Select size",
+        "mainSelectValue": "",
+        "sticky": {
+          "top": 660,
+          "bottom": 785,
+          "h": 125,
+          "w": 393,
+          "visible": true
+        },
+        "stickyTransform": "matrix(1, 0, 0, 1, 0, 0)",
+        "stickyHasSelect": true,
+        "stickyFirst": "Select size",
+        "stickyBtnText": "Select size",
+        "priceRect": null,
+        "cartRecs": 0,
+        "cartRecsCards": 0,
+        "cartEmpty": false,
+        "footerFonts": [
+          "12px",
+          "12px"
+        ],
+        "hscroll": false,
+        "scrollW": 393,
+        "clientW": 393,
+        "brokenImgs": 0,
+        "imgCount": 72,
+        "minFont": 10
+      },
+      "clickInfo": {
+        "clicked": true,
+        "text": "Select size",
+        "disabled": false
+      },
+      "guard": {
+        "hint": "Please select a size.",
+        "url": "/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+        "cartCount": null
+      },
+      "coll": {
+        "url": "https://wardrobeclear.com/collections/all-products",
+        "discountHits": 0,
+        "reviewsDom": 0,
+        "demoOnlyInHtml": false,
+        "customerReviews": 0,
+        "h1s": [
+          "All Products"
+        ],
+        "hiddenId": "67879905067241",
+        "mainSelectFirst": null,
+        "mainSelectValue": null,
+        "sticky": null,
+        "stickyTransform": null,
+        "stickyHasSelect": false,
+        "stickyFirst": null,
+        "stickyBtnText": null,
+        "priceRect": null,
+        "cartRecs": 0,
+        "cartRecsCards": 0,
+        "cartEmpty": false,
+        "footerFonts": [
+          "12px",
+          "12px"
+        ],
+        "hscroll": false,
+        "scrollW": 393,
+        "clientW": 393,
+        "brokenImgs": 0,
+        "imgCount": 77,
+        "minFont": 10
+      },
+      "cartEmpty": {
+        "url": "https://wardrobeclear.com/cart",
+        "discountHits": 0,
+        "reviewsDom": 0,
+        "demoOnlyInHtml": false,
+        "customerReviews": 0,
+        "h1s": [
+          "Shopping Cart"
+        ],
+        "hiddenId": null,
+        "mainSelectFirst": null,
+        "mainSelectValue": null,
+        "sticky": null,
+        "stickyTransform": null,
+        "stickyHasSelect": false,
+        "stickyFirst": null,
+        "stickyBtnText": null,
+        "priceRect": null,
+        "cartRecs": 0,
+        "cartRecsCards": 0,
+        "cartEmpty": true,
+        "footerFonts": [
+          "12px",
+          "12px"
+        ],
+        "hscroll": false,
+        "scrollW": 393,
+        "clientW": 393,
+        "brokenImgs": 0,
+        "imgCount": 9,
+        "minFont": 10
+      },
+      "cartFilled": {
+        "url": "https://wardrobeclear.com/cart",
+        "discountHits": 0,
+        "reviewsDom": 0,
+        "demoOnlyInHtml": false,
+        "customerReviews": 0,
+        "h1s": [
+          "Shopping Cart"
+        ],
+        "hiddenId": null,
+        "mainSelectFirst": null,
+        "mainSelectValue": null,
+        "sticky": null,
+        "stickyTransform": null,
+        "stickyHasSelect": false,
+        "stickyFirst": null,
+        "stickyBtnText": null,
+        "priceRect": null,
+        "cartRecs": 1,
+        "cartRecsCards": 4,
+        "cartEmpty": false,
+        "footerFonts": [
+          "12px",
+          "12px"
+        ],
+        "hscroll": false,
+        "scrollW": 393,
+        "clientW": 393,
+        "brokenImgs": 0,
+        "imgCount": 18,
+        "minFont": 10
+      },
+      "errors": []
+    }
+  },
+  "errors": [],
+  "summary": {
+    "discountHits": {
+      "desktop": 0,
+      "mobile": 0
+    },
+    "pickMode": {
+      "hiddenIdDesktop": "",
+      "mainSelectFirst": "Select size",
+      "stickyFirst": "Select size",
+      "stickyBtnText": "Select size"
+    },
+    "sizeGuard": {
+      "desktop": {
+        "hint": "Please select a size.",
+        "url": "/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+        "cartCount": null
+      },
+      "mobile": {
+        "hint": "Please select a size.",
+        "url": "/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+        "cartCount": null
+      }
+    },
+    "mobileFirstScreen": {
+      "stickyTop": 660,
+      "stickyVisible": true,
+      "priceTop": null,
+      "viewportH": 852,
+      "transform": "matrix(1, 0, 0, 1, 0, 0)"
+    },
+    "collectionH1": {
+      "desktop": [
+        "All Products"
+      ],
+      "mobile": [
+        "All Products"
+      ]
+    },
+    "cartRecs": {
+      "empty": {
+        "desktop": 0,
+        "mobile": 0
+      },
+      "filled": {
+        "desktop": [
+          1,
+          4
+        ],
+        "mobile": [
+          1,
+          4
+        ]
+      }
+    },
+    "b6": {
+      "reviewsDom": [
+        0,
+        0
+      ],
+      "demoOnly": [
+        false,
+        false
+      ]
+    },
+    "w20Footer": {
+      "desktop": [
+        "12px",
+        "11px"
+      ],
+      "mobile": [
+        "12px",
+        "12px"
+      ]
+    },
+    "hscroll": {
+      "desktop": [
+        false,
+        false,
+        false
+      ],
+      "mobile": [
+        false,
+        false,
+        false
+      ]
+    },
+    "brokenImgs": {
+      "desktop": [
+        0,
+        0
+      ],
+      "mobile": [
+        0,
+        0
+      ]
+    },
+    "minFont": {
+      "desktop": 10,
+      "mobile": 10
+    },
+    "jsErrors": {
+      "desktop": 1,
+      "mobile": 0,
+      "sampleD": [
+        "console: Failed to load resource: the server responded with a status of 404 ()"
+      ],
+      "sampleM": []
+    }
+  }
+}

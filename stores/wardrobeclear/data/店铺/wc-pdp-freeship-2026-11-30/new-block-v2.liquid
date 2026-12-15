@@ -1,0 +1,121 @@
+<div class="hdt-product-info__item" data-type="custom_liquid">
+  {%- assign wc_threshold = settings.free_shipping_amount | times: 100 | round -%}
+  {%- assign wc_total = cart.items | where: "requires_shipping", true | sum: 'final_line_price' | minus: cart.total_discount -%}
+  {%- assign wc_base = wc_total | at_least: 0 -%}
+  {%- assign wc_remaining = wc_threshold | minus: wc_base -%}
+  {%- assign wc_percent = wc_base | times: 100.0 | divided_by: wc_threshold | at_most: 100 -%}
+  {%- assign wc_unlocked = false -%}
+  {%- if wc_threshold > 0 and wc_base > 0 and wc_remaining <= 0 -%}{%- assign wc_unlocked = true -%}{%- endif -%}
+  <div class="wc-fsb{% if wc_unlocked %} is-done{% endif %}" data-wc-fsb data-threshold="{{ wc_threshold }}" data-currency="{{ cart.currency.iso_code | default: shop.currency }}" data-debug='{"threshold":{{ wc_threshold }},"cartTotal":{{ wc_total }},"discount":{{ cart.total_discount | default: 0 }},"preAdd":0,"base":{{ wc_base }},"remaining":{{ wc_remaining }},"cartItems":{{ cart.item_count | default: 0 }}}'>
+    <div class="wc-fsb__bar" role="progressbar" aria-valuemin="0" aria-valuemax="{{ wc_threshold }}" aria-valuenow="{{ wc_base }}">
+      <span class="wc-fsb__fill" style="width: {{ wc_percent }}%"></span>
+    </div>
+    <p class="wc-fsb__msg" data-wc-fsb-msg>{% if wc_unlocked %}🎉 You've unlocked free shipping!{% elsif wc_remaining > 0 %}You're {{ wc_remaining | money }} away from free shipping.{% else %}You're {{ wc_threshold | money }} away from free shipping.{% endif %}</p>
+  </div>
+  <style>
+    .wc-fsb { margin: 12px 0 16px; }
+    .wc-fsb__bar { width: 100%; height: 6px; border-radius: 3px; background: #f2f2f2; overflow: hidden; }
+    .wc-fsb__fill { display: block; height: 100%; border-radius: 3px; background: #db1215; transition: width .35s ease; }
+    .wc-fsb__msg { margin: 8px 0 0; font-family: inherit; font-size: 13px; line-height: 1.4; color: #111111; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  </style>
+  <script>
+  (function () {
+    var root = document.currentScript && document.currentScript.parentElement ? document.currentScript.parentElement.querySelector('[data-wc-fsb]') : document.querySelector('[data-wc-fsb]');
+    if (!root || root.getAttribute('data-ready') === '1') return;
+    root.setAttribute('data-ready', '1');
+    var threshold = parseInt(root.getAttribute('data-threshold'), 10);
+    var currency = root.getAttribute('data-currency') || 'USD';
+    var bar = root.querySelector('.wc-fsb__bar');
+    var fill = root.querySelector('.wc-fsb__fill');
+    var msg = root.querySelector('[data-wc-fsb-msg]');
+    var variants = null;
+
+    function fmt(cents) {
+      try {
+        return new Intl.NumberFormat(document.documentElement.lang || 'en', { style: 'currency', currency: currency }).format(cents / 100);
+      } catch (e) {
+        return '$' + (cents / 100).toFixed(2);
+      }
+    }
+    function handle() {
+      var m = location.pathname.match(/\/products\/([^\/?#]+)/);
+      return m ? m[1] : null;
+    }
+    function loadVariants() {
+      if (variants) return Promise.resolve(variants);
+      var h = handle();
+      if (!h) return Promise.resolve(null);
+      return fetch('/products/' + h + '.js', { credentials: 'same-origin' })
+        .then(function (r) { return r.json(); })
+        .then(function (p) { variants = p.variants || []; return variants; })
+        .catch(function () { return null; });
+    }
+    function selectedId() {
+      var el = document.querySelector('form[action*="/cart/add"] [name="id"], .hdt-product-form [name="id"], input[name="id"]');
+      return el ? parseInt(el.value, 10) : null;
+    }
+    function pageQty() {
+      var q = document.querySelector('form[action*="/cart/add"] [name="quantity"], .hdt-product-form [name="quantity"]');
+      var n = q ? parseInt(q.value, 10) : 1;
+      return n > 0 ? n : 1;
+    }
+    /* 只按真实购物车算：购物车合计（只计需发货行）− 折扣。preAdd 仅记录，不参与判定 */
+    function compute(cart) {
+      var cartTotal = 0;
+      var items = cart && cart.items ? cart.items : [];
+      for (var i = 0; i < items.length; i++) { if (items[i].requires_shipping) cartTotal += items[i].final_line_price; }
+      var discount = cart && cart.total_discount ? cart.total_discount : 0;
+      var preAdd = 0;
+      var vid = selectedId();
+      if (vid && variants) {
+        var inCart = items.some(function (it) { return it.variant_id === vid; });
+        for (var j = 0; j < variants.length; j++) {
+          if (variants[j].id === vid) { if (!inCart) preAdd = variants[j].price * pageQty(); break; }
+        }
+      }
+      return { threshold: threshold, cartTotal: cartTotal, discount: discount, preAdd: preAdd, base: Math.max(0, cartTotal - discount), cartItems: items.length };
+    }
+    function render(d) {
+      var rem = null;
+      /* 保护分支：阈值无效或 base 非数字 → 一律停留在「还差」状态，不显示已解锁 */
+      if (isFinite(d.threshold) && d.threshold > 0 && isFinite(d.base)) rem = d.threshold - d.base;
+      var unlocked = rem !== null && d.base > 0 && rem <= 0;
+      var pct = (rem !== null) ? Math.min(100, Math.max(0, (d.base / d.threshold) * 100)) : 0;
+      fill.style.width = pct.toFixed(2) + '%';
+      bar.setAttribute('aria-valuenow', d.base);
+      if (unlocked) {
+        msg.textContent = "🎉 You've unlocked free shipping!";
+        root.classList.add('is-done');
+      } else {
+        var away = (rem !== null && rem > 0) ? rem : d.threshold;
+        msg.textContent = "You're " + fmt(away) + ' away from free shipping.';
+        root.classList.remove('is-done');
+      }
+      d.remaining = (rem === null ? null : rem);
+      root.setAttribute('data-debug', JSON.stringify(d));
+    }
+    function refresh(cart) { if (!cart) return; render(compute(cart)); }
+    function fetchCart() {
+      return fetch('/cart.js', { credentials: 'same-origin' })
+        .then(function (r) { return r.json(); })
+        .then(refresh)
+        .catch(function () {});
+    }
+    document.addEventListener('cart:change', function (e) {
+      var c = e && e.detail && e.detail.cart;
+      if (c && c.items) { refresh(c); } else { fetchCart(); }
+    });
+    var timer;
+    function soon() { clearTimeout(timer); timer = setTimeout(fetchCart, 150); }
+    document.addEventListener('change', function (e) {
+      var n = e.target && e.target.name;
+      if (n === 'id' || n === 'quantity') soon();
+    }, true);
+    document.addEventListener('input', function (e) {
+      if (e.target && e.target.name === 'quantity') soon();
+    }, true);
+    document.addEventListener('variant:change', function () { loadVariants().then(fetchCart); });
+    loadVariants().then(fetchCart);
+  })();
+  </script>
+</div>

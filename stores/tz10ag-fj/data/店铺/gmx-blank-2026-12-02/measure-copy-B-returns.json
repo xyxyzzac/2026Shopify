@@ -1,0 +1,76 @@
+{
+ "url": "https://glomyx.com/products/brightmas-smart-balcony-lights?preview_theme_id=189225238616&variant=68123671887960&v=1796157395618",
+ "measure": {
+  "docH": 14013,
+  "leftBottom": 936,
+  "leftColBottom": 1140,
+  "extra": {
+   "t": 952,
+   "h": 29,
+   "text": "30-day returns"
+  },
+  "retLeft": true,
+  "retRight": false,
+  "trustLeft": null,
+  "trustRight": true,
+  "rightBottom": 1130,
+  "diff": -10,
+  "diffMedia": 194,
+  "mb": {
+   "title": "10px",
+   "buy": "10px",
+   "bundle": "10px",
+   "trust": "10px"
+  },
+  "gaps": [
+   {
+    "from": "Smart Pixel Curt",
+    "to": "€29,99 €99,00",
+    "gap": 10
+   },
+   {
+    "from": "€29,99 €99,00",
+    "to": "Free shipping — ",
+    "gap": 16
+   },
+   {
+    "from": "Free shipping — ",
+    "to": "Length: 1 Metres",
+    "gap": 2
+   },
+   {
+    "from": "Length: 1 Metres",
+    "to": "Quantity Decreas",
+    "gap": 30
+   },
+   {
+    "from": "Quantity Decreas",
+    "to": "Only 7 left in s",
+    "gap": 30
+   },
+   {
+    "from": "Only 7 left in s",
+    "to": "Add to cart BUY ",
+    "gap": 14
+   },
+   {
+    "from": "Add to cart BUY ",
+    "to": "2Pack-30%Off: Ch",
+    "gap": 10
+   },
+   {
+    "from": "2Pack-30%Off: Ch",
+    "to": "⏱ Ships within 4",
+    "gap": 10
+   }
+  ],
+  "payBtn": {
+   "exists": true,
+   "h": 54,
+   "btnH": 104
+  },
+  "mediaCount": 7
+ },
+ "docH2": 14013,
+ "docH3": 14013
+}

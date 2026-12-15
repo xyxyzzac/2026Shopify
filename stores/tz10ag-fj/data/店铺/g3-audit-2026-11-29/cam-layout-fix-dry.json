@@ -1,0 +1,151 @@
+{
+  "item": "cam-layout-fix",
+  "mode": "dry",
+  "generatedAt": "2026-11-29T16:04:33.437Z",
+  "file": "templates/product.1to1-cam.json",
+  "before": {
+    "apiSize": "17390",
+    "chars": 17388,
+    "sha1_16": "5f0d1198141143cd",
+    "priceChars": 2382,
+    "trustChars": 6935
+  },
+  "after": {
+    "chars": 18323,
+    "expectedDelta": 935,
+    "sha1_16": "4a7208bf4ebe9071",
+    "priceChars": 3279,
+    "trustChars": 6969
+  },
+  "sizeOk": true,
+  "checks": [
+    {
+      "label": "price div",
+      "found": 1,
+      "expect": 1
+    },
+    {
+      "label": "gmx-now",
+      "found": 1,
+      "expect": 1
+    },
+    {
+      "label": "gmx-was",
+      "found": 1,
+      "expect": 1
+    },
+    {
+      "label": "shipnote margin",
+      "found": 1,
+      "expect": 1
+    },
+    {
+      "label": "dup guard",
+      "found": 1,
+      "expect": 1
+    },
+    {
+      "label": "trust ul",
+      "found": 1,
+      "expect": 1
+    },
+    {
+      "label": "trust li x3",
+      "found": 3,
+      "expect": 3
+    },
+    {
+      "label": "trust svg x3",
+      "found": 3,
+      "expect": 3
+    }
+  ],
+  "structureSame": true,
+  "structuralDiffs": [],
+  "css": {
+    "before": [
+      {
+        "label": "price div",
+        "text": "<div class=\"gmx-price\" style=\"display:flex;align-items:baseline;gap:12px;margin:8px 0 16px\">"
+      },
+      {
+        "label": "gmx-now",
+        "text": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">"
+      },
+      {
+        "label": "gmx-was",
+        "text": "<span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through"
+      },
+      {
+        "label": "shipnote margin",
+        "text": "style=\"font-size:13px;color:#1a1a1a;margin:-4px 0 14px\""
+      },
+      {
+        "label": "dup guard",
+        "text": "      else { w.style.display = 'none'; }\n    }"
+      },
+      {
+        "label": "trust ul",
+        "text": "<ul class=\"product-detail__sell-info product-detail__sell-info--vertical gmx-sellinfo\" style=\"list-style:none;margin:14px 0 18px;padding:0;display:grid;gap:12px\">"
+      },
+      {
+        "label": "trust li x3",
+        "text": "class=\"sell-info text-center\" style=\"display:flex;align-items:center;justify-content:center;gap:10px;text-align:center\""
+      },
+      {
+        "label": "trust svg x3",
+        "text": "style=\"width:22px;height:22px;flex:0 0 auto\""
+      }
+    ],
+    "after": [
+      {
+        "label": "price div",
+        "text": "<div class=\"gmx-price\" style=\"display:flex!important;flex-wrap:wrap!important;align-items:baseline!important;column-gap:10px!important;row-gap:4px!important;margin:8px 0 16px!important;width:100%!important;min-width:0!important\">"
+      },
+      {
+        "label": "gmx-now",
+        "text": "<span class=\"gmx-now\" style=\"display:inline-block!important;position:static!important;float:none!important;margin:0!important;padding:0!important;transform:none!important;letter-spacing:0!important;white-space:nowrap!important;flex:0 0 auto!important;max-width:100%!important;font-size:26px;font-weight:700;color:#141414\">"
+      },
+      {
+        "label": "gmx-was",
+        "text": "<span class=\"gmx-was\" style=\"display:inline-block!important;position:static!important;float:none!important;margin:0!important;padding:0!important;transform:none!important;letter-spacing:0!important;white-space:nowrap!important;flex:0 0 auto!important;max-width:100%!important;font-size:18px;color:#9a9a9a;text-decoration:line-through"
+      },
+      {
+        "label": "shipnote margin",
+        "text": "style=\"font-size:13px;color:#1a1a1a;margin:2px 0 12px\""
+      },
+      {
+        "label": "dup guard",
+        "text": "      else { w.style.display = 'none'; }\n      var prices = document.querySelectorAll('.gmx-price');\n      for (var pi = 1; pi < prices.length; pi++) prices[pi].style.display = 'none';\n      var infos = document.querySelectorAll('.gmx-sellinfo');\n      for (var ii = 1; ii < infos.length; ii++) infos[ii].style.display = 'none';\n    }"
+      },
+      {
+        "label": "trust ul",
+        "text": "<ul class=\"product-detail__sell-info product-detail__sell-info--vertical gmx-sellinfo\" style=\"list-style:none;margin:12px 0 16px;padding:0;display:grid;row-gap:14px;justify-items:start;text-align:left\">"
+      },
+      {
+        "label": "trust li x3",
+        "text": "class=\"sell-info\" style=\"display:flex;align-items:center;justify-content:flex-start;gap:8px;text-align:left;margin:0\""
+      },
+      {
+        "label": "trust svg x3",
+        "text": "style=\"width:20px;height:20px;flex:0 0 auto\""
+      }
+    ]
+  },
+  "guards": {
+    "wasStatic": true,
+    "noAbsPos": true,
+    "noNegMargin": true,
+    "noTransform": true,
+    "noNegLetterSpacing": true,
+    "nowNowrap": true,
+    "wasNowrap": true,
+    "flexWrap": true,
+    "trustLeft": true,
+    "trustRowGap14": true,
+    "icon20": 3,
+    "iconGap8": 3,
+    "liCount": 3,
+    "emojiLeft": 0
+  }
+}

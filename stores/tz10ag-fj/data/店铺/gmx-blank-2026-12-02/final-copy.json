@@ -1,0 +1,289 @@
+{
+ "sections": {
+  "main-product": {
+   "type": "main-product",
+   "blocks": {
+    "group_product_rjwCiM": {
+     "type": "_group-product",
+     "settings": {},
+     "blocks": {
+      "product_title_JjxmKw": {
+       "type": "_product-title",
+       "settings": {
+        "hdt_pr_title_size": "h5"
+       },
+       "blocks": {}
+      },
+      "product_variant_picker_RJxUVf": {
+       "type": "_product-variant-picker",
+       "settings": {
+        "enable_historystate": true,
+        "color_picker_type": "image",
+        "color_size": "small",
+        "picker_type": "block",
+        "size_chart_source": "page",
+        "size_chart_page": "size-chart",
+        "title": "Variant picker"
+       },
+       "blocks": {}
+      },
+      "quantity_selector_6zJAfX": {
+       "type": "_quantity-selector",
+       "settings": {},
+       "blocks": {}
+      },
+      "product_buy_button_9gRLMx": {
+       "type": "_product-buy-button",
+       "settings": {
+        "show_dynamic_checkout": true,
+        "show_gift_card_recipient": false,
+        "show_wishlist": false,
+        "show_compare": false,
+        "show_price_variant": false
+       },
+       "blocks": {}
+      },
+      "custom_liquid_trustRows": {
+       "type": "_custom-liquid",
+       "settings": {
+        "liquid": "<div class=\"gmx-trust\" style=\"display:grid;gap:12px;margin-top:16px\">\n  <div style=\"display:flex;align-items:center;gap:12px;font-size:14px\"><span style=\"font-size:17px\">&#9201;</span><b>Ships within 48 hours</b></div>\n  <div style=\"display:flex;align-items:center;gap:12px;font-size:14px\"><span style=\"font-size:17px\">&#127760;</span><b>Worldwide delivery</b></div>\n  <div style=\"display:flex;align-items:center;gap:12px;font-size:14px\"><span style=\"font-size:17px\">&#128274;</span><b>Secure payments</b></div>\n</div>"
+       }
+      },
+      "custom_liquid_priceLine": {
+       "type": "_custom-liquid",
+       "settings": {
+        "liquid": "<style>[data-type=\"_product-price\"]{display:none!important}.gmx-price,.gmx-now,.gmx-now *{color:#141414!important}</style>\n{%- liquid\n  assign v = product.selected_or_first_available_variant\n  assign was = v.compare_at_price\n  if was == blank or was <= v.price\n    assign mf = v.metafields.custom.compare_at_price.value\n    if mf != blank\n      assign was = mf | times: 100 | round\n    endif\n  endif\n-%}\n<div class=\"gmx-price\" style=\"display:flex;align-items:baseline;gap:12px;margin:8px 0 16px;white-space:nowrap\">\n  <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">{{ v.price | money }}</span>\n  <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through{% unless was > v.price %};display:none{% endunless %}\">{% if was > v.price %}{{ was | money }}{% endif %}</span>\n</div>\n<div style=\"font-size:13px;line-height:1.5;color:#242833;margin:0 0 2px\">Free shipping — this order qualifies</div>\n<script>\n(function(){\n  var MAP = {\n  {%- for xv in product.variants -%}\n    {%- assign xw = xv.compare_at_price -%}\n    {%- if xw == blank or xw <= xv.price -%}\n      {%- assign xmf = xv.metafields.custom.compare_at_price.value -%}\n      {%- if xmf != blank -%}{%- assign xw = xmf | times: 100 | round -%}{%- endif -%}\n    {%- endif -%}\n    \"{{ xv.id }}\": [{{ xv.price }}, {% if xw > xv.price %}{{ xw }}{% else %}0{% endif %}]{% unless forloop.last %},{% endunless %}\n  {%- endfor -%}\n  };\n  function f(c){ return '\\u20ac' + (c/100).toFixed(2).replace('.', ','); }\n  function upd(){\n    var el = document.querySelector('.gmx-price');\n    if (!el) return;\n    var vid = new URLSearchParams(location.search).get('variant');\n    var cur = MAP[vid] || MAP[\"{{ v.id }}\"] || null;\n    if (!cur) return;\n    var n = el.querySelector('.gmx-now'), w = el.querySelector('.gmx-was');\n    if (n) { n.textContent = f(cur[0]); }\n    if (!w) return;\n    if (cur[1] && cur[1] > cur[0]) { w.textContent = f(cur[1]); w.style.display = ''; }\n    else { w.style.display = 'none'; w.textContent = ''; }\n  }\n  upd();\n  document.addEventListener('change', upd, true);\n  document.addEventListener('click', function(){ setTimeout(upd, 400); }, true);\n  setInterval(upd, 900);\n})();\n</script>"
+       }
+      },
+      "custom_liquid_returnsBadge": {
+       "type": "_custom-liquid",
+       "settings": {
+        "liquid": "<div style=\"margin:10px 0 2px\"><span style=\"display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;line-height:1;color:#1d6b3f;background:#eef8f1;border:1px solid #cfe9d8;border-radius:999px;padding:7px 12px\">30-day returns</span></div>"
+       }
+      },
+      "custom_liquid_stockline": {
+       "type": "_custom-liquid",
+       "settings": {
+        "liquid": "<div class=\"gmx-stockline\" style=\"display:flex;align-items:center;gap:8px;font-size:13px;line-height:1.4;color:#242833;margin:2px 0 14px\">\n  <svg aria-hidden=\"true\" focusable=\"false\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\"><path d=\"M3 7.5 12 3l9 4.5v9L12 21l-9-4.5v-9Z\" stroke=\"#242833\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/><path d=\"M3 7.5 12 12l9-4.5M12 12v9\" stroke=\"#242833\" stroke-width=\"1.4\" stroke-linejoin=\"round\"/></svg>\n  <div><span>Only</span> <span class=\"gmx-stock-num\" style=\"font-weight:700\">7</span> <span>left in stock</span></div>\n</div>"
+       },
+       "blocks": {}
+      },
+      "custom_liquid_bundle": {
+       "type": "_custom-liquid",
+       "settings": {
+        "liquid": "<style>\n.gmx-bundle{margin:18px 0 6px;border-top:1px solid #ddd;padding-top:16px}\n.gmx-bundle h2.gmx-bundle-title{font-size:26px;font-weight:400;line-height:1.2;margin:0 0 4px;color:#29252c}\n.gmx-bundle-hint{font-size:12px;line-height:1.4;color:#6d6d6d;margin:0 0 10px}\n.gmx-bundle-item{margin:5px 0;display:grid;grid-template-columns:56px 1fr auto;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid #eee}\n.gmx-bundle-item img{width:56px;height:56px;object-fit:cover;border-radius:6px;background:#f8f8f8}\n.gmx-bundle-name{font-size:13px;line-height:1.35;color:#29252c;margin:0 0 6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}\n.gmx-bundle-opts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;max-width:280px}\n.gmx-opt{height:28px;padding:4px 6px;border:1px solid #cfcfcf;border-radius:4px;background:#fff;color:#29252c;font-size:12px;font-weight:400;line-height:1.5;white-space:nowrap;cursor:pointer;font-family:inherit}\n.gmx-opt:hover{border-color:#141414}\n.gmx-opt.is-on{background:#141414;border-color:#141414;color:#fff}\n.gmx-bundle-price{display:flex;align-items:center;justify-content:flex-end;font-size:18px;font-weight:300;line-height:1.6;color:#29252c;white-space:nowrap}\n.gmx-bundle-price .p-now{font-size:18px;font-weight:300;line-height:1.6;margin-right:6px}\n.gmx-bundle-price .p-was{font-size:12px;font-style:normal;font-weight:300;line-height:1.6;text-decoration:line-through;color:rgba(41,37,44,.6);white-space:nowrap}\n.gmx-bundle-total{margin:8px 0;display:flex;justify-content:space-between;align-items:center;gap:10px;background:rgba(41,37,44,.03);border-radius:6px;padding:12px 14px;margin:12px 0}\n.gmx-bundle-total .t-label{font-size:18px;font-weight:500;color:#29252c}\n.gmx-bundle-total .t-label s{font-weight:400;color:rgba(41,37,44,.6);margin-left:8px}\n.gmx-bundle-total .t-save{font-size:18px;font-weight:500;color:#ee4700;white-space:nowrap}\n.gmx-bundle-btn{display:block;width:100%;height:46px;border:0;border-radius:4px;background:#000;color:#fff;font-size:15px;font-weight:600;cursor:pointer}\n.gmx-bundle-btn[disabled]{opacity:.55;cursor:not-allowed}\n.gmx-bundle-msg{font-size:12px;color:#1d6b3f;margin-top:8px;min-height:16px}\n.gmx-bundle-msg:empty{display:none;min-height:0;margin-top:0}\n.hdt-product__media .hdt-ratio,.hdt-product__media-item .hdt-ratio{background:#f4f4f5}\n@media (max-width:749px){.gmx-bundle-item{grid-template-columns:48px 1fr}.gmx-bundle-price{grid-column:2;justify-content:flex-start;margin-top:6px}.gmx-bundle-item img{width:48px;height:48px}.gmx-bundle-opts{max-width:none}.gmx-bundle h2.gmx-bundle-title{font-size:18px!important}.gmx-bundle-price{font-size:16px}.gmx-bundle-price .p-now{font-size:16px}.gmx-bundle-total .t-label,.gmx-bundle-total .t-save{font-size:16px}}\n</style>\n<div class=\"gmx-bundle\" id=\"gmx-bundle\" data-handle=\"{{ product.handle }}\">\n{%- liquid\n  assign gmx_v = product.variants.first\n  assign gmx_disc = gmx_v.price | times: 30 | divided_by: 100\n  assign gmx_dp = gmx_v.price | minus: gmx_disc\n  assign gmx_was = gmx_v.price\n  assign gmx_total = gmx_dp | times: 2\n  assign gmx_total_was = gmx_was | times: 2\n  assign gmx_save = gmx_total_was | minus: gmx_total\n-%}\n\n  <h2 class=\"gmx-bundle-title\">2Pack-30%Off:</h2>\n  <p class=\"gmx-bundle-hint\">Choose a length for each item:</p>\n  <div class=\"gmx-bundle-item\" data-idx=\"0\">\n    <img src=\"{{ product.featured_image | image_url: width: 160 }}\" alt=\"{{ product.title | escape }}\" loading=\"lazy\">\n    <div>\n      <p class=\"gmx-bundle-name\">{{ product.title }}</p>\n      <div class=\"gmx-bundle-opts\" role=\"radiogroup\" aria-label=\"Length for item 1\">\n        {%- for v in product.variants -%}\n          <button type=\"button\" class=\"gmx-opt{% if forloop.first %} is-on{% endif %}\" role=\"radio\" aria-checked=\"{% if forloop.first %}true{% else %}false{% endif %}\" data-id=\"{{ v.id }}\" data-price=\"{{ v.price }}\" data-was=\"{{ v.price }}\" title=\"{{ v.title }}\">{{ v.title | replace: ' Metres', 'm' }}</button>\n        {%- endfor -%}\n      </div>\n    </div>\n    <div class=\"gmx-bundle-price\"><span class=\"p-now\">{{ gmx_dp | money }}</span>{% if gmx_was %}<s class=\"p-was\">{{ gmx_was | money }}</s>{% endif %}</div>\n  </div>\n  <div class=\"gmx-bundle-item\" data-idx=\"1\">\n    <img src=\"{{ product.featured_image | image_url: width: 160 }}\" alt=\"{{ product.title | escape }}\" loading=\"lazy\">\n    <div>\n      <p class=\"gmx-bundle-name\">{{ product.title }}</p>\n      <div class=\"gmx-bundle-opts\" role=\"radiogroup\" aria-label=\"Length for item 2\">\n        {%- for v in product.variants -%}\n          <button type=\"button\" class=\"gmx-opt{% if forloop.first %} is-on{% endif %}\" role=\"radio\" aria-checked=\"{% if forloop.first %}true{% else %}false{% endif %}\" data-id=\"{{ v.id }}\" data-price=\"{{ v.price }}\" data-was=\"{{ v.price }}\" title=\"{{ v.title }}\">{{ v.title | replace: ' Metres', 'm' }}</button>\n        {%- endfor -%}\n      </div>\n    </div>\n    <div class=\"gmx-bundle-price\"><span class=\"p-now\">{{ gmx_dp | money }}</span>{% if gmx_was %}<s class=\"p-was\">{{ gmx_was | money }}</s>{% endif %}</div>\n  </div>\n  <div class=\"gmx-bundle-total\">\n    <div class=\"t-label\">Total: <span class=\"gmx-total\">{{ gmx_total | money }}</span>{% if gmx_was %}<s class=\"gmx-total-was\">{{ gmx_total_was | money }}</s>{% endif %}</div>\n    <div class=\"t-save\">{% if gmx_was %}Save <span class=\"gmx-total-save\">{{ gmx_save | money }}</span>{% endif %}</div>\n  </div>\n  <button type=\"button\" class=\"gmx-bundle-btn\" id=\"gmx-buy-together\">Buy Together</button>\n  <div class=\"gmx-bundle-msg\" id=\"gmx-bundle-msg\" role=\"status\"></div>\n</div>\n<script>\n(function(){\n  var DISCOUNT = 0.7;\n  var root = document.getElementById('gmx-bundle');\n  if(!root) return;\n  function f(c){ return '\\u20ac' + (c/100).toFixed(2).replace('.',',') ; }\n  function rows(){ return [].slice.call(root.querySelectorAll('.gmx-bundle-item')); }\n  function picked(row){ return row.querySelector('.gmx-opt.is-on') || row.querySelector('.gmx-opt'); }\n  function calc(){\n    var was = 0, grand = 0;\n    rows().forEach(function(row){\n      var b = picked(row);\n      if(!b) return;\n      var p = parseFloat(b.getAttribute('data-price'));\n      // match Shopify's own rounding: the discount amount is floored to the cent,\n      // so the charged line price is p - floor(p * (1 - DISCOUNT)).\n      var dp = p - Math.floor(p * (1 - DISCOUNT));\n      row.querySelector('.p-now').textContent = f(dp);\n      var wEl = row.querySelector('.p-was');\n      var wRaw = parseFloat(b.getAttribute('data-was')) || p;\n      if (wEl) { wEl.textContent = f(wRaw); }\n      was += p;\n      grand += dp;\n    });\n    grand = Math.round(grand);\n    root.querySelector('.gmx-total').textContent = f(grand);\n    root.querySelector('.gmx-total-was').textContent = f(was);\n    root.querySelector('.gmx-total-save').textContent = f(Math.round((was - grand) * 100) / 100);\n  }\n  root.addEventListener('click', function(e){\n    var b = e.target.closest ? e.target.closest('.gmx-opt') : null;\n    if(!b) return;\n    var row = b.closest('.gmx-bundle-item');\n    if(!row) return;\n    [].slice.call(row.querySelectorAll('.gmx-opt')).forEach(function(x){ x.classList.remove('is-on'); x.setAttribute('aria-checked','false'); });\n    b.classList.add('is-on'); b.setAttribute('aria-checked','true');\n    calc();\n  });\n  calc();\n  var btn = document.getElementById('gmx-buy-together');\n  btn.addEventListener('click', function(){\n    var items = rows().map(function(row){\n      var b = picked(row);\n      return { id: parseInt(b.getAttribute('data-id'), 10), quantity: 1 };\n    });\n    btn.disabled = true;\n    var msg = document.getElementById('gmx-bundle-msg');\n    msg.textContent = '';\n    fetch('/cart/add.js', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ items: items }) })\n      .then(function(r){ return r.json(); })\n      .then(function(d){\n        if (d && d.status) { msg.style.color = '#b3261e'; msg.textContent = d.description || 'Could not add to cart.'; btn.disabled = false; return; }\n        window.location.href = '/cart';\n      })\n      .catch(function(){ msg.style.color = '#b3261e'; msg.textContent = 'Could not add to cart.'; btn.disabled = false; });\n  });\n})();\n</script>\n"
+       },
+       "blocks": {}
+      }
+     },
+     "block_order": [
+      "product_title_JjxmKw",
+      "custom_liquid_priceLine",
+      "product_variant_picker_RJxUVf",
+      "quantity_selector_6zJAfX",
+      "custom_liquid_stockline",
+      "product_buy_button_9gRLMx",
+      "custom_liquid_bundle",
+      "custom_liquid_trustRows",
+      "custom_liquid_returnsBadge"
+     ]
+    },
+    "main-product": {
+     "type": "_product-medias",
+     "static": true,
+     "settings": {
+      "display_by_block": true,
+      "color_scheme": "scheme-2",
+      "desktop_media_layout": "thumbnail_bottom",
+      "media_size": "medium",
+      "mobile_media_layout": "thumbnails",
+      "enable_thumb_efect": true,
+      "show_first_media": false,
+      "use_select_varaint_change_media": true,
+      "enable_media_autoplay": false,
+      "enable_video_looping": false,
+      "image_ratio": "portrait",
+      "image_size": true,
+      "image_zoom": "no",
+      "image_zoom_type": "external",
+      "zoom_level": 2,
+      "max_zoom_lightbox": 3,
+      "navUI": true,
+      "nav_des": "default",
+      "nav_shape": "rounded"
+     },
+     "blocks": {}
+    }
+   },
+   "block_order": [
+    "group_product_rjwCiM"
+   ],
+   "settings": {
+    "sticky_atc": true,
+    "product_list_fbt": [],
+    "fbt_color_scheme": "",
+    "color_scheme": "",
+    "full_width": false,
+    "padding_top": 0,
+    "padding_bottom": 100,
+    "padding_rate": 50
+   }
+  },
+  "sidebar": {
+   "type": "sidebar-product",
+   "disabled": true,
+   "settings": {
+    "color_scheme": "",
+    "space": 50
+   }
+  },
+  "balcony-hero": {
+   "type": "custom-liquid",
+   "settings": {
+    "section_fullwidth": false,
+    "custom_liquid": "\n<style>\n#kb{--kb-ink:#141414;--kb-mute:#6d6d6d;--kb-line:#ececec;--kb-red:#db1215;--kb-wrap:1200px;color:var(--kb-ink);font-family:inherit}\n#kb *{box-sizing:border-box;min-width:0}\n#kb .kb-sec{padding:28px 0;max-width:var(--kb-wrap);margin:0 auto}\n#kb .kb-sec.kb-full{max-width:none;padding-left:0;padding-right:0}\n#kb .kb-eye{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--kb-red);font-weight:700;margin:0 0 10px}\n#kb h2.kb-h{font-size:38px;line-height:1.15;letter-spacing:-.5px;margin:0 0 14px;font-weight:700}\n#kb h3.kb-h3{font-size:20px;line-height:1.3;margin:0 0 8px;font-weight:700}\n#kb p.kb-p{font-size:17px;line-height:1.7;margin:0 0 1em;color:#2b2b2b}\n#kb .kb-sub{font-size:15px;color:var(--kb-mute);margin:0 0 18px}\n#kb .kb-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;background:var(--kb-red);color:#fff;border-radius:6px;font-weight:700;font-size:16px;text-decoration:none}\n#kb .kb-img{display:block;width:100%;max-width:900px;margin:0 auto;height:auto;border-radius:10px}\n#kb .kb-grid{display:grid;gap:24px}\n#kb .kb-g2{grid-template-columns:1fr 1fr}\n#kb .kb-g3{grid-template-columns:repeat(3,1fr)}\n#kb .kb-g4{grid-template-columns:repeat(4,1fr)}\n#kb .kb-card{border:1px solid var(--kb-line);border-radius:12px;padding:24px;background:#fff}\n#kb .kb-emoji{font-size:24px;line-height:1;margin-bottom:10px}\n#kb .kb-label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--kb-red);font-weight:700}\n#kb .kb-step{color:var(--kb-mute);font-size:13px}\n#kb .kb-checks{list-style:none;padding:0;margin:14px 0 0}\n#kb .kb-checks li{font-size:17px;line-height:1.6;margin:0 0 10px;padding-left:26px;position:relative}\n#kb .kb-checks li:before{content:\"\\2713\";position:absolute;left:0;top:0;color:var(--kb-red);font-weight:700}\n#kb .kb-pill{display:inline-block;font-size:14px;background:#fff4f4;color:#8d1113;border:1px solid #f3dede;border-radius:999px;padding:8px 14px;margin:0 0 18px}\n#kb .kb-cta{background:#141414;color:#fff;border-radius:14px;padding:40px 32px;text-align:center}\n#kb .kb-cta h2.kb-h{color:#fff;font-size:36px;margin-bottom:10px}\n#kb .kb-cta p{color:#d8d8d8;font-size:17px;margin:0 0 22px}\n#kb .kb-table{width:100%;border-collapse:collapse;font-size:16px}\n#kb .kb-table th,#kb .kb-table td{padding:13px 12px;border-bottom:1px solid var(--kb-line);text-align:left}\n#kb .kb-table th:nth-child(2),#kb .kb-table td:nth-child(2),#kb .kb-table th:nth-child(3),#kb .kb-table td:nth-child(3){text-align:center;width:150px}\n#kb .kb-table thead th{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--kb-mute)}\n#kb .kb-note{font-size:13px;color:var(--kb-mute);margin-top:10px}\n#kb .kb-rev{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}\n#kb .kb-rev .kb-card{padding:22px}\n#kb .kb-stars{color:#f0a03c;font-size:15px;letter-spacing:2px;margin-bottom:10px}\n#kb .kb-quote{font-size:16px;line-height:1.65;margin:0 0 14px;color:#2b2b2b}\n#kb .kb-name{font-size:13px;color:var(--kb-mute)}\n#kb .kb-ba{position:relative;overflow:hidden;border-radius:12px;aspect-ratio:16/9}\n#kb .kb-ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}\n#kb .kb-ba .kb-after{clip-path:inset(0 0 0 var(--kb-cut,50%))}\n#kb .kb-ba input{position:absolute;left:0;right:0;bottom:14px;width:70%;margin:0 auto;display:block;z-index:3}\n#kb .kb-ba .kb-tag{position:absolute;top:12px;font-size:11px;letter-spacing:.12em;background:rgba(0,0,0,.65);color:#fff;padding:5px 9px;border-radius:4px;z-index:2}\n#kb .kb-ba .kb-tag.b{left:12px}\n#kb .kb-ba .kb-tag.a{right:12px}\n@media screen and (max-width:749px){\n  #kb .kb-sec{padding:24px 16px}\n  #kb h2.kb-h{font-size:26px}\n  #kb .kb-g2,#kb .kb-g3,#kb .kb-g4,#kb .kb-rev{grid-template-columns:1fr}\n  #kb .kb-table th,#kb .kb-table td{font-size:13px;padding:10px 6px;white-space:normal}\n}\n\n/* OPS-1201: the theme adds 56px margin-top to every section; the source page has none of it.\n   With 12 replica sections that is ~672px of pure white. */\n[id*=\"__balcony-\"]{margin-top:0!important}\n.hdt-section + .hdt-section{margin-top:0!important}\n</style>\n<div id=\"kb\">\n<section class=\"kb-sec\">\n  <p class=\"kb-eye\">THE MAGIC OF CHRISTMAS</p>\n  <h2 class=\"kb-h\">Make Your Home<br>Holiday Ready</h2>\n  <div class=\"kb-pill\">✨ Now Available in 1M, 2M &amp; 3M — Light Up Your Space Today!</div>\n  <img class=\"kb-img\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM-1254x.webp?v=1794037083\" alt=\"GLOMYX smart LED curtain lights on a balcony at night\" loading=\"lazy\">\n</section></div>",
+    "color_scheme": "",
+    "padding_top": 0,
+    "padding_bottom": 0,
+    "padding_rate": 50
+   }
+  },
+  "balcony-smart": {
+   "type": "custom-liquid",
+   "settings": {
+    "section_fullwidth": false,
+    "custom_liquid": "<div id=\"kb\">\n<section class=\"kb-sec\">\n  <p class=\"kb-eye\">SMART CHRISTMAS LIGHTING</p>\n  <h2 class=\"kb-h\">Smart LED Curtain Lights<br>1M, 2M &amp; 3M</h2>\n  <p class=\"kb-p\">Transform any space with our Smart LED Curtain Lights. Available in 1M, 2M, and 3M sizes with 4-inch LED spacing for a stunning, even glow. Easy to hang with built-in hooks — perfect for balconies, windows, and festive décor.</p>\n  <img class=\"kb-img\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-smart-balcony-lights-main_4f170bcd-1eee-4deb-bf9d-d11b11a58443.jpg?v=1795804228\" alt=\"GLOMYX Smart LED curtain lights product view\" loading=\"lazy\">\n</section></div>",
+    "color_scheme": "",
+    "padding_top": 0,
+    "padding_bottom": 0,
+    "padding_rate": 50
+   }
+  },
+  "balcony-moment": {
+   "type": "custom-liquid",
+   "settings": {
+    "section_fullwidth": false,
+    "custom_liquid": "<div id=\"kb\">\n<section class=\"kb-sec\">\n  <p class=\"kb-eye\">CREATE YOUR CHRISTMAS MOMENT</p>\n  <h2 class=\"kb-h\">Holiday magic for your home.</h2>\n  <p class=\"kb-p\">Turn your balcony into a festive escape with ease. These smart display lights bring cozy holiday spirit into every corner of your living space.</p>\n  <p class=\"kb-p\">Enjoy glowing Christmas scenes, snowflakes, colorful patterns and your own personalized festive designs.</p>\n  <img class=\"kb-img\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-balcony-cozy-v3.png?v=1794037084\" alt=\"Woman wrapped in a blanket on a balcony lit by GLOMYX curtain lights\" loading=\"lazy\">\n</section></div>",
+    "color_scheme": "",
+    "padding_top": 0,
+    "padding_bottom": 0,
+    "padding_rate": 50
+   }
+  },
+  "balcony-steps": {
+   "type": "custom-liquid",
+   "settings": {
+    "section_fullwidth": false,
+    "custom_liquid": "<div id=\"kb\">\n<section class=\"kb-sec\">\n  <h2 class=\"kb-h\">From Simple Setup to Holiday Magic</h2>\n  <p class=\"kb-sub\">Make every evening a magical experience.</p>\n  <div class=\"kb-grid kb-g4\">\n    <div><div class=\"kb-emoji\">✨</div><div class=\"kb-label\">ONE AFTERNOON</div><h3 class=\"kb-h3\">Bring the display to life</h3><p class=\"kb-p\">Hang your lights, connect your phone, and enjoy the instant glow of your very first festive scene.</p></div>\n    <div><div class=\"kb-emoji\">🌙</div><div class=\"kb-label\">FIRST EVENING</div><h3 class=\"kb-h3\">See the holiday wonder</h3><p class=\"kb-p\">Watch your space transform as the lights illuminate, creating a joyful and inviting atmosphere.</p></div>\n    <div><div class=\"kb-emoji\">📱</div><div class=\"kb-label\">EVERY NIGHT</div><h3 class=\"kb-h3\">Keep the spirit bright</h3><p class=\"kb-p\">Easily swap between festive animations and custom designs to match your mood.</p></div>\n    <div><div class=\"kb-emoji\">🎄</div><div class=\"kb-label\">SEASON LONG</div><h3 class=\"kb-h3\">Make traditions sparkle</h3><p class=\"kb-p\">Create memories with family and guests as your balcony shines through the festive season.</p></div>\n  </div>\n</section></div>",
+    "color_scheme": "",
+    "padding_top": 0,
+    "padding_bottom": 0,
+    "padding_rate": 50
+   }
+  },
+  "balcony-action": {
+   "type": "custom-liquid",
+   "settings": {
+    "section_fullwidth": false,
+    "custom_liquid": "<div id=\"kb\">\n<section class=\"kb-sec\">\n  <p class=\"kb-eye\">SEE THE TRANSFORMATION</p>\n  <h2 class=\"kb-h\">See Lights In Action</h2>\n  <div class=\"kb-ba\" id=\"kb-ba\">\n    <span class=\"kb-tag b\">BEFORE</span><span class=\"kb-tag a\">AFTER</span>\n    <img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM-1254x.webp?v=1794037083\" alt=\"Balcony before the GLOMYX lights are switched on\" loading=\"lazy\">\n    <img class=\"kb-after\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM-1254x.webp?v=1794037083\" alt=\"Same balcony after the GLOMYX lights are switched on\" loading=\"lazy\">\n    <input type=\"range\" min=\"0\" max=\"100\" value=\"50\" aria-label=\"Compare before and after\">\n  </div>\n</section>\n<script>\n(function(){var w=document.getElementById('kb-ba');if(!w)return;var r=w.querySelector('input');function u(){w.style.setProperty('--kb-cut',r.value+'%');}r.addEventListener('input',u);u();})();\n</script></div>",
+    "color_scheme": "",
+    "padding_top": 0,
+    "padding_bottom": 0,
+    "padding_rate": 50
+   }
+  },
+  "balcony-control": {
+   "type": "custom-liquid",
+   "settings": {
+    "section_fullwidth": false,
+    "custom_liquid": "<div id=\"kb\">\n<section class=\"kb-sec\">\n  <p class=\"kb-eye\">CONTROL THE MAGIC</p>\n  <h2 class=\"kb-h\">Magical balcony displays for your home</h2>\n  <p class=\"kb-p\">Watch your balcony glow with patterns that feel like a winter dream. Make quiet winter nights come alive with animated Christmas scenes.</p>\n  <p class=\"kb-p\">See snowflakes and festive shapes dance across the railing, bringing the joy of the season right outside your window.</p>\n  <ul class=\"kb-checks\">\n    <li>Bright, colorful seasonal patterns</li>\n    <li>Simple phone-controlled custom designs</li>\n    <li>Quick, stress-free installation</li>\n  </ul>\n  <img class=\"kb-img\" style=\"margin-top:24px\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM-1254x.webp?v=1794037083\" alt=\"Grid of nine balconies showing different GLOMYX light designs\" loading=\"lazy\">\n</section></div>",
+    "color_scheme": "",
+    "padding_top": 0,
+    "padding_bottom": 0,
+    "padding_rate": 50
+   }
+  },
+  "balcony-wonder": {
+   "type": "custom-liquid",
+   "settings": {
+    "section_fullwidth": false,
+    "custom_liquid": "<div id=\"kb\">\n<section class=\"kb-sec\">\n  <h2 class=\"kb-h\">Make your balcony a bright holiday wonderland for the whole family</h2>\n  <p class=\"kb-p\">Bring festive magic to life by customizing vibrant displays from your own phone.</p>\n  <div class=\"kb-grid kb-g4\" style=\"margin-top:24px\">\n    <div class=\"kb-card\"><div class=\"kb-emoji\">🛠️</div><h3 class=\"kb-h3\">Easy Setup</h3><p class=\"kb-p\">Get decorating done quickly without needing professional help or complicated tools.</p></div>\n    <div class=\"kb-card\"><div class=\"kb-emoji\">📱</div><h3 class=\"kb-h3\">Total Control</h3><p class=\"kb-p\">Switch between holiday patterns or create unique designs right from your phone.</p></div>\n    <div class=\"kb-card\"><div class=\"kb-emoji\">🎅</div><h3 class=\"kb-h3\">Seasonal Joy</h3><p class=\"kb-p\">Watch your home glow with cheerful lights that delight everyone walking by outside.</p></div>\n    <div class=\"kb-card\"><div class=\"kb-emoji\">🌟</div><h3 class=\"kb-h3\">Endless Magic</h3><p class=\"kb-p\">Change your display whenever you want for a fresh look all season long.</p></div>\n  </div>\n</section></div>",
+    "color_scheme": "",
+    "padding_top": 0,
+    "padding_bottom": 0,
+    "padding_rate": 50
+   }
+  },
+  "balcony-moments": {
+   "type": "custom-liquid",
+   "settings": {
+    "section_fullwidth": false,
+    "custom_liquid": "<div id=\"kb\">\n<section class=\"kb-sec\">\n  <p class=\"kb-eye\">UNLIMITED FESTIVE INSPIRATION</p>\n  <h2 class=\"kb-h\">One Set. So Many Christmas Moments.</h2>\n  <p class=\"kb-p\">Choose your favorite festive patterns and create a glowing holiday atmosphere.</p>\n  <img class=\"kb-img\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b2-brightmas-smart-balcony-lights-pos3.png?v=1795721580\" alt=\"GLOMYX box with the rolled LED curtain, remote and accessories\" loading=\"lazy\">\n</section></div>",
+    "color_scheme": "",
+    "padding_top": 0,
+    "padding_bottom": 0,
+    "padding_rate": 50
+   }
+  },
+  "balcony-why": {
+   "type": "custom-liquid",
+   "settings": {
+    "section_fullwidth": false,
+    "custom_liquid": "<div id=\"kb\">\n<section class=\"kb-sec\">\n  <p class=\"kb-eye\">A BETTER WAY TO DECORATE</p>\n  <h2 class=\"kb-h\">Why Customers Choose This Festive Display</h2>\n  <p class=\"kb-p\">Instead of tangled wires and static bulbs, these lights offer a truly creative experience. Control the magic from your phone and switch between holiday designs instantly.</p>\n  <p class=\"kb-p\">Turn your balcony into a dynamic winter wonderland that feels entirely your own.</p>\n  <h3 class=\"kb-h3\" style=\"margin-top:28px\">The Smart Choice for Christmas</h3>\n  <table class=\"kb-table\">\n    <thead><tr><th></th><th>Our Product</th><th>Others</th></tr></thead>\n    <tbody>\n      <tr><td>Easy Installation</td><td>✓</td><td>—</td></tr>\n      <tr><td>Custom Designs</td><td>��</td><td>—</td></tr>\n      <tr><td>Phone Control</td><td>✓</td><td>—</td></tr>\n      <tr><td>Vibrant Displays</td><td>✓</td><td>—</td></tr>\n      <tr><td>Multiple Animations</td><td>✓</td><td>—</td></tr>\n    </tbody>\n  </table>\n  <p class=\"kb-note\">Comparison is against basic non-smart static string lights.</p>\n</section></div>",
+    "color_scheme": "",
+    "padding_top": 0,
+    "padding_bottom": 0,
+    "padding_rate": 50
+   }
+  },
+  "balcony-reviews": {
+   "type": "custom-liquid",
+   "settings": {
+    "section_fullwidth": false,
+    "custom_liquid": "<div id=\"kb\">\n<section class=\"kb-sec\">\n  <h2 class=\"kb-h\">What People Are Saying</h2>\n  <p class=\"kb-sub\">Join our growing community of happy decorators bringing festive magic to their homes.</p>\n  <div class=\"kb-rev\">\n    <div class=\"kb-card\"><div class=\"kb-stars\" aria-label=\"5 out of 5 stars\">★★★★★</div><p class=\"kb-quote\">\"These lights completely transformed our balcony for Christmas. The different patterns make it feel like a little winter wonderland.\"</p><div class=\"kb-name\">Sarah M.</div></div>\n    <div class=\"kb-card\"><div class=\"kb-stars\" aria-label=\"5 out of 5 stars\">★★★★★</div><p class=\"kb-quote\">\"I'm honestly impressed with how beautiful these look once it gets dark. Switching between the designs makes the setup so special.\"</p><div class=\"kb-name\">Emma R.</div></div>\n    <div class=\"kb-card\"><div class=\"kb-stars\" aria-label=\"5 out of 5 stars\">★★★★★</div><p class=\"kb-quote\">\"Our balcony has never looked this festive! The lights are bright, colorful, and the scenes look amazing from inside the apartment.\"</p><div class=\"kb-name\">Dave K.</div></div>\n    <div class=\"kb-card\"><div class=\"kb-stars\" aria-label=\"5 out of 5 stars\">★★★★★</div><p class=\"kb-quote\">\"These string lights look so cool at night and I love that you can put different designs on them.\"</p><div class=\"kb-name\">Michael D.</div></div>\n    <div class=\"kb-card\"><div class=\"kb-stars\" aria-label=\"5 out of 5 stars\">★★★★★</div><p class=\"kb-quote\">\"Honestly pretty simple to install. Being able to control them with my phone is very convenient.\"</p><div class=\"kb-name\">Jessica M.</div></div>\n    <div class=\"kb-card\"><div class=\"kb-stars\" aria-label=\"5 out of 5 stars\">★★★★★</div><p class=\"kb-quote\">\"Installed these myself in one afternoon with no issues. I love switching the design whenever I want.\"</p><div class=\"kb-name\">Brandon T.</div></div>\n  </div>\n</section></div>",
+    "color_scheme": "",
+    "padding_top": 0,
+    "padding_bottom": 0,
+    "padding_rate": 50
+   }
+  },
+  "balcony-cta": {
+   "type": "custom-liquid",
+   "settings": {
+    "section_fullwidth": false,
+    "custom_liquid": "<div id=\"kb\">\n<section class=\"kb-sec\" style=\"padding-bottom:64px\">\n  <div class=\"kb-cta\">\n    <div style=\"font-size:22px;margin-bottom:10px\">🎄 ✨ 🎁</div>\n    <h2 class=\"kb-h\">Create Christmas Magic at Home</h2>\n    <p>Bring your balcony to life with colorful patterns, smart controls and festive animations.</p>\n    <a class=\"kb-btn\" href=\"#MainContent\" style=\"background:#fff;color:#141414\">Explore The Lights ↑</a>\n    <p style=\"font-size:13px;color:#a9a9a9;margin:18px 0 0\">Choose the right size and plug type for your home.</p>\n  </div>\n</section></div>",
+    "color_scheme": "",
+    "padding_top": 0,
+    "padding_bottom": 0,
+    "padding_rate": 50
+   }
+  },
+  "balcony-keep": {
+   "type": "custom-liquid",
+   "settings": {
+    "section_fullwidth": true,
+    "custom_liquid": "<style>\n#festive-balcony,#festive-balcony *{box-sizing:border-box;min-width:0}#festive-balcony{max-width:1500px;margin:0 auto;padding:16px 16px;color:#10392c;background:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.5}#festive-balcony h2,#festive-balcony h3,#festive-balcony p{margin:0}#festive-balcony .fb-head{text-align:center;margin-bottom:20px}#festive-balcony .fb-pill{display:inline-block;padding:8px 17px;border:1px solid #ead4ae;border-radius:99px;background:#fbf4e6;font-size:12px;font-weight:700;letter-spacing:1.4px}#festive-balcony .fb-dot{color:#25a463}#festive-balcony .fb-head h2{font-size:clamp(28px,4.1vw,56px);line-height:1.06;letter-spacing:-1.8px;margin:16px auto 12px;font-weight:800;max-width:900px}#festive-balcony .fb-sub{color:#79766e;font-size:18px;font-weight:600}#festive-balcony .fb-social{display:inline-block;margin-top:16px;padding:7px 15px;background:#fcf6ed;border:1px solid #eddec6;border-radius:99px;font-size:12px;color:#756c60}#festive-balcony .fb-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}#festive-balcony .fb-card{overflow:hidden;border:1px solid #e8d8bc;border-radius:24px;background:#fff;box-shadow:0 10px 28px #1136280c}#festive-balcony .fb-photo{position:relative;background:#080b09}#festive-balcony .fb-photo img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain}#festive-balcony .fb-tag{position:absolute;left:12px;top:12px;border-radius:99px;background:#fffef2ed;padding:6px 11px;font-size:10px;font-weight:800}#festive-balcony .fb-mood{position:absolute;right:12px;bottom:12px;padding:5px 12px;border-radius:99px;background:#103c2e;color:white;font-size:10px;font-weight:800}#festive-balcony .fb-body{padding:18px}#festive-balcony .fb-body h3{font-size:18px;font-weight:800;line-height:1.3;margin:0 0 8px}#festive-balcony .fb-body p{font-size:14px;color:#827c72}#festive-balcony .fb-note{margin-top:12px;padding:10px 12px;border:1px solid #f1dfb8;background:#fcf3df;border-radius:13px;font-size:12px;color:#786f62}#festive-balcony .fb-caption{margin-top:10px;font-size:11px;color:#8f877b}#festive-balcony .fb-proof{background:linear-gradient(110deg,#0b3025,#194c39);padding:22px;border-radius:24px;color:white;margin-top:18px;box-shadow:0 14px 28px #103b2815}#festive-balcony .fb-proof-head{display:flex;align-items:center;gap:14px;margin-bottom:16px}#festive-balcony .fb-icon{display:grid;place-items:center;flex:0 0 52px;height:52px;border-radius:15px;background:#efba43;font-size:26px}#festive-balcony .fb-proof h3{font-size:18px;font-weight:800;margin-bottom:3px}#festive-balcony .fb-proof p{font-size:14px;color:#c5d9ce}#festive-balcony .fb-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#festive-balcony .fb-feature{display:flex;gap:12px;align-items:center;padding:12px 15px;border:1px solid #ffffff20;border-radius:14px;background:#ffffff12}#festive-balcony .fb-feature>span{font-size:24px}#festive-balcony .fb-feature strong,#festive-balcony .fb-benefit strong{display:block;font-size:13px}#festive-balcony .fb-feature small{display:block;font-size:11px;color:#bdd4c7}#festive-balcony .fb-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:15px}#festive-balcony .fb-benefit{display:flex;align-items:center;gap:10px;padding:12px;background:#fcf7ed;border:1px solid #ecdcc2;border-radius:17px}#festive-balcony .fb-benefit>span{display:grid;place-items:center;flex:0 0 42px;height:42px;border-radius:13px;background:#f4e2bf;font-size:22px}#festive-balcony .fb-benefit small{display:block;font-size:11px;color:#9b9388}#festive-balcony .fb-split{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:start;margin-top:32px}#festive-balcony .fb-split img{display:block;width:100%;height:auto;object-fit:contain;border-radius:18px}#festive-balcony .fb-copy{padding:24px 0}#festive-balcony .fb-copy h2{font-size:clamp(28px,3.3vw,48px);line-height:1.15;letter-spacing:-1px;color:#141414;font-weight:800}#festive-balcony .fb-copy p{margin-top:18px;font-size:19px;color:#4a4a47;line-height:1.5}#festive-balcony .fb-shop{display:inline-block;margin-top:28px;padding:16px 34px;border:0;border-radius:11px;color:white;background:#35682b;text-decoration:none;font-size:20px;font-weight:800;cursor:pointer}#festive-balcony .fb-shop:hover{background:#244d1d}#festive-balcony .fb-shop:focus-visible{outline:3px solid #dfb246;outline-offset:4px}\n#festive-balcony .fb-support-team{display:flex;justify-content:center;align-items:flex-start;gap:32px;flex-wrap:wrap;margin-bottom:22px}\n#festive-balcony .fb-support-member{display:flex;flex-direction:column;align-items:center}\n#festive-balcony .fb-support-member img{display:block;width:min(180px,40vw);aspect-ratio:1/1;object-fit:cover;border-radius:18px}\n#festive-balcony .fb-support-member span{margin-top:10px;font-size:13px;font-weight:600;color:#5f5b54;letter-spacing:.2px}\n@media(max-width:760px){#festive-balcony{padding:20px 12px}#festive-balcony .fb-head h2{letter-spacing:-.8px}#festive-balcony .fb-sub{font-size:14px}#festive-balcony .fb-cards{grid-template-columns:1fr;gap:16px}#festive-balcony .fb-photo img{max-height:460px}#festive-balcony .fb-body{padding:16px}#festive-balcony .fb-proof{padding:17px;border-radius:19px}#festive-balcony .fb-proof-head{align-items:flex-start;gap:11px}#festive-balcony .fb-proof h3{font-size:16px}#festive-balcony .fb-proof p{font-size:12px}#festive-balcony .fb-icon{flex-basis:44px;height:44px}#festive-balcony .fb-features{grid-template-columns:1fr;gap:8px}#festive-balcony .fb-benefits{grid-template-columns:1fr 1fr;gap:8px}#festive-balcony .fb-benefit{padding:10px;gap:8px}#festive-balcony .fb-benefit>span{flex-basis:32px;height:34px;font-size:18px}#festive-balcony .fb-benefit strong{font-size:11px}#festive-balcony .fb-benefit small{font-size:10px}#festive-balcony .fb-split{grid-template-columns:1fr;gap:0;margin-top:20px}#festive-balcony .fb-copy{padding:16px 4px 0}#festive-balcony .fb-copy p{font-size:16px;margin-top:14px}#festive-balcony .fb-shop{margin-top:20px;padding:13px 28px;font-size:17px}}\n#festive-balcony .fb-clear{display:block;margin-top:24px;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);width:auto;border:0;border-radius:0;overflow:visible;background:transparent}\n#festive-balcony .fb-clear-media{position:relative;width:100%;overflow:hidden;background:#080b09}\n#festive-balcony .fb-clear-media img{width:100%;height:auto;aspect-ratio:2.35/1;object-fit:cover;object-position:center;display:block}\n#festive-balcony .fb-clear-pill{position:absolute;right:24px;bottom:20px;display:inline-block;background:#1f9d5c;color:#fff;font-size:14px;font-weight:700;line-height:1;letter-spacing:.01em;border-radius:999px;padding:10px 22px;box-shadow:0 4px 14px rgba(0,0,0,.18)}\n#festive-balcony .fb-clear-cards{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:0 0 24px 24px;overflow:hidden}\n#festive-balcony .fb-clear-card{padding:28px;border-left:1px solid #ece7e2}\n#festive-balcony .fb-clear-card:first-child{border-left:0}\n#festive-balcony .fb-clear-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}\n#festive-balcony .fb-clear-head svg{width:40px;height:40px;color:#1f9d5c;flex:none}\n#festive-balcony .fb-clear-num{color:#1f9d5c;font-size:20px;font-weight:800;letter-spacing:.04em}\n#festive-balcony .fb-clear-card h3{margin:0 0 12px;font-size:22px;font-weight:800;letter-spacing:-.4px;color:#141414}\n#festive-balcony .fb-clear-card p{margin:0;font-size:14px;line-height:1.65;color:#6f6f6f}\n\n#festive-balcony .fb-clear img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;background:#080b09;display:block}\n#festive-balcony .fb-clear-copy{padding:36px 30px;display:flex;flex-direction:column;justify-content:center;gap:12px}\n#festive-balcony .fb-clear-copy h2{font-size:clamp(22px,2.6vw,34px);letter-spacing:-.8px}\n#festive-balcony .fb-clear-copy p{font-size:14px;color:#827c72}\n#festive-balcony .fb-faq{margin-top:32px}\n#festive-balcony .fb-faq>h2{text-align:center;font-size:clamp(26px,3.4vw,42px);letter-spacing:-1.2px;margin-bottom:16px}\n#festive-balcony .fb-faq-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}\n#festive-balcony .fb-faq-col{display:flex;flex-direction:column;gap:10px}\n#festive-balcony .fb-faq-col h3{font-size:13px;letter-spacing:1.2px;text-transform:uppercase;color:#79766e;margin-bottom:4px}\n#festive-balcony .fb-q{border:1px solid #e8d8bc;border-radius:14px;background:#fff;padding:14px 16px}\n#festive-balcony .fb-q strong{display:block;font-size:14px;margin-bottom:6px}\n#festive-balcony .fb-q p{font-size:13px;color:#827c72}\n#festive-balcony .fb-support{margin-top:32px;text-align:center;padding:32px 20px;border:1px solid #e8d8bc;border-radius:24px;background:#fbf4e6}\n#festive-balcony .fb-support img{width:min(320px,70%);border-radius:18px;margin-bottom:18px}\n#festive-balcony .fb-support p{font-size:14px;color:#5f5b54;margin-top:8px}\n@media(max-width:760px){#festive-balcony .fb-clear-media img{width:100%;height:auto;aspect-ratio:2.35/1;object-fit:cover;object-position:center;display:block}#festive-balcony .fb-clear-cards{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:0 0 24px 24px;overflow:hidden}#festive-balcony .fb-clear-card{padding:28px;border-left:1px solid #ece7e2}#festive-balcony .fb-clear-card:first-child{border-left:0}#festive-balcony .fb-clear-pill{position:absolute;right:24px;bottom:20px;display:inline-block;background:#1f9d5c;color:#fff;font-size:14px;font-weight:700;line-height:1;letter-spacing:.01em;border-radius:999px;padding:10px 22px;box-shadow:0 4px 14px rgba(0,0,0,.18)}#festive-balcony .fb-faq-cols{grid-template-columns:1fr}}\n</style>\r\r\n<div id=\"festive-balcony\"><div class=\"fb-clear\">\n<div class=\"fb-clear-media\">\n<img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/warehouse-glomyx-a-2048.jpg?v=1795813637\" alt=\"Glomyx warehouse clearance\" width=\"2048\" height=\"2048\" loading=\"lazy\">\n<span class=\"fb-clear-pill\">Limited Quantity</span>\n</div>\n<div class=\"fb-clear-cards\">\n<div class=\"fb-clear-card\">\n<div class=\"fb-clear-head\">\n<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z\"></path><path d=\"m3.3 7 8.7 5 8.7-5\"></path><path d=\"M12 22V12\"></path></svg><span class=\"fb-clear-num\">01</span>\n</div>\n<h3>Stock Overload</h3>\n<p>This batch is brand new in original packaging. Due to product line adjustments, it is now available at clearance rates.</p>\n</div>\n<div class=\"fb-clear-card\">\n<div class=\"fb-clear-head\">\n<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z\"></path><path d=\"m3.3 7 8.7 5 8.7-5\"></path><path d=\"M12 22V12\"></path></svg><span class=\"fb-clear-num\">02</span>\n</div>\n<h3>Storage Pressure</h3>\n<p>Stored inventory continues to generate fees and occupy valuable warehouse space. Fast clearance helps reduce long-term costs.</p>\n</div>\n<div class=\"fb-clear-card\">\n<div class=\"fb-clear-head\">\n<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m11 17 2 2a1 1 0 1 0 3-3\"></path><path d=\"m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4\"></path><path d=\"m21 3 1 11h-2\"></path><path d=\"M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3\"></path><path d=\"M3 4h8\"></path></svg><span class=\"fb-clear-num\">03</span>\n</div>\n<h3>Better Value Now</h3>\n<p>Buyers receive new goods at lower pricing, while sellers clear inventory and recover storage space.</p>\n</div>\n</div>\n</div>\n\n<div class=\"fb-faq\">\n<h2>FAQ</h2>\n<div class=\"fb-faq-cols\">\n<div class=\"fb-faq-col\">\n<h3>Before Purchase</h3>\n<div class=\"fb-q\">\n<strong>Q1 Why are your prices so low?</strong><p>This is a warehouse clearance sale. All goods are brand new and supplied in their original packaging.</p>\n</div>\n<div class=\"fb-q\">\n<strong>Q2 Are the products new or used?</strong><p>All products are brand new, unused and supplied in their original packaging. They are clearance or overstock items.</p>\n</div>\n<div class=\"fb-q\">\n<strong>Q3 Which European countries do you ship to?</strong><p>We ship to most European countries. The available destination list is shown at checkout.</p>\n</div>\n<div class=\"fb-q\">\n<strong>Q4 How long does delivery take?</strong><p>Orders are dispatched within 48 hours. Delivery normally takes 9–13 business days to Europe/UK, 9–14 to Canada/USA/EU, 10–18 to Australia/New Zealand and 15–30 elsewhere. We email a tracking number once your parcel leaves the warehouse; you can follow it on 17track.net.</p>\n</div>\n<div class=\"fb-q\">\n<strong>Q5 Can I check the product specifications before buying?</strong><p>Yes. Please review the specifications, dimensions and material information on the product page before ordering.</p>\n</div>\n</div>\n<div class=\"fb-faq-col\">\n<h3>After Purchase</h3>\n<div class=\"fb-q\">\n<strong>Q1 How can I track my order?</strong><p>Once your order has shipped, the tracking number will be sent to the email address used for the order.</p>\n</div>\n<div class=\"fb-q\">\n<strong>Q2 What if my parcel arrives damaged?</strong><p>Please contact us within 48 hours of delivery and include clear photos of the parcel and item. Our support team will review the case and help with the next steps.</p>\n</div>\n<div class=\"fb-q\">\n<strong>Q3 What if I receive the wrong item?</strong><p>Please contact us with your order number and clear photos of the item received. We will review the order and help resolve the issue.</p>\n</div>\n<div class=\"fb-q\">\n<strong>Q4 How long does a refund take?</strong><p>You can return unused items within 30 days of receiving your order. After an approved return is received and checked, the refund is sent to the original payment method, normally within 10 business days. Your bank or payment provider may need additional processing time.</p>\n</div>\n<div class=\"fb-q\">\n<strong>Q5 Tracking shows delivered, but I have not received it. What should I do?</strong><p>Please check with your local post office and neighbours first. If the parcel is still missing, contact our support team with your order number.</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"fb-support\">\n<div class=\"fb-support-team\">\n<div class=\"fb-support-member\">\n<img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/emma-720.jpg?v=1795805421\" alt=\"Emma, Glomyx customer support\" width=\"720\" height=\"720\" loading=\"lazy\"><span>Emma</span>\n</div>\n<div class=\"fb-support-member\">\n<img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/lucas-720.jpg?v=1795805423\" alt=\"Lucas, Glomyx customer support\" width=\"720\" height=\"720\" loading=\"lazy\"><span>Lucas</span>\n</div>\n</div>\n<p>Mon – Fri : 09:00 AM – 18:00 PM</p>\n<p>Weekend : 09:00 AM – 17:00 PM</p>\n<p>Average response time: 2 hours</p>\n<p>Please email us at <a href=\"mailto:support@glomyx.com\">support@glomyx.com</a></p>\n</div>\n</section>\r\r\n<p>\r\r\n<script>(function(){var root=document.getElementById('festive-balcony');if(!root)return;root.querySelectorAll('.fb-shop').forEach(function(btn){btn.addEventListener('click',function(){var target=document.querySelector('form[action*=\"/cart/add\"]')||document.querySelector('[data-product-info]')||document.querySelector('.product-info')||document.querySelector('.product-form');if(target){target.scrollIntoView({behavior:'smooth',block:'center'});}else{window.scrollTo({top:0,behavior:'smooth'});}});});})();</script>\r\r\n</p>\n</div><style>\n/* ===== OPS MOBILE DESC · balcony · 2026-11-28 ===== */\n@media screen and (max-width:767px){\n  #festive-balcony .fb-sub{font-size:16px!important;line-height:1.6!important}\n  #festive-balcony .fb-body,#festive-balcony .fb-body p,#festive-balcony .fb-copy p,#festive-balcony .fb-clear-card p{font-size:16px!important;line-height:1.65!important}\n  #festive-balcony .fb-support p{font-size:16px!important;line-height:1.65!important}\n  #festive-balcony .fb-feature small{font-size:12px!important}\n  #festive-balcony .fb-benefit small{font-size:12px!important}\n  #festive-balcony .fb-benefit strong{font-size:16px!important}\n  #festive-balcony .fb-proof p{font-size:12px!important}\n  #festive-balcony .fb-head h2{font-size:22px!important;line-height:1.3!important}\n  #festive-balcony .fb-card{padding:16px!important}\n  #festive-balcony .fb-clear-card{padding:16px!important}\n  #festive-balcony .fb-clear-card h3{font-size:18px!important;line-height:1.3!important}\n  #festive-balcony .fb-q{font-size:16px!important;line-height:1.5!important}\n  #festive-balcony .fb-note,#festive-balcony .fb-caption{font-size:12px!important}\n  #festive-balcony .fb-pill,#festive-balcony .fb-tag{font-size:12px!important}\n  #festive-balcony .fb-shop{min-height:48px!important;font-size:16px!important;display:inline-flex;align-items:center;justify-content:center}\n}\n</style>\n\n<!-- OPS MOBILE FIX2 2026-11-29 -->\n<style>\n@media screen and (max-width:749px){\n  #festive-balcony .fb-clear-cards{grid-template-columns:1fr!important;}\n  #festive-balcony .fb-clear-card{border-left:0!important;border-top:1px solid #e8e8e8!important;}\n  #festive-balcony .fb-clear-card:first-child{border-top:0!important;}\n  #festive-balcony .fb-clear-pill{right:16px!important;bottom:16px!important;font-size:12px!important;padding:7px 12px!important;}\n  #festive-balcony .fb-benefit strong{font-size:12px!important;}\n}\n</style>\n",
+    "color_scheme": "",
+    "padding_top": 0,
+    "padding_bottom": 0,
+    "padding_rate": 50
+   }
+  }
+ },
+ "order": [
+  "main-product",
+  "balcony-hero",
+  "balcony-smart",
+  "balcony-moment",
+  "balcony-steps",
+  "balcony-action",
+  "balcony-control",
+  "balcony-wonder",
+  "balcony-moments",
+  "balcony-why",
+  "balcony-reviews",
+  "balcony-cta",
+  "balcony-keep",
+  "sidebar"
+ ]
+}

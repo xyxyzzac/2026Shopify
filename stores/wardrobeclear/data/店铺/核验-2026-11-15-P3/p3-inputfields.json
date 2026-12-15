@@ -1,0 +1,293 @@
+{
+  "ProductUpdateInput": {
+    "data": {
+      "__type": {
+        "name": "ProductUpdateInput",
+        "kind": "INPUT_OBJECT",
+        "inputFields": [
+          {
+            "name": "descriptionHtml",
+            "isDeprecated": false,
+            "type": {
+              "kind": "SCALAR",
+              "name": "String",
+              "ofType": null
+            }
+          },
+          {
+            "name": "handle",
+            "isDeprecated": false,
+            "type": {
+              "kind": "SCALAR",
+              "name": "String",
+              "ofType": null
+            }
+          },
+          {
+            "name": "seo",
+            "isDeprecated": false,
+            "type": {
+              "kind": "INPUT_OBJECT",
+              "name": "SEOInput",
+              "ofType": null
+            }
+          },
+          {
+            "name": "productType",
+            "isDeprecated": false,
+            "type": {
+              "kind": "SCALAR",
+              "name": "String",
+              "ofType": null
+            }
+          },
+          {
+            "name": "tags",
+            "isDeprecated": false,
+            "type": {
+              "kind": "LIST",
+              "name": null,
+              "ofType": {
+                "kind": "NON_NULL",
+                "name": null
+              }
+            }
+          },
+          {
+            "name": "templateSuffix",
+            "isDeprecated": false,
+            "type": {
+              "kind": "SCALAR",
+              "name": "String",
+              "ofType": null
+            }
+          },
+          {
+            "name": "giftCardTemplateSuffix",
+            "isDeprecated": false,
+            "type": {
+              "kind": "SCALAR",
+              "name": "String",
+              "ofType": null
+            }
+          },
+          {
+            "name": "title",
+            "isDeprecated": false,
+            "type": {
+              "kind": "SCALAR",
+              "name": "String",
+              "ofType": null
+            }
+          },
+          {
+            "name": "vendor",
+            "isDeprecated": false,
+            "type": {
+              "kind": "SCALAR",
+              "name": "String",
+              "ofType": null
+            }
+          },
+          {
+            "name": "category",
+            "isDeprecated": false,
+            "type": {
+              "kind": "SCALAR",
+              "name": "ID",
+              "ofType": null
+            }
+          },
+          {
+            "name": "redirectNewHandle",
+            "isDeprecated": false,
+            "type": {
+              "kind": "SCALAR",
+              "name": "Boolean",
+              "ofType": null
+            }
+          },
+          {
+            "name": "id",
+            "isDeprecated": false,
+            "type": {
+              "kind": "SCALAR",
+              "name": "ID",
+              "ofType": null
+            }
+          },
+          {
+            "name": "collectionsToJoin",
+            "isDeprecated": false,
+            "type": {
+              "kind": "LIST",
+              "name": null,
+              "ofType": {
+                "kind": "NON_NULL",
+                "name": null
+              }
+            }
+          },
+          {
+            "name": "collectionsToLeave",
+            "isDeprecated": false,
+            "type": {
+              "kind": "LIST",
+              "name": null,
+              "ofType": {
+                "kind": "NON_NULL",
+                "name": null
+              }
+            }
+          },
+          {
+            "name": "deleteConflictingConstrainedMetafields",
+            "isDeprecated": false,
+            "type": {
+              "kind": "SCALAR",
+              "name": "Boolean",
+              "ofType": null
+            }
+          },
+          {
+            "name": "metafields",
+            "isDeprecated": false,
+            "type": {
+              "kind": "LIST",
+              "name": null,
+              "ofType": {
+                "kind": "NON_NULL",
+                "name": null
+              }
+            }
+          },
+          {
+            "name": "status",
+            "isDeprecated": false,
+            "type": {
+              "kind": "ENUM",
+              "name": "ProductStatus",
+              "ofType": null
+            }
+          },
+          {
+            "name": "requiresSellingPlan",
+            "isDeprecated": false,
+            "type": {
+              "kind": "SCALAR",
+              "name": "Boolean",
+              "ofType": null
+            }
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 4,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1996,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "OptionUpdateInput": {
+    "data": {
+      "__type": {
+        "name": "OptionUpdateInput",
+        "kind": "INPUT_OBJECT",
+        "inputFields": [
+          {
+            "name": "id",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "ID"
+              }
+            }
+          },
+          {
+            "name": "name",
+            "isDeprecated": false,
+            "type": {
+              "kind": "SCALAR",
+              "name": "String",
+              "ofType": null
+            }
+          },
+          {
+            "name": "position",
+            "isDeprecated": false,
+            "type": {
+              "kind": "SCALAR",
+              "name": "Int",
+              "ofType": null
+            }
+          },
+          {
+            "name": "linkedMetafield",
+            "isDeprecated": false,
+            "type": {
+              "kind": "INPUT_OBJECT",
+              "name": "LinkedMetafieldUpdateInput",
+              "ofType": null
+            }
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 4,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1996,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "OptionValueInput": {
+    "data": {
+      "__type": null
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 1,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1999,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "ProductOptionUpdateVariantStrategy": {
+    "data": {
+      "__type": {
+        "name": "ProductOptionUpdateVariantStrategy",
+        "kind": "ENUM",
+        "inputFields": null
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 2,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1998,
+          "restoreRate": 100
+        }
+      }
+    }
+  }
+}

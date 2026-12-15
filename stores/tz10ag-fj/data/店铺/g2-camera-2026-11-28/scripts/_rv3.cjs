@@ -1,0 +1,11 @@
+﻿const fs=require("fs");
+const p="stores/tz10ag-fj/data/店铺/g2-camera-2026-11-28/source.html";
+const s=fs.readFileSync(p,"utf8");
+console.log("chars",s.length);
+const uniq=a=>[...new Set(a)];
+const refs=uniq([...s.matchAll(/[^"'\s>]{0,90}comment[^"'\s<]{0,90}/gi)].map(m=>m[0]));
+console.log("comment refs",refs.length);console.log(refs.slice(0,50).join("\n"));
+const api=uniq([...s.matchAll(/https?:\/\/[a-z0-9.\-]*(?:comment|review)[a-z0-9.\-/]*/gi)].map(m=>m[0]));
+console.log("API-ish",api.join("\n"));
+const lines=s.split(/\r?\n/);
+[2180,2186,2187].forEach(n=>console.log("\n--- line "+n+" ---\n"+(lines[n-1]||"").slice(0,700)));

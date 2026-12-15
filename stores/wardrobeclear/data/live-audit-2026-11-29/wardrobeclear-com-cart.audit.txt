@@ -1,0 +1,131 @@
+== FILE C:\Users\zachary.liu\Desktop\6\2026shopify\stores\wardrobeclear\data\live-audit-2026-11-29\wardrobeclear-com-cart.html bytes=180134
+== TITLE: Your Shopping Cart &ndash; wardrobeclear
+== META DESC: NONE
+
+== HEADINGS
+H1 | Shopping Cart
+H3 | Your cart is empty
+H3 | Happy Clients
+H3 | Compare Products
+H3 | Reset your password
+H3 | Log in
+H3 | Register
+
+== IMAGES (10 tags)
+hosts: {"(inline/relative)":10}
+missing-alt: 0 / 10
+non-shopify hosts: []
+
+== LINKS (unique paths)
+1x | / :: Home
+1x | /collections/all-products :: All Products
+1x | / :: 
+1x | /search :: 
+1x | /account :: 
+1x | /search/?view=wishlist :: 0
+1x | /cart :: 0
+1x | /search/?view=wishlist :: Wishlist
+2x | /search :: Search
+1x | /pages/contact-us :: Need help?
+1x | /account :: Login
+1x | /collections/all :: Return to shop
+1x | /pages/contact-us :: Get direction
+1x | /pages/about-us :: About Us
+1x | /pages/terms-of-service :: Terms of Service
+1x | /pages/contact-us :: Contact Us
+1x | /pages/return-policy :: Return Policy
+1x | /pages/shipping-policy :: Shipping Policy
+1x | /pages/privacy-policy :: Privacy Policy
+1x | /pages/intellectual-property-rights :: Intellectual Property Rights
+1x | #MainContent :: Skip to content
+1x | /collections/all :: Shop
+1x | /search/?view=wishlist :: 0 Wishlist
+1x | /cart :: 0 Cart
+1x | /account :: Account
+1x | /search/?view=compare :: Compare
+1x | #login-modal :: Cancel
+1x | #recover-modal :: Forgot your password?
+1x | https://shopify.com/85252604137/account?locale=en&region_country=US&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJ4aGo4cGctaXIubXlzaG9waWZ5LmNvbSIsImZsYWdzIjpbXSwiZXhwIjoxNzk2NTAyNjIyLCJuYmYiOjE3OTU4OTc4MjJ9.4HUM9bwWv8661w2mDNYbE8gI4PdNzP6IJ4ElWmZd_iY :: New customer? Create your account
+1x | https://wardrobeclear.com/customer_authentication/redirect?locale=en&region_country=US :: Already have an account? Log in here
+
+== SUSPICIOUS TEXT PATTERNS
+SHOPIFY WATERMARK: 1x  e.g. ["Powered by Shopify"]
+
+== FULL VISIBLE TEXT (deduped short lines)
+unique segments: 76
+  · Your Shopping Cart
+  · &ndash; wardrobeclear
+  · Hassle-free returns within 30 days
+  · Enjoy Free Express Shipping on orders over $30
+  · Home
+  · All Products
+  · Wishlist
+  · Search
+  · Need help?
+  · Email:
+  · support@wardrobeclear.com
+  · Login
+  · Shopping Cart
+  · Your cart is empty
+  · You may check out all the available products and buy some in the shop
+  · Return to shop
+  · Free Shipping
+  · for all orders of
+  · $30.00
+  · Happy Clients
+  · Best Online Fashion Site
+  · “I always find something stylish and affordable on this web fashion site”
+  · Robert Smith
+  · Customer from USA
+  · Great Selection and Quality
+  · "I love the variety of styles and the high-quality clothing on this web fashion site."
+  · Allen Lyn
+  · Customer from France
+  · Best Customer Service
+  · "I finally found a web fashion site with stylish and flattering options in my size."
+  · Peter Rope
+  · Hellen Ase
+  · Customer from Japan
+  · If you have any questions or require further assistance, please contact us:
+  · Mon – Fri : 09:00 AM-18:00 PM
+  · Weekend : 09:00 AM-17:00 PM
+  · Email Us：support@wardrobeclear.com
+  · Get direction
+  · HELP
+  · About Us
+  · Terms of Service
+  · Contact Us
+  · Return Policy
+  · Shipping Policy
+  · Privacy Policy
+  · Intellectual Property Rights
+  · Sign Up for Email
+  · Sign up to get first dibs on new arrivals, sales, exclusive content, events and more!
+  · Subscribe
+  · © 2026 WardrobeClear. All rights reserved. Powered by Shopify.
+  · Winway International Trade Co., Limited
+  · Skip to content
+  · Shop
+  · Cart
+  · Account
+  · Compare Products
+  · Compare
+  · Clear All
+  · Choosing a selection results in a full page refresh.
+  · Opens in a new tab.
+  · Opens external website.
+  · Opens external website in a new window.
+  · Search our site
+  · Reset your password
+  · We will send you an email to reset your password
+  · Email
+  · Cancel
+  · Reset password
+  · Log in
+  · Password
+  · Forgot your password?
+  · New customer? Create your account
+  · Register
+  · First name
+  · Last name
+  · Already have an account? Log in here

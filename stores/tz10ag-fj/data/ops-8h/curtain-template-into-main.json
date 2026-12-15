@@ -1,0 +1,57 @@
+{
+  "src": {
+    "theme": "189095968856",
+    "size": 9072,
+    "checksum": "de7954e53d47849e119e2ef1f77c293b",
+    "len": 9070
+  },
+  "srcOrder": [
+    "main-product",
+    "desc",
+    "sidebar"
+  ],
+  "upsert": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/product.1to1-curtain.json",
+        "size": "9072"
+      }
+    ],
+    "userErrors": []
+  },
+  "dst": {
+    "theme": "189095772248",
+    "size": 9072,
+    "checksum": "de7954e53d47849e119e2ef1f77c293b",
+    "same": true,
+    "len": 9070
+  },
+  "product": {
+    "handle": "diy-led-pixel-curtain-lights",
+    "templateSuffix": "1to1-curtain"
+  },
+  "puErrors": null,
+  "mainTemplates": [
+    "templates/product.1to1-cam.json 11384",
+    "templates/product.1to1-curtain.json 9072",
+    "templates/product.1to1-motor.json 8770",
+    "templates/product.1to1.json 8682",
+    "templates/product.christmas.json 6004",
+    "templates/product.json 29244",
+    "templates/product.only_config.json 6808"
+  ],
+  "mainCount": 471,
+  "suffixes": [
+    "brightmas-smart-balcony-lights => 1to1",
+    "glomyx-4k-64mp-flip-screen-digital-camera => 1to1-cam",
+    "christmas => christmas",
+    "glomyx-motor-scent => 1to1-motor",
+    "diy-led-pixel-curtain-lights => 1to1-curtain",
+    "glowlume-lights => 1to1-glow"
+  ],
+  "glowInMain": false,
+  "glowCopyHas": true,
+  "mainThemes": [
+    "gid://shopify/OnlineStoreTheme/189095772248 pdp-motor-1to1-2026-11-28"
+  ]
+}

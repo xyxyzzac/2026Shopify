@@ -1,0 +1,50 @@
+{
+  "template": "templates/product.json",
+  "bytes": 36160,
+  "lines": 401,
+  "sections": [
+    {
+      "key": "breadcrumb",
+      "type": "brc-nav-product",
+      "blocks": 0,
+      "section_line": 12,
+      "block_line": 12
+    },
+    {
+      "key": "main-product",
+      "type": "main-product",
+      "blocks": 2,
+      "section_line": 22,
+      "block_line": 22
+    },
+    {
+      "key": "tabs",
+      "type": "main-product-tabs",
+      "blocks": 4,
+      "section_line": 263,
+      "block_line": 263
+    },
+    {
+      "key": "sidebar",
+      "type": "sidebar-product",
+      "blocks": 0,
+      "section_line": 311,
+      "block_line": 311
+    },
+    {
+      "key": "related-products",
+      "type": "related-products",
+      "blocks": 0,
+      "section_line": 319,
+      "block_line": 319
+    },
+    {
+      "key": "recently-products",
+      "type": "recently-products",
+      "blocks": 0,
+      "section_line": 355,
+      "block_line": 355
+    }
+  ],
+  "hits": []
+}

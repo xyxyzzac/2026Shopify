@@ -1,0 +1,73 @@
+{
+  "theme": "189088039000",
+  "handles": [
+    "brightmas-smart-balcony-lights",
+    "diy-led-pixel-curtain-lights",
+    "glowlume-lights",
+    "christmas",
+    "merryglow-christmas-sky-projector-220307684601",
+    "glomyx-motor-scent",
+    "glomyx-4k-64mp-flip-screen-digital-camera"
+  ],
+  "sectionUpload": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "sections/gmx-product-grid.liquid",
+        "size": "5339"
+      }
+    ],
+    "userErrors": []
+  },
+  "indexBefore": {
+    "size": 72222,
+    "checksum": "62a09da058fbcc3d5a0e7b9357e48524"
+  },
+  "gridBefore": {
+    "heading": "Christmas promotion",
+    "product_list": [],
+    "collection": "shop",
+    "products_count": 12
+  },
+  "indexUpload": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/index.json",
+        "size": "72500"
+      }
+    ],
+    "userErrors": []
+  },
+  "indexAfter": {
+    "size": 72500,
+    "checksum": "48df2f56cac3dd45b399c6179364826e",
+    "order": 15,
+    "sections": 15,
+    "settings": {
+      "heading": "Shop",
+      "collection": "shop",
+      "product_list": [
+        "brightmas-smart-balcony-lights",
+        "diy-led-pixel-curtain-lights",
+        "glowlume-lights",
+        "christmas",
+        "merryglow-christmas-sky-projector-220307684601",
+        "glomyx-motor-scent",
+        "glomyx-4k-64mp-flip-screen-digital-camera"
+      ],
+      "products_count": 12,
+      "image_ratio": "asos",
+      "pr_border": "none",
+      "show_vendor": false,
+      "color_scheme": "scheme-2",
+      "padding_top": 14,
+      "padding_bottom": 100,
+      "padding_rate": 50
+    }
+  },
+  "sectionAfter": {
+    "size": 5339,
+    "checksum": "455805bfc713afaf96d7807ade5e00a2",
+    "hasProductListBranch": true,
+    "textIdentical": true
+  }
+}

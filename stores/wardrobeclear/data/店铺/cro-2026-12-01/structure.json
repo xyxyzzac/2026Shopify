@@ -1,0 +1,241 @@
+{
+ "templates__product.json": {
+  "fileBytes": 40642,
+  "sections": [
+   "breadcrumb",
+   "main-product",
+   "tabs",
+   "sidebar",
+   "related-products",
+   "recently-products"
+  ],
+  "found": null
+ },
+ "templates__product.-2.json": {
+  "fileBytes": 35059,
+  "sections": [
+   "breadcrumb",
+   "main-product",
+   "tabs",
+   "sidebar",
+   "related-products",
+   "recently-products"
+  ],
+  "found": null
+ },
+ "settings": {
+  "bytes": 18242,
+  "topKeys": [
+   "current"
+  ],
+  "currentKeys": [
+   "color_scheme_dialog",
+   "color_background",
+   "color_focus",
+   "badge_new",
+   "badge_soldout",
+   "badge_preorder",
+   "badge_custom",
+   "tooltip_bg",
+   "library_font",
+   "embed_google_font",
+   "rules_google_font",
+   "font_custom_heading",
+   "hd_fweight",
+   "heading_scale",
+   "h1_size",
+   "h2_size",
+   "h3_size",
+   "h3_size_mb",
+   "h4_size",
+   "h4_size_mb",
+   "page_width",
+   "spacing_sections",
+   "spacing_grid_horizontal",
+   "spacing_grid_vertical",
+   "button_radius",
+   "input_radius",
+   "block_radius",
+   "pr_card_radius",
+   "pr_media_radius",
+   "collection_card_radius",
+   "blog_card_radius",
+   "badge_shape",
+   "label_onsale_style",
+   "use_new_badge",
+   "wishlist_mode",
+   "wis_atc_added",
+   "enable_compare_popup",
+   "effect_secondary_image",
+   "color_shape",
+   "image_source"
+  ],
+  "hasPickMode": false,
+  "cardStyle": "standard",
+  "stickyAtc": null
+ },
+ "cart": {
+  "order": [
+   "heading",
+   "main",
+   "testimonials_8JzFUn",
+   "related",
+   "recently"
+  ],
+  "sections": {
+   "heading": {
+    "type": "main-heading",
+    "settings": [
+     "color_scheme",
+     "spacing_hd",
+     "padding_top",
+     "padding_bottom",
+     "padding_rate"
+    ]
+   },
+   "main": {
+    "type": "main-cart",
+    "settings": [
+     "color_scheme",
+     "show_cart_note",
+     "show_free_shipping_bar",
+     "use_countdown_cart",
+     "countdown_cart_minutes",
+     "countdown_cart_text",
+     "padding_top",
+     "padding_bottom",
+     "padding_rate"
+    ]
+   },
+   "testimonials_8JzFUn": {
+    "type": "testimonials",
+    "settings": [
+     "content_align",
+     "testimonial_des",
+     "col_dk",
+     "col_tb",
+     "col_mb",
+     "navUI",
+     "nav_pos",
+     "nav_des",
+     "dotUI",
+     "dis_dot",
+     "color_scheme",
+     "pr_rating",
+     "section_fullwidth",
+     "padding_top",
+     "padding_bottom",
+     "padding_rate"
+    ]
+   },
+   "related": {
+    "type": "related-products",
+    "settings": [
+     "sec_heading",
+     "heading_tag",
+     "heading_size",
+     "text_color",
+     "heading_align",
+     "sec_subheading",
+     "subheading_size",
+     "heading_reverse",
+     "heading_gap",
+     "sec_heading_spacing",
+     "limit",
+     "product_des",
+     "image_ratio",
+     "image_size",
+     "show_vendor",
+     "col_dk",
+     "col_tb",
+     "col_mb",
+     "navUI",
+     "btn_vi",
+     "nav_des",
+     "nav_shape",
+     "nav_size",
+     "nav_pos",
+     "nav_icon",
+     "dotUI",
+     "color_scheme",
+     "full_width",
+     "padding_top",
+     "padding_bottom",
+     "padding_rate"
+    ]
+   },
+   "recently": {
+    "type": "recently-products",
+    "settings": [
+     "sec_heading",
+     "heading_tag",
+     "heading_size",
+     "text_color",
+     "heading_align",
+     "sec_subheading",
+     "subheading_size",
+     "heading_reverse",
+     "heading_gap",
+     "sec_heading_spacing",
+     "limit",
+     "product_des",
+     "image_ratio",
+     "image_size",
+     "show_vendor",
+     "col_dk",
+     "col_tb",
+     "col_mb",
+     "navUI",
+     "btn_vi",
+     "nav_des",
+     "nav_shape",
+     "nav_size",
+     "nav_pos",
+     "nav_icon",
+     "dotUI",
+     "color_scheme",
+     "full_width",
+     "padding_top",
+     "padding_bottom",
+     "padding_rate"
+    ]
+   }
+  }
+ },
+ "product": {
+  "order": [
+   "breadcrumb",
+   "main-product",
+   "tabs",
+   "sidebar",
+   "related-products",
+   "recently-products"
+  ],
+  "sections": {
+   "breadcrumb": {
+    "type": "brc-nav-product",
+    "blocks": 0
+   },
+   "main-product": {
+    "type": "main-product",
+    "blocks": 2
+   },
+   "tabs": {
+    "type": "main-product-tabs",
+    "blocks": 3
+   },
+   "sidebar": {
+    "type": "sidebar-product",
+    "blocks": 0
+   },
+   "related-products": {
+    "type": "related-products",
+    "blocks": 0
+   },
+   "recently-products": {
+    "type": "recently-products",
+    "blocks": 0
+   }
+  }
+ }
+}

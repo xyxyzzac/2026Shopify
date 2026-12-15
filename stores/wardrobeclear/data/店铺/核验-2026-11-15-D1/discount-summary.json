@@ -1,0 +1,56 @@
+{
+  "measuredAt": "2026-11-14T19:20:53.428Z",
+  "results": [
+    {
+      "code": "CT1FXZS2Y90X",
+      "status": 302,
+      "location": "https://wardrobeclear.com/cart",
+      "before_total": 990,
+      "after_total": 0,
+      "discount_codes": [
+        {
+          "code": "CT1FXZS2Y90X",
+          "applicable": true
+        }
+      ]
+    },
+    {
+      "code": "TESTSHIP",
+      "status": 302,
+      "location": "https://wardrobeclear.com/cart",
+      "before_total": 0,
+      "after_total": 0,
+      "discount_codes": [
+        {
+          "code": "CT1FXZS2Y90X",
+          "applicable": true
+        },
+        {
+          "code": "TESTSHIP",
+          "applicable": false
+        }
+      ]
+    },
+    {
+      "code": "ZZZINVALIDCONTROL9",
+      "status": 302,
+      "location": "https://wardrobeclear.com/cart",
+      "before_total": 0,
+      "after_total": 0,
+      "discount_codes": [
+        {
+          "code": "CT1FXZS2Y90X",
+          "applicable": true
+        },
+        {
+          "code": "TESTSHIP",
+          "applicable": false
+        },
+        {
+          "code": "ZZZINVALIDCONTROL9",
+          "applicable": false
+        }
+      ]
+    }
+  ]
+}

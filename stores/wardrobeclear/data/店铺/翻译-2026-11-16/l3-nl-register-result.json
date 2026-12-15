@@ -1,0 +1,697 @@
+{
+ "at": "2026-11-16T06:39:23.390Z",
+ "locale": "nl",
+ "apply": true,
+ "total": 53,
+ "rows": [
+  {
+   "label": "product:1",
+   "resourceId": "gid://shopify/Product/15454997283049",
+   "key": "title",
+   "chars": 102,
+   "digest": "098ff692c0f3",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:2",
+   "resourceId": "gid://shopify/Product/15454997479657",
+   "key": "title",
+   "chars": 67,
+   "digest": "39ca49e7d50e",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:3",
+   "resourceId": "gid://shopify/Product/15454997610729",
+   "key": "title",
+   "chars": 91,
+   "digest": "abfca0823cac",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:4",
+   "resourceId": "gid://shopify/Product/15454997807337",
+   "key": "title",
+   "chars": 50,
+   "digest": "e9990a77cf0a",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:5",
+   "resourceId": "gid://shopify/Product/15454997905641",
+   "key": "title",
+   "chars": 57,
+   "digest": "3d4ff4aaa56c",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:6",
+   "resourceId": "gid://shopify/Product/15454997971177",
+   "key": "title",
+   "chars": 50,
+   "digest": "27c557bf71c5",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:7",
+   "resourceId": "gid://shopify/Product/15454998069481",
+   "key": "title",
+   "chars": 42,
+   "digest": "29cd3d4f2350",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:8",
+   "resourceId": "gid://shopify/Product/15454998200553",
+   "key": "title",
+   "chars": 59,
+   "digest": "0768de1529e7",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:9",
+   "resourceId": "gid://shopify/Product/15454998298857",
+   "key": "title",
+   "chars": 51,
+   "digest": "7959d711f8ef",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:10",
+   "resourceId": "gid://shopify/Product/15454998593769",
+   "key": "title",
+   "chars": 54,
+   "digest": "b312c9d60f06",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:11",
+   "resourceId": "gid://shopify/Product/15454998659305",
+   "key": "title",
+   "chars": 37,
+   "digest": "a86c2fbc2781",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:12",
+   "resourceId": "gid://shopify/Product/15454998724841",
+   "key": "title",
+   "chars": 94,
+   "digest": "dc15f2937443",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:13",
+   "resourceId": "gid://shopify/Product/15454998855913",
+   "key": "title",
+   "chars": 52,
+   "digest": "5a568da19c88",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:14",
+   "resourceId": "gid://shopify/Product/15454998954217",
+   "key": "title",
+   "chars": 63,
+   "digest": "36b191f380ce",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:15",
+   "resourceId": "gid://shopify/Product/15454999052521",
+   "key": "title",
+   "chars": 54,
+   "digest": "a578a34bf8a0",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:16",
+   "resourceId": "gid://shopify/Product/15454999183593",
+   "key": "title",
+   "chars": 67,
+   "digest": "8fd5734116bc",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:17",
+   "resourceId": "gid://shopify/Product/15454999314665",
+   "key": "title",
+   "chars": 154,
+   "digest": "ca454153fd13",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:18",
+   "resourceId": "gid://shopify/Product/15454999478505",
+   "key": "title",
+   "chars": 83,
+   "digest": "8bd92c65cb1a",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:19",
+   "resourceId": "gid://shopify/Product/15454999642345",
+   "key": "title",
+   "chars": 48,
+   "digest": "1077e530e15f",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:20",
+   "resourceId": "gid://shopify/Product/15454999740649",
+   "key": "title",
+   "chars": 85,
+   "digest": "3c801ffba293",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:21",
+   "resourceId": "gid://shopify/Product/15454999838953",
+   "key": "title",
+   "chars": 40,
+   "digest": "5a6df3376e74",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:22",
+   "resourceId": "gid://shopify/Product/15454999904489",
+   "key": "title",
+   "chars": 30,
+   "digest": "969174856d52",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:23",
+   "resourceId": "gid://shopify/Product/15454999970025",
+   "key": "title",
+   "chars": 65,
+   "digest": "83bd2e31c1a9",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:24",
+   "resourceId": "gid://shopify/Product/15455000068329",
+   "key": "title",
+   "chars": 71,
+   "digest": "e3dccb582c79",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:25",
+   "resourceId": "gid://shopify/Product/15455000166633",
+   "key": "title",
+   "chars": 62,
+   "digest": "2709525e599e",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:26",
+   "resourceId": "gid://shopify/Product/15455000330473",
+   "key": "title",
+   "chars": 51,
+   "digest": "56c1aa61fa06",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:27",
+   "resourceId": "gid://shopify/Product/15455000396009",
+   "key": "title",
+   "chars": 50,
+   "digest": "2da19607fa88",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:28",
+   "resourceId": "gid://shopify/Product/15455000527081",
+   "key": "title",
+   "chars": 48,
+   "digest": "517bf46b6387",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:29",
+   "resourceId": "gid://shopify/Product/15455000592617",
+   "key": "title",
+   "chars": 34,
+   "digest": "634654e0a837",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:30",
+   "resourceId": "gid://shopify/Product/15455000690921",
+   "key": "title",
+   "chars": 65,
+   "digest": "24b3f9b6a60d",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:31",
+   "resourceId": "gid://shopify/Product/15455000821993",
+   "key": "title",
+   "chars": 120,
+   "digest": "d20e6921f8c5",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:32",
+   "resourceId": "gid://shopify/Product/15455000953065",
+   "key": "title",
+   "chars": 88,
+   "digest": "30aa78a2a931",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:33",
+   "resourceId": "gid://shopify/Product/15455001116905",
+   "key": "title",
+   "chars": 102,
+   "digest": "098ff692c0f3",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:34",
+   "resourceId": "gid://shopify/Product/15455001379049",
+   "key": "title",
+   "chars": 65,
+   "digest": "0c3adf56f555",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "product:35",
+   "resourceId": "gid://shopify/Product/15455001444585",
+   "key": "title",
+   "chars": 56,
+   "digest": "fcfaf2d0751f",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "page:about-us",
+   "resourceId": "gid://shopify/Page/166767689961",
+   "key": "title",
+   "chars": 8,
+   "digest": "5d8c71abc527",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "page:terms-of-service",
+   "resourceId": "gid://shopify/Page/167011516649",
+   "key": "title",
+   "chars": 18,
+   "digest": "4afa55bf7aec",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "page:return-policy",
+   "resourceId": "gid://shopify/Page/167011713257",
+   "key": "title",
+   "chars": 12,
+   "digest": "30f47bf4f45a",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "page:shipping-policy",
+   "resourceId": "gid://shopify/Page/167011746025",
+   "key": "title",
+   "chars": 13,
+   "digest": "5bee6d60d809",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "page:privacy-policy",
+   "resourceId": "gid://shopify/Page/167011877097",
+   "key": "title",
+   "chars": 13,
+   "digest": "506ff3946215",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "page:data-sharing-opt-out",
+   "resourceId": "gid://shopify/Page/167103627497",
+   "key": "title",
+   "chars": 16,
+   "digest": "001864d29322",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "page:intellectual-property-rights",
+   "resourceId": "gid://shopify/Page/167254360297",
+   "key": "title",
+   "chars": 30,
+   "digest": "d74bf748a472",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "page:contact-us",
+   "resourceId": "gid://shopify/Page/167254819049",
+   "key": "title",
+   "chars": 7,
+   "digest": "98b67063cf8e",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "collection:主页",
+   "resourceId": "gid://shopify/Collection/514104066281",
+   "key": "title",
+   "chars": 11,
+   "digest": "3e0d676d2d85",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "collection:Clothing",
+   "resourceId": "gid://shopify/Collection/514139914473",
+   "key": "title",
+   "chars": 7,
+   "digest": "5bea3ab36d88",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "collection:Home & Living",
+   "resourceId": "gid://shopify/Collection/514139947241",
+   "key": "title",
+   "chars": 5,
+   "digest": "45f78e0e3aaa",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "collection:Everyday Essentials",
+   "resourceId": "gid://shopify/Collection/514139980009",
+   "key": "title",
+   "chars": 21,
+   "digest": "5be62697b358",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "collection:Accessories",
+   "resourceId": "gid://shopify/Collection/514140012777",
+   "key": "title",
+   "chars": 11,
+   "digest": "b08648dbd62b",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "collection:All Products",
+   "resourceId": "gid://shopify/Collection/514509963497",
+   "key": "title",
+   "chars": 14,
+   "digest": "a9463067273a",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "menu:菜单-1",
+   "resourceId": "gid://shopify/Menu/295878623465",
+   "key": "title",
+   "chars": 6,
+   "digest": "1c245141a118",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "menu:页脚菜单",
+   "resourceId": "gid://shopify/Menu/295878656233",
+   "key": "title",
+   "chars": 13,
+   "digest": "af912534d0a9",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "menu:客户账户主菜单",
+   "resourceId": "gid://shopify/Menu/295878689001",
+   "key": "title",
+   "chars": 22,
+   "digest": "64a2e9ee9edf",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  },
+  {
+   "label": "menu:Help",
+   "resourceId": "gid://shopify/Menu/302467055849",
+   "key": "title",
+   "chars": 4,
+   "digest": "b79cac926e0b",
+   "userErrors": [],
+   "registered": 1,
+   "readback": 1,
+   "outdated": [
+    false
+   ]
+  }
+ ]
+}

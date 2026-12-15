@@ -1,0 +1,108 @@
+{
+  "WC": {
+    "assets/hdt-product-card.scss.css": {
+      "size": 56376,
+      "card": [
+        "7: .hdt-card-product__media {",
+        "12: --ratio-percent: calc(100% / (var(--aspect-ratiocus1)));",
+        "130: .hdt-card-product.hdt-pr-sold_out .hdt-card-product__media::before {",
+        "148: aspect-ratio: 1;",
+        "176: .hdt-card-product.hdt-pr-sold_out:not(.hdt-pr-wishlist) .hdt-card-product__media > *:not(.hdt-badge__wrapp):not(.hdt-card-product__media-wrapp),",
+        "208: .hdt-card-product__media .hdt-pr_btn:hover {",
+        "350: .hdt-card-product .hdt-card-product__media::before {",
+        "363: .hdt-card-product.hdt-colors-selected .hdt-card-product__media .hdt-product-hover-img {",
+        "366: .hdt-product.hdt-colors-selected .hdt-card-product__media .hdt-product-main-img {",
+        "403: .hdt-card-product .hdt-card-product__media .hdt-size-list-wrapper {",
+        "426: .hdt-card-product__media .hdt-size-list {",
+        "566: .hdt-card-product__media .hdt-pr-countdown {",
+        "572: aspect-ratio: 1;",
+        "593: aspect-ratio: 1;",
+        "604: aspect-ratio: 1;",
+        "644: aspect-ratio: auto;",
+        "684: aspect-ratio: 1;",
+        "756: .hdt-card-product__media :where(.hdt-card-product__btn-wishlist,.hdt-card-product__btn-compare) {"
+      ],
+      "grid": [
+        "23: --atc-cl: rgb(var(--color-button-text));",
+        "24: --atc-bg-cl: rgb(var(--color-button));",
+        "25: --atc-hover-cl: rgb(var(--color-button));",
+        "26: --atc-hover-bg-cl: rgb(var(--color-button-text));",
+        "28: --wishlist-cl: rgb(var(--color-button-text));",
+        "29: --wishlist-bg-cl: rgb(var(--color-button));",
+        "30: --wishlist-hover-cl: rgb(var(--color-button));",
+        "31: --wishlist-hover-bg-cl: rgb(var(--color-button-text));"
+      ],
+      "pdp": [
+        "217: .hdt-product-form {",
+        "220: .hdt-product-form .hdt-quantity-wrapp {",
+        "236: .hdt-product-form .hdt-quantity__input {",
+        "347: .swatch_color_style_2 .hdt-color-list-item.is--color-link > a {",
+        "714: .hdt-product-btns .hdt-ultra_btn_parent, .hdt-product-form {",
+        "728: .hdt-product-form .hdt-quantity-wrapp,",
+        "812: .hdt-product-btns .hdt-ultra_btn_parent, .hdt-product-form {",
+        "823: .hdt-product-form .hdt-quantity-wrapp {",
+        "827: .hdt-product-form .hdt-quantity-wrapp+.hdt-ultra_btn_parent .hdt-pr_btn {",
+        "904: .hdt-product-form .hdt-quantity-wrapp {"
+      ]
+    },
+    "assets/hdt-collection.css": {
+      "err": "Unexpected end of JSON input"
+    },
+    "assets/hdt-product.css": {
+      "err": "Unexpected end of JSON input"
+    }
+  },
+  "GM": {
+    "assets/hdt-product-card.scss.css": {
+      "size": 56376,
+      "card": [
+        "7: .hdt-card-product__media {",
+        "12: --ratio-percent: calc(100% / (var(--aspect-ratiocus1)));",
+        "130: .hdt-card-product.hdt-pr-sold_out .hdt-card-product__media::before {",
+        "148: aspect-ratio: 1;",
+        "176: .hdt-card-product.hdt-pr-sold_out:not(.hdt-pr-wishlist) .hdt-card-product__media > *:not(.hdt-badge__wrapp):not(.hdt-card-product__media-wrapp),",
+        "208: .hdt-card-product__media .hdt-pr_btn:hover {",
+        "350: .hdt-card-product .hdt-card-product__media::before {",
+        "363: .hdt-card-product.hdt-colors-selected .hdt-card-product__media .hdt-product-hover-img {",
+        "366: .hdt-product.hdt-colors-selected .hdt-card-product__media .hdt-product-main-img {",
+        "403: .hdt-card-product .hdt-card-product__media .hdt-size-list-wrapper {",
+        "426: .hdt-card-product__media .hdt-size-list {",
+        "566: .hdt-card-product__media .hdt-pr-countdown {",
+        "572: aspect-ratio: 1;",
+        "593: aspect-ratio: 1;",
+        "604: aspect-ratio: 1;",
+        "644: aspect-ratio: auto;",
+        "684: aspect-ratio: 1;",
+        "756: .hdt-card-product__media :where(.hdt-card-product__btn-wishlist,.hdt-card-product__btn-compare) {"
+      ],
+      "grid": [
+        "23: --atc-cl: rgb(var(--color-button-text));",
+        "24: --atc-bg-cl: rgb(var(--color-button));",
+        "25: --atc-hover-cl: rgb(var(--color-button));",
+        "26: --atc-hover-bg-cl: rgb(var(--color-button-text));",
+        "28: --wishlist-cl: rgb(var(--color-button-text));",
+        "29: --wishlist-bg-cl: rgb(var(--color-button));",
+        "30: --wishlist-hover-cl: rgb(var(--color-button));",
+        "31: --wishlist-hover-bg-cl: rgb(var(--color-button-text));"
+      ],
+      "pdp": [
+        "217: .hdt-product-form {",
+        "220: .hdt-product-form .hdt-quantity-wrapp {",
+        "236: .hdt-product-form .hdt-quantity__input {",
+        "347: .swatch_color_style_2 .hdt-color-list-item.is--color-link > a {",
+        "714: .hdt-product-btns .hdt-ultra_btn_parent, .hdt-product-form {",
+        "728: .hdt-product-form .hdt-quantity-wrapp,",
+        "812: .hdt-product-btns .hdt-ultra_btn_parent, .hdt-product-form {",
+        "823: .hdt-product-form .hdt-quantity-wrapp {",
+        "827: .hdt-product-form .hdt-quantity-wrapp+.hdt-ultra_btn_parent .hdt-pr_btn {",
+        "904: .hdt-product-form .hdt-quantity-wrapp {"
+      ]
+    },
+    "assets/hdt-collection.css": {
+      "err": "Unexpected end of JSON input"
+    },
+    "assets/hdt-product.css": {
+      "err": "Unexpected end of JSON input"
+    }
+  }
+}

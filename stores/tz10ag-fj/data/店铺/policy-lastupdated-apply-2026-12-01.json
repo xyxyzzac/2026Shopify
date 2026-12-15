@@ -1,0 +1,24 @@
+{
+  "WC": {
+    "before": 18306,
+    "after": 0,
+    "userErrors": [],
+    "placeholderGone": true,
+    "legalKept": false
+  },
+  "GM": {
+    "before": 18306,
+    "after": 0,
+    "userErrors": [
+      {
+        "code": null,
+        "field": [
+          "shopPolicy"
+        ],
+        "message": "Automatic management for Privacy Policy must be turned off in order to make changes."
+      }
+    ],
+    "placeholderGone": true,
+    "legalKept": false
+  }
+}

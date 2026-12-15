@@ -1,0 +1,19 @@
+{
+ "themeFilesUpsert": {
+  "upsertedThemeFiles": [
+   {
+    "filename": "snippets/card-price.liquid",
+    "size": "5649"
+   },
+   {
+    "filename": "snippets/card-product1.liquid",
+    "size": "6620"
+   },
+   {
+    "filename": "sections/gmx-product-grid.liquid",
+    "size": "6955"
+   }
+  ],
+  "userErrors": []
+ }
+}

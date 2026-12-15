@@ -1,0 +1,26 @@
+{
+ "wc": {
+  "userErrors": [],
+  "base": {
+   "size": "134025",
+   "chars": 133857,
+   "sha": "78c0916bbc43083b",
+   "exactEqual": true
+  },
+  "brc": {
+   "size": "9406",
+   "chars": 9406,
+   "hasAllProducts": true,
+   "hasTitle": true
+  }
+ },
+ "gmx": {
+  "userErrors": [],
+  "base": {
+   "size": "135027",
+   "chars": 134743,
+   "sha": "0c5659d76a531618",
+   "exactEqual": true
+  }
+ }
+}

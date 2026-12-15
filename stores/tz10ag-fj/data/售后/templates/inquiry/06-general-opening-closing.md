@@ -23,11 +23,12 @@
 | 需要客户回信息 | Looking forward to your reply so we can move this forward. |
 | 已解决 | Glad we could help. Thanks again for your patience. |
 
-统一署名（不要换）：
+统一署名（2026-11-27 起三行制，署名按班次：白班 08:00–20:00 CST = `Emma`，夜班 20:00–08:00 CST = `Lucas`；同一线程不换人）：
 
 ~~~
 Best regards,
-Glomyx Support Team
+{{agent_name}}
+Glomyx Support
 ~~~
 
 ## 3. 回复时效句式（要写就照抄）

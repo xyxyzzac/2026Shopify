@@ -1,0 +1,113 @@
+{
+  "at": "2026-11-27T16:38:44.224Z",
+  "productId": "gid://shopify/Product/15581384867928",
+  "log": [
+    {
+      "step": "current option",
+      "ok": true,
+      "detail": {
+        "name": "Color",
+        "values": [
+          "Black"
+        ],
+        "variants": [
+          "Black"
+        ]
+      }
+    },
+    {
+      "step": "option values add",
+      "ok": false,
+      "detail": [
+        {
+          "field": [
+            "optionValuesToAdd",
+            "0",
+            "name"
+          ],
+          "message": "Option value already exists."
+        }
+      ]
+    },
+    {
+      "step": "variants create",
+      "ok": true,
+      "detail": [
+        {
+          "id": "gid://shopify/ProductVariant/68351699779672",
+          "title": "Pink"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68351699812440",
+          "title": "White"
+        }
+      ]
+    },
+    {
+      "step": "price/weight update",
+      "ok": true,
+      "detail": [
+        {
+          "t": "Black",
+          "p": "36.90",
+          "c": "139.90",
+          "w": {
+            "value": 0.39,
+            "unit": "KILOGRAMS"
+          },
+          "tracked": true
+        },
+        {
+          "t": "Pink",
+          "p": "36.90",
+          "c": "139.90",
+          "w": {
+            "value": 0.39,
+            "unit": "KILOGRAMS"
+          },
+          "tracked": true
+        },
+        {
+          "t": "White",
+          "p": "36.90",
+          "c": "139.90",
+          "w": {
+            "value": 0.39,
+            "unit": "KILOGRAMS"
+          },
+          "tracked": true
+        }
+      ]
+    },
+    {
+      "step": "media create",
+      "ok": true,
+      "detail": [
+        {
+          "id": "gid://shopify/MediaImage/47398192447576",
+          "alt": "Black Glomyx 4K 64MP flip-screen digital camera on a marble table, with included accessories labelled below",
+          "st": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/47398192480344",
+          "alt": "Pink Glomyx 4K 64MP flip-screen digital camera beside fruit on a table, with included accessories labelled below",
+          "st": "UPLOADED"
+        },
+        {
+          "id": "gid://shopify/MediaImage/47398192513112",
+          "alt": "White Glomyx 4K 64MP flip-screen digital camera on a marble table beside a laptop, accessories labelled below",
+          "st": "UPLOADED"
+        }
+      ]
+    },
+    {
+      "step": "bind images",
+      "ok": true,
+      "detail": [
+        "Black→null",
+        "Pink→null",
+        "White→null"
+      ]
+    }
+  ]
+}

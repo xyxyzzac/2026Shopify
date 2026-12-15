@@ -1,0 +1,110 @@
+{
+ "390": {
+  "gap": 39,
+  "tabsSec": {
+   "id": "shopify-section-template--28659542491369__tabs",
+   "top": 3562,
+   "bottom": 8842,
+   "h": 5281,
+   "pb": "0px",
+   "mb": "0px"
+  },
+  "tabContent": {
+   "top": 3604,
+   "bottom": 8801,
+   "h": 5198,
+   "pb": "20px",
+   "mb": "0px"
+  },
+  "rvSec": {
+   "id": "shopify-section-template--28659542491369__reviews",
+   "top": 8881,
+   "bottom": 12403,
+   "h": 3522,
+   "pt": "0px",
+   "pb": "0px",
+   "mt": "39px"
+  },
+  "rv": {
+   "top": 8881,
+   "bottom": 12403,
+   "h": 3522,
+   "pt": "40px",
+   "pb": "40px",
+   "mt": "0px",
+   "mb": "0px"
+  },
+  "sizeHelp": {
+   "top": 8640,
+   "bottom": 8664,
+   "h": 24,
+   "tag": "H3",
+   "cls": "",
+   "mb": "0px"
+  },
+  "sizeHelpParent": {
+   "tag": "DIV",
+   "top": 3625,
+   "bottom": 8781,
+   "h": 5157,
+   "pb": "0px",
+   "mb": "0px"
+  },
+  "inside": [],
+  "stack": []
+ },
+ "1440": {
+  "gap": 56,
+  "tabsSec": {
+   "id": "shopify-section-template--28659542491369__tabs",
+   "top": 2443,
+   "bottom": 8828,
+   "h": 6385,
+   "pb": "0px",
+   "mb": "0px"
+  },
+  "tabContent": {
+   "top": 2503,
+   "bottom": 8747,
+   "h": 6244,
+   "pb": "35px",
+   "mb": "0px"
+  },
+  "rvSec": {
+   "id": "shopify-section-template--28659542491369__reviews",
+   "top": 8884,
+   "bottom": 10245,
+   "h": 1361,
+   "pt": "0px",
+   "pb": "0px",
+   "mt": "56px"
+  },
+  "rv": {
+   "top": 8884,
+   "bottom": 10245,
+   "h": 1361,
+   "pt": "64px",
+   "pb": "64px",
+   "mt": "0px",
+   "mb": "0px"
+  },
+  "sizeHelp": {
+   "top": 8624,
+   "bottom": 8672,
+   "h": 48,
+   "tag": "H3",
+   "cls": "",
+   "mb": "0px"
+  },
+  "sizeHelpParent": {
+   "tag": "DIV",
+   "top": 2539,
+   "bottom": 8712,
+   "h": 6173,
+   "pb": "0px",
+   "mb": "0px"
+  },
+  "inside": [],
+  "stack": []
+ }
+}

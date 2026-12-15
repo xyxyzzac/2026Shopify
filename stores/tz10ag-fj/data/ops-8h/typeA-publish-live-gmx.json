@@ -1,0 +1,44 @@
+{
+  "key": "gmx",
+  "at": "2026-11-28T13:57:33.074Z",
+  "pages": {
+    "https://glomyx.com/": {
+      "url": "https://glomyx.com/",
+      "status": 200,
+      "bytes": 224866,
+      "title": "glomyx",
+      "badge": 1,
+      "priceVariant": 0,
+      "prices": {
+        "€29,99": 5,
+        "€36,90": 0,
+        "€45,00": 0
+      },
+      "addToCart": 1,
+      "bclassMarkerInline": 0,
+      "cssHref": "//glomyx.com/cdn/shop/t/16/assets/hdt-product-card.scss.css?v=73162948398100541141795864608"
+    },
+    "https://glomyx.com/products/brightmas-smart-balcony-lights": {
+      "url": "https://glomyx.com/products/brightmas-smart-balcony-lights",
+      "status": "FAIL",
+      "bytes": 0
+    },
+    "https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera": {
+      "url": "https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera",
+      "status": "FAIL",
+      "bytes": 0
+    },
+    "https://glomyx.com/products/christmas": {
+      "url": "https://glomyx.com/products/christmas",
+      "status": "FAIL",
+      "bytes": 0
+    }
+  },
+  "css": {
+    "href": "//glomyx.com/cdn/shop/t/16/assets/hdt-product-card.scss.css?v=73162948398100541141795864608",
+    "status": "FAIL",
+    "bytes": 0,
+    "marker": 0,
+    "ruleCount": 0
+  }
+}

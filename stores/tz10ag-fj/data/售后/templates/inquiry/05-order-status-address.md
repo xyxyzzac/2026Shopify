@@ -1,8 +1,8 @@
 # 05 · 订单状态 / 改地址 / 取消（Order status, address change, cancellation）
 
-> 适用店铺：glomyx.com（英文回复）｜版本：v1.0 · 2026-11-12
+> 适用店铺：glomyx.com（英文回复）｜版本：v1.1 · 2026-11-29（处理时间 3 → **2 个工作日**，董事长 2026-11-29）
 > 适用场景：客户问"我的订单到哪了 / 改地址 / 想取消"
-> 依据页面：/pages/shipping-delivery（处理 3 工作日、tracking）＋ /pages/return-policy §1（发货前可取消）
+> 依据页面：`/policies/shipping-policy`（处理 **2 个工作日**、tracking）＋ /pages/return-policy §1（发货前可取消）
 > 本模板不新增任何政策页以外的承诺。
 
 ## 1. 适用 / 不适用
@@ -23,12 +23,13 @@ Thanks for your message. To check your order and give you a precise answer, coul
 - your order number,
 - the email address you used at checkout.
 
-Here is how our orders work: orders are processed within 3 business days after payment is confirmed, and once your order has been dispatched we send you an email with a tracking number. You can also track your package on the carrier's website.
+Here is how our orders work: orders are processed within 2 business days after payment is confirmed, and once your order has been dispatched we send you an email with a tracking number. You can also track your package on the carrier's website.
 
 If you already have a tracking number and it has not updated, please reply with the order number and we will help track it.
 
 Best regards,
-Glomyx Support Team
+{{agent_name}}
+Glomyx Support
 ~~~
 
 ### B：发货前取消
@@ -45,7 +46,8 @@ You can cancel your order for a full refund (including any shipping paid) at any
 Once a cancellation is approved, we refund you within 5–7 business days, and your bank may take an additional 3–5 business days to post the refund to your account. Refunds are issued to the original payment method.
 
 Best regards,
-Glomyx Support Team
+{{agent_name}}
+Glomyx Support
 ~~~
 
 ### C：改地址（仅发货前，措辞不外推）
@@ -57,17 +59,18 @@ Hi {{customer_name}},
 
 Thanks for your message. Please reply with your order number {{order_number}} and the full corrected delivery address as soon as possible.
 
-If your order has not been dispatched yet, we will check what we can do. Orders are processed within 3 business days after payment is confirmed, so the sooner you reply, the better the chance we can help before dispatch.
+If your order has not been dispatched yet, we will check what we can do. Orders are processed within 2 business days after payment is confirmed, so the sooner you reply, the better the chance we can help before dispatch.
 
 Best regards,
-Glomyx Support Team
+{{agent_name}}
+Glomyx Support
 ~~~
 
 ## 3. 依据对照
 
 | 英文承诺 | 政策页原句 |
 |---|---|
-| 3 个工作日处理 | /pages/shipping-delivery §2："Orders are processed within 3 business days after payment is confirmed." |
+| 2 个工作日处理 | /pages/shipping-delivery §2："Orders are processed within 2 business days after payment is confirmed." |
 | 发货后邮件给 tracking | 同上 §2 + §5 |
 | 发货前取消全额退款（含运费） | /pages/return-policy §1："You can cancel your order for a full refund (including any shipping paid) at any time before it is shipped." |
 | 取消后退款 5–7 + 银行 3–5 | /pages/return-policy §1："Approved cancellations are refunded within 5–7 business days after approval; your bank may take an additional 3–5 business days to post the refund." |
@@ -87,4 +90,4 @@ Glomyx Support Team
 |---|---|---|
 | {{customer_name}} | 否 | — |
 | {{order_number}} | 是 | 没有就先要（A 版就是用来要的） |
-| （无签名变量） | — | 落款固定 **Glomyx Support Team**（不署个人名、不带邮箱行） |
+| {{agent_name}} | 是 | 署名：白班 `Emma`（08:00–20:00 CST）/ 夜班 `Lucas`（20:00–08:00 CST）；同一线程不换人 |

@@ -1,0 +1,111 @@
+{
+ "themeId": 190777622761,
+ "asset": "config/settings_data.json",
+ "status": 200,
+ "size": 13310,
+ "chars": 18263,
+ "updatedAt": "2026-11-28T17:54:04+08:00",
+ "keyCount": 177,
+ "mismatch": [],
+ "free_shipping_amount": 30,
+ "accentStillRed": "12/12",
+ "salePriceStillRed": "12/12",
+ "schemes": {
+  "scheme-1": {
+   "text": "#111111",
+   "text2": "#5A5A5A",
+   "line_border": "#e6e6e6",
+   "button_border": "#000000",
+   "accent_color": "#db1215",
+   "sale_price": "#db1215"
+  },
+  "scheme-2": {
+   "text": "#111111",
+   "text2": "#5A5A5A",
+   "line_border": "#e6e6e6",
+   "button_border": "#e6e6e6",
+   "accent_color": "#db1215",
+   "sale_price": "#db1215"
+  },
+  "scheme-3": {
+   "text": "#111111",
+   "text2": "#000000",
+   "line_border": "#e6e6e6",
+   "button_border": "#f2f2f2",
+   "accent_color": "#db1215",
+   "sale_price": "#db1215"
+  },
+  "scheme-4": {
+   "text": "#111111",
+   "text2": "#5A5A5A",
+   "line_border": "#e6e6e6",
+   "button_border": "#000000",
+   "accent_color": "#db1215",
+   "sale_price": "#db1215"
+  },
+  "scheme-5": {
+   "text": "#111111",
+   "text2": "#45535e",
+   "line_border": "#000000",
+   "button_border": "#000000",
+   "accent_color": "#db1215",
+   "sale_price": "#db1215"
+  },
+  "scheme-67a7ca9f-3333-4245-b79f-2e9849d7e615": {
+   "text": "#ffffff",
+   "text2": "#e7e7e7",
+   "line_border": "#444444",
+   "button_border": "#ffffff",
+   "accent_color": "#db1215",
+   "sale_price": "#db1215"
+  },
+  "scheme-4f7d5921-8567-40ac-8211-ef87792674d6": {
+   "text": "#111111",
+   "text2": "#5A5A5A",
+   "line_border": "#e6e6e6",
+   "button_border": "#000000",
+   "accent_color": "#db1215",
+   "sale_price": "#db1215"
+  },
+  "scheme-4f7d5921-8567-40ac-8211-ef87792674d3": {
+   "text": "#111111",
+   "text2": "#ffffff",
+   "line_border": "#e6e6e6",
+   "button_border": "#db1215",
+   "accent_color": "#db1215",
+   "sale_price": "#db1215"
+  },
+  "scheme-0b3511d3-ef41-4e37-b0eb-42ef14af208b": {
+   "text": "#ffffff",
+   "text2": "#5A5A5A",
+   "line_border": "#e6e6e6",
+   "button_border": "#efefef",
+   "accent_color": "#db1215",
+   "sale_price": "#db1215"
+  },
+  "scheme-672bceb9-5154-411c-8f06-538dd1640832": {
+   "text": "#ffffff",
+   "text2": "#ffffff",
+   "line_border": "#e6e6e6",
+   "button_border": "#ffffff",
+   "accent_color": "#db1215",
+   "sale_price": "#db1215"
+  },
+  "scheme-00a29035-eaa1-46e8-96a5-c2a7eb39a431": {
+   "text": "#111111",
+   "text2": "#5A5A5A",
+   "line_border": "#e6e6e6",
+   "button_border": "#000000",
+   "accent_color": "#db1215",
+   "sale_price": "#db1215"
+  },
+  "scheme-edc2b340-d732-4ec8-a819-105f5a05ffd6": {
+   "text": "#ffffff",
+   "text2": "#5A5A5A",
+   "line_border": "#e6e6e6",
+   "button_border": "#000000",
+   "accent_color": "#db1215",
+   "sale_price": "#db1215"
+  }
+ }
+}

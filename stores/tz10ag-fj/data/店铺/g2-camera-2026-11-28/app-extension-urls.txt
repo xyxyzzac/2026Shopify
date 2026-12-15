@@ -1,0 +1,3 @@
+/cdn/shop/prod/app-extension/01405986-ae6f-4fcc-adaa-2a21f14efc9f/1795596409944/public/fonts/sl-theme-iconfont.woff2
+/cdn/shop/prod/app-extension/01405986-ae6f-4fcc-adaa-2a21f14efc9f/1795596409944/public/fonts/sl-theme-iconfont.woff
+/cdn/shop/prod/app-extension/01405986-ae6f-4fcc-adaa-2a21f14efc9f/1795596409944/public/fonts/sl-theme-iconfont.ttf

@@ -1,0 +1,28 @@
+{
+ "handle": "glowlume-lights",
+ "before": {
+  "chars": 5908,
+  "hasMark": false,
+  "wrapped": false
+ },
+ "afterChars": 6812,
+ "mutation": {
+  "product": {
+   "id": "gid://shopify/Product/15521514160216"
+  },
+  "userErrors": []
+ },
+ "readback": {
+  "chars": 6815,
+  "hasMark": true,
+  "wrapped": true,
+  "rulesHit": 8,
+  "rulesTotal": 8,
+  "h2": 3,
+  "h3": 3,
+  "img": 1,
+  "video": 3,
+  "article": 0,
+  "section": 4
+ }
+}

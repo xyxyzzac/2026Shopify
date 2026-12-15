@@ -1,0 +1,119 @@
+{
+ "tag": "glow",
+ "handle": "glowlume-lights",
+ "width": 1440,
+ "info": {
+  "country": "AT",
+  "currency": "EUR",
+  "scrollW": 1544,
+  "innerW": 1440
+ },
+ "mapEntries": 3,
+ "variants": [
+  {
+   "id": "68123657338968",
+   "title": "2.1m-400leds",
+   "price": "45.00",
+   "compareAt": "90.00",
+   "map": [
+    4500,
+    9000
+   ]
+  },
+  {
+   "id": "68123657371736",
+   "title": "1.8m-400leds",
+   "price": "29.99",
+   "compareAt": "59.98",
+   "map": [
+    2999,
+    5998
+   ]
+  },
+  {
+   "id": "68123657404504",
+   "title": "1.5m-400leds",
+   "price": "29.99",
+   "compareAt": "59.98",
+   "map": [
+    2999,
+    5998
+   ]
+  }
+ ],
+ "mapMismatch": 0,
+ "dom": [
+  {
+   "variant": "68123657338968",
+   "title": "2.1m-400leds",
+   "now": "€45,00",
+   "was": "€90,00",
+   "display": "block",
+   "deco": "line-through",
+   "color": "rgb(154, 154, 154)",
+   "fontSize": "18px",
+   "nowBox": [
+    752,
+    193,
+    93,
+    44
+   ],
+   "wasBox": [
+    857,
+    203,
+    64,
+    31
+   ],
+   "scrollW": 1440,
+   "innerW": 1440
+  },
+  {
+   "variant": "68123657371736",
+   "title": "1.8m-400leds",
+   "now": "€29,99",
+   "was": "€59,98",
+   "display": "block",
+   "deco": "line-through",
+   "color": "rgb(154, 154, 154)",
+   "fontSize": "18px",
+   "nowBox": [
+    752,
+    193,
+    90,
+    44
+   ],
+   "wasBox": [
+    854,
+    203,
+    63,
+    31
+   ],
+   "scrollW": 1440,
+   "innerW": 1440
+  },
+  {
+   "variant": "68123657404504",
+   "title": "1.5m-400leds",
+   "now": "€29,99",
+   "was": "€59,98",
+   "display": "block",
+   "deco": "line-through",
+   "color": "rgb(154, 154, 154)",
+   "fontSize": "18px",
+   "nowBox": [
+    752,
+    193,
+    90,
+    44
+   ],
+   "wasBox": [
+    854,
+    203,
+    63,
+    31
+   ],
+   "scrollW": 1440,
+   "innerW": 1440
+  }
+ ]
+}

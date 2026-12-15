@@ -1,0 +1,13 @@
+{
+  "curtain": {
+    "errors": [],
+    "after": [
+      "3.3 ft x 3.3 ft (1m x 1m) | BOE100153-AB | 29.98/59.96 | qty 1000",
+      "5.5 ft x 5.5 ft (2m x 2m) | BOE100153-AC | 36.98/73.96 | qty 1000",
+      "9.8 ft x 9.8 ft (3m x 3m) | BOE100153-AC-1 | 44.98/89.96 | qty 1000"
+    ]
+  },
+  "christmasSource": {
+    "error": "Unexpected token '<', \"<!DOCTYPE \"... is not valid JSON"
+  }
+}

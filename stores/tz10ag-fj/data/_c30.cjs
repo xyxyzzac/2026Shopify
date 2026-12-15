@@ -1,0 +1,11 @@
+﻿const fs=require("fs");
+const dir="stores/tz10ag-fj/data/cam-1to1/";
+let t=JSON.parse(fs.readFileSync(dir+"product.1to1cam.json","utf8"));
+const g=t.sections["main-product"].blocks["group_product_rjwCiM"].blocks;
+let liq=g["custom_liquid_priceLine"].settings.liquid;
+const before=liq;
+liq=liq.replace('class="gmx-now" style="font-size:26px;font-weight:700;letter-spacing:-.2px"','class="gmx-now" style="font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414"');
+if(liq===before) throw new Error("replace failed");
+g["custom_liquid_priceLine"].settings.liquid=liq;
+fs.writeFileSync(dir+"product.1to1cam.json",JSON.stringify(t,null,2));
+console.log("patched gmx-now color;", "color:#141414 in html?", liq.includes("color:#141414"));

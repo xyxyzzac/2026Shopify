@@ -1,0 +1,140 @@
+{
+  "at": "2026-11-15T16:53:14.214Z",
+  "dryRun": true,
+  "policy": {
+    "label": "ShopPolicy SHIPPING_POLICY",
+    "ok": true,
+    "errs": [],
+    "tailBytesCompared": 3008,
+    "tokenRows": [
+      {
+        "token": "$6.99",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "$30.00",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "€6.49",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "€27.49",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "£5.49",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "£23.49",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "C$9.49",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "C$40.99",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "10–17 business days",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "3 business days",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "international air express",
+        "before": 2,
+        "after": 2
+      },
+      {
+        "token": "one shipping service: Express",
+        "before": 2,
+        "after": 2
+      }
+    ]
+  },
+  "page": {
+    "label": "Page shipping-policy",
+    "ok": true,
+    "errs": [],
+    "tailBytesCompared": 3976,
+    "tokenRows": [
+      {
+        "token": "$6.99",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "$30.00",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "€6.49",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "€27.49",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "£5.49",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "£23.49",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "C$9.49",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "C$40.99",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "10–17 business days",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "3 business days",
+        "before": 1,
+        "after": 1
+      },
+      {
+        "token": "international air express",
+        "before": 2,
+        "after": 2
+      },
+      {
+        "token": "one shipping service: Express",
+        "before": 2,
+        "after": 2
+      }
+    ]
+  }
+}

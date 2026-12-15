@@ -1,0 +1,33 @@
+{
+  "measuredAt": "2026-11-16T03:26:00Z",
+  "measuredAtLocal": "2026-11-16 11:26 CST",
+  "purpose": "CEO 要求补证：Atlantis 是否 422 / SG 是否 6.99（原引用文件 l1-nonship-test2.json 已被覆盖为全 429）",
+  "script": "l1-nonship-retest.cjs",
+  "runNote": "脚本每例 add + rates 各重试 3 次、间隔 15s；第 3 例（IN）执行中进程被我中止（等待过久），脚本末尾落盘未执行 → 本文件为人工按运行日志转录",
+  "results": [
+    { "case": "ZZ Atlantis（不存在的国家）", "country": "Atlantis", "addStatus": 429, "ratesStatus": 429, "rateCount": 0, "attempts": "add 3/3 全 429，rates 3/3 全 429" },
+    { "case": "SG 新加坡", "country": "Singapore", "addStatus": 429, "ratesStatus": 429, "rateCount": 0, "attempts": "add 3/3 全 429，rates 3/3 全 429" },
+    { "case": "IN 印度", "country": "India", "addStatus": 429, "ratesStatus": null, "rateCount": 0, "attempts": "add 3/3 全 429 后进程被中止，rates 未执行" },
+    { "case": "US 美国", "country": "United States", "addStatus": null, "ratesStatus": null, "rateCount": 0, "attempts": "未执行（进程中止）" }
+  ],
+  "conclusion": "截至 11:26 CST，前台 /cart/add.js 与 /cart/shipping_rates.json 对本次补测全部返回 429，无法取得 Atlantis 422 或 SG 6.99 的新证据；「端点校验国家」论断维持撤回状态。",
+  "rawConsole": [
+    "ZZ Atlantis（不存在的国家，验证端点是否校验国家） add: 429，等 15s 重试 (1/3)",
+    "ZZ Atlantis（不存在的国家，验证端点是否校验国家） add: 429，等 15s 重试 (2/3)",
+    "ZZ Atlantis（不存在的国家，验证端点是否校验国家） add: 429，等 15s 重试 (3/3)",
+    "ZZ Atlantis（不存在的国家，验证端点是否校验国家） rates: 429，等 15s 重试 (1/3)",
+    "ZZ Atlantis（不存在的国家，验证端点是否校验国家） rates: 429，等 15s 重试 (2/3)",
+    "ZZ Atlantis（不存在的国家，验证端点是否校验国家） rates: 429，等 15s 重试 (3/3)",
+    "ZZ Atlantis（不存在的国家，验证端点是否校验国家）: add=429 rates=429 count=0 body=",
+    "SG 新加坡 add: 429，等 15s 重试 (1/3)",
+    "SG 新加坡 add: 429，等 15s 重试 (2/3)",
+    "SG 新加坡 add: 429，等 15s 重试 (3/3)",
+    "SG 新加坡 rates: 429，等 15s 重试 (1/3)",
+    "SG 新加坡 rates: 429，等 15s 重试 (2/3)",
+    "SG 新加坡 rates: 429，等 15s 重试 (3/3)",
+    "SG 新加坡: add=429 rates=429 count=0 body=",
+    "IN 印度（31 国之外） add: 429，等 15s 重试 (1/3)",
+    "IN 印度（31 国之外） add: 429，等 15s 重试 (2/3)",
+    "IN 印度（31 国之外） add: 429，等 15s 重试 (3/3)"
+  ]
+}

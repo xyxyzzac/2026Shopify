@@ -1,0 +1,42 @@
+[
+  {
+    "id": "wc-home",
+    "url": "https://wardrobeclear.com/",
+    "found": true,
+    "footerTop": 4705,
+    "footerH": 453,
+    "invisibleChildren": 0,
+    "totalChildren": 82,
+    "text": "If you have any questions or require further assistance, please contact us: Mon – Fri : 09:00 AM – 18:00 PM Weekend : 09"
+  },
+  {
+    "id": "wc-collection",
+    "url": "https://wardrobeclear.com/collections/all-products",
+    "found": true,
+    "footerTop": 5827,
+    "footerH": 453,
+    "invisibleChildren": 0,
+    "totalChildren": 82,
+    "text": "If you have any questions or require further assistance, please contact us: Mon – Fri : 09:00 AM – 18:00 PM Weekend : 09"
+  },
+  {
+    "id": "gm-home",
+    "url": "https://glomyx.com/",
+    "found": true,
+    "footerTop": 2282,
+    "footerH": 447,
+    "invisibleChildren": 0,
+    "totalChildren": 79,
+    "text": "If you have any questions or require further assistance, please contact us: Mon – Fri : 09:00 AM – 18:00 PM Weekend : 09"
+  },
+  {
+    "id": "gm-shop",
+    "url": "https://glomyx.com/pages/shop",
+    "found": true,
+    "footerTop": 1494,
+    "footerH": 447,
+    "invisibleChildren": 0,
+    "totalChildren": 79,
+    "text": "If you have any questions or require further assistance, please contact us: Mon – Fri : 09:00 AM – 18:00 PM Weekend : 09"
+  }
+]

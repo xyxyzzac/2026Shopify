@@ -1,0 +1,20 @@
+{
+ "glomyx": {
+  "products": 197,
+  "pages": 9,
+  "policies": 4,
+  "rows": 351,
+  "md": "stores\\glomyx\\报告\\店铺-2026-11-30-全量只读审计.md",
+  "json": "stores\\glomyx\\报告\\店铺-2026-11-30-全量只读审计.json",
+  "ships": 30
+ },
+ "wardrobeclear": {
+  "products": 34,
+  "pages": 8,
+  "policies": 4,
+  "rows": 84,
+  "md": "stores\\wardrobeclear\\报告\\店铺-2026-11-30-全量只读审计.md",
+  "json": "stores\\wardrobeclear\\报告\\店铺-2026-11-30-全量只读审计.json",
+  "ships": 237
+ }
+}

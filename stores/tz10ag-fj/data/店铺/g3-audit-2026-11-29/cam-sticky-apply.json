@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-11-29T16:08:06.232Z",
+  "mode": "apply",
+  "file": "templates/product.1to1-cam.json",
+  "before": {
+    "chars": 18323,
+    "apiSize": "18325",
+    "sha1_16": "4a7208bf4ebe9071"
+  },
+  "after": {
+    "chars": 18663,
+    "sha1_16": "769f12c99d8e3947",
+    "deltaChars": 340
+  },
+  "checks": [
+    {
+      "label": "sticky css insert",
+      "found": 1,
+      "expect": 1
+    }
+  ],
+  "detailsBefore": {
+    "chars": 2863,
+    "hasStyling": false
+  },
+  "detailsAfter": {
+    "chars": 3196,
+    "stickySelector": true,
+    "headerVar": true,
+    "infoStatic": true
+  },
+  "sameElsewhere": true,
+  "detailsBeforeText": "<div class=\"gmx-acc\" style=\"margin:18px 0 0;border-top:1px solid #ece7e2\">\n  <details style=\"border-bottom:1px solid #ece7e2;padding:14px 0\">\n    <summary style=\"cursor:pointer;font-size:14px;font-weight:600;letter-spacing:.02em\">Shipping &amp; Returns</summary>\n    <div style=\"font-size:13px;color:#4a4a4a;margin-top:12px;line-height:1.75\">\n      <p style=\"margin:0 0 10px\"><b>Shipping.</b> Orders of &euro;29.00 or more qualify for free shipping. For orders between &euro;0.01 and &euro;28.99 the shipping charge is &euro;3.99. The final shipping cost is calculated and displayed at checkout before you pay.</p>\n      <p style=\"margin:0 0 10px\"><b>Order processing.</b> Orders are processed within 48 hours after payment is confirmed. You will receive a shipping confirmation email with tracking information once your order has been dispatched.</p>\n      <p style=\"margin:0 0 8px\"><b>Delivery times</b> (counted from dispatch, estimates, excluding the 48 hours processing time):</p>\n      <ul style=\"margin:0 0 10px;padding-left:18px\">\n        <li>Europe, UK &mdash; 9&ndash;13 business days</li>\n        <li>Canada, USA, EU &mdash; 9&ndash;14 business days</li>\n        <li>Australia, New Zealand &mdash; 10&ndash;18 business days</li>\n        <li>Mexico, Central America, South America &mdash; 15&ndash;30 business days</li>\n        <li>Rest of the world &mdash; 15&ndash;30 business days</li>\n      </ul>\n      <p style=\"margin:0 0 10px\"><b>Returns.</b> You may request a return or exchange within 30 days after receiving your order. Contact us at support@glomyx.com before sending an item back; eligibility and return-shipping costs are explained in our <a href=\"/policies/refund-policy\" style=\"color:#1f1f1f;text-decoration:underline\">Return Policy</a>.</p>\n      <p style=\"margin:0\"><b>Refunds.</b> After we receive and inspect your return, approved refunds are issued within 10 business days after we receive the returned goods. If we approve a refund without requiring you to return the goods, we process it within 5&ndash;7 business days after approval. Your bank may take an additional 3&ndash;5 business days to post the refund to your account.</p>\n    </div>\n  </details>\n  <details style=\"border-bottom:1px solid #ece7e2;padding:14px 0\">\n    <summary style=\"cursor:pointer;font-size:14px;font-weight:600;letter-spacing:.02em\">Secure payment</summary>\n    <div style=\"font-size:13px;color:#4a4a4a;margin-top:12px;line-height:1.75\">\n      <p style=\"margin:0 0 10px\">Payments are processed securely by Oceanpayment. We accept major credit and debit cards, including Visa, Mastercard and American Express, as well as other payment methods shown at checkout.</p>\n      <p style=\"margin:0\">All transactions on this site are protected by 256-bit SSL encryption, and your payment details are never stored on our servers.</p>\n    </div>\n  </details>\n</div>",
+  "userErrors": [],
+  "upserted": [
+    {
+      "filename": "templates/product.1to1-cam.json",
+      "size": "18665"
+    }
+  ],
+  "readback": {
+    "apiSize": "18665",
+    "sha1_16": "769f12c99d8e3947",
+    "matchesExpected": true,
+    "stickyOnLive": true,
+    "headerVarOnLive": true,
+    "infoStaticOnLive": true
+  }
+}

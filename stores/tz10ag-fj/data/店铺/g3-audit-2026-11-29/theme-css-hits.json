@@ -1,0 +1,259 @@
+{
+  "saved": {
+    "assets/base.css": {
+      "chars": 131952,
+      "apiSize": "132110"
+    },
+    "assets/categories-section.min.css": {
+      "chars": 3469,
+      "apiSize": "3469"
+    },
+    "assets/facets.css": {
+      "chars": 16092,
+      "apiSize": "16092"
+    },
+    "assets/hdt-accordion.css": {
+      "chars": 5662,
+      "apiSize": "5662"
+    },
+    "assets/hdt-announcement-bar.css": {
+      "chars": 3638,
+      "apiSize": "3638"
+    },
+    "assets/hdt-banner.css": {
+      "chars": 3863,
+      "apiSize": "3863"
+    },
+    "assets/hdt-blog-post.css": {
+      "chars": 5642,
+      "apiSize": "5642"
+    },
+    "assets/hdt-bundle-product.css": {
+      "chars": 8990,
+      "apiSize": "8990"
+    },
+    "assets/hdt-cart-drawer.css": {
+      "chars": 17625,
+      "apiSize": "17625"
+    },
+    "assets/hdt-collections-list.css": {
+      "chars": 19608,
+      "apiSize": "19608"
+    },
+    "assets/hdt-compare.css": {
+      "chars": 3234,
+      "apiSize": "3234"
+    },
+    "assets/hdt-contact.css": {
+      "chars": 3584,
+      "apiSize": "3584"
+    },
+    "assets/hdt-countdown.css": {
+      "chars": 3607,
+      "apiSize": "3607"
+    },
+    "assets/hdt-customer.css": {
+      "chars": 11109,
+      "apiSize": "11109"
+    },
+    "assets/hdt-exit-popup.css": {
+      "chars": 3930,
+      "apiSize": "3930"
+    },
+    "assets/hdt-hero.css": {
+      "chars": 5148,
+      "apiSize": "5148"
+    },
+    "assets/hdt-icon-box.css": {
+      "chars": 10156,
+      "apiSize": "10156"
+    },
+    "assets/hdt-icon-social.css": {
+      "chars": 7704,
+      "apiSize": "7704"
+    },
+    "assets/hdt-image-with-text.css": {
+      "chars": 8105,
+      "apiSize": "8105"
+    },
+    "assets/hdt-list-categories.css": {
+      "chars": 4779,
+      "apiSize": "4779"
+    },
+    "assets/hdt-lookbook-products.css": {
+      "chars": 6933,
+      "apiSize": "6933"
+    },
+    "assets/hdt-lookbook.css": {
+      "chars": 7468,
+      "apiSize": "7468"
+    },
+    "assets/hdt-main-article.css": {
+      "chars": 7973,
+      "apiSize": "7973"
+    },
+    "assets/hdt-main-blog.css": {
+      "chars": 1582,
+      "apiSize": "1582"
+    },
+    "assets/hdt-main-cart.css": {
+      "chars": 13742,
+      "apiSize": "13742"
+    },
+    "assets/hdt-main-collection.css": {
+      "chars": 15032,
+      "apiSize": "15032"
+    },
+    "assets/hdt-main-compare.css": {
+      "chars": 4000,
+      "apiSize": "4000"
+    },
+    "assets/hdt-newsletter-popup.css": {
+      "chars": 2716,
+      "apiSize": "2716"
+    },
+    "assets/hdt-pagination.css": {
+      "chars": 1755,
+      "apiSize": "1755"
+    },
+    "assets/hdt-pickup-availability.css": {
+      "chars": 1902,
+      "apiSize": "1902"
+    },
+    "assets/hdt-policy.css": {
+      "chars": 1730,
+      "apiSize": "1730"
+    },
+    "assets/hdt-price-tables.css": {
+      "chars": 2805,
+      "apiSize": "2805"
+    },
+    "assets/hdt-product-card.scss.css": {
+      "chars": 56376,
+      "apiSize": "56376"
+    },
+    "assets/hdt-product-tabs.css": {
+      "chars": 6372,
+      "apiSize": "6372"
+    },
+    "assets/hdt-quick-order-list.css": {
+      "chars": 3382,
+      "apiSize": "3382"
+    },
+    "assets/hdt-search-form.css": {
+      "chars": 18368,
+      "apiSize": "18368"
+    },
+    "assets/hdt-section-password.css": {
+      "chars": 0,
+      "apiSize": "0"
+    },
+    "assets/hdt-slideshow.css": {
+      "chars": 15010,
+      "apiSize": "15010"
+    },
+    "assets/hdt-sticky-atc.css": {
+      "chars": 2016,
+      "apiSize": "2016"
+    },
+    "assets/hdt-tabs-collections.css": {
+      "chars": 3408,
+      "apiSize": "3408"
+    },
+    "assets/hdt-top-bar.css": {
+      "chars": 2533,
+      "apiSize": "2533"
+    },
+    "assets/hdt-widget.css": {
+      "chars": 11527,
+      "apiSize": "11527"
+    },
+    "assets/heading.css": {
+      "chars": 2843,
+      "apiSize": "2843"
+    },
+    "assets/newsletter.css": {
+      "chars": 5158,
+      "apiSize": "5158"
+    },
+    "assets/testimonials.css": {
+      "chars": 30068,
+      "apiSize": "30068"
+    },
+    "assets/theme.css": {
+      "chars": 0,
+      "apiSize": "205017"
+    },
+    "assets/top-head.css": {
+      "chars": 1495,
+      "apiSize": "1495"
+    }
+  },
+  "hits": [
+    {
+      "file": "assets/base.css",
+      "line": 219,
+      "text": ":where(hdt-richlist, hdt-richlist img, hdt-compare-at-price, hdt-price) {"
+    },
+    {
+      "file": "assets/base.css",
+      "line": 2129,
+      "text": ".hdt-compare-at-price {"
+    },
+    {
+      "file": "assets/base.css",
+      "line": 2134,
+      "text": ".hdt-compare-at-price:not([hidden]) + .hdt-price:not(.hdt-price-item--range) {"
+    },
+    {
+      "file": "assets/base.css",
+      "line": 4834,
+      "text": ".gmx-price { display: flex !important; align-items: baseline !important; flex-wrap: nowrap !important; gap: 8px !important; margin: 6px 0 12px !important; }"
+    },
+    {
+      "file": "assets/base.css",
+      "line": 4835,
+      "text": ".gmx-price .gmx-now { font-size: 26px !important; line-height: 1.2 !important; }"
+    },
+    {
+      "file": "assets/base.css",
+      "line": 4836,
+      "text": ".gmx-price .gmx-was { font-size: 16px !important; line-height: 1.2 !important; }"
+    },
+    {
+      "file": "assets/base.css",
+      "line": 4853,
+      "text": ".gmx-setup img, .gmx-price img {"
+    },
+    {
+      "file": "assets/hdt-bundle-product.css",
+      "line": 197,
+      "text": ".hdt-bundle-product .hdt-product-form__submit .hdt-compare-at-price,"
+    },
+    {
+      "file": "assets/hdt-bundle-product.css",
+      "line": 238,
+      "text": "hdt-bundle-product .hdt-compare-at-price{"
+    },
+    {
+      "file": "assets/hdt-bundle-product.css",
+      "line": 257,
+      "text": ".hdt-bundle-product .hdt-product-form__submit .hdt-compare-at-price,"
+    },
+    {
+      "file": "assets/hdt-cart-drawer.css",
+      "line": 190,
+      "text": ".hdt-mini-cart__price .hdt-compare-at-price{"
+    },
+    {
+      "file": "assets/hdt-main-cart.css",
+      "line": 122,
+      "text": ".hdt-page-cart__prices .hdt-compare-at-price {"
+    },
+    {
+      "file": "assets/hdt-slideshow.css",
+      "line": 6,
+      "text": ".hdt-slideshow .hdt-product__price .hdt-compare-at-price {"
+    }
+  ]
+}

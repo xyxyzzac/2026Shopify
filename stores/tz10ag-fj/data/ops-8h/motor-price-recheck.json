@@ -1,0 +1,27 @@
+{
+ "suffix": "1to1-motor",
+ "total": 22,
+ "price2999": 22,
+ "cmp9990": 22,
+ "qty1000": 22,
+ "sample": [
+  {
+   "title": "Black 911 GT3 RS",
+   "price": "29.99",
+   "compareAtPrice": "99.90",
+   "inventoryQuantity": 1000
+  },
+  {
+   "title": "Olive Green 911 GT3 RS",
+   "price": "29.99",
+   "compareAtPrice": "99.90",
+   "inventoryQuantity": 1000
+  },
+  {
+   "title": "Pink 911 GT3 RS",
+   "price": "29.99",
+   "compareAtPrice": "99.90",
+   "inventoryQuantity": 1000
+  }
+ ]
+}

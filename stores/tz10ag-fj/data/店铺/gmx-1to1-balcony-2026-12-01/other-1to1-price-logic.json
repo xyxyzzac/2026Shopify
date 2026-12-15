@@ -1,0 +1,58 @@
+[
+ {
+  "file": "templates/product.1to1-cam.json",
+  "size": "38391",
+  "hasFetchProducts": false,
+  "hasGmxWas": false,
+  "hasCompareAtRef": false,
+  "hasMetafieldFallback": false
+ },
+ {
+  "file": "templates/product.1to1-curtain.json",
+  "size": "9134",
+  "hasFetchProducts": true,
+  "hasGmxWas": true,
+  "hasCompareAtRef": true,
+  "hasMetafieldFallback": false
+ },
+ {
+  "file": "templates/product.1to1-glow.json",
+  "size": "8967",
+  "hasFetchProducts": true,
+  "hasGmxWas": true,
+  "hasCompareAtRef": true,
+  "hasMetafieldFallback": false
+ },
+ {
+  "file": "templates/product.1to1-motor.json",
+  "size": "24071",
+  "hasFetchProducts": true,
+  "hasGmxWas": true,
+  "hasCompareAtRef": true,
+  "hasMetafieldFallback": false
+ },
+ {
+  "file": "templates/product.1to1-proj.json",
+  "size": "8608",
+  "hasFetchProducts": true,
+  "hasGmxWas": true,
+  "hasCompareAtRef": true,
+  "hasMetafieldFallback": false
+ },
+ {
+  "file": "templates/product.1to1-xmas.json",
+  "size": "9013",
+  "hasFetchProducts": true,
+  "hasGmxWas": true,
+  "hasCompareAtRef": true,
+  "hasMetafieldFallback": false
+ },
+ {
+  "file": "templates/product.1to1.json",
+  "size": "52203",
+  "hasFetchProducts": false,
+  "hasGmxWas": true,
+  "hasCompareAtRef": true,
+  "hasMetafieldFallback": true
+ }
+]

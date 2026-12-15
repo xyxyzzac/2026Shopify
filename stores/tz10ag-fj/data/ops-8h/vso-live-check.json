@@ -1,0 +1,29 @@
+[
+ {
+  "name": "brightmas",
+  "status": 429,
+  "chars": 18,
+  "variantSoldOut": 0,
+  "soldOutAny": 0,
+  "srOnly": 0,
+  "isUnavailable": 0
+ },
+ {
+  "name": "camera",
+  "status": 429,
+  "chars": 18,
+  "variantSoldOut": 0,
+  "soldOutAny": 0,
+  "srOnly": 0,
+  "isUnavailable": 0
+ },
+ {
+  "name": "christmas",
+  "status": 429,
+  "chars": 18,
+  "variantSoldOut": 0,
+  "soldOutAny": 0,
+  "srOnly": 0,
+  "isUnavailable": 0
+ }
+]

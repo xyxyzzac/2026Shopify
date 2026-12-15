@@ -1,0 +1,58 @@
+{
+  "at": "2026-11-16T05:00:35.572Z",
+  "copy": "190232166633",
+  "perLocale": {
+    "de": {
+      "theme": 4258,
+      "product": 0,
+      "page": 0
+    },
+    "fr": {
+      "theme": 4433,
+      "product": 0,
+      "page": 0
+    },
+    "it": {
+      "theme": 4433,
+      "product": 0,
+      "page": 0
+    },
+    "es": {
+      "theme": 4433,
+      "product": 0,
+      "page": 0
+    },
+    "nl": {
+      "theme": 0,
+      "product": 0,
+      "page": 0
+    },
+    "pl": {
+      "theme": 0,
+      "product": 0,
+      "page": 0
+    },
+    "sv": {
+      "theme": 0,
+      "product": 0,
+      "page": 0
+    },
+    "nb": {
+      "theme": 0,
+      "product": 0,
+      "page": 0
+    },
+    "en": {
+      "theme": 0,
+      "product": 0,
+      "page": 0
+    },
+    "productTotal": 6,
+    "pageTotal": 3
+  },
+  "localeFiles": [
+    "locales/en.default.json",
+    "locales/en.default.schema.json"
+  ],
+  "themeStrings": 4851
+}

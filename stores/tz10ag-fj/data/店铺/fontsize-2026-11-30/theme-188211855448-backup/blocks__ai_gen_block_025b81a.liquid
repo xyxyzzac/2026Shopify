@@ -1,0 +1,104 @@
+{% doc %}
+  @prompt
+    生成一个纯文本框，文字居中, 和下面的图片没有间距
+{% enddoc %}
+{% assign ai_gen_id = block.id | replace: '_', '' | downcase %}
+
+{% style %}
+  .ai-centered-text-{{ ai_gen_id }} {
+    display: block;
+    width: {{ block.settings.desktop_width_percent }}%;
+    max-width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    color: {{ block.settings.text_color }};
+    background-color: {{ block.settings.background_color }};
+    padding: {{ block.settings.padding_vertical }}px 16px;
+    margin-bottom: {{ block.settings.bottom_spacing }}px;
+    font-family: var(--font-body-family, sans-serif);
+    font-size: {{ block.settings.font_size }}px;
+    line-height: 1.6;
+    overflow-wrap: anywhere;
+  }
+
+  .ai-centered-text-{{ ai_gen_id }} p {
+    margin: 0;
+  }
+{% endstyle %}
+
+<div class="ai-centered-text-{{ ai_gen_id }}" {{ block.shopify_attributes }}>
+  {{ block.settings.text_content }}
+</div>
+
+{% schema %}
+{
+  "name": "居中文字框",
+  "settings": [
+    {
+      "type": "richtext",
+      "id": "text_content",
+      "label": "文字内容",
+      "default": "<p>在此输入文字</p>"
+    },
+    {
+      "type": "range",
+      "id": "desktop_width_percent",
+      "label": "桌面宽度",
+      "min": 50,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 100
+    },
+    {
+      "type": "range",
+      "id": "font_size",
+      "label": "文字大小",
+      "min": 12,
+      "max": 32,
+      "step": 1,
+      "unit": "px",
+      "default": 16
+    },
+    {
+      "type": "range",
+      "id": "padding_vertical",
+      "label": "上下留白",
+      "min": 0,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "default": 15
+    },
+    {
+      "type": "range",
+      "id": "bottom_spacing",
+      "label": "与下方图片的间距",
+      "min": 0,
+      "max": 60,
+      "step": 5,
+      "unit": "px",
+      "default": 20
+    },
+    {
+      "type": "color",
+      "id": "text_color",
+      "label": "文字颜色",
+      "default": "#000000"
+    },
+    {
+      "type": "color",
+      "id": "background_color",
+      "label": "背景颜色",
+      "default": "#FFFFFF"
+    }
+  ],
+  "presets": [
+    {
+      "name": "居中文字框"
+    }
+  ],
+  "tag": null,
+  "class": "centered-text-block"
+}
+{% endschema %}

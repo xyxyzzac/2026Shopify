@@ -1,0 +1,22 @@
+{
+ "breadcrumb": {
+  "before": 9044,
+  "after": 8680,
+  "titleGone": true,
+  "chevronCount": 1,
+  "ue": []
+ },
+ "trustMove": {
+  "before": "product_title_JjxmKw,custom_liquid_b6cTB9,custom_liquid_JCkTRG,custom_liquid_M84j8r,product_badges_3qxfaW,product_price_VhBaXe,product_countdown_kTqkaR,product_variant_picker_RJxUVf,quantity_selector_6zJAfX,custom_liquid_WpKrUN,product_buy_button_9gRLMx,custom_liquid_returnsBadge,product_back_instock_qNYiT7,product_extra_link_n7Vykn,delivery_return_jwgTaG,product_trust_badge_V8a7Hy",
+  "after": "product_title_JjxmKw,custom_liquid_b6cTB9,custom_liquid_JCkTRG,custom_liquid_M84j8r,product_badges_3qxfaW,product_price_VhBaXe,product_countdown_kTqkaR,product_variant_picker_RJxUVf,quantity_selector_6zJAfX,custom_liquid_WpKrUN,product_buy_button_9gRLMx,product_trust_badge_V8a7Hy,custom_liquid_returnsBadge,product_back_instock_qNYiT7,product_extra_link_n7Vykn,delivery_return_jwgTaG",
+  "charsB": 33750,
+  "charsN": 33749,
+  "ue": []
+ },
+ "css": {
+  "before": 132315,
+  "after": 132470,
+  "added": true,
+  "ue": []
+ }
+}

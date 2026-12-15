@@ -1,0 +1,17 @@
+{
+ "camera": {
+  "file": "stores/tz10ag-fj/data/店铺/g2-camera-2026-11-28/source.html",
+  "markerNotFound": true,
+  "bytes": 98705
+ },
+ "balcony": {
+  "file": "stores/tz10ag-fj/data/live-1to1-2026-11-28/source-brightmas-smart-balcony-lights.html",
+  "markerNotFound": true,
+  "bytes": 15958
+ },
+ "balcony2": {
+  "file": "stores/tz10ag-fj/data/店铺/前台bug-2026-11-28/src-bm-markdown.md",
+  "markerNotFound": true,
+  "bytes": 5261
+ }
+}

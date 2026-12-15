@@ -1,0 +1,59 @@
+{
+ "schemaFormatUnknown": true,
+ "schemaPut": {
+  "status": 200,
+  "size": 58759,
+  "err": null
+ },
+ "schemaBytes": 58757,
+ "settingsFormatUnknown": true,
+ "settingsPut": {
+  "status": 200,
+  "size": 13241,
+  "err": null
+ },
+ "settingsBytes": 18170,
+ "sections/cart-drawer.liquid": {
+  "patched": true,
+  "bytesBefore": 42846,
+  "bytesAfter": 42884,
+  "put": {
+   "status": 200,
+   "size": 42884,
+   "err": null
+  }
+ },
+ "sections/main-cart.liquid": {
+  "patched": true,
+  "bytesBefore": 39913,
+  "bytesAfter": 39951,
+  "put": {
+   "status": 200,
+   "size": 39955,
+   "err": null
+  }
+ },
+ "productFormatUnknown": true,
+ "productPut": {
+  "status": 200,
+  "size": 36225,
+  "err": null
+ },
+ "productBytes": {
+  "before": 35188,
+  "after": 35793
+ },
+ "productBarPatched": true,
+ "productOrder": "product_title_JjxmKw,custom_liquid_b6cTB9,custom_liquid_JCkTRG,custom_liquid_M84j8r,product_badges_3qxfaW,product_price_VhBaXe,product_countdown_kTqkaR,product_variant_picker_RJxUVf,quantity_selector_6zJAfX,custom_liquid_WpKrUN,product_buy_button_9gRLMx,custom_liquid_returnsBadge,custom_liquid_Fq6rGT,product_back_instock_qNYiT7,product_extra_link_n7Vykn,delivery_return_jwgTaG,product_trust_badge_V8a7Hy",
+ "indexFormatUnknown": true,
+ "indexPut": {
+  "status": 200,
+  "size": 72142,
+  "err": null
+ },
+ "indexBytes": {
+  "before": 71610,
+  "after": 72138
+ },
+ "indexOrder": "slideshow_tBCD9z,wc_returns_badge,featured_product_UFcY8K,featured_collection_carousel_7FmHaD,featured_product_ERzfX9,collections_list_6fMjgT,lookbook_product_NmegqK,featured_collection_carousel_ViDM6V,featured_collection_carousel_FhgUeU,hero_image_wbxzqd,17939462247ff372ec,tabs_collections_grid_WKxGpL,icon_box_dcE8bR,image_gallery_DkLwX7,lookbook_product_GpJwtr"
+}

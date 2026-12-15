@@ -1,0 +1,382 @@
+{
+  "sections": {
+    "breadcrumb": {
+      "type": "brc-nav-product",
+      "settings": {
+        "back_next_pr": true,
+        "color_scheme": "scheme-c9476b69-abc7-454f-a946-2d5a9f5f3a37",
+        "padding_top": 30,
+        "padding_bottom": 30,
+        "padding_rate": 75
+      }
+    },
+    "main-product": {
+      "type": "main-product",
+      "blocks": {
+        "group_product_rjwCiM": {
+          "type": "_group-product",
+          "settings": {},
+          "blocks": {
+            "product_title_JjxmKw": {
+              "type": "_product-title",
+              "settings": {
+                "hdt_pr_title_size": "h5"
+              },
+              "blocks": {}
+            },
+            "custom_liquid_b6cTB9": {
+              "type": "_custom-liquid",
+              "name": "Custom liquid",
+              "settings": {
+                "liquid": "<div class=\"hdt-product__liveview-content hdt-s-text\">\n  <div class=\"hdt-product__liveview-count hdt-inline-flex hdt-align-center hdt-justify-center\">\n    <span class=\"live-viewers-count\" data-min=\"300\" data-max=\"500\" data-interval=\"10000\">150<\/span>\n  <\/div> People are viewing this right now\n<\/div>\n\n<style>\n  .hdt-product__liveview-content {\n    font-size: 14px;\n    color: #333;\n    margin: 10px 0;\n    margin-bottom: 0 !important; \/* 下间距改为0 *\/\n    font-weight: bold; \/* 文字加粗 *\/\n  }\n  \n  .hdt-inline-flex {\n    display: inline-flex;\n    align-items: center;\n  }\n  \n  .hdt-align-center {\n    align-items: center;\n  }\n  \n  .hdt-justify-center {\n    justify-content: center;\n  }\n  \n  .hdt-product__liveview-count {\n    font-weight: bold;\n    color: #ff4444;\n    margin-right: 4px;\n    background: transparent !important; \/* 确保背景透明 *\/\n  }\n  \n  .live-viewers-count {\n    transition: all 0.3s ease;\n    background: transparent !important; \/* 数字本身背景透明 *\/\n    padding: 0; \/* 移除内边距 *\/\n    border: none; \/* 移除边框 *\/\n    box-shadow: none; \/* 移除阴影 *\/\n    font-weight: bold; \/* 数字加粗 *\/\n  }\n  \n  \/* 确保所有相关元素都没有背景色 *\/\n  .hdt-product__liveview-count * {\n    background: transparent !important;\n  }\n  \n  \/* 确保整个文本内容加粗 *\/\n  .hdt-product__liveview-content,\n  .hdt-product__liveview-content * {\n    font-weight: bold;\n  }\n<\/style>\n\n<script>\n(function() {\n  function updateViewerCount() {\n    const countElements = document.querySelectorAll('.live-viewers-count');\n    \n    countElements.forEach(element => {\n      const min = parseInt(element.getAttribute('data-min')) || 60;\n      const max = parseInt(element.getAttribute('data-max')) || 500;\n      const interval = parseInt(element.getAttribute('data-interval')) || 10000;\n      \n      \/\/ 生成随机人数（在最小值和最大值之间）\n      const randomCount = Math.floor(Math.random() * (max - min + 1)) + min;\n      \n      \/\/ 添加动画效果\n      element.style.opacity = '0.5';\n      element.style.transform = 'scale(0.9)';\n      \n      setTimeout(() => {\n        element.textContent = randomCount;\n        element.style.opacity = '1';\n        element.style.transform = 'scale(1)';\n        \/\/ 确保JavaScript设置的样式也是透明背景\n        element.style.background = 'transparent';\n        element.style.backgroundColor = 'transparent';\n      }, 150);\n    });\n  }\n  \n  \/\/ 初始化函数\n  function initLiveViewers() {\n    \/\/ 初始化\n    updateViewerCount();\n    \n    \/\/ 设置定时器更新人数\n    const countElements = document.querySelectorAll('.live-viewers-count');\n    if (countElements.length > 0) {\n      const firstElement = countElements[0];\n      const interval = parseInt(firstElement.getAttribute('data-interval')) || 10000;\n      \n      setInterval(updateViewerCount, interval);\n    }\n  }\n  \n  \/\/ 检查文档加载状态\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', initLiveViewers);\n  } else {\n    initLiveViewers();\n  }\n})();\n<\/script>"
+              },
+              "blocks": {}
+            },
+            "custom_liquid_JCkTRG": {
+              "type": "_custom-liquid",
+              "name": "Custom liquid",
+              "settings": {
+                "liquid": "<div id=\"live-activity\" style=\"display: flex; align-items: center; justify-content: flex-start; gap: 8px; background: transparent; margin: 0; padding: 0; font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 500; color: #1a1a1a; width: 100%;\">\n  <span class=\"hot-icon\" style=\"display: inline-flex; align-items: center; gap: 4px;\">\n    🔥\n  <\/span>\n  <span id=\"counter-text\" style=\"font-weight: 700;\">0<\/span>\n  <span>people adding to cart now<\/span>\n  <span class=\"hot-icon\" style=\"display: inline-flex; align-items: center; gap: 4px;\">\n    ⚡🔥\n  <\/span>\n<\/div>\n\n<script>\n  (function() {\n    \/\/ Minimum and maximum range\n    const MIN = 150;\n    const MAX = 300;\n    \n    \/\/ Get the DOM element that will display the number\n    const counterEl = document.getElementById('counter-text');\n    \n    \/\/ Helper: generate a random integer between min and max (inclusive)\n    function getRandomInt(min, max) {\n      return Math.floor(Math.random() * (max - min + 1)) + min;\n    }\n    \n    \/\/ Update the counter with a new random value within the range\n    function updateCounter() {\n      const newValue = getRandomInt(MIN, MAX);\n      if (counterEl) {\n        counterEl.textContent = newValue;\n      }\n    }\n    \n    \/\/ Initial set\n    updateCounter();\n    \n    \/\/ Change the value every 5 seconds (5000 ms)\n    setInterval(updateCounter, 5000);\n  })();\n<\/script>\n\n<style>\n  #live-activity {\n    background: transparent !important;\n    box-shadow: none;\n    transition: all 0.2s ease;\n    text-align: left;\n    margin: 0 !important;\n    padding: 0 !important;\n  }\n  \/* Hot icon pulse animation *\/\n  .hot-icon {\n    font-size: 1.2rem;\n    animation: pulse 1.2s infinite ease-in-out;\n    display: inline-block;\n  }\n  \n  @keyframes pulse {\n    0% { transform: scale(1); opacity: 0.9; }\n    50% { transform: scale(1.1); opacity: 1; }\n    100% { transform: scale(1); opacity: 0.9; }\n  }\n  \n  \/* Responsive for mobile *\/\n  @media (max-width: 600px) {\n    #live-activity {\n      font-size: 13px;\n    }\n    .hot-icon {\n      font-size: 1rem;\n    }\n  }\n<\/style>"
+              },
+              "blocks": {}
+            },
+            "custom_liquid_M84j8r": {
+              "type": "_custom-liquid",
+              "name": "Custom liquid",
+              "settings": {
+                "liquid": "<div id=\"monthly-sales\" style=\"display: flex; align-items: center; justify-content: flex-start; gap: 8px; background: transparent; margin: 0; padding: 0; font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 500; color: #1a1a1a; width: 100%;\">\n  <span class=\"bag-icon\" style=\"display: inline-flex; align-items: center; gap: 4px;\">\n    🛍️\n  <\/span>\n  <span id=\"sales-count\" style=\"font-weight: 700;\">0<\/span>\n  <span>items sold this month<\/span>\n  <span class=\"bag-icon\" style=\"display: inline-flex; align-items: center; gap: 4px;\">\n    🛒\n  <\/span>\n<\/div>\n\n<script>\n  (function() {\n    \/\/ Range settings\n    const MIN_SALES = 15020;\n    const MAX_SALES = 50000;\n    const MIN_INCREMENT = 10;\n    const MAX_INCREMENT = 20;\n    \n    \/\/ Current sales value\n    let currentSales = MIN_SALES;\n    \n    \/\/ Get the DOM element\n    const salesEl = document.getElementById('sales-count');\n    \n    \/\/ Helper: generate random integer between min and max (inclusive)\n    function getRandomInt(min, max) {\n      return Math.floor(Math.random() * (max - min + 1)) + min;\n    }\n    \n    \/\/ Update sales with incremental value\n    function updateSales() {\n      \/\/ Generate random increment between 10 and 20\n      const increment = getRandomInt(MIN_INCREMENT, MAX_INCREMENT);\n      let newSales = currentSales + increment;\n      \n      \/\/ Check if we exceed the maximum\n      if (newSales >= MAX_SALES) {\n        newSales = MIN_SALES;\n      }\n      \n      currentSales = newSales;\n      \n      \/\/ Update the display\n      if (salesEl) {\n        salesEl.textContent = currentSales.toLocaleString(); \/\/ Add comma formatting\n      }\n    }\n    \n    \/\/ Initial set\n    updateSales();\n    \n    \/\/ Change every 5 seconds (5000 ms)\n    setInterval(updateSales, 5000);\n  })();\n<\/script>\n\n<style>\n  #monthly-sales {\n    background: transparent !important;\n    box-shadow: none;\n    transition: all 0.2s ease;\n    text-align: left;\n    margin: 0 !important;\n    padding: 0 !important;\n  }\n  \n  \/* Shopping bag icon animation *\/\n  .bag-icon {\n    font-size: 1.2rem;\n    animation: gentleSway 1.5s infinite ease-in-out;\n    display: inline-block;\n  }\n  \n  @keyframes gentleSway {\n    0% { transform: rotate(0deg); }\n    50% { transform: rotate(5deg); }\n    100% { transform: rotate(0deg); }\n  }\n  \n  \/* Responsive for mobile *\/\n  @media (max-width: 600px) {\n    #monthly-sales {\n      font-size: 13px;\n    }\n    .bag-icon {\n      font-size: 1rem;\n    }\n  }\n<\/style>"
+              },
+              "blocks": {}
+            },
+            "product_badges_3qxfaW": {
+              "type": "_product-badges",
+              "settings": {
+                "special": "",
+                "min": 4,
+                "max": 80,
+                "content": "Selling fast! [count] people have this in their carts.",
+                "icon_svg": "flash",
+                "ani": "none"
+              },
+              "blocks": {}
+            },
+            "product_price_VhBaXe": {
+              "type": "_product-price",
+              "settings": {},
+              "blocks": {}
+            },
+            "product_countdown_kTqkaR": {
+              "type": "_product-countdown",
+              "settings": {
+                "color_scheme": "",
+                "icon": "none",
+                "svg_upload": "<svg xmlns=\"http:\/\/www.w3.org\/2000\/svg\" class=\"hdt-ani-tada is--infinite hdt-inine-block\" width=\"14\" height=\"14\" viewBox=\"0 0 14 14\"><path d=\"M6.7796 0.828412C3.1501 0.828412 0.193808 3.7847 0.193808 7.41421C0.193808 11.0437 3.1501 14 6.7796 14C10.4091 14 13.3654 11.0437 13.3654 7.41421C13.3654 3.7847 10.4091 0.828412 6.7796 0.828412ZM6.7796 12.5365C3.95503 12.5365 1.65732 10.2388 1.65732 7.41421C1.65732 4.58963 3.95503 2.29192 6.7796 2.29192C9.60418 2.29192 11.9019 4.58963 11.9019 7.41421C11.9019 10.2388 9.60418 12.5365 6.7796 12.5365ZM0.252349 2.65048C-0.0549885 2.38705 -0.0842587 1.91873 0.179173 1.61871C0.669449 1.05526 1.24754 0.550345 1.88416 0.125928C2.22077 -0.100916 2.67446 -0.0131058 2.9013 0.323501C3.12814 0.660109 3.04033 1.1138 2.70373 1.34064C2.17686 1.69188 1.70122 2.1163 1.29144 2.58462C1.14509 2.75293 0.947516 2.83342 0.742624 2.83342C0.564631 2.83384 0.392712 2.76872 0.259666 2.65048H0.252349ZM10.8555 1.34064C10.5189 1.1138 10.4311 0.660109 10.6579 0.323501C10.8847 -0.0131058 11.3384 -0.100916 11.675 0.125928C12.3117 0.550345 12.8824 1.05526 13.38 1.61871C13.6435 1.92604 13.6142 2.38705 13.3069 2.65048C13.2349 2.71418 13.1511 2.76303 13.0602 2.79421C12.9693 2.82539 12.8732 2.83829 12.7773 2.83217C12.6814 2.82605 12.5876 2.80102 12.5015 2.75854C12.4153 2.71606 12.3383 2.65695 12.2751 2.58462C11.859 2.1117 11.3844 1.69368 10.8628 1.34064H10.8555ZM8.71875 8.1606C9.01877 8.43135 9.04804 8.89235 8.77729 9.19237C8.63094 9.35336 8.43337 9.44117 8.22848 9.44117C8.05286 9.44117 7.88455 9.38263 7.74552 9.25823L6.28933 7.96302C6.13566 7.82399 6.04053 7.62642 6.04053 7.41421V4.48719C6.04053 4.08472 6.36982 3.75543 6.77228 3.75543C7.17475 3.75543 7.50404 4.08472 7.50404 4.48719V7.08492L8.71875 8.1606Z\"><\/path><\/svg>",
+                "ani": "hdt-ani-tada",
+                "content": "HURRY UP! SALE ENDS IN:",
+                "alignment": "center",
+                "effect_cd": "move_top"
+              },
+              "blocks": {}
+            },
+            "product_variant_picker_RJxUVf": {
+              "type": "_product-variant-picker",
+              "settings": {
+                "enable_historystate": true,
+                "color_picker_type": "image",
+                "color_size": "small",
+                "picker_type": "block",
+                "size_chart_source": "page",
+                "size_chart_page": "size-chart",
+                "title": "Variant picker"
+              },
+              "blocks": {}
+            },
+            "quantity_selector_6zJAfX": {
+              "type": "_quantity-selector",
+              "settings": {},
+              "blocks": {}
+            },
+            "custom_liquid_WpKrUN": {
+              "type": "_custom-liquid",
+              "name": "Custom liquid",
+              "settings": {
+                "liquid": "<div class=\"hdt-product-info__item\" data-type=\"custom_liquid\">\n  <div class=\"shipping-container\">\n    <!-- 进度条和消息内容 -->\n    {% assign free_shipping_threshold = 3000 %}\n    {% assign amount_remaining = free_shipping_threshold | minus: cart.total_price %}\n    {% assign progress_percentage = cart.total_price | times: 100.0 | divided_by: free_shipping_threshold | at_most: 100 %}\n    \n    <div class=\"progress-bar\">\n      <div class=\"progress-fill\" style=\"width: {{ progress_percentage }}%;\">\n        <span class=\"progress-text\">\n          {% if amount_remaining > 0 %}\n            ${{ amount_remaining | divided_by: 100.0 | round: 2 }} away from free shipping\n          {% else %}\n            You've unlocked free shipping!\n          {% endif %}\n        <\/span>\n      <\/div>\n    <\/div>\n    \n    {% if amount_remaining <= 0 %}\n      <div class=\"shipping-message eligible\">\n        🎉 Congratulations! You've qualified for free shipping!\n      <\/div>\n    {% else %}\n      <div class=\"shipping-message not-eligible\">\n        Free shipping on orders over $30! Add {{ amount_remaining | money }} to qualify.\n      <\/div>\n    {% endif %}\n  <\/div>\n  \n  <style>\n    .shipping-container {\n      margin: 15px 0;\n      font-family: Arial, sans-serif;\n    }\n    \n    .progress-bar {\n      width: 100%;\n      height: 25px;\n      background-color: #f0f0f0; \/* 灰色底色 *\/\n      border-radius: 12px;\n      overflow: hidden;\n      position: relative;\n      margin-bottom: 10px;\n      box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);\n    }\n    \n    .progress-fill {\n      height: 100%;\n      background: linear-gradient(90deg, #4CAF50, #8BC34A, #CDDC39); \/* 渐变色进度条 *\/\n      border-radius: 12px;\n      position: relative;\n      transition: width 0.5s ease-in-out;\n      display: flex;\n      align-items: center;\n      min-width: fit-content;\n    }\n    \n    .progress-text {\n      color: #333;\n      font-size: 11px;\n      font-weight: 600;\n      white-space: nowrap;\n      padding: 0 12px;\n      text-shadow: 0 1px 1px rgba(255,255,255,0.8);\n      position: absolute;\n      left: 0;\n      animation: slideText 15s linear infinite;\n    }\n    \n    @keyframes slideText {\n      0% {\n        transform: translateX(0);\n      }\n      100% {\n        transform: translateX(calc(100% - 200px));\n      }\n    }\n    \n    .shipping-message {\n      font-size: 13px;\n      font-weight: 500;\n      text-align: center;\n      padding: 8px 12px;\n      border-radius: 6px;\n      margin-top: 8px;\n    }\n    \n    .shipping-message.eligible {\n      background-color: #e8f5e8;\n      color: #2e7d32;\n      border: 1px solid #4caf50;\n    }\n    \n    .shipping-message.not-eligible {\n      background-color: #fff3e0;\n      color: #ef6c00;\n      border: 1px solid #ff9800;\n    }\n  <\/style>\n<\/div>"
+              },
+              "blocks": {}
+            },
+            "product_buy_button_9gRLMx": {
+              "type": "_product-buy-button",
+              "settings": {
+                "show_dynamic_checkout": true,
+                "show_gift_card_recipient": true,
+                "show_wishlist": true,
+                "show_compare": true,
+                "show_price_variant": true
+              },
+              "blocks": {}
+            },
+            "custom_liquid_Fq6rGT": {
+              "type": "_custom-liquid",
+              "name": "Custom liquid",
+              "settings": {
+                "liquid": "<div class=\"offer-container\">\n  <style>\n    .offer-container {\n      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n      max-width: 600px;\n      margin: 20px auto;\n      border-radius: 12px;\n      overflow: hidden;\n      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);\n      background: linear-gradient(135deg, #f9f9ff 0%, #f0f2ff 100%);\n    }\n    \n    .offer-header {\n      background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);\n      color: white;\n      padding: 20px;\n      text-align: center;\n      position: relative;\n      overflow: hidden;\n    }\n    \n    .offer-title {\n      font-size: 24px;\n      font-weight: 700;\n      margin: 0;\n      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);\n    }\n    \n    .offer-subtitle {\n      font-size: 16px;\n      margin: 10px 0 0;\n      opacity: 0.9;\n    }\n    \n    .participants-counter {\n      display: flex;\n      align-items: center;\n      justify-content: center;\n      margin-top: 15px;\n      font-size: 14px;\n      background: rgba(255, 255, 255, 0.2);\n      padding: 8px 15px;\n      border-radius: 20px;\n      backdrop-filter: blur(5px);\n    }\n    \n    .counter-number {\n      font-weight: bold;\n      margin: 0 5px;\n      color: #ffeb3b;\n      transition: all 0.3s ease;\n    }\n    \n    .offer-content {\n      padding: 20px;\n    }\n    \n    .offer-section {\n      background: white;\n      border-radius: 10px;\n      padding: 20px;\n      margin-bottom: 15px;\n      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);\n      border-left: 4px solid #6a11cb;\n      transition: transform 0.3s ease, box-shadow 0.3s ease;\n    }\n    \n    .offer-section:hover {\n      transform: translateY(-3px);\n      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);\n    }\n    \n    .offer-section h4 {\n      margin: 0 0 12px 0;\n      font-size: 18px;\n      color: #333;\n      display: flex;\n      align-items: center;\n    }\n    \n    .offer-section h4::before {\n      content: \"\";\n      display: inline-block;\n      width: 24px;\n      height: 24px;\n      margin-right: 10px;\n      background-size: contain;\n      background-repeat: no-repeat;\n    }\n    \n    .offer-section:nth-child(1) h4::before {\n      background-image: url(\"data:image\/svg+xml,%3Csvg xmlns='http:\/\/www.w3.org\/2000\/svg' viewBox='0 0 24 24' fill='%236a11cb'%3E%3Cpath d='M20 6h-4V4c0-1.11-.89-2-2-2h-4c-1.11 0-2 .89-2 2v2H4c-1.11 0-1.99.89-1.99 2L2 19c0 1.11.89 2 2 2h16c1.11 0 2-.89 2-2V8c0-1.11-.89-2-2-2zm-6 0h-4V4h4v2z'\/%3E%3C\/svg%3E\");\n    }\n    \n    .offer-section:nth-child(2) h4::before {\n      background-image: url(\"data:image\/svg+xml,%3Csvg xmlns='http:\/\/www.w3.org\/2000\/svg' viewBox='0 0 24 24' fill='%236a11cb'%3E%3Cpath d='M22 9h-4.79l-4.38-6.56c-.19-.28-.51-.42-.83-.42s-.64.14-.83.43L6.79 9H2c-.55 0-1 .45-1 1 0 .09.01.18.04.27l2.54 9.27c.23.84 1 1.46 1.92 1.46h13c.92 0 1.69-.62 1.93-1.46l2.54-9.27L23 10c0-.55-.45-1-1-1zM12 4.8L14.8 9H9.2L12 4.8zM18.5 19h-13l-2.13-7.83L9.2 11h5.6l5.83 0-.17 7.17z'\/%3E%3C\/svg%3E\");\n    }\n    \n    .offer-section:nth-child(3) h4::before {\n      background-image: url(\"data:image\/svg+xml,%3Csvg xmlns='http:\/\/www.w3.org\/2000\/svg' viewBox='0 0 24 24' fill='%236a11cb'%3E%3Cpath d='M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8zm.31-8.86c-1.77-.45-2.34-.94-2.34-1.67 0-.84.79-1.43 2.1-1.43 1.38 0 1.9.66 1.94 1.64h1.71c-.05-1.34-.87-2.57-2.49-2.97V5H10.9v1.69c-1.51.32-2.72 1.3-2.72 2.81 0 1.79 1.49 2.69 3.66 3.21 1.95.46 2.34 1.24 2.34 1.87 0 .53-.39 1.39-2.1 1.39-1.6 0-2.23-.72-2.32-1.64H8.04c.1 1.7 1.36 2.66 2.86 2.97V19h2.34v-1.67c1.52-.29 2.72-1.16 2.73-2.77-.01-2.2-1.9-2.96-3.66-3.42z'\/%3E%3C\/svg%3E\");\n    }\n    \n    .offer-section ul {\n      margin: 0;\n      padding-left: 20px;\n    }\n    \n    .offer-section li {\n      margin-bottom: 8px;\n      line-height: 1.5;\n    }\n    \n    .offer-section strong {\n      color: #6a11cb;\n      background: #f0f2ff;\n      padding: 2px 6px;\n      border-radius: 4px;\n    }\n    \n    .pulse {\n      display: inline-block;\n      width: 8px;\n      height: 8px;\n      border-radius: 50%;\n      background: #4CAF50;\n      margin-right: 8px;\n      animation: pulse 1.5s infinite;\n    }\n    \n    @keyframes pulse {\n      0% {\n        transform: scale(0.95);\n        box-shadow: 0 0 0 0 rgba(76, 175, 80, 0.7);\n      }\n      \n      70% {\n        transform: scale(1);\n        box-shadow: 0 0 0 6px rgba(76, 175, 80, 0);\n      }\n      \n      100% {\n        transform: scale(0.95);\n        box-shadow: 0 0 0 0 rgba(76, 175, 80, 0);\n      }\n    }\n    \n    @media (max-width: 480px) {\n      .offer-container {\n        margin: 10px;\n      }\n      \n      .offer-title {\n        font-size: 20px;\n      }\n      \n      .offer-section {\n        padding: 15px;\n      }\n    }\n  <\/style>\n  \n  <div class=\"offer-header\">\n    <h2 class=\"offer-title\">🎉 Special Offers Available<\/h2>\n    <p class=\"offer-subtitle\">Limited time only - Don't miss out!<\/p>\n    \n    <div class=\"participants-counter\">\n      <span class=\"pulse\"><\/span>\n      <span>Already have <span class=\"counter-number\" id=\"participantCount\">11278<\/span> People participate in this offer<\/span>\n    <\/div>\n  <\/div>\n  \n  <div class=\"offer-content\">\n    <div class=\"offer-section\">\n      <h4>📦 Buy More Save More!<\/h4>\n      <ul>\n        <li>Buy 2 – Save 8%<\/li>\n        <li>Buy 3 – Save 15%<\/li>\n        <li>Buy 5 or more – Save 20%<\/li>\n      <\/ul>\n    <\/div>\n\n    <div class=\"offer-section\">\n      <h4>🎁 Buy 4 Get 1 Free<\/h4>\n      <ul>\n        <li>Add 5 items to your cart and only pay for 4<\/li>\n      <\/ul>\n    <\/div>\n\n    <div class=\"offer-section\">\n      <h4>🧡 New Customer Coupon<\/h4>\n      <ul>\n        <li>Use code <strong>NEW10<\/strong> at checkout to get 10% off your first order<\/li>\n      <\/ul>\n    <\/div>\n  <\/div>\n<\/div>\n\n<script>\n(function() {\n  function initOfferCounter() {\n    let count = 11278; \/\/ 基础数量改为11278\n    const counterElement = document.getElementById('participantCount');\n    \n    if (!counterElement) return;\n    \n    \/\/ 模拟实时人数增长，每5秒增加10-20人\n    setInterval(function() {\n      \/\/ 随机增加10-20人\n      const increment = Math.floor(Math.random() * 11) + 10; \/\/ 10到20之间的随机数\n      count += increment;\n      counterElement.textContent = count;\n      \n      \/\/ 添加增长动画效果\n      counterElement.style.transform = 'scale(1.2)';\n      counterElement.style.color = '#ff5722';\n      \n      setTimeout(function() {\n        counterElement.style.transform = 'scale(1)';\n        counterElement.style.color = '#ffeb3b';\n      }, 300);\n    }, 5000); \/\/ 每5秒更新一次\n  }\n  \n  \/\/ 检查文档加载状态\n  if (document.readyState === 'loading') {\n    document.addEventListener('DOMContentLoaded', initOfferCounter);\n  } else {\n    initOfferCounter();\n  }\n})();\n<\/script>"
+              },
+              "blocks": {}
+            },
+            "product_back_instock_qNYiT7": {
+              "type": "_product_back_instock",
+              "settings": {
+                "only_show_soldout": true
+              },
+              "blocks": {}
+            },
+            "product_extra_link_n7Vykn": {
+              "type": "_product-extra-link",
+              "settings": {},
+              "blocks": {
+                "compare_color_Lz6TAK": {
+                  "type": "_compare_color",
+                  "settings": {
+                    "html": "<svg class=\"hdt-inline-block\" xmlns=\"http:\/\/www.w3.org\/2000\/svg\" width=\"20\" height=\"20\" viewbox=\"0 0 20 20\" fill=\"none\"><path d=\"M10 12.2903C13.3939 12.2903 16.1451 9.539 16.1451 6.14513C16.1451 2.75127 13.3939 0 10 0C6.60614 0 3.85487 2.75127 3.85487 6.14513C3.85487 9.539 6.60614 12.2903 10 12.2903Z\" fill=\"url(#paint0_radial_242_2855)\"><\/path><path d=\"M13.8549 20C17.2487 20 20 17.2487 20 13.8549C20 10.461 17.2487 7.70973 13.8549 7.70973C10.461 7.70973 7.70973 10.461 7.70973 13.8549C7.70973 17.2487 10.461 20 13.8549 20Z\" fill=\"url(#paint1_radial_242_2855)\"><\/path><path d=\"M6.14513 20C9.539 20 12.2903 17.2487 12.2903 13.8549C12.2903 10.461 9.539 7.70973 6.14513 7.70973C2.75127 7.70973 0 10.461 0 13.8549C0 17.2487 2.75127 20 6.14513 20Z\" fill=\"url(#paint2_radial_242_2855)\"><\/path><path d=\"M12.2902 13.8548C12.291 14.7731 12.0857 15.6799 11.6893 16.5083C11.2929 17.3366 10.7156 18.0654 10 18.6409C9.03122 17.8594 8.32217 16.8025 7.96643 15.6097C7.61069 14.4169 7.62498 13.1443 8.00741 11.9598C9.29929 12.4005 10.7008 12.4005 11.9927 11.9598C12.1905 12.572 12.2909 13.2114 12.2902 13.8548Z\" fill=\"url(#paint3_radial_242_2855)\"><\/path><path d=\"M15.8474 8.04018C15.5522 8.94737 15.0504 9.77362 14.3815 10.4538C13.7126 11.134 12.8948 11.6495 11.9927 11.9598C11.6232 10.8231 10.9309 9.81845 10.0003 9.06839C10.8091 8.4178 11.7693 7.98236 12.7917 7.80258C13.814 7.62281 14.8652 7.70454 15.8474 8.04018Z\" fill=\"url(#paint4_radial_242_2855)\"><\/path><path d=\"M10.0003 9.06857C9.06943 9.81853 8.37698 10.8232 8.00741 11.96C7.10526 11.6497 6.28749 11.1341 5.61856 10.4539C4.94963 9.77369 4.44782 8.9474 4.15268 8.04018C5.13503 7.70459 6.1863 7.62291 7.2087 7.80275C8.23109 7.98258 9.1914 8.41809 10.0003 9.06875V9.06857Z\" fill=\"url(#paint5_radial_242_2855)\"><\/path><path d=\"M11.9927 11.9598C10.7008 12.4005 9.29929 12.4005 8.00741 11.9598C8.37698 10.823 9.06943 9.81835 10.0003 9.06839C10.9309 9.81845 11.6232 10.8231 11.9927 11.9598Z\" fill=\"url(#paint6_radial_242_2855)\"><\/path><defs><radialgradient id=\"paint0_radial_242_2855\" cx=\"0\" cy=\"0\" r=\"1\" gradientunits=\"userSpaceOnUse\" gradienttransform=\"translate(6.40911 7.48269) scale(14.0721)\"><stop stop-color=\"#E85155\"><\/stop><stop offset=\"1\" stop-color=\"#C21D2C\"><\/stop><\/radialgradient><radialgradient id=\"paint1_radial_242_2855\" cx=\"0\" cy=\"0\" r=\"1\" gradientunits=\"userSpaceOnUse\" gradienttransform=\"translate(6.72106 6.70551) scale(14.288)\"><stop stop-color=\"#4793EB\"><\/stop><stop offset=\"1\" stop-color=\"#2367EC\"><\/stop><\/radialgradient><radialgradient id=\"paint2_radial_242_2855\" cx=\"0\" cy=\"0\" r=\"1\" gradientunits=\"userSpaceOnUse\" gradienttransform=\"translate(5.39669 6.84565) scale(15.3389)\"><stop stop-color=\"#FED200\"><\/stop><stop offset=\"1\" stop-color=\"#F59815\"><\/stop><\/radialgradient><radialgradient id=\"paint3_radial_242_2855\" cx=\"0\" cy=\"0\" r=\"1\" gradientunits=\"userSpaceOnUse\" gradienttransform=\"translate(19.1618 0.299752) scale(37.5697 25.7572)\"><stop stop-color=\"#34CA82\"><\/stop><stop offset=\"1\" stop-color=\"#37A477\"><\/stop><\/radialgradient><radialgradient id=\"paint4_radial_242_2855\" cx=\"0\" cy=\"0\" r=\"1\" gradientunits=\"userSpaceOnUse\" gradienttransform=\"translate(-6.9596 -14.6409) scale(29.3932 40.4368)\"><stop stop-color=\"#CE47C6\"><\/stop><stop offset=\"1\" stop-color=\"#651DC2\"><\/stop><\/radialgradient><radialgradient id=\"paint5_radial_242_2855\" cx=\"0\" cy=\"0\" r=\"1\" gradientunits=\"userSpaceOnUse\" gradienttransform=\"translate(14.0224 -14.9113) scale(28.6079 39.3588)\"><stop stop-color=\"#FD9B02\"><\/stop><stop offset=\"1\" stop-color=\"#FF7302\"><\/stop><\/radialgradient><radialgradient id=\"paint6_radial_242_2855\" cx=\"0\" cy=\"0\" r=\"1\" gradientunits=\"userSpaceOnUse\" gradienttransform=\"translate(8.22384 5.02871) scale(8.12464)\"><stop stop-color=\"#C2763E\"><\/stop><stop offset=\"1\" stop-color=\"#8A552E\"><\/stop><\/radialgradient><\/defs><\/svg>"
+                  },
+                  "blocks": {}
+                },
+                "product_ask_question_jVhieD": {
+                  "type": "_product-ask-question",
+                  "settings": {
+                    "show_phone": true
+                  },
+                  "blocks": {}
+                },
+                "product_delivery_return_YGMXYQ": {
+                  "type": "_product-delivery-return",
+                  "settings": {
+                    "page_delivery": "shipping-policy"
+                  },
+                  "blocks": {}
+                },
+                "share_buttons_FAVCWk": {
+                  "type": "_share_buttons",
+                  "settings": {},
+                  "blocks": {}
+                }
+              },
+              "block_order": [
+                "compare_color_Lz6TAK",
+                "product_ask_question_jVhieD",
+                "product_delivery_return_YGMXYQ",
+                "share_buttons_FAVCWk"
+              ]
+            },
+            "delivery_return_jwgTaG": {
+              "type": "_delivery_return",
+              "settings": {
+                "icon_delivery": "ship",
+                "content_devivery": "<p>Delivery: <strong>10–17 business days<\/strong> after dispatch (International and United States).<\/p>",
+                "icon_return": "return_order",
+                "content_return": "<p>Return within <strong>30 days<\/strong> of receiving your order. Duties & taxes are non-refundable.<\/p>"
+              },
+              "blocks": {}
+            },
+            "product_trust_badge_V8a7Hy": {
+              "type": "_product-trust-badge",
+              "settings": {
+                "show_icon": true,
+                "mess": "Guaranteed Safe Checkout",
+                "source": "1",
+                "wimg": 350,
+                "svg": "visa,master,maestro,jcb,american_express,diners_club,discover",
+                "height": 30
+              },
+              "blocks": {}
+            }
+          },
+          "block_order": [
+            "product_title_JjxmKw",
+            "custom_liquid_b6cTB9",
+            "custom_liquid_JCkTRG",
+            "custom_liquid_M84j8r",
+            "product_badges_3qxfaW",
+            "product_price_VhBaXe",
+            "product_countdown_kTqkaR",
+            "product_variant_picker_RJxUVf",
+            "quantity_selector_6zJAfX",
+            "custom_liquid_WpKrUN",
+            "product_buy_button_9gRLMx",
+            "custom_liquid_Fq6rGT",
+            "product_back_instock_qNYiT7",
+            "product_extra_link_n7Vykn",
+            "delivery_return_jwgTaG",
+            "product_trust_badge_V8a7Hy"
+          ]
+        },
+        "main-product": {
+          "type": "_product-medias",
+          "static": true,
+          "settings": {
+            "display_by_block": true,
+            "color_scheme": "scheme-2",
+            "desktop_media_layout": "thumbnail_left",
+            "media_size": "medium",
+            "mobile_media_layout": "thumbnails",
+            "enable_thumb_efect": true,
+            "show_first_media": false,
+            "use_select_varaint_change_media": true,
+            "enable_media_autoplay": false,
+            "enable_video_looping": false,
+            "image_ratio": "adapt_image",
+            "image_size": true,
+            "image_zoom": "no",
+            "image_zoom_type": "external",
+            "zoom_level": 2,
+            "max_zoom_lightbox": 3,
+            "navUI": true,
+            "nav_des": "default",
+            "nav_shape": "rounded"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "group_product_rjwCiM"
+      ],
+      "settings": {
+        "sticky_atc": true,
+        "product_list_fbt": [],
+        "fbt_color_scheme": "",
+        "color_scheme": "",
+        "full_width": false,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "padding_rate": 50
+      }
+    },
+    "tabs": {
+      "type": "main-product-tabs",
+      "blocks": {
+        "tab_des_tKqkJj": {
+          "type": "tab_des",
+          "settings": {
+            "title": "Description"
+          }
+        },
+        "tab_add_HXf3yk": {
+          "type": "tab_add",
+          "settings": {
+            "title": "Additional Information"
+          }
+        },
+        "tab_html_fjtD4a": {
+          "type": "tab_html",
+          "settings": {
+            "title": "Return Policies",
+            "content": "",
+            "page": "return-policy"
+          }
+        }
+      },
+      "block_order": [
+        "tab_des_tKqkJj",
+        "tab_add_HXf3yk",
+        "tab_html_fjtD4a"
+      ],
+      "settings": {
+        "tabs_design": "tab",
+        "enable_first_tab": false,
+        "color_scheme": "scheme-c9476b69-abc7-454f-a946-2d5a9f5f3a37",
+        "full_width": false,
+        "padding_top": 0,
+        "padding_bottom": 80,
+        "padding_rate": 50
+      }
+    },
+    "sidebar": {
+      "type": "sidebar-product",
+      "disabled": true,
+      "settings": {
+        "color_scheme": "",
+        "space": 50
+      }
+    },
+    "related-products": {
+      "type": "related-products",
+      "settings": {
+        "sec_heading": "People Also Bought",
+        "heading_tag": "h3",
+        "heading_size": "h3",
+        "text_color": "hdt-s-text",
+        "heading_align": "center",
+        "sec_subheading": "",
+        "subheading_size": "lg",
+        "heading_reverse": false,
+        "heading_gap": 18,
+        "sec_heading_spacing": 50,
+        "limit": 50,
+        "product_des": "1",
+        "image_ratio": "custom-pr",
+        "image_size": true,
+        "show_vendor": false,
+        "col_dk": "4",
+        "col_tb": "4",
+        "col_mb": "2",
+        "navUI": true,
+        "btn_vi": "hover",
+        "nav_des": "default",
+        "nav_shape": "rounded",
+        "nav_size": "small",
+        "nav_pos": "middle_in",
+        "nav_icon": "chrvon",
+        "dotUI": false,
+        "color_scheme": "scheme-2",
+        "full_width": false,
+        "padding_top": 0,
+        "padding_bottom": 72,
+        "padding_rate": 75
+      }
+    },
+    "recently-products": {
+      "type": "recently-products",
+      "settings": {
+        "sec_heading": "Recently Viewed",
+        "heading_tag": "h3",
+        "heading_size": "h3",
+        "text_color": "hdt-s-text",
+        "heading_align": "center",
+        "sec_subheading": "",
+        "subheading_size": "lg",
+        "heading_reverse": false,
+        "heading_gap": 18,
+        "sec_heading_spacing": 50,
+        "limit": 10,
+        "product_des": "1",
+        "image_ratio": "custom-pr",
+        "image_size": true,
+        "show_vendor": false,
+        "col_dk": "4",
+        "col_tb": "3",
+        "col_mb": "2",
+        "navUI": true,
+        "btn_vi": "hover",
+        "nav_des": "default",
+        "nav_shape": "rounded",
+        "nav_size": "small",
+        "nav_pos": "middle_in",
+        "nav_icon": "chrvon",
+        "dotUI": false,
+        "color_scheme": "scheme-2",
+        "full_width": false,
+        "padding_top": 0,
+        "padding_bottom": 100,
+        "padding_rate": 75
+      }
+    }
+  },
+  "order": [
+    "breadcrumb",
+    "main-product",
+    "tabs",
+    "sidebar",
+    "related-products",
+    "recently-products"
+  ]
+}

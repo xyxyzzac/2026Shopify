@@ -1,0 +1,28 @@
+{
+  "publishedAt": "2026-11-27T20:50:49.361Z",
+  "publish": {
+    "theme": {
+      "id": "gid://shopify/OnlineStoreTheme/189067198552",
+      "name": "pdp-cam-1to1-2026-11-28",
+      "role": "MAIN"
+    },
+    "userErrors": []
+  },
+  "roles": [
+    "UNPUBLISHED:Horizon:188078620760",
+    "UNPUBLISHED:c012ad631a8e543ebd09c24a47c861eb:188122333272",
+    "UNPUBLISHED:ZZ-作废-c012ad631a8e543ebd09c24a47c861eb 的副本-11-28:188211855448",
+    "UNPUBLISHED:ZZ-作废-glomyx-staging-2026-11-10-11-28:188255174744",
+    "UNPUBLISHED:ZZ-作废-ship-timing-2026-11-25-11-28:188964012120",
+    "UNPUBLISHED:ZZ-作废-Copy of ship-timing-2026-11-25-11-28:189060284504",
+    "UNPUBLISHED:ZZ-作废-Copy of ship-timing-2026-11-25-11-28:189060415576",
+    "UNPUBLISHED:ZZ-作废-promo-bar-2026-11-28-11-28:189061070936",
+    "UNPUBLISHED:ZZ-作废-pdp-1to1-2026-11-28-11-28:189061136472",
+    "UNPUBLISHED:ZZ-作废-Copy of pdp-1to1-2026-11-28-11-28:189061333080",
+    "UNPUBLISHED:回滚版-pdp-1to1-2026-11-28:189061365848",
+    "UNPUBLISHED:ZZ-作废-pdp-1to1-v2-2026-11-28-11-28:189061595224",
+    "UNPUBLISHED:pdp-1to1-v3-2026-11-28:189062381656",
+    "UNPUBLISHED:home-cats-2026-11-28:189064249432",
+    "MAIN:pdp-cam-1to1-2026-11-28:189067198552"
+  ]
+}

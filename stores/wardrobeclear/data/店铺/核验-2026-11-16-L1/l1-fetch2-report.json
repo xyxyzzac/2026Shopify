@@ -1,0 +1,22 @@
+{
+  "sections/top-bar.liquid": {
+    "status": 200,
+    "bytes": 10472,
+    "lines": 275
+  },
+  "blocks/_currency.liquid": {
+    "status": 200,
+    "bytes": 518,
+    "lines": 22
+  },
+  "config/settings_schema.json": {
+    "status": 200,
+    "bytes": 58461,
+    "lines": 1948
+  },
+  "sections/header-inline.liquid": {
+    "status": 200,
+    "bytes": 31840,
+    "lines": 822
+  }
+}

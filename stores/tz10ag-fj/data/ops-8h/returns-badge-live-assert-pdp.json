@@ -1,0 +1,26 @@
+[
+ {
+  "url": "https://glomyx.com/products/brightmas-smart-balcony-lights",
+  "attempt": 3,
+  "http": 429,
+  "bytes": 1568,
+  "returns30": 0,
+  "freeReturns": 0
+ },
+ {
+  "url": "https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera",
+  "attempt": 3,
+  "http": 429,
+  "bytes": 1568,
+  "returns30": 0,
+  "freeReturns": 0
+ },
+ {
+  "url": "https://glomyx.com/products/glomyx-motor-scent",
+  "attempt": 3,
+  "http": 429,
+  "bytes": 1568,
+  "returns30": 0,
+  "freeReturns": 0
+ }
+]

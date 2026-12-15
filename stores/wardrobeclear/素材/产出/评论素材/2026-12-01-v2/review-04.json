@@ -1,0 +1,49 @@
+{
+  "review_id": "review-04",
+  "version": "v2",
+  "product_handle": "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+  "product_id": "15454997283049",
+  "name": "Hannah K.",
+  "avatar": "stores/wardrobeclear/素材/产出/评论素材/2026-12-01-v2/avatars/avatar-04.jpg",
+  "avatar_file": "avatars/avatar-04.jpg",
+  "avatar_source": {
+    "provider": "stocksnap",
+    "landing_url": "https://stocksnap.io/photo/female-portrait-QRVWBXC99Z",
+    "image_url": "https://cdn.stocksnap.io/img-thumbs/960w/QRVWBXC99Z.jpg",
+    "creator": "Matt Moloney",
+    "license": "CC0 1.0 (Public Domain Dedication)",
+    "attribution_required": false,
+    "model_release": "none"
+  },
+  "rating": 5,
+  "text": "Ordered for my partner and kept two pairs for myself. Really soft, the wide leg looks good with boots, and the pockets hold a phone.",
+  "word_count": 25,
+  "sentence_count": 2,
+  "images": [
+    "stores/wardrobeclear/素材/产出/评论素材/2026-12-01-v2/images/review-04-img.jpg"
+  ],
+  "images_file": [
+    "images/review-04-img.jpg"
+  ],
+  "image_source": {
+    "type": "ai_generated",
+    "subtype": "on_body",
+    "generated_by": "easytec-img/nx-gpt-image-2.5-sunburst",
+    "requested_size": "1024x1024",
+    "delivered_size": "1024x1024",
+    "generated_at": "2026-12-01 03:00:04",
+    "prompt": "Bedroom mirror selfie, woman about 30 in black wide-leg straight sweatpants with drawstring waist, phone covering her face, loose oversized hoodie, ordinary body, cluttered room behind, natural daylight, slight lens smudge, vertical handheld shot, no text, no logos.",
+    "prompt_words": 38,
+    "colorway": "Black",
+    "colorway_fact_ref": "产品事实库 :51 `Rose red + navy blue + light gray + black`",
+    "disclosure": "AI 生成图，非真实买家拍摄；上线需按平台规则标注或不用于宣称真实评价（董事长已选定方案 4）。"
+  },
+  "colorway_in_text": "navy",
+  "fact_basis": [
+    "一单 4 条 = 事实库 :13",
+    "soft / wide-leg / straight / drawstring / breathable / machine washable / pockets = 事实库 :92-95",
+    "篮球/跑步/健身 = 事实库 :95",
+    "配色（事实库原名）= 产品事实库 :51 `Rose red + navy blue + light gray + black`，图中可见 Black"
+  ],
+  "created": "2026-12-01"
+}

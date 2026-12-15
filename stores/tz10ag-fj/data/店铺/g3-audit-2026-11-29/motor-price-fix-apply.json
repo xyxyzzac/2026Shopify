@@ -1,0 +1,30 @@
+{
+  "mode": "apply",
+  "generatedAt": "2026-11-29T15:20:39.495Z",
+  "file": "templates/product.1to1-motor.json",
+  "theme": "gid://shopify/OnlineStoreTheme/189095772248",
+  "before": {
+    "apiSize": "23687",
+    "bytes": 23687,
+    "sha1_40": "d27d58aa6133d8fc44b5fb75514bdf9371b9b351"
+  },
+  "after": {
+    "bytes": 23726,
+    "sha1_40": "a9520c92655804d20e6e8688bed7f1ea819bc367"
+  },
+  "oldSnippetOccurrences": 1,
+  "changed": true,
+  "parsedOk": true,
+  "parseError": "",
+  "sizeDelta": 39,
+  "rootCauseNote": "wasFor() 缺少 MAP 通配键 '*' 分支：motor 的 MAP 是 {'*':9990}，而函数只查 m[v.option1]，取不到就 return 0，JS 随即把 .gmx-was 设成 display:none。SSR 其实已渲染 €99,90，是脚本在首帧后把它藏掉了。",
+  "mutation": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/product.1to1-motor.json",
+        "size": "23726"
+      }
+    ],
+    "userErrors": []
+  }
+}

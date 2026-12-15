@@ -1,0 +1,20 @@
+﻿const fs=require("fs");
+const tok=JSON.parse(fs.readFileSync(".tools/secrets/store-token-glomyx.json","utf8")).access_token;
+const gql=async(q,v)=>{const r=await fetch("https://tz10ag-fj.myshopify.com/admin/api/2025-07/graphql.json",{method:"POST",headers:{"Content-Type":"application/json","X-Shopify-Access-Token":tok},body:JSON.stringify({query:q,variables:v||{}})});const j=await r.json();if(j.errors)throw new Error("GQLERR "+JSON.stringify(j.errors).slice(0,800));return j.data;};
+const TID="gid://shopify/OnlineStoreTheme/189067198552";
+const PID="gid://shopify/Product/15581384867928";
+(async()=>{
+ const del=await gql(`mutation($themeId:ID!,$files:[String!]!){themeFilesDelete(themeId:$themeId,files:$files){deletedThemeFiles{filename} userErrors{field message}}}`,{themeId:TID,files:["templates/product.1to1cam.json"]});
+ console.log("DEL misnamed",JSON.stringify(del.themeFilesDelete));
+ const cur=await gql(`query{product(id:"${PID}"){descriptionHtml templateSuffix}}`);
+ fs.writeFileSync("stores/tz10ag-fj/data/cam-1to1/camera-desc-before-1to1.html",cur.product.descriptionHtml);
+ console.log("BACKUP desc",cur.product.descriptionHtml.length,"chars | suffix",cur.product.templateSuffix);
+ const html=fs.readFileSync("stores/tz10ag-fj/data/cam-1to1/camera-desc-1to1.html","utf8");
+ const pu=await gql(`mutation($product:ProductUpdateInput!){productUpdate(product:$product){product{id templateSuffix} userErrors{field message}}}`,{product:{id:PID,descriptionHtml:html,templateSuffix:"1to1-cam"}});
+ console.log("UPDATE",JSON.stringify(pu.productUpdate));
+ const vq=await gql(`query{product(id:"${PID}"){variants(first:5){nodes{id title sku price compareAtPrice}}}}`);
+ const vs=vq.product.variants.nodes;
+ console.log("BEFORE",JSON.stringify(vs.map(v=>[v.title,v.price,v.compareAtPrice])));
+ const vb=await gql(`mutation($productId:ID!,$variants:[ProductVariantsBulkInput!]!){productVariantsBulkUpdate(productId:$productId,variants:$variants){productVariants{id title price compareAtPrice sku inventoryQuantity} userErrors{field message}}}`,{productId:PID,variants:vs.map(v=>({id:v.id,compareAtPrice:"139.90"}))});
+ console.log("AFTER",JSON.stringify(vb.productVariantsBulkUpdate));
+})().catch(e=>{console.error("FAIL",e.message);process.exit(1);});

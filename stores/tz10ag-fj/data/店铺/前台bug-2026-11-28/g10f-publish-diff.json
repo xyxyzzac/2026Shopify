@@ -1,0 +1,25 @@
+{
+  "draft": "189067198552",
+  "main": "189062381656",
+  "totalDraft": 464,
+  "totalMain": 463,
+  "diffs": [
+    {
+      "key": "templates/product.1to1-cam.json",
+      "status": "ONLY_DRAFT",
+      "bytes": 10761
+    }
+  ],
+  "camTplLen": 10813,
+  "camTplPolicy": {
+    "threeDays": 4,
+    "nine13": 1,
+    "nine14": 0,
+    "ten18": 0,
+    "fifteen30": 0,
+    "ten17": 0,
+    "upto7": 0,
+    "twoDays": 0,
+    "three5": 0
+  }
+}

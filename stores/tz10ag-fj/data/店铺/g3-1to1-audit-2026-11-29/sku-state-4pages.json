@@ -1,0 +1,106 @@
+{
+ "diy-led-pixel-curtain-lights": {
+  "id": "gid://shopify/Product/15521516126296",
+  "variants": [
+   {
+    "title": "3.3 ft x 3.3 ft (1m x 1m)",
+    "price": "29.98",
+    "compare": "59.96",
+    "sku": "BOE100153-AB",
+    "inv": 1000
+   },
+   {
+    "title": "5.5 ft x 5.5 ft (2m x 2m)",
+    "price": "36.98",
+    "compare": "73.96",
+    "sku": "BOE100153-AC",
+    "inv": 1000
+   },
+   {
+    "title": "9.8 ft x 9.8 ft (3m x 3m)",
+    "price": "44.98",
+    "compare": "89.96",
+    "sku": "BOE100153-AC-1",
+    "inv": 1000
+   }
+  ]
+ },
+ "glowlume-lights": {
+  "id": "gid://shopify/Product/15521514160216",
+  "variants": [
+   {
+    "title": "2.1m-400leds",
+    "price": "45.00",
+    "compare": "90.00",
+    "sku": "GLX-GLOW-2100",
+    "inv": 1000
+   },
+   {
+    "title": "1.8m-400leds",
+    "price": "29.99",
+    "compare": "59.98",
+    "sku": "GLX-GLOW-1800",
+    "inv": 1000
+   },
+   {
+    "title": "1.5m-400leds",
+    "price": "29.99",
+    "compare": "59.98",
+    "sku": "GLX-GLOW-1500",
+    "inv": 1000
+   }
+  ]
+ },
+ "christmas": {
+  "id": "gid://shopify/Product/15521513701464",
+  "variants": [
+   {
+    "title": "BUY 3 + Mystery Gift",
+    "price": "45.00",
+    "compare": "90.00",
+    "sku": "GLX-XMAS-BUY3",
+    "inv": 1000
+   },
+   {
+    "title": "BUY 2",
+    "price": "39.99",
+    "compare": "79.98",
+    "sku": "GLX-XMAS-BUY2",
+    "inv": 1000
+   },
+   {
+    "title": "BUY 1",
+    "price": "29.99",
+    "compare": "59.98",
+    "sku": "GLX-XMAS-BUY1",
+    "inv": 1000
+   }
+  ]
+ },
+ "brightmas-smart-balcony-lights": {
+  "id": "gid://shopify/Product/15521516421208",
+  "variants": [
+   {
+    "title": "1x1m (3'3\"x3'3\")",
+    "price": "29.99",
+    "compare": "159.99",
+    "sku": "BOE100153-AB",
+    "inv": 1000
+   },
+   {
+    "title": "2x2m (6'7\"x6'7\")",
+    "price": "34.99",
+    "compare": null,
+    "sku": "BOE100153-AC",
+    "inv": 1000
+   },
+   {
+    "title": "3x3m (9'10\"x9'10\")",
+    "price": "39.99",
+    "compare": null,
+    "sku": "BOE100153-AC-1",
+    "inv": 1000
+   }
+  ]
+ }
+}

@@ -1,0 +1,525 @@
+{
+ "mode": "src",
+ "width": 1440,
+ "http": 200,
+ "docH": 12226,
+ "innerW": 1440,
+ "page": "Smart Pixel Curtain Lights with APP Control, Remote & Custom",
+ "row": {
+  "t": 168,
+  "b": 1341,
+  "l": 30,
+  "rr": 1410,
+  "w": 1380,
+  "h": 1173
+ },
+ "leftBox": {
+  "t": 168,
+  "b": 829,
+  "l": 30,
+  "rr": 828,
+  "w": 798,
+  "h": 662
+ },
+ "rightBox": {
+  "t": 168,
+  "b": 1341,
+  "l": 888,
+  "rr": 1410,
+  "w": 522,
+  "h": 1173
+ },
+ "h1": {
+  "t": 178,
+  "b": 268,
+  "l": 888,
+  "rr": 1410,
+  "w": 522,
+  "h": 90
+ },
+ "atc": [
+  {
+   "sel": "button.button.button--fill",
+   "t": 554,
+   "b": 602,
+   "l": 888,
+   "rr": 1410,
+   "w": 522,
+   "h": 49,
+   "txt": "Add to cart"
+  },
+  {
+   "sel": "button.btn.btn-primary",
+   "t": 612,
+   "b": 661,
+   "l": 888,
+   "rr": 1410,
+   "w": 522,
+   "h": 49,
+   "txt": "Buy now"
+  }
+ ],
+ "leftKids": [
+  {
+   "sel": "theme-product-media-gallery.product-detail__media-gallery.is-visible",
+   "t": 168,
+   "b": 829,
+   "l": 30,
+   "w": 798,
+   "h": 662,
+   "txt": "3 / 3"
+  }
+ ],
+ "rightKids": [
+  {
+   "sel": "h1.\n.product-detail__title\n",
+   "t": 178,
+   "b": 268,
+   "l": 888,
+   "w": 522,
+   "h": 90,
+   "txt": "Smart Pixel Curtain Lights with APP Contro"
+  },
+  {
+   "sel": "div.product-detail__price",
+   "t": 278,
+   "b": 308,
+   "l": 888,
+   "w": 522,
+   "h": 31,
+   "txt": "€29,99 EUR €99,00 EUR"
+  },
+  {
+   "sel": "div.\n.product-detail__quantity-selector\n",
+   "t": 450,
+   "b": 524,
+   "l": 888,
+   "w": 522,
+   "h": 74,
+   "txt": "Quantity"
+  },
+  {
+   "sel": "theme-sticky-position.is-visible",
+   "t": 554,
+   "b": 661,
+   "l": 888,
+   "w": 522,
+   "h": 108,
+   "txt": "Add to cart Buy now"
+  },
+  {
+   "sel": "div.sales-bundle-root",
+   "t": 671,
+   "b": 1185,
+   "l": 888,
+   "w": 522,
+   "h": 513,
+   "txt": "2Pack-30%Off: Smart Pixel Curtain Lights w"
+  },
+  {
+   "sel": "ul.product-detail__sell-info.product-detail__sell-info--vertical",
+   "t": 1195,
+   "b": 1341,
+   "l": 888,
+   "w": 522,
+   "h": 146,
+   "txt": "Shipped with in 48 hours Worldwide deliver"
+  }
+ ],
+ "rightDeep": [
+  {
+   "d": 1,
+   "sel": "h1.\n.product-detail__title\n",
+   "tag": "h1",
+   "cls": "\n    product-detail__title\n    hidden-empty\n    text-left\n    title5\n ",
+   "t": 178,
+   "b": 268,
+   "l": 888,
+   "w": 522,
+   "h": 90,
+   "own": "Smart Pixel Curtain Lights with APP Control, R"
+  },
+  {
+   "d": 1,
+   "sel": "div.product-detail__price",
+   "tag": "div",
+   "cls": "product-detail__price",
+   "t": 278,
+   "b": 308,
+   "l": 888,
+   "w": 522,
+   "h": 31,
+   "own": "€29,99 EUR €99,00 EUR"
+  },
+  {
+   "d": 2,
+   "sel": "div.product-price",
+   "tag": "div",
+   "cls": "product-price ",
+   "t": 278,
+   "b": 308,
+   "l": 888,
+   "w": 522,
+   "h": 31,
+   "own": "€29,99 EUR €99,00 EUR"
+  },
+  {
+   "d": 3,
+   "sel": "div.product-price__item.product-price__sale",
+   "tag": "div",
+   "cls": "product-price__item product-price__sale \n    body1 mobile-title1\n   bo",
+   "t": 278,
+   "b": 308,
+   "l": 888,
+   "w": 123,
+   "h": 31,
+   "own": "€29,99 EUR"
+  },
+  {
+   "d": 3,
+   "sel": "div.product-price__item.product-price__origin",
+   "tag": "div",
+   "cls": "product-price__item product-price__origin \n    body1 mobile-body3\n   b",
+   "t": 278,
+   "b": 308,
+   "l": 1019,
+   "w": 126,
+   "h": 31,
+   "own": "€99,00 EUR"
+  },
+  {
+   "d": 1,
+   "sel": "div.\n.product-detail__quantity-selector\n",
+   "tag": "div",
+   "cls": "\n    product-detail__quantity-selector\n    product-detail__quantity-se",
+   "t": 450,
+   "b": 524,
+   "l": 888,
+   "w": 522,
+   "h": 74,
+   "own": "Quantity"
+  },
+  {
+   "d": 2,
+   "sel": "div.\n.product-detail__row\n",
+   "tag": "div",
+   "cls": "\n      product-detail__row\n      product-detail__row--direction-column",
+   "t": 450,
+   "b": 524,
+   "l": 888,
+   "w": 522,
+   "h": 74,
+   "own": "Quantity"
+  },
+  {
+   "d": 3,
+   "sel": "div.body3.title-font-bold",
+   "tag": "div",
+   "cls": "body3 title-font-bold",
+   "t": 450,
+   "b": 472,
+   "l": 888,
+   "w": 522,
+   "h": 22,
+   "own": "Quantity"
+  },
+  {
+   "d": 3,
+   "sel": "theme-input-number.quantity-selector__input",
+   "tag": "theme-input-number",
+   "cls": "quantity-selector__input",
+   "t": 482,
+   "b": 524,
+   "l": 888,
+   "w": 126,
+   "h": 42,
+   "own": ""
+  },
+  {
+   "d": 1,
+   "sel": "theme-sticky-position.is-visible",
+   "tag": "theme-sticky-position",
+   "cls": "is-visible",
+   "t": 554,
+   "b": 661,
+   "l": 888,
+   "w": 522,
+   "h": 108,
+   "own": "Add to cart Buy now"
+  },
+  {
+   "d": 2,
+   "sel": "div.product-detail__buy-buttons",
+   "tag": "div",
+   "cls": "product-detail__buy-buttons",
+   "t": 554,
+   "b": 661,
+   "l": 888,
+   "w": 522,
+   "h": 108,
+   "own": "Add to cart Buy now"
+  },
+  {
+   "d": 3,
+   "sel": "theme-product-form.",
+   "tag": "theme-product-form",
+   "cls": "",
+   "t": 554,
+   "b": 661,
+   "l": 888,
+   "w": 522,
+   "h": 108,
+   "own": "Add to cart Buy now"
+  },
+  {
+   "d": 1,
+   "sel": "div.sales-bundle-root",
+   "tag": "div",
+   "cls": "sales-bundle-root",
+   "t": 671,
+   "b": 1185,
+   "l": 888,
+   "w": 522,
+   "h": 513,
+   "own": "2Pack-30%Off: Smart Pixel Curtain Lights with "
+  },
+  {
+   "d": 2,
+   "sel": "div.",
+   "tag": "div",
+   "cls": "",
+   "t": 695,
+   "b": 1185,
+   "l": 888,
+   "w": 522,
+   "h": 489,
+   "own": "2Pack-30%Off: Smart Pixel Curtain Lights with "
+  },
+  {
+   "d": 3,
+   "sel": "div.notranslate.bundle-products",
+   "tag": "div",
+   "cls": "notranslate bundle-products sales-bundle-manual _tabs_1nsg8_1 _themeV3",
+   "t": 695,
+   "b": 1185,
+   "l": 888,
+   "w": 522,
+   "h": 489,
+   "own": "2Pack-30%Off: Smart Pixel Curtain Lights with "
+  },
+  {
+   "d": 1,
+   "sel": "ul.product-detail__sell-info.product-detail__sell-info--vertical",
+   "tag": "ul",
+   "cls": "product-detail__sell-info product-detail__sell-info--vertical quick-ad",
+   "t": 1195,
+   "b": 1341,
+   "l": 888,
+   "w": 522,
+   "h": 146,
+   "own": "Shipped with in 48 hours Worldwide delivery Fr"
+  },
+  {
+   "d": 2,
+   "sel": "li.sell-info.text-center",
+   "tag": "li",
+   "cls": "sell-info text-center",
+   "t": 1195,
+   "b": 1220,
+   "l": 888,
+   "w": 252,
+   "h": 26,
+   "own": "Shipped with in 48 hours"
+  },
+  {
+   "d": 3,
+   "sel": "svg.[object.SVGAnimatedString]",
+   "tag": "svg",
+   "cls": "[object SVGAnimatedString]",
+   "t": 1196,
+   "b": 1220,
+   "l": 888,
+   "w": 24,
+   "h": 24,
+   "own": ""
+  },
+  {
+   "d": 3,
+   "sel": "div.",
+   "tag": "div",
+   "cls": "",
+   "t": 1195,
+   "b": 1220,
+   "l": 927,
+   "w": 193,
+   "h": 26,
+   "own": "Shipped with in 48 hours"
+  },
+  {
+   "d": 2,
+   "sel": "li.sell-info.text-center",
+   "tag": "li",
+   "cls": "sell-info text-center",
+   "t": 1235,
+   "b": 1261,
+   "l": 888,
+   "w": 207,
+   "h": 26,
+   "own": "Worldwide delivery"
+  },
+  {
+   "d": 3,
+   "sel": "svg.[object.SVGAnimatedString]",
+   "tag": "svg",
+   "cls": "[object SVGAnimatedString]",
+   "t": 1236,
+   "b": 1260,
+   "l": 888,
+   "w": 24,
+   "h": 24,
+   "own": ""
+  },
+  {
+   "d": 3,
+   "sel": "div.",
+   "tag": "div",
+   "cls": "",
+   "t": 1235,
+   "b": 1261,
+   "l": 927,
+   "w": 149,
+   "h": 26,
+   "own": "Worldwide delivery"
+  },
+  {
+   "d": 2,
+   "sel": "li.sell-info.text-center",
+   "tag": "li",
+   "cls": "sell-info text-center",
+   "t": 1276,
+   "b": 1302,
+   "l": 888,
+   "w": 152,
+   "h": 26,
+   "own": "Free returns"
+  },
+  {
+   "d": 3,
+   "sel": "svg.[object.SVGAnimatedString]",
+   "tag": "svg",
+   "cls": "[object SVGAnimatedString]",
+   "t": 1277,
+   "b": 1301,
+   "l": 888,
+   "w": 24,
+   "h": 24,
+   "own": ""
+  },
+  {
+   "d": 3,
+   "sel": "div.",
+   "tag": "div",
+   "cls": "",
+   "t": 1276,
+   "b": 1302,
+   "l": 927,
+   "w": 94,
+   "h": 26,
+   "own": "Free returns"
+  },
+  {
+   "d": 2,
+   "sel": "li.sell-info.text-center",
+   "tag": "li",
+   "cls": "sell-info text-center",
+   "t": 1317,
+   "b": 1341,
+   "l": 888,
+   "w": 166,
+   "h": 24,
+   "own": "Secure payments"
+  },
+  {
+   "d": 3,
+   "sel": "svg.[object.SVGAnimatedString]",
+   "tag": "svg",
+   "cls": "[object SVGAnimatedString]",
+   "t": 1317,
+   "b": 1341,
+   "l": 888,
+   "w": 24,
+   "h": 24,
+   "own": ""
+  },
+  {
+   "d": 3,
+   "sel": "p.sell-info__text.body4",
+   "tag": "p",
+   "cls": "sell-info__text body4 title-font-bold rte",
+   "t": 1319,
+   "b": 1338,
+   "l": 927,
+   "w": 127,
+   "h": 20,
+   "own": "Secure payments"
+  }
+ ],
+ "leftImgs": [
+  {
+   "t": 168,
+   "b": 829,
+   "l": -1197,
+   "w": 662,
+   "h": 662,
+   "nat": "0x0",
+   "src": "brightmas-family-v1.png?h=1024&q=100&w=1"
+  },
+  {
+   "t": 168,
+   "b": 829,
+   "l": -515,
+   "w": 662,
+   "h": 662,
+   "nat": "720x720",
+   "src": "brightmas-balcony-cozy-v3_720x.png?h=102"
+  },
+  {
+   "t": 168,
+   "b": 829,
+   "l": 167,
+   "w": 662,
+   "h": 662,
+   "nat": "720x720",
+   "src": "brightmas-rebrand-1-sq_720x.png?h=1024&q"
+  },
+  {
+   "t": 168,
+   "b": 284,
+   "l": 30,
+   "w": 116,
+   "h": 116,
+   "nat": "120x120",
+   "src": "brightmas-family-v1_375x.png?h=1024&q=10"
+  },
+  {
+   "t": 304,
+   "b": 420,
+   "l": 30,
+   "w": 116,
+   "h": 116,
+   "nat": "120x120",
+   "src": "brightmas-balcony-cozy-v3_375x.png?h=102"
+  },
+  {
+   "t": 440,
+   "b": 557,
+   "l": 30,
+   "w": 116,
+   "h": 116,
+   "nat": "120x120",
+   "src": "brightmas-rebrand-1-sq_375x.png?h=1024&q"
+  }
+ ],
+ "titleToAtc": 483,
+ "rightOfTitleToBottom": 1163
+}

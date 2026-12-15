@@ -1,0 +1,629 @@
+{
+ "http": 200,
+ "W": 1440,
+ "docH": 14114,
+ "iw": 1440,
+ "left": {
+  "t": 145,
+  "b": 1241,
+  "l": 50,
+  "rr": 708,
+  "w": 658,
+  "h": 1096,
+  "name": "div.hdt-product-media-wrapps.hdt-group-blockss"
+ },
+ "right": {
+  "t": 145,
+  "b": 1241,
+  "l": 732,
+  "rr": 1390,
+  "w": 658,
+  "h": 1096,
+  "name": "div.hdt-group-product-block.hdt-s-gradient"
+ },
+ "leftKids": [
+  {
+   "t": 145,
+   "b": 936,
+   "l": 50,
+   "rr": 708,
+   "w": 658,
+   "h": 792,
+   "name": "hdt-product-media.hdt-product-media.hdt-product-media__layout-thumbnail_bottom",
+   "txt": ""
+  }
+ ],
+ "rightKids": [
+  {
+   "t": 147,
+   "b": 1241,
+   "l": 752,
+   "rr": 1390,
+   "w": 638,
+   "h": 1094,
+   "name": "div.hdt-product-info__list.hdt-w-full#product-info-template--28031620481112__main-product",
+   "txt": "Smart Pixel Curtain Lights with APP Co"
+  }
+ ],
+ "leftImgs": [
+  {
+   "t": 145,
+   "b": 803,
+   "l": -608,
+   "rr": 50,
+   "w": 658,
+   "h": 658,
+   "nat": "1440x1440",
+   "src": "brightmas-smart-balcony-lights-main_4f170b"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 50,
+   "rr": 708,
+   "w": 658,
+   "h": 658,
+   "nat": "1440x1440",
+   "src": "ChatGPT-Image-Sep-24-2026-12-09-19-AM-1254"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 708,
+   "rr": 1366,
+   "w": 658,
+   "h": 658,
+   "nat": "1440x1440",
+   "src": "ChatGPT-Image-Sep-24-2026-01-20-04-AM-1254"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 1366,
+   "rr": 2024,
+   "w": 658,
+   "h": 658,
+   "nat": "0x0",
+   "src": "brightmas-balcony-cozy-v3.png?v=1794037084"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 2024,
+   "rr": 2682,
+   "w": 658,
+   "h": 658,
+   "nat": "0x0",
+   "src": "ChatGPT-Image-Sep-23-2026-11-44-42-PM-1254"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 2682,
+   "rr": 3340,
+   "w": 658,
+   "h": 658,
+   "nat": "0x0",
+   "src": "b2-brightmas-smart-balcony-lights-pos3.png"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 3340,
+   "rr": 3998,
+   "w": 658,
+   "h": 658,
+   "nat": "0x0",
+   "src": "b2-brightmas-smart-balcony-lights-pos4.png"
+  },
+  {
+   "t": 813,
+   "b": 936,
+   "l": 50,
+   "rr": 174,
+   "w": 124,
+   "h": 124,
+   "nat": "150x150",
+   "src": "brightmas-smart-balcony-lights-main_4f170b"
+  },
+  {
+   "t": 813,
+   "b": 936,
+   "l": 184,
+   "rr": 307,
+   "w": 124,
+   "h": 124,
+   "nat": "150x150",
+   "src": "ChatGPT-Image-Sep-24-2026-12-09-19-AM-1254"
+  },
+  {
+   "t": 813,
+   "b": 936,
+   "l": 317,
+   "rr": 441,
+   "w": 124,
+   "h": 124,
+   "nat": "150x150",
+   "src": "ChatGPT-Image-Sep-24-2026-01-20-04-AM-1254"
+  },
+  {
+   "t": 813,
+   "b": 936,
+   "l": 451,
+   "rr": 574,
+   "w": 124,
+   "h": 124,
+   "nat": "150x150",
+   "src": "brightmas-balcony-cozy-v3.png?v=1794037084"
+  },
+  {
+   "t": 813,
+   "b": 936,
+   "l": 584,
+   "rr": 708,
+   "w": 124,
+   "h": 124,
+   "nat": "150x150",
+   "src": "ChatGPT-Image-Sep-23-2026-11-44-42-PM-1254"
+  },
+  {
+   "t": 813,
+   "b": 936,
+   "l": 718,
+   "rr": 842,
+   "w": 124,
+   "h": 124,
+   "nat": "150x150",
+   "src": "b2-brightmas-smart-balcony-lights-pos3.png"
+  },
+  {
+   "t": 813,
+   "b": 936,
+   "l": 852,
+   "rr": 975,
+   "w": 124,
+   "h": 124,
+   "nat": "150x150",
+   "src": "b2-brightmas-smart-balcony-lights-pos4.png"
+  }
+ ],
+ "chain": [
+  {
+   "t": 145,
+   "b": 1241,
+   "l": 50,
+   "rr": 708,
+   "w": 658,
+   "h": 1096,
+   "name": "div.hdt-product-media-wrapps.hdt-group-blockss",
+   "level": 0
+  },
+  {
+   "t": 145,
+   "b": 1241,
+   "l": 50,
+   "rr": 1390,
+   "w": 1340,
+   "h": 1096,
+   "name": "div.hdt-secion-main-product--template--28031620481112__main-product.hdt-row-grid",
+   "level": 1
+  },
+  {
+   "t": 145,
+   "b": 1269,
+   "l": 50,
+   "rr": 1390,
+   "w": 1340,
+   "h": 1124,
+   "name": "div.hdt-section-spacing",
+   "level": 2
+  },
+  {
+   "t": 145,
+   "b": 1269,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 1124,
+   "name": "div.hdt-container",
+   "level": 3
+  },
+  {
+   "t": 145,
+   "b": 1269,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 1124,
+   "name": "div.hdt-s-inner.hdt-s-gradient",
+   "level": 4
+  },
+  {
+   "t": 145,
+   "b": 1269,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 1124,
+   "name": "div.shopify-section.hdt-section#shopify-section-template--28031620481112__main-product",
+   "level": 5
+  },
+  {
+   "t": 145,
+   "b": 13566,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 13422,
+   "name": "main.content-for-layout.focus-none#MainContent",
+   "level": 6
+  }
+ ],
+ "sections": [
+  {
+   "t": 145,
+   "b": 1269,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 1124,
+   "name": "div.shopify-section.hdt-section#shopify-section-template--28031620481112__main-product",
+   "id": "shopify-section-template--28031620481112__main-product",
+   "txt": "Smart Pixel Curtain Lights with APP Co"
+  },
+  {
+   "t": 1269,
+   "b": 2416,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 1148,
+   "name": "section.shopify-section.hdt-section#shopify-section-template--28031620481112__balcony-hero",
+   "id": "shopify-section-template--28031620481112__balcony-hero",
+   "txt": "THE MAGIC OF CHRISTMAS Make Your Home "
+  },
+  {
+   "t": 2416,
+   "b": 3579,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 1163,
+   "name": "section.shopify-section.hdt-section#shopify-section-template--28031620481112__balcony-smart",
+   "id": "shopify-section-template--28031620481112__balcony-smart",
+   "txt": "SMART CHRISTMAS LIGHTING Smart LED Cur"
+  },
+  {
+   "t": 3579,
+   "b": 4715,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 1136,
+   "name": "section.shopify-section.hdt-section#shopify-section-template--28031620481112__balcony-moment",
+   "id": "shopify-section-template--28031620481112__balcony-moment",
+   "txt": "CREATE YOUR CHRISTMAS MOMENT Holiday m"
+  },
+  {
+   "t": 4715,
+   "b": 5062,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 348,
+   "name": "section.shopify-section.hdt-section#shopify-section-template--28031620481112__balcony-steps",
+   "id": "shopify-section-template--28031620481112__balcony-steps",
+   "txt": "From Simple Setup to Holiday Magic Mak"
+  },
+  {
+   "t": 5062,
+   "b": 5882,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 819,
+   "name": "section.shopify-section.hdt-section#shopify-section-template--28031620481112__balcony-action",
+   "id": "shopify-section-template--28031620481112__balcony-action",
+   "txt": "SEE THE TRANSFORMATION See Lights In A"
+  },
+  {
+   "t": 5882,
+   "b": 7143,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 1261,
+   "name": "section.shopify-section.hdt-section#shopify-section-template--28031620481112__balcony-control",
+   "id": "shopify-section-template--28031620481112__balcony-control",
+   "txt": "CONTROL THE MAGIC Magical balcony disp"
+  },
+  {
+   "t": 7143,
+   "b": 7560,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 417,
+   "name": "section.shopify-section.hdt-section#shopify-section-template--28031620481112__balcony-wonder",
+   "id": "shopify-section-template--28031620481112__balcony-wonder",
+   "txt": "Make your balcony a bright holiday won"
+  },
+  {
+   "t": 7560,
+   "b": 8650,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 1090,
+   "name": "section.shopify-section.hdt-section#shopify-section-template--28031620481112__balcony-moments",
+   "id": "shopify-section-template--28031620481112__balcony-moments",
+   "txt": "UNLIMITED FESTIVE INSPIRATION One Set."
+  },
+  {
+   "t": 8650,
+   "b": 9312,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 662,
+   "name": "section.shopify-section.hdt-section#shopify-section-template--28031620481112__balcony-why",
+   "id": "shopify-section-template--28031620481112__balcony-why",
+   "txt": "A BETTER WAY TO DECORATE Why Customers"
+  },
+  {
+   "t": 9312,
+   "b": 9909,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 597,
+   "name": "section.shopify-section.hdt-section#shopify-section-template--28031620481112__balcony-reviews",
+   "id": "shopify-section-template--28031620481112__balcony-reviews",
+   "txt": "What People Are Saying Join our growin"
+  },
+  {
+   "t": 9909,
+   "b": 10235,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 326,
+   "name": "section.shopify-section.hdt-section#shopify-section-template--28031620481112__balcony-cta",
+   "id": "shopify-section-template--28031620481112__balcony-cta",
+   "txt": "🎄 ✨ 🎁 Create Christmas Magic at Home"
+  },
+  {
+   "t": 10235,
+   "b": 13566,
+   "l": 0,
+   "rr": 1440,
+   "w": 1440,
+   "h": 3332,
+   "name": "section.shopify-section.hdt-section#shopify-section-template--28031620481112__balcony-keep",
+   "id": "shopify-section-template--28031620481112__balcony-keep",
+   "txt": "Limited Quantity 01 Stock Overload Thi"
+  }
+ ],
+ "mediaNodes": [
+  {
+   "t": 145,
+   "b": 936,
+   "l": 50,
+   "rr": 708,
+   "w": 658,
+   "h": 792,
+   "name": "hdt-product-media.hdt-product-media.hdt-product-media__layout-thumbnail_bottom",
+   "txt": "",
+   "tag": "hdt-product-media"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 50,
+   "rr": 708,
+   "w": 658,
+   "h": 658,
+   "name": "div.hdt-product-media__main",
+   "txt": "",
+   "tag": "div"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 50,
+   "rr": 708,
+   "w": 658,
+   "h": 658,
+   "name": "hdt-slider.hdt-slider.hdt-medias-slider#slider-AaXFXMCthWGRpUVpBY__main-product-15521516421208",
+   "txt": "",
+   "tag": "hdt-slider"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 50,
+   "rr": 708,
+   "w": 658,
+   "h": 658,
+   "name": "div.hdt-slider__viewport.is-draggable",
+   "txt": "",
+   "tag": "div"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": -608,
+   "rr": 50,
+   "w": 658,
+   "h": 658,
+   "name": "div.hdt-slider__container",
+   "txt": "",
+   "tag": "div"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": -608,
+   "rr": 50,
+   "w": 658,
+   "h": 658,
+   "name": "div.hdt-slider__slide.hdt-product__media-item",
+   "txt": "",
+   "tag": "div"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": -608,
+   "rr": 50,
+   "w": 658,
+   "h": 658,
+   "name": "div.hdt-ratio.hdt-product__media",
+   "txt": "",
+   "tag": "div"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": -608,
+   "rr": 50,
+   "w": 658,
+   "h": 658,
+   "name": "img.",
+   "txt": "",
+   "tag": "img"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 50,
+   "rr": 708,
+   "w": 658,
+   "h": 658,
+   "name": "div.hdt-slider__slide.hdt-product__media-item",
+   "txt": "",
+   "tag": "div"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 50,
+   "rr": 708,
+   "w": 658,
+   "h": 658,
+   "name": "div.hdt-ratio.hdt-product__media",
+   "txt": "",
+   "tag": "div"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 50,
+   "rr": 708,
+   "w": 658,
+   "h": 658,
+   "name": "img.",
+   "txt": "",
+   "tag": "img"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 708,
+   "rr": 1366,
+   "w": 658,
+   "h": 658,
+   "name": "div.hdt-slider__slide.hdt-product__media-item",
+   "txt": "",
+   "tag": "div"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 708,
+   "rr": 1366,
+   "w": 658,
+   "h": 658,
+   "name": "div.hdt-ratio.hdt-product__media",
+   "txt": "",
+   "tag": "div"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 708,
+   "rr": 1366,
+   "w": 658,
+   "h": 658,
+   "name": "img.",
+   "txt": "",
+   "tag": "img"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 1366,
+   "rr": 2024,
+   "w": 658,
+   "h": 658,
+   "name": "div.hdt-slider__slide.hdt-product__media-item",
+   "txt": "",
+   "tag": "div"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 1366,
+   "rr": 2024,
+   "w": 658,
+   "h": 658,
+   "name": "div.hdt-ratio.hdt-product__media",
+   "txt": "",
+   "tag": "div"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 1366,
+   "rr": 2024,
+   "w": 658,
+   "h": 658,
+   "name": "img.",
+   "txt": "",
+   "tag": "img"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 2024,
+   "rr": 2682,
+   "w": 658,
+   "h": 658,
+   "name": "div.hdt-slider__slide.hdt-product__media-item",
+   "txt": "",
+   "tag": "div"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 2024,
+   "rr": 2682,
+   "w": 658,
+   "h": 658,
+   "name": "div.hdt-ratio.hdt-product__media",
+   "txt": "",
+   "tag": "div"
+  },
+  {
+   "t": 145,
+   "b": 803,
+   "l": 2024,
+   "rr": 2682,
+   "w": 658,
+   "h": 658,
+   "name": "img.",
+   "txt": "",
+   "tag": "img"
+  }
+ ]
+}

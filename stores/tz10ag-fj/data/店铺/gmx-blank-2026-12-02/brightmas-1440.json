@@ -1,0 +1,488 @@
+{
+ "url": "https://glomyx.com/products/brightmas-smart-balcony-lights",
+ "width": 1440,
+ "docH": 12201,
+ "console": [
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_CONNECTION_RESET"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_CONNECTION_RESET"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_CONNECTION_RESET"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_CONNECTION_RESET"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load portable wallets script https://cdn.shopify.com/shopifycloud/portable-wallets/latest/portable-wallets.en.js"
+  },
+  {
+   "type": "error",
+   "text": "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.shopify.com\". The request has been blocked.\n"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: the server responded with a status of 403 ()"
+  }
+ ],
+ "pageErrors": [],
+ "failed": [
+  {
+   "url": "https://cdn.shopify.com/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css",
+   "type": "stylesheet",
+   "err": "net::ERR_CONNECTION_RESET"
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/t/22/assets/vendor.min.js?v=94278592681068290511796036901",
+   "type": "script",
+   "err": "net::ERR_CONNECTION_RESET"
+  },
+  {
+   "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+   "type": "script",
+   "err": "net::ERR_CONNECTION_RESET"
+  },
+  {
+   "url": "https://cdn.shopify.com/shopifycloud/portable-wallets/latest/portable-wallets.en.js",
+   "type": "script",
+   "err": "net::ERR_CONNECTION_RESET"
+  },
+  {
+   "url": "https://glomyx.com/.well-known/shopify/monorail/unstable/produce_batch",
+   "type": "fetch",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://glomyx.com/.well-known/shopify/monorail/unstable/produce_batch",
+   "type": "fetch",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://glomyx.com/.well-known/shopify/monorail/unstable/produce_batch",
+   "type": "fetch",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://glomyx.com/.well-known/shopify/monorail/unstable/produce_batch",
+   "type": "fetch",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://shop.app/pay/hop?analytics_trace_id=333a72b5-f7d0-4f5d-b86f-a848abdc0daf&target_origin=https%3A%2F%2Fglomyx.com&client_handle=tz10ag-fj.myshopify.com",
+   "type": "document",
+   "status": 403
+  },
+  {
+   "url": "https://shop.app/pay/hop?analytics_trace_id=333a72b5-f7d0-4f5d-b86f-a848abdc0daf&target_origin=https%3A%2F%2Fglomyx.com&client_handle=tz10ag-fj.myshopify.com",
+   "type": "document",
+   "err": "net::ERR_BLOCKED_BY_RESPONSE"
+  }
+ ],
+ "dom": {
+  "docH": 12201,
+  "innerW": 1440,
+  "scrollW": 1440,
+  "probes": {
+   "media": {
+    "sel": "[class*=\"product-media\"], [class*=\"product__media\"], .hdt-pr-media, .hdt-product-media",
+    "w": 658,
+    "h": 1099,
+    "text": "",
+    "imgs": [
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-smart-balcony-lights-main_4f170bcd-1eee-4deb-bf9d-d11b11a58443.jpg?v=1795804228&width=1206",
+      "nw": 1440,
+      "w": 658,
+      "h": 658,
+      "loading": "auto",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM-1254x.webp?v=1794037083&width=1206",
+      "nw": 1440,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM-1254x.webp?v=1794037083&width=1206",
+      "nw": 1440,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-balcony-cozy-v3.png?v=1794037084&width=1024",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM-1254x.webp?v=1794037083&width=1254",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b2-brightmas-smart-balcony-lights-pos3.png?v=1795721580&width=1536",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b2-brightmas-smart-balcony-lights-pos4.png?v=1795721595&width=1254",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-smart-balcony-lights-main_4f170bcd-1eee-4deb-bf9d-d11b11a58443.jpg?v=1795804228&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM-1254x.webp?v=1794037083&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM-1254x.webp?v=1794037083&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-balcony-cozy-v3.png?v=1794037084&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM-1254x.webp?v=1794037083&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b2-brightmas-smart-balcony-lights-pos3.png?v=1795721580&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b2-brightmas-smart-balcony-lights-pos4.png?v=1795721595&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     }
+    ],
+    "html": "<div class=\"hdt-product-media-wrapps hdt-group-blockss hdt-s-gradient hdt-group-block--AaXFXMCthWGRpUVpBY__main-product\" color-scheme=\"scheme-2\"><hdt-product-media section-id=\"template--28031620481112__main-product\" class=\"hdt-product-media hdt-product-media__layout-thumbnail_bottom hdt-product-thumb-size__medium hdt-mobile-media-layout--thumbnails\" form=\"product-form-template--28031620481112__main-product15521516421208\" update-when-variant-change=\"\" image-zoom=\"no\" max-zoom=\"3\" zoom-options=\"{&quot;type&quot;: &quot;external&quot;,&quot;magnify&quot;: 2}\"><div class=\"hdt-product-media__main\">\n            <hdt-slider id=\"slider-AaXFXMCthWGRpUVpBY__main-product-15521516421208\" aria-controls=\""
+   },
+   "gallery": {
+    "sel": "[class*=\"gallery\"], [class*=\"slider\"], .hdt-pr-thumb",
+    "w": 658,
+    "h": 658,
+    "text": "",
+    "imgs": [
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-smart-balcony-lights-main_4f170bcd-1eee-4deb-bf9d-d11b11a58443.jpg?v=1795804228&width=1206",
+      "nw": 1440,
+      "w": 658,
+      "h": 658,
+      "loading": "auto",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM-1254x.webp?v=1794037083&width=1206",
+      "nw": 1440,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM-1254x.webp?v=1794037083&width=1206",
+      "nw": 1440,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-balcony-cozy-v3.png?v=1794037084&width=1024",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM-1254x.webp?v=1794037083&width=1254",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b2-brightmas-smart-balcony-lights-pos3.png?v=1795721580&width=1536",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b2-brightmas-smart-balcony-lights-pos4.png?v=1795721595&width=1254",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     }
+    ],
+    "html": "<hdt-slider id=\"slider-AaXFXMCthWGRpUVpBY__main-product-15521516421208\" aria-controls=\"slider-thumb-AaXFXMCthWGRpUVpBY__main-product-15521516421208\" autoheight=\"\" class=\"hdt-slider hdt-medias-slider hdt-slider-parent hdt-relative hdt-ratio--adapt_image hdt-slider-has-nav hdt-nav-btns-default hdt-nav-shape_rounded hdt-nav- is--enabled\" config=\"{ &quot;autoHeight&quot;: true, &quot;startIndex&quot;: 1, &quot;slidesToScroll&quot;: 1, &quot;watchDrag&quot;: &quot;onlyTypeImage&quot;, &quot;navUI&quot;: true ,&quot;slides&quot;: &quot;.hdt-slider__slide:not([hidden])&quot; }\">\n              <div class=\"hdt-slider__viewport is-draggable\">\n                <div class=\"hdt-slider__container\" style=\"t"
+   },
+   "price": {
+    "sel": ".gmx-price",
+    "w": 638,
+    "h": 44,
+    "text": "€29,99 €99,00",
+    "imgs": [],
+    "html": "<div class=\"gmx-price\" style=\"display:flex;align-items:baseline;gap:12px;margin:8px 0 16px;white-space:nowrap\">\n  <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€29,99</span>\n  <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">€99,00</span>\n</div>"
+   },
+   "now": {
+    "sel": ".gmx-now",
+    "w": 90,
+    "h": 44,
+    "text": "€29,99",
+    "imgs": [],
+    "html": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€29,99</span>"
+   },
+   "was": {
+    "sel": ".gmx-was",
+    "w": 63,
+    "h": 31,
+    "text": "€99,00",
+    "imgs": [],
+    "html": "<span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">€99,00</span>"
+   },
+   "bundle": {
+    "sel": ".gmx-bundle",
+    "w": 638,
+    "h": 408,
+    "text": "2Pack-30%Off: Choose a length for each item: Smart Pixel Curtain Lights with APP Control, Remote & Custom DIY Designs— Buy 1, Get 1 Free 1m (S) 2m (M) 3m (L) 4m (XL) €21,00 €29,99 Smart Pixel Curtain ",
+    "imgs": [
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-smart-balcony-lights-main_4f170bcd-1eee-4deb-bf9d-d11b11a58443.jpg?v=1795804228&width=160",
+      "nw": 160,
+      "w": 56,
+      "h": 56,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-smart-balcony-lights-main_4f170bcd-1eee-4deb-bf9d-d11b11a58443.jpg?v=1795804228&width=160",
+      "nw": 160,
+      "w": 56,
+      "h": 56,
+      "loading": "lazy",
+      "cls": ""
+     }
+    ],
+    "html": "<div class=\"gmx-bundle\" id=\"gmx-bundle\" data-handle=\"brightmas-smart-balcony-lights\">\n  <h2 class=\"gmx-bundle-title\">2Pack-30%Off:</h2>\n  <p class=\"gmx-bundle-hint\">Choose a length for each item:</p>\n  <div class=\"gmx-bundle-item\" data-idx=\"0\">\n    <img src=\"//cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-smart-balcony-lights-main_4f170bcd-1eee-4deb-bf9d-d11b11a58443.jpg?v=1795804228&amp;width=160\" alt=\"Smart Pixel Curtain Lights with APP Control, Remote &amp; Custom DIY Designs— Buy 1, Get 1 Free\" loading=\"lazy\">\n    <div>\n      <p class=\"gmx-bundle-name\">Smart Pixel Curtain Lights with APP Control, Remote &amp; Custom DIY Designs— Buy 1, Get 1 Free</p>\n      <div class=\"gmx-bund"
+   },
+   "picks": {
+    "sel": "[class*=\"variant\"], select",
+    "w": 638,
+    "h": 82,
+    "text": "Length: 1 Metres (S) 1 Metres (S) 2 Metres (M) 3 Metres (L) 4 Metres (XL)",
+    "imgs": [],
+    "html": "<div class=\"hdt-product-info__item hdt-product__variant-picker hdt-w-full\" data-type=\"@theme\"><hdt-variant-picker id=\"variant-picker-template--28031620481112__main-product\" handle=\"brightmas-smart-balcony-lights\" form=\"product-form-template--28031620481112__main-product15521516421208\" selected-variant=\"68123671887960\" class=\"hdt-variant-picker no-js-hidden hdt-color-mode__image hdt-color-size__small hdt-selector-mode__block\" update-url=\"68123671887960\" update-status=\"\" data-size=\"1\"><fieldset class=\"hdt-product-form__input is-style-other\" type=\"block\" data-index=\"0\">\n          <legend class=\"hdt-product-form__label hdt-s-text\"><span>Length: <span update-value=\"\" class=\"hdt-font-bold\">1 Metre"
+   },
+   "sticky": {
+    "sel": "[class*=\"sticky\"]",
+    "w": 1440,
+    "h": 100,
+    "text": "Home Shop Contact Us",
+    "imgs": [
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/glomyx-logo-header-20261110.png?v=1794299727&width=194",
+      "nw": 194,
+      "w": 194,
+      "h": 75,
+      "loading": "auto",
+      "cls": "hdt-logo-img"
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/glomyx-logo-header-20261110.png?v=1794299727&width=194",
+      "nw": 194,
+      "w": 0,
+      "h": 0,
+      "loading": "auto",
+      "cls": "hdt-logo-img"
+     }
+    ],
+    "html": "<hdt-sticky-header sticky-type=\"on_scroll_up\" prefix=\"header\" class=\"hdt-main-header hdt-header-logo_center hdt-header-fullwidth-false hdt-header-tranparent-false hdt-header-sticky-on_scroll_up hdt-header-sticky--glass is-sticky\" color-scheme=\"scheme-1\">\n  <div class=\"hdt-container\">\n    <div data-header-height=\"\" class=\"hdt-flex hdt-align-center hdt-spacing-15 md:hdt-px-15 hdt-px-10\"><div class=\"lg:hdt-custom-col-5 lg:hdt-block hdt-hidden\">\n          \n<nav class=\"hdt-navigation hdt-text-center hdt-menu-uppercase-false hdt-nav-arrow_true\">\n\t\t<ul id=\"hdt-nav-ul\" class=\"hdt-nav__ul hdt-inline-flex hdt-align-center\"><li class=\"hdt-menu-item hdt-flex hdt-justify-center hdt-flex-col \"><a id=\"hdt-"
+   }
+  },
+  "hollow": [
+   {
+    "cls": "hdt-slider__slide hdt-product__media-item",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 145,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-ratio hdt-product__media",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 145,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-slider__slide hdt-product__media-item",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 145,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-ratio hdt-product__media",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 145,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-slider__slide hdt-product__media-item",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 145,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-ratio hdt-product__media",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 145,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-slider__slide hdt-product__media-item",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 145,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-ratio hdt-product__media",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 145,
+    "svg": 0,
+    "imgs": 1
+   }
+  ],
+  "imgTotal": 27,
+  "imgBroken": [
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-balcony-cozy-v3.png?v=1794037084&width=1024",
+    "nw": 0,
+    "cls": ""
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-23-2026-11-44-42-PM-1254x.webp?v=1794037083&width=1254",
+    "nw": 0,
+    "cls": ""
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b2-brightmas-smart-balcony-lights-pos3.png?v=1795721580&width=1536",
+    "nw": 0,
+    "cls": ""
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b2-brightmas-smart-balcony-lights-pos4.png?v=1795721595&width=1254",
+    "nw": 0,
+    "cls": ""
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM-1254x.webp?v=1794037083",
+    "nw": 0,
+    "cls": "kb-img"
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b2-brightmas-smart-balcony-lights-pos3.png?v=1795721580",
+    "nw": 0,
+    "cls": "kb-img"
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/warehouse-glomyx-a-2048.jpg?v=1795813637",
+    "nw": 0,
+    "cls": ""
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/emma-720.jpg?v=1795805421",
+    "nw": 0,
+    "cls": ""
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/lucas-720.jpg?v=1795805423",
+    "nw": 0,
+    "cls": ""
+   }
+  ]
+ },
+ "liquidError": [],
+ "hasPriceBlock": true,
+ "hasBundle": true
+}

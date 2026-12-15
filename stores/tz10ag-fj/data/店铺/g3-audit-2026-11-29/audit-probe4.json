@@ -1,0 +1,16 @@
+{
+ "decimals": {
+  "29.99": 1,
+  "29,99": 0,
+  "53.98": 1,
+  "53,98": 0,
+  "17.99": 1,
+  "samples29": [
+   "an class=\"gmx-tier__sub\">Choose your model<\\/span><\\/span><span class=\"gmx-tier__r\">&euro;29.99<\\/span><span class=\"gmx-tier__extra\"><span class=\"gmx-buy1-num\">#1<\\/span><select cl"
+  ],
+  "samplesComma": []
+ },
+ "wcCounter": {
+  "before": "/*\n * ------------------------------------------------------------\n * IMPORTANT: The contents of this file are auto-generated.\n *\n * This file may be updated by the Shopify admin theme editor\n * or related systems. Please exercise caution as any changes\n * made to this file may be overwritten.\n * ------------------------------------------------------------\n */\n{\n  \"sections\": {\n    \"breadcrumb\": {\n      \"type\": \"brc-nav-product\",\n      \"settings\": {\n        \"back_next_pr\": true,\n        \"color_scheme\": \"scheme-c9476b69-abc7-454f-a946-2d5a9f5f3a37\",\n        \"padding_top\": 30,\n        \"padding_bottom\": 30,\n        \"padding_rate\": 75\n      }\n    },\n    \"main-product\": {\n      \"type\": \"main-product\",\n      \"blocks\": {\n        \"group_product_rjwCiM\": {\n          \"type\": \"_group-product\",\n          \"settings\": {},\n          \"blocks\": {\n            \"product_title_JjxmKw\": {\n              \"type\": \"_product-title\",\n              \"settings\": {\n                \"hdt_pr_title_size\": \"h5\"\n              },\n              \"blocks\": {}\n            },\n            \"custom_liquid_b6cTB9\": {\n              \"type\": \"_custom-liquid\",\n              \"name\": \"Custom liquid\",\n              \"settings\": {\n                \"liquid\": \"<div class=\"hdt-product__liveview-content hdt-s-text\">\n  <div class=\"hdt-product__liveview-count hdt-inline-flex hdt-align-center hdt-justify-center\">\n    <span class=\"live-viewers-count\" data-min=\"300\" data-max=\"500\" data-interval=\"10000\">150<\\/span>\n  <\\/div> People are viewing this right now\n<\\/div>\n\n<style>\n  .hdt-product__liveview-content {\n    font-size: 14px;\n    color: #333;\n    margin: 10px 0;\n    margin-bottom: 0 !important; \\/* 下间距改为0 *\\/\n    font-weight: bold; \\/* 文字加粗 *\\/\n  }\n  \n  .hdt-inline-flex {\n    display: inline-flex;\n    align-items: center;\n  }\n  \n  .hdt-align-center {\n    align-items: center;\n  }\n  \n  .hdt-justify-center {\n    justify-content: center;\n  }\n  \n  .hdt-product__liveview-count {\n    font-weight: bold;\n    color: #ff4444;\n    margin-right: 4px;\n    background: transparent !important; \\/* 确保背景透明 *\\/\n  }\n  \n  .live-viewers-count {\n    transition: all 0.3s ease;\n    background: transparent !important; \\/* 数字本身背景透明 *\\/\n    padding: 0; \\/* 移除内边距 *\\/\n    border: none; \\/* 移除边框 *\\/\n    box-shadow: none; \\/* 移除阴影 *\\/\n    font-weight: bold; \\/* 数字加粗 *\\/\n  }\n  \n  \\/* 确保所有相关元素都没有背景色 *\\/\n  .hdt-product__liveview-count * {\n"
+ }
+}

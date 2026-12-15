@@ -1,0 +1,23 @@
+[
+ {
+  "id": "gid://shopify/ProductVariant/68123657338968",
+  "title": "2.1m-400leds",
+  "sku": "GLX-GLOW-2100",
+  "price": "45.00",
+  "compareAtPrice": "90.00"
+ },
+ {
+  "id": "gid://shopify/ProductVariant/68123657371736",
+  "title": "1.8m-400leds",
+  "sku": "GLX-GLOW-1800",
+  "price": "29.99",
+  "compareAtPrice": "59.98"
+ },
+ {
+  "id": "gid://shopify/ProductVariant/68123657404504",
+  "title": "1.5m-400leds",
+  "sku": "GLX-GLOW-1500",
+  "price": "29.99",
+  "compareAtPrice": "59.98"
+ }
+]

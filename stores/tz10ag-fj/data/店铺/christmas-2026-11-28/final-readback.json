@@ -1,0 +1,55 @@
+{
+ "theme": [
+  {
+   "filename": "templates/product.1to1-xmas.json",
+   "size": "8951"
+  },
+  {
+   "filename": "templates/product.christmas.json",
+   "size": "6004"
+  }
+ ],
+ "xmasTpl": {
+  "size": "8951",
+  "md5": "e5ccf9a3459feb5f02df28c658d8bb8f",
+  "chars": 9312
+ },
+ "product": {
+  "title": "Custom LED Car Display",
+  "status": "ACTIVE",
+  "suffix": "1to1-xmas",
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "BUY 3 + Mystery Gift",
+     "BUY 2",
+     "BUY 1"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "title": "BUY 3 + Mystery Gift",
+    "price": "45.00",
+    "compareAt": "90.00",
+    "sku": "GLX-XMAS-BUY3",
+    "inv": 1000
+   },
+   {
+    "title": "BUY 2",
+    "price": "39.99",
+    "compareAt": "79.98",
+    "sku": "GLX-XMAS-BUY2",
+    "inv": 1000
+   },
+   {
+    "title": "BUY 1",
+    "price": "29.99",
+    "compareAt": "59.98",
+    "sku": "GLX-XMAS-BUY1",
+    "inv": 1000
+   }
+  ]
+ }
+}

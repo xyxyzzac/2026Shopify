@@ -1,0 +1,82 @@
+[
+ {
+  "file": "home-cat-01-960x1226.jpg",
+  "id": "gid://shopify/MediaImage/47399643775064",
+  "status": "UPLOADED",
+  "ue": [],
+  "bytes": 352300,
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-01-960x1226.jpg?v=1795821407",
+  "w": 960,
+  "h": 1226
+ },
+ {
+  "file": "home-cat-02-960x1226.jpg",
+  "id": "gid://shopify/MediaImage/47399643807832",
+  "status": "UPLOADED",
+  "ue": [],
+  "bytes": 154647,
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-02-960x1226.jpg?v=1795821409",
+  "w": 960,
+  "h": 1226
+ },
+ {
+  "file": "home-cat-03-960x1226.jpg",
+  "id": "gid://shopify/MediaImage/47399644037208",
+  "status": "UPLOADED",
+  "ue": [],
+  "bytes": 379354,
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-03-960x1226.jpg?v=1795821411",
+  "w": 960,
+  "h": 1226
+ },
+ {
+  "file": "home-cat-04-960x1226.jpg",
+  "id": "gid://shopify/MediaImage/47399644266584",
+  "status": "UPLOADED",
+  "ue": [],
+  "bytes": 169112,
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-04-960x1226.jpg?v=1795821414",
+  "w": 960,
+  "h": 1226
+ },
+ {
+  "file": "home-cat-05-960x1226.jpg",
+  "id": "gid://shopify/MediaImage/47399644299352",
+  "status": "UPLOADED",
+  "ue": [],
+  "bytes": 427688,
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-05-960x1226.jpg?v=1795821416",
+  "w": 960,
+  "h": 1226
+ },
+ {
+  "file": "home-cat-06-960x1226.jpg",
+  "id": "gid://shopify/MediaImage/47399644463192",
+  "status": "UPLOADED",
+  "ue": [],
+  "bytes": 411552,
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-cat-06-960x1226.jpg?v=1795821419",
+  "w": 960,
+  "h": 1226
+ },
+ {
+  "file": "home-hero-desktop-2560x1200.jpg",
+  "id": "gid://shopify/MediaImage/47399644659800",
+  "status": "UPLOADED",
+  "ue": [],
+  "bytes": 630723,
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-hero-desktop-2560x1200.jpg?v=1795821423",
+  "w": 2560,
+  "h": 1200
+ },
+ {
+  "file": "home-hero-mobile-1080x1350.jpg",
+  "id": "gid://shopify/MediaImage/47399644692568",
+  "status": "UPLOADED",
+  "ue": [],
+  "bytes": 249665,
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-hero-mobile-1080x1350.jpg?v=1795821425",
+  "w": 1080,
+  "h": 1350
+ }
+]

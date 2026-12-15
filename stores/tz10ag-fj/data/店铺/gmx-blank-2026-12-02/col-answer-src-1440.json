@@ -1,0 +1,243 @@
+{
+ "mode": "src",
+ "width": 1440,
+ "http": 200,
+ "rewritten": 0,
+ "docH": 12310,
+ "innerW": 1440,
+ "page": "Smart Pixel Curtain Lights with APP Control, Remote & Custom",
+ "mainImg": {
+  "tag": "img",
+  "cls": "media-gallery__image",
+  "t": 168,
+  "b": 829,
+  "l": -1197,
+  "w": 662,
+  "h": 662,
+  "txt": ""
+ },
+ "mainImgNatural": {
+  "w": 0,
+  "h": 0
+ },
+ "row": {
+  "l": 30,
+  "w": 1380
+ },
+ "left": {
+  "t": 168,
+  "b": 829,
+  "l": 166,
+  "r": 828,
+  "w": 662,
+  "h": 662
+ },
+ "right": {
+  "t": 168,
+  "b": 1425,
+  "l": 888,
+  "r": 1410,
+  "w": 522,
+  "h": 1257
+ },
+ "imgCount": 18,
+ "belowImg": [],
+ "rightBlocks": [
+  {
+   "tag": "div",
+   "cls": "",
+   "t": 168,
+   "b": 204,
+   "l": 888,
+   "w": 522,
+   "h": 36,
+   "txt": "130 Visitors are browsing our ",
+   "children": [
+    {
+     "tag": "div",
+     "cls": "theme-app-extension-cb-real-time-viewers",
+     "t": 168,
+     "b": 204,
+     "l": 888,
+     "w": 522,
+     "h": 36,
+     "txt": "130 Visitors are browsing our "
+    }
+   ]
+  },
+  {
+   "tag": "h1",
+   "cls": ".product-detail__title.hidden-empty.text-left.",
+   "t": 214,
+   "b": 304,
+   "l": 888,
+   "w": 522,
+   "h": 90,
+   "txt": "Smart Pixel Curtain Lights wit",
+   "children": []
+  },
+  {
+   "tag": "div",
+   "cls": "product-detail__price",
+   "t": 314,
+   "b": 344,
+   "l": 888,
+   "w": 522,
+   "h": 31,
+   "txt": "€29,99 EUR €99,00 EUR",
+   "children": [
+    {
+     "tag": "div",
+     "cls": "product-price.",
+     "t": 314,
+     "b": 344,
+     "l": 888,
+     "w": 522,
+     "h": 31,
+     "txt": "€29,99 EUR €99,00 EUR"
+    }
+   ]
+  },
+  {
+   "tag": "div",
+   "cls": ".product-detail__quantity-selector.product-det",
+   "t": 486,
+   "b": 560,
+   "l": 888,
+   "w": 522,
+   "h": 74,
+   "txt": "Quantity",
+   "children": [
+    {
+     "tag": "div",
+     "cls": ".product-detail__row.product-detail__row--dire",
+     "t": 486,
+     "b": 560,
+     "l": 888,
+     "w": 522,
+     "h": 74,
+     "txt": "Quantity"
+    }
+   ]
+  },
+  {
+   "tag": "div",
+   "cls": "",
+   "t": 570,
+   "b": 618,
+   "l": 888,
+   "w": 522,
+   "h": 48,
+   "txt": "Only 15 left in stock",
+   "children": [
+    {
+     "tag": "div",
+     "cls": "theme-app-extension-cb-dynamic-stock-countdown",
+     "t": 570,
+     "b": 618,
+     "l": 888,
+     "w": 522,
+     "h": 48,
+     "txt": "Only 15 left in stock"
+    }
+   ]
+  },
+  {
+   "tag": "theme-sticky-position",
+   "cls": "is-visible",
+   "t": 638,
+   "b": 745,
+   "l": 888,
+   "w": 522,
+   "h": 108,
+   "txt": "Add to cart Buy now",
+   "children": [
+    {
+     "tag": "div",
+     "cls": "product-detail__buy-buttons",
+     "t": 638,
+     "b": 745,
+     "l": 888,
+     "w": 522,
+     "h": 108,
+     "txt": "Add to cart Buy now"
+    }
+   ]
+  },
+  {
+   "tag": "div",
+   "cls": "sales-bundle-root",
+   "t": 755,
+   "b": 1269,
+   "l": 888,
+   "w": 522,
+   "h": 513,
+   "txt": "2Pack-30%Off: Smart Pixel Curt",
+   "children": [
+    {
+     "tag": "div",
+     "cls": "",
+     "t": 779,
+     "b": 1269,
+     "l": 888,
+     "w": 522,
+     "h": 489,
+     "txt": "2Pack-30%Off: Smart Pixel Curt"
+    }
+   ]
+  },
+  {
+   "tag": "ul",
+   "cls": "product-detail__sell-info.product-detail__sell",
+   "t": 1279,
+   "b": 1425,
+   "l": 888,
+   "w": 522,
+   "h": 146,
+   "txt": "Shipped with in 48 hours World",
+   "children": [
+    {
+     "tag": "li",
+     "cls": "sell-info.text-center",
+     "t": 1279,
+     "b": 1304,
+     "l": 888,
+     "w": 252,
+     "h": 26,
+     "txt": "Shipped with in 48 hours"
+    },
+    {
+     "tag": "li",
+     "cls": "sell-info.text-center",
+     "t": 1319,
+     "b": 1345,
+     "l": 888,
+     "w": 207,
+     "h": 26,
+     "txt": "Worldwide delivery"
+    },
+    {
+     "tag": "li",
+     "cls": "sell-info.text-center",
+     "t": 1360,
+     "b": 1386,
+     "l": 888,
+     "w": 152,
+     "h": 26,
+     "txt": "Free returns"
+    },
+    {
+     "tag": "li",
+     "cls": "sell-info.text-center",
+     "t": 1401,
+     "b": 1425,
+     "l": 888,
+     "w": 166,
+     "h": 24,
+     "txt": "Secure payments"
+    }
+   ]
+  }
+ ],
+ "truncs": 9
+}

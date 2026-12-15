@@ -1,0 +1,35 @@
+{
+ "files": [
+  {
+   "filename": "assets/hdt-policy.css",
+   "apiSize": "1730",
+   "chars": 1730,
+   "mixAndMatch": 0,
+   "opPageRules": 0,
+   "policyOverride": false
+  },
+  {
+   "filename": "config/settings_data.json",
+   "apiSize": "13289",
+   "chars": 18563,
+   "mixAndMatch": 0,
+   "opPageRules": 0,
+   "policyOverride": false
+  },
+  {
+   "filename": "snippets/heading_page.liquid",
+   "apiSize": "3607",
+   "chars": 3607,
+   "mixAndMatch": 0,
+   "opPageRules": 0,
+   "policyOverride": true
+  }
+ ],
+ "pageContactUs": {
+  "status": 200,
+  "bytes": 161032,
+  "h1": "Contact Us",
+  "banner": "Contact Us",
+  "mixAndMatch": 0
+ }
+}

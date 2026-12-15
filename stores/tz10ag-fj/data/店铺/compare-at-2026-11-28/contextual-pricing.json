@@ -1,0 +1,103 @@
+{
+ "data": {
+  "product": {
+   "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+   "variants": {
+    "nodes": [
+     {
+      "id": "gid://shopify/ProductVariant/68351697387608",
+      "title": "Black",
+      "price": "36.90",
+      "compareAtPrice": "142.00",
+      "at": {
+       "price": {
+        "amount": "36.9",
+        "currencyCode": "EUR"
+       },
+       "compareAtPrice": null
+      },
+      "us": {
+       "price": {
+        "amount": "36.9",
+        "currencyCode": "EUR"
+       },
+       "compareAtPrice": null
+      },
+      "de": {
+       "price": {
+        "amount": "36.9",
+        "currencyCode": "EUR"
+       },
+       "compareAtPrice": null
+      }
+     },
+     {
+      "id": "gid://shopify/ProductVariant/68351699779672",
+      "title": "Pink",
+      "price": "36.90",
+      "compareAtPrice": "139.90",
+      "at": {
+       "price": {
+        "amount": "36.9",
+        "currencyCode": "EUR"
+       },
+       "compareAtPrice": null
+      },
+      "us": {
+       "price": {
+        "amount": "36.9",
+        "currencyCode": "EUR"
+       },
+       "compareAtPrice": null
+      },
+      "de": {
+       "price": {
+        "amount": "36.9",
+        "currencyCode": "EUR"
+       },
+       "compareAtPrice": null
+      }
+     },
+     {
+      "id": "gid://shopify/ProductVariant/68351699812440",
+      "title": "White",
+      "price": "36.90",
+      "compareAtPrice": "139.90",
+      "at": {
+       "price": {
+        "amount": "36.9",
+        "currencyCode": "EUR"
+       },
+       "compareAtPrice": null
+      },
+      "us": {
+       "price": {
+        "amount": "36.9",
+        "currencyCode": "EUR"
+       },
+       "compareAtPrice": null
+      },
+      "de": {
+       "price": {
+        "amount": "36.9",
+        "currencyCode": "EUR"
+       },
+       "compareAtPrice": null
+      }
+     }
+    ]
+   }
+  }
+ },
+ "extensions": {
+  "cost": {
+   "requestedQueryCost": 11,
+   "actualQueryCost": 11,
+   "throttleStatus": {
+    "maximumAvailable": 2000,
+    "currentlyAvailable": 1989,
+    "restoreRate": 100
+   }
+  }
+ }
+}

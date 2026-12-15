@@ -1,0 +1,33 @@
+{
+ "rows": [
+  {
+   "title": "1 Metres (S)",
+   "price": "29.99",
+   "compareAtPrice": "99.00",
+   "metafield": "99.0",
+   "consistent": true
+  },
+  {
+   "title": "2 Metres (M)",
+   "price": "35.99",
+   "compareAtPrice": "119.00",
+   "metafield": "119.0",
+   "consistent": true
+  },
+  {
+   "title": "3 Metres (L)",
+   "price": "39.99",
+   "compareAtPrice": "129.00",
+   "metafield": "129.0",
+   "consistent": true
+  },
+  {
+   "title": "4 Metres (XL)",
+   "price": "45.99",
+   "compareAtPrice": "139.00",
+   "metafield": "139.0",
+   "consistent": true
+  }
+ ],
+ "bad": 0
+}

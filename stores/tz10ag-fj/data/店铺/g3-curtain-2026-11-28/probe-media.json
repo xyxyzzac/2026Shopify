@@ -1,0 +1,32 @@
+{
+  "rev1": {
+    "status": 200,
+    "type": "image/webp",
+    "len": "66573"
+  },
+  "rev2": {
+    "status": 200,
+    "type": "image/webp",
+    "len": "65183"
+  },
+  "rev3": {
+    "status": 200,
+    "type": "image/webp",
+    "len": "47526"
+  },
+  "sofa": {
+    "status": 200,
+    "type": "image/webp",
+    "len": "176241"
+  },
+  "v1": {
+    "status": 200,
+    "type": "video/mp4",
+    "len": "1146442"
+  },
+  "v2": {
+    "status": 200,
+    "type": "video/mp4",
+    "len": "910361"
+  }
+}

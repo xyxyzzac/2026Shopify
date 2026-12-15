@@ -1,0 +1,86 @@
+{
+ "templateLocal": 8544,
+ "upsert": {
+  "upsertedThemeFiles": [
+   {
+    "filename": "templates/product.1to1-proj.json",
+    "size": "8546"
+   }
+  ],
+  "userErrors": []
+ },
+ "templateAsset": {
+  "size": 8546,
+  "checksum": "bc7482ee08efbc1d3ed4c3b31df50876",
+  "same": true
+ },
+ "productId": "gid://shopify/Product/15521515536472",
+ "productUpdate": {
+  "userErrors": [],
+  "suffix": "1to1-proj",
+  "descLen": 1709
+ },
+ "mediaBefore": [
+  "gid://shopify/MediaImage/47382813573208",
+  "gid://shopify/MediaImage/47386010255448",
+  "gid://shopify/MediaImage/47386011697240",
+  "gid://shopify/MediaImage/47386013171800",
+  "gid://shopify/MediaImage/46961366925400",
+  "gid://shopify/MediaImage/46961366958168",
+  "gid://shopify/MediaImage/47386014810200",
+  "gid://shopify/MediaImage/47386015826008",
+  "gid://shopify/MediaImage/47386017235032",
+  "gid://shopify/MediaImage/47386018611288",
+  "gid://shopify/MediaImage/47386020315224"
+ ],
+ "reorder": {
+  "job": {
+   "id": "gid://shopify/Job/5adbf67b-c217-4d7f-b1d5-b623d33d71ce"
+  },
+  "userErrors": []
+ },
+ "mediaAfter": [
+  "gid://shopify/MediaImage/47382813573208",
+  "gid://shopify/MediaImage/47386018611288",
+  "gid://shopify/MediaImage/47386013171800",
+  "gid://shopify/MediaImage/46961366925400",
+  "gid://shopify/MediaImage/46961366958168",
+  "gid://shopify/MediaImage/47386014810200",
+  "gid://shopify/MediaImage/47386015826008",
+  "gid://shopify/MediaImage/47386017235032",
+  "gid://shopify/MediaImage/47386020315224",
+  "gid://shopify/MediaImage/47386010255448",
+  "gid://shopify/MediaImage/47386011697240"
+ ],
+ "final": {
+  "title": "Glomyx™️ Christmas Sky Projector",
+  "suffix": "1to1-proj",
+  "descLen": 1709,
+  "mentionsBdzuml": 0,
+  "mentionsGlomyx": 2,
+  "mediaCount": 11,
+  "variants": [
+   {
+    "title": "2 Projectors",
+    "price": "36.99",
+    "compareAtPrice": "184.95",
+    "sku": "2203076846032-2 Projectors",
+    "inventoryQuantity": 1000
+   },
+   {
+    "title": "4 Projectors",
+    "price": "39.99",
+    "compareAtPrice": "199.95",
+    "sku": "2203076846043-4 Projectors",
+    "inventoryQuantity": 1000
+   },
+   {
+    "title": "6 Projectors",
+    "price": "44.99",
+    "compareAtPrice": "224.95",
+    "sku": "2203076846054-6 Projectors",
+    "inventoryQuantity": 1000
+   }
+  ]
+ }
+}

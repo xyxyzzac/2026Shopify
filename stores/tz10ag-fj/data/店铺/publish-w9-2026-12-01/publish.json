@@ -1,0 +1,129 @@
+{
+  "at": "2026-11-30T17:17:00.203Z",
+  "stores": {
+    "wc": {
+      "host": "xhj8pg-ir.myshopify.com",
+      "publish": {
+        "theme": {
+          "id": "gid://shopify/OnlineStoreTheme/190849974505",
+          "name": "wc-fontsize-fix-2026-11-30",
+          "role": "MAIN"
+        },
+        "userErrors": []
+      },
+      "before": {
+        "main": [
+          {
+            "id": "190777622761",
+            "name": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+            "role": "main"
+          }
+        ],
+        "copy": [
+          {
+            "id": "190849974505",
+            "name": "wc-fontsize-fix-2026-11-30",
+            "role": "unpublished"
+          }
+        ]
+      },
+      "after": {
+        "main": [
+          {
+            "id": "190849974505",
+            "name": "wc-fontsize-fix-2026-11-30",
+            "role": "main"
+          }
+        ],
+        "oldMain": [
+          {
+            "id": "190777622761",
+            "name": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+            "role": "unpublished"
+          }
+        ],
+        "themeCount": 20
+      },
+      "files": {
+        "assets/theme.css": {
+          "size": 205308,
+          "updated_at": "2026-11-30T18:49:11+08:00",
+          "checksum": "0b9511c63a36fcf2a92bac205f446517",
+          "sha256": "724242fb2bdbd0d05fa9c93aa82705636535947a80d6f88ed987f5bb46f60d9f",
+          "expected": "724242fb2bdbd0d05fa9c93aa82705636535947a80d6f88ed987f5bb46f60d9f",
+          "ok": true
+        },
+        "assets/base.css": {
+          "size": 132441,
+          "updated_at": "2026-12-01T01:15:55+08:00",
+          "checksum": "ffd01fdfe2dbee41d2473732c289bc53",
+          "sha256": "eb7c0f8f8a139ed62917335df519c76e563d2262c1e55fff18837feb440d0495",
+          "expected": "eb7c0f8f8a139ed62917335df519c76e563d2262c1e55fff18837feb440d0495",
+          "ok": true
+        }
+      }
+    },
+    "gm": {
+      "host": "tz10ag-fj.myshopify.com",
+      "publish": {
+        "theme": {
+          "id": "gid://shopify/OnlineStoreTheme/189172285528",
+          "name": "gmx-fontsize-fix-2026-11-30",
+          "role": "MAIN"
+        },
+        "userErrors": []
+      },
+      "before": {
+        "main": [
+          {
+            "id": "189095772248",
+            "name": "pdp-motor-1to1-2026-11-28",
+            "role": "main"
+          }
+        ],
+        "copy": [
+          {
+            "id": "189172285528",
+            "name": "gmx-fontsize-fix-2026-11-30",
+            "role": "unpublished"
+          }
+        ]
+      },
+      "after": {
+        "main": [
+          {
+            "id": "189172285528",
+            "name": "gmx-fontsize-fix-2026-11-30",
+            "role": "main"
+          }
+        ],
+        "oldMain": [
+          {
+            "id": "189095772248",
+            "name": "pdp-motor-1to1-2026-11-28",
+            "role": "unpublished"
+          }
+        ],
+        "themeCount": 20
+      },
+      "files": {
+        "sections/home-hero-banner.liquid": {
+          "size": 7405,
+          "updated_at": "2026-11-30T09:16:03-08:00",
+          "checksum": "8864360fee210b0d95d72187f81dfaa9",
+          "sha256": "4c0d1f16d9f67da03716cdfb65f5b34c1b81f902d6f2c92ba4a4236373b428bf",
+          "expected": "4c0d1f16d9f67da03716cdfb65f5b34c1b81f902d6f2c92ba4a4236373b428bf",
+          "ok": true
+        },
+        "assets/base.css": {
+          "size": 133638,
+          "updated_at": "2026-11-30T09:16:00-08:00",
+          "checksum": "952b72a4cb01537daf92cb8f324df607",
+          "sha256": "06dbabeb6f333519fe858c7c1652a668559b48f6c66cd6305a0128c66747d146",
+          "expected": "06dbabeb6f333519fe858c7c1652a668559b48f6c66cd6305a0128c66747d146",
+          "ok": true
+        }
+      }
+    }
+  }
+}

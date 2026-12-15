@@ -1,0 +1,120 @@
+{
+ "390": {
+  "rows": [
+   {
+    "now": "€21,00",
+    "was": "€29,99",
+    "nowFS": "14px",
+    "wasFS": "12px",
+    "containerFS": "14px",
+    "rects": {
+     "now": [
+      74,
+      403.6,
+      119.8,
+      426.7
+     ],
+     "was": [
+      125.8,
+      405.5,
+      167,
+      424.7
+     ]
+    },
+    "xGap": 6,
+    "yOverlap": 19.2,
+    "nowLines": 1
+   },
+   {
+    "now": "€21,00",
+    "was": "€29,99",
+    "nowFS": "14px",
+    "wasFS": "12px",
+    "containerFS": "14px",
+    "rects": {
+     "now": [
+      74,
+      552.5,
+      119.8,
+      575.6
+     ],
+     "was": [
+      125.8,
+      554.5,
+      167,
+      573.7
+     ]
+    },
+    "xGap": 6,
+    "yOverlap": 19.2,
+    "nowLines": 1
+   }
+  ],
+  "scrollW": 390,
+  "innerW": 390,
+  "bundleTitleFS": "22px",
+  "optFS": "11px",
+  "totalFS": "14px",
+  "png": "374x538",
+  "file": "C:/Users/zachary.liu/Desktop/6/2026shopify/stores/tz10ag-fj/data/店铺/gmx-1to1-balcony-2026-12-01/before2-bundle-390.png"
+ },
+ "1440": {
+  "rows": [
+   {
+    "now": "€21,00",
+    "was": "€29,99",
+    "nowFS": "14px",
+    "wasFS": "12px",
+    "containerFS": "14px",
+    "rects": {
+     "now": [
+      1297,
+      607.1,
+      1342.8,
+      630.9
+     ],
+     "was": [
+      1348.8,
+      609.4,
+      1390,
+      628.6
+     ]
+    },
+    "xGap": 6,
+    "yOverlap": 19.2,
+    "nowLines": 1
+   },
+   {
+    "now": "€21,00",
+    "was": "€29,99",
+    "nowFS": "14px",
+    "wasFS": "12px",
+    "containerFS": "14px",
+    "rects": {
+     "now": [
+      1297,
+      701.2,
+      1342.8,
+      725
+     ],
+     "was": [
+      1348.8,
+      703.5,
+      1390,
+      722.7
+     ]
+    },
+    "xGap": 6,
+    "yOverlap": 19.2,
+    "nowLines": 1
+   }
+  ],
+  "scrollW": 1440,
+  "innerW": 1440,
+  "bundleTitleFS": "16px",
+  "optFS": "11px",
+  "totalFS": "14px",
+  "png": "654x404",
+  "file": "C:/Users/zachary.liu/Desktop/6/2026shopify/stores/tz10ag-fj/data/店铺/gmx-1to1-balcony-2026-12-01/before2-bundle-1440.png"
+ }
+}

@@ -1,0 +1,85 @@
+{
+  "at": "2026-11-28T14:33:41.334Z",
+  "duplicate": {
+    "newTheme": {
+      "id": "gid://shopify/OnlineStoreTheme/189095772248",
+      "name": "pdp-motor-1to1-2026-11-28",
+      "role": "UNPUBLISHED"
+    },
+    "userErrors": []
+  },
+  "images": [
+    {
+      "name": "body-01",
+      "url": "https://img-va.myshopline.com/image/store/1789364502187/motor-scent-f1.webp?w=1500&h=1500",
+      "file": "stores\\tz10ag-fj\\data\\店铺\\g3-motor-scent-2026-11-28\\img\\body-01.webp",
+      "bytes": 193602,
+      "status": 200,
+      "magic": "524946463af4020057454250"
+    },
+    {
+      "name": "body-02",
+      "url": "https://img-va.myshopline.com/image/store/1789364502187/motor-scent-gt3-(1).webp?w=1500&h=1500",
+      "file": "stores\\tz10ag-fj\\data\\店铺\\g3-motor-scent-2026-11-28\\img\\body-02.webp",
+      "bytes": 182110,
+      "status": 200,
+      "magic": "5249464656c7020057454250"
+    },
+    {
+      "name": "body-03",
+      "url": "https://img-va.myshopline.com/image/store/1789364502187/motor-scent-rev1-f1-v2.webp?w=710&h=710",
+      "file": "stores\\tz10ag-fj\\data\\店铺\\g3-motor-scent-2026-11-28\\img\\body-03.webp",
+      "bytes": 105826,
+      "status": 200,
+      "magic": "524946465a9d010057454250"
+    },
+    {
+      "name": "body-04",
+      "url": "https://img-va.myshopline.com/image/store/1789364502187/motor-scent-rev2-gt3-v2.webp?w=710&h=710",
+      "file": "stores\\tz10ag-fj\\data\\店铺\\g3-motor-scent-2026-11-28\\img\\body-04.webp",
+      "bytes": 55362,
+      "status": 200,
+      "magic": "524946463ad8000057454250"
+    },
+    {
+      "name": "body-05",
+      "url": "https://img-va.myshopline.com/image/store/1789364502187/motor-scent-rev3-m4-v2.webp?w=710&h=710",
+      "file": "stores\\tz10ag-fj\\data\\店铺\\g3-motor-scent-2026-11-28\\img\\body-05.webp",
+      "bytes": 76576,
+      "status": 200,
+      "magic": "52494646182b010057454250"
+    },
+    {
+      "name": "body-06",
+      "url": "https://img-va.myshopline.com/image/store/1789364502187/motor-scent-rev4-raptor-v2.webp?w=710&h=710",
+      "file": "stores\\tz10ag-fj\\data\\店铺\\g3-motor-scent-2026-11-28\\img\\body-06.webp",
+      "bytes": 73698,
+      "status": 200,
+      "magic": "52494646da1f010057454250"
+    },
+    {
+      "name": "body-07",
+      "url": "https://img-va.myshopline.com/image/store/1789364502187/motor-scent-rev6-greensvj-v2.webp?w=550&h=550",
+      "file": "stores\\tz10ag-fj\\data\\店铺\\g3-motor-scent-2026-11-28\\img\\body-07.webp",
+      "bytes": 40788,
+      "status": 200,
+      "magic": "524946464c9f000057454250"
+    },
+    {
+      "name": "body-08",
+      "url": "https://img-va.myshopline.com/image/store/1789364502187/motor-scent-rev7-orangesvj-v2.webp?w=1420&h=1420",
+      "file": "stores\\tz10ag-fj\\data\\店铺\\g3-motor-scent-2026-11-28\\img\\body-08.webp",
+      "bytes": 152080,
+      "status": 200,
+      "magic": "524946460852020057454250"
+    },
+    {
+      "name": "body-09",
+      "url": "https://img-va.myshopline.com/image/store/1789364502187/motor-scent-rev8-hellcat-v2.webp?w=1420&h=1420",
+      "file": "stores\\tz10ag-fj\\data\\店铺\\g3-motor-scent-2026-11-28\\img\\body-09.webp",
+      "bytes": 143168,
+      "status": 200,
+      "magic": "52494646382f020057454250"
+    }
+  ]
+}

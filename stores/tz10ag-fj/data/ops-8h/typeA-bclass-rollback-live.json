@@ -1,0 +1,20 @@
+{
+  "https://glomyx.com/": {
+    "home": "https://glomyx.com/",
+    "homeStatus": 200,
+    "cssHref": "//glomyx.com/cdn/shop/t/16/assets/hdt-product-card.scss.css?v=1641697591673219241795875197",
+    "cssStatus": 200,
+    "cssBytes": 51384,
+    "bclassHits": 0,
+    "rulesLeft": "1/7"
+  },
+  "https://wardrobeclear.com/": {
+    "home": "https://wardrobeclear.com/",
+    "homeStatus": 200,
+    "cssHref": "//wardrobeclear.com/cdn/shop/t/16/assets/hdt-product-card.scss.css?v=164169759167321924179",
+    "cssStatus": 200,
+    "cssBytes": 51384,
+    "bclassHits": 0,
+    "rulesLeft": "1/7"
+  }
+}

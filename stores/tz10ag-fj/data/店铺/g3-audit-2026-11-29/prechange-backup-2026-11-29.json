@@ -1,0 +1,49 @@
+{
+  "generatedAt": "2026-11-28T20:56:56.571Z",
+  "targets": {
+    "glomyx": {
+      "theme": "pdp-motor-1to1-2026-11-28",
+      "role": "MAIN",
+      "userErrors": [],
+      "files": {
+        "sections/footer-group.json": {
+          "apiSize": "3747",
+          "localBytes": 4110,
+          "sha1_16": "4d8fb7d04bfb3954"
+        },
+        "sections/gmx-product-grid.liquid": {
+          "apiSize": "6955",
+          "localBytes": 6955,
+          "sha1_16": "cf59aa6b6b595906"
+        },
+        "snippets/card-product1.liquid": {
+          "apiSize": "7117",
+          "localBytes": 7117,
+          "sha1_16": "bcdb82390f5f4dc5"
+        },
+        "templates/index.json": {
+          "apiSize": "72500",
+          "localBytes": 72863,
+          "sha1_16": "374667419a318184"
+        },
+        "templates/product.1to1-motor.json": {
+          "apiSize": "23687",
+          "localBytes": 23687,
+          "sha1_16": "d27d58aa6133d8fc"
+        }
+      }
+    },
+    "wc": {
+      "theme": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+      "role": "MAIN",
+      "userErrors": [],
+      "files": {
+        "sections/footer-group.json": {
+          "apiSize": "3971",
+          "localBytes": 3971,
+          "sha1_16": "1233dfdd9b1fffbd"
+        }
+      }
+    }
+  }
+}

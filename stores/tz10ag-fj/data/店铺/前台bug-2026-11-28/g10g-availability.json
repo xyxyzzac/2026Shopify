@@ -1,0 +1,226 @@
+{
+  "cam": {
+    "id": "gid://shopify/Product/15581384867928",
+    "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+    "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+    "status": "ACTIVE",
+    "publishedAt": "2026-11-27T17:04:59Z",
+    "templateSuffix": "1to1-cam",
+    "onlineStoreUrl": "https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera",
+    "variants": {
+      "nodes": [
+        {
+          "id": "gid://shopify/ProductVariant/68351697387608",
+          "title": "Black",
+          "sku": "GLX-CAM-BK",
+          "availableForSale": true,
+          "inventoryQuantity": 1000,
+          "inventoryPolicy": "CONTINUE",
+          "inventoryItem": {
+            "id": "gid://shopify/InventoryItem/70339133898840",
+            "tracked": true,
+            "inventoryLevels": {
+              "nodes": [
+                {
+                  "location": {
+                    "id": "gid://shopify/Location/97748811864",
+                    "name": "Shop location",
+                    "isActive": true
+                  },
+                  "quantities": [
+                    {
+                      "name": "available",
+                      "quantity": 1000
+                    },
+                    {
+                      "name": "on_hand",
+                      "quantity": 1000
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68351699779672",
+          "title": "Pink",
+          "sku": "GLX-CAM-PK",
+          "availableForSale": true,
+          "inventoryQuantity": 1000,
+          "inventoryPolicy": "CONTINUE",
+          "inventoryItem": {
+            "id": "gid://shopify/InventoryItem/70339136290904",
+            "tracked": true,
+            "inventoryLevels": {
+              "nodes": [
+                {
+                  "location": {
+                    "id": "gid://shopify/Location/97748811864",
+                    "name": "Shop location",
+                    "isActive": true
+                  },
+                  "quantities": [
+                    {
+                      "name": "available",
+                      "quantity": 1000
+                    },
+                    {
+                      "name": "on_hand",
+                      "quantity": 1000
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68351699812440",
+          "title": "White",
+          "sku": "GLX-CAM-WH",
+          "availableForSale": true,
+          "inventoryQuantity": 1000,
+          "inventoryPolicy": "CONTINUE",
+          "inventoryItem": {
+            "id": "gid://shopify/InventoryItem/70339136323672",
+            "tracked": true,
+            "inventoryLevels": {
+              "nodes": [
+                {
+                  "location": {
+                    "id": "gid://shopify/Location/97748811864",
+                    "name": "Shop location",
+                    "isActive": true
+                  },
+                  "quantities": [
+                    {
+                      "name": "available",
+                      "quantity": 1000
+                    },
+                    {
+                      "name": "on_hand",
+                      "quantity": 1000
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "bm": {
+    "id": "gid://shopify/Product/15521516421208",
+    "title": "Glomyx™ Smart Balcony Lights",
+    "handle": "brightmas-smart-balcony-lights",
+    "status": "ACTIVE",
+    "publishedAt": "2026-11-07T07:38:01Z",
+    "templateSuffix": "1to1",
+    "onlineStoreUrl": "https://glomyx.com/products/brightmas-smart-balcony-lights",
+    "variants": {
+      "nodes": [
+        {
+          "id": "gid://shopify/ProductVariant/68123671887960",
+          "title": "1x1m (3'3\"x3'3\")",
+          "sku": "BOE100153-AB",
+          "availableForSale": true,
+          "inventoryQuantity": 1000,
+          "inventoryPolicy": "CONTINUE",
+          "inventoryItem": {
+            "id": "gid://shopify/InventoryItem/70109753180248",
+            "tracked": true,
+            "inventoryLevels": {
+              "nodes": [
+                {
+                  "location": {
+                    "id": "gid://shopify/Location/97748811864",
+                    "name": "Shop location",
+                    "isActive": true
+                  },
+                  "quantities": [
+                    {
+                      "name": "available",
+                      "quantity": 1000
+                    },
+                    {
+                      "name": "on_hand",
+                      "quantity": 1000
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68123671920728",
+          "title": "2x2m (6'7\"x6'7\")",
+          "sku": "BOE100153-AC",
+          "availableForSale": true,
+          "inventoryQuantity": 1000,
+          "inventoryPolicy": "CONTINUE",
+          "inventoryItem": {
+            "id": "gid://shopify/InventoryItem/70109753213016",
+            "tracked": true,
+            "inventoryLevels": {
+              "nodes": [
+                {
+                  "location": {
+                    "id": "gid://shopify/Location/97748811864",
+                    "name": "Shop location",
+                    "isActive": true
+                  },
+                  "quantities": [
+                    {
+                      "name": "available",
+                      "quantity": 1000
+                    },
+                    {
+                      "name": "on_hand",
+                      "quantity": 1000
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68123671953496",
+          "title": "3x3m (9'10\"x9'10\")",
+          "sku": "BOE100153-AC-1",
+          "availableForSale": true,
+          "inventoryQuantity": 1000,
+          "inventoryPolicy": "CONTINUE",
+          "inventoryItem": {
+            "id": "gid://shopify/InventoryItem/70109753245784",
+            "tracked": true,
+            "inventoryLevels": {
+              "nodes": [
+                {
+                  "location": {
+                    "id": "gid://shopify/Location/97748811864",
+                    "name": "Shop location",
+                    "isActive": true
+                  },
+                  "quantities": [
+                    {
+                      "name": "available",
+                      "quantity": 1000
+                    },
+                    {
+                      "name": "on_hand",
+                      "quantity": 1000
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  }
+}

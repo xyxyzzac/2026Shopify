@@ -1,0 +1,10 @@
+﻿const fs=require("fs");
+const p="stores/tz10ag-fj/data/desc-1to1/brightmas-description-final.html";
+const t=fs.readFileSync(p,"utf8");
+const lines=t.split(/\r?\n/);
+console.log("lines",lines.length,"chars",t.length);
+for(let i=0;i<Math.min(24,lines.length);i++) console.log((i+1)+": "+lines[i]);
+console.log("...");
+for(let i=168;i<Math.min(190,lines.length);i++) console.log((i+1)+": "+lines[i]);
+console.log("--- myshopline count", (t.match(/myshopline/g)||[]).length);
+console.log("--- fb-support count", (t.match(/fb-support/g)||[]).length);

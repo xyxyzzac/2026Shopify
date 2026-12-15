@@ -1,0 +1,428 @@
+{
+  "generatedAt": "2026-11-28T20:54:09.784Z",
+  "store": "tz10ag-fj.myshopify.com",
+  "theme": "gid://shopify/OnlineStoreTheme/189095772248",
+  "pages": [
+    {
+      "id": "gid://shopify/Page/167995179096",
+      "handle": "about-us",
+      "title": "ABOUT US",
+      "templateSuffix": "page",
+      "isPublished": true,
+      "updatedAt": "2026-11-10T08:36:33Z"
+    }
+  ],
+  "themes": [
+    {
+      "id": "gid://shopify/OnlineStoreTheme/188078620760",
+      "name": "Horizon",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-07T10:09:50Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/188122333272",
+      "name": "c012ad631a8e543ebd09c24a47c861eb",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-10T08:28:34Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/188211855448",
+      "name": "ZZ-作废-c012ad631a8e543ebd09c24a47c861eb 的副本-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-27T18:32:21Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/188255174744",
+      "name": "ZZ-作废-glomyx-staging-2026-11-10-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-27T18:32:21Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/188964012120",
+      "name": "ZZ-作废-ship-timing-2026-11-25-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-27T18:32:22Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/189060284504",
+      "name": "ZZ-作废-Copy of ship-timing-2026-11-25-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-27T18:32:23Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/189060415576",
+      "name": "ZZ-作废-Copy of ship-timing-2026-11-25-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-27T18:32:24Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/189061070936",
+      "name": "ZZ-作废-promo-bar-2026-11-28-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-27T18:32:24Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/189061136472",
+      "name": "ZZ-作废-pdp-1to1-2026-11-28-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-27T18:32:25Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/189061333080",
+      "name": "ZZ-作废-Copy of pdp-1to1-2026-11-28-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-27T18:32:26Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/189061365848",
+      "name": "回滚版-pdp-1to1-2026-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-27T18:36:41Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/189061595224",
+      "name": "ZZ-作废-pdp-1to1-v2-2026-11-28-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-27T18:32:27Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/189062381656",
+      "name": "pdp-1to1-v3-2026-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-27T20:49:50Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/189064249432",
+      "name": "home-cats-2026-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-27T18:57:39Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/189067198552",
+      "name": "pdp-cam-1to1-2026-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-28T13:57:16Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/189088039000",
+      "name": "pdp-cam-1to1-2026-11-28-type-A-2026-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-28T14:41:42Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/189088202840",
+      "name": "pdp-cam-1to1-2026-11-28-type-A-orange-2026-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-28T13:40:44Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/189095772248",
+      "name": "pdp-motor-1to1-2026-11-28",
+      "role": "MAIN",
+      "updatedAt": "2026-11-28T19:43:50Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/189095968856",
+      "name": "pdp-curtain-1to1-2026-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-28T14:40:03Z"
+    },
+    {
+      "id": "gid://shopify/OnlineStoreTheme/189096034392",
+      "name": "pdp-glow-1to1-2026-11-28",
+      "role": "UNPUBLISHED",
+      "updatedAt": "2026-11-28T14:42:51Z"
+    }
+  ],
+  "fileErrors": [
+    {
+      "filename": "sections/image-with-text.liquid",
+      "code": "NOT_FOUND"
+    }
+  ],
+  "files": {
+    "sections/banner.liquid": {
+      "filename": "sections/banner.liquid",
+      "bytes": "19661",
+      "savedAs": "sections__banner.liquid",
+      "schemaName": null,
+      "settingCount": 0,
+      "mobileSettings": [],
+      "overlaySettings": []
+    },
+    "sections/hero-image.liquid": {
+      "filename": "sections/hero-image.liquid",
+      "bytes": "15247",
+      "savedAs": "sections__hero-image.liquid",
+      "schemaName": null,
+      "settingCount": 0,
+      "mobileSettings": [],
+      "overlaySettings": []
+    },
+    "templates/page.about-us.json": {
+      "filename": "templates/page.about-us.json",
+      "bytes": "46019",
+      "savedAs": "templates__page.about-us.json",
+      "order": [
+        "main_page_BXxtyf",
+        "hero_image_pdmAyM",
+        "custom_section_RfWLgR",
+        "custom_line_WtrLUh",
+        "custom_section_eGCnda",
+        "image_text_wJVieC",
+        "custom_line_ywqwNX",
+        "icon_box_XXBfjV",
+        "testimonial_image_dEy9UJ",
+        "custom_line_YEFtqk",
+        "image_gallery_wBLCUc"
+      ],
+      "sectionList": [
+        {
+          "id": "main_page_BXxtyf",
+          "type": "main-page",
+          "blockCount": 0,
+          "settingKeys": [
+            "section_fullwidth",
+            "color_scheme",
+            "padding_top",
+            "padding_bottom",
+            "padding_rate"
+          ]
+        },
+        {
+          "id": "hero_image_pdmAyM",
+          "type": "hero-image",
+          "blockCount": 1,
+          "settingKeys": [
+            "image",
+            "link_img",
+            "target",
+            "image_height",
+            "fixed_height",
+            "image_height_mb",
+            "fixed_height_mb",
+            "image_behavior",
+            "use_overlay",
+            "use_bg_content",
+            "content_position",
+            "content_align",
+            "content_position_mb",
+            "content_align_mb",
+            "full_width",
+            "boxed_fullwidth",
+            "color_scheme",
+            "padding_top",
+            "padding_bottom",
+            "padding_rate"
+          ]
+        },
+        {
+          "id": "custom_section_RfWLgR",
+          "type": "custom-section",
+          "blockCount": 1,
+          "settingKeys": [
+            "item_spacing",
+            "item_spacing_tb",
+            "item_spacing_mb",
+            "full_width",
+            "color_scheme",
+            "padding_top",
+            "padding_bottom",
+            "padding_rate"
+          ]
+        },
+        {
+          "id": "custom_line_WtrLUh",
+          "type": "custom-line",
+          "blockCount": 0,
+          "settingKeys": [
+            "line_style",
+            "line_width",
+            "line_height",
+            "line_cl",
+            "line_pos",
+            "section_fullwidth",
+            "padding_top",
+            "padding_bottom",
+            "padding_rate"
+          ]
+        },
+        {
+          "id": "custom_section_eGCnda",
+          "type": "custom-section",
+          "blockCount": 1,
+          "settingKeys": [
+            "item_spacing",
+            "item_spacing_tb",
+            "item_spacing_mb",
+            "full_width",
+            "color_scheme",
+            "padding_top",
+            "padding_bottom",
+            "padding_rate"
+          ]
+        },
+        {
+          "id": "image_text_wJVieC",
+          "type": "image_text",
+          "blockCount": 3,
+          "settingKeys": [
+            "color_scheme",
+            "rounded",
+            "full_width",
+            "padding_top",
+            "padding_bottom",
+            "padding_rate"
+          ]
+        },
+        {
+          "id": "custom_line_ywqwNX",
+          "type": "custom-line",
+          "blockCount": 0,
+          "settingKeys": [
+            "line_style",
+            "line_width",
+            "line_height",
+            "line_cl",
+            "line_pos",
+            "section_fullwidth",
+            "padding_top",
+            "padding_bottom",
+            "padding_rate"
+          ]
+        },
+        {
+          "id": "icon_box_XXBfjV",
+          "type": "icon-box",
+          "blockCount": 4,
+          "settingKeys": [
+            "icon_circle",
+            "border_style",
+            "icon_vertical",
+            "carousel_mobile",
+            "col_dk",
+            "col_tb",
+            "col_mb",
+            "spacing_dk",
+            "spacing_tb",
+            "spacing_mb",
+            "color_scheme",
+            "color_wrap",
+            "padding_top",
+            "padding_bottom",
+            "padding_rate"
+          ]
+        },
+        {
+          "id": "testimonial_image_dEy9UJ",
+          "type": "testimonial-image",
+          "blockCount": 3,
+          "settingKeys": [
+            "dri_img_first",
+            "image_width",
+            "navUI",
+            "nav_pos",
+            "nav_des",
+            "nav_icon",
+            "dotUI",
+            "color_scheme",
+            "section_fullwidth",
+            "padding_top",
+            "padding_bottom",
+            "padding_rate"
+          ]
+        },
+        {
+          "id": "custom_line_YEFtqk",
+          "type": "custom-line",
+          "blockCount": 0,
+          "settingKeys": [
+            "line_style",
+            "line_width",
+            "line_height",
+            "line_cl",
+            "line_pos",
+            "section_fullwidth",
+            "padding_top",
+            "padding_bottom",
+            "padding_rate"
+          ]
+        },
+        {
+          "id": "image_gallery_wBLCUc",
+          "type": "image-gallery",
+          "blockCount": 6,
+          "settingKeys": [
+            "image_ratio",
+            "image_size",
+            "image_action",
+            "col_dk",
+            "col_tb",
+            "col_mb",
+            "spacing_items",
+            "navUI",
+            "btn_vi",
+            "nav_des",
+            "nav_shape",
+            "nav_size",
+            "nav_pos",
+            "nav_icon",
+            "dotUI",
+            "dots_pos",
+            "section_fullwidth",
+            "boxed_fullwidth",
+            "color_scheme",
+            "padding_top",
+            "padding_bottom",
+            "padding_rate"
+          ]
+        }
+      ],
+      "firstSectionType": "main-page",
+      "firstSectionSettings": {
+        "section_fullwidth": false,
+        "color_scheme": "",
+        "padding_top": 0,
+        "padding_bottom": 0,
+        "padding_rate": 75
+      }
+    },
+    "templates/page.json": {
+      "filename": "templates/page.json",
+      "bytes": "449",
+      "savedAs": "templates__page.json",
+      "order": [
+        "heading",
+        "main"
+      ],
+      "sectionList": [
+        {
+          "id": "heading",
+          "type": "main-heading",
+          "blockCount": 1,
+          "settingKeys": [
+            "image",
+            "color_scheme",
+            "spacing_hd"
+          ]
+        },
+        {
+          "id": "main",
+          "type": "main-page",
+          "blockCount": 0,
+          "settingKeys": [
+            "padding_top",
+            "padding_rate"
+          ]
+        }
+      ],
+      "firstSectionType": "main-heading",
+      "firstSectionSettings": {
+        "image": "shopify://shop_images/z4683181570507_46fb10fa21da971ae2af71e75431028c.png",
+        "color_scheme": "",
+        "spacing_hd": 0
+      }
+    }
+  },
+  "outPath": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\tz10ag-fj\\data\\店铺\\g3-audit-2026-11-29\\a9-live-probe.json"
+}

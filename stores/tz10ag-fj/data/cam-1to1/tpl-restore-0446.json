@@ -1,0 +1,26 @@
+{
+ "size": "10761",
+ "updatedAt": "2026-11-27T20:46:00Z",
+ "order": [
+  "product_title_JjxmKw",
+  "custom_liquid_priceLine",
+  "custom_liquid_trust3",
+  "product_variant_picker_RJxUVf",
+  "quantity_selector_6zJAfX",
+  "product_buy_button_9gRLMx",
+  "custom_liquid_promoBar",
+  "custom_liquid_details"
+ ],
+ "bannedNow": {
+  "tenTo17": 0,
+  "within2": 0,
+  "upTo7": 0,
+  "within3": 1,
+  "nineThirteen": 0,
+  "refund10": 1,
+  "fiveTo7": 0
+ },
+ "detailsSummaries": 2,
+ "freeShip": true,
+ "promoSpots": "-"
+}

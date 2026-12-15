@@ -1,0 +1,168 @@
+{
+ "390": {
+  "blockTitle": {
+   "fontSize": "18px",
+   "lineHeight": "21.6px",
+   "fontWeight": "400",
+   "color": "rgb(41, 37, 44)",
+   "pad": "0px",
+   "height": 21.6,
+   "w": 350,
+   "text": "2Pack-30%Off:"
+  },
+  "select": {
+   "fontSize": "12px",
+   "lineHeight": "18px",
+   "fontWeight": "400",
+   "color": "rgb(41, 37, 44)",
+   "pad": "4px 20px 4px 6px",
+   "height": 28,
+   "w": 101,
+   "text": "1 Metres (S)2 Metres (M)3 Metres (L)4 Me"
+  },
+  "selectCount": 2,
+  "selectStyle2": {
+   "fontSize": "12px",
+   "height": "28px",
+   "padding": "4px 20px 4px 6px",
+   "color": "rgb(41, 37, 44)"
+  },
+  "rowPromo": {
+   "fontSize": "16px",
+   "lineHeight": "25.6px",
+   "fontWeight": "300",
+   "color": "rgb(41, 37, 44)",
+   "pad": "0px",
+   "height": 25.6,
+   "w": 87.3,
+   "text": "€20,99 EUR"
+  },
+  "rowOrigin": {
+   "fontSize": "12px",
+   "lineHeight": "19.2px",
+   "fontWeight": "300",
+   "color": "rgb(41, 37, 44)",
+   "pad": "0px",
+   "height": 19.2,
+   "w": 65.6,
+   "text": "€29,99 EUR"
+  },
+  "rowTitle": {
+   "fontSize": "18px",
+   "lineHeight": "21.6px",
+   "fontWeight": "400",
+   "color": "rgb(41, 37, 44)",
+   "pad": "0px",
+   "height": 21.6,
+   "w": 350,
+   "text": "2Pack-30%Off:"
+  },
+  "totalLabel": null,
+  "totalValue": null,
+  "saveLabel": null,
+  "btn": {
+   "fontSize": "14.9996px",
+   "lineHeight": "23.9994px",
+   "fontWeight": "300",
+   "color": "rgb(41, 37, 44)",
+   "pad": "0px",
+   "height": 28,
+   "w": 28,
+   "text": ""
+  },
+  "btnBuy": {
+   "fontSize": "16px",
+   "lineHeight": "16px",
+   "fontWeight": "500",
+   "color": "rgb(255, 255, 255)",
+   "pad": "10px 12px",
+   "height": 36,
+   "w": 350,
+   "text": "Buy Together"
+  },
+  "totalRowHTML": null
+ },
+ "1440": {
+  "blockTitle": {
+   "fontSize": "26px",
+   "lineHeight": "31.2px",
+   "fontWeight": "400",
+   "color": "rgb(41, 37, 44)",
+   "pad": "0px",
+   "height": 31.2,
+   "w": 522,
+   "text": "2Pack-30%Off:"
+  },
+  "select": {
+   "fontSize": "12px",
+   "lineHeight": "18px",
+   "fontWeight": "400",
+   "color": "rgb(41, 37, 44)",
+   "pad": "4px 20px 4px 6px",
+   "height": 28,
+   "w": 101,
+   "text": "1 Metres (S)2 Metres (M)3 Metres (L)4 Me"
+  },
+  "selectCount": 2,
+  "selectStyle2": {
+   "fontSize": "12px",
+   "height": "28px",
+   "padding": "4px 20px 4px 6px",
+   "color": "rgb(41, 37, 44)"
+  },
+  "rowPromo": {
+   "fontSize": "18px",
+   "lineHeight": "28.8px",
+   "fontWeight": "300",
+   "color": "rgb(41, 37, 44)",
+   "pad": "0px",
+   "height": 28.8,
+   "w": 98.2,
+   "text": "€20,99 EUR"
+  },
+  "rowOrigin": {
+   "fontSize": "12px",
+   "lineHeight": "19.2px",
+   "fontWeight": "300",
+   "color": "rgb(41, 37, 44)",
+   "pad": "0px",
+   "height": 19.2,
+   "w": 65.6,
+   "text": "€29,99 EUR"
+  },
+  "rowTitle": {
+   "fontSize": "26px",
+   "lineHeight": "31.2px",
+   "fontWeight": "400",
+   "color": "rgb(41, 37, 44)",
+   "pad": "0px",
+   "height": 31.2,
+   "w": 522,
+   "text": "2Pack-30%Off:"
+  },
+  "totalLabel": null,
+  "totalValue": null,
+  "saveLabel": null,
+  "btn": {
+   "fontSize": "17.9998px",
+   "lineHeight": "28.7997px",
+   "fontWeight": "300",
+   "color": "rgb(41, 37, 44)",
+   "pad": "0px",
+   "height": 0,
+   "w": 0,
+   "text": ""
+  },
+  "btnBuy": {
+   "fontSize": "18px",
+   "lineHeight": "18px",
+   "fontWeight": "500",
+   "color": "rgb(255, 255, 255)",
+   "pad": "10px 12px",
+   "height": 38,
+   "w": 522,
+   "text": "Buy Together"
+  },
+  "totalRowHTML": null
+ }
+}

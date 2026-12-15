@@ -1,0 +1,107 @@
+{
+ "gb": [
+  {
+   "now": "€29,99",
+   "nowDisplay": "block",
+   "was": "€99,00",
+   "wasDisplay": "block",
+   "wasTextDecoration": "line-through",
+   "country": "GB",
+   "html": " <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€29,99</span> <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">€99,00</span> ",
+   "variantLabel": "1 Metres (S)",
+   "variantId": "68123671887960",
+   "expectWasCents": 9900
+  },
+  {
+   "now": "€35,99",
+   "nowDisplay": "block",
+   "was": "€119,00",
+   "wasDisplay": "block",
+   "wasTextDecoration": "line-through",
+   "country": "GB",
+   "html": " <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€35,99</span> <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">€119,00</span> ",
+   "variantLabel": "2 Metres (M)",
+   "variantId": "68123671920728",
+   "expectWasCents": 11900
+  },
+  {
+   "now": "€39,99",
+   "nowDisplay": "block",
+   "was": "€129,00",
+   "wasDisplay": "block",
+   "wasTextDecoration": "line-through",
+   "country": "GB",
+   "html": " <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€39,99</span> <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">€129,00</span> ",
+   "variantLabel": "3 Metres (L)",
+   "variantId": "68123671953496",
+   "expectWasCents": 12900
+  },
+  {
+   "now": "€45,99",
+   "nowDisplay": "block",
+   "was": "€139,00",
+   "wasDisplay": "block",
+   "wasTextDecoration": "line-through",
+   "country": "GB",
+   "html": " <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€45,99</span> <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">€139,00</span> ",
+   "variantLabel": "4 Metres (XL)",
+   "variantId": "68391977091160",
+   "expectWasCents": 13900
+  }
+ ],
+ "at": [
+  {
+   "now": "€29,99",
+   "nowDisplay": "block",
+   "was": "",
+   "wasDisplay": "none",
+   "wasTextDecoration": "line-through",
+   "country": "AT",
+   "html": " <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€29,99</span> <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through;display:none\"></span> ",
+   "variantLabel": "1 Metres (S)",
+   "variantId": "68123671887960",
+   "expectWasCents": 9900
+  },
+  {
+   "now": "€35,99",
+   "nowDisplay": "block",
+   "was": "",
+   "wasDisplay": "none",
+   "wasTextDecoration": "line-through",
+   "country": "AT",
+   "html": " <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€35,99</span> <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through;display:none\"></span> ",
+   "variantLabel": "2 Metres (M)",
+   "variantId": "68123671920728",
+   "expectWasCents": 11900
+  },
+  {
+   "now": "€39,99",
+   "nowDisplay": "block",
+   "was": "",
+   "wasDisplay": "none",
+   "wasTextDecoration": "line-through",
+   "country": "AT",
+   "html": " <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€39,99</span> <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through;display:none\"></span> ",
+   "variantLabel": "3 Metres (L)",
+   "variantId": "68123671953496",
+   "expectWasCents": 12900
+  },
+  {
+   "now": "€45,99",
+   "nowDisplay": "block",
+   "was": "",
+   "wasDisplay": "none",
+   "wasTextDecoration": "line-through",
+   "country": "AT",
+   "html": " <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€45,99</span> <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through;display:none\"></span> ",
+   "variantLabel": "4 Metres (XL)",
+   "variantId": "68391977091160",
+   "expectWasCents": 13900
+  }
+ ],
+ "liveMainOverflow": {
+  "scrollW": 1440,
+  "iw": 1440,
+  "scrollX": 0
+ }
+}

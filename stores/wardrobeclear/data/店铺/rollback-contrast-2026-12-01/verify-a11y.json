@@ -1,0 +1,147 @@
+[
+ {
+  "name": "wc-pdp-390",
+  "url": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants?variant=67879807353065&cb=a11y2",
+  "docH": 11211,
+  "vh": 844,
+  "scrollW": 390,
+  "innerW": 390,
+  "h1": {
+   "top": 572,
+   "bottom": 707,
+   "fs": "26px",
+   "color": "rgb(17, 17, 17)",
+   "lh": "33.8px"
+  },
+  "price": {
+   "top": 806,
+   "bottom": 833,
+   "fs": "15px",
+   "color": "rgb(0, 0, 0)",
+   "lh": "25.5px"
+  },
+  "breadcrumb": "Home All Products (4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+  "rteP": {
+   "fs": "16px",
+   "color": "rgb(51, 51, 51)",
+   "lh": "27.2px"
+  },
+  "policyP": null,
+  "policyH2": null,
+  "trust": null
+ },
+ {
+  "name": "wc-shipping-policy-1440",
+  "url": "https://wardrobeclear.com/policies/shipping-policy?cb=a11y2",
+  "docH": 3254,
+  "vh": 900,
+  "scrollW": 1440,
+  "innerW": 1440,
+  "h1": {
+   "top": 0,
+   "bottom": 0,
+   "fs": "42px",
+   "color": "rgb(0, 0, 0)",
+   "lh": "50.4px"
+  },
+  "price": null,
+  "breadcrumb": null,
+  "rteP": null,
+  "policyP": {
+   "fs": "16px",
+   "color": "rgb(51, 51, 51)",
+   "lh": "27.2px"
+  },
+  "policyH2": {
+   "fs": "28px",
+   "color": "rgb(51, 51, 51)"
+  },
+  "trust": null
+ },
+ {
+  "name": "wc-pdp-1440",
+  "url": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants?variant=67879807353065&cb=a11y2",
+  "docH": 8488,
+  "vh": 900,
+  "scrollW": 1440,
+  "innerW": 1440,
+  "h1": {
+   "top": 286,
+   "bottom": 344,
+   "fs": "24px",
+   "color": "rgb(17, 17, 17)",
+   "lh": "28.8px"
+  },
+  "price": {
+   "top": 460,
+   "bottom": 489,
+   "fs": "15px",
+   "color": "rgb(0, 0, 0)",
+   "lh": "25.5px"
+  },
+  "breadcrumb": "Home All Products (4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+  "rteP": {
+   "fs": "16px",
+   "color": "rgb(51, 51, 51)",
+   "lh": "27.2px"
+  },
+  "policyP": null,
+  "policyH2": null,
+  "trust": null
+ },
+ {
+  "name": "gmx-pdp-390",
+  "url": "https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera?cb=a11y2",
+  "docH": 9265,
+  "vh": 844,
+  "scrollW": 390,
+  "innerW": 390,
+  "h1": {
+   "top": 507,
+   "bottom": 608,
+   "fs": "26px",
+   "color": "rgb(17, 17, 17)",
+   "lh": "33.8px"
+  },
+  "price": {
+   "top": 628,
+   "bottom": 659,
+   "fs": "16px",
+   "color": "rgb(134, 134, 134)",
+   "lh": "26.4px"
+  },
+  "breadcrumb": null,
+  "rteP": null,
+  "policyP": null,
+  "policyH2": null,
+  "trust": {
+   "color": "rgb(51, 51, 51)",
+   "text": "⏱ Ships within 48 hours 🌐 Worldwide delivery 🔒 Secure payments"
+  }
+ },
+ {
+  "name": "gmx-refund-policy-1440",
+  "url": "https://glomyx.com/policies/refund-policy?cb=a11y2",
+  "docH": 3497,
+  "vh": 900,
+  "scrollW": 1440,
+  "innerW": 1440,
+  "h1": {
+   "top": 0,
+   "bottom": 0,
+   "fs": "42px",
+   "color": "rgb(0, 0, 0)",
+   "lh": "50.4px"
+  },
+  "price": null,
+  "breadcrumb": null,
+  "rteP": null,
+  "policyP": {
+   "fs": "16px",
+   "color": "rgb(51, 51, 51)",
+   "lh": "27.2px"
+  },
+  "policyH2": null,
+  "trust": null
+ }
+]

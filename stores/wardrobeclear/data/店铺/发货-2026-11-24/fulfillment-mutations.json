@@ -1,0 +1,127 @@
+{
+ "fulfillmentCancel": [
+  "id: ID!"
+ ],
+ "fulfillmentConstraintRuleCreate": [
+  "functionHandle: String",
+  "deliveryMethodTypes: [?!]!",
+  "metafields: [MetafieldInput!]"
+ ],
+ "fulfillmentConstraintRuleDelete": [
+  "id: ID!"
+ ],
+ "fulfillmentConstraintRuleUpdate": [
+  "id: ID!",
+  "deliveryMethodTypes: [?!]!"
+ ],
+ "fulfillmentCreate": [
+  "fulfillment: FulfillmentInput!",
+  "message: String"
+ ],
+ "fulfillmentEventCreate": [
+  "fulfillmentEvent: FulfillmentEventInput!"
+ ],
+ "fulfillmentOrderAcceptCancellationRequest": [
+  "id: ID!",
+  "message: String"
+ ],
+ "fulfillmentOrderAcceptFulfillmentRequest": [
+  "id: ID!",
+  "message: String",
+  "estimatedShippedAt: DateTime"
+ ],
+ "fulfillmentOrderCancel": [
+  "id: ID!"
+ ],
+ "fulfillmentOrderClose": [
+  "id: ID!",
+  "message: String"
+ ],
+ "fulfillmentOrderHold": [
+  "id: ID!",
+  "fulfillmentHold: FulfillmentOrderHoldInput!"
+ ],
+ "fulfillmentOrderLineItemsPreparedForPickup": [
+  "input: FulfillmentOrderLineItemsPreparedForPickupInput!"
+ ],
+ "fulfillmentOrderMerge": [
+  "fulfillmentOrderMergeInputs: [?!]!"
+ ],
+ "fulfillmentOrderMove": [
+  "id: ID!",
+  "newLocationId: ID!",
+  "fulfillmentOrderLineItems: [FulfillmentOrderLineItemInput!]"
+ ],
+ "fulfillmentOrderOpen": [
+  "id: ID!"
+ ],
+ "fulfillmentOrderRejectCancellationRequest": [
+  "id: ID!",
+  "message: String"
+ ],
+ "fulfillmentOrderRejectFulfillmentRequest": [
+  "id: ID!",
+  "reason: FulfillmentOrderRejectionReason",
+  "message: String",
+  "lineItems: [IncomingRequestLineItemInput!]"
+ ],
+ "fulfillmentOrderReleaseHold": [
+  "id: ID!",
+  "holdIds: [ID!]",
+  "externalId: String"
+ ],
+ "fulfillmentOrderReschedule": [
+  "id: ID!",
+  "fulfillAt: DateTime!"
+ ],
+ "fulfillmentOrderSplit": [
+  "fulfillmentOrderSplits: [?!]!"
+ ],
+ "fulfillmentOrderSubmitCancellationRequest": [
+  "id: ID!",
+  "message: String"
+ ],
+ "fulfillmentOrderSubmitFulfillmentRequest": [
+  "id: ID!",
+  "message: String",
+  "notifyCustomer: Boolean",
+  "fulfillmentOrderLineItems: [FulfillmentOrderLineItemInput!]"
+ ],
+ "fulfillmentOrdersReroute": [
+  "fulfillmentOrderIds: [?!]!",
+  "includedLocationIds: [ID!]",
+  "excludedLocationIds: [ID!]"
+ ],
+ "fulfillmentOrdersSetFulfillmentDeadline": [
+  "fulfillmentOrderIds: [?!]!",
+  "fulfillmentDeadline: DateTime!"
+ ],
+ "fulfillmentServiceCreate": [
+  "name: String!",
+  "callbackUrl: URL",
+  "trackingSupport: Boolean",
+  "inventoryManagement: Boolean",
+  "requiresShippingMethod: Boolean"
+ ],
+ "fulfillmentServiceDelete": [
+  "id: ID!",
+  "destinationLocationId: ID",
+  "inventoryAction: FulfillmentServiceDeleteInventoryAction"
+ ],
+ "fulfillmentServiceUpdate": [
+  "id: ID!",
+  "name: String",
+  "callbackUrl: URL",
+  "trackingSupport: Boolean",
+  "inventoryManagement: Boolean",
+  "requiresShippingMethod: Boolean"
+ ],
+ "fulfillmentTrackingInfoUpdate": [
+  "fulfillmentId: ID!",
+  "trackingInfoInput: FulfillmentTrackingInput!",
+  "notifyCustomer: Boolean"
+ ],
+ "reverseFulfillmentOrderDispose": [
+  "dispositionInputs: [?!]!"
+ ]
+}

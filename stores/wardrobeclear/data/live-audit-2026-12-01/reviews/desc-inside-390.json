@@ -1,0 +1,75 @@
+{
+ "panel": {
+  "top": 3625,
+  "bottom": 8781,
+  "h": 5157,
+  "w": 328
+ },
+ "imgs": [
+  {
+   "top": 3664,
+   "bottom": 3976,
+   "h": 312,
+   "w": 328,
+   "ok": true,
+   "w0": 481,
+   "alt": "4-Pack Fall & Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym"
+  },
+  {
+   "top": 4749,
+   "bottom": 5077,
+   "h": 328,
+   "w": 328,
+   "ok": true,
+   "w0": 800,
+   "alt": "4-Pack Fall & Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym"
+  },
+  {
+   "top": 5093,
+   "bottom": 5421,
+   "h": 328,
+   "w": 328,
+   "ok": true,
+   "w0": 800,
+   "alt": "4-Pack Fall & Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym"
+  },
+  {
+   "top": 5437,
+   "bottom": 5765,
+   "h": 328,
+   "w": 328,
+   "ok": true,
+   "w0": 800,
+   "alt": "4-Pack Fall & Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym"
+  },
+  {
+   "top": 5781,
+   "bottom": 6109,
+   "h": 328,
+   "w": 328,
+   "ok": true,
+   "w0": 800,
+   "alt": "4-Pack Fall & Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym"
+  },
+  {
+   "top": 6125,
+   "bottom": 6437,
+   "h": 312,
+   "w": 328,
+   "ok": true,
+   "w0": 800,
+   "alt": "4-Pack Fall & Winter Styles Ultra-Soft Wide-Leg Sweatpants | Breathable athletic pants for basketball, running, and gym"
+  }
+ ],
+ "gaps": [
+  {
+   "gapPx": 3625,
+   "from": 0,
+   "to": 3625,
+   "afterTag": "div.",
+   "afterH": 24
+  }
+ ],
+ "emptyTall": [],
+ "blockCount": 41
+}

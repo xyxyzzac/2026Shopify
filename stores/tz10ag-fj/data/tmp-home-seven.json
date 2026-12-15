@@ -1,0 +1,401 @@
+[
+ {
+  "handle": "brightmas-smart-balcony-lights",
+  "title": "Glomyx™ Smart Balcony Lights",
+  "status": "ACTIVE",
+  "suffix": "1to1",
+  "featured": {
+   "alt": "GLOMYX Christmas LED curtain lights across a balcony at night, with app control, music sync, multi design and indoor-outdoor icons, plus the product box, controller, remote and mobile app",
+   "url": "brightmas-smart-balcony-lights-main_4f170bcd-1eee-4deb-bf9d-d11b11a58443.jpg"
+  },
+  "images": [
+   "GLOMYX Christmas LED curtain lights across a balcony at night, with app control, music sync, multi design and indoor-outdoor icons, plus the product box, controller, remote and mobile app",
+   "Grid of nine balcony views of the Christmas curtain lights, from Santa and snowman scenes to colourful patterns, custom designs and a Halloween pumpkin",
+   "Before-and-after comparison of the same balcony with plain string lights and with the LED curtain showing a snowman scene, with app, remote, weather and timer icons"
+  ],
+  "vars": [
+   {
+    "t": "1x1m (3'3\"x3'3\")",
+    "price": "29.99",
+    "compare": "159.99",
+    "sku": "BOE100153-AB",
+    "qty": 1000
+   },
+   {
+    "t": "2x2m (6'7\"x6'7\")",
+    "price": "34.99",
+    "compare": null,
+    "sku": "BOE100153-AC",
+    "qty": 1000
+   },
+   {
+    "t": "3x3m (9'10\"x9'10\")",
+    "price": "39.99",
+    "compare": null,
+    "sku": "BOE100153-AC-1",
+    "qty": 1000
+   }
+  ]
+ },
+ {
+  "handle": "diy-led-pixel-curtain-lights",
+  "title": "DIY LED Pixel Curtain Lights – App-Controlled Animated Christmas Display Screen",
+  "status": "ACTIVE",
+  "suffix": "1to1-curtain",
+  "featured": {
+   "alt": "GLOMYX",
+   "url": "batch1-diy-led-pixel-pos1.png"
+  },
+  "images": [
+   "GLOMYX",
+   "",
+   ""
+  ],
+  "vars": [
+   {
+    "t": "3.3 ft x 3.3 ft (1m x 1m)",
+    "price": "29.98",
+    "compare": "59.96",
+    "sku": "BOE100153-AB",
+    "qty": 1000
+   },
+   {
+    "t": "5.5 ft x 5.5 ft (2m x 2m)",
+    "price": "36.98",
+    "compare": "73.96",
+    "sku": "BOE100153-AC",
+    "qty": 1000
+   },
+   {
+    "t": "9.8 ft x 9.8 ft (3m x 3m)",
+    "price": "44.98",
+    "compare": "89.96",
+    "sku": "BOE100153-AC-1",
+    "qty": 1000
+   }
+  ]
+ },
+ {
+  "handle": "glowlume-lights",
+  "title": "Glomyx™ — Christmas Tree LED Lights",
+  "status": "ACTIVE",
+  "suffix": "1to1-glow",
+  "featured": {
+   "alt": "GLOMYX",
+   "url": "b2-glowlume-lights-pos1.png"
+  },
+  "images": [
+   "GLOMYX",
+   "",
+   "GLOMYX"
+  ],
+  "vars": [
+   {
+    "t": "2.1m-400leds",
+    "price": "45.00",
+    "compare": "90.00",
+    "sku": "GLX-GLOW-2100",
+    "qty": 1000
+   },
+   {
+    "t": "1.8m-400leds",
+    "price": "29.99",
+    "compare": "59.98",
+    "sku": "GLX-GLOW-1800",
+    "qty": 1000
+   },
+   {
+    "t": "1.5m-400leds",
+    "price": "29.99",
+    "compare": "59.98",
+    "sku": "GLX-GLOW-1500",
+    "qty": 1000
+   }
+  ]
+ },
+ {
+  "handle": "christmas",
+  "title": "Custom LED Car Display",
+  "status": "ACTIVE",
+  "suffix": "1to1-xmas",
+  "featured": {
+   "alt": null,
+   "url": "ChatGPT-2026-10-5-23-39-43.png"
+  },
+  "images": [
+   "",
+   "",
+   ""
+  ],
+  "vars": [
+   {
+    "t": "BUY 3 + Mystery Gift",
+    "price": "45.00",
+    "compare": "90.00",
+    "sku": "GLX-XMAS-BUY3",
+    "qty": 1000
+   },
+   {
+    "t": "BUY 2",
+    "price": "39.99",
+    "compare": "79.98",
+    "sku": "GLX-XMAS-BUY2",
+    "qty": 1000
+   },
+   {
+    "t": "BUY 1",
+    "price": "29.99",
+    "compare": "59.98",
+    "sku": "GLX-XMAS-BUY1",
+    "qty": 1000
+   }
+  ]
+ },
+ {
+  "handle": "merryglow-christmas-sky-projector-220307684601",
+  "title": "Glomyx™️ Christmas Sky Projector",
+  "status": "ACTIVE",
+  "suffix": "1to1-proj",
+  "featured": {
+   "alt": "GLOMYX",
+   "url": "b2-merryglow-christmas-sky-projector-220307684601-pos1.png"
+  },
+  "images": [
+   "GLOMYX",
+   "GLOMYX",
+   "GLOMYX"
+  ],
+  "vars": [
+   {
+    "t": "2 Projectors",
+    "price": "36.99",
+    "compare": "184.95",
+    "sku": "2203076846032-2 Projectors",
+    "qty": 1000
+   },
+   {
+    "t": "4 Projectors",
+    "price": "39.99",
+    "compare": "199.95",
+    "sku": "2203076846043-4 Projectors",
+    "qty": 1000
+   },
+   {
+    "t": "6 Projectors",
+    "price": "44.99",
+    "compare": "224.95",
+    "sku": "2203076846054-6 Projectors",
+    "qty": 1000
+   }
+  ]
+ },
+ {
+  "handle": "glomyx-motor-scent",
+  "title": "Glomyx™Motor-Scent",
+  "status": "ACTIVE",
+  "suffix": "1to1-motor",
+  "featured": {
+   "alt": "Glomyx Motor-Scent - Black 911 GT3 RS",
+   "url": "Black_911_GT3_RS.png"
+  },
+  "images": [
+   "Glomyx Motor-Scent - Black 911 GT3 RS",
+   "Glomyx Motor-Scent - Olive Green 911 GT3 RS",
+   "Glomyx Motor-Scent - Pink 911 GT3 RS"
+  ],
+  "vars": [
+   {
+    "t": "Orange Raptor",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-ORANGE-RAPTOR",
+    "qty": 1000
+   },
+   {
+    "t": "Black 911 GT3 RS",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-BLACK-911-GT3-RS",
+    "qty": 1000
+   },
+   {
+    "t": "Olive Green 911 GT3 RS",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-OLIVE-GREEN-911-GT3-RS",
+    "qty": 1000
+   },
+   {
+    "t": "Pink 911 GT3 RS",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-PINK-911-GT3-RS",
+    "qty": 1000
+   },
+   {
+    "t": "Black RS6 Avant",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-BLACK-RS6-AVANT",
+    "qty": 1000
+   },
+   {
+    "t": "Grey RS6 Avant",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-GREY-RS6-AVANT",
+    "qty": 1000
+   },
+   {
+    "t": "British Green R8 V10 GT RWD",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-BRITISH-GREEN-R8-V10-G",
+    "qty": 1000
+   },
+   {
+    "t": "Red R8 V10 GT RWD",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-RED-R8-V10-GT-RWD",
+    "qty": 1000
+   },
+   {
+    "t": "Grey Audi R8",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-GREY-AUDI-R8",
+    "qty": 1000
+   },
+   {
+    "t": "Red Bull F1",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-RED-BULL-F1",
+    "qty": 1000
+   },
+   {
+    "t": "Green M4",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-GREEN-M4",
+    "qty": 1000
+   },
+   {
+    "t": "Blue Raptor",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-BLUE-RAPTOR",
+    "qty": 1000
+   },
+   {
+    "t": "Red Raptor",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-RED-RAPTOR",
+    "qty": 1000
+   },
+   {
+    "t": "Green Aventador SVJ",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-GREEN-AVENTADOR-SVJ",
+    "qty": 1000
+   },
+   {
+    "t": "Orange Aventador SVJ",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-ORANGE-AVENTADOR-SVJ",
+    "qty": 1000
+   },
+   {
+    "t": "Black C63 AMG",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-BLACK-C63-AMG",
+    "qty": 1000
+   },
+   {
+    "t": "Black G-Wagon",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-BLACK-G-WAGON",
+    "qty": 1000
+   },
+   {
+    "t": "Silver AMG GT Black Series",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-SILVER-AMG-GT-BLACK-SE",
+    "qty": 1000
+   },
+   {
+    "t": "Black Corvette Z06",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-BLACK-CORVETTE-Z06",
+    "qty": 1000
+   },
+   {
+    "t": "Purple Hellcat",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-PURPLE-HELLCAT",
+    "qty": 1000
+   },
+   {
+    "t": "Black Ram TRX",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-BLACK-RAM-TRX",
+    "qty": 1000
+   },
+   {
+    "t": "Grey Shelby GT500",
+    "price": "29.99",
+    "compare": "99.90",
+    "sku": "MS-GREY-SHELBY-GT500",
+    "qty": 1000
+   }
+  ]
+ },
+ {
+  "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+  "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+  "status": "ACTIVE",
+  "suffix": "1to1-cam",
+  "featured": {
+   "alt": "Black Glomyx 4K 64MP flip-screen digital camera on a marble table, with included accessories labelled below",
+   "url": "camera-black-no-logo.png"
+  },
+  "images": [
+   "Black Glomyx 4K 64MP flip-screen digital camera on a marble table, with included accessories labelled below",
+   "Pink Glomyx 4K 64MP flip-screen digital camera beside fruit on a table, with included accessories labelled below",
+   "White Glomyx 4K 64MP flip-screen digital camera on a marble table beside a laptop, accessories labelled below"
+  ],
+  "vars": [
+   {
+    "t": "Black",
+    "price": "36.90",
+    "compare": "139.90",
+    "sku": "GLX-CAM-BK",
+    "qty": 1000
+   },
+   {
+    "t": "Pink",
+    "price": "36.90",
+    "compare": "139.90",
+    "sku": "GLX-CAM-PK",
+    "qty": 1000
+   },
+   {
+    "t": "White",
+    "price": "36.90",
+    "compare": "139.90",
+    "sku": "GLX-CAM-WH",
+    "qty": 1000
+   }
+  ]
+ }
+]

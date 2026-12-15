@@ -1,0 +1,50 @@
+{
+ "390": {
+  "docScrollWidth": 390,
+  "innerWidth": 390,
+  "cardBottom": 6865,
+  "tabPaddingBottom": "40px",
+  "secMarginTop": "0px",
+  "secTop": 6906,
+  "rvPaddingTop": "0px",
+  "rvPaddingBottom": "40px",
+  "headTop": 6906,
+  "gap": 41,
+  "items": 6,
+  "names": [
+   "Hannah K.",
+   "Daniel R.",
+   "Peter W.",
+   "Marcus J.",
+   "Amanda T.",
+   "Linda M."
+  ],
+  "stars": 6,
+  "priceFont": "15px",
+  "atcHeight": 48
+ },
+ "1440": {
+  "docScrollWidth": 1440,
+  "innerWidth": 1440,
+  "cardBottom": 4329,
+  "tabPaddingBottom": "80px",
+  "secMarginTop": "0px",
+  "secTop": 4410,
+  "rvPaddingTop": "0px",
+  "rvPaddingBottom": "64px",
+  "headTop": 4410,
+  "gap": 81,
+  "items": 6,
+  "names": [
+   "Hannah K.",
+   "Daniel R.",
+   "Peter W.",
+   "Marcus J.",
+   "Amanda T.",
+   "Linda M."
+  ],
+  "stars": 6,
+  "priceFont": "15px",
+  "atcHeight": 49
+ }
+}

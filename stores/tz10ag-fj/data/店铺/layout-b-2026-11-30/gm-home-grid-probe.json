@@ -1,0 +1,25 @@
+{
+ "bytes": 205416,
+ "occurrences": 19,
+ "before": "o__cd-lbl\">Min</span></span>\n      <span class=\"gmx-hero__cd-sep\">:</span>\n      <span class=\"gmx-hero__cd-item\"><span class=\"gmx-hero__cd-num\" data-cd=\"s\">--</span><span class=\"gmx-hero__cd-lbl\">Sec</span></span>\n    </div>\n    <span class=\"gmx-hero__pill\">30-day returns</span>\n  </div>\n</div>\n\n<script>\n(function () {\n  var box = document.getElementById('gmx-cd-template--28005635981400__gmx_hero_banner_a');\n  if (!box) return;\n  var end = Date.parse(box.getAttribute('data-end'));\n  if (isNaN(end)) return;\n  var d = box.querySelector('[data-cd=\"d\"]'),\n      h = box.querySelector('[data-cd=\"h\"]'),\n      m = box.querySelector('[data-cd=\"m\"]'),\n      s = box.querySelector('[data-cd=\"s\"]');\n  function pad(n) { return (n < 10 ? '0' : '') + n; }\n  function tick() {\n    var left = end - Date.now();\n    if (left <= 0) {\n      box.setAttribute('hidden', 'hidden');\n      clearInterval(timer);\n      return;\n    }\n    var sec = Math.floor(left / 1000);\n    d.textContent = pad(Math.floor(sec / 86400));\n    h.textContent = pad(Math.floor(sec / 3600) % 24);\n    m.textContent = pad(Math.floor(sec / 60) % 60);\n    s.textContent = pad(sec % 60);\n    box.removeAttribute('hidden');\n  }\n  var timer = setInterval(tick, 1000);\n  tick();\n})();\n</script>\n\n\n</section><section id=\"shopify-section-template--28005635981400__gmx_shop_grid_a\" class=\"shopify-section hdt-section\"><div id=\"template--28005635981400__gmx_shop_grid_a\" class=\"hdt-section-spacing hdt-s-gradient\" style=\"--section-pt: 14px; --section-pb: 100px; --section-prate: 50;\" color-scheme=\"scheme-2\">\n  <div class=\"hdt-container\"><h2 class=\"gmx-grid__title\">Shop</h2><div class=\"gmx-grid hdt-collection-products hdt-colle",
+ "openDivs": [
+  "<div class=\"gmx-hero\">",
+  "<div class=\"gmx-hero__scrim\">",
+  "<div class=\"gmx-hero__copy\">",
+  "<div class=\"gmx-hero__cd\" id=\"gmx-cd-template--28005635981400__gmx_hero_banner_a\" data-end=\"2026-12-10T23:59:59+01:00\" hidden>",
+  "<div id=\"template--28005635981400__gmx_shop_grid_a\" class=\"hdt-section-spacing hdt-s-gradient\" style=\"--section-pt: 14px; --section-pb: 100px; --section-prate: 50;\" color-scheme=\"scheme-2\">",
+  "<div class=\"hdt-container\">"
+ ],
+ "sections": [
+  "shopify-section-sections--28005629001816__top_bar_localization :: shopify-section shopify-section-group-header-group hdt-section-group hdt-top-bar-section",
+  "shopify-section-sections--28005629001816__announcement_bar_eyVba7 :: shopify-section shopify-section-group-header-group hdt-section-group hdt-announcement-hidd",
+  "shopify-section-template--28005635981400__icon_box_dcE8bR :: shopify-section hdt-section hdt-icon-box",
+  "shopify-section-sections--28005628772440__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43 :: shopify-section shopify-section-group-footer-group hdt-section-group hdt-footer-section",
+  "shopify-section-sections--28005631066200__cart-drawer :: shopify-section shopify-section-group-system-group hdt-section-group hdt-section-cart-draw",
+  "shopify-section-sections--28005631066200__newsletter-popup :: shopify-section shopify-section-group-system-group hdt-section-group hdt-section-newslette",
+  "shopify-section-sections--28005631066200__toolbar-mobile :: shopify-section shopify-section-group-system-group hdt-section-group hdt-section-toolbar-m"
+ ],
+ "containerNear": [
+  "class=\"hdt-container\""
+ ]
+}

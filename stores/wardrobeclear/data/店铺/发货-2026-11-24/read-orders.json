@@ -1,0 +1,192 @@
+{
+ "meta": {
+  "at": "2026-11-24T07:56:27.480Z",
+  "store": "xhj8pg-ir.myshopify.com",
+  "api": "2025-07",
+  "tokenBytes": 906,
+  "tokenPrefix": "shpat_171f",
+  "tokenLen": 38
+ },
+ "tokenShape": {
+  "hasRefresh": true,
+  "keys": [
+   "access_token",
+   "impersonated_by_employee",
+   "scope",
+   "expires_in",
+   "refresh_token",
+   "associated_user_scope",
+   "session",
+   "account_number",
+   "associated_user",
+   "token_type"
+  ]
+ },
+ "accessScopes": {
+  "status": 200,
+  "json": {
+   "data": {
+    "currentAppInstallation": {
+     "accessScopes": [
+      {
+       "handle": "write_shipping"
+      },
+      {
+       "handle": "write_markets"
+      },
+      {
+       "handle": "write_content"
+      },
+      {
+       "handle": "write_themes"
+      },
+      {
+       "handle": "write_products"
+      },
+      {
+       "handle": "write_orders"
+      },
+      {
+       "handle": "write_discounts"
+      },
+      {
+       "handle": "write_translations"
+      },
+      {
+       "handle": "write_legal_policies"
+      },
+      {
+       "handle": "write_online_store_navigation"
+      },
+      {
+       "handle": "write_files"
+      },
+      {
+       "handle": "write_locales"
+      },
+      {
+       "handle": "read_shipping"
+      },
+      {
+       "handle": "read_markets"
+      },
+      {
+       "handle": "read_content"
+      },
+      {
+       "handle": "read_themes"
+      },
+      {
+       "handle": "read_products"
+      },
+      {
+       "handle": "read_orders"
+      },
+      {
+       "handle": "read_discounts"
+      },
+      {
+       "handle": "read_translations"
+      },
+      {
+       "handle": "read_legal_policies"
+      },
+      {
+       "handle": "read_online_store_navigation"
+      },
+      {
+       "handle": "read_files"
+      },
+      {
+       "handle": "read_locales"
+      }
+     ]
+    }
+   },
+   "extensions": {
+    "cost": {
+     "requestedQueryCost": 2,
+     "actualQueryCost": 2,
+     "throttleStatus": {
+      "maximumAvailable": 2000,
+      "currentlyAvailable": 1998,
+      "restoreRate": 100
+     }
+    }
+   }
+  }
+ },
+ "scopeHandles": [
+  "read_content",
+  "read_discounts",
+  "read_files",
+  "read_legal_policies",
+  "read_locales",
+  "read_markets",
+  "read_online_store_navigation",
+  "read_orders",
+  "read_products",
+  "read_shipping",
+  "read_themes",
+  "read_translations",
+  "write_content",
+  "write_discounts",
+  "write_files",
+  "write_legal_policies",
+  "write_locales",
+  "write_markets",
+  "write_online_store_navigation",
+  "write_orders",
+  "write_products",
+  "write_shipping",
+  "write_themes",
+  "write_translations"
+ ],
+ "scopeCount": 24,
+ "has": {
+  "write_fulfillments": false,
+  "read_fulfillments": false,
+  "write_orders": true,
+  "read_orders": true,
+  "write_assigned_fulfillment_orders": false,
+  "write_merchant_managed_fulfillment_orders": false
+ },
+ "orders": {
+  "status": 200,
+  "json": {
+   "errors": [
+    {
+     "message": "Access denied for fulfillmentOrders field.",
+     "locations": [
+      {
+       "line": 7,
+       "column": 9
+      }
+     ],
+     "extensions": {
+      "code": "ACCESS_DENIED",
+      "documentation": "https://shopify.dev/api/usage/access-scopes"
+     },
+     "path": [
+      "orders",
+      "nodes",
+      0,
+      "fulfillmentOrders"
+     ]
+    }
+   ],
+   "data": null,
+   "extensions": {
+    "cost": {
+     "requestedQueryCost": 250,
+     "actualQueryCost": 9,
+     "throttleStatus": {
+      "maximumAvailable": 2000,
+      "currentlyAvailable": 1991,
+      "restoreRate": 100
+     }
+    }
+   }
+  }
+ }
+}

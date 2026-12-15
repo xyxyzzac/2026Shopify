@@ -1,0 +1,108 @@
+{
+ "data": {
+  "deliveryProfiles": {
+   "nodes": [
+    {
+     "name": "General profile",
+     "profileLocationGroups": [
+      {
+       "locationGroupZones": {
+        "nodes": [
+         {
+          "zone": {
+           "name": "Domestic"
+          },
+          "methodDefinitions": {
+           "nodes": [
+            {
+             "name": "Standard",
+             "rateProvider": {
+              "__typename": "DeliveryRateDefinition",
+              "price": {
+               "amount": "6.0",
+               "currencyCode": "SGD"
+              }
+             }
+            },
+            {
+             "name": "Standard",
+             "rateProvider": {
+              "__typename": "DeliveryRateDefinition",
+              "price": {
+               "amount": "0.0",
+               "currencyCode": "SGD"
+              }
+             }
+            },
+            {
+             "name": "Express",
+             "rateProvider": {
+              "__typename": "DeliveryRateDefinition",
+              "price": {
+               "amount": "15.0",
+               "currencyCode": "SGD"
+              }
+             }
+            }
+           ]
+          }
+         },
+         {
+          "zone": {
+           "name": "International"
+          },
+          "methodDefinitions": {
+           "nodes": [
+            {
+             "name": "Standard",
+             "rateProvider": {
+              "__typename": "DeliveryRateDefinition",
+              "price": {
+               "amount": "4.99",
+               "currencyCode": "SGD"
+              }
+             }
+            },
+            {
+             "name": "Express",
+             "rateProvider": {
+              "__typename": "DeliveryRateDefinition",
+              "price": {
+               "amount": "25.0",
+               "currencyCode": "SGD"
+              }
+             }
+            },
+            {
+             "name": "Standard",
+             "rateProvider": {
+              "__typename": "DeliveryRateDefinition",
+              "price": {
+               "amount": "0.0",
+               "currencyCode": "SGD"
+              }
+             }
+            }
+           ]
+          }
+         }
+        ]
+       }
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "extensions": {
+  "cost": {
+   "requestedQueryCost": 140,
+   "actualQueryCost": 7,
+   "throttleStatus": {
+    "maximumAvailable": 2000,
+    "currentlyAvailable": 1993,
+    "restoreRate": 100
+   }
+  }
+ }
+}

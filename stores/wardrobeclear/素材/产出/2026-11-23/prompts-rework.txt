@@ -1,0 +1,15 @@
+# 返工 2 张 · 2026-11-23 v2（CEO m00522 更正后：门襟 2 颗、毛领必写、删「无口袋」）
+# 字段来源：运营《P1 视觉事实卡》+ 产品事实库 :46 + CEO 更正
+#   V1 领型 = 羊羔绒翻领（内外双面绒，领高 5–6cm，强）
+#   V2 毛领配色 Brown→米棕绒（强）
+#   V3 门襟 = 钮扣门襟，短门襟到胸线，图上 2 颗（强）
+#   V6 袖口/下摆 = 罗纹针织收口（强）；V7 长袖到腕（强）；V9 粗条灯芯绒 4–6mm（强）；V10 无帽无拉链（强）
+#   V11 口袋：正面看不见 → **prompt 里完全不提口袋**（不许写「无口袋」）
+# 两点主动收窄，已在群里说明：
+#   ① CEO 给的 `white four-hole` → 色对我写成 ivory，**孔数不写**（zoom 里数不清，不编）
+#   ② V5 左胸棕皮标上有白色小字，写进 prompt 会画成乱码字（违 R3），这次不写，要带标后期贴
+# 格式：名字|prompt
+
+T1b-p1-white-34view|Three-quarter front view (about 20 to 30 degrees turned) of a single corduroy polo collar sweater on an invisible form, dark brown wide-wale corduroy with clearly visible raised 4-6mm ribs, thick cream sherpa fleece collar (lamb wool lining) of about 5cm height with fleece on both the inside and outside faces, short button placket ending at the mid chest with two visible small ivory round buttons, the placket top tucked under the sherpa collar, long sleeves reaching the wrists with ribbed knit cuffs, ribbed knit hem, no hood, no zipper, garment fully visible from collar to hem, pure white seamless background, soft even studio lighting from the upper left, subtle natural contact shadow under the hem, generous empty margin on all four sides, no mannequin, no props, commercial e-commerce product photography, ultra sharp detail, no text, no watermark, no logo, no person, no hands
+
+T4b-p2-hoodie-single|One single men's cotton blend pullover hoodie in light heather grey, on an invisible form, centered front view, fully visible from shoulder to hem, LONG sleeves, regular fit, structured hood that holds its shape, hood drawstrings not visible in the shot, one front kangaroo pocket with reinforced edges, no zipper, interior lining not visible, pure white seamless background, soft even studio lighting, subtle contact shadow, generous empty margin on all four sides, commercial e-commerce product photography, ultra sharp detail, no other garments in frame, no text, no watermark, no logo, no person, no hands

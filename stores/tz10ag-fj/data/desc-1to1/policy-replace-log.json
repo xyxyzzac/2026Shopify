@@ -1,0 +1,22 @@
+[
+ {
+  "id": "A",
+  "q": "Q3 Which European countries do you ship to?",
+  "ok": true
+ },
+ {
+  "id": "B",
+  "q": "Q4 How long does delivery take?",
+  "ok": true
+ },
+ {
+  "id": "C",
+  "q": "Q2 What if my parcel arrives damaged?",
+  "ok": true
+ },
+ {
+  "id": "D",
+  "q": "Q4 How long does a refund take?",
+  "ok": true
+ }
+]

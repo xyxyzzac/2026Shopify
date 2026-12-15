@@ -1,0 +1,17 @@
+#festive-balcony .fb-clear{display:grid;grid-template-columns:1fr 1fr;gap:0;margin-top:40px;border:1px solid #e8d8bc;border-radius:24px;overflow:hidden;background:#fbf4e6}
+#festive-balcony .fb-clear img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;background:#080b09;display:block}
+#festive-balcony .fb-clear-copy{padding:36px 30px;display:flex;flex-direction:column;justify-content:center;gap:12px}
+#festive-balcony .fb-clear-copy h2{font-size:clamp(22px,2.6vw,34px);letter-spacing:-.8px}
+#festive-balcony .fb-clear-copy p{font-size:14px;color:#827c72}
+#festive-balcony .fb-faq{margin-top:48px}
+#festive-balcony .fb-faq>h2{text-align:center;font-size:clamp(26px,3.4vw,42px);letter-spacing:-1.2px;margin-bottom:24px}
+#festive-balcony .fb-faq-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+#festive-balcony .fb-faq-col{display:flex;flex-direction:column;gap:10px}
+#festive-balcony .fb-faq-col h3{font-size:13px;letter-spacing:1.2px;text-transform:uppercase;color:#79766e;margin-bottom:4px}
+#festive-balcony .fb-q{border:1px solid #e8d8bc;border-radius:14px;background:#fff;padding:14px 16px}
+#festive-balcony .fb-q strong{display:block;font-size:14px;margin-bottom:6px}
+#festive-balcony .fb-q p{font-size:13px;color:#827c72}
+#festive-balcony .fb-support{margin-top:48px;text-align:center;padding:32px 20px;border:1px solid #e8d8bc;border-radius:24px;background:#fbf4e6}
+#festive-balcony .fb-support img{width:min(320px,70%);border-radius:18px;margin-bottom:18px}
+#festive-balcony .fb-support p{font-size:14px;color:#5f5b54;margin-top:8px}
+@media(max-width:760px){#festive-balcony .fb-clear{grid-template-columns:1fr}#festive-balcony .fb-faq-cols{grid-template-columns:1fr}}

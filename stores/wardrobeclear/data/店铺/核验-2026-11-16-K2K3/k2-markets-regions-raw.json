@@ -1,0 +1,1199 @@
+{
+  "at": "2026-11-15T16:49:17.737Z",
+  "market": {
+    "id": "gid://shopify/Market/65458405609",
+    "name": "globalexpress",
+    "handle": "sg",
+    "primary": true,
+    "type": "REGION",
+    "status": "ACTIVE"
+  },
+  "regionsCount": 237,
+  "regions": [
+    {
+      "id": "gid://shopify/MarketRegionCountry/3734007316713",
+      "code": "SG",
+      "name": "Singapore"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735468277993",
+      "code": "US",
+      "name": "United States"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499309289",
+      "code": "AT",
+      "name": "Austria"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499342057",
+      "code": "BE",
+      "name": "Belgium"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499374825",
+      "code": "BG",
+      "name": "Bulgaria"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499407593",
+      "code": "CA",
+      "name": "Canada"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499440361",
+      "code": "CH",
+      "name": "Switzerland"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499473129",
+      "code": "CY",
+      "name": "Cyprus"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499505897",
+      "code": "CZ",
+      "name": "Czechia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499538665",
+      "code": "DE",
+      "name": "Germany"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499571433",
+      "code": "DK",
+      "name": "Denmark"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499604201",
+      "code": "EE",
+      "name": "Estonia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499636969",
+      "code": "ES",
+      "name": "Spain"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499669737",
+      "code": "FI",
+      "name": "Finland"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499702505",
+      "code": "FR",
+      "name": "France"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499735273",
+      "code": "GB",
+      "name": "United Kingdom"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499768041",
+      "code": "GR",
+      "name": "Greece"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499800809",
+      "code": "HR",
+      "name": "Croatia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499833577",
+      "code": "HU",
+      "name": "Hungary"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499866345",
+      "code": "IE",
+      "name": "Ireland"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499899113",
+      "code": "IT",
+      "name": "Italy"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499931881",
+      "code": "LT",
+      "name": "Lithuania"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499964649",
+      "code": "LU",
+      "name": "Luxembourg"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735499997417",
+      "code": "LV",
+      "name": "Latvia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735500030185",
+      "code": "MT",
+      "name": "Malta"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735500062953",
+      "code": "NL",
+      "name": "Netherlands"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735500095721",
+      "code": "NO",
+      "name": "Norway"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735500128489",
+      "code": "PL",
+      "name": "Poland"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735500161257",
+      "code": "PT",
+      "name": "Portugal"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735500194025",
+      "code": "RO",
+      "name": "Romania"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735500226793",
+      "code": "SE",
+      "name": "Sweden"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735500259561",
+      "code": "SI",
+      "name": "Slovenia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3735500292329",
+      "code": "SK",
+      "name": "Slovakia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736324800745",
+      "code": "UA",
+      "name": "Ukraine"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736324833513",
+      "code": "AE",
+      "name": "United Arab Emirates"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736324866281",
+      "code": "UM",
+      "name": "U.S. Outlying Islands"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736324899049",
+      "code": "UY",
+      "name": "Uruguay"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736324931817",
+      "code": "UZ",
+      "name": "Uzbekistan"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736324964585",
+      "code": "VU",
+      "name": "Vanuatu"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736324997353",
+      "code": "VE",
+      "name": "Venezuela"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325030121",
+      "code": "VN",
+      "name": "Vietnam"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325062889",
+      "code": "VG",
+      "name": "British Virgin Islands"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325095657",
+      "code": "WF",
+      "name": "Wallis & Futuna"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325128425",
+      "code": "EH",
+      "name": "Western Sahara"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325161193",
+      "code": "YE",
+      "name": "Yemen"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325193961",
+      "code": "ZM",
+      "name": "Zambia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325226729",
+      "code": "ZW",
+      "name": "Zimbabwe"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325259497",
+      "code": "AF",
+      "name": "Afghanistan"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325292265",
+      "code": "AX",
+      "name": "Åland Islands"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325325033",
+      "code": "AL",
+      "name": "Albania"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325357801",
+      "code": "DZ",
+      "name": "Algeria"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325390569",
+      "code": "AD",
+      "name": "Andorra"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325423337",
+      "code": "AO",
+      "name": "Angola"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325456105",
+      "code": "AI",
+      "name": "Anguilla"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325488873",
+      "code": "AG",
+      "name": "Antigua & Barbuda"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325521641",
+      "code": "AR",
+      "name": "Argentina"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325554409",
+      "code": "AM",
+      "name": "Armenia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325587177",
+      "code": "AW",
+      "name": "Aruba"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325619945",
+      "code": "AC",
+      "name": "Ascension Island"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325652713",
+      "code": "AU",
+      "name": "Australia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325685481",
+      "code": "AZ",
+      "name": "Azerbaijan"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325718249",
+      "code": "BS",
+      "name": "Bahamas"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325751017",
+      "code": "BH",
+      "name": "Bahrain"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325783785",
+      "code": "BD",
+      "name": "Bangladesh"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325816553",
+      "code": "BB",
+      "name": "Barbados"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325849321",
+      "code": "BY",
+      "name": "Belarus"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325882089",
+      "code": "BZ",
+      "name": "Belize"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325914857",
+      "code": "BJ",
+      "name": "Benin"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325947625",
+      "code": "BM",
+      "name": "Bermuda"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736325980393",
+      "code": "BT",
+      "name": "Bhutan"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326013161",
+      "code": "BO",
+      "name": "Bolivia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326045929",
+      "code": "BA",
+      "name": "Bosnia & Herzegovina"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326078697",
+      "code": "BW",
+      "name": "Botswana"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326111465",
+      "code": "BR",
+      "name": "Brazil"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326144233",
+      "code": "IO",
+      "name": "British Indian Ocean Territory"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326177001",
+      "code": "BN",
+      "name": "Brunei"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326209769",
+      "code": "BF",
+      "name": "Burkina Faso"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326242537",
+      "code": "BI",
+      "name": "Burundi"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326275305",
+      "code": "KH",
+      "name": "Cambodia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326308073",
+      "code": "CV",
+      "name": "Cape Verde"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326340841",
+      "code": "BQ",
+      "name": "Caribbean Netherlands"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326373609",
+      "code": "KY",
+      "name": "Cayman Islands"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326406377",
+      "code": "CF",
+      "name": "Central African Republic"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326439145",
+      "code": "TD",
+      "name": "Chad"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326471913",
+      "code": "CL",
+      "name": "Chile"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326504681",
+      "code": "CN",
+      "name": "China"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326537449",
+      "code": "CX",
+      "name": "Christmas Island"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326570217",
+      "code": "CC",
+      "name": "Cocos (Keeling) Islands"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326602985",
+      "code": "CO",
+      "name": "Colombia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326635753",
+      "code": "KM",
+      "name": "Comoros"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326668521",
+      "code": "CG",
+      "name": "Congo - Brazzaville"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326701289",
+      "code": "CD",
+      "name": "Congo - Kinshasa"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326734057",
+      "code": "CK",
+      "name": "Cook Islands"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326766825",
+      "code": "CR",
+      "name": "Costa Rica"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326799593",
+      "code": "CW",
+      "name": "Curaçao"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326832361",
+      "code": "CI",
+      "name": "Côte d’Ivoire"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326865129",
+      "code": "DJ",
+      "name": "Djibouti"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326897897",
+      "code": "DM",
+      "name": "Dominica"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326930665",
+      "code": "DO",
+      "name": "Dominican Republic"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326963433",
+      "code": "EC",
+      "name": "Ecuador"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736326996201",
+      "code": "EG",
+      "name": "Egypt"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327028969",
+      "code": "SV",
+      "name": "El Salvador"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327061737",
+      "code": "GQ",
+      "name": "Equatorial Guinea"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327094505",
+      "code": "ER",
+      "name": "Eritrea"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327127273",
+      "code": "SZ",
+      "name": "Eswatini"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327160041",
+      "code": "ET",
+      "name": "Ethiopia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327192809",
+      "code": "FK",
+      "name": "Falkland Islands"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327225577",
+      "code": "FO",
+      "name": "Faroe Islands"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327258345",
+      "code": "FJ",
+      "name": "Fiji"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327291113",
+      "code": "GF",
+      "name": "French Guiana"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327323881",
+      "code": "PF",
+      "name": "French Polynesia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327356649",
+      "code": "TF",
+      "name": "French Southern Territories"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327389417",
+      "code": "GA",
+      "name": "Gabon"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327422185",
+      "code": "GM",
+      "name": "Gambia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327454953",
+      "code": "GE",
+      "name": "Georgia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327487721",
+      "code": "GH",
+      "name": "Ghana"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327520489",
+      "code": "GI",
+      "name": "Gibraltar"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327553257",
+      "code": "GL",
+      "name": "Greenland"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327586025",
+      "code": "GD",
+      "name": "Grenada"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327618793",
+      "code": "GP",
+      "name": "Guadeloupe"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327651561",
+      "code": "GT",
+      "name": "Guatemala"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327684329",
+      "code": "GG",
+      "name": "Guernsey"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327717097",
+      "code": "GN",
+      "name": "Guinea"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327749865",
+      "code": "GW",
+      "name": "Guinea-Bissau"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327782633",
+      "code": "GY",
+      "name": "Guyana"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327815401",
+      "code": "HT",
+      "name": "Haiti"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327848169",
+      "code": "VA",
+      "name": "Vatican City"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327880937",
+      "code": "HN",
+      "name": "Honduras"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327913705",
+      "code": "HK",
+      "name": "Hong Kong SAR"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327946473",
+      "code": "IS",
+      "name": "Iceland"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736327979241",
+      "code": "IN",
+      "name": "India"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328012009",
+      "code": "ID",
+      "name": "Indonesia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328044777",
+      "code": "IQ",
+      "name": "Iraq"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328077545",
+      "code": "IM",
+      "name": "Isle of Man"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328110313",
+      "code": "IL",
+      "name": "Israel"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328143081",
+      "code": "JM",
+      "name": "Jamaica"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328175849",
+      "code": "JP",
+      "name": "Japan"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328208617",
+      "code": "JE",
+      "name": "Jersey"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328241385",
+      "code": "JO",
+      "name": "Jordan"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328274153",
+      "code": "KZ",
+      "name": "Kazakhstan"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328306921",
+      "code": "KE",
+      "name": "Kenya"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328339689",
+      "code": "KI",
+      "name": "Kiribati"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328372457",
+      "code": "XK",
+      "name": "Kosovo"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328405225",
+      "code": "KW",
+      "name": "Kuwait"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328437993",
+      "code": "KG",
+      "name": "Kyrgyzstan"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328470761",
+      "code": "LA",
+      "name": "Laos"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328503529",
+      "code": "LB",
+      "name": "Lebanon"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328536297",
+      "code": "LS",
+      "name": "Lesotho"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328569065",
+      "code": "LR",
+      "name": "Liberia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328601833",
+      "code": "LY",
+      "name": "Libya"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328634601",
+      "code": "LI",
+      "name": "Liechtenstein"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328667369",
+      "code": "MO",
+      "name": "Macao SAR"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328700137",
+      "code": "MG",
+      "name": "Madagascar"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328732905",
+      "code": "MW",
+      "name": "Malawi"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328765673",
+      "code": "MY",
+      "name": "Malaysia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328798441",
+      "code": "MV",
+      "name": "Maldives"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328831209",
+      "code": "ML",
+      "name": "Mali"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328863977",
+      "code": "MQ",
+      "name": "Martinique"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328896745",
+      "code": "MR",
+      "name": "Mauritania"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328929513",
+      "code": "MU",
+      "name": "Mauritius"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328962281",
+      "code": "YT",
+      "name": "Mayotte"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736328995049",
+      "code": "MX",
+      "name": "Mexico"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329027817",
+      "code": "MD",
+      "name": "Moldova"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329060585",
+      "code": "MC",
+      "name": "Monaco"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329093353",
+      "code": "MN",
+      "name": "Mongolia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329126121",
+      "code": "ME",
+      "name": "Montenegro"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329158889",
+      "code": "MS",
+      "name": "Montserrat"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329191657",
+      "code": "MA",
+      "name": "Morocco"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329224425",
+      "code": "MZ",
+      "name": "Mozambique"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329257193",
+      "code": "MM",
+      "name": "Myanmar (Burma)"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329289961",
+      "code": "NA",
+      "name": "Namibia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329322729",
+      "code": "NR",
+      "name": "Nauru"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329355497",
+      "code": "NP",
+      "name": "Nepal"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329388265",
+      "code": "NC",
+      "name": "New Caledonia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329421033",
+      "code": "NZ",
+      "name": "New Zealand"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329453801",
+      "code": "NI",
+      "name": "Nicaragua"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329486569",
+      "code": "NE",
+      "name": "Niger"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329519337",
+      "code": "NG",
+      "name": "Nigeria"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329552105",
+      "code": "NU",
+      "name": "Niue"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329584873",
+      "code": "NF",
+      "name": "Norfolk Island"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329617641",
+      "code": "MK",
+      "name": "North Macedonia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329650409",
+      "code": "OM",
+      "name": "Oman"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329683177",
+      "code": "PK",
+      "name": "Pakistan"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329715945",
+      "code": "PS",
+      "name": "Palestinian Territories"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329748713",
+      "code": "PA",
+      "name": "Panama"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329781481",
+      "code": "PG",
+      "name": "Papua New Guinea"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329814249",
+      "code": "PY",
+      "name": "Paraguay"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329847017",
+      "code": "PE",
+      "name": "Peru"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329879785",
+      "code": "PH",
+      "name": "Philippines"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329912553",
+      "code": "PN",
+      "name": "Pitcairn Islands"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329945321",
+      "code": "QA",
+      "name": "Qatar"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736329978089",
+      "code": "CM",
+      "name": "Cameroon"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330010857",
+      "code": "RE",
+      "name": "Réunion"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330043625",
+      "code": "RU",
+      "name": "Russia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330076393",
+      "code": "RW",
+      "name": "Rwanda"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330109161",
+      "code": "BL",
+      "name": "St. Barthélemy"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330141929",
+      "code": "SH",
+      "name": "St. Helena"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330174697",
+      "code": "KN",
+      "name": "St. Kitts & Nevis"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330207465",
+      "code": "LC",
+      "name": "St. Lucia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330240233",
+      "code": "MF",
+      "name": "St. Martin"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330273001",
+      "code": "PM",
+      "name": "St. Pierre & Miquelon"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330305769",
+      "code": "WS",
+      "name": "Samoa"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330338537",
+      "code": "SM",
+      "name": "San Marino"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330371305",
+      "code": "ST",
+      "name": "São Tomé & Príncipe"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330404073",
+      "code": "SA",
+      "name": "Saudi Arabia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330436841",
+      "code": "SN",
+      "name": "Senegal"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330469609",
+      "code": "RS",
+      "name": "Serbia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330502377",
+      "code": "SC",
+      "name": "Seychelles"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330535145",
+      "code": "SL",
+      "name": "Sierra Leone"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330567913",
+      "code": "SX",
+      "name": "Sint Maarten"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330600681",
+      "code": "SB",
+      "name": "Solomon Islands"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330633449",
+      "code": "SO",
+      "name": "Somalia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330666217",
+      "code": "ZA",
+      "name": "South Africa"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330698985",
+      "code": "GS",
+      "name": "South Georgia & South Sandwich Islands"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330731753",
+      "code": "KR",
+      "name": "South Korea"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330764521",
+      "code": "SS",
+      "name": "South Sudan"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330797289",
+      "code": "LK",
+      "name": "Sri Lanka"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330830057",
+      "code": "VC",
+      "name": "St. Vincent & Grenadines"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330862825",
+      "code": "SD",
+      "name": "Sudan"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330895593",
+      "code": "SR",
+      "name": "Suriname"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330928361",
+      "code": "SJ",
+      "name": "Svalbard & Jan Mayen"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330961129",
+      "code": "TW",
+      "name": "Taiwan"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736330993897",
+      "code": "TJ",
+      "name": "Tajikistan"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736331026665",
+      "code": "TZ",
+      "name": "Tanzania"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736331059433",
+      "code": "TH",
+      "name": "Thailand"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736331092201",
+      "code": "TL",
+      "name": "Timor-Leste"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736331124969",
+      "code": "TG",
+      "name": "Togo"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736331157737",
+      "code": "TK",
+      "name": "Tokelau"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736331190505",
+      "code": "TO",
+      "name": "Tonga"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736331223273",
+      "code": "TT",
+      "name": "Trinidad & Tobago"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736331256041",
+      "code": "TA",
+      "name": "Tristan da Cunha"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736331288809",
+      "code": "TN",
+      "name": "Tunisia"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736331321577",
+      "code": "TR",
+      "name": "Türkiye"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736331354345",
+      "code": "TM",
+      "name": "Turkmenistan"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736331387113",
+      "code": "TC",
+      "name": "Turks & Caicos Islands"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736331419881",
+      "code": "TV",
+      "name": "Tuvalu"
+    },
+    {
+      "id": "gid://shopify/MarketRegionCountry/3736331452649",
+      "code": "UG",
+      "name": "Uganda"
+    }
+  ]
+}

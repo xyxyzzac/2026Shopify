@@ -1,0 +1,230 @@
+{
+  "brightmas-smart-balcony-lights": {
+    "id": "gid://shopify/Product/15521516421208",
+    "title": "Glomyx™ Smart Balcony Lights",
+    "handle": "brightmas-smart-balcony-lights",
+    "status": "ACTIVE",
+    "publishedAt": "2026-11-07T07:38:01Z",
+    "seo": {
+      "title": null,
+      "description": "Glomyx™ Smart Balcony Lights"
+    },
+    "descLen": 16841,
+    "descTextLen": 12836,
+    "descImgCount": 7,
+    "descExtHotlink": 7,
+    "descOtherExt": 0,
+    "extHosts": [
+      "https://img-va.myshopline.com/image/store/1789023882548/blobid0.webp?w=352&amp;h=332",
+      "https://img-va.myshopline.com/image/store/1789023882548/blobid1.webp?w=334&amp;h=316",
+      "https://img-va.myshopline.com/image/store/1789023882548/blobid2.webp?w=332&amp;h=308",
+      "https://img-va.myshopline.com/image/store/1789023882548/blobid3.webp?w=1000&amp;h=1000",
+      "https://img-va.myshopline.com/image/store/1789023882548/blobid4.webp?w=1000&amp;h=1000",
+      "https://img-va.myshopline.com/image/store/1789023882548/sasdfsafddf.png?w=2048&amp;h=2048",
+      "https://img-va.myshopline.com/image/store/1789023882548/Codex-2026-9-15-16-05-59.png?w=1254&amp;h=1254"
+    ],
+    "variants": 3,
+    "prices": [
+      "29.99",
+      "34.99",
+      "39.99"
+    ],
+    "compareAt": [
+      "159.99",
+      ""
+    ],
+    "inventoryPolicy": [
+      "CONTINUE"
+    ],
+    "inventoryQty": [
+      1000,
+      1000,
+      1000
+    ],
+    "totalInventory": 3000,
+    "skus": [
+      "BOE100153-AB",
+      "BOE100153-AC",
+      "BOE100153-AC-1"
+    ],
+    "options": [
+      {
+        "name": "size",
+        "optionValues": [
+          {
+            "name": "1x1m (3'3\"x3'3\")"
+          },
+          {
+            "name": "2x2m (6'7\"x6'7\")"
+          },
+          {
+            "name": "3x3m (9'10\"x9'10\")"
+          }
+        ]
+      }
+    ],
+    "media": [
+      {
+        "type": "IMAGE",
+        "alt": "GLOMYX",
+        "file": "test-brightmas-pos1-orig.png",
+        "w": 1254,
+        "h": 1254
+      },
+      {
+        "type": "IMAGE",
+        "alt": "",
+        "file": "ChatGPT-Image-Sep-24-2026-12-09-19-AM-1254x.webp",
+        "w": 1254,
+        "h": 1254
+      },
+      {
+        "type": "IMAGE",
+        "alt": "",
+        "file": "ChatGPT-Image-Sep-24-2026-01-20-04-AM-1254x.webp",
+        "w": 1254,
+        "h": 1254
+      },
+      {
+        "type": "IMAGE",
+        "alt": "",
+        "file": "brightmas-balcony-cozy-v3.png",
+        "w": 1024,
+        "h": 1024
+      },
+      {
+        "type": "IMAGE",
+        "alt": "",
+        "file": "ChatGPT-Image-Sep-23-2026-11-44-42-PM-1254x.webp",
+        "w": 1254,
+        "h": 1254
+      },
+      {
+        "type": "IMAGE",
+        "alt": "GLOMYX",
+        "file": "b2-brightmas-smart-balcony-lights-pos3.png",
+        "w": 1536,
+        "h": 1536
+      },
+      {
+        "type": "IMAGE",
+        "alt": "GLOMYX",
+        "file": "b2-brightmas-smart-balcony-lights-pos4.png",
+        "w": 1254,
+        "h": 1254
+      }
+    ],
+    "mediaCount": 7,
+    "mediaAltEmpty": 4,
+    "mediaAltGlomyx": 3,
+    "mediaAltList": [
+      "GLOMYX",
+      "",
+      "",
+      "",
+      "",
+      "GLOMYX",
+      "GLOMYX"
+    ],
+    "mediaFiles": [
+      "test-brightmas-pos1-orig.png",
+      "ChatGPT-Image-Sep-24-2026-12-09-19-AM-1254x.webp",
+      "ChatGPT-Image-Sep-24-2026-01-20-04-AM-1254x.webp",
+      "brightmas-balcony-cozy-v3.png",
+      "ChatGPT-Image-Sep-23-2026-11-44-42-PM-1254x.webp",
+      "b2-brightmas-smart-balcony-lights-pos3.png",
+      "b2-brightmas-smart-balcony-lights-pos4.png"
+    ]
+  },
+  "glomyx-4k-64mp-flip-screen-digital-camera": {
+    "id": "gid://shopify/Product/15581384867928",
+    "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+    "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+    "status": "ACTIVE",
+    "publishedAt": "2026-11-27T17:04:59Z",
+    "seo": {
+      "title": null,
+      "description": null
+    },
+    "descLen": 1649,
+    "descTextLen": 1288,
+    "descImgCount": 0,
+    "descExtHotlink": 0,
+    "descOtherExt": 0,
+    "extHosts": [],
+    "variants": 3,
+    "prices": [
+      "36.90"
+    ],
+    "compareAt": [
+      "142.00",
+      "139.90"
+    ],
+    "inventoryPolicy": [
+      "CONTINUE"
+    ],
+    "inventoryQty": [
+      1000,
+      1000,
+      1000
+    ],
+    "totalInventory": 3000,
+    "skus": [
+      "GLX-CAM-BK",
+      "GLX-CAM-PK",
+      "GLX-CAM-WH"
+    ],
+    "options": [
+      {
+        "name": "Color",
+        "optionValues": [
+          {
+            "name": "Black"
+          },
+          {
+            "name": "Pink"
+          },
+          {
+            "name": "White"
+          }
+        ]
+      }
+    ],
+    "media": [
+      {
+        "type": "IMAGE",
+        "alt": "Black Glomyx 4K 64MP flip-screen digital camera on a marble table, with included accessories labelled below",
+        "file": "camera-black-no-logo.png",
+        "w": 1254,
+        "h": 1254
+      },
+      {
+        "type": "IMAGE",
+        "alt": "Pink Glomyx 4K 64MP flip-screen digital camera beside fruit on a table, with included accessories labelled below",
+        "file": "camera-pink-no-logo.png",
+        "w": 1254,
+        "h": 1254
+      },
+      {
+        "type": "IMAGE",
+        "alt": "White Glomyx 4K 64MP flip-screen digital camera on a marble table beside a laptop, accessories labelled below",
+        "file": "camera-white-no-logo.png",
+        "w": 1254,
+        "h": 1254
+      }
+    ],
+    "mediaCount": 3,
+    "mediaAltEmpty": 0,
+    "mediaAltGlomyx": 3,
+    "mediaAltList": [
+      "Black Glomyx 4K 64MP flip-screen digital camera on a marble table, with included accessories labelled below",
+      "Pink Glomyx 4K 64MP flip-screen digital camera beside fruit on a table, with included accessories labelled below",
+      "White Glomyx 4K 64MP flip-screen digital camera on a marble table beside a laptop, accessories labelled below"
+    ],
+    "mediaFiles": [
+      "camera-black-no-logo.png",
+      "camera-pink-no-logo.png",
+      "camera-white-no-logo.png"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+ "newGid": "gid://shopify/OnlineStoreTheme/189064249432",
+ "name": "home-cats-2026-11-28",
+ "upsert": {
+  "userErrors": [],
+  "upsertedThemeFiles": [
+   {
+    "filename": "templates/index.json",
+    "size": "50889"
+   }
+  ]
+ },
+ "readback": {
+  "bytes": "50889",
+  "sections": 15,
+  "blocks": 6,
+  "handlesMatch": true,
+  "oldOrderUnchanged": true,
+  "oldSectionsChanged": []
+ }
+}

@@ -1,0 +1,44 @@
+{
+  "templates/product.json": {
+    "apiSize": 41322,
+    "bytes": 41187,
+    "equal": false,
+    "hasCRLF": false,
+    "sha": "d1871ef0af6e9204e4ab607557dab61c12f13cdd5794394ba9058255b78d2f0b"
+  },
+  "templates/product.-2.json": {
+    "apiSize": 35636,
+    "bytes": 35485,
+    "equal": false,
+    "hasCRLF": false,
+    "sha": "35b7384f22bb2ef43276e44374c584a1272a22ff80e092935d1fcd042b83872b"
+  },
+  "config/settings_data.json": {
+    "apiSize": 13289,
+    "bytes": 18242,
+    "equal": false,
+    "hasCRLF": false,
+    "sha": "9ce686b094a4ce9417e23962b0f9b392299e5152e1eaac8ed5e93cd9c758cb93"
+  },
+  "sections/main-product.liquid": {
+    "apiSize": 10086,
+    "bytes": 10086,
+    "equal": true,
+    "hasCRLF": false,
+    "sha": "8796b318b127d64ce49f11c20d65ba1df1aae2a26bcf6bcd48e88fd6ed3a6bdc"
+  },
+  "sections/heading-collection.liquid": {
+    "apiSize": 13113,
+    "bytes": 13113,
+    "equal": true,
+    "hasCRLF": false,
+    "sha": "d4134bacb82a307c046c06b31eb5856f95a560b103c83855a0db379c5b66adc8"
+  },
+  "templates/cart.json": {
+    "apiSize": 8590,
+    "bytes": 8232,
+    "equal": false,
+    "hasCRLF": false,
+    "sha": "86eca83ad97b319734e6363fb233f063d2b9ded3a55463995d19861fbf293b81"
+  }
+}

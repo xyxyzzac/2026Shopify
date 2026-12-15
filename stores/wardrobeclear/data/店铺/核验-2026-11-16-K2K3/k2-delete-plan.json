@@ -1,0 +1,960 @@
+{
+  "at": "2026-11-15T16:50:45.675Z",
+  "marketId": "gid://shopify/Market/65458405609",
+  "marketName": "globalexpress",
+  "beforeCount": 237,
+  "keepCount": 31,
+  "dropCount": 206,
+  "keep": [
+    {
+      "code": "AT",
+      "id": "gid://shopify/MarketRegionCountry/3735499309289"
+    },
+    {
+      "code": "BE",
+      "id": "gid://shopify/MarketRegionCountry/3735499342057"
+    },
+    {
+      "code": "BG",
+      "id": "gid://shopify/MarketRegionCountry/3735499374825"
+    },
+    {
+      "code": "CA",
+      "id": "gid://shopify/MarketRegionCountry/3735499407593"
+    },
+    {
+      "code": "CY",
+      "id": "gid://shopify/MarketRegionCountry/3735499473129"
+    },
+    {
+      "code": "CZ",
+      "id": "gid://shopify/MarketRegionCountry/3735499505897"
+    },
+    {
+      "code": "DE",
+      "id": "gid://shopify/MarketRegionCountry/3735499538665"
+    },
+    {
+      "code": "DK",
+      "id": "gid://shopify/MarketRegionCountry/3735499571433"
+    },
+    {
+      "code": "EE",
+      "id": "gid://shopify/MarketRegionCountry/3735499604201"
+    },
+    {
+      "code": "ES",
+      "id": "gid://shopify/MarketRegionCountry/3735499636969"
+    },
+    {
+      "code": "FI",
+      "id": "gid://shopify/MarketRegionCountry/3735499669737"
+    },
+    {
+      "code": "FR",
+      "id": "gid://shopify/MarketRegionCountry/3735499702505"
+    },
+    {
+      "code": "GB",
+      "id": "gid://shopify/MarketRegionCountry/3735499735273"
+    },
+    {
+      "code": "GR",
+      "id": "gid://shopify/MarketRegionCountry/3735499768041"
+    },
+    {
+      "code": "HR",
+      "id": "gid://shopify/MarketRegionCountry/3735499800809"
+    },
+    {
+      "code": "HU",
+      "id": "gid://shopify/MarketRegionCountry/3735499833577"
+    },
+    {
+      "code": "IE",
+      "id": "gid://shopify/MarketRegionCountry/3735499866345"
+    },
+    {
+      "code": "IT",
+      "id": "gid://shopify/MarketRegionCountry/3735499899113"
+    },
+    {
+      "code": "LT",
+      "id": "gid://shopify/MarketRegionCountry/3735499931881"
+    },
+    {
+      "code": "LU",
+      "id": "gid://shopify/MarketRegionCountry/3735499964649"
+    },
+    {
+      "code": "LV",
+      "id": "gid://shopify/MarketRegionCountry/3735499997417"
+    },
+    {
+      "code": "MT",
+      "id": "gid://shopify/MarketRegionCountry/3735500030185"
+    },
+    {
+      "code": "NL",
+      "id": "gid://shopify/MarketRegionCountry/3735500062953"
+    },
+    {
+      "code": "PL",
+      "id": "gid://shopify/MarketRegionCountry/3735500128489"
+    },
+    {
+      "code": "PT",
+      "id": "gid://shopify/MarketRegionCountry/3735500161257"
+    },
+    {
+      "code": "RO",
+      "id": "gid://shopify/MarketRegionCountry/3735500194025"
+    },
+    {
+      "code": "SE",
+      "id": "gid://shopify/MarketRegionCountry/3735500226793"
+    },
+    {
+      "code": "SG",
+      "id": "gid://shopify/MarketRegionCountry/3734007316713"
+    },
+    {
+      "code": "SI",
+      "id": "gid://shopify/MarketRegionCountry/3735500259561"
+    },
+    {
+      "code": "SK",
+      "id": "gid://shopify/MarketRegionCountry/3735500292329"
+    },
+    {
+      "code": "US",
+      "id": "gid://shopify/MarketRegionCountry/3735468277993"
+    }
+  ],
+  "drop": [
+    {
+      "code": "AC",
+      "id": "gid://shopify/MarketRegionCountry/3736325619945"
+    },
+    {
+      "code": "AD",
+      "id": "gid://shopify/MarketRegionCountry/3736325390569"
+    },
+    {
+      "code": "AE",
+      "id": "gid://shopify/MarketRegionCountry/3736324833513"
+    },
+    {
+      "code": "AF",
+      "id": "gid://shopify/MarketRegionCountry/3736325259497"
+    },
+    {
+      "code": "AG",
+      "id": "gid://shopify/MarketRegionCountry/3736325488873"
+    },
+    {
+      "code": "AI",
+      "id": "gid://shopify/MarketRegionCountry/3736325456105"
+    },
+    {
+      "code": "AL",
+      "id": "gid://shopify/MarketRegionCountry/3736325325033"
+    },
+    {
+      "code": "AM",
+      "id": "gid://shopify/MarketRegionCountry/3736325554409"
+    },
+    {
+      "code": "AO",
+      "id": "gid://shopify/MarketRegionCountry/3736325423337"
+    },
+    {
+      "code": "AR",
+      "id": "gid://shopify/MarketRegionCountry/3736325521641"
+    },
+    {
+      "code": "AU",
+      "id": "gid://shopify/MarketRegionCountry/3736325652713"
+    },
+    {
+      "code": "AW",
+      "id": "gid://shopify/MarketRegionCountry/3736325587177"
+    },
+    {
+      "code": "AX",
+      "id": "gid://shopify/MarketRegionCountry/3736325292265"
+    },
+    {
+      "code": "AZ",
+      "id": "gid://shopify/MarketRegionCountry/3736325685481"
+    },
+    {
+      "code": "BA",
+      "id": "gid://shopify/MarketRegionCountry/3736326045929"
+    },
+    {
+      "code": "BB",
+      "id": "gid://shopify/MarketRegionCountry/3736325816553"
+    },
+    {
+      "code": "BD",
+      "id": "gid://shopify/MarketRegionCountry/3736325783785"
+    },
+    {
+      "code": "BF",
+      "id": "gid://shopify/MarketRegionCountry/3736326209769"
+    },
+    {
+      "code": "BH",
+      "id": "gid://shopify/MarketRegionCountry/3736325751017"
+    },
+    {
+      "code": "BI",
+      "id": "gid://shopify/MarketRegionCountry/3736326242537"
+    },
+    {
+      "code": "BJ",
+      "id": "gid://shopify/MarketRegionCountry/3736325914857"
+    },
+    {
+      "code": "BL",
+      "id": "gid://shopify/MarketRegionCountry/3736330109161"
+    },
+    {
+      "code": "BM",
+      "id": "gid://shopify/MarketRegionCountry/3736325947625"
+    },
+    {
+      "code": "BN",
+      "id": "gid://shopify/MarketRegionCountry/3736326177001"
+    },
+    {
+      "code": "BO",
+      "id": "gid://shopify/MarketRegionCountry/3736326013161"
+    },
+    {
+      "code": "BQ",
+      "id": "gid://shopify/MarketRegionCountry/3736326340841"
+    },
+    {
+      "code": "BR",
+      "id": "gid://shopify/MarketRegionCountry/3736326111465"
+    },
+    {
+      "code": "BS",
+      "id": "gid://shopify/MarketRegionCountry/3736325718249"
+    },
+    {
+      "code": "BT",
+      "id": "gid://shopify/MarketRegionCountry/3736325980393"
+    },
+    {
+      "code": "BW",
+      "id": "gid://shopify/MarketRegionCountry/3736326078697"
+    },
+    {
+      "code": "BY",
+      "id": "gid://shopify/MarketRegionCountry/3736325849321"
+    },
+    {
+      "code": "BZ",
+      "id": "gid://shopify/MarketRegionCountry/3736325882089"
+    },
+    {
+      "code": "CC",
+      "id": "gid://shopify/MarketRegionCountry/3736326570217"
+    },
+    {
+      "code": "CD",
+      "id": "gid://shopify/MarketRegionCountry/3736326701289"
+    },
+    {
+      "code": "CF",
+      "id": "gid://shopify/MarketRegionCountry/3736326406377"
+    },
+    {
+      "code": "CG",
+      "id": "gid://shopify/MarketRegionCountry/3736326668521"
+    },
+    {
+      "code": "CH",
+      "id": "gid://shopify/MarketRegionCountry/3735499440361"
+    },
+    {
+      "code": "CI",
+      "id": "gid://shopify/MarketRegionCountry/3736326832361"
+    },
+    {
+      "code": "CK",
+      "id": "gid://shopify/MarketRegionCountry/3736326734057"
+    },
+    {
+      "code": "CL",
+      "id": "gid://shopify/MarketRegionCountry/3736326471913"
+    },
+    {
+      "code": "CM",
+      "id": "gid://shopify/MarketRegionCountry/3736329978089"
+    },
+    {
+      "code": "CN",
+      "id": "gid://shopify/MarketRegionCountry/3736326504681"
+    },
+    {
+      "code": "CO",
+      "id": "gid://shopify/MarketRegionCountry/3736326602985"
+    },
+    {
+      "code": "CR",
+      "id": "gid://shopify/MarketRegionCountry/3736326766825"
+    },
+    {
+      "code": "CV",
+      "id": "gid://shopify/MarketRegionCountry/3736326308073"
+    },
+    {
+      "code": "CW",
+      "id": "gid://shopify/MarketRegionCountry/3736326799593"
+    },
+    {
+      "code": "CX",
+      "id": "gid://shopify/MarketRegionCountry/3736326537449"
+    },
+    {
+      "code": "DJ",
+      "id": "gid://shopify/MarketRegionCountry/3736326865129"
+    },
+    {
+      "code": "DM",
+      "id": "gid://shopify/MarketRegionCountry/3736326897897"
+    },
+    {
+      "code": "DO",
+      "id": "gid://shopify/MarketRegionCountry/3736326930665"
+    },
+    {
+      "code": "DZ",
+      "id": "gid://shopify/MarketRegionCountry/3736325357801"
+    },
+    {
+      "code": "EC",
+      "id": "gid://shopify/MarketRegionCountry/3736326963433"
+    },
+    {
+      "code": "EG",
+      "id": "gid://shopify/MarketRegionCountry/3736326996201"
+    },
+    {
+      "code": "EH",
+      "id": "gid://shopify/MarketRegionCountry/3736325128425"
+    },
+    {
+      "code": "ER",
+      "id": "gid://shopify/MarketRegionCountry/3736327094505"
+    },
+    {
+      "code": "ET",
+      "id": "gid://shopify/MarketRegionCountry/3736327160041"
+    },
+    {
+      "code": "FJ",
+      "id": "gid://shopify/MarketRegionCountry/3736327258345"
+    },
+    {
+      "code": "FK",
+      "id": "gid://shopify/MarketRegionCountry/3736327192809"
+    },
+    {
+      "code": "FO",
+      "id": "gid://shopify/MarketRegionCountry/3736327225577"
+    },
+    {
+      "code": "GA",
+      "id": "gid://shopify/MarketRegionCountry/3736327389417"
+    },
+    {
+      "code": "GD",
+      "id": "gid://shopify/MarketRegionCountry/3736327586025"
+    },
+    {
+      "code": "GE",
+      "id": "gid://shopify/MarketRegionCountry/3736327454953"
+    },
+    {
+      "code": "GF",
+      "id": "gid://shopify/MarketRegionCountry/3736327291113"
+    },
+    {
+      "code": "GG",
+      "id": "gid://shopify/MarketRegionCountry/3736327684329"
+    },
+    {
+      "code": "GH",
+      "id": "gid://shopify/MarketRegionCountry/3736327487721"
+    },
+    {
+      "code": "GI",
+      "id": "gid://shopify/MarketRegionCountry/3736327520489"
+    },
+    {
+      "code": "GL",
+      "id": "gid://shopify/MarketRegionCountry/3736327553257"
+    },
+    {
+      "code": "GM",
+      "id": "gid://shopify/MarketRegionCountry/3736327422185"
+    },
+    {
+      "code": "GN",
+      "id": "gid://shopify/MarketRegionCountry/3736327717097"
+    },
+    {
+      "code": "GP",
+      "id": "gid://shopify/MarketRegionCountry/3736327618793"
+    },
+    {
+      "code": "GQ",
+      "id": "gid://shopify/MarketRegionCountry/3736327061737"
+    },
+    {
+      "code": "GS",
+      "id": "gid://shopify/MarketRegionCountry/3736330698985"
+    },
+    {
+      "code": "GT",
+      "id": "gid://shopify/MarketRegionCountry/3736327651561"
+    },
+    {
+      "code": "GW",
+      "id": "gid://shopify/MarketRegionCountry/3736327749865"
+    },
+    {
+      "code": "GY",
+      "id": "gid://shopify/MarketRegionCountry/3736327782633"
+    },
+    {
+      "code": "HK",
+      "id": "gid://shopify/MarketRegionCountry/3736327913705"
+    },
+    {
+      "code": "HN",
+      "id": "gid://shopify/MarketRegionCountry/3736327880937"
+    },
+    {
+      "code": "HT",
+      "id": "gid://shopify/MarketRegionCountry/3736327815401"
+    },
+    {
+      "code": "ID",
+      "id": "gid://shopify/MarketRegionCountry/3736328012009"
+    },
+    {
+      "code": "IL",
+      "id": "gid://shopify/MarketRegionCountry/3736328110313"
+    },
+    {
+      "code": "IM",
+      "id": "gid://shopify/MarketRegionCountry/3736328077545"
+    },
+    {
+      "code": "IN",
+      "id": "gid://shopify/MarketRegionCountry/3736327979241"
+    },
+    {
+      "code": "IO",
+      "id": "gid://shopify/MarketRegionCountry/3736326144233"
+    },
+    {
+      "code": "IQ",
+      "id": "gid://shopify/MarketRegionCountry/3736328044777"
+    },
+    {
+      "code": "IS",
+      "id": "gid://shopify/MarketRegionCountry/3736327946473"
+    },
+    {
+      "code": "JE",
+      "id": "gid://shopify/MarketRegionCountry/3736328208617"
+    },
+    {
+      "code": "JM",
+      "id": "gid://shopify/MarketRegionCountry/3736328143081"
+    },
+    {
+      "code": "JO",
+      "id": "gid://shopify/MarketRegionCountry/3736328241385"
+    },
+    {
+      "code": "JP",
+      "id": "gid://shopify/MarketRegionCountry/3736328175849"
+    },
+    {
+      "code": "KE",
+      "id": "gid://shopify/MarketRegionCountry/3736328306921"
+    },
+    {
+      "code": "KG",
+      "id": "gid://shopify/MarketRegionCountry/3736328437993"
+    },
+    {
+      "code": "KH",
+      "id": "gid://shopify/MarketRegionCountry/3736326275305"
+    },
+    {
+      "code": "KI",
+      "id": "gid://shopify/MarketRegionCountry/3736328339689"
+    },
+    {
+      "code": "KM",
+      "id": "gid://shopify/MarketRegionCountry/3736326635753"
+    },
+    {
+      "code": "KN",
+      "id": "gid://shopify/MarketRegionCountry/3736330174697"
+    },
+    {
+      "code": "KR",
+      "id": "gid://shopify/MarketRegionCountry/3736330731753"
+    },
+    {
+      "code": "KW",
+      "id": "gid://shopify/MarketRegionCountry/3736328405225"
+    },
+    {
+      "code": "KY",
+      "id": "gid://shopify/MarketRegionCountry/3736326373609"
+    },
+    {
+      "code": "KZ",
+      "id": "gid://shopify/MarketRegionCountry/3736328274153"
+    },
+    {
+      "code": "LA",
+      "id": "gid://shopify/MarketRegionCountry/3736328470761"
+    },
+    {
+      "code": "LB",
+      "id": "gid://shopify/MarketRegionCountry/3736328503529"
+    },
+    {
+      "code": "LC",
+      "id": "gid://shopify/MarketRegionCountry/3736330207465"
+    },
+    {
+      "code": "LI",
+      "id": "gid://shopify/MarketRegionCountry/3736328634601"
+    },
+    {
+      "code": "LK",
+      "id": "gid://shopify/MarketRegionCountry/3736330797289"
+    },
+    {
+      "code": "LR",
+      "id": "gid://shopify/MarketRegionCountry/3736328569065"
+    },
+    {
+      "code": "LS",
+      "id": "gid://shopify/MarketRegionCountry/3736328536297"
+    },
+    {
+      "code": "LY",
+      "id": "gid://shopify/MarketRegionCountry/3736328601833"
+    },
+    {
+      "code": "MA",
+      "id": "gid://shopify/MarketRegionCountry/3736329191657"
+    },
+    {
+      "code": "MC",
+      "id": "gid://shopify/MarketRegionCountry/3736329060585"
+    },
+    {
+      "code": "MD",
+      "id": "gid://shopify/MarketRegionCountry/3736329027817"
+    },
+    {
+      "code": "ME",
+      "id": "gid://shopify/MarketRegionCountry/3736329126121"
+    },
+    {
+      "code": "MF",
+      "id": "gid://shopify/MarketRegionCountry/3736330240233"
+    },
+    {
+      "code": "MG",
+      "id": "gid://shopify/MarketRegionCountry/3736328700137"
+    },
+    {
+      "code": "MK",
+      "id": "gid://shopify/MarketRegionCountry/3736329617641"
+    },
+    {
+      "code": "ML",
+      "id": "gid://shopify/MarketRegionCountry/3736328831209"
+    },
+    {
+      "code": "MM",
+      "id": "gid://shopify/MarketRegionCountry/3736329257193"
+    },
+    {
+      "code": "MN",
+      "id": "gid://shopify/MarketRegionCountry/3736329093353"
+    },
+    {
+      "code": "MO",
+      "id": "gid://shopify/MarketRegionCountry/3736328667369"
+    },
+    {
+      "code": "MQ",
+      "id": "gid://shopify/MarketRegionCountry/3736328863977"
+    },
+    {
+      "code": "MR",
+      "id": "gid://shopify/MarketRegionCountry/3736328896745"
+    },
+    {
+      "code": "MS",
+      "id": "gid://shopify/MarketRegionCountry/3736329158889"
+    },
+    {
+      "code": "MU",
+      "id": "gid://shopify/MarketRegionCountry/3736328929513"
+    },
+    {
+      "code": "MV",
+      "id": "gid://shopify/MarketRegionCountry/3736328798441"
+    },
+    {
+      "code": "MW",
+      "id": "gid://shopify/MarketRegionCountry/3736328732905"
+    },
+    {
+      "code": "MX",
+      "id": "gid://shopify/MarketRegionCountry/3736328995049"
+    },
+    {
+      "code": "MY",
+      "id": "gid://shopify/MarketRegionCountry/3736328765673"
+    },
+    {
+      "code": "MZ",
+      "id": "gid://shopify/MarketRegionCountry/3736329224425"
+    },
+    {
+      "code": "NA",
+      "id": "gid://shopify/MarketRegionCountry/3736329289961"
+    },
+    {
+      "code": "NC",
+      "id": "gid://shopify/MarketRegionCountry/3736329388265"
+    },
+    {
+      "code": "NE",
+      "id": "gid://shopify/MarketRegionCountry/3736329486569"
+    },
+    {
+      "code": "NF",
+      "id": "gid://shopify/MarketRegionCountry/3736329584873"
+    },
+    {
+      "code": "NG",
+      "id": "gid://shopify/MarketRegionCountry/3736329519337"
+    },
+    {
+      "code": "NI",
+      "id": "gid://shopify/MarketRegionCountry/3736329453801"
+    },
+    {
+      "code": "NO",
+      "id": "gid://shopify/MarketRegionCountry/3735500095721"
+    },
+    {
+      "code": "NP",
+      "id": "gid://shopify/MarketRegionCountry/3736329355497"
+    },
+    {
+      "code": "NR",
+      "id": "gid://shopify/MarketRegionCountry/3736329322729"
+    },
+    {
+      "code": "NU",
+      "id": "gid://shopify/MarketRegionCountry/3736329552105"
+    },
+    {
+      "code": "NZ",
+      "id": "gid://shopify/MarketRegionCountry/3736329421033"
+    },
+    {
+      "code": "OM",
+      "id": "gid://shopify/MarketRegionCountry/3736329650409"
+    },
+    {
+      "code": "PA",
+      "id": "gid://shopify/MarketRegionCountry/3736329748713"
+    },
+    {
+      "code": "PE",
+      "id": "gid://shopify/MarketRegionCountry/3736329847017"
+    },
+    {
+      "code": "PF",
+      "id": "gid://shopify/MarketRegionCountry/3736327323881"
+    },
+    {
+      "code": "PG",
+      "id": "gid://shopify/MarketRegionCountry/3736329781481"
+    },
+    {
+      "code": "PH",
+      "id": "gid://shopify/MarketRegionCountry/3736329879785"
+    },
+    {
+      "code": "PK",
+      "id": "gid://shopify/MarketRegionCountry/3736329683177"
+    },
+    {
+      "code": "PM",
+      "id": "gid://shopify/MarketRegionCountry/3736330273001"
+    },
+    {
+      "code": "PN",
+      "id": "gid://shopify/MarketRegionCountry/3736329912553"
+    },
+    {
+      "code": "PS",
+      "id": "gid://shopify/MarketRegionCountry/3736329715945"
+    },
+    {
+      "code": "PY",
+      "id": "gid://shopify/MarketRegionCountry/3736329814249"
+    },
+    {
+      "code": "QA",
+      "id": "gid://shopify/MarketRegionCountry/3736329945321"
+    },
+    {
+      "code": "RE",
+      "id": "gid://shopify/MarketRegionCountry/3736330010857"
+    },
+    {
+      "code": "RS",
+      "id": "gid://shopify/MarketRegionCountry/3736330469609"
+    },
+    {
+      "code": "RU",
+      "id": "gid://shopify/MarketRegionCountry/3736330043625"
+    },
+    {
+      "code": "RW",
+      "id": "gid://shopify/MarketRegionCountry/3736330076393"
+    },
+    {
+      "code": "SA",
+      "id": "gid://shopify/MarketRegionCountry/3736330404073"
+    },
+    {
+      "code": "SB",
+      "id": "gid://shopify/MarketRegionCountry/3736330600681"
+    },
+    {
+      "code": "SC",
+      "id": "gid://shopify/MarketRegionCountry/3736330502377"
+    },
+    {
+      "code": "SD",
+      "id": "gid://shopify/MarketRegionCountry/3736330862825"
+    },
+    {
+      "code": "SH",
+      "id": "gid://shopify/MarketRegionCountry/3736330141929"
+    },
+    {
+      "code": "SJ",
+      "id": "gid://shopify/MarketRegionCountry/3736330928361"
+    },
+    {
+      "code": "SL",
+      "id": "gid://shopify/MarketRegionCountry/3736330535145"
+    },
+    {
+      "code": "SM",
+      "id": "gid://shopify/MarketRegionCountry/3736330338537"
+    },
+    {
+      "code": "SN",
+      "id": "gid://shopify/MarketRegionCountry/3736330436841"
+    },
+    {
+      "code": "SO",
+      "id": "gid://shopify/MarketRegionCountry/3736330633449"
+    },
+    {
+      "code": "SR",
+      "id": "gid://shopify/MarketRegionCountry/3736330895593"
+    },
+    {
+      "code": "SS",
+      "id": "gid://shopify/MarketRegionCountry/3736330764521"
+    },
+    {
+      "code": "ST",
+      "id": "gid://shopify/MarketRegionCountry/3736330371305"
+    },
+    {
+      "code": "SV",
+      "id": "gid://shopify/MarketRegionCountry/3736327028969"
+    },
+    {
+      "code": "SX",
+      "id": "gid://shopify/MarketRegionCountry/3736330567913"
+    },
+    {
+      "code": "SZ",
+      "id": "gid://shopify/MarketRegionCountry/3736327127273"
+    },
+    {
+      "code": "TA",
+      "id": "gid://shopify/MarketRegionCountry/3736331256041"
+    },
+    {
+      "code": "TC",
+      "id": "gid://shopify/MarketRegionCountry/3736331387113"
+    },
+    {
+      "code": "TD",
+      "id": "gid://shopify/MarketRegionCountry/3736326439145"
+    },
+    {
+      "code": "TF",
+      "id": "gid://shopify/MarketRegionCountry/3736327356649"
+    },
+    {
+      "code": "TG",
+      "id": "gid://shopify/MarketRegionCountry/3736331124969"
+    },
+    {
+      "code": "TH",
+      "id": "gid://shopify/MarketRegionCountry/3736331059433"
+    },
+    {
+      "code": "TJ",
+      "id": "gid://shopify/MarketRegionCountry/3736330993897"
+    },
+    {
+      "code": "TK",
+      "id": "gid://shopify/MarketRegionCountry/3736331157737"
+    },
+    {
+      "code": "TL",
+      "id": "gid://shopify/MarketRegionCountry/3736331092201"
+    },
+    {
+      "code": "TM",
+      "id": "gid://shopify/MarketRegionCountry/3736331354345"
+    },
+    {
+      "code": "TN",
+      "id": "gid://shopify/MarketRegionCountry/3736331288809"
+    },
+    {
+      "code": "TO",
+      "id": "gid://shopify/MarketRegionCountry/3736331190505"
+    },
+    {
+      "code": "TR",
+      "id": "gid://shopify/MarketRegionCountry/3736331321577"
+    },
+    {
+      "code": "TT",
+      "id": "gid://shopify/MarketRegionCountry/3736331223273"
+    },
+    {
+      "code": "TV",
+      "id": "gid://shopify/MarketRegionCountry/3736331419881"
+    },
+    {
+      "code": "TW",
+      "id": "gid://shopify/MarketRegionCountry/3736330961129"
+    },
+    {
+      "code": "TZ",
+      "id": "gid://shopify/MarketRegionCountry/3736331026665"
+    },
+    {
+      "code": "UA",
+      "id": "gid://shopify/MarketRegionCountry/3736324800745"
+    },
+    {
+      "code": "UG",
+      "id": "gid://shopify/MarketRegionCountry/3736331452649"
+    },
+    {
+      "code": "UM",
+      "id": "gid://shopify/MarketRegionCountry/3736324866281"
+    },
+    {
+      "code": "UY",
+      "id": "gid://shopify/MarketRegionCountry/3736324899049"
+    },
+    {
+      "code": "UZ",
+      "id": "gid://shopify/MarketRegionCountry/3736324931817"
+    },
+    {
+      "code": "VA",
+      "id": "gid://shopify/MarketRegionCountry/3736327848169"
+    },
+    {
+      "code": "VC",
+      "id": "gid://shopify/MarketRegionCountry/3736330830057"
+    },
+    {
+      "code": "VE",
+      "id": "gid://shopify/MarketRegionCountry/3736324997353"
+    },
+    {
+      "code": "VG",
+      "id": "gid://shopify/MarketRegionCountry/3736325062889"
+    },
+    {
+      "code": "VN",
+      "id": "gid://shopify/MarketRegionCountry/3736325030121"
+    },
+    {
+      "code": "VU",
+      "id": "gid://shopify/MarketRegionCountry/3736324964585"
+    },
+    {
+      "code": "WF",
+      "id": "gid://shopify/MarketRegionCountry/3736325095657"
+    },
+    {
+      "code": "WS",
+      "id": "gid://shopify/MarketRegionCountry/3736330305769"
+    },
+    {
+      "code": "XK",
+      "id": "gid://shopify/MarketRegionCountry/3736328372457"
+    },
+    {
+      "code": "YE",
+      "id": "gid://shopify/MarketRegionCountry/3736325161193"
+    },
+    {
+      "code": "YT",
+      "id": "gid://shopify/MarketRegionCountry/3736328962281"
+    },
+    {
+      "code": "ZA",
+      "id": "gid://shopify/MarketRegionCountry/3736330666217"
+    },
+    {
+      "code": "ZM",
+      "id": "gid://shopify/MarketRegionCountry/3736325193961"
+    },
+    {
+      "code": "ZW",
+      "id": "gid://shopify/MarketRegionCountry/3736325226729"
+    }
+  ]
+}

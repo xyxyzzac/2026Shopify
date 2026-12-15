@@ -1,0 +1,64 @@
+{
+  "at": "2026-11-16T05:01:55.418Z",
+  "theme": "190232166633",
+  "apply": true,
+  "files": [
+    {
+      "key": "snippets/hdt_currency.liquid",
+      "beforeBytes": 4811,
+      "beforeLines": 69,
+      "afterBytes": 4377,
+      "afterLines": 60
+    },
+    {
+      "key": "snippets/popover-currencies.liquid",
+      "beforeBytes": 5795,
+      "beforeLines": 79,
+      "afterBytes": 6315,
+      "afterLines": 82
+    }
+  ],
+  "readback": [
+    {
+      "label": "hdt_currency 含 popover-languages",
+      "pass": false
+    },
+    {
+      "label": "hdt_currency 含 popover-currency",
+      "pass": true
+    },
+    {
+      "label": "hdt_currency 无 popover-countries",
+      "pass": false
+    },
+    {
+      "label": "hdt_currency 无 ?country=",
+      "pass": true
+    },
+    {
+      "label": "popover 含 language_code 字段",
+      "pass": false
+    },
+    {
+      "label": "popover 含 currency_code 字段",
+      "pass": false
+    },
+    {
+      "label": "popover 用 available_languages 动态",
+      "pass": false
+    },
+    {
+      "label": "popover 无 ?country=",
+      "pass": false
+    },
+    {
+      "label": "popover 无 popover-countries",
+      "pass": false
+    },
+    {
+      "label": "else 分支保留（currency_type==\"2\"）",
+      "pass": true
+    }
+  ],
+  "allPass": false
+}

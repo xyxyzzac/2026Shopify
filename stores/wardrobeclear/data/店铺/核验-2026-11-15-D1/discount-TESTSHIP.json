@@ -1,0 +1,57 @@
+{
+  "code": "TESTSHIP",
+  "discount_status": 302,
+  "discount_location": "https://wardrobeclear.com/cart",
+  "before": {
+    "total_price": 0,
+    "currency": "USD",
+    "keys": [
+      "token",
+      "note",
+      "attributes",
+      "original_total_price",
+      "total_price",
+      "total_discount",
+      "total_weight",
+      "item_count",
+      "items",
+      "requires_shipping",
+      "currency",
+      "items_subtotal_price",
+      "cart_level_discount_applications",
+      "discount_codes"
+    ]
+  },
+  "after": {
+    "total_price": 0,
+    "currency": "USD",
+    "keys": [
+      "token",
+      "note",
+      "attributes",
+      "original_total_price",
+      "total_price",
+      "total_discount",
+      "total_weight",
+      "item_count",
+      "items",
+      "requires_shipping",
+      "currency",
+      "items_subtotal_price",
+      "cart_level_discount_applications",
+      "discount_codes"
+    ],
+    "discount_codes": [
+      {
+        "code": "CT1FXZS2Y90X",
+        "applicable": true
+      },
+      {
+        "code": "TESTSHIP",
+        "applicable": false
+      }
+    ],
+    "cart_level_discount_applications": []
+  },
+  "discount_body_snippet": ""
+}

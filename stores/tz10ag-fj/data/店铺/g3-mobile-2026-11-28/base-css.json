@@ -1,0 +1,26 @@
+{
+ "before": {
+  "size": 132110,
+  "checksum": "ec8477801cb953cf27731360a564d244",
+  "chars": 131952
+ },
+ "note": "already present, replacing",
+ "afterChars": 131952,
+ "mediaCount": 65,
+ "maxw100": 13,
+ "upsert": {
+  "upsertedThemeFiles": [
+   {
+    "filename": "assets/base.css",
+    "size": "132110"
+   }
+  ],
+  "userErrors": []
+ },
+ "readback": {
+  "size": 132110,
+  "checksum": "ec8477801cb953cf27731360a564d244",
+  "hasMark": true,
+  "hasBody16": true
+ }
+}

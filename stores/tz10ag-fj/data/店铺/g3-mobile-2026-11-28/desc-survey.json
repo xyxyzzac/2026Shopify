@@ -1,0 +1,127 @@
+{
+ "diy-led-pixel-curtain-lights": {
+  "id": "gid://shopify/Product/15521516126296",
+  "title": "DIY LED Pixel Curtain Lights – App-Controlled Animated Christmas Display Screen",
+  "suffix": "1to1-curtain",
+  "chars": 9955,
+  "styleTags": 0,
+  "ids": [],
+  "classes": [],
+  "medias": [],
+  "fontSizes": [
+   "font-size:12px",
+   "font-size:13px",
+   "font-size:14px",
+   "font-size:18px",
+   "font-size:25px",
+   "font-size:30px"
+  ],
+  "h2": 5,
+  "tables": 0
+ },
+ "glowlume-lights": {
+  "id": "gid://shopify/Product/15521514160216",
+  "title": "Glomyx™ — Christmas Tree LED Lights",
+  "suffix": "1to1-glow",
+  "chars": 5908,
+  "styleTags": 0,
+  "ids": [],
+  "classes": [],
+  "medias": [],
+  "fontSizes": [
+   "font-size:12px",
+   "font-size:13px",
+   "font-size:15px",
+   "font-size:19px",
+   "font-size:20px",
+   "font-size:22px",
+   "font-size:26px",
+   "font-size:27px"
+  ],
+  "h2": 3,
+  "tables": 0
+ },
+ "christmas": {
+  "id": "gid://shopify/Product/15521513701464",
+  "title": "Custom LED Car Display",
+  "suffix": "1to1-xmas",
+  "chars": 5177,
+  "styleTags": 0,
+  "ids": [],
+  "classes": [],
+  "medias": [],
+  "fontSizes": [
+   "font-size:12px",
+   "font-size:13px",
+   "font-size:16px",
+   "font-size:17px",
+   "font-size:19px",
+   "font-size:21px",
+   "font-size:26px"
+  ],
+  "h2": 3,
+  "tables": 0
+ },
+ "brightmas-smart-balcony-lights": {
+  "id": "gid://shopify/Product/15521516421208",
+  "title": "Glomyx™ Smart Balcony Lights",
+  "suffix": "1to1",
+  "chars": 16120,
+  "styleTags": 1,
+  "ids": [
+   "festive-balcony"
+  ],
+  "classes": [
+   "fb-benefit",
+   "fb-benefits",
+   "fb-body",
+   "fb-caption",
+   "fb-card",
+   "fb-cards",
+   "fb-clear",
+   "fb-clear-copy",
+   "fb-copy",
+   "fb-dot",
+   "fb-faq",
+   "fb-faq-col",
+   "fb-faq-cols",
+   "fb-feature",
+   "fb-features",
+   "fb-head",
+   "fb-icon",
+   "fb-mood",
+   "fb-note",
+   "fb-photo",
+   "fb-pill",
+   "fb-proof",
+   "fb-proof-head",
+   "fb-q",
+   "fb-shop",
+   "fb-social",
+   "fb-split",
+   "fb-sub",
+   "fb-support",
+   "fb-tag"
+  ],
+  "medias": [
+   "@media(max-width:760px)"
+  ],
+  "fontSizes": [
+   "font-size:10px",
+   "font-size:11px",
+   "font-size:12px",
+   "font-size:13px",
+   "font-size:14px",
+   "font-size:16px",
+   "font-size:17px",
+   "font-size:18px",
+   "font-size:19px",
+   "font-size:20px",
+   "font-size:22px",
+   "font-size:24px",
+   "font-size:26px"
+  ],
+  "h2": 5,
+  "tables": 0
+ }
+}

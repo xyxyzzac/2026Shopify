@@ -1,0 +1,69 @@
+{
+ "glomyx": {
+  "time": [],
+  "timeInGroup": [
+   "ent\": \"<p>If you have any questions or require further assistance, please contact us:</p><p>Mon – Fri : 09:00 AM-18:00 PM<br/>Weekend : 09:00 AM-17:00 PM</p><p>Email Us：support@glomyx.com</p>\", \"adding_border"
+  ],
+  "klarnaFooter": [],
+  "klarnaGroup": [
+   "rline;\\\">Terms of Service</a>\", \"svg\": \"visa,master,maestro,jcb,american_express,diners_club,discover,klarna\", \"height\": 30, \"width-image_list\": 200, \"enable_follow_on_shop\": false, "
+  ],
+  "klarnaBlock": [],
+  "sizes": {
+   "blocks/_payment_icons.liquid": 1653,
+   "sections/footer-group.json": 4102,
+   "sections/footer.liquid": 33865,
+   "sections/main-product.liquid": 10628
+  },
+  "home": {
+   "status": 200,
+   "bytes": 216117,
+   "emailInputs": 5,
+   "newsletterText": 42,
+   "subscribeText": 3,
+   "emailSamples": [
+    "<input id=\"NewsletterEmail-avnhzcmu4mmuvegpnmaigenblockf849b00wpqbqk\" class=\"ai-newsletter-avnhzcmu4mmuvegpnmaigenblockf849b00wpqbqk__input\" type=\"email\" name=\"",
+    "<input type=\"email\" name=\"contact[email]\" placeholder=\"Enter email address\" value=\"\" class=\" hdt-newsletter__email hdt-flex hdt-align-center hdt-input\" required",
+    "<input class=\"hdt-input\" type=\"email\" name=\"email\" id=\"RecoverEmail-recover-customer-password-modal-0\" autocomplete=\"email\" autocorrect=\"off\" autocapitalize=\"of",
+    "<input class=\"hdt-input\" type=\"email\" name=\"customer[email]\" id=\"CustomerEmail-customer-login-modal-0\" autocomplete=\"email\" autocorrect=\"off\" autocapitalize=\"of"
+   ]
+  }
+ },
+ "wc": {
+  "time": [],
+  "timeInGroup": [
+   "ent\": \"<p>If you have any questions or require further assistance, please contact us:</p><p>Mon – Fri : 09:00 AM-18:00 PM<br/>Weekend : 09:00 AM-17:00 PM</p><p>Email Us：support@wardrobeclear.com</p>\", \"adding"
+  ],
+  "klarnaFooter": [],
+  "klarnaGroup": [
+   "nal Trade Co., Limited</span>\", \"svg\": \"visa,master,maestro,jcb,american_express,diners_club,discover,klarna\", \"height\": 30, \"width-image_list\": 200, \"enable_follow_on_shop\": false, "
+  ],
+  "klarnaBlock": [],
+  "sizes": {
+   "blocks/_payment_icons.liquid": 1653,
+   "sections/footer-group.json": 3966,
+   "sections/footer.liquid": 33221,
+   "sections/main-product.liquid": 10060
+  },
+  "home": {
+   "status": 200,
+   "bytes": 231106,
+   "emailInputs": 4,
+   "newsletterText": 18,
+   "subscribeText": 1,
+   "emailSamples": [
+    "<input type=\"email\" name=\"contact[email]\" placeholder=\"Enter email address\" value=\"\" class=\" hdt-newsletter__email hdt-flex hdt-align-center hdt-input\" required",
+    "<input class=\"hdt-input\" type=\"email\" name=\"email\" id=\"RecoverEmail-recover-customer-password-modal-0\" autocomplete=\"email\" autocorrect=\"off\" autocapitalize=\"of",
+    "<input class=\"hdt-input\" type=\"email\" name=\"customer[email]\" id=\"CustomerEmail-customer-login-modal-0\" autocomplete=\"email\" autocorrect=\"off\" autocapitalize=\"of",
+    "<input class=\"hdt-input\" type=\"email\" name=\"customer[email]\" id=\"CustomerEmail-create-create-customer-modal-0\" spellcheck=\"false\" autocapitalize=\"off\" autocompl"
+   ]
+  }
+ },
+ "bundleDecimals": {
+  "blockChars": 6481,
+  "dotEuro": [],
+  "commaEuro": [],
+  "dotCount": 0,
+  "commaCount": 0
+ }
+}

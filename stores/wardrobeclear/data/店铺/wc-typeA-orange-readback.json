@@ -1,0 +1,26 @@
+{
+ "store": "WC",
+ "themeId": 190777721065,
+ "baseCopy": 190777622761,
+ "role": "UNPUBLISHED",
+ "size": 13310,
+ "chars": 18263,
+ "accentColors": {
+  "#C2410C": 12
+ },
+ "salePrices": {
+  "#C2410C": 12
+ },
+ "color_focus": "#9A3412",
+ "db1215Hits": 3,
+ "free_shipping_amount": 30,
+ "diffVsBase": {
+  "baseAssets": 458,
+  "newAssets": 458,
+  "missing": [],
+  "different": [
+   "config/settings_data.json"
+  ],
+  "onlyInNew": []
+ }
+}

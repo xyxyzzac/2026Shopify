@@ -1,0 +1,116 @@
+1: Terms of service
+2: – wardrobeclear
+3: Hassle-free returns within 30 days
+4: Enjoy Free Express Shipping on orders over $30
+5: US
+6: USD
+7: Home
+8: All Products
+9: 0
+10: 0
+11: Wishlist
+12: Search
+13: Need help? Email: support@wardrobeclear.com
+14: Login
+15: US
+16: USD
+17: Mix and Match
+18: Home
+19: Terms of service
+20: Terms of service
+21: WardrobeClear is a brand operated by Winway International Trade Co., Limited. In this policy, "we", "us" and "our" refer to WardrobeClear as operated by Winway International Trade Co., Limited. This policy applies to all orders placed on this website.
+22: These Terms and Conditions govern your access to this website and every order you place with us. By using this website or placing an order, you accept these Terms. If you do not agree with any part of them, please do not use the website or place an order.
+23: Contents
+24: 1. About These Terms
+25: 2. Contract and Order Acceptance
+26: 3. Pricing and Payment
+27: 4. Delivery
+28: 5. Returns and Refunds
+29: 6. Intellectual Property
+30: 7. Limitation of Liability
+31: 8. Indemnification
+32: 9. Governing Law
+33: 10. Changes to These Terms
+34: 11. Contact Information
+35: 1. About These Terms
+36: These Terms and Conditions ("Terms") apply to your use of this website and to all orders placed through it. They form a legal agreement between you and us. Please read them carefully before placing an order.
+37: 2. Contract and Order Acceptance
+38: Orders placed through this website are offers to purchase. A contract is formed only when we send you an order confirmation email (or dispatch your order, if earlier). We may refuse or cancel an order before dispatch — for example where the product is unavailable, the price or description contains an error, or our payment or fraud checks raise concerns. If we cancel an order after payment has been taken, we will refund the amount paid in full.
+39: 3. Pricing and Payment
+40: All prices on this website are shown in US dollars (USD) and include applicable duties and taxes unless stated otherwise. The total price, including shipping, is displayed at checkout before you pay. We may change prices at any time, but changes do not affect orders we have already confirmed.
+41: Payment is processed by our payment providers. By placing an order, you authorise us to charge your selected payment method for the total amount. The payment methods available to you are shown at checkout.
+42: 4. Delivery
+43: Orders are processed within 3 business days. Delivery times, shipping rates, destinations, tracking and duties are set out in our Shipping Policy .
+44: 5. Returns and Refunds
+45: You may return eligible items within 30 days of delivery for a refund. Eligibility, return shipping, refund timing and exceptions are set out in our Return & Refund Policy . This does not affect your statutory rights.
+46: 6. Intellectual Property
+47: All content on this website is owned by us or used under licence and is protected by copyright, trademark and other intellectual property laws. You may not use our trademarks or content without our prior written permission. For full details, see our Intellectual Property Rights Policy .
+48: 7. Limitation of Liability
+49: To the maximum extent permitted by law, we shall not be liable for any direct, indirect, incidental, consequential or punitive damages arising out of or in connection with your use of our website or the purchase of products from us, including loss of profits, data or other intangible losses. Nothing in these Terms limits any liability that cannot be limited under applicable law, or any statutory rights you have as a consumer.
+50: 8. Indemnification
+51: You agree to indemnify, defend and hold harmless WardrobeClear, Winway International Trade Co., Limited, their affiliates and their respective officers, directors, employees and agents from any claims, liabilities, damages, costs and expenses, including reasonable legal fees, arising from your use of this website or your breach of these Terms.
+52: 9. Governing Law
+53: These Terms and any dispute or claim arising out of or in connection with them are governed by the laws of the Hong Kong Special Administrative Region. Nothing in this section affects any mandatory consumer protection rights available to you under the law of your country of residence.
+54: 10. Changes to These Terms
+55: We reserve the right to amend or update these Terms at any time. Any changes will be published on this page and apply to orders placed after publication. We recommend reviewing these Terms regularly.
+56: 11. Contact Information
+57: If you have any questions about these Terms, email support@wardrobeclear.com . We reply within 1 business day on weekdays.
+58: Company Information
+59: Winway International Trade Co., Limited
+60: Unit 903E, 9/F., Cameron Commercial Centre, 458-468 Hennessy Road, Causeway Bay, Hong Kong
+61: If you have any questions or require further assistance, please contact us:
+62: Mon – Fri : 09:00 AM-18:00 PM
+63: Weekend : 09:00 AM-17:00 PM
+64: Email Us：support@wardrobeclear.com
+65: Get direction
+66: HELP
+67: About Us
+68: Terms of Service
+69: Contact Us
+70: Return Policy
+71: Shipping Policy
+72: Privacy Policy
+73: Intellectual Property Rights
+74: Sign Up for Email
+75: Sign up to get first dibs on new arrivals, sales, exclusive content, events and more!
+76: Subscribe
+77: © 2026 WardrobeClear. All rights reserved. Powered by Shopify. Winway International Trade Co., Limited
+78: Terms of service
+79: Skip to content
+80: Shopping cart
+81: Your cart is empty
+82: You may check out all the available products and buy some in the shop
+83: Return to shop
+84: Shop
+85: 0
+86: Wishlist
+87: 0
+88: Cart
+89: Account
+90: Search
+91: Compare Products
+92: Compare
+93: Clear All
+94: Choosing a selection results in a full page refresh.
+95: Opens in a new tab.
+96: Opens external website.
+97: Opens external website in a new window.
+98: Search our site
+99: Reset your password
+100: We will send you an email to reset your password
+101: Email *
+102: Cancel
+103: Reset password
+104: Log in
+105: Email *
+106: Password *
+107: Forgot your password?
+108: Log in
+109: New customer? Create your account
+110: Register
+111: First name
+112: Last name
+113: Email *
+114: Password *
+115: Register
+116: Already have an account? Log in here

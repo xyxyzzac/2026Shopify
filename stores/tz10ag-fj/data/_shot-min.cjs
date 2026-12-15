@@ -1,0 +1,22 @@
+﻿const fs=require("fs");
+(async()=>{
+const list=await (await fetch("http://127.0.0.1:9222/json/list")).json();
+const tabs=list.filter(t=>t.type==="page"&&/glomyx\.com\/products\/brightmas/.test(t.url));
+console.log("tabs",tabs.length, tabs.map(t=>t.url.slice(0,60)));
+const tab=tabs[0];
+const ws=new WebSocket(tab.webSocketDebuggerUrl);
+let id=0; const pend=new Map();
+ws.onmessage=e=>{const m=JSON.parse(e.data); if(m.id&&pend.has(m.id)){const p=pend.get(m.id);pend.delete(m.id);m.error?p.rej(new Error(JSON.stringify(m.error))):p.res(m.result);}};
+const send=(method,params={})=>new Promise((res,rej)=>{const i=++id;pend.set(i,{res,rej});ws.send(JSON.stringify({id:i,method,params}));});
+const t0=Date.now();
+await new Promise((res,rej)=>{ws.onopen=res;ws.onerror=()=>rej(new Error("ws fail"));setTimeout(()=>rej(new Error("open timeout")),8000);});
+console.log("open ms",Date.now()-t0);
+const timers=[];
+const race=(p,ms,label)=>Promise.race([p,new Promise((_,rej)=>timers.push(setTimeout(()=>rej(new Error("timeout "+label)),ms)))]);
+const url=await race(send("Runtime.evaluate",{expression:"location.href+' | ready='+document.readyState",returnByValue:true}),8000,"eval");
+console.log("URL", url.result.value);
+const shot=await race(send("Page.captureScreenshot",{format:"png"}),15000,"shot");
+fs.writeFileSync("stores/tz10ag-fj/素材/验收/2026-11-28-pdp-1to1/brightmas-live-window.png",Buffer.from(shot.data,"base64"));
+console.log("saved",fs.statSync("stores/tz10ag-fj/素材/验收/2026-11-28-pdp-1to1/brightmas-live-window.png").size);
+ws.close(); process.exit(0);
+})().catch(e=>{console.error("ERR",e.message);process.exit(1);});

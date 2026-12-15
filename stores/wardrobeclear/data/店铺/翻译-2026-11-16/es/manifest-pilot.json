@@ -1,0 +1,33 @@
+{
+  "locale": "es",
+  "note": "试点范围：3 商品(title/meta) + 1 集合(title) + 4 菜单(title) + 8 页面(title)，正文见 *.html",
+  "items": [
+    { "resourceId": "gid://shopify/Product/15454999314665", "key": "title", "value": "Suéter de punto con cuello polo de pana para pareja, estilo otoño-invierno, interior afelpado, abrigo de lana tipo corderoy, manga larga, ropa vintage streetwear para vacaciones" },
+    { "resourceId": "gid://shopify/Product/15454999314665", "key": "meta_description", "value": "Suéter de pana con cuello polo para pareja, estilo otoño-invierno, interior afelpado y cálido, manga larga, ropa vintage streetwear para vacaciones." },
+    { "resourceId": "gid://shopify/Product/15454998298857", "key": "title", "value": "Sudadera con capucha de mezcla de algodón para hombre, manga larga, corte regular" },
+    { "resourceId": "gid://shopify/Product/15454998298857", "key": "meta_description", "value": "Sudadera con capucha de mezcla de algodón para hombre, manga larga y corte regular. Cómoda para el día a día." },
+    { "resourceId": "gid://shopify/Product/15454997807337", "key": "title", "value": "Camisetas de algodón oversize unisex vintage de gramaje alto" },
+    { "resourceId": "gid://shopify/Product/15454997807337", "key": "meta_description", "value": "Camisetas oversize unisex de estilo vintage, algodón de gramaje alto, corte holgado y tacto suave para el día a día." },
+
+    { "resourceId": "gid://shopify/Collection/514139914473", "key": "title", "value": "Ropa" },
+
+    { "resourceId": "gid://shopify/Menu/295878623465", "key": "title", "value": "Menú principal" },
+    { "resourceId": "gid://shopify/Menu/295878656233", "key": "title", "value": "Menú del pie de página" },
+    { "resourceId": "gid://shopify/Menu/295878689001", "key": "title", "value": "Menú de la cuenta de cliente" },
+    { "resourceId": "gid://shopify/Menu/302467055849", "key": "title", "value": "Ayuda" },
+
+    { "resourceId": "gid://shopify/Page/166767689961", "key": "title", "value": "Sobre nosotros" },
+    { "resourceId": "gid://shopify/Page/167011516649", "key": "title", "value": "Términos del servicio" },
+    { "resourceId": "gid://shopify/Page/167011713257", "key": "title", "value": "Política de devoluciones" },
+    { "resourceId": "gid://shopify/Page/167011746025", "key": "title", "value": "Política de envíos" },
+    { "resourceId": "gid://shopify/Page/167011877097", "key": "title", "value": "Política de privacidad" },
+    { "resourceId": "gid://shopify/Page/167103627497", "key": "title", "value": "Tus opciones de privacidad" },
+    { "resourceId": "gid://shopify/Page/167254360297", "key": "title", "value": "Derechos de propiedad intelectual" },
+    { "resourceId": "gid://shopify/Page/167254819049", "key": "title", "value": "Contacto" }
+  ],
+  "bodies": [
+    { "resourceId": "gid://shopify/Product/15454997807337", "key": "body_html", "file": "body-15454997807337.html" },
+    { "resourceId": "gid://shopify/Page/166767689961", "key": "body_html", "file": "body-166767689961.html" },
+    { "resourceId": "gid://shopify/Page/167254819049", "key": "body_html", "file": "body-167254819049.html" }
+  ]
+}

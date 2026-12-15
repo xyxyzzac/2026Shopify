@@ -1,0 +1,44 @@
+{
+  "generatedAt": "2026-11-29T16:14:54.490Z",
+  "mode": "dry",
+  "file": "templates/product.1to1-cam.json",
+  "roundTripIdentical": true,
+  "before": {
+    "chars": 18663,
+    "apiSize": "18665",
+    "sha1_16": "769f12c99d8e3947",
+    "order": [
+      "main-product",
+      "desc",
+      "sidebar"
+    ]
+  },
+  "after": {
+    "chars": 22382,
+    "sha1_16": "2e02a6967c68c7fa",
+    "deltaChars": 3719,
+    "order": [
+      "main-product",
+      "desc",
+      "sidebar",
+      "gmx-reviews"
+    ]
+  },
+  "section": {
+    "id": "gmx-reviews",
+    "type": "custom-liquid",
+    "disabled": true
+  },
+  "checks": {
+    "titleHits": 1,
+    "starGroups": 1,
+    "filters": 3,
+    "writeReview": 1,
+    "cards": 0,
+    "buvoraqHits": 0,
+    "liquidBraces": 0,
+    "avgScore": true
+  },
+  "otherSectionsSame": true,
+  "liquidChars": 3200
+}

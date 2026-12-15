@@ -1,0 +1,32 @@
+{
+ "before": {
+  "chars": 5487,
+  "secure": 1,
+  "returns": 1,
+  "shipping": 2,
+  "chat": 1,
+  "cards": 4
+ },
+ "after": {
+  "chars": 5162,
+  "secure": 0,
+  "returns": 0,
+  "shipping": 2,
+  "chat": 1
+ },
+ "removedCards": 2,
+ "userErrors": [],
+ "readback": {
+  "chars": 5162,
+  "secure": 0,
+  "returns": 0,
+  "shipping": 2,
+  "chat": 1,
+  "emma": 1,
+  "lucas": 1,
+  "policies": 1,
+  "refund": 1,
+  "mailto": 2,
+  "buvoraq": 0
+ }
+}

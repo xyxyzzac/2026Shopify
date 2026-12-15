@@ -1,0 +1,19 @@
+{
+  "oldLen": 1103,
+  "newLen": 1101,
+  "upsert": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/product.1to1-motor.json",
+        "size": "20772"
+      }
+    ],
+    "userErrors": []
+  },
+  "readback": {
+    "size": 20772,
+    "checksum": "3b1e976eedad1de8c5fc1184c9500a72",
+    "vpLen": 1101,
+    "hasOrange": true
+  }
+}

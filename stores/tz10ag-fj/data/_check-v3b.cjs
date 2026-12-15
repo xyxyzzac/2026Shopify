@@ -1,0 +1,12 @@
+﻿const fs=require("fs");
+const j=JSON.parse(fs.readFileSync("stores/tz10ag-fj/data/theme-1to1/product.1to1.v3.json","utf8"));
+const g=j.sections["main-product"].blocks["group_product_rjwCiM"];
+console.log("group type:",g.type,"order:",(g.block_order||[]).join(","));
+console.log("group children:",Object.keys(g.blocks||{}).join(","));
+const pl=g.blocks["custom_liquid_priceLine"];
+console.log("priceLine bytes:", pl?Buffer.byteLength(JSON.stringify(pl)):0);
+const raw=pl?pl.settings.custom_liquid:"";
+console.log("priceLine content len:",raw.length);
+console.log(raw.slice(0,700));
+console.log("---tail---");
+console.log(raw.slice(-500));

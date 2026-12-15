@@ -1,0 +1,82 @@
+{%- assign flag_currency = true -%}
+{%- if settings.currency_type == "1" -%}
+  {%- assign cur_seen = '' -%}
+  {%- for c in localization.available_countries -%}
+    {%- assign cc = c.currency.iso_code -%}
+    {%- unless cur_seen contains cc -%}{%- assign cur_seen = cur_seen | append: cc | append: ',' -%}{%- endunless -%}
+  {%- endfor -%}
+  <hdt-popover class="hdt-popover-currencies hdt-popover hdt-dropdown hdt-hidden hdt-text-start hdt-current-scrollbar hdt-flag-size-sm" id="popover-languages" placement="bottom" color-scheme="{{ settings.color_scheme_dialog }}" config='{ "closeRichlistSelect": true }'>
+    <style>
+      .hdt-fixed-localization{min-width:208px;padding:8px 0}
+      .hdt-fixed-localization a,.hdt-fixed-localization button{display:flex;align-items:center;gap:8px;padding:8px 16px;font-size:13px;line-height:1.4;color:inherit;text-decoration:none;white-space:nowrap;background:transparent;border:0;width:100%;text-align:start;cursor:pointer}
+      .hdt-fixed-localization a:hover,.hdt-fixed-localization button:hover{background:rgb(var(--color-foreground) / .06)}
+      .hdt-fixed-localization a[aria-current="true"],.hdt-fixed-localization button[aria-current="true"]{font-weight:600}
+      .hdt-fixed-localization a img{width:18px;height:auto;flex:none}
+      .hdt-fixed-localization--currency{min-width:184px}
+      @media (max-width:767px){.hdt-fixed-localization{min-width:200px}.hdt-fixed-localization a,.hdt-fixed-localization button{padding:10px 16px;font-size:13px}}
+    </style>
+    <form method="post" action="/localization" accept-charset="UTF-8">
+      <input type="hidden" name="form_type" value="localization">
+      <input type="hidden" name="utf8" value="✓">
+      <input type="hidden" name="_method" value="put">
+      <input type="hidden" name="return_to" value="{{ request.path }}">
+      <input type="hidden" name="country_code" value="{{ localization.country.iso_code }}">
+      <input type="hidden" name="currency_code" value="{{ cart.currency.iso_code }}">
+      <div class="hdt-fixed-localization" role="listbox" aria-label="Language">
+        {%- for language in localization.available_languages -%}
+          <button type="submit" name="language_code" value="{{ language.iso_code }}" role="option" aria-current="{% if language.iso_code == localization.language.iso_code %}true{% else %}false{% endif %}">
+            <span>{{ language.endonym_name | default: language.iso_code }} ({{ language.iso_code | upcase }})</span>
+          </button>
+        {%- endfor -%}
+      </div>
+    </form>
+  </hdt-popover>
+
+  <hdt-popover class="hdt-popover-currency hdt-popover hdt-dropdown hdt-hidden hdt-text-start hdt-current-scrollbar" id="popover-currency" placement="bottom" color-scheme="{{ settings.color_scheme_dialog }}" config='{ "closeRichlistSelect": true }'>
+    <form method="post" action="/localization" accept-charset="UTF-8">
+      <input type="hidden" name="form_type" value="localization">
+      <input type="hidden" name="utf8" value="✓">
+      <input type="hidden" name="_method" value="put">
+      <input type="hidden" name="return_to" value="{{ request.path }}">
+      <input type="hidden" name="country_code" value="{{ localization.country.iso_code }}">
+      <input type="hidden" name="language_code" value="{{ localization.language.iso_code }}">
+      <div class="hdt-fixed-localization hdt-fixed-localization--currency" role="listbox" aria-label="Currency">
+        {%- if cur_seen contains 'USD' -%}<button type="submit" name="currency_code" value="USD" role="option" aria-current="{% if cart.currency.iso_code == 'USD' %}true{% else %}false{% endif %}"><span>USD · US Dollar</span></button>{%- endif -%}
+        {%- if cur_seen contains 'EUR' -%}<button type="submit" name="currency_code" value="EUR" role="option" aria-current="{% if cart.currency.iso_code == 'EUR' %}true{% else %}false{% endif %}"><span>EUR · Euro</span></button>{%- endif -%}
+        {%- if cur_seen contains 'GBP' -%}<button type="submit" name="currency_code" value="GBP" role="option" aria-current="{% if cart.currency.iso_code == 'GBP' %}true{% else %}false{% endif %}"><span>GBP · British Pound</span></button>{%- endif -%}
+      </div>
+    </form>
+  </hdt-popover>
+{%- else -%}
+  {%- assign supported_codes = settings.supported_currencies | newline_to_br | split: '<br />' -%}
+  {%- capture dropdown -%}
+    {%- for code in supported_codes -%}
+      {%- liquid
+        assign array_money = code | split: '-'
+        assign data_currency = array_money | first | upcase | strip | remove: ' '
+        assign name_money = array_money | last | strip
+      -%}
+      {%- if settings.auto_currency and forloop.first -%}
+        <button class="hdt-item-auto wait" name="country_code" data-name="{{ data_currency }}" role="option" value="{{ data_currency }}" aria-selected="">
+          {%- if flag_currency %}<img width="30" height="22.5" class="hdt-flag hdt-relative" src="//cdn.shopify.com/static/images/flags/{{ name_money | slice: 0, 2 | downcase }}.svg" alt="{{ name_money }}" loading="lazy">{%- endif -%}
+          <span>{{ name_money }}</span>
+        </button>
+      {%- endif -%}
+      <button role="option" name="country_code" data-name="{{ data_currency }}" value="{{ data_currency }}" aria-selected="{% if data_currency == cart.currency.iso_code %}true{% else %}false{% endif %}">
+        {%- if flag_currency %}<img width="30" height="22.5" class="hdt-flag hdt-relative" src="//cdn.shopify.com/static/images/flags/{{ name_money | slice: 0, 2 | downcase }}.svg" alt="{{ name_money }}" loading="lazy">{%- endif -%}
+        <span>{{ name_money }}</span>
+      </button>
+    {%- endfor -%}
+  {%- endcapture -%}
+  <hdt-popover class="hdt-popover-currencies hdt-popover hdt-dropdown hdt-hidden hdt-text-start hdt-current-scrollbar hdt-flag-size-sm" id="popover-currencies" placement="bottom" color-scheme="{{ settings.color_scheme_dialog }}" config='{ "closeRichlistSelect": true }'>
+    {%- if supported_codes.size > 9 -%}
+    <country-filter>
+      <input type="search" class="hdt-country_filter hdt-input" value placeholder="Search" name="country_filter">
+    </country-filter>
+  {%- endif -%}
+    <hdt-richlist role="listbox" selected="">
+      {{- dropdown -}}
+    </hdt-richlist>
+  </hdt-popover>
+{%- endif -%}
+{% comment %} end popover currencies {% endcomment %}

@@ -1,0 +1,18 @@
+2363:           transform: translate(-50%, -50%) rotate(135deg);
+2364:       }
+2365:       .hdt-product-info__list {
+2366:         --product-margin-end: 3rem;
+2367:       }
+2368:       .hdt-product-info__list > :not(:last-child) {
+2369:         margin-block-end: var(--product-margin-end);
+2370:       }
+---
+2619:       }
+2620:       @media only screen and (min-width: 768px) {
+2621:         .hdt-product-media-wrapps, .hdt-product-info__list {
+2622:           position: sticky;
+2623:           top: 3rem;
+2624:         }
+2625:         .hdt-share-button__links {
+2626:           --w: 4.4rem;
+---

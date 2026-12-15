@@ -1,0 +1,36 @@
+{
+  "christmas": {
+    "suffix": "1to1-xmas",
+    "media": 9,
+    "before": [
+      "BUY 3 + Mystery Gift = NULL",
+      "BUY 2 = NULL",
+      "BUY 1 = NULL"
+    ],
+    "errors": [],
+    "missing": [],
+    "after": [
+      "BUY 3 + Mystery Gift | GLX-XMAS-BUY3 | 45.00/90.00 | qty 1000",
+      "BUY 2 | GLX-XMAS-BUY2 | 39.99/79.98 | qty 1000",
+      "BUY 1 | GLX-XMAS-BUY1 | 29.99/59.98 | qty 1000"
+    ],
+    "allHaveSku": true
+  },
+  "diy-led-pixel-curtain-lights": {
+    "suffix": "1to1-curtain",
+    "media": 10,
+    "before": [
+      "3.3 ft x 3.3 ft (1m x 1m) = BOE100153-AB",
+      "5.5 ft x 5.5 ft (2m x 2m) = BOE100153-AC",
+      "9.8 ft x 9.8 ft (3m x 3m) = BOE100153-AC-1"
+    ],
+    "errors": [],
+    "missing": [],
+    "after": [
+      "3.3 ft x 3.3 ft (1m x 1m) | GLX-CURTAIN-1000 | 29.98/59.96 | qty 1000",
+      "5.5 ft x 5.5 ft (2m x 2m) | GLX-CURTAIN-2000 | 36.98/73.96 | qty 1000",
+      "9.8 ft x 9.8 ft (3m x 3m) | GLX-CURTAIN-3000 | 44.98/89.96 | qty 1000"
+    ],
+    "allHaveSku": true
+  }
+}

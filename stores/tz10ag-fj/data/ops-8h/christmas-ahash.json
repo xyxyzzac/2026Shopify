@@ -1,0 +1,169 @@
+{
+ "mediaCount": 9,
+ "media": [
+  {
+   "name": "ChatGPT-2026-10-5-23-39-43.png?v=1794037049",
+   "size": [
+    1254,
+    1254
+   ],
+   "bytes": 572219
+  },
+  {
+   "name": "ChatGPT-Image-Sep-29-2026-03-44-46-PM.png?v=1794037050",
+   "size": [
+    1254,
+    1254
+   ],
+   "bytes": 400824
+  },
+  {
+   "name": "ChatGPT-Image-Sep-29-2026-03-44-52-PM.png?v=1794037049",
+   "size": [
+    1254,
+    1254
+   ],
+   "bytes": 308217
+  },
+  {
+   "name": "ChatGPT-Image-Sep-29-2026-03-44-58-PM.png?v=1794037049",
+   "size": [
+    1254,
+    1254
+   ],
+   "bytes": 497539
+  },
+  {
+   "name": "ChatGPT-Image-Sep-29-2026-03-45-05-PM.png?v=1794037049",
+   "size": [
+    1254,
+    1254
+   ],
+   "bytes": 647122
+  },
+  {
+   "name": "ChatGPT-Image-Sep-29-2026-09-42-45-PM.png?v=1794037049",
+   "size": [
+    1254,
+    1254
+   ],
+   "bytes": 445815
+  },
+  {
+   "name": "ChatGPT-Image-Sep-29-2026-03-45-23-PM.png?v=1794037049",
+   "size": [
+    1254,
+    1254
+   ],
+   "bytes": 278204
+  },
+  {
+   "name": "ChatGPT-Image-Sep-28-2026-10-41-05-PM.png?v=1794037050",
+   "size": [
+    1254,
+    1254
+   ],
+   "bytes": 505571
+  },
+  {
+   "name": "ChatGPT-Image-Sep-29-2026-01-37-39-AM.png?v=1794037049",
+   "size": [
+    1254,
+    1254
+   ],
+   "bytes": 239213
+  }
+ ],
+ "galleryMap": [
+  {
+   "file": "gallery-01.png",
+   "localSize": [
+    1254,
+    1254
+   ],
+   "bestMatch": "ChatGPT-2026-10-5-23-39-43.png?v=1794037049",
+   "distance": 0,
+   "secondBest": 22
+  },
+  {
+   "file": "gallery-02.png",
+   "localSize": [
+    1254,
+    1254
+   ],
+   "bestMatch": "ChatGPT-Image-Sep-29-2026-03-44-46-PM.png?v=1794037050",
+   "distance": 1,
+   "secondBest": 27
+  },
+  {
+   "file": "gallery-03.png",
+   "localSize": [
+    1254,
+    1254
+   ],
+   "bestMatch": "ChatGPT-Image-Sep-29-2026-03-44-52-PM.png?v=1794037049",
+   "distance": 0,
+   "secondBest": 22
+  },
+  {
+   "file": "gallery-04.png",
+   "localSize": [
+    1254,
+    1254
+   ],
+   "bestMatch": "ChatGPT-Image-Sep-29-2026-03-44-58-PM.png?v=1794037049",
+   "distance": 0,
+   "secondBest": 28
+  },
+  {
+   "file": "gallery-05.png",
+   "localSize": [
+    1254,
+    1254
+   ],
+   "bestMatch": "ChatGPT-Image-Sep-29-2026-03-45-05-PM.png?v=1794037049",
+   "distance": 0,
+   "secondBest": 22
+  },
+  {
+   "file": "gallery-06.png",
+   "localSize": [
+    1254,
+    1254
+   ],
+   "bestMatch": "ChatGPT-Image-Sep-29-2026-09-42-45-PM.png?v=1794037049",
+   "distance": 0,
+   "secondBest": 22
+  },
+  {
+   "file": "gallery-07.png",
+   "localSize": [
+    1254,
+    1254
+   ],
+   "bestMatch": "ChatGPT-Image-Sep-29-2026-03-45-23-PM.png?v=1794037049",
+   "distance": 0,
+   "secondBest": 23
+  },
+  {
+   "file": "gallery-08.png",
+   "localSize": [
+    1254,
+    1254
+   ],
+   "bestMatch": "ChatGPT-Image-Sep-28-2026-10-41-05-PM.png?v=1794037050",
+   "distance": 0,
+   "secondBest": 27
+  },
+  {
+   "file": "gallery-09.png",
+   "localSize": [
+    1254,
+    1254
+   ],
+   "bestMatch": "ChatGPT-Image-Sep-29-2026-01-37-39-AM.png?v=1794037049",
+   "distance": 0,
+   "secondBest": 28
+  }
+ ]
+}

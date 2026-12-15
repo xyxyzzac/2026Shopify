@@ -1,0 +1,36 @@
+{
+  "gmx": {
+    "size": 56376,
+    "chars": 56376,
+    "sha256_8": "f1369c12",
+    "md5_8": "210918eb",
+    "asset_checksum8": "210918eb",
+    "bClass": 0,
+    "rules": {
+      "title14": 0,
+      "price16": 0,
+      "borderEE": 0,
+      "shadowHover": 0,
+      "gap6": 0,
+      "padMob20": 0
+    },
+    "tail": "margin: 0 calc(var(--slide-spacing,30px) * -1); } .hdt-container-full .hdt-slider__products:has(.hdt-pr-style7) .hdt-slider__viewport{ margin: 0; } } "
+  },
+  "wc": {
+    "size": 56376,
+    "chars": 56376,
+    "sha256_8": "f1369c12",
+    "md5_8": "210918eb",
+    "asset_checksum8": "210918eb",
+    "bClass": 0,
+    "rules": {
+      "title14": 0,
+      "price16": 0,
+      "borderEE": 0,
+      "shadowHover": 0,
+      "gap6": 0,
+      "padMob20": 0
+    },
+    "tail": "margin: 0 calc(var(--slide-spacing,30px) * -1); } .hdt-container-full .hdt-slider__products:has(.hdt-pr-style7) .hdt-slider__viewport{ margin: 0; } } "
+  }
+}

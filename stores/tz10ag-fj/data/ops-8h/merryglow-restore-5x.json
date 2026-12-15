@@ -1,0 +1,23 @@
+{
+  "before": [
+    "2 Projectors 36.99 / 73.98",
+    "4 Projectors 39.99 / 79.98",
+    "6 Projectors 44.99 / 89.98"
+  ],
+  "targets": [
+    "2 Projectors -> 184.95",
+    "4 Projectors -> 199.95",
+    "6 Projectors -> 224.95"
+  ],
+  "errors": [],
+  "applied": [
+    "2 Projectors 36.99 / 184.95",
+    "4 Projectors 39.99 / 199.95",
+    "6 Projectors 44.99 / 224.95"
+  ],
+  "after": [
+    "2 Projectors 36.99 / 184.95 qty 1000",
+    "4 Projectors 39.99 / 199.95 qty 1000",
+    "6 Projectors 44.99 / 224.95 qty 1000"
+  ]
+}

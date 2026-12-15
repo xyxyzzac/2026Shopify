@@ -1,0 +1,286 @@
+{
+ "m390": {
+  "vw": 390,
+  "pageH": 10152,
+  "sections": [
+   {
+    "tag": "div",
+    "id": "shopify-section-template--28657985388777__breadcrumb",
+    "cls": "shopify-section hdt-section hdt-section-brc-nav-product",
+    "top": 124,
+    "bottom": 194,
+    "h": 71,
+    "w": 390
+   },
+   {
+    "tag": "div",
+    "id": "",
+    "cls": "hdt-breadcrumb hdt-s-gradient hdt-section-spacing",
+    "top": 124,
+    "bottom": 194,
+    "h": 71,
+    "w": 390
+   },
+   {
+    "tag": "div",
+    "id": "shopify-section-template--28657985388777__main-product",
+    "cls": "shopify-section hdt-section hdt-section--feature-product",
+    "top": 233,
+    "bottom": 3523,
+    "h": 3290,
+    "w": 390
+   },
+   {
+    "tag": "div",
+    "id": "",
+    "cls": "hdt-section-spacing",
+    "top": 233,
+    "bottom": 3523,
+    "h": 3290,
+    "w": 360
+   },
+   {
+    "tag": "div",
+    "id": "shopify-section-template--28657985388777__tabs",
+    "cls": "shopify-section hdt-section hdt-section-main-product-tabs",
+    "top": 3562,
+    "bottom": 8842,
+    "h": 5281,
+    "w": 390
+   },
+   {
+    "tag": "div",
+    "id": "",
+    "cls": "hdt-product-tab hdt-s-gradient hdt-section-spacing",
+    "top": 3562,
+    "bottom": 8842,
+    "h": 5281,
+    "w": 390
+   },
+   {
+    "tag": "section",
+    "id": "",
+    "cls": "",
+    "top": 3625,
+    "bottom": 6952,
+    "h": 3327,
+    "w": 328
+   },
+   {
+    "tag": "section",
+    "id": "shopify-section-template--28657985388777__related-products",
+    "cls": "shopify-section section",
+    "top": 8842,
+    "bottom": 9337,
+    "h": 494,
+    "w": 390
+   },
+   {
+    "tag": "div",
+    "id": "template--28657985388777__related-products",
+    "cls": "hdt-s-gradient hdt-section-spacing",
+    "top": 8842,
+    "bottom": 9337,
+    "h": 494,
+    "w": 390
+   },
+   {
+    "tag": "section",
+    "id": "shopify-section-template--28657985388777__recently-products",
+    "cls": "shopify-section section",
+    "top": 9337,
+    "bottom": 9412,
+    "h": 75,
+    "w": 390
+   },
+   {
+    "tag": "div",
+    "id": "template--28657985388777__recently-products",
+    "cls": "hdt-s-gradient hdt-section-spacing",
+    "top": 9337,
+    "bottom": 9412,
+    "h": 75,
+    "w": 390
+   },
+   {
+    "tag": "div",
+    "id": "",
+    "cls": "hdt-section-inner hdt-section-sections--28657977721065__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43 hdt-footer hdt-s-gradient h",
+    "top": 9412,
+    "bottom": 9959,
+    "h": 548,
+    "w": 390
+   }
+  ],
+  "reviewRoot": null,
+  "reviewCands": [],
+  "gap": null,
+  "reviewItems": [
+   {
+    "sel": "[class*=\"review-item\" i]",
+    "n": 0
+   },
+   {
+    "sel": "[class*=\"review-card\" i]",
+    "n": 0
+   },
+   {
+    "sel": ".jdgm-rev",
+    "n": 0
+   },
+   {
+    "sel": "[data-review-id]",
+    "n": 0
+   },
+   {
+    "sel": "[class*=\"review__item\" i]",
+    "n": 0
+   }
+  ],
+  "writeReviewButtons": [],
+  "hasReviewWord": false,
+  "starSvgCount": 2
+ },
+ "m1440": {
+  "vw": 1440,
+  "pageH": 10221,
+  "sections": [
+   {
+    "tag": "div",
+    "id": "shopify-section-template--28657985388777__breadcrumb",
+    "cls": "shopify-section hdt-section hdt-section-brc-nav-product",
+    "top": 145,
+    "bottom": 230,
+    "h": 86,
+    "w": 1440
+   },
+   {
+    "tag": "div",
+    "id": "",
+    "cls": "hdt-breadcrumb hdt-s-gradient hdt-section-spacing",
+    "top": 145,
+    "bottom": 230,
+    "h": 86,
+    "w": 1440
+   },
+   {
+    "tag": "div",
+    "id": "shopify-section-template--28657985388777__main-product",
+    "cls": "shopify-section hdt-section hdt-section--feature-product",
+    "top": 286,
+    "bottom": 2387,
+    "h": 2101,
+    "w": 1440
+   },
+   {
+    "tag": "div",
+    "id": "",
+    "cls": "hdt-section-spacing",
+    "top": 286,
+    "bottom": 2387,
+    "h": 2101,
+    "w": 1340
+   },
+   {
+    "tag": "div",
+    "id": "shopify-section-template--28657985388777__tabs",
+    "cls": "shopify-section hdt-section hdt-section-main-product-tabs",
+    "top": 2443,
+    "bottom": 8828,
+    "h": 6385,
+    "w": 1440
+   },
+   {
+    "tag": "div",
+    "id": "",
+    "cls": "hdt-product-tab hdt-s-gradient hdt-section-spacing",
+    "top": 2443,
+    "bottom": 8828,
+    "h": 6385,
+    "w": 1440
+   },
+   {
+    "tag": "section",
+    "id": "",
+    "cls": "",
+    "top": 2539,
+    "bottom": 7709,
+    "h": 5170,
+    "w": 1268
+   },
+   {
+    "tag": "section",
+    "id": "shopify-section-template--28657985388777__related-products",
+    "cls": "shopify-section section",
+    "top": 8828,
+    "bottom": 9568,
+    "h": 740,
+    "w": 1440
+   },
+   {
+    "tag": "div",
+    "id": "template--28657985388777__related-products",
+    "cls": "hdt-s-gradient hdt-section-spacing",
+    "top": 8828,
+    "bottom": 9568,
+    "h": 740,
+    "w": 1440
+   },
+   {
+    "tag": "section",
+    "id": "shopify-section-template--28657985388777__recently-products",
+    "cls": "shopify-section section",
+    "top": 9568,
+    "bottom": 9668,
+    "h": 100,
+    "w": 1440
+   },
+   {
+    "tag": "div",
+    "id": "template--28657985388777__recently-products",
+    "cls": "hdt-s-gradient hdt-section-spacing",
+    "top": 9568,
+    "bottom": 9668,
+    "h": 100,
+    "w": 1440
+   },
+   {
+    "tag": "div",
+    "id": "",
+    "cls": "hdt-section-inner hdt-section-sections--28657977721065__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43 hdt-footer hdt-s-gradient h",
+    "top": 9668,
+    "bottom": 10121,
+    "h": 453,
+    "w": 1440
+   }
+  ],
+  "reviewRoot": null,
+  "reviewCands": [],
+  "gap": null,
+  "reviewItems": [
+   {
+    "sel": "[class*=\"review-item\" i]",
+    "n": 0
+   },
+   {
+    "sel": "[class*=\"review-card\" i]",
+    "n": 0
+   },
+   {
+    "sel": ".jdgm-rev",
+    "n": 0
+   },
+   {
+    "sel": "[data-review-id]",
+    "n": 0
+   },
+   {
+    "sel": "[class*=\"review__item\" i]",
+    "n": 0
+   }
+  ],
+  "writeReviewButtons": [],
+  "hasReviewWord": false,
+  "starSvgCount": 3
+ }
+}

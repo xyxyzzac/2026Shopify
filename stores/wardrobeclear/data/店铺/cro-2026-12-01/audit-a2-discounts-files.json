@@ -1,0 +1,37 @@
+{
+  "mainTheme": {
+    "id": "gid://shopify/OnlineStoreTheme/190777622761",
+    "name": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+    "role": "MAIN"
+  },
+  "totalFiles": 458,
+  "candidates": [
+    "assets/hdt-cart-drawer.css 17625",
+    "assets/theme.css 205017",
+    "sections/cart-drawer.liquid 42884",
+    "sections/main-cart.liquid 39955",
+    "sections/main-collection.liquid 96512",
+    "sections/main-list-collections.liquid 15460",
+    "sections/main-product-tabs.liquid 19785",
+    "sections/main-product.liquid 10086",
+    "sections/product-group-media.liquid 8065",
+    "sections/product-video.liquid 8170",
+    "snippets/cart-checkbox.liquid 774",
+    "snippets/cart-complementary.liquid 5835",
+    "snippets/cart-shipping-bar.liquid 3254",
+    "snippets/countdown.liquid 1445",
+    "snippets/countdown2.liquid 2395",
+    "snippets/price.liquid 7336",
+    "snippets/product-form-bundle.liquid 9730",
+    "snippets/product-form-bundle2.liquid 11052",
+    "snippets/product-qty-selector.liquid 2722",
+    "snippets/product-variant-options.liquid 11772",
+    "templates/cart.json 8590",
+    "templates/collection.json 1347",
+    "templates/index.json 72491",
+    "templates/list-collections.json 2105",
+    "templates/product.-2.json 35636",
+    "templates/product.json 41322",
+    "templates/product.only_config.json 6808"
+  ]
+}

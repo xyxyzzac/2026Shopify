@@ -1,0 +1,476 @@
+{
+ "home-1440": [
+  {
+   "tag": "P",
+   "cls": "gmx-hero__title",
+   "fs": 30.96,
+   "color": "rgb(255, 255, 255)",
+   "bg": "rgb(255,255,255)",
+   "cr": 1,
+   "txt": "Christmas Promotion"
+  },
+  {
+   "tag": "P",
+   "cls": "gmx-hero__sub",
+   "fs": 13.68,
+   "color": "rgba(255, 255, 255, 0.92)",
+   "bg": "rgb(255,255,255)",
+   "cr": 1,
+   "txt": "Limited-time offers on festive lights"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "gmx-hero__cd-num",
+   "fs": 22,
+   "color": "rgb(255, 255, 255)",
+   "bg": "rgb(255,255,255)",
+   "cr": 1,
+   "txt": "10"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "gmx-hero__cd-lbl",
+   "fs": 12,
+   "color": "rgba(255, 255, 255, 0.72)",
+   "bg": "rgb(255,255,255)",
+   "cr": 1,
+   "txt": "Days"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "gmx-hero__pill",
+   "fs": 11,
+   "color": "rgb(255, 255, 255)",
+   "bg": "rgb(255,255,255)",
+   "cr": 1,
+   "txt": "30-day returns"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "hdt-size-list-item",
+   "fs": 13,
+   "color": "rgb(255, 255, 255)",
+   "bg": "rgb(255,255,255)",
+   "cr": 1,
+   "txt": "1x1m (3'3\"x3'3\")"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "hdt-money",
+   "fs": 12.3,
+   "color": "rgb(154, 154, 154)",
+   "bg": "rgb(255,255,255)",
+   "cr": 2.81,
+   "txt": "€159,99"
+  }
+ ],
+ "home-390": [
+  {
+   "tag": "P",
+   "cls": "gmx-hero__title",
+   "fs": 21.06,
+   "color": "rgb(255, 255, 255)",
+   "bg": "rgb(255,255,255)",
+   "cr": 1,
+   "txt": "Christmas Promotion"
+  },
+  {
+   "tag": "P",
+   "cls": "gmx-hero__sub",
+   "fs": 11.31,
+   "color": "rgba(255, 255, 255, 0.92)",
+   "bg": "rgb(255,255,255)",
+   "cr": 1,
+   "txt": "Limited-time offers on festive lights"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "gmx-hero__cd-num",
+   "fs": 16.38,
+   "color": "rgb(255, 255, 255)",
+   "bg": "rgb(255,255,255)",
+   "cr": 1,
+   "txt": "10"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "gmx-hero__cd-lbl",
+   "fs": 12,
+   "color": "rgba(255, 255, 255, 0.72)",
+   "bg": "rgb(255,255,255)",
+   "cr": 1,
+   "txt": "Days"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "gmx-hero__pill",
+   "fs": 12,
+   "color": "rgb(255, 255, 255)",
+   "bg": "rgb(255,255,255)",
+   "cr": 1,
+   "txt": "30-day returns"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "hdt-money",
+   "fs": 12.3,
+   "color": "rgb(154, 154, 154)",
+   "bg": "rgb(255,255,255)",
+   "cr": 2.81,
+   "txt": "€159,99"
+  }
+ ],
+ "pdp-camera-1440": [
+  {
+   "tag": "SPAN",
+   "cls": "gmx-was",
+   "fs": 18,
+   "color": "rgb(154, 154, 154)",
+   "bg": "rgb(255,255,255)",
+   "cr": 2.81,
+   "txt": "€139,90"
+  },
+  {
+   "tag": "B",
+   "cls": "",
+   "fs": 14,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "Ships within 48 hours"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "",
+   "fs": 17,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "🌐"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "",
+   "fs": 12,
+   "color": "rgb(229, 72, 77)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.91,
+   "txt": "● AVAILABILITY STATUS"
+  },
+  {
+   "tag": "SUMMARY",
+   "cls": "",
+   "fs": 14,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "Shipping & Returns"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "hdt-sticky-atc__price hdt-money hdt-text-lg",
+   "fs": 17,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "€36,90"
+  },
+  {
+   "tag": "P",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "Glomyx 4K 64MP Flip-Screen Digital Camera"
+  },
+  {
+   "tag": "STRONG",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "KEY FEATURES"
+  },
+  {
+   "tag": "LI",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "64MP still-photo resolution and 4K video recording"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "gmx-rev__stars",
+   "fs": 18,
+   "color": "rgb(240, 160, 60)",
+   "bg": "rgb(255,255,255)",
+   "cr": 2.14,
+   "txt": "★★★★★"
+  }
+ ],
+ "pdp-camera-390": [
+  {
+   "tag": "SPAN",
+   "cls": "gmx-was",
+   "fs": 16,
+   "color": "rgb(154, 154, 154)",
+   "bg": "rgb(255,255,255)",
+   "cr": 2.81,
+   "txt": "€139,90"
+  },
+  {
+   "tag": "B",
+   "cls": "",
+   "fs": 14,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "Ships within 48 hours"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "",
+   "fs": 17,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "🌐"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "",
+   "fs": 12,
+   "color": "rgb(229, 72, 77)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.91,
+   "txt": "● AVAILABILITY STATUS"
+  },
+  {
+   "tag": "SUMMARY",
+   "cls": "",
+   "fs": 14,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "Shipping & Returns"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "hdt-sticky-atc__price hdt-money hdt-text-lg",
+   "fs": 17,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "€36,90"
+  },
+  {
+   "tag": "P",
+   "cls": "",
+   "fs": 16,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "Glomyx 4K 64MP Flip-Screen Digital Camera"
+  },
+  {
+   "tag": "STRONG",
+   "cls": "",
+   "fs": 16,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "KEY FEATURES"
+  },
+  {
+   "tag": "LI",
+   "cls": "",
+   "fs": 16,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "64MP still-photo resolution and 4K video recording"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "gmx-rev__stars",
+   "fs": 18,
+   "color": "rgb(240, 160, 60)",
+   "bg": "rgb(255,255,255)",
+   "cr": 2.14,
+   "txt": "★★★★★"
+  }
+ ],
+ "shop-1440": [
+  {
+   "tag": "SPAN",
+   "cls": "hdt-size-list-item",
+   "fs": 13,
+   "color": "rgb(255, 255, 255)",
+   "bg": "rgb(255,255,255)",
+   "cr": 1,
+   "txt": "1x1m (3'3\"x3'3\")"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "hdt-money",
+   "fs": 12.3,
+   "color": "rgb(154, 154, 154)",
+   "bg": "rgb(255,255,255)",
+   "cr": 2.81,
+   "txt": "€159,99"
+  }
+ ],
+ "shop-390": [
+  {
+   "tag": "SPAN",
+   "cls": "hdt-money",
+   "fs": 12.3,
+   "color": "rgb(154, 154, 154)",
+   "bg": "rgb(255,255,255)",
+   "cr": 2.81,
+   "txt": "€159,99"
+  }
+ ],
+ "policy-refund-1440": [
+  {
+   "tag": "P",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "Glomyx is a brand operated by Phonixtech Co., Limi"
+  },
+  {
+   "tag": "LI",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "If you return an item within our 30-day window, or"
+  }
+ ],
+ "policy-refund-390": [
+  {
+   "tag": "P",
+   "cls": "",
+   "fs": 16,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "Glomyx is a brand operated by Phonixtech Co., Limi"
+  },
+  {
+   "tag": "LI",
+   "cls": "",
+   "fs": 16,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "If you return an item within our 30-day window, or"
+  }
+ ],
+ "cart-1440": [
+  {
+   "tag": "DIV",
+   "cls": "hdt-page-cart__emty_txt",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "You may check out all the available products and b"
+  }
+ ],
+ "cart-390": [
+  {
+   "tag": "DIV",
+   "cls": "hdt-page-cart__emty_txt",
+   "fs": 16,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "You may check out all the available products and b"
+  }
+ ],
+ "about-1440": [
+  {
+   "tag": "STRONG",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "About Glomyx"
+  },
+  {
+   "tag": "LI",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "LED curtain lights and window lights"
+  },
+  {
+   "tag": "P",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "Every product is carefully selected before it goes"
+  },
+  {
+   "tag": "A",
+   "cls": "",
+   "fs": 15,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "support@glomyx.com"
+  }
+ ],
+ "about-390": [
+  {
+   "tag": "STRONG",
+   "cls": "",
+   "fs": 16,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "About Glomyx"
+  },
+  {
+   "tag": "LI",
+   "cls": "",
+   "fs": 16,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "LED curtain lights and window lights"
+  },
+  {
+   "tag": "P",
+   "cls": "",
+   "fs": 16,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "Every product is carefully selected before it goes"
+  },
+  {
+   "tag": "A",
+   "cls": "",
+   "fs": 16,
+   "color": "rgb(134, 134, 134)",
+   "bg": "rgb(255,255,255)",
+   "cr": 3.64,
+   "txt": "support@glomyx.com"
+  }
+ ]
+}

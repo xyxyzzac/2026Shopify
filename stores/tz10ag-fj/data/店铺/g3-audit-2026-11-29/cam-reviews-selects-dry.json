@@ -1,0 +1,88 @@
+{
+ "generatedAt": "2026-11-29T16:50:48.192Z",
+ "mode": "dry",
+ "file": "templates/product.1to1-cam.json",
+ "before": {
+  "apiSize": "38717",
+  "sha1_16": "80d4adecbfe9c266",
+  "audit": {
+   "options": {
+    "images": [
+     "With Images",
+     "With images",
+     "Without images"
+    ],
+    "time": [
+     "Review time: All"
+    ],
+    "rating": [
+     "Ratings: All",
+     "5 stars",
+     "4 stars",
+     "3 stars",
+     "2 stars",
+     "1 star"
+    ]
+   },
+   "dupCheck": {
+    "images": {
+     "count": 3,
+     "caseDup": true,
+     "uniq": 2
+    },
+    "time": {
+     "count": 1,
+     "caseDup": false,
+     "uniq": 1
+    },
+    "rating": {
+     "count": 6,
+     "caseDup": false,
+     "uniq": 6
+    }
+   }
+  }
+ },
+ "after": {
+  "rawChars": 40566,
+  "sha1_16": "8b07b7a1a986e8bc",
+  "audit": {
+   "options": {
+    "images": [
+     "All reviews",
+     "With images",
+     "Without images"
+    ],
+    "time": [
+     "Review time: All"
+    ],
+    "rating": [
+     "Ratings: All",
+     "5 stars",
+     "4 stars",
+     "3 stars",
+     "2 stars",
+     "1 star"
+    ]
+   },
+   "dupCheck": {
+    "images": {
+     "count": 3,
+     "caseDup": false,
+     "uniq": 3
+    },
+    "time": {
+     "count": 1,
+     "caseDup": false,
+     "uniq": 1
+    },
+    "rating": {
+     "count": 6,
+     "caseDup": false,
+     "uniq": 6
+    }
+   }
+  }
+ },
+ "jsUntouched": true
+}

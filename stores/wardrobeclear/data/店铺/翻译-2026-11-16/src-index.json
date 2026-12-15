@@ -1,0 +1,101 @@
+{
+ "collections": [
+  {
+   "id": "gid://shopify/Collection/514104066281",
+   "handle": "frontpage",
+   "title": "主页"
+  },
+  {
+   "id": "gid://shopify/Collection/514139914473",
+   "handle": "clothing",
+   "title": "Clothing"
+  },
+  {
+   "id": "gid://shopify/Collection/514139947241",
+   "handle": "home-living",
+   "title": "Home & Living"
+  },
+  {
+   "id": "gid://shopify/Collection/514139980009",
+   "handle": "everyday-essentials",
+   "title": "Everyday Essentials"
+  },
+  {
+   "id": "gid://shopify/Collection/514140012777",
+   "handle": "accessories",
+   "title": "Accessories"
+  }
+ ],
+ "menus": [
+  {
+   "id": "gid://shopify/Menu/295878623465",
+   "handle": "main-menu",
+   "title": "菜单-1"
+  },
+  {
+   "id": "gid://shopify/Menu/295878656233",
+   "handle": "footer",
+   "title": "页脚菜单"
+  },
+  {
+   "id": "gid://shopify/Menu/295878689001",
+   "handle": "customer-account-main-menu",
+   "title": "客户账户主菜单"
+  },
+  {
+   "id": "gid://shopify/Menu/302467055849",
+   "handle": "help",
+   "title": "Help"
+  }
+ ],
+ "pages": [
+  {
+   "id": "gid://shopify/Page/166767689961",
+   "handle": "about-us",
+   "title": "About Us",
+   "bodyLen": 620
+  },
+  {
+   "id": "gid://shopify/Page/167011516649",
+   "handle": "terms-of-service",
+   "title": "Terms of Service",
+   "bodyLen": 6636
+  },
+  {
+   "id": "gid://shopify/Page/167011713257",
+   "handle": "return-policy",
+   "title": "Return Policy",
+   "bodyLen": 4382
+  },
+  {
+   "id": "gid://shopify/Page/167011746025",
+   "handle": "shipping-policy",
+   "title": "Shipping Policy",
+   "bodyLen": 3976
+  },
+  {
+   "id": "gid://shopify/Page/167011877097",
+   "handle": "privacy-policy",
+   "title": "Privacy Policy",
+   "bodyLen": 5653
+  },
+  {
+   "id": "gid://shopify/Page/167103627497",
+   "handle": "data-sharing-opt-out",
+   "title": "Your Privacy Choices",
+   "bodyLen": 2686
+  },
+  {
+   "id": "gid://shopify/Page/167254360297",
+   "handle": "intellectual-property-rights",
+   "title": "Intellectual Property Rights",
+   "bodyLen": 5644
+  },
+  {
+   "id": "gid://shopify/Page/167254819049",
+   "handle": "contact-us",
+   "title": "Contact Us",
+   "bodyLen": 1850
+  }
+ ]
+}

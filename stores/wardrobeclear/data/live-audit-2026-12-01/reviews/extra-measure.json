@@ -1,0 +1,68 @@
+{
+ "390": {
+  "ids": [
+   {
+    "id": "shopify-section-template--28659542491369__tabs",
+    "h": 5281,
+    "cls": "shopify-section hdt-section hdt-section-"
+   },
+   {
+    "id": "product-tabs-tab-template--28659542491369__tabs",
+    "h": 5198,
+    "cls": "hdt-product-tab__content"
+   }
+  ],
+  "panels": [],
+  "markerTag": "P:The final measurements for this style ar",
+  "markerY": 7011,
+  "avatars": [
+   "390x390",
+   "390x390",
+   "390x390",
+   "390x390",
+   "390x390",
+   "390x390"
+  ],
+  "photos": [
+   "390x390",
+   "390x390",
+   "390x390",
+   "390x390",
+   "390x390",
+   "390x390"
+  ]
+ },
+ "1440": {
+  "ids": [
+   {
+    "id": "shopify-section-template--28659542491369__tabs",
+    "h": 6385,
+    "cls": "shopify-section hdt-section hdt-section-"
+   },
+   {
+    "id": "product-tabs-tab-template--28659542491369__tabs",
+    "h": 6244,
+    "cls": "hdt-product-tab__content"
+   }
+  ],
+  "panels": [],
+  "markerTag": "P:The final measurements for this style ar",
+  "markerY": 7801,
+  "avatars": [
+   "1440x1440",
+   "1440x1440",
+   "1440x1440",
+   "1440x1440",
+   "1440x1440",
+   "1440x1440"
+  ],
+  "photos": [
+   "1440x1440",
+   "1440x1440",
+   "1440x1440",
+   "1440x1440",
+   "1440x1440",
+   "1440x1440"
+  ]
+ }
+}

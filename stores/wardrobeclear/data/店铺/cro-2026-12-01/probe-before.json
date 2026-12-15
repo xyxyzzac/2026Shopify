@@ -1,0 +1,100 @@
+{
+  "discounts": [
+    {
+      "id": "gid://shopify/DiscountCodeNode/1779353518313",
+      "discount": {
+        "__typename": "DiscountCodeBasic",
+        "title": "YBCDY5P5CGNQ",
+        "summary": "100% off entire order",
+        "codes": {
+          "nodes": [
+            {
+              "code": "YBCDY5P5CGNQ",
+              "asyncUsageCount": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "gid://shopify/DiscountCodeNode/1779353583849",
+      "discount": {
+        "__typename": "DiscountCodeFreeShipping",
+        "title": "HYSY5N34JZBQ",
+        "summary": "Free shipping on all products • For all countries",
+        "codes": {
+          "nodes": [
+            {
+              "code": "HYSY5N34JZBQ",
+              "asyncUsageCount": 1
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "files": {
+    "templates/product.json": {
+      "size": "41322",
+      "via": "graphql",
+      "path": "stores\\wardrobeclear\\data\\店铺\\cro-2026-12-01\\theme-before\\templates__product.json"
+    },
+    "templates/collection.json": {
+      "size": "1347",
+      "via": "graphql",
+      "path": "stores\\wardrobeclear\\data\\店铺\\cro-2026-12-01\\theme-before\\templates__collection.json"
+    },
+    "templates/cart.json": {
+      "size": "8590",
+      "via": "graphql",
+      "path": "stores\\wardrobeclear\\data\\店铺\\cro-2026-12-01\\theme-before\\templates__cart.json"
+    },
+    "sections/main-product.liquid": {
+      "size": "10086",
+      "via": "graphql",
+      "path": "stores\\wardrobeclear\\data\\店铺\\cro-2026-12-01\\theme-before\\sections__main-product.liquid"
+    },
+    "snippets/product-variant-options.liquid": {
+      "size": "11772",
+      "via": "graphql",
+      "path": "stores\\wardrobeclear\\data\\店铺\\cro-2026-12-01\\theme-before\\snippets__product-variant-options.liquid"
+    },
+    "snippets/product-form-bundle.liquid": {
+      "size": "9730",
+      "via": "graphql",
+      "path": "stores\\wardrobeclear\\data\\店铺\\cro-2026-12-01\\theme-before\\snippets__product-form-bundle.liquid"
+    },
+    "snippets/product-form-bundle2.liquid": {
+      "size": "11052",
+      "via": "graphql",
+      "path": "stores\\wardrobeclear\\data\\店铺\\cro-2026-12-01\\theme-before\\snippets__product-form-bundle2.liquid"
+    },
+    "sections/main-collection.liquid": {
+      "size": "96512",
+      "via": "graphql",
+      "path": "stores\\wardrobeclear\\data\\店铺\\cro-2026-12-01\\theme-before\\sections__main-collection.liquid"
+    },
+    "sections/main-cart.liquid": {
+      "size": "39955",
+      "via": "graphql",
+      "path": "stores\\wardrobeclear\\data\\店铺\\cro-2026-12-01\\theme-before\\sections__main-cart.liquid"
+    },
+    "snippets/cart-complementary.liquid": {
+      "size": "5835",
+      "via": "graphql",
+      "path": "stores\\wardrobeclear\\data\\店铺\\cro-2026-12-01\\theme-before\\snippets__cart-complementary.liquid"
+    },
+    "snippets/cart-shipping-bar.liquid": {
+      "size": "3254",
+      "via": "graphql",
+      "path": "stores\\wardrobeclear\\data\\店铺\\cro-2026-12-01\\theme-before\\snippets__cart-shipping-bar.liquid"
+    }
+  },
+  "hits": {
+    "templates/product.json": [
+      "40|People|\"liquid\": \"<div class=\\\"hdt-product__liveview-content hdt-s-text\\\">\\n  <div class=\\\"hdt-product__liveview-count hdt-inline-flex hdt-align-center hdt-justify-center\\\">\\n    <span class=\\\"live-viewers-c",
+      "123|NEW10|\"liquid\": \"<div class=\\\"offer-container\\\">\\n  <style>\\n    .offer-container {\\n      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\\n      max-width: 600px;\\n      margin: 20px auto;\\n ",
+      "321|People|\"sec_heading\": \"People Also Bought\","
+    ]
+  }
+}

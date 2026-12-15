@@ -1,0 +1,51 @@
+{
+ "theme": {
+  "size": "6237",
+  "chars": 8277,
+  "nowSpan": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">",
+  "colorRule": true,
+  "nowHasColor": true,
+  "sectionOrder": [
+   "main-product",
+   "desc",
+   "sidebar"
+  ]
+ },
+ "collection": {
+  "order": [
+   "brightmas-smart-balcony-lights",
+   "diy-led-pixel-curtain-lights",
+   "christmas",
+   "glowlume-lights",
+   "merryglow-christmas-sky-projector-220307684601",
+   "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "festilume-e2-84-a2-smart-animated-christmas-balcony-lights"
+  ]
+ },
+ "variants": [
+  {
+   "id": "gid://shopify/ProductVariant/68123671887960",
+   "title": "1x1m (3'3\"x3'3\")",
+   "price": "29.99",
+   "compareAtPrice": "159.99",
+   "inventoryQuantity": 1000,
+   "availableForSale": true
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68123671920728",
+   "title": "2x2m (6'7\"x6'7\")",
+   "price": "34.99",
+   "compareAtPrice": null,
+   "inventoryQuantity": 1000,
+   "availableForSale": true
+  },
+  {
+   "id": "gid://shopify/ProductVariant/68123671953496",
+   "title": "3x3m (9'10\"x9'10\")",
+   "price": "39.99",
+   "compareAtPrice": null,
+   "inventoryQuantity": 1000,
+   "availableForSale": true
+  }
+ ]
+}

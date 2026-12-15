@@ -1,0 +1,32 @@
+﻿[
+ {
+  "id": "gid://shopify/Product/15521516421208",
+  "handle": "brightmas-smart-balcony-lights",
+  "title": "Glomyx™ Smart Balcony Lights",
+  "status": "ACTIVE",
+  "templateSuffix": "1to1",
+  "descLen": 10735,
+  "descHead": "<style>\n#festive-balcony,#festive-balcony *{box-sizing:border-box;min-width:0}#festive-balcony{max-width:1500px;margin:0 auto;padding:24px 16px;color:#10392c;background:#fff;font-family:Arial,Helvetic",
+  "descTail": "m[action*=\"/cart/add\"]')||document.querySelector('[data-product-info]')||document.querySelector('.product-info')||document.querySelector('.product-form');if(target){target.scrollIntoView({behavior:'smooth',block:'center'});}else{window.scrollTo({top:0,behavior:'smooth'});}});});})();</script>\r\r\n</p>",
+  "images1": {
+   "id": "gid://shopify/ProductImage/53945751404632",
+   "altText": "GLOMYX"
+  },
+  "variants": 3
+ },
+ {
+  "id": "gid://shopify/Product/15581384867928",
+  "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+  "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+  "status": "ACTIVE",
+  "templateSuffix": "1to1",
+  "descLen": 1649,
+  "descHead": "<h2>A compact camera for everyday photos and clips</h2>\n<p>Capture everyday moments, travel memories and vlogs with a compact point-and-shoot camera made for beginners and casual creators.</p>\n<h2>Key",
+  "descTail": "ccessories.</p>\n<h2>Battery note</h2>\n<p>Install the battery in the correct direction. Incorrect installation may prevent charging and may allow the camera to work only while connected to power.</p>\n<p>A practical starter kit for travel, family events, gifting, vlogging and everyday photography.</p>",
+  "images1": {
+   "id": "gid://shopify/ProductImage/53961819291736",
+   "altText": "Black Glomyx 4K 64MP flip-screen digital camera on a marble table, with included accessories labelled below"
+  },
+  "variants": 3
+ }
+]

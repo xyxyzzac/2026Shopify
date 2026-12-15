@@ -1,0 +1,25 @@
+{
+  "before": {
+    "hint": "Pick a model below &mdash; the 30% / 40% bundle discount is applied automatically at checkout.",
+    "buy1": "Choose your model"
+  },
+  "after": {
+    "hint": "Pick your model above &mdash; the 30% / 40% bundle discount is applied automatically at checkout.",
+    "buy1": "Standard price &middot; no bundle discount"
+  },
+  "bundleLen": 3630,
+  "bodyLen": 19756,
+  "upsert": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/product.1to1-motor.json",
+        "size": "19790"
+      }
+    ],
+    "userErrors": []
+  },
+  "readback": {
+    "size": 19790,
+    "checksum": "abcba1c221a02739f74faf625a05d74d"
+  }
+}

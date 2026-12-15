@@ -1,0 +1,11 @@
+{
+ "before": {
+  "size": 8608,
+  "checksum": "e863833323a82cf0a49d1d2c3714e478"
+ },
+ "after": {
+  "size": 8177,
+  "checksum": "46228bf8442c644a0236efbc509210c4"
+ },
+ "exactEqual": false
+}

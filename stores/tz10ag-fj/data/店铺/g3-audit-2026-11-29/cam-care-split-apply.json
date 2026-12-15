@@ -1,0 +1,131 @@
+{
+ "generatedAt": "2026-11-29T17:00:38.206Z",
+ "mode": "apply",
+ "product": {
+  "id": "gid://shopify/Product/15581384867928",
+  "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+  "htmlCharsBefore": 5487,
+  "htmlCharsAfter": 1792
+ },
+ "care": {
+  "chars": 3694,
+  "sha1_16": "948097cd3c9608a2",
+  "startsWith": "<style>\n.gmx-camx{max-width:980px;margin"
+ },
+ "marksBefore": {
+  "inDescription": {
+   "SHIPPING": 0,
+   "CHAT WITH US": 0,
+   "Chat with us": 1,
+   "SECURE PAYMENTS": 0,
+   "Secure payments": 1,
+   "30-DAY RETURNS &amp; EXCHANGES": 0,
+   "30-day returns &amp; exchanges": 1,
+   "CUSTOMER CARE": 1,
+   "Need help with an order?": 1,
+   "support@glomyx.com": 3,
+   "Emma": 2,
+   "Lucas": 2,
+   "01 Shipping &amp; delivery": 1,
+   "02 Returns &amp; refunds": 1,
+   "03 Contact us": 1,
+   "gmx-camx-care": 3,
+   "gmx-camx-4": 3
+  },
+  "descOnly": {
+   "SHIPPING": 0,
+   "CHAT WITH US": 0,
+   "Chat with us": 0,
+   "SECURE PAYMENTS": 0,
+   "Secure payments": 0,
+   "30-DAY RETURNS &amp; EXCHANGES": 0,
+   "30-day returns &amp; exchanges": 0,
+   "CUSTOMER CARE": 0,
+   "Need help with an order?": 0,
+   "support@glomyx.com": 0,
+   "Emma": 0,
+   "Lucas": 0,
+   "01 Shipping &amp; delivery": 0,
+   "02 Returns &amp; refunds": 0,
+   "03 Contact us": 0,
+   "gmx-camx-care": 0,
+   "gmx-camx-4": 0
+  },
+  "care": {
+   "SHIPPING": 0,
+   "CHAT WITH US": 0,
+   "Chat with us": 1,
+   "SECURE PAYMENTS": 0,
+   "Secure payments": 1,
+   "30-DAY RETURNS &amp; EXCHANGES": 0,
+   "30-day returns &amp; exchanges": 1,
+   "CUSTOMER CARE": 1,
+   "Need help with an order?": 1,
+   "support@glomyx.com": 3,
+   "Emma": 2,
+   "Lucas": 2,
+   "01 Shipping &amp; delivery": 1,
+   "02 Returns &amp; refunds": 1,
+   "03 Contact us": 1,
+   "gmx-camx-care": 3,
+   "gmx-camx-4": 3
+  }
+ },
+ "orderBefore": [
+  "main-product",
+  "desc",
+  "sidebar",
+  "gmx-reviews"
+ ],
+ "orderAfter": [
+  "main-product",
+  "desc",
+  "sidebar",
+  "gmx-reviews",
+  "gmx-care"
+ ],
+ "orderOk": true,
+ "template": {
+  "apiSize": "40582",
+  "rawChars": 40566,
+  "sha1_16": "8b07b7a1a986e8bc",
+  "newRawChars": 42321,
+  "newSha1_16": "c60a0792ce001d57"
+ },
+ "productUpdate": {
+  "userErrors": [],
+  "htmlCharsAfter": 1792,
+  "hasGmxCamx": false
+ },
+ "themeUpsert": {
+  "userErrors": [],
+  "upserted": [
+   {
+    "filename": "templates/product.1to1-cam.json",
+    "size": "42349"
+   }
+  ]
+ },
+ "readback": {
+  "apiSize": "42349",
+  "sha1_16": "dee67d87ec4107e4",
+  "order": [
+   "main-product",
+   "desc",
+   "sidebar",
+   "gmx-reviews",
+   "gmx-care"
+  ],
+  "careSectionExists": true,
+  "careVerbatim": true,
+  "careChars": 3694,
+  "reviewsBeforeCare": true,
+  "reviewsChars": 20590,
+  "cards": 12,
+  "product": {
+   "htmlChars": 1792,
+   "hasGmxCamx": false,
+   "tail": "/1064/files/camera-white-no-logo.png?v=1795797525\" alt=\"White Glomyx 4K 64MP camera with complete accessory bundle\"></p>"
+  }
+ }
+}

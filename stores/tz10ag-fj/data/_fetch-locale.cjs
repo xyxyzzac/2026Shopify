@@ -1,0 +1,4 @@
+﻿const fs=require("fs");
+const t=JSON.parse(fs.readFileSync(".tools/secrets/store-token-glomyx.json","utf8")).access_token;
+const q=`query($id:ID!){theme(id:$id){files(first:200,filenames:["locales/en.default.json","locales/en.default.schema.json"]){nodes{filename body{... on OnlineStoreThemeFileBodyText{content}}}}}}`;
+(async()=>{const r=await fetch("https://tz10ag-fj.myshopify.com/admin/api/2025-01/graphql.json",{method:"POST",headers:{"Content-Type":"application/json","X-Shopify-Access-Token":t},body:JSON.stringify({query:q,variables:{id:"gid://shopify/OnlineStoreTheme/189061365848"}})});const j=await r.json();for(const n of j.data.theme.files.nodes){fs.writeFileSync("stores/tz10ag-fj/data/theme-1to1/"+n.filename.replace(/\//g,"__"),n.body.content,"utf8");console.log(n.filename,n.body.content.length);} })();

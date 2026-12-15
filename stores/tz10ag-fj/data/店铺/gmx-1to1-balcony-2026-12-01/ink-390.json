@@ -1,0 +1,376 @@
+{
+  "docH": 14229,
+  "secs": [
+    {
+      "id": "sections--28049812258904__header",
+      "top": 58,
+      "h": 79,
+      "rows": 2,
+      "rowsWithInk": 2,
+      "blankPct": 0
+    },
+    {
+      "id": "template--28049820057688__main-product",
+      "top": 137,
+      "h": 1812,
+      "rows": 57,
+      "rowsWithInk": 54,
+      "blankPct": 5
+    },
+    {
+      "id": "template--28049820057688__balcony-hero",
+      "top": 1988,
+      "h": 597,
+      "rows": 19,
+      "rowsWithInk": 17,
+      "blankPct": 11
+    },
+    {
+      "id": "template--28049820057688__balcony-smart",
+      "top": 2624,
+      "h": 697,
+      "rows": 22,
+      "rowsWithInk": 20,
+      "blankPct": 9
+    },
+    {
+      "id": "template--28049820057688__balcony-moment",
+      "top": 3361,
+      "h": 385,
+      "rows": 12,
+      "rowsWithInk": 10,
+      "blankPct": 17
+    },
+    {
+      "id": "template--28049820057688__balcony-steps",
+      "top": 3784,
+      "h": 970,
+      "rows": 30,
+      "rowsWithInk": 28,
+      "blankPct": 7
+    },
+    {
+      "id": "template--28049820057688__balcony-action",
+      "top": 4793,
+      "h": 344,
+      "rows": 11,
+      "rowsWithInk": 9,
+      "blankPct": 18
+    },
+    {
+      "id": "template--28049820057688__balcony-control",
+      "top": 5176,
+      "h": 574,
+      "rows": 18,
+      "rowsWithInk": 15,
+      "blankPct": 17
+    },
+    {
+      "id": "template--28049820057688__balcony-wonder",
+      "top": 5788,
+      "h": 1195,
+      "rows": 37,
+      "rowsWithInk": 28,
+      "blankPct": 24
+    },
+    {
+      "id": "template--28049820057688__balcony-moments",
+      "top": 7022,
+      "h": 259,
+      "rows": 8,
+      "rowsWithInk": 6,
+      "blankPct": 25
+    },
+    {
+      "id": "template--28049820057688__balcony-why",
+      "top": 7321,
+      "h": 879,
+      "rows": 27,
+      "rowsWithInk": 25,
+      "blankPct": 7
+    },
+    {
+      "id": "template--28049820057688__balcony-reviews",
+      "top": 8238,
+      "h": 1593,
+      "rows": 50,
+      "rowsWithInk": 42,
+      "blankPct": 16
+    },
+    {
+      "id": "template--28049820057688__balcony-cta",
+      "top": 9870,
+      "h": 563,
+      "rows": 18,
+      "rowsWithInk": 11,
+      "blankPct": 39
+    },
+    {
+      "id": "template--28049820057688__balcony-keep",
+      "top": 10471,
+      "h": 3016,
+      "rows": 94,
+      "rowsWithInk": 82,
+      "blankPct": 13
+    },
+    {
+      "id": "sections--28049812029528__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43",
+      "top": 13501,
+      "h": 507,
+      "rows": 16,
+      "rowsWithInk": 15,
+      "blankPct": 6
+    },
+    {
+      "id": "sections--28049814323288__toolbar-mobile",
+      "top": 14008,
+      "h": 67,
+      "rows": 2,
+      "rowsWithInk": 0,
+      "blankPct": 100
+    }
+  ],
+  "broken": [
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/at.svg?width=16",
+      "alt": "Austria",
+      "cls": "hdt-flag hdt-inline-block hdt-relative"
+    },
+    {
+      "src": "https://glomyx.com/cdn/shop/files/b2-brightmas-smart-balcony-lights-pos3.png?v=1795721580&width=1536",
+      "alt": "GLOMYX box, rolled LED curtain, remote c",
+      "cls": ""
+    },
+    {
+      "src": "https://glomyx.com/cdn/shop/files/b2-brightmas-smart-balcony-lights-pos4.png?v=1795721595&width=1254",
+      "alt": "Four-panel GLOMYX graphic: light display",
+      "cls": ""
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-balcony-cozy-v3.png?v=1794037084",
+      "alt": "Woman wrapped in a blanket on a balcony ",
+      "cls": "kb-img"
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM-1254x.webp?v=1794037083",
+      "alt": "Balcony before the GLOMYX lights are swi",
+      "cls": ""
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-01-20-04-AM-1254x.webp?v=1794037083",
+      "alt": "Same balcony after the GLOMYX lights are",
+      "cls": "kb-after"
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-24-2026-12-09-19-AM-1254x.webp?v=1794037083",
+      "alt": "Grid of nine balconies showing different",
+      "cls": "kb-img"
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b2-brightmas-smart-balcony-lights-pos3.png?v=1795721580",
+      "alt": "GLOMYX box with the rolled LED curtain, ",
+      "cls": "kb-img"
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/warehouse-glomyx-a-2048.jpg?v=1795813637",
+      "alt": "Glomyx warehouse clearance",
+      "cls": ""
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/emma-720.jpg?v=1795805421",
+      "alt": "Emma, Glomyx customer support",
+      "cls": ""
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/lucas-720.jpg?v=1795805423",
+      "alt": "Lucas, Glomyx customer support",
+      "cls": ""
+    },
+    {
+      "src": "https://glomyx.com/cdn/shopifycloud/storefront/assets/payment_icons/visa-b614b878.svg",
+      "alt": "visa",
+      "cls": "lazyloadhdt"
+    },
+    {
+      "src": "https://glomyx.com/cdn/shopifycloud/storefront/assets/payment_icons/master-f5a74105.svg",
+      "alt": "master",
+      "cls": "lazyloadhdt"
+    },
+    {
+      "src": "https://glomyx.com/cdn/shopifycloud/storefront/assets/payment_icons/maestro-61c41725.svg",
+      "alt": "maestro",
+      "cls": "lazyloadhdt"
+    },
+    {
+      "src": "https://glomyx.com/cdn/shopifycloud/storefront/assets/payment_icons/jcb-a0a4f44a.svg",
+      "alt": "jcb",
+      "cls": "lazyloadhdt"
+    },
+    {
+      "src": "https://glomyx.com/cdn/shopifycloud/storefront/assets/payment_icons/american_express-2bdbf0e2.svg",
+      "alt": "american express",
+      "cls": "lazyloadhdt"
+    },
+    {
+      "src": "https://glomyx.com/cdn/shopifycloud/storefront/assets/payment_icons/diners_club-678e3046.svg",
+      "alt": "diners club",
+      "cls": "lazyloadhdt"
+    },
+    {
+      "src": "https://glomyx.com/cdn/shopifycloud/storefront/assets/payment_icons/discover-59880595.svg",
+      "alt": "discover",
+      "cls": "lazyloadhdt"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/at.svg?width=32",
+      "alt": "Austria",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/be.svg?width=32",
+      "alt": "Belgium",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/bg.svg?width=32",
+      "alt": "Bulgaria",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/hr.svg?width=32",
+      "alt": "Croatia",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/cy.svg?width=32",
+      "alt": "Cyprus",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/cz.svg?width=32",
+      "alt": "Czechia",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/dk.svg?width=32",
+      "alt": "Denmark",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/ee.svg?width=32",
+      "alt": "Estonia",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/fi.svg?width=32",
+      "alt": "Finland",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/fr.svg?width=32",
+      "alt": "France",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/de.svg?width=32",
+      "alt": "Germany",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/gr.svg?width=32",
+      "alt": "Greece",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/hu.svg?width=32",
+      "alt": "Hungary",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/ie.svg?width=32",
+      "alt": "Ireland",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/it.svg?width=32",
+      "alt": "Italy",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/lv.svg?width=32",
+      "alt": "Latvia",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/lt.svg?width=32",
+      "alt": "Lithuania",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/lu.svg?width=32",
+      "alt": "Luxembourg",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/mt.svg?width=32",
+      "alt": "Malta",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/nl.svg?width=32",
+      "alt": "Netherlands",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/no.svg?width=32",
+      "alt": "Norway",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/pl.svg?width=32",
+      "alt": "Poland",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/pt.svg?width=32",
+      "alt": "Portugal",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/ro.svg?width=32",
+      "alt": "Romania",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/sk.svg?width=32",
+      "alt": "Slovakia",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/si.svg?width=32",
+      "alt": "Slovenia",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/es.svg?width=32",
+      "alt": "Spain",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/se.svg?width=32",
+      "alt": "Sweden",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/ch.svg?width=32",
+      "alt": "Switzerland",
+      "cls": "hdt-flag hdt-relative"
+    },
+    {
+      "src": "https://cdn.shopify.com/static/images/flags/gb.svg?width=32",
+      "alt": "United Kingdom",
+      "cls": "hdt-flag hdt-relative"
+    }
+  ],
+  "empty": []
+}

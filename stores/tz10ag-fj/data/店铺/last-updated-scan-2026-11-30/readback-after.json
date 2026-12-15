@@ -1,0 +1,393 @@
+{
+ "glomyx": {
+  "policies": {
+   "privacy-policy": {
+    "lu": [
+     "<p>Last updated: {{ last_updated }}</p>"
+    ],
+    "chars": 18306,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "refund-policy": {
+    "lu": [],
+    "chars": 5667,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "shipping-policy": {
+    "lu": [],
+    "chars": 2765,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 1,
+     "10–17": 1,
+     "11–18": 1,
+     "15–30": 2
+    }
+   },
+   "terms-of-service": {
+    "lu": [],
+    "chars": 2798,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   }
+  },
+  "pages": {
+   "data-sharing-opt-out": {
+    "lu": [],
+    "chars": 2686,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "about-us": {
+    "lu": [],
+    "chars": 1288,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "contact-us": {
+    "lu": [],
+    "chars": 1767,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "privacy-policy": {
+    "lu": [],
+    "chars": 4782,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "return-policy": {
+    "lu": [],
+    "chars": 5667,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "shipping-delivery": {
+    "lu": [],
+    "chars": 3828,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 1,
+     "10–17": 1,
+     "11–18": 1,
+     "15–30": 2
+    }
+   },
+   "terms-of-service": {
+    "lu": [],
+    "chars": 4324,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "intellectual-property-rights": {
+    "lu": [],
+    "chars": 4917,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "shop": {
+    "lu": [],
+    "chars": 0,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   }
+  },
+  "legalSentence": {
+   "policy:privacy-policy": 1,
+   "policy:refund-policy": 0,
+   "policy:shipping-policy": 0,
+   "policy:terms-of-service": 0,
+   "page:data-sharing-opt-out": 0,
+   "page:about-us": 0,
+   "page:contact-us": 0,
+   "page:privacy-policy": 0,
+   "page:return-policy": 0,
+   "page:shipping-delivery": 0,
+   "page:terms-of-service": 0,
+   "page:intellectual-property-rights": 0,
+   "page:shop": 0
+  }
+ },
+ "wardrobeclear": {
+  "policies": {
+   "privacy-policy": {
+    "lu": [
+     "<p>Last updated: {{ last_updated }}</p>"
+    ],
+    "chars": 18306,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "refund-policy": {
+    "lu": [],
+    "chars": 3434,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "shipping-policy": {
+    "lu": [],
+    "chars": 3720,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 1,
+     "10–17": 1,
+     "11–18": 1,
+     "15–30": 2
+    }
+   },
+   "terms-of-service": {
+    "lu": [],
+    "chars": 5688,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   }
+  },
+  "pages": {
+   "about-us": {
+    "lu": [],
+    "chars": 620,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "terms-of-service": {
+    "lu": [],
+    "chars": 6731,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "return-policy": {
+    "lu": [],
+    "chars": 4382,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "shipping-policy": {
+    "lu": [],
+    "chars": 4486,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 1,
+     "10–17": 1,
+     "11–18": 1,
+     "15–30": 2
+    }
+   },
+   "privacy-policy": {
+    "lu": [],
+    "chars": 5653,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "data-sharing-opt-out": {
+    "lu": [],
+    "chars": 2686,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "intellectual-property-rights": {
+    "lu": [],
+    "chars": 5644,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   },
+   "contact-us": {
+    "lu": [],
+    "chars": 1850,
+    "ship": {
+     "9–13": 0,
+     "9–14": 0,
+     "10–18": 0,
+     "9–16": 0,
+     "10–17": 0,
+     "11–18": 0,
+     "15–30": 0
+    }
+   }
+  },
+  "legalSentence": {
+   "policy:privacy-policy": 1,
+   "policy:refund-policy": 0,
+   "policy:shipping-policy": 0,
+   "policy:terms-of-service": 0,
+   "page:about-us": 0,
+   "page:terms-of-service": 0,
+   "page:return-policy": 0,
+   "page:shipping-policy": 0,
+   "page:privacy-policy": 0,
+   "page:data-sharing-opt-out": 0,
+   "page:intellectual-property-rights": 0,
+   "page:contact-us": 0
+  }
+ },
+ "theme": {
+  "layoutChars": 6117,
+  "layoutHasInlineStyle": true,
+  "layoutMaxWidthHits": 1,
+  "layoutScopedHits": 24,
+  "layoutExternalLinkKept": true,
+  "cssChars": 1731,
+  "cssMarker": 0,
+  "cssBraces": [
+   22,
+   22
+  ]
+ },
+ "livePolicyPage": {
+  "statusBytes": 161417,
+  "inlineStyleBlocksWithOpPage": 1,
+  "inlineHasMaxWidth": true,
+  "inlineChars": 1575,
+  "mixAndMatch": 0,
+  "lastUpdatedText": 0
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "store": "wc",
+ "bytes": 230802,
+ "cards": [
+  {
+   "idx": 0,
+   "at": 220891,
+   "sectionIds": [],
+   "openDivs": [
+    "<div class=\"hdt-col-content hdt-custom-col-12\">",
+    "<div class=\"hdt-search-hidden-inner\">",
+    "<div class=\"hdt-cart-show-has-results\">",
+    "<div data-skeleton-search class=\"hdt-skeleton_wrap hdt-hidden\">",
+    "<div class=\"hdt-row-grid hdt-row-products xl:hdt-grid-cols-4 lg:hdt-grid-cols-4 hdt-grid-cols-1 hdt-text-start\">",
+    "<div class=\"hdt-product hdt-pr-loop\">",
+    "<div class=\"hdt-card-product__wrapper hdt-flex \">"
+   ]
+  },
+  {
+   "idx": 1,
+   "at": 221237,
+   "sectionIds": [],
+   "openDivs": [
+    "<div class=\"hdt-card-product__wrapper hdt-flex \">",
+    "<div class=\"hdt-skeleton_img\">",
+    "<div class=\"hdt-card-product__info\">",
+    "<div class=\"hdt-skeleton_txt1\">",
+    "<div class=\"hdt-skeleton_txt2\">",
+    "<div class=\"hdt-product hdt-pr-loop\">",
+    "<div class=\"hdt-card-product__wrapper hdt-flex \">"
+   ]
+  },
+  {
+   "idx": 2,
+   "at": 221583,
+   "sectionIds": [],
+   "openDivs": [
+    "<div class=\"hdt-card-product__wrapper hdt-flex \">",
+    "<div class=\"hdt-skeleton_img\">",
+    "<div class=\"hdt-card-product__info\">",
+    "<div class=\"hdt-skeleton_txt1\">",
+    "<div class=\"hdt-skeleton_txt2\">",
+    "<div class=\"hdt-product hdt-pr-loop\">",
+    "<div class=\"hdt-card-product__wrapper hdt-flex \">"
+   ]
+  },
+  {
+   "idx": 3,
+   "at": 221929,
+   "sectionIds": [],
+   "openDivs": [
+    "<div class=\"hdt-card-product__wrapper hdt-flex \">",
+    "<div class=\"hdt-skeleton_img\">",
+    "<div class=\"hdt-card-product__info\">",
+    "<div class=\"hdt-skeleton_txt1\">",
+    "<div class=\"hdt-skeleton_txt2\">",
+    "<div class=\"hdt-product hdt-pr-loop\">",
+    "<div class=\"hdt-card-product__wrapper hdt-flex \">"
+   ]
+  }
+ ],
+ "positions": [
+  220891,
+  221237,
+  221583,
+  221929
+ ]
+}

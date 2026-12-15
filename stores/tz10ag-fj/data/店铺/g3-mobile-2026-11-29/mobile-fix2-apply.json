@@ -1,0 +1,38 @@
+[
+ {
+  "key": "motor",
+  "handle": "glomyx-motor-scent",
+  "charsBefore": 35079,
+  "alreadyApplied": false,
+  "charsAfter": 35603,
+  "mutation": [],
+  "readback": {
+   "chars": 35603,
+   "updatedAt": "2026-11-28T17:04:42Z",
+   "hasMark": true,
+   "mediaBlocks": 14,
+   "endsWithFix": true,
+   "posOfFix": 35086,
+   "fix16": 15,
+   "last16AfterLast14": true
+  }
+ },
+ {
+  "key": "balcony",
+  "handle": "brightmas-smart-balcony-lights",
+  "charsBefore": 21939,
+  "alreadyApplied": false,
+  "charsAfter": 22472,
+  "mutation": [],
+  "readback": {
+   "chars": 22472,
+   "updatedAt": "2026-11-28T17:04:46Z",
+   "hasMark": true,
+   "mediaBlocks": 4,
+   "endsWithFix": true,
+   "posOfFix": 21946,
+   "oneCol": true,
+   "oneColAfterMulti": true
+  }
+ }
+]

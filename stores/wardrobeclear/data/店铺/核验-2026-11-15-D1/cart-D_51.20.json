@@ -1,0 +1,83 @@
+{
+  "status": 200,
+  "expect": "51.20",
+  "cart": {
+    "token": "hWNJ9FZburKEDjxerazoXexc?key=fe853947ec1937c447394cbcdc6d0b9d",
+    "note": "",
+    "attributes": {},
+    "original_total_price": 5120,
+    "total_price": 5120,
+    "total_discount": 0,
+    "total_weight": 0,
+    "item_count": 2,
+    "items": [
+      {
+        "id": 67879803814121,
+        "properties": {},
+        "quantity": 2,
+        "variant_id": 67879803814121,
+        "key": "67879803814121:15053be5320f2270163eb591c7ea1f0c",
+        "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants - Rose red + navy blue + light gray + black / XXS",
+        "price": 2560,
+        "original_price": 2560,
+        "presentment_price": 25.6,
+        "discounted_price": 2560,
+        "line_price": 5120,
+        "original_line_price": 5120,
+        "total_discount": 0,
+        "discounts": [],
+        "sku": null,
+        "grams": 0,
+        "vendor": "mysite",
+        "taxable": true,
+        "product_id": 15454997283049,
+        "product_has_only_default_variant": false,
+        "gift_card": false,
+        "final_price": 2560,
+        "final_line_price": 5120,
+        "url": "/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants?variant=67879803814121",
+        "featured_image": {
+          "aspect_ratio": 1,
+          "alt": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+          "height": 800,
+          "url": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/4c5d747a3c2914618f2c6f704b7ad60d.webp?v=1793937951",
+          "width": 800
+        },
+        "image": "https://cdn.shopify.com/s/files/1/0852/5260/4137/files/4c5d747a3c2914618f2c6f704b7ad60d.webp?v=1793937951",
+        "handle": "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+        "requires_shipping": true,
+        "product_type": "all-products",
+        "product_title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+        "product_description": "              Description            \n\n\nElevate your athletic style\nUpgrade your activewear with our ultra-soft wide-leg sweatpants four-pack for fall/winter. These pants are perfect for basketball, running, and fitness activities, offering unparalleled comfort. You can choose between a 4-pack and a 2-pack depending on your needs. Stay breathable and stylish while working out.\nSuitable for various activities ‍️\n\n·\nPlay basketball: Ideal for on-field performance.\n\n\n\n·\nFitness: Perfect for fitness training.\n\n\n\n·\nRunning: Suitable for long-distance running.\n\n\nThese athletic pants are designed for a variety of sports activities to ensure you stay comfortable and focused. Designed for breathability, these pants keep you cool and dry. Ultra-soft material ensures a snug fit, making it an essential part of your sports gear.\nComfort and Performance\nUtilize these multifunctional sweatpants to stay comfortable and perform at your best. Ultra-soft material ensures a snug fit, making it an essential part of your sports gear. Utilize these multifunctional sweatpants to stay comfortable and perform at your best.\n\n\n\n\nIntroduction\n\nThese men’s wide-leg sweatpants are designed for everyday athletic comfort and seasonal wear in autumn and winter. Made from polyester, they feature an ultra-soft feel, a loose-fitting cut, and a straight pants inseam for a relaxed fit during movement. The drawstring closure adds adjustability, while the breathable design supports comfort during activity. Suitable for basketball, running, gym sessions, and casual wear, these pants offer versatile use across different routines. They are available in 2-pack and 4-pack options, with multiple size choices including XS through XXXXL. Color options vary by pack, including combinations such as black, light gray, dark gray, navy blue, coffee, apricot, rose red, white, and concealed blue. Care is simple with machine washable construction.\n\n\nFind Your Fit\nThe final measurements for this style are still being confirmed, so we are not publishing a waist / hip / inseam table yet. Until it is ready, use the guide below, or send us your numbers and we will recommend a size.\n\nHow to measure\n\n  \n    \n      Measurement\n      How to take it\n      Body or garment\n    \n  \n  \n    \n      Waist\n      Wrap the tape around your waist just above the navel — the narrowest part of your torso — and keep breathing normally. Do not pull the tape tight.\n      Body measurement\n    \n    \n      Hip\n      Stand with your feet together and wrap the tape around the fullest part of your seat. With a wide leg, the hip is the measurement that decides whether the pants sit cleanly.\n      Body measurement\n    \n    \n      Inseam\n      Measure from the crotch seam straight down the inside of the leg to the hem.\n      Body: crotch to ankle. Garment: crotch seam to hem.\n    \n  \n\n\nGarment flat vs body measurement\nOur size figures are garment measurements taken flat: the pants are laid on a table and measured across one side, then doubled. This is not the same as wrapping a tape around your body. A flat waist measurement is usually 2–4 cm smaller than the same body waist, and on an elastic or drawstring waist the difference can be 6–8 cm, because the elastic contracts when the pants lie flat. On a wide leg the flat hip measurement, by contrast, is usually larger than the body hip, because the cut adds room. Please do not read a flat measurement as if it were a body measurement.\nTo check against a pair you already own: lay them flat, close the zip or button, smooth out the wrinkles, measure straight across the top of the waistband from seam to seam, then double it. For the hip, measure across the widest part of the seat and double it. Do not stretch the elastic.\n\nFit of this style\nThis style has a wide leg and a loose-fitting cut, with a straight pants inseam and a drawstring closure. Because the leg is cut wide, compare the waist and hip with a pair you already own rather than the width of the hem.\n\nNot sure which size?\nNot sure which size? Email support@wardrobeclear.com with your waist, hip, and height, and we will recommend a size within 1 business day.\n\n\n",
+        "variant_title": "Rose red + navy blue + light gray + black / XXS",
+        "variant_options": [
+          "Rose red + navy blue + light gray + black",
+          "XXS"
+        ],
+        "options_with_values": [
+          {
+            "name": "Color:",
+            "value": "Rose red + navy blue + light gray + black"
+          },
+          {
+            "name": "Size:",
+            "value": "XXS"
+          }
+        ],
+        "line_level_discount_allocations": [],
+        "line_level_total_discount": 0,
+        "quantity_rule": {
+          "min": 1,
+          "max": null,
+          "increment": 1
+        },
+        "has_components": false
+      }
+    ],
+    "requires_shipping": true,
+    "currency": "USD",
+    "items_subtotal_price": 5120,
+    "cart_level_discount_applications": [],
+    "discount_codes": []
+  }
+}

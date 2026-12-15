@@ -1,0 +1,307 @@
+{
+  "at": "2026-11-28T14:19:54.054Z",
+  "motorScent": {
+    "errors": [],
+    "variants": [
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98",
+      "29.99/59.98"
+    ]
+  },
+  "collectionUpdate": {
+    "before": "BEST_SELLING",
+    "after": "MANUAL",
+    "errors": []
+  },
+  "readback": {
+    "id": "515636527192",
+    "handle": "shop",
+    "title": "Shop",
+    "sortOrder": "MANUAL",
+    "count": 7,
+    "order": [
+      "glomyx-4k-64mp-flip-screen-digital-camera",
+      "glomyx-motor-scent",
+      "brightmas-smart-balcony-lights",
+      "diy-led-pixel-curtain-lights",
+      "merryglow-christmas-sky-projector-220307684601",
+      "glowlume-lights",
+      "christmas"
+    ]
+  },
+  "finalPrices": {
+    "brightmas-smart-balcony-lights": [
+      {
+        "id": "68123671887960",
+        "title": "1x1m (3'3\"x3'3\")",
+        "price": "29.99",
+        "compareAtPrice": "159.99"
+      },
+      {
+        "id": "68123671920728",
+        "title": "2x2m (6'7\"x6'7\")",
+        "price": "34.99",
+        "compareAtPrice": null
+      },
+      {
+        "id": "68123671953496",
+        "title": "3x3m (9'10\"x9'10\")",
+        "price": "39.99",
+        "compareAtPrice": null
+      }
+    ],
+    "diy-led-pixel-curtain-lights": [
+      {
+        "id": "68123669692504",
+        "title": "3.3 ft x 3.3 ft (1m x 1m)",
+        "price": "29.98",
+        "compareAtPrice": "59.96"
+      },
+      {
+        "id": "68123669725272",
+        "title": "5.5 ft x 5.5 ft (2m x 2m)",
+        "price": "36.98",
+        "compareAtPrice": "73.96"
+      },
+      {
+        "id": "68123669758040",
+        "title": "9.8 ft x 9.8 ft (3m x 3m)",
+        "price": "44.98",
+        "compareAtPrice": "89.96"
+      }
+    ],
+    "glowlume-lights": [
+      {
+        "id": "68123657338968",
+        "title": "2.1m-400leds",
+        "price": "45.00",
+        "compareAtPrice": "90.00"
+      },
+      {
+        "id": "68123657371736",
+        "title": "1.8m-400leds",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68123657404504",
+        "title": "1.5m-400leds",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      }
+    ],
+    "christmas": [
+      {
+        "id": "68123654651992",
+        "title": "BUY 3 + Mystery Gift",
+        "price": "45.00",
+        "compareAtPrice": "90.00"
+      },
+      {
+        "id": "68123654684760",
+        "title": "BUY 2",
+        "price": "39.99",
+        "compareAtPrice": "79.98"
+      },
+      {
+        "id": "68123654717528",
+        "title": "BUY 1",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      }
+    ],
+    "merryglow-christmas-sky-projector-220307684601": [
+      {
+        "id": "68123666874456",
+        "title": "2 Projectors",
+        "price": "36.99",
+        "compareAtPrice": "184.95"
+      },
+      {
+        "id": "68123666907224",
+        "title": "4 Projectors",
+        "price": "39.99",
+        "compareAtPrice": "199.95"
+      },
+      {
+        "id": "68123666939992",
+        "title": "6 Projectors",
+        "price": "44.99",
+        "compareAtPrice": "224.95"
+      }
+    ],
+    "glomyx-motor-scent": [
+      {
+        "id": "68351468863576",
+        "title": "Black 911 GT3 RS",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485149272",
+        "title": "Olive Green 911 GT3 RS",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485182040",
+        "title": "Pink 911 GT3 RS",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485214808",
+        "title": "Black RS6 Avant",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485247576",
+        "title": "Grey RS6 Avant",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485280344",
+        "title": "British Green R8 V10 GT RWD",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485313112",
+        "title": "Red R8 V10 GT RWD",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485345880",
+        "title": "Grey Audi R8",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485378648",
+        "title": "Red Bull F1",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485411416",
+        "title": "Green M4",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485444184",
+        "title": "Orange Raptor",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485476952",
+        "title": "Blue Raptor",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485509720",
+        "title": "Red Raptor",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485542488",
+        "title": "Green Aventador SVJ",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485575256",
+        "title": "Orange Aventador SVJ",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485608024",
+        "title": "Black C63 AMG",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485640792",
+        "title": "Black G-Wagon",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485673560",
+        "title": "Silver AMG GT Black Series",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485706328",
+        "title": "Black Corvette Z06",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485739096",
+        "title": "Purple Hellcat",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485771864",
+        "title": "Black Ram TRX",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      },
+      {
+        "id": "68351485804632",
+        "title": "Grey Shelby GT500",
+        "price": "29.99",
+        "compareAtPrice": "59.98"
+      }
+    ],
+    "glomyx-4k-64mp-flip-screen-digital-camera": [
+      {
+        "id": "68351697387608",
+        "title": "Black",
+        "price": "36.90",
+        "compareAtPrice": "139.90"
+      },
+      {
+        "id": "68351699779672",
+        "title": "Pink",
+        "price": "36.90",
+        "compareAtPrice": "139.90"
+      },
+      {
+        "id": "68351699812440",
+        "title": "White",
+        "price": "36.90",
+        "compareAtPrice": "139.90"
+      }
+    ]
+  }
+}

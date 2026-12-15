@@ -1,0 +1,78 @@
+{
+  "at": "2026-11-28T15:24:50.593Z",
+  "apply": true,
+  "pickerBefore": {
+    "color_picker_type": "image",
+    "picker_type": "block"
+  },
+  "pickerAfter": {
+    "color_picker_type": "dropdown",
+    "picker_type": "block"
+  },
+  "blockLens": {
+    "vpLabel": 223,
+    "oilCard": 6167
+  },
+  "blockOrderBefore": [
+    "product_title_JjxmKw",
+    "custom_liquid_priceLine",
+    "custom_liquid_bundle",
+    "custom_liquid_trustRows",
+    "product_variant_picker_RJxUVf",
+    "quantity_selector_6zJAfX",
+    "product_buy_button_9gRLMx",
+    "custom_liquid_promoBar",
+    "custom_liquid_returnsBadge"
+  ],
+  "blockOrderAfter": [
+    "product_title_JjxmKw",
+    "custom_liquid_priceLine",
+    "custom_liquid_vpLabel",
+    "product_variant_picker_RJxUVf",
+    "custom_liquid_bundle",
+    "custom_liquid_oil",
+    "quantity_selector_6zJAfX",
+    "product_buy_button_9gRLMx",
+    "custom_liquid_promoBar",
+    "custom_liquid_trustRows",
+    "custom_liquid_returnsBadge"
+  ],
+  "bodyLen": 19728,
+  "upsert": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/product.1to1-motor.json",
+        "size": "19762"
+      }
+    ],
+    "userErrors": []
+  },
+  "asset": {
+    "size": 19762,
+    "checksum": "f36fa4297169c7d10d298250a48886d8",
+    "updated_at": "2026-11-28T07:24:51-08:00"
+  },
+  "readback": {
+    "blockOrder": [
+      "product_title_JjxmKw",
+      "custom_liquid_priceLine",
+      "custom_liquid_vpLabel",
+      "product_variant_picker_RJxUVf",
+      "custom_liquid_bundle",
+      "custom_liquid_oil",
+      "quantity_selector_6zJAfX",
+      "product_buy_button_9gRLMx",
+      "custom_liquid_promoBar",
+      "custom_liquid_trustRows",
+      "custom_liquid_returnsBadge"
+    ],
+    "hasVpLabel": true,
+    "hasOil": true,
+    "colorPickerType": "dropdown",
+    "priceLineIdx": 1,
+    "pickerIdx": 3,
+    "oilLen": 6167,
+    "oilHasVid": true,
+    "vpLen": 223
+  }
+}

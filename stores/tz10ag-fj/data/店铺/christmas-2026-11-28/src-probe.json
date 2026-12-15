@@ -1,0 +1,26 @@
+{
+ "bytes": 674311,
+ "cands": {
+  "product__description": 0,
+  "product-description": 2,
+  "rte": 10,
+  "description": 5,
+  "product-single__description": 0,
+  "tab-content": 0
+ },
+ "ldCount": 2,
+ "ldSample": "<script type=\"application/ld+json\">\n  {\n  \"@context\": \"https://schema.org\",\n  \"@type\": \"Organization\",\n  \"name\": \"bdzuml\",\n  \"logo\": \"https://img-va.myshopline.com/image/store/1789023882548/20a8f6c03ab84cce8c7fd416a4a5250e.png?w=800&amp;h=300\",\n  \n  \"url\": \"https://bdzuml.com\"\n}\n</script>",
+ "variantTitles": [],
+ "prices": [],
+ "page": {
+  "h1": 1,
+  "h2": 5,
+  "h3": 8,
+  "img": 35,
+  "video": 0,
+  "details": 2,
+  "stars": 0,
+  "svgStar": 641
+ },
+ "title": "\n  Custom LED Car Display\n  \n  &ndash; bdzuml\n"
+}

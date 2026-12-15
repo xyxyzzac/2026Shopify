@@ -1,0 +1,89 @@
+{
+  "wc": {
+    "main": {
+      "id": "gid://shopify/OnlineStoreTheme/190755537129",
+      "name": "Copy of ship-timing-2026-11-25"
+    },
+    "themeFileCount": 250,
+    "cartFiles": [
+      "assets/hdt-cart-drawer.css",
+      "assets/hdt-main-cart.css",
+      "blocks/_cart_line.liquid",
+      "sections/cart-drawer.liquid",
+      "sections/main-cart.liquid",
+      "sections/main-gift-cart.liquid"
+    ],
+    "checked": [
+      {
+        "filename": "assets/hdt-cart-drawer.css",
+        "len": 17625,
+        "freeShippingAmountHits": 0,
+        "freeShipPrHits": 0
+      },
+      {
+        "filename": "assets/hdt-main-cart.css",
+        "len": 13742,
+        "freeShippingAmountHits": 0,
+        "freeShipPrHits": 0
+      },
+      {
+        "filename": "blocks/_cart_line.liquid",
+        "len": 271,
+        "freeShippingAmountHits": 0,
+        "freeShipPrHits": 0
+      },
+      {
+        "filename": "config/settings_data.json",
+        "len": 18490,
+        "freeShippingAmountHits": 1,
+        "freeShipPrHits": 1
+      },
+      {
+        "filename": "sections/cart-drawer.liquid",
+        "len": 42884,
+        "freeShippingAmountHits": 1,
+        "freeShipPrHits": 0
+      },
+      {
+        "filename": "sections/main-cart.liquid",
+        "len": 39951,
+        "freeShippingAmountHits": 1,
+        "freeShipPrHits": 0
+      },
+      {
+        "filename": "sections/main-gift-cart.liquid",
+        "len": 7601,
+        "freeShippingAmountHits": 0,
+        "freeShipPrHits": 0
+      }
+    ]
+  },
+  "gm": {
+    "main": {
+      "id": "gid://shopify/OnlineStoreTheme/189067198552",
+      "name": "pdp-cam-1to1-2026-11-28"
+    },
+    "files": [
+      {
+        "filename": "sections/home-hero-banner.liquid",
+        "len": 8492,
+        "catcards": 0,
+        "homeCat": 0,
+        "countdownEndSetting": 3,
+        "dataEnd": 1,
+        "endedText": true,
+        "christmasPromotion": 2
+      },
+      {
+        "filename": "templates/index.json",
+        "len": 74558,
+        "catcards": 0,
+        "homeCat": 0,
+        "countdownEndSetting": 0,
+        "dataEnd": 0,
+        "endedText": true,
+        "christmasPromotion": 0
+      }
+    ]
+  }
+}

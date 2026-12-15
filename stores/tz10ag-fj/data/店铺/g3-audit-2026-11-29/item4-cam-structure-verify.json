@@ -1,0 +1,28 @@
+{
+  "trust": {
+    "li": 3,
+    "svg": 3,
+    "texts": [
+      {
+        "t": "Worldwide shipping",
+        "hit": true
+      },
+      {
+        "t": "30-day returns &amp; exchanges",
+        "hit": true
+      },
+      {
+        "t": "Secure payments",
+        "hit": true
+      }
+    ],
+    "emojiLeft": 0
+  },
+  "price": {
+    "note": 1,
+    "oldLines": 0,
+    "shipText": true,
+    "threshold": true,
+    "link": true
+  }
+}

@@ -6,13 +6,13 @@
 
 ## 基本信息
 - SKU / 变体：55 个变体
-- 售价：19.99 SGD　划线价：45.99 SGD
+- 售价：19.99 USD（后台币种 USD；前台价未验）　划线价：45.99 USD（**真实性待董事长确认 G5；未确认前 P3 不得上广告**）　*（CEO 已批 · 11-15 校正；原「19.99 SGD / 45.99 SGD」作废——店铺 currencyCode=USD，证据 `data\店铺\核验-2026-11-15-D3\d3-admin-variants.json` P3）*
 - 成本（货+头程+尾程）：**待老板补充**
 - 盈亏平衡 ROAS：**待老板补充**（= 售价 / (售价 − 成本 − 支付费率)）
 
 ## 变体
 - 颜色：Grey+coffee+apricot+purple+rose、Grey+coffee+apricot+purple+blue、Black+grey+coffee+apricot+blue、Grey+coffee+apricot+purple+green、Black+grey+coffee+apricot+purple、Rose+purple+blue+green+apricot、Apricot+grey+army Green+purple+rose、Black+grey+coffee+apricot+army Green、Grey+coffee+apricot+purple+army Green、Black+grey+coffee+apricot+rose、Black+grey+coffee+apricot+green
-- 尺码：无尺码选项
+- 尺码：S、M、L、XL、XXL　*（CEO 已批 · 11-15 校正；原「无尺码选项」错误。后台 5 个尺码值 Small/Medium/Large/X-Large/XX-Large，证据 `d3-admin-variants.json` P3；注意当前 option 名与值对调，修复见 `变更单/2026-11-15-P3选项名互换修复变更单.md`）*
 - 库存：55000（CONTINUE）
 
 ## 可以说的卖点（必须可验证）

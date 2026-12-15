@@ -1,0 +1,42 @@
+{
+  "mode": "apply",
+  "generatedAt": "2026-11-29T15:33:23.143Z",
+  "items": [
+    {
+      "handle": "glomyx-motor-scent",
+      "id": "gid://shopify/Product/15581340008536",
+      "before": "Glomyx™Motor-Scent",
+      "beforeCp": "U+0047 U+006C U+006F U+006D U+0079 U+0078 U+2122 U+004D U+006F U+0074 U+006F U+0072 U+002D U+0053 U+0063 U+0065 U+006E U+0074",
+      "after": "Glomyx™ Motor-Scent",
+      "afterCp": "U+0047 U+006C U+006F U+006D U+0079 U+0078 U+2122 U+0020 U+004D U+006F U+0074 U+006F U+0072 U+002D U+0053 U+0063 U+0065 U+006E U+0074",
+      "hasFE0F_before": false,
+      "hasFE0F_after": false,
+      "userErrors": [],
+      "returnedTitle": "Glomyx™ Motor-Scent",
+      "readback": {
+        "title": "Glomyx™ Motor-Scent",
+        "cp": "U+0047 U+006C U+006F U+006D U+0079 U+0078 U+2122 U+0020 U+004D U+006F U+0074 U+006F U+0072 U+002D U+0053 U+0063 U+0065 U+006E U+0074",
+        "matches": true,
+        "hasFE0F": false
+      }
+    },
+    {
+      "handle": "merryglow-christmas-sky-projector-220307684601",
+      "id": "gid://shopify/Product/15521515536472",
+      "before": "Glomyx™️ Christmas Sky Projector",
+      "beforeCp": "U+0047 U+006C U+006F U+006D U+0079 U+0078 U+2122 U+FE0F U+0020 U+0043 U+0068 U+0072 U+0069 U+0073 U+0074 U+006D U+0061 U+0073 U+0020 U+0053 U+006B U+0079 U+0020 U+0050 U+0072 U+006F U+006A U+0065 U+0063 U+0074 U+006F U+0072",
+      "after": "Glomyx™ Christmas Sky Projector",
+      "afterCp": "U+0047 U+006C U+006F U+006D U+0079 U+0078 U+2122 U+0020 U+0043 U+0068 U+0072 U+0069 U+0073 U+0074 U+006D U+0061 U+0073 U+0020 U+0053 U+006B U+0079 U+0020 U+0050 U+0072 U+006F U+006A U+0065 U+0063 U+0074 U+006F U+0072",
+      "hasFE0F_before": true,
+      "hasFE0F_after": false,
+      "userErrors": [],
+      "returnedTitle": "Glomyx™ Christmas Sky Projector",
+      "readback": {
+        "title": "Glomyx™ Christmas Sky Projector",
+        "cp": "U+0047 U+006C U+006F U+006D U+0079 U+0078 U+2122 U+0020 U+0043 U+0068 U+0072 U+0069 U+0073 U+0074 U+006D U+0061 U+0073 U+0020 U+0053 U+006B U+0079 U+0020 U+0050 U+0072 U+006F U+006A U+0065 U+0063 U+0074 U+006F U+0072",
+        "matches": true,
+        "hasFE0F": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "type": "footer",
+  "name": "Footer Group",
+  "sections": {
+    "8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43": {
+      "type": "footer",
+      "blocks": {
+        "sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-social-1": {
+          "type": "social",
+          "settings": {
+            "border-column": false,
+            "heading_sm": "",
+            "link_img": "",
+            "image_w": 136,
+            "html_content": "<p>If you have any questions or require further assistance, please contact us:</p><p>Mon – Fri : 09:00 AM – 18:00 PM<br/>Weekend : 09:00 AM – 17:00 PM</p><p>Email Us: support@glomyx.com</p>",
+            "adding_border": false,
+            "btn_label": "",
+            "btn_link": "",
+            "btn_fw": "semibold",
+            "enable_social": false,
+            "socials_style": "outline",
+            "socials_size": "medium",
+            "padding_inner": "",
+            "custom_w_dk": "25"
+          }
+        },
+        "sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-menu-1": {
+          "type": "menu",
+          "disabled": true,
+          "settings": {
+            "border-column": false,
+            "heading_menu": "TERMS & POLICIES",
+            "menu": "",
+            "padding_inner": "",
+            "custom_w_dk": "40"
+          }
+        },
+        "menu_n6exQ7": {
+          "type": "menu",
+          "settings": {
+            "border-column": false,
+            "heading_menu": "INFO",
+            "menu": "info",
+            "padding_inner": "",
+            "custom_w_dk": "40"
+          }
+        },
+        "sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-newsletter-1": {
+          "type": "newsletter",
+          "settings": {
+            "border-column": false,
+            "heading_newsletter": "Sign Up for Email",
+            "text_newsletter": "<p>Sign up for festive lighting ideas, new arrivals and seasonal offers — straight to your inbox.</p>",
+            "button_lb": "Subscribe",
+            "show_icon": true,
+            "btn_fw": "semibold",
+            "agree_form": false,
+            "content": "I agree with the terms and conditions",
+            "padding_inner": "",
+            "custom_w_dk": "25"
+          }
+        }
+      },
+      "block_order": [
+        "sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-social-1",
+        "sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-menu-1",
+        "menu_n6exQ7",
+        "sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-newsletter-1"
+      ],
+      "custom_css": [
+        ".hdt-b {width: 120px;}"
+      ],
+      "settings": {
+        "collapse": true,
+        "border-f": "top-bottom",
+        "border-ps_main": "container",
+        "heading_fs": "hdt-text-xl",
+        "text_weight": "hdt-font-medium",
+        "spacing_bt_heading": 30,
+        "text_size": "hdt-text-base",
+        "padding-t-main": 40,
+        "padding-bt-main": 40,
+        "text_copR": "© 2026 Glomyx. All rights reserved. Powered by Shopify.<br><span style=\"font-size: 12px; opacity: .8;\">Phonixtech Co., Limited</span> · <a href=\"/pages/terms-of-service\" style=\"text-decoration: underline;\">Terms of Service</a>",
+        "svg": "visa,master,maestro,jcb,american_express,diners_club,discover,klarna",
+        "height": 30,
+        "width-image_list": 200,
+        "enable_follow_on_shop": false,
+        "show_currency": false,
+        "show_language": false,
+        "show_policy": false,
+        "section_fullwidth": false,
+        "color_scheme": "scheme-1",
+        "spacing_top": 0,
+        "padding_top": 0,
+        "padding_bottom": 23,
+        "padding_rate": 100
+      }
+    }
+  },
+  "order": [
+    "8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43"
+  ]
+}

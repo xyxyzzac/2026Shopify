@@ -1,0 +1,34 @@
+{
+ "brightmas": {
+  "suffix": "1to1",
+  "updatedAt": "2026-11-27T20:41:16Z",
+  "chars": 16921,
+  "within3": 0,
+  "within2": 1,
+  "tenTo17": 1,
+  "upTo7": 1,
+  "tenBusiness": 1,
+  "nineThirteen": 0,
+  "shipH3": 0,
+  "inBox": 0,
+  "keyFeatures": 0,
+  "care": 0,
+  "imgs": 8
+ },
+ "camera": {
+  "suffix": "1to1-cam",
+  "updatedAt": "2026-11-27T20:41:51Z",
+  "chars": 5978,
+  "within3": 0,
+  "within2": 0,
+  "tenTo17": 0,
+  "upTo7": 0,
+  "tenBusiness": 0,
+  "nineThirteen": 0,
+  "shipH3": 0,
+  "inBox": 1,
+  "keyFeatures": 1,
+  "care": 3,
+  "imgs": 5
+ }
+}

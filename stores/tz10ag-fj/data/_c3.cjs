@@ -1,0 +1,20 @@
+﻿const fs=require("fs");
+const tok=JSON.parse(fs.readFileSync(".tools/secrets/store-token-glomyx.json","utf8")).access_token;
+const gql=async(q,v)=>{const r=await fetch("https://tz10ag-fj.myshopify.com/admin/api/2025-07/graphql.json",{method:"POST",headers:{"Content-Type":"application/json","X-Shopify-Access-Token":tok},body:JSON.stringify({query:q,variables:v||{}})});const j=await r.json();if(j.errors)console.log("GQLERR",JSON.stringify(j.errors).slice(0,400));return j;};
+(async()=>{
+ const p=await gql(`query{product(id:"gid://shopify/Product/15581384867928"){id title handle templateSuffix descriptionHtml images(first:10){nodes{id url width height}} variants(first:5){nodes{id title sku price compareAtPrice inventoryQuantity inventoryPolicy}} options{name values}}}`);
+ const pr=p.data.product;
+ console.log("title",pr.title,"| suffix",JSON.stringify(pr.templateSuffix),"| descChars",pr.descriptionHtml.length);
+ pr.images.nodes.forEach((x,i)=>console.log("IMG",i+1,x.width+"x"+x.height,"|",x.url));
+ pr.variants.nodes.forEach(v=>console.log("VAR",v.title,"|",v.sku,"|",v.price,"| cmp",v.compareAtPrice,"| inv",v.inventoryQuantity,v.inventoryPolicy));
+ console.log("OPT",JSON.stringify(pr.options));
+ fs.writeFileSync("stores/tz10ag-fj/data/cam-1to1/cam-product-before.json",JSON.stringify(pr,null,1));
+ const f=await gql(`query{theme(id:"gid://shopify/OnlineStoreTheme/189062381656"){files(filenames:["templates/product.1to1.json"],first:1){nodes{size body{__typename ... on OnlineStoreThemeFileBodyText{content} ... on OnlineStoreThemeFileBodyUrl{url}}}}}}`);
+ const n=f.data.theme.files.nodes[0];
+ let raw=n.body.content||await (await fetch(n.body.url)).text();
+ fs.writeFileSync("stores/tz10ag-fj/data/cam-1to1/product.1to1.current.json",raw);
+ console.log("TEMPLATE current",n.size,"B");
+ const pol=await gql(`query{shop{refundPolicy{body} shippingPolicy{body} contactEmail shopName}}`);
+ fs.writeFileSync("stores/tz10ag-fj/data/cam-1to1/policies.json",JSON.stringify(pol.data.shop,null,1));
+ console.log("SHIP",pol.data.shop.shippingPolicy.body.length,"REFUND",pol.data.shop.refundPolicy.body.length,"email",pol.data.shop.contactEmail,"name",pol.data.shop.shopName);
+})();

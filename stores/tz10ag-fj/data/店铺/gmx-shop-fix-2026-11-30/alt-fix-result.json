@@ -1,0 +1,42 @@
+{
+ "page": [
+  {
+   "handle": "shop",
+   "title": "Shop",
+   "bodyChars": 0,
+   "body": ""
+  }
+ ],
+ "images": [
+  {
+   "handle": "diy-led-pixel-curtain-lights",
+   "title": "DIY LED Pixel Curtain Lights – App-Controlled Animated Christmas Display Screen",
+   "mediaId": "gid://shopify/MediaImage/47382255599704",
+   "altBefore": "GLOMYX",
+   "altNew": "GLOMYX DIY LED pixel curtain lights – app-controlled animated Christmas display",
+   "applied": true,
+   "userErrors": [],
+   "altAfter": "GLOMYX DIY LED pixel curtain lights – app-controlled animated Christmas display"
+  },
+  {
+   "handle": "glowlume-lights",
+   "title": "Glomyx™ — Christmas Tree LED Lights",
+   "mediaId": "gid://shopify/MediaImage/47382613262424",
+   "altBefore": "GLOMYX",
+   "altNew": "GLOMYX Christmas tree LED lights",
+   "applied": true,
+   "userErrors": [],
+   "altAfter": "GLOMYX Christmas tree LED lights"
+  },
+  {
+   "handle": "merryglow-christmas-sky-projector-220307684601",
+   "title": "Glomyx™ Christmas Sky Projector",
+   "mediaId": "gid://shopify/MediaImage/47382813573208",
+   "altBefore": "GLOMYX",
+   "altNew": "GLOMYX Christmas sky projector",
+   "applied": true,
+   "userErrors": [],
+   "altAfter": "GLOMYX Christmas sky projector"
+  }
+ ]
+}

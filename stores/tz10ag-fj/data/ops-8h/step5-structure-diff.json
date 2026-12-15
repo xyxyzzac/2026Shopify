@@ -1,0 +1,149 @@
+{
+ "brightmas": {
+  "source": {
+   "chars": 15916,
+   "h2": 5,
+   "h3": 6,
+   "h4": 0,
+   "p": 24,
+   "img": 7,
+   "details": 0,
+   "section": 1,
+   "style": 1,
+   "ul": 0,
+   "li": 0,
+   "stars": 0,
+   "fb_card": 3,
+   "fb_feature": 3,
+   "fb_benefit": 4,
+   "fb_split": 2,
+   "fb_proof": 1,
+   "mr_card": 0,
+   "tr_card": 0,
+   "faq": 0,
+   "h2texts": [
+    "See Why Everyone’s Lighting Up Their Balcony",
+    "Their Own Little World, Above Yours",
+    "The Best Christmas Decor!",
+    "Warehouse Clearance",
+    "FAQ"
+   ],
+   "h3texts": [
+    "A balcony worth celebrating.",
+    "Change the magic from your phone.",
+    "A little wonder for the whole family.",
+    "Yes — those designs are really made by the lights.",
+    "Before Purchase",
+    "After Purchase"
+   ],
+   "hosts": [
+    "img-va.myshopline.com"
+   ]
+  },
+  "live": {
+   "chars": 20265,
+   "h2": 4,
+   "h3": 9,
+   "h4": 0,
+   "p": 25,
+   "img": 8,
+   "details": 0,
+   "section": 1,
+   "style": 1,
+   "ul": 0,
+   "li": 0,
+   "stars": 0,
+   "fb_card": 3,
+   "fb_feature": 3,
+   "fb_benefit": 4,
+   "fb_split": 2,
+   "fb_proof": 1,
+   "mr_card": 0,
+   "tr_card": 0,
+   "faq": 0,
+   "h2texts": [
+    "See Why Everyone’s Lighting Up Their Balcony",
+    "Their Own Little World, Above Yours",
+    "The Best Christmas Decor!",
+    "FAQ"
+   ],
+   "h3texts": [
+    "A balcony worth celebrating.",
+    "Change the magic from your phone.",
+    "A little wonder for the whole family.",
+    "Yes — those designs are really made by the lights.",
+    "Stock Overload",
+    "Storage Pressure",
+    "Better Value Now",
+    "Before Purchase",
+    "After Purchase"
+   ],
+   "hosts": [
+    "cdn.shopify.com"
+   ]
+  }
+ },
+ "camera": {
+  "source": {
+   "chars": 0,
+   "h2": 0,
+   "h3": 0,
+   "h4": 0,
+   "p": 0,
+   "img": 0,
+   "details": 0,
+   "section": 0,
+   "style": 0,
+   "ul": 0,
+   "li": 0,
+   "stars": 0,
+   "fb_card": 0,
+   "fb_feature": 0,
+   "fb_benefit": 0,
+   "fb_split": 0,
+   "fb_proof": 0,
+   "mr_card": 0,
+   "tr_card": 0,
+   "faq": 0,
+   "h2texts": [],
+   "h3texts": [],
+   "hosts": []
+  },
+  "live": {
+   "chars": 5978,
+   "h2": 1,
+   "h3": 6,
+   "h4": 0,
+   "p": 6,
+   "img": 5,
+   "details": 0,
+   "section": 0,
+   "style": 1,
+   "ul": 3,
+   "li": 16,
+   "stars": 0,
+   "fb_card": 0,
+   "fb_feature": 0,
+   "fb_benefit": 0,
+   "fb_split": 0,
+   "fb_proof": 0,
+   "mr_card": 0,
+   "tr_card": 0,
+   "faq": 0,
+   "h2texts": [
+    "Glomyx 4K 64MP Flip-Screen Digital Camera"
+   ],
+   "h3texts": [
+    "Key features",
+    "Color options",
+    "In the box",
+    "Important battery note",
+    "Color &amp; Accessory Guide",
+    "Need help with an order?"
+   ],
+   "hosts": [
+    "cdn.shopify.com"
+   ]
+  }
+ }
+}

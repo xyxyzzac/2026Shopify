@@ -1,0 +1,20 @@
+{
+ "suffix": "1to1",
+ "updatedAt": "2026-11-27T21:07:19Z",
+ "charsBefore": 17495,
+ "charsAfter": 17508,
+ "equalToSubmitted": true,
+ "newUrlHits": 1,
+ "oldDescImg6Hits": 0,
+ "myshoplineHits": 0,
+ "cdnHits": 8,
+ "imgsCount": 8,
+ "altWarehouse": 1,
+ "widthHeightLeft": 1,
+ "otherImgsIntact": true,
+ "head": {
+  "status": 200,
+  "contentType": "image/jpeg",
+  "bytes": 835377
+ }
+}

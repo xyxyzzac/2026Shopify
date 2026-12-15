@@ -1,0 +1,120 @@
+{
+ "390": {
+  "rows": [
+   {
+    "now": "€21,00",
+    "was": "€29,99",
+    "nowFS": "18px",
+    "wasFS": "12px",
+    "containerFS": "18px",
+    "rects": {
+     "now": [
+      66,
+      357.5,
+      115.5,
+      378.5
+     ],
+     "was": [
+      121.5,
+      358.4,
+      154.5,
+      377.6
+     ]
+    },
+    "xGap": 6,
+    "yOverlap": 19.2,
+    "nowLines": 0
+   },
+   {
+    "now": "€21,00",
+    "was": "€29,99",
+    "nowFS": "18px",
+    "wasFS": "12px",
+    "containerFS": "18px",
+    "rects": {
+     "now": [
+      66,
+      488.6,
+      115.5,
+      509.6
+     ],
+     "was": [
+      121.5,
+      489.5,
+      154.5,
+      508.7
+     ]
+    },
+    "xGap": 6,
+    "yOverlap": 19.2,
+    "nowLines": 0
+   }
+  ],
+  "scrollW": 1544,
+  "innerW": 390,
+  "bundleTitleFS": "16px",
+  "optFS": "11px",
+  "totalFS": "14px",
+  "png": "390x481",
+  "file": "C:/Users/zachary.liu/Desktop/6/2026shopify/stores/tz10ag-fj/data/店铺/gmx-1to1-balcony-2026-12-01/after3-bundle-390.png"
+ },
+ "1440": {
+  "rows": [
+   {
+    "now": "€21,00",
+    "was": "€29,99",
+    "nowFS": "18px",
+    "wasFS": "12px",
+    "containerFS": "18px",
+    "rects": {
+     "now": [
+      1284,
+      603.7,
+      1342.8,
+      634.3
+     ],
+     "was": [
+      1348.8,
+      609.4,
+      1390,
+      628.6
+     ]
+    },
+    "xGap": 6,
+    "yOverlap": 19.2,
+    "nowLines": 1
+   },
+   {
+    "now": "€21,00",
+    "was": "€29,99",
+    "nowFS": "18px",
+    "wasFS": "12px",
+    "containerFS": "18px",
+    "rects": {
+     "now": [
+      1284,
+      697.8,
+      1342.8,
+      728.4
+     ],
+     "was": [
+      1348.8,
+      703.5,
+      1390,
+      722.7
+     ]
+    },
+    "xGap": 6,
+    "yOverlap": 19.2,
+    "nowLines": 1
+   }
+  ],
+  "scrollW": 1440,
+  "innerW": 1440,
+  "bundleTitleFS": "16px",
+  "optFS": "11px",
+  "totalFS": "14px",
+  "png": "654x404",
+  "file": "C:/Users/zachary.liu/Desktop/6/2026shopify/stores/tz10ag-fj/data/店铺/gmx-1to1-balcony-2026-12-01/after3-bundle-1440.png"
+ }
+}

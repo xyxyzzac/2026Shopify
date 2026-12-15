@@ -1,0 +1,827 @@
+[
+ {
+  "handle": "4-pack-men-s-casual-sweat-shorts-stretchable-breathable-knee-length-shorts-with-elastic-waist-219080791335-1",
+  "beforeChars": 4944,
+  "afterChars": 4319,
+  "textChars": 875,
+  "imgBefore": 4,
+  "imgAfter": 4,
+  "extImgs": 4,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 3971,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "oversized-thermal-fleece-drawstring-winter-daily-mens-sweatpants",
+  "beforeChars": 8483,
+  "afterChars": 7971,
+  "textChars": 1167,
+  "imgBefore": 9,
+  "imgAfter": 9,
+  "extImgs": 9,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 7188,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "5-packoversized-unisex-vintage-heavyweight-cotton-t-shirts-2196492748344",
+  "beforeChars": 7446,
+  "afterChars": 6748,
+  "textChars": 1813,
+  "imgBefore": 2,
+  "imgAfter": 2,
+  "extImgs": 2,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 6748,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "4-packmens-solid-pocket-lightweight-breathable-casual-workout-shorts-2196492761918",
+  "beforeChars": 6642,
+  "afterChars": 6035,
+  "textChars": 750,
+  "imgBefore": 6,
+  "imgAfter": 6,
+  "extImgs": 6,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 5600,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "cotton-2-piece-all-over-leopard-print-streetwear-set",
+  "beforeChars": 15703,
+  "afterChars": 15332,
+  "textChars": 2776,
+  "imgBefore": 15,
+  "imgAfter": 15,
+  "extImgs": 15,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 14027,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "4-pack-oversized-cotton-t-shirts-unisex-1731708399597753084",
+  "beforeChars": 16273,
+  "afterChars": 10857,
+  "textChars": 2798,
+  "imgBefore": 7,
+  "imgAfter": 7,
+  "extImgs": 7,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 10248,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "unisex-acid-wash-tank-top-vintage-cotton-tee-219197557818",
+  "beforeChars": 189,
+  "afterChars": 0,
+  "textChars": 0,
+  "imgBefore": 0,
+  "imgAfter": 0,
+  "extImgs": 0,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 0,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1",
+  "beforeChars": 16345,
+  "afterChars": 16071,
+  "textChars": 2304,
+  "imgBefore": 19,
+  "imgAfter": 19,
+  "extImgs": 19,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 14418,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "enchante-floral-lace-plus-size-minimizer-bra-219306657096",
+  "beforeChars": 5178,
+  "afterChars": 4728,
+  "textChars": 11,
+  "imgBefore": 19,
+  "imgAfter": 19,
+  "extImgs": 19,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 4728,
+   "spz": 0,
+   "heightAttrs": 1,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "5-packmens-5-pack-quick-dry-athletic-shorts-2196492752046",
+  "beforeChars": 2728,
+  "afterChars": 2008,
+  "textChars": 228,
+  "imgBefore": 1,
+  "imgAfter": 1,
+  "extImgs": 1,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 1921,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "womens-strapless-front-closure-bra-push-up-padded-add-cup-non-slip-wireless-supportive-seamless-comfortable-tube-jelly-bra-a-b-c-cup-summervibe",
+  "beforeChars": 7426,
+  "afterChars": 6862,
+  "textChars": 1734,
+  "imgBefore": 8,
+  "imgAfter": 8,
+  "extImgs": 8,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 6862,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "6-pack-12-packmens-crew-neck-cotton-short-sleeve-tees-2196492753280",
+  "beforeChars": 2854,
+  "afterChars": 2134,
+  "textChars": 751,
+  "imgBefore": 1,
+  "imgAfter": 1,
+  "extImgs": 1,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 2134,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "summervibes-mens-cotton-crew-neck-t-shirt-set-3-pack-219720385308-jx72",
+  "beforeChars": 15490,
+  "afterChars": 15200,
+  "textChars": 2550,
+  "imgBefore": 18,
+  "imgAfter": 18,
+  "extImgs": 18,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 13634,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "3-packpremium-ultra-soft-cotton-fitted-tank-2196492755748",
+  "beforeChars": 5567,
+  "afterChars": 5155,
+  "textChars": 815,
+  "imgBefore": 0,
+  "imgAfter": 0,
+  "extImgs": 0,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 5155,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "3-packathletic-shorts-lightweight-moisture-wicking-with-zipper-pockets-2196492759450",
+  "beforeChars": 2768,
+  "afterChars": 2023,
+  "textChars": 970,
+  "imgBefore": 1,
+  "imgAfter": 1,
+  "extImgs": 1,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 2023,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits",
+  "beforeChars": 14097,
+  "afterChars": 13536,
+  "textChars": 4644,
+  "imgBefore": 7,
+  "imgAfter": 7,
+  "extImgs": 6,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 12927,
+   "spz": 0,
+   "heightAttrs": 1,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "cotton-linen-wide-leg-pants-for-men-women-summer-comfort-219378434976",
+  "beforeChars": 7229,
+  "afterChars": 6687,
+  "textChars": 1061,
+  "imgBefore": 8,
+  "imgAfter": 8,
+  "extImgs": 8,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 5991,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "trailblazer-slim-fit-white-and-black-tees-crewneck-3-pack-218934847161",
+  "beforeChars": 3196,
+  "afterChars": 1340,
+  "textChars": 660,
+  "imgBefore": 0,
+  "imgAfter": 0,
+  "extImgs": 0,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 1340,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "vintage-acid-wash-cotton-elastic-drawstring-pocket-casual-athletic-unisex-shorts",
+  "beforeChars": 5643,
+  "afterChars": 5089,
+  "textChars": 708,
+  "imgBefore": 7,
+  "imgAfter": 7,
+  "extImgs": 7,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 4828,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "trailblazer-slim-fit-crewneck-tees-3-pack-1729397879377990041",
+  "beforeChars": 4928,
+  "afterChars": 4540,
+  "textChars": 2303,
+  "imgBefore": 0,
+  "imgAfter": 0,
+  "extImgs": 0,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 4540,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "6-packpremium-crew-neck-t-shirt-2196492764386",
+  "beforeChars": 4788,
+  "afterChars": 4332,
+  "textChars": 413,
+  "imgBefore": 0,
+  "imgAfter": 0,
+  "extImgs": 0,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 4332,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "mens-zip-up-hoodie-drawstring-sweatpants-set-2-piece-1729468361476706983",
+  "beforeChars": 16292,
+  "afterChars": 15857,
+  "textChars": 4682,
+  "imgBefore": 13,
+  "imgAfter": 13,
+  "extImgs": 13,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 14726,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "5-packmens-dry-fit-moisture-wicking-fabric-polo-collar-shirt-menswear-stylish-ribbed-sleeve-2196492749578",
+  "beforeChars": 3965,
+  "afterChars": 3241,
+  "textChars": 751,
+  "imgBefore": 1,
+  "imgAfter": 1,
+  "extImgs": 1,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 3154,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "4-packoversized-vintage-washed-cotton-tees-sleeveless-vests-2196492758216",
+  "beforeChars": 4381,
+  "afterChars": 3661,
+  "textChars": 930,
+  "imgBefore": 1,
+  "imgAfter": 1,
+  "extImgs": 1,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 3574,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "mens-knitted-half-zip-fitted-polo-neck-sweater-1731956691537596603",
+  "beforeChars": 15955,
+  "afterChars": 15543,
+  "textChars": 2578,
+  "imgBefore": 14,
+  "imgAfter": 14,
+  "extImgs": 14,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 14325,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "mens-solid-polo-shirt-drawstring-waist-shorts-set-219720379035",
+  "beforeChars": 18054,
+  "afterChars": 17090,
+  "textChars": 2273,
+  "imgBefore": 23,
+  "imgAfter": 23,
+  "extImgs": 23,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 17090,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "mens-cotton-waffle-knit-henley-thermal-shirt-1729627600250638734",
+  "beforeChars": 7532,
+  "afterChars": 6834,
+  "textChars": 3175,
+  "imgBefore": 1,
+  "imgAfter": 1,
+  "extImgs": 1,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 6747,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "homug-mens-tactical-cargo-pants-4-pack-1732253266243654550",
+  "beforeChars": 13385,
+  "afterChars": 12803,
+  "textChars": 4854,
+  "imgBefore": 6,
+  "imgAfter": 6,
+  "extImgs": 6,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 12281,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "ekko-lifestyle-beater-true-to-size-soft-fit-everyday-219762637284",
+  "beforeChars": 6621,
+  "afterChars": 5921,
+  "textChars": 2417,
+  "imgBefore": 1,
+  "imgAfter": 1,
+  "extImgs": 1,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 5834,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "leopard-print-casual-trousers-with-side-pockets-1732456197372351207-nlts",
+  "beforeChars": 15703,
+  "afterChars": 15332,
+  "textChars": 2776,
+  "imgBefore": 15,
+  "imgAfter": 15,
+  "extImgs": 15,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 14027,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "homug-mens-windproof-warm-tactical-cargo-pants-for-outdoors-1731640525806539670",
+  "beforeChars": 12613,
+  "afterChars": 11919,
+  "textChars": 2599,
+  "imgBefore": 7,
+  "imgAfter": 7,
+  "extImgs": 7,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 11310,
+   "spz": 0,
+   "heightAttrs": 1,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878",
+  "beforeChars": 189,
+  "afterChars": 0,
+  "textChars": 0,
+  "imgBefore": 0,
+  "imgAfter": 0,
+  "extImgs": 0,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 0,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ },
+ {
+  "handle": "shecurve-faja-shapewear-bodysuit-for-women-1732131533229822183e1c4e5ae-4c5b-4a91-91d5-511dca77c855",
+  "beforeChars": 20170,
+  "afterChars": 15071,
+  "textChars": 3040,
+  "imgBefore": 10,
+  "imgAfter": 10,
+  "extImgs": 10,
+  "unmapped": 0,
+  "gates": {
+   "textSame": true,
+   "imgCountSame": true,
+   "noUnmapped": true,
+   "noSpz": true
+  },
+  "applied": true,
+  "userErrors": [],
+  "readback": {
+   "chars": 14201,
+   "spz": 0,
+   "heightAttrs": 0,
+   "extImgs": 0,
+   "textSame": true
+  }
+ }
+]

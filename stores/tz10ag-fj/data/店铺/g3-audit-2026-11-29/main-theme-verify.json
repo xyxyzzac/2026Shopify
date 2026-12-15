@@ -1,0 +1,32 @@
+{
+ "checkedAt": "2026-11-29T17:24:35.076Z",
+ "main": {
+  "id": "gid://shopify/OnlineStoreTheme/189095772248",
+  "name": "pdp-motor-1to1-2026-11-28",
+  "role": "MAIN",
+  "updatedAt": "2026-11-29T17:14:58Z"
+ },
+ "files": [
+  {
+   "filename": "assets/hdt-policy.css",
+   "size": "3709",
+   "chars": 3580,
+   "marker": true,
+   "gmxCare": false
+  },
+  {
+   "filename": "templates/index.json",
+   "size": "71555",
+   "chars": 71900,
+   "marker": false,
+   "gmxCare": false
+  },
+  {
+   "filename": "templates/product.1to1-cam.json",
+   "size": "42349",
+   "chars": 44666,
+   "marker": false,
+   "gmxCare": true
+  }
+ ]
+}

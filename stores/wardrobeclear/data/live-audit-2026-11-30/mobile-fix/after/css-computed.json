@@ -1,0 +1,32 @@
+{
+ "390": {
+  "iconMinH": "44px",
+  "iconH": 44,
+  "iconMinW": "44px",
+  "linkMinH": "44px",
+  "linkH": 44,
+  "btnMinH": "44px",
+  "btnH": 44,
+  "tableLayout": "fixed",
+  "tableW": 390,
+  "tdFont": "13px",
+  "tdPad": "8px 6px",
+  "docW": 390,
+  "innerW": 390
+ },
+ "1440": {
+  "iconMinH": "0px",
+  "iconH": 16,
+  "iconMinW": "0px",
+  "linkMinH": "0px",
+  "linkH": 16,
+  "btnMinH": "0px",
+  "btnH": 26,
+  "tableLayout": "auto",
+  "tableW": 192,
+  "tdFont": "15px",
+  "tdPad": "15px",
+  "docW": 1440,
+  "innerW": 1440
+ }
+}

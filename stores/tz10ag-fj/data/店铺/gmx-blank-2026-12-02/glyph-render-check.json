@@ -1,0 +1,73 @@
+{
+ "whyCellRaw": "sy Installation</td><td>✓</td><td>—</td></tr>\n      <tr><td>Custom Designs</td><td>��</td><td>—</td></tr>\n      <tr><td>Phone Control</td><td>✓</td><td>—</td></tr>\n      <tr><td>Vibrant Displays</td><td>✓</td><td>—</td></tr>\n      <tr><td>Multiple Animations</td><td>✓</td><td>—</td></tr>\n    </tbody>\n  </table>\n  <p cl",
+ "entities": [
+  "&#9201;",
+  "&#127760;",
+  "&#128274;"
+ ],
+ "shots": [
+  {
+   "name": "g-pill",
+   "file": "glyph-g-pill.png",
+   "text": "✨ Now Available in 1M, 2M & 3M — Light Up Your Space Today!",
+   "fontFamily": "\"Albert Sans\", serif",
+   "fontSize": "14px",
+   "w": 442,
+   "h": 42
+  },
+  {
+   "name": "g-steps",
+   "file": "glyph-g-steps.png",
+   "text": "✨",
+   "fontFamily": "\"Albert Sans\", serif",
+   "fontSize": "24px",
+   "w": 282,
+   "h": 24
+  },
+  {
+   "name": "g-cta",
+   "file": "glyph-g-cta.png",
+   "text": "🎄 ✨ 🎁",
+   "fontFamily": "\"Albert Sans\", serif",
+   "fontSize": "22px",
+   "w": 1136,
+   "h": 37
+  },
+  {
+   "name": "g-table-cell",
+   "file": "glyph-g-table-cell.png",
+   "text": "✓",
+   "fontFamily": "\"Albert Sans\", serif",
+   "fontSize": "16px",
+   "w": 150,
+   "h": 54
+  },
+  {
+   "name": "g-stars",
+   "file": "glyph-g-stars.png",
+   "text": "★★★★★",
+   "fontFamily": "\"Albert Sans\", serif",
+   "fontSize": "15px",
+   "w": 341,
+   "h": 26
+  },
+  {
+   "name": "g-explore",
+   "file": "glyph-g-explore.png",
+   "text": "Explore The Lights ↑",
+   "fontFamily": "\"Albert Sans\", serif",
+   "fontSize": "16px",
+   "w": 203,
+   "h": 48
+  },
+  {
+   "name": "g-wonder-emoji",
+   "file": "glyph-g-wonder-emoji.png",
+   "text": "🛠️",
+   "fontFamily": "\"Albert Sans\", serif",
+   "fontSize": "24px",
+   "w": 232,
+   "h": 24
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+ "theme": "gid://shopify/OnlineStoreTheme/189067198552",
+ "readback": {
+  "id": "gid://shopify/OnlineStoreTheme/189067198552",
+  "name": "pdp-cam-1to1-2026-11-28",
+  "role": "UNPUBLISHED",
+  "files": {
+   "nodes": [
+    {
+     "filename": "sections/desc-fullwidth.liquid",
+     "size": "568"
+    },
+    {
+     "filename": "templates/product.1to1.json",
+     "size": "7846"
+    },
+    {
+     "filename": "templates/product.1to1cam.json",
+     "size": "7635"
+    }
+   ]
+  }
+ }
+}

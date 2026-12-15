@@ -1,0 +1,68 @@
+{
+ "1750-current": {
+  "cardBottom": 8490,
+  "rvTop": 8627,
+  "headTop": 8691,
+  "cardToHead": 201,
+  "lastTextToHead": 236,
+  "listTop": 8790,
+  "afterGap": 0,
+  "pageH": 11415,
+  "overflow": 0
+ },
+ "1750-v1_only_padding": {
+  "cardBottom": 8490,
+  "rvTop": 8627,
+  "headTop": 8691,
+  "cardToHead": 201,
+  "lastTextToHead": 236,
+  "listTop": 8790,
+  "afterGap": 0,
+  "pageH": 11415,
+  "overflow": 0
+ },
+ "1750-v2_full": {
+  "cardBottom": 8490,
+  "rvTop": 8627,
+  "headTop": 8627,
+  "cardToHead": 137,
+  "lastTextToHead": 172,
+  "listTop": 8726,
+  "afterGap": 0,
+  "pageH": 11287,
+  "overflow": 0
+ },
+ "390-current": {
+  "cardBottom": 8801,
+  "rvTop": 8881,
+  "headTop": 8921,
+  "cardToHead": 120,
+  "lastTextToHead": 140,
+  "listTop": 9013,
+  "afterGap": 0,
+  "pageH": 13713,
+  "overflow": 0
+ },
+ "390-v1_only_padding": {
+  "cardBottom": 8801,
+  "rvTop": 8881,
+  "headTop": 8921,
+  "cardToHead": 120,
+  "lastTextToHead": 140,
+  "listTop": 9013,
+  "afterGap": 0,
+  "pageH": 13713,
+  "overflow": 0
+ },
+ "390-v2_full": {
+  "cardBottom": 8801,
+  "rvTop": 8881,
+  "headTop": 8881,
+  "cardToHead": 80,
+  "lastTextToHead": 100,
+  "listTop": 8973,
+  "afterGap": 0,
+  "pageH": 13633,
+  "overflow": 0
+ }
+}

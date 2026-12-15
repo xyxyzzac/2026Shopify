@@ -1,0 +1,309 @@
+{
+  "measuredAt": "2026-11-14T20:03:52.521Z",
+  "skuFilesTotal": 35,
+  "changedFiles": 32,
+  "changedLines": 32,
+  "index": {
+    "path": "_索引.md",
+    "changedEntries": 35,
+    "noteInserted": true
+  },
+  "records": [
+    {
+      "file": "3-packathletic-shorts-lightweight-moisture-wicking-with-zipper-pockets-2196492759450.md",
+      "line": 9,
+      "before": "- 售价：14.99 SGD　划线价：24.99 SGD",
+      "after": "- 售价：14.99 USD　划线价：24.99 USD　*（CEO 已批 · 11-15 校正；原「14.99 SGD / 24.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "14.99 SGD",
+        "24.99 SGD"
+      ]
+    },
+    {
+      "file": "3-packpremium-ultra-soft-cotton-fitted-tank-2196492755748.md",
+      "line": 9,
+      "before": "- 售价：17.99 SGD　划线价：29.99 SGD",
+      "after": "- 售价：17.99 USD　划线价：29.99 USD　*（CEO 已批 · 11-15 校正；原「17.99 SGD / 29.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "17.99 SGD",
+        "29.99 SGD"
+      ]
+    },
+    {
+      "file": "4-pack-men-s-casual-sweat-shorts-stretchable-breathable-knee-length-shorts-with-elastic-waist-219080791335-1.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：无",
+      "after": "- 售价：19.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「19.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD"
+      ]
+    },
+    {
+      "file": "4-pack-oversized-cotton-t-shirts-unisex-1731708399597753084.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：无",
+      "after": "- 售价：19.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「19.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD"
+      ]
+    },
+    {
+      "file": "4-packfall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants-d845.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：无",
+      "after": "- 售价：19.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「19.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD"
+      ]
+    },
+    {
+      "file": "4-packfall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpantsthickened-version-a0mn.md",
+      "line": 9,
+      "before": "- 售价：23.98 SGD　划线价：无",
+      "after": "- 售价：23.98 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「23.98 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "23.98 SGD"
+      ]
+    },
+    {
+      "file": "4-packmens-solid-pocket-lightweight-breathable-casual-workout-shorts-2196492761918.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：29.99 SGD",
+      "after": "- 售价：19.99 USD　划线价：29.99 USD　*（CEO 已批 · 11-15 校正；原「19.99 SGD / 29.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD",
+        "29.99 SGD"
+      ]
+    },
+    {
+      "file": "4-packoversized-vintage-washed-cotton-tees-sleeveless-vests-2196492758216.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：29.99 SGD",
+      "after": "- 售价：19.99 USD　划线价：29.99 USD　*（CEO 已批 · 11-15 校正；原「19.99 SGD / 29.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD",
+        "29.99 SGD"
+      ]
+    },
+    {
+      "file": "5-packmens-5-pack-quick-dry-athletic-shorts-2196492752046.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：29.99 SGD",
+      "after": "- 售价：19.99 USD　划线价：29.99 USD　*（CEO 已批 · 11-15 校正；原「19.99 SGD / 29.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD",
+        "29.99 SGD"
+      ]
+    },
+    {
+      "file": "5-packmens-dry-fit-moisture-wicking-fabric-polo-collar-shirt-menswear-stylish-ribbed-sleeve-2196492749578.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：45.99 SGD",
+      "after": "- 售价：19.99 USD　划线价：45.99 USD　*（CEO 已批 · 11-15 校正；原「19.99 SGD / 45.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD",
+        "45.99 SGD"
+      ]
+    },
+    {
+      "file": "6-pack-12-packmens-crew-neck-cotton-short-sleeve-tees-2196492753280.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：49.99 SGD",
+      "after": "- 售价：19.99 USD　划线价：49.99 USD　*（CEO 已批 · 11-15 校正；原「19.99 SGD / 49.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD",
+        "49.99 SGD"
+      ]
+    },
+    {
+      "file": "6-packpremium-crew-neck-t-shirt-2196492764386.md",
+      "line": 9,
+      "before": "- 售价：23.99 SGD　划线价：54.00 SGD",
+      "after": "- 售价：23.99 USD　划线价：54.00 USD　*（CEO 已批 · 11-15 校正；原「23.99 SGD / 54.00 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "23.99 SGD",
+        "54.00 SGD"
+      ]
+    },
+    {
+      "file": "cotton-2-piece-all-over-leopard-print-streetwear-set.md",
+      "line": 9,
+      "before": "- 售价：15.0 SGD　划线价：无",
+      "after": "- 售价：15.0 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「15.0 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "15.0 SGD"
+      ]
+    },
+    {
+      "file": "cotton-linen-wide-leg-pants-for-men-women-summer-comfort-219378434976.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：无",
+      "after": "- 售价：19.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「19.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD"
+      ]
+    },
+    {
+      "file": "ekko-lifestyle-beater-true-to-size-soft-fit-everyday-219762637284.md",
+      "line": 9,
+      "before": "- 售价：15.99 SGD　划线价：无",
+      "after": "- 售价：15.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「15.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "15.99 SGD"
+      ]
+    },
+    {
+      "file": "enchante-floral-lace-plus-size-minimizer-bra-219306657096.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：无",
+      "after": "- 售价：19.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「19.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD"
+      ]
+    },
+    {
+      "file": "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：无",
+      "after": "- 售价：19.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「19.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD"
+      ]
+    },
+    {
+      "file": "homug-mens-tactical-cargo-pants-4-pack-1732253266243654550.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：无",
+      "after": "- 售价：19.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「19.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD"
+      ]
+    },
+    {
+      "file": "homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878.md",
+      "line": 9,
+      "before": "- 售价：23.98 SGD　划线价：无",
+      "after": "- 售价：23.98 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「23.98 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "23.98 SGD"
+      ]
+    },
+    {
+      "file": "homug-mens-windproof-warm-tactical-cargo-pants-for-outdoors-1731640525806539670.md",
+      "line": 9,
+      "before": "- 售价：23.98 SGD　划线价：无",
+      "after": "- 售价：23.98 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「23.98 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "23.98 SGD"
+      ]
+    },
+    {
+      "file": "leopard-print-casual-trousers-with-side-pockets-1732456197372351207-nlts.md",
+      "line": 9,
+      "before": "- 售价：14.99 SGD　划线价：无",
+      "after": "- 售价：14.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「14.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "14.99 SGD"
+      ]
+    },
+    {
+      "file": "mens-cotton-waffle-knit-henley-thermal-shirt-1729627600250638734.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：无",
+      "after": "- 售价：19.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「19.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD"
+      ]
+    },
+    {
+      "file": "mens-knitted-half-zip-fitted-polo-neck-sweater-1731956691537596603.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：无",
+      "after": "- 售价：19.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「19.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD"
+      ]
+    },
+    {
+      "file": "mens-solid-polo-shirt-drawstring-waist-shorts-set-219720379035.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：无",
+      "after": "- 售价：19.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「19.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD"
+      ]
+    },
+    {
+      "file": "mens-zip-up-hoodie-drawstring-sweatpants-set-2-piece-1729468361476706983.md",
+      "line": 9,
+      "before": "- 售价：15.99 SGD　划线价：无",
+      "after": "- 售价：15.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「15.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "15.99 SGD"
+      ]
+    },
+    {
+      "file": "oversized-thermal-fleece-drawstring-winter-daily-mens-sweatpants.md",
+      "line": 9,
+      "before": "- 售价：14.99 SGD　划线价：无",
+      "after": "- 售价：14.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「14.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "14.99 SGD"
+      ]
+    },
+    {
+      "file": "summervibes-mens-cotton-crew-neck-t-shirt-set-3-pack-219720385308-jx72.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：无",
+      "after": "- 售价：19.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「19.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD"
+      ]
+    },
+    {
+      "file": "trailblazer-slim-fit-crewneck-tees-3-pack-1729397879377990041.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：无",
+      "after": "- 售价：19.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「19.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD"
+      ]
+    },
+    {
+      "file": "trailblazer-slim-fit-white-and-black-tees-crewneck-3-pack-218934847161.md",
+      "line": 9,
+      "before": "- 售价：19.99 SGD　划线价：无",
+      "after": "- 售价：19.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「19.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "19.99 SGD"
+      ]
+    },
+    {
+      "file": "unisex-acid-wash-tank-top-vintage-cotton-tee-219197557818.md",
+      "line": 9,
+      "before": "- 售价：15.99 SGD　划线价：无",
+      "after": "- 售价：15.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「15.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "15.99 SGD"
+      ]
+    },
+    {
+      "file": "vintage-acid-wash-cotton-elastic-drawstring-pocket-casual-athletic-unisex-shorts.md",
+      "line": 9,
+      "before": "- 售价：17.99 SGD　划线价：无",
+      "after": "- 售价：17.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「17.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "17.99 SGD"
+      ]
+    },
+    {
+      "file": "womens-strapless-front-closure-bra-push-up-padded-add-cup-non-slip-wireless-supportive-seamless-comfortable-tube-jelly-bra-a-b-c-cup-summervibe.md",
+      "line": 9,
+      "before": "- 售价：9.99 SGD　划线价：无",
+      "after": "- 售价：9.99 USD　划线价：无　*（CEO 已批 · 11-15 校正；原「9.99 SGD」作废——店铺币种为 USD，只改币种标注、价格数字未动）*",
+      "tokens": [
+        "9.99 SGD"
+      ]
+    }
+  ]
+}

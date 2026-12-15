@@ -1,0 +1,37 @@
+{
+ "item": "25",
+ "title": "首页卡片图整图可见（object-fit:contain，仅本 section）",
+ "mode": "apply",
+ "at": "2026-11-29T15:27:21.804Z",
+ "before": {
+  "bytes": 6775,
+  "sha1_16": "cf59aa6b6b595906",
+  "styleClose": 1,
+  "contain": 0,
+  "itemSel": 4
+ },
+ "after": {
+  "bytes": 6978,
+  "sha1_16": "b18cc0496fd41400",
+  "contain": 1,
+  "rule": 1,
+  "sectionScoped": true
+ },
+ "upsert": {
+  "upsertedThemeFiles": [
+   {
+    "filename": "sections/gmx-product-grid.liquid",
+    "size": "7210"
+   }
+  ],
+  "userErrors": []
+ },
+ "readback": {
+  "bytes": 7210,
+  "sha1_16": "b18cc0496fd41400",
+  "contain": 1,
+  "rule": 1,
+  "sectionScoped": true,
+  "passed": true
+ }
+}

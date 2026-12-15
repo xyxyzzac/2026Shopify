@@ -1,0 +1,23 @@
+[
+ {
+  "id": "gid://shopify/ProductVariant/68123666874456",
+  "title": "2 Projectors",
+  "sku": "2203076846032-2 Projectors",
+  "price": "36.99",
+  "compareAtPrice": "184.95"
+ },
+ {
+  "id": "gid://shopify/ProductVariant/68123666907224",
+  "title": "4 Projectors",
+  "sku": "2203076846043-4 Projectors",
+  "price": "39.99",
+  "compareAtPrice": "199.95"
+ },
+ {
+  "id": "gid://shopify/ProductVariant/68123666939992",
+  "title": "6 Projectors",
+  "sku": "2203076846054-6 Projectors",
+  "price": "44.99",
+  "compareAtPrice": "224.95"
+ }
+]

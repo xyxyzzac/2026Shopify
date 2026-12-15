@@ -1,0 +1,86 @@
+[
+  {
+    "k": "main-product",
+    "type": "main-product",
+    "len": 0,
+    "head": ""
+  },
+  {
+    "k": "sidebar",
+    "type": "sidebar-product",
+    "len": 0,
+    "head": ""
+  },
+  {
+    "k": "balcony-hero",
+    "type": "custom-liquid",
+    "len": 4337,
+    "head": " <style> #kb{--kb-ink:#141414;--kb-mute:#6d6d6d;--kb-line:#ececec;--kb-red:#db1215;--kb-wr"
+  },
+  {
+    "k": "balcony-smart",
+    "type": "custom-liquid",
+    "len": 660,
+    "head": "<div id=\"kb\"> <section class=\"kb-sec\"> <p class=\"kb-eye\">SMART CHRISTMAS LIGHTING</p> <h2 "
+  },
+  {
+    "k": "balcony-moment",
+    "type": "custom-liquid",
+    "len": 671,
+    "head": "<div id=\"kb\"> <section class=\"kb-sec\"> <p class=\"kb-eye\">CREATE YOUR CHRISTMAS MOMENT</p> "
+  },
+  {
+    "k": "balcony-steps",
+    "type": "custom-liquid",
+    "len": 1184,
+    "head": "<div id=\"kb\"> <section class=\"kb-sec\"> <h2 class=\"kb-h\">From Simple Setup to Holiday Magic"
+  },
+  {
+    "k": "balcony-action",
+    "type": "custom-liquid",
+    "len": 996,
+    "head": "<div id=\"kb\"> <section class=\"kb-sec\"> <p class=\"kb-eye\">SEE THE TRANSFORMATION</p> <h2 cl"
+  },
+  {
+    "k": "balcony-control",
+    "type": "custom-liquid",
+    "len": 890,
+    "head": "<div id=\"kb\"> <section class=\"kb-sec\"> <p class=\"kb-eye\">CONTROL THE MAGIC</p> <h2 class=\""
+  },
+  {
+    "k": "balcony-wonder",
+    "type": "custom-liquid",
+    "len": 1097,
+    "head": "<div id=\"kb\"> <section class=\"kb-sec\"> <h2 class=\"kb-h\">Make your balcony a bright holiday"
+  },
+  {
+    "k": "balcony-moments",
+    "type": "custom-liquid",
+    "len": 494,
+    "head": "<div id=\"kb\"> <section class=\"kb-sec\"> <p class=\"kb-eye\">UNLIMITED FESTIVE INSPIRATION</p>"
+  },
+  {
+    "k": "balcony-why",
+    "type": "custom-liquid",
+    "len": 1071,
+    "head": "<div id=\"kb\"> <section class=\"kb-sec\"> <p class=\"kb-eye\">A BETTER WAY TO DECORATE</p> <h2 "
+  },
+  {
+    "k": "balcony-reviews",
+    "type": "custom-liquid",
+    "len": 1865,
+    "head": "<div id=\"kb\"> <section class=\"kb-sec\"> <h2 class=\"kb-h\">What People Are Saying</h2> <p cla"
+  },
+  {
+    "k": "balcony-cta",
+    "type": "custom-liquid",
+    "len": 558,
+    "head": "<div id=\"kb\"> <section class=\"kb-sec\" style=\"padding-bottom:64px\"> <div class=\"kb-cta\"> <d"
+  },
+  {
+    "k": "balcony-keep",
+    "type": "custom-liquid",
+    "len": 17728,
+    "head": "<style> #festive-balcony,#festive-balcony *{box-sizing:border-box;min-width:0}#festive-bal"
+  }
+]

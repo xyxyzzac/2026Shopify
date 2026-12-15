@@ -1,0 +1,13 @@
+﻿const fs=require("fs");
+const md=fs.readFileSync("stores/tz10ag-fj/变更单/2026-11-28-G3-两品整页1比1复刻变更单.md","utf8");
+const blocks=[...md.matchAll(/```liquid\r?\n([\s\S]*?)```/g)].map(m=>m[1]);
+console.log("liquid blocks",blocks.length, blocks.map(b=>b.length));
+const src=blocks[0];
+const open=(src.match(/\{%-?\s*(if|case|for|unless)\b/g)||[]).length;
+const close=(src.match(/\{%-?\s*end(if|case|for|unless)\b/g)||[]).length;
+console.log("open",open,"close",close);
+const tags=(src.match(/\{%[\s\S]*?%\}/g)||[]);
+const bad=tags.filter(t=>!/^\{%-?\s*(if|elsif|else|endif|case|when|endcase|assign|for|endfor|unless|endunless|comment|endcomment)\b/.test(t));
+console.log("suspicious tags",bad);
+const styles=(src.match(/style="/g)||[]).length;
+console.log("style attrs",styles);

@@ -1,0 +1,2385 @@
+{
+  "measuredAt": "2026-11-14T20:07:20.240Z",
+  "shop": "xhj8pg-ir.myshopify.com",
+  "apiVersion": "2024-10",
+  "pages": 1,
+  "productCount": 35,
+  "products": [
+    {
+      "id": "gid://shopify/Product/15454997283049",
+      "handle": "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+      "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+      "variantsCount": {
+        "count": 207
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Rose red + navy blue + light gray + black"
+            },
+            {
+              "name": "Light gray + White + Black + Dark gray"
+            },
+            {
+              "name": "Rose red + Apricot + Navy blue + Light gray"
+            },
+            {
+              "name": "Dark gray + navy blue + light gray + black"
+            },
+            {
+              "name": "Apricot + Concealed Blue + Light Gray + Black"
+            },
+            {
+              "name": "Light gray + light gray + black + black"
+            },
+            {
+              "name": "Navy blue + dark gray + rose red + light gray"
+            },
+            {
+              "name": "Light gray + Light gray + Black + Dark gray"
+            },
+            {
+              "name": "Light gray + black + black + dark gray"
+            },
+            {
+              "name": "Light gray + black + dark gray + dark gray"
+            },
+            {
+              "name": "White + Navy Blue + Light Gray + Black"
+            },
+            {
+              "name": "Dark gray + Apricot color + Light gray + Black"
+            },
+            {
+              "name": "White + Rose Pink + Light Gray + Black"
+            },
+            {
+              "name": "Dark gray + rose red + light gray + black"
+            },
+            {
+              "name": "Dark gray + Apricot color + Concealed blue + Light gray"
+            },
+            {
+              "name": "Black + Light Gray + Concealed Blue + Coffee"
+            },
+            {
+              "name": "Black + Light Gray + Coffee + Dark Gray"
+            },
+            {
+              "name": "Black + Light Gray + Coffee + Apricot"
+            },
+            {
+              "name": "Black + Concealed Blue + Coffee + Dark Gray"
+            },
+            {
+              "name": "Black + Coffee + Dark Gray + Apricot"
+            },
+            {
+              "name": "Orange + Navy Blue + Dark Gray + Rose Red"
+            },
+            {
+              "name": "Orange + Navy Blue + Black + Apricot"
+            },
+            {
+              "name": "Leopard Print"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "XXS"
+            },
+            {
+              "name": "XS"
+            },
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            },
+            {
+              "name": "XXXL"
+            },
+            {
+              "name": "XXXXL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454997479657",
+      "handle": "4-pack-men-s-casual-sweat-shorts-stretchable-breathable-knee-length-shorts-with-elastic-waist-219080791335-1",
+      "title": "(4-pack)Men’s Casual Sweat Stretchable Breathable Knee-Length Shorts",
+      "variantsCount": {
+        "count": 162
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Light gray + black + rose red + navy blue"
+            },
+            {
+              "name": "Light gray + black + navy blue + dark gray"
+            },
+            {
+              "name": "Light gray + black + white + dark gray"
+            },
+            {
+              "name": "Light gray + black + black + navy blue"
+            },
+            {
+              "name": "Light gray + Light gray + Black + Concealed blue"
+            },
+            {
+              "name": "Light gray + black + black + white"
+            },
+            {
+              "name": "Light gray + black + rose red + dark gray"
+            },
+            {
+              "name": "Light gray + black + black + dark gray"
+            },
+            {
+              "name": "Light gray + Light gray + Black + Rose red"
+            },
+            {
+              "name": "Light gray + black + dark gray + dark gray"
+            },
+            {
+              "name": "Light gray + White + Dark gray + Dark gray"
+            },
+            {
+              "name": "Light gray + Light gray + White + Dark gray"
+            },
+            {
+              "name": "Light gray + Light gray + Black + White"
+            },
+            {
+              "name": "Light gray + light gray + black + black"
+            },
+            {
+              "name": "Light gray + Light gray + Black + Dark gray"
+            },
+            {
+              "name": "Light gray + Light gray + Dark gray + Dark gray"
+            },
+            {
+              "name": "Light gray + black + black + rose red"
+            },
+            {
+              "name": "Light gray + black + white + dark gray + rose red + navy blue"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "XXS"
+            },
+            {
+              "name": "XS"
+            },
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            },
+            {
+              "name": "XXXL"
+            },
+            {
+              "name": "XXXXL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454997610729",
+      "handle": "oversized-thermal-fleece-drawstring-winter-daily-mens-sweatpants",
+      "title": "Oversized Thermal Fleece Drawstring Winter Daily Mens Sweatpants",
+      "variantsCount": {
+        "count": 120
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Black+dark gray+light gray"
+            },
+            {
+              "name": "Black+light gray+navy blue"
+            },
+            {
+              "name": "Black+dark gray+navy blue"
+            },
+            {
+              "name": "Black+light gray+lake green"
+            },
+            {
+              "name": "Black+light gray+rose red"
+            },
+            {
+              "name": "Black+light gray+apricot"
+            },
+            {
+              "name": "dark blue + black"
+            },
+            {
+              "name": "Dark gray+black"
+            },
+            {
+              "name": "Light gray+black"
+            },
+            {
+              "name": "light gray + dark gray"
+            },
+            {
+              "name": "Lake green + black"
+            },
+            {
+              "name": "Rose red + black"
+            },
+            {
+              "name": "Beige + black"
+            },
+            {
+              "name": "Dark blue + light gray"
+            },
+            {
+              "name": "Lake green + light gray"
+            },
+            {
+              "name": "Rose red + light gray"
+            },
+            {
+              "name": "Beige + light gray"
+            },
+            {
+              "name": "black + black"
+            },
+            {
+              "name": "Light Grey+Light Grey"
+            },
+            {
+              "name": "Dark Grey+Dark Grey"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "XS"
+            },
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454997807337",
+      "handle": "5-packoversized-unisex-vintage-heavyweight-cotton-t-shirts-2196492748344",
+      "title": "Oversized Unisex Vintage Heavyweight Cotton T-Shirts",
+      "variantsCount": {
+        "count": 55
+      },
+      "options": [
+        {
+          "name": "Size",
+          "optionValues": [
+            {
+              "name": "Grey+coffee+apricot+purple+rose"
+            },
+            {
+              "name": "Grey+coffee+apricot+purple+blue"
+            },
+            {
+              "name": "Black+grey+coffee+apricot+blue"
+            },
+            {
+              "name": "Grey+coffee+apricot+purple+green"
+            },
+            {
+              "name": "Black+grey+coffee+apricot+purple"
+            },
+            {
+              "name": "Rose+purple+blue+green+apricot"
+            },
+            {
+              "name": "Apricot+grey+army Green+purple+rose"
+            },
+            {
+              "name": "Black+grey+coffee+apricot+army Green"
+            },
+            {
+              "name": "Grey+coffee+apricot+purple+army Green"
+            },
+            {
+              "name": "Black+grey+coffee+apricot+rose"
+            },
+            {
+              "name": "Black+grey+coffee+apricot+green"
+            }
+          ]
+        },
+        {
+          "name": "Color",
+          "optionValues": [
+            {
+              "name": "Small"
+            },
+            {
+              "name": "Medium"
+            },
+            {
+              "name": "Large"
+            },
+            {
+              "name": "X-Large"
+            },
+            {
+              "name": "XX-Large"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454997905641",
+      "handle": "4-packmens-solid-pocket-lightweight-breathable-casual-workout-shorts-2196492761918",
+      "title": "Men's Solid Pocket Lightweight Breathable Casual Workout Shorts",
+      "variantsCount": {
+        "count": 25
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Black+Dark Grey+Light Grey+Light Blue"
+            },
+            {
+              "name": "Black+light blue+dark gray+rose red"
+            },
+            {
+              "name": "Black+light gray+dark gray+rose red"
+            },
+            {
+              "name": "Black+light gray+light blue+rose red"
+            },
+            {
+              "name": "Light Blue+Light Grey+Dark Grey+Rose Red"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454997971177",
+      "handle": "cotton-2-piece-all-over-leopard-print-streetwear-set",
+      "title": "Cotton 2-Piece All-Over Leopard Print Streetwear Set",
+      "variantsCount": {
+        "count": 35
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Dark gray"
+            },
+            {
+              "name": "Khaki"
+            },
+            {
+              "name": "Rose red"
+            },
+            {
+              "name": "Dark blue"
+            },
+            {
+              "name": "Colorful orchid blue"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "XXS"
+            },
+            {
+              "name": "XS"
+            },
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "2XL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454998069481",
+      "handle": "4-pack-oversized-cotton-t-shirts-unisex-1731708399597753084",
+      "title": "4-Pack Oversized Cotton T-Shirts, Unisex",
+      "variantsCount": {
+        "count": 54
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Black+Grey+Coffer+Green"
+            },
+            {
+              "name": "Black+Grey+Coffer+Light Green"
+            },
+            {
+              "name": "Black+Grey+Coffer+Light Blue"
+            },
+            {
+              "name": "Black+Grey+Coffer+Orange"
+            },
+            {
+              "name": "Black+Grey+Coffer+Beige"
+            },
+            {
+              "name": "Black+Grey+Coffer+Blue"
+            },
+            {
+              "name": "Black+Grey+Coffer+Purple"
+            },
+            {
+              "name": "Black+Grey+Coffer+Pink"
+            },
+            {
+              "name": "Beige+Green+Pink+Purple"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            },
+            {
+              "name": "XXXL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454998200553",
+      "handle": "unisex-acid-wash-tank-top-vintage-cotton-tee-219197557818",
+      "title": "(3-pack)Unisex Acid Wash Tank Top - Vintage Cotton Tee",
+      "variantsCount": {
+        "count": 40
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Black + Coffee + Gray"
+            },
+            {
+              "name": "Coffee + Apricot + Rose Red"
+            },
+            {
+              "name": "Coffee + Apricot + Gray"
+            },
+            {
+              "name": "Black + Gray + Apricot"
+            },
+            {
+              "name": "Rose red + Apricot + Gray"
+            },
+            {
+              "name": "Black+Khaki+Beige"
+            },
+            {
+              "name": "Black+Grey+Beige"
+            },
+            {
+              "name": "Black+Khaki+Army"
+            },
+            {
+              "name": "Black+Khaki+Grey"
+            },
+            {
+              "name": "Grey+Khaki+Beige"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454998298857",
+      "handle": "men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1",
+      "title": "Men's Cotton Blend Hoodie Long Sleeve Regular Fit",
+      "variantsCount": {
+        "count": 132
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Light gray+Dark gray+Black"
+            },
+            {
+              "name": "Black+Light gray+Light blue"
+            },
+            {
+              "name": "Black+Light gray+Beige"
+            },
+            {
+              "name": "Black+Light gray+Light Ash Gray"
+            },
+            {
+              "name": "Black+Rose red+Dark gray"
+            },
+            {
+              "name": "Black+Light gray+Rose red"
+            },
+            {
+              "name": "Black+Light Ash Gray+Dark gray"
+            },
+            {
+              "name": "Black+Light Gray+Cream"
+            },
+            {
+              "name": "Black+Light Gray+Dark blue"
+            },
+            {
+              "name": "Light Ash Gray+Light Gray+Beige"
+            },
+            {
+              "name": "Light Ash Gray+Light Gray+Dark blue"
+            },
+            {
+              "name": "Light Ash Gray+Light Gray+Cream"
+            },
+            {
+              "name": "Light Ash Gray+Light Gray+Light blue"
+            },
+            {
+              "name": "Light Ash Gray+Light Gray+Rose red"
+            },
+            {
+              "name": "Light Ash Gray+Light Gray+Dark gray"
+            },
+            {
+              "name": "Light Ash Gray+Light blue+Rose red"
+            },
+            {
+              "name": "Cream+Light blue+Rose red"
+            },
+            {
+              "name": "Cream+Light gray+Rose red"
+            },
+            {
+              "name": "Cream+Light gray+Light blue"
+            },
+            {
+              "name": "Cream+Light gray+Dark blue"
+            },
+            {
+              "name": "Cream+Light gray+Dark gray"
+            },
+            {
+              "name": "Dark gray+Light blue+Rose red"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "XS"
+            },
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "2XL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454998593769",
+      "handle": "enchante-floral-lace-plus-size-minimizer-bra-219306657096",
+      "title": "Enchante Floral Lace Plus Size Minimizer Bra",
+      "variantsCount": {
+        "count": 14
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "4-PACKS"
+            },
+            {
+              "name": "6-PACKS"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "2XL"
+            },
+            {
+              "name": "3XL"
+            },
+            {
+              "name": "4XL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454998659305",
+      "handle": "5-packmens-5-pack-quick-dry-athletic-shorts-2196492752046",
+      "title": "Men's 5-Pack Quick-Dry Athletic Shorts",
+      "variantsCount": {
+        "count": 30
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "White + Wine Red + Lake Blue + Gray + Black"
+            },
+            {
+              "name": "Burgundy + Army Green + Blue + Gray + Black"
+            },
+            {
+              "name": "Lake Blue + Army Green + Blue + Gray + Black"
+            },
+            {
+              "name": "Khaki + Army Green + Blue + Gray + Black"
+            },
+            {
+              "name": "White + Army Green + Blue + Gray + Black"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "XS"
+            },
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454998724841",
+      "handle": "womens-strapless-front-closure-bra-push-up-padded-add-cup-non-slip-wireless-supportive-seamless-comfortable-tube-jelly-bra-a-b-c-cup-summervibe",
+      "title": "Womens Strapless Front Closure Bra Push Up Padded Add Cup Non Slip Wireless Supportive  Seamless Comfortable Tube Jelly Bra A B C Cup#SummerVibe",
+      "variantsCount": {
+        "count": 72
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Nude(3-pcs)"
+            },
+            {
+              "name": "White+Black+Nude"
+            },
+            {
+              "name": "Pink+Black+Nude"
+            },
+            {
+              "name": "Black(3-pcs)"
+            },
+            {
+              "name": "White+Pink+Nude"
+            },
+            {
+              "name": "Blue+White+Nude"
+            },
+            {
+              "name": "Black+Nude+Brown"
+            },
+            {
+              "name": "Green+White+Black"
+            },
+            {
+              "name": "Pink(3-pcs)"
+            },
+            {
+              "name": "Brown(3-pcs)"
+            },
+            {
+              "name": "White(3-pcs)"
+            },
+            {
+              "name": "Nude"
+            },
+            {
+              "name": "Black"
+            },
+            {
+              "name": "Brown"
+            },
+            {
+              "name": "White"
+            },
+            {
+              "name": "Blue"
+            },
+            {
+              "name": "Pink"
+            },
+            {
+              "name": "Green"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "S(32A/32B/32C)"
+            },
+            {
+              "name": "M(34A/34B/34C)"
+            },
+            {
+              "name": "L(36A/36B/36C)"
+            },
+            {
+              "name": "XL(38A/38B/38C)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454998855913",
+      "handle": "6-pack-12-packmens-crew-neck-cotton-short-sleeve-tees-2196492753280",
+      "title": "Men's Crew Neck Cotton Short Sleeve Tees",
+      "variantsCount": {
+        "count": 24
+      },
+      "options": [
+        {
+          "name": "color",
+          "optionValues": [
+            {
+              "name": "Black(12-pack)"
+            },
+            {
+              "name": "White(12-pack)"
+            },
+            {
+              "name": "Black(6-pack)"
+            },
+            {
+              "name": "White(6-pack)"
+            }
+          ]
+        },
+        {
+          "name": "size",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "2XL"
+            },
+            {
+              "name": "3XL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454998954217",
+      "handle": "summervibes-mens-cotton-crew-neck-t-shirt-set-3-pack-219720385308-jx72",
+      "title": "Summervibes Men's Cotton Crew Neck T-Shirt Set - 5 Pack",
+      "variantsCount": {
+        "count": 45
+      },
+      "options": [
+        {
+          "name": "color:",
+          "optionValues": [
+            {
+              "name": "Black + Army Green + Conceal Blue + Gray + White"
+            },
+            {
+              "name": "Navy blue + Black + Gray + Apricot + White"
+            },
+            {
+              "name": "Military Green + Black + Concealed Blue + Gray + Apricot"
+            },
+            {
+              "name": "Black + Dark Blue + Gray + White + Light Blue"
+            },
+            {
+              "name": "Black + Army Green + Conceal Blue + Gray + Apricot"
+            },
+            {
+              "name": "Navy blue + Black + White + Gray + Apricot"
+            },
+            {
+              "name": "Black + Gray + White + Apricot + Pink"
+            },
+            {
+              "name": "Black + Dark Blue + Gray + Apricot + White"
+            },
+            {
+              "name": "Black + Black + Black + Black + Black"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454999052521",
+      "handle": "3-packpremium-ultra-soft-cotton-fitted-tank-2196492755748",
+      "title": "Premium Ultra-Soft Cotton Fitted Tank",
+      "variantsCount": {
+        "count": 35
+      },
+      "options": [
+        {
+          "name": "Color",
+          "optionValues": [
+            {
+              "name": "Black/White/Heather Brown"
+            },
+            {
+              "name": "Black"
+            },
+            {
+              "name": "White"
+            },
+            {
+              "name": "Heather Brown"
+            },
+            {
+              "name": "Steel Blue"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            },
+            {
+              "name": "3XL"
+            },
+            {
+              "name": "4XL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454999183593",
+      "handle": "3-packathletic-shorts-lightweight-moisture-wicking-with-zipper-pockets-2196492759450",
+      "title": "athletic shorts lightweight moisture wicking with zipper pockets",
+      "variantsCount": {
+        "count": 55
+      },
+      "options": [
+        {
+          "name": "Size",
+          "optionValues": [
+            {
+              "name": "Small"
+            },
+            {
+              "name": "Medium"
+            },
+            {
+              "name": "Large"
+            },
+            {
+              "name": "X-Large"
+            },
+            {
+              "name": "XX-Large Short"
+            }
+          ]
+        },
+        {
+          "name": "Color",
+          "optionValues": [
+            {
+              "name": "Black/Green/Blue"
+            },
+            {
+              "name": "Black/Gray/Blue"
+            },
+            {
+              "name": "Black/Dark Blue/Khaki"
+            },
+            {
+              "name": "Dark Blue/Wine Red/Khaki"
+            },
+            {
+              "name": "261black/Beige/White"
+            },
+            {
+              "name": "261beige/Gray/White"
+            },
+            {
+              "name": "261black/Gray/Army Green"
+            },
+            {
+              "name": "261beige/Gray/Green"
+            },
+            {
+              "name": "261black/Gray/Dark Green"
+            },
+            {
+              "name": "261black/Gray/White"
+            },
+            {
+              "name": "261army Green/Gray/Green"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454999314665",
+      "handle": "corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits",
+      "title": "Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits",
+      "variantsCount": {
+        "count": 205
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Brown+Apricot+Black"
+            },
+            {
+              "name": "Brown+Navy blue+Black"
+            },
+            {
+              "name": "Wine red+Apricot+Brown"
+            },
+            {
+              "name": "Pumpkin yellow+Dusty pink+Apricot"
+            },
+            {
+              "name": "Pumpkin yellow+Brown+Apricot"
+            },
+            {
+              "name": "Pumpkin yellow+Dark green+Black"
+            },
+            {
+              "name": "Wine red+Navy blue+Black"
+            },
+            {
+              "name": "Dusty pink+Navy blue+Apricot"
+            },
+            {
+              "name": "Dusty pink+Apricot+Brown"
+            },
+            {
+              "name": "Dusty pink+Wine red+Black"
+            },
+            {
+              "name": "Dark green+Wine red+Navy blue"
+            },
+            {
+              "name": "Navy blue+Black+Apricot"
+            },
+            {
+              "name": "Brown+Apricot"
+            },
+            {
+              "name": "Brown+Dusty pink"
+            },
+            {
+              "name": "Brown+Pumpkin yellow"
+            },
+            {
+              "name": "Brown+Navy blue"
+            },
+            {
+              "name": "Brown+Black"
+            },
+            {
+              "name": "Brown+Dark green"
+            },
+            {
+              "name": "Dusty pink+Apricot"
+            },
+            {
+              "name": "Dusty pink+Navy blue"
+            },
+            {
+              "name": "Dusty pink+Black"
+            },
+            {
+              "name": "Dusty pink+Wine red"
+            },
+            {
+              "name": "Pumpkin yellow+Apricot"
+            },
+            {
+              "name": "Pumpkin yellow+Dusty pink"
+            },
+            {
+              "name": "Pumpkin yellow+Navy blue"
+            },
+            {
+              "name": "Pumpkin yellow+Black"
+            },
+            {
+              "name": "Wine red+Apricot"
+            },
+            {
+              "name": "Wine red+Black"
+            },
+            {
+              "name": "Wine red+Dark green"
+            },
+            {
+              "name": "Navy blue+Apricot"
+            },
+            {
+              "name": "Navy blue+Black"
+            },
+            {
+              "name": "Black+Apricot"
+            },
+            {
+              "name": "Dark green+Black"
+            },
+            {
+              "name": "Brown"
+            },
+            {
+              "name": "Apricot"
+            },
+            {
+              "name": "Black"
+            },
+            {
+              "name": "Wine red"
+            },
+            {
+              "name": "Dark green"
+            },
+            {
+              "name": "Dusty pink"
+            },
+            {
+              "name": "Navy blue"
+            },
+            {
+              "name": "Pumpkin yellow"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454999478505",
+      "handle": "cotton-linen-wide-leg-pants-for-men-women-summer-comfort-219378434976",
+      "title": "(4-Pack)Summer Casual Elastic Waist Drawstring Wide Leg Breathable Pants",
+      "variantsCount": {
+        "count": 78
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Navy blue + Apricot + Black + White"
+            },
+            {
+              "name": "Light gray + Apricot + Black + White"
+            },
+            {
+              "name": "Light green + black + white + apricot"
+            },
+            {
+              "name": "Light Blue + Apricot + Black + White"
+            },
+            {
+              "name": "Light Blue + Light Gray + White + Apricot"
+            },
+            {
+              "name": "Light Blue + Light Green + Black + White"
+            },
+            {
+              "name": "Black + Navy Blue + Light Green + Light Gray"
+            },
+            {
+              "name": "Light Blue + Light Green + Light Gray + Concealed Blue"
+            },
+            {
+              "name": "Black + White + Navy Blue + Light Gray"
+            },
+            {
+              "name": "Light gray + light green + black + white"
+            },
+            {
+              "name": "Navy blue + light gray + black + apricot"
+            },
+            {
+              "name": "Black + Dark Blue + Light Blue + Apricot"
+            },
+            {
+              "name": "Light Blue + Dark Blue + White + Apricot"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "XS"
+            },
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454999642345",
+      "handle": "trailblazer-slim-fit-white-and-black-tees-crewneck-3-pack-218934847161",
+      "title": "Slim Fit White and Black Tees Crewneck",
+      "variantsCount": {
+        "count": 10
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Black"
+            },
+            {
+              "name": "White"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454999740649",
+      "handle": "vintage-acid-wash-cotton-elastic-drawstring-pocket-casual-athletic-unisex-shorts",
+      "title": "(3-Pack)Vintage Acid Wash Cotton Elastic Drawstring Pocket Casual Athletic Unisex Shorts",
+      "variantsCount": {
+        "count": 20
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Black+Grey+Army"
+            },
+            {
+              "name": "Black+Grey+Navy"
+            },
+            {
+              "name": "Black+Grey+Red"
+            },
+            {
+              "name": "Grey+Navy+Army"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "Small"
+            },
+            {
+              "name": "Medium"
+            },
+            {
+              "name": "Large"
+            },
+            {
+              "name": "X-Large"
+            },
+            {
+              "name": "XX-Large"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454999838953",
+      "handle": "trailblazer-slim-fit-crewneck-tees-3-pack-1729397879377990041",
+      "title": "Slim Fit Crewneck Tees 3 Pack",
+      "variantsCount": {
+        "count": 10
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Black(3-packs)"
+            },
+            {
+              "name": "White(3-packs)"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454999904489",
+      "handle": "6-packpremium-crew-neck-t-shirt-2196492764386",
+      "title": "Premium Crew Neck T‐Shirt",
+      "variantsCount": {
+        "count": 10
+      },
+      "options": [
+        {
+          "name": "Color",
+          "optionValues": [
+            {
+              "name": "BLACK、WHITE"
+            },
+            {
+              "name": "SIX COLORS"
+            }
+          ]
+        },
+        {
+          "name": "Size",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "2XL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15454999970025",
+      "handle": "mens-zip-up-hoodie-drawstring-sweatpants-set-2-piece-1729468361476706983",
+      "title": "Men's Zip-Up Hoodie & Drawstring Sweatpants Set, 2-Piece",
+      "variantsCount": {
+        "count": 16
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Pebble lime"
+            },
+            {
+              "name": "Black"
+            },
+            {
+              "name": "Navy blue"
+            },
+            {
+              "name": "Baby pink"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15455000068329",
+      "handle": "5-packmens-dry-fit-moisture-wicking-fabric-polo-collar-shirt-menswear-stylish-ribbed-sleeve-2196492749578",
+      "title": "Men's Dry Fit Moisture-Wicking Fabric Polo Collar Shirt Menswear Stylish Ribbed Sleeve",
+      "variantsCount": {
+        "count": 72
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Black-Grey-Royal-White-Light Blue"
+            },
+            {
+              "name": "Black-Light Blue-Navy-Red-White"
+            },
+            {
+              "name": "Black-Grey-Navy-Light Blue-Red"
+            },
+            {
+              "name": "Black-Navy-White-Light Blue-Grey"
+            },
+            {
+              "name": "Black-Black-Black-Black-Black"
+            },
+            {
+              "name": "Navy-Navy-Navy-Navy-Navy"
+            },
+            {
+              "name": "Grey-Grey-Grey-Grey-Grey"
+            },
+            {
+              "name": "Red-Red-Red-Red-Red"
+            },
+            {
+              "name": "White-White-White-White-White"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            },
+            {
+              "name": "3XL"
+            },
+            {
+              "name": "4XL"
+            },
+            {
+              "name": "5XL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15455000166633",
+      "handle": "4-packoversized-vintage-washed-cotton-tees-sleeveless-vests-2196492758216",
+      "title": "Oversized Vintage Washed Cotton Tees & Sleeveless Vests",
+      "variantsCount": {
+        "count": 36
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Black + Green + Apricot + Yellow"
+            },
+            {
+              "name": "Black + Gray + Brown + Green"
+            },
+            {
+              "name": "Black + Green + Apricot + Red"
+            },
+            {
+              "name": "Black + Red + Apricot + Yellow"
+            },
+            {
+              "name": "Black + Green + Red + Yellow"
+            },
+            {
+              "name": "Red + Green + Apricot + Yellow"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "2XL"
+            },
+            {
+              "name": "3XL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15455000330473",
+      "handle": "mens-knitted-half-zip-fitted-polo-neck-sweater-1731956691537596603",
+      "title": "Men's Knitted Half-Zip Fitted Polo Neck Sweater",
+      "variantsCount": {
+        "count": 54
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "White + Khaki + Light Gray"
+            },
+            {
+              "name": "Jet black + Navy blue + dark gray"
+            },
+            {
+              "name": "Light blue + White + Khaki"
+            },
+            {
+              "name": "dark gray + Jet black + Navy blue"
+            },
+            {
+              "name": "Light Gray + White + Light blue"
+            },
+            {
+              "name": "Khaki + dark gray + Jet black"
+            },
+            {
+              "name": "White + Dark Gray + Black"
+            },
+            {
+              "name": "White + Light Gray + Black"
+            },
+            {
+              "name": "White + Dark Gray + Navy Blue"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            },
+            {
+              "name": "XXXL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15455000396009",
+      "handle": "mens-solid-polo-shirt-drawstring-waist-shorts-set-219720379035",
+      "title": "Men's Solid Polo Shirt & Drawstring Waist Shorts Set",
+      "variantsCount": {
+        "count": 72
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "White + Lake Blue + Gray"
+            },
+            {
+              "name": "Khaki + Wine Red + Black"
+            },
+            {
+              "name": "White + Khaki + Lake Blue"
+            },
+            {
+              "name": "Gray + Wine Red + Black"
+            },
+            {
+              "name": "White + Gray + Black"
+            },
+            {
+              "name": "Lake Blue + Gray + Black"
+            },
+            {
+              "name": "White + Gray + Khaki"
+            },
+            {
+              "name": "Gray + LightGray + Black"
+            },
+            {
+              "name": "White + Lake Blue + Wine Red + Black"
+            },
+            {
+              "name": "Khaki + Lake Blue + Wine Red + Black"
+            },
+            {
+              "name": "White + Lake Blue + Khaki + Gray"
+            },
+            {
+              "name": "White + Khaki + Gray + Black"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            },
+            {
+              "name": "XXXL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15455000527081",
+      "handle": "mens-cotton-waffle-knit-henley-thermal-shirt-1729627600250638734",
+      "title": "Men's Cotton Waffle-Knit Henley Thermal Shirt",
+      "variantsCount": {
+        "count": 48
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Black+White+Light Grey"
+            },
+            {
+              "name": "White+Navy+Dark Grey"
+            },
+            {
+              "name": "Light Grey+Burgundy+Navy"
+            },
+            {
+              "name": "Dark Grey+Denim Blue+Burgundy"
+            },
+            {
+              "name": "Navy+Denim Blue+Taupe"
+            },
+            {
+              "name": "Burgundy+Taupe+Black"
+            },
+            {
+              "name": "Denim Blue+White+Light"
+            },
+            {
+              "name": "Taupe+Black+White"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            },
+            {
+              "name": "3XL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15455000592617",
+      "handle": "homug-mens-tactical-cargo-pants-4-pack-1732253266243654550",
+      "title": "Men's Tactical Cargo Pants 4-Pack",
+      "variantsCount": {
+        "count": 6
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Black+GREEN+KHAKI+GREY"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "31"
+            },
+            {
+              "name": "32"
+            },
+            {
+              "name": "34"
+            },
+            {
+              "name": "36"
+            },
+            {
+              "name": "38"
+            },
+            {
+              "name": "40"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15455000690921",
+      "handle": "ekko-lifestyle-beater-true-to-size-soft-fit-everyday-219762637284",
+      "title": "Lifestyle Beater True to Size Soft Fit Everyday",
+      "variantsCount": {
+        "count": 64
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Core 4PK (2 Black, 2 White)"
+            },
+            {
+              "name": "Variety 3pk (Black,White,Shadow)"
+            },
+            {
+              "name": "Black 3pk"
+            },
+            {
+              "name": "Black 6pk"
+            },
+            {
+              "name": "White 3pk"
+            },
+            {
+              "name": "White 6pk"
+            },
+            {
+              "name": "Shadow 3pk"
+            },
+            {
+              "name": "Heather Gray 3Pk"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "XS"
+            },
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            },
+            {
+              "name": "3XL"
+            },
+            {
+              "name": "4XL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15455000821993",
+      "handle": "leopard-print-casual-trousers-with-side-pockets-1732456197372351207-nlts",
+      "title": "Men’s leopard-print casual trousers with side pockets, lightweight and breathable soft fabric, loose comfortable casual sweatpants",
+      "variantsCount": {
+        "count": 133
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Dark gray+rose red+coffee"
+            },
+            {
+              "name": "Khaki + rose red + dark gray"
+            },
+            {
+              "name": "Rose red + dark gray + deep blue"
+            },
+            {
+              "name": "Khaki + rose red + dark blue"
+            },
+            {
+              "name": "Khaki + Dark Gray + Deep Blue"
+            },
+            {
+              "name": "Rose red + rainbow orchid + dark gray"
+            },
+            {
+              "name": "Dark gray + deep blue"
+            },
+            {
+              "name": "Dark gray + rose red"
+            },
+            {
+              "name": "Rose red + colorful orchid"
+            },
+            {
+              "name": "Dark Grey+Coffee"
+            },
+            {
+              "name": "Rose red + coffee"
+            },
+            {
+              "name": "Dark gray+wine red"
+            },
+            {
+              "name": "Rose red + wine red"
+            },
+            {
+              "name": "Dark gray + colorful orchid"
+            },
+            {
+              "name": "Dark gray+light blue"
+            },
+            {
+              "name": "Dark blue + rose red"
+            },
+            {
+              "name": "Khaki + rose red"
+            },
+            {
+              "name": "Khaki + Dark Blue"
+            },
+            {
+              "name": "Khaki + Dark Gray"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "XXS"
+            },
+            {
+              "name": "XS"
+            },
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15455000953065",
+      "handle": "4-packfall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpantsthickened-version-a0mn",
+      "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants(Thickened version)",
+      "variantsCount": {
+        "count": 180
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Rose red + navy blue + light gray + black"
+            },
+            {
+              "name": "Light gray + White + Black + Dark gray"
+            },
+            {
+              "name": "Rose red + Apricot + Navy blue + Light gray"
+            },
+            {
+              "name": "Dark gray + navy blue + light gray + black"
+            },
+            {
+              "name": "Apricot + Concealed Blue + Light Gray + Black"
+            },
+            {
+              "name": "Light gray + light gray + black + black"
+            },
+            {
+              "name": "Navy blue + dark gray + rose red + light gray"
+            },
+            {
+              "name": "Light gray + Light gray + Black + Dark gray"
+            },
+            {
+              "name": "Light gray + black + black + dark gray"
+            },
+            {
+              "name": "Light gray + black + dark gray + dark gray"
+            },
+            {
+              "name": "White + Navy Blue + Light Gray + Black"
+            },
+            {
+              "name": "Dark gray + Apricot color + Light gray + Black"
+            },
+            {
+              "name": "White + Rose Pink + Light Gray + Black"
+            },
+            {
+              "name": "Dark gray + rose red + light gray + black"
+            },
+            {
+              "name": "Dark gray + Apricot color + Concealed blue + Light gray"
+            },
+            {
+              "name": "Black + Light Gray + Concealed Blue + Coffee"
+            },
+            {
+              "name": "Black + Light Gray + Coffee + Dark Gray"
+            },
+            {
+              "name": "Black + Light Gray + Coffee + Apricot"
+            },
+            {
+              "name": "Black + Concealed Blue + Coffee + Dark Gray"
+            },
+            {
+              "name": "Black + Coffee + Dark Gray + Apricot"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "XXS"
+            },
+            {
+              "name": "XS"
+            },
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            },
+            {
+              "name": "XXXL"
+            },
+            {
+              "name": "XXXXL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15455001116905",
+      "handle": "4-packfall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants-d845",
+      "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+      "variantsCount": {
+        "count": 180
+      },
+      "options": [
+        {
+          "name": "Color:",
+          "optionValues": [
+            {
+              "name": "Rose red + navy blue + light gray + black"
+            },
+            {
+              "name": "Light gray + White + Black + Dark gray"
+            },
+            {
+              "name": "Rose red + Apricot + Navy blue + Light gray"
+            },
+            {
+              "name": "Dark gray + navy blue + light gray + black"
+            },
+            {
+              "name": "Apricot + Concealed Blue + Light Gray + Black"
+            },
+            {
+              "name": "Light gray + light gray + black + black"
+            },
+            {
+              "name": "Navy blue + dark gray + rose red + light gray"
+            },
+            {
+              "name": "Light gray + Light gray + Black + Dark gray"
+            },
+            {
+              "name": "Light gray + black + black + dark gray"
+            },
+            {
+              "name": "Light gray + black + dark gray + dark gray"
+            },
+            {
+              "name": "White + Navy Blue + Light Gray + Black"
+            },
+            {
+              "name": "Dark gray + Apricot color + Light gray + Black"
+            },
+            {
+              "name": "White + Rose Pink + Light Gray + Black"
+            },
+            {
+              "name": "Dark gray + rose red + light gray + black"
+            },
+            {
+              "name": "Dark gray + Apricot color + Concealed blue + Light gray"
+            },
+            {
+              "name": "Black + Light Gray + Concealed Blue + Coffee"
+            },
+            {
+              "name": "Black + Light Gray + Coffee + Dark Gray"
+            },
+            {
+              "name": "Black + Light Gray + Coffee + Apricot"
+            },
+            {
+              "name": "Black + Concealed Blue + Coffee + Dark Gray"
+            },
+            {
+              "name": "Black + Coffee + Dark Gray + Apricot"
+            }
+          ]
+        },
+        {
+          "name": "Size:",
+          "optionValues": [
+            {
+              "name": "XXS"
+            },
+            {
+              "name": "XS"
+            },
+            {
+              "name": "S"
+            },
+            {
+              "name": "M"
+            },
+            {
+              "name": "L"
+            },
+            {
+              "name": "XL"
+            },
+            {
+              "name": "XXL"
+            },
+            {
+              "name": "XXXL"
+            },
+            {
+              "name": "XXXXL"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15455001379049",
+      "handle": "homug-mens-windproof-warm-tactical-cargo-pants-for-outdoors-1731640525806539670",
+      "title": "4-Packs Men's Windproof & Warm Tactical Cargo Pants for Outdoors",
+      "variantsCount": {
+        "count": 1
+      },
+      "options": [
+        {
+          "name": "Title",
+          "optionValues": [
+            {
+              "name": "Default Title"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gid://shopify/Product/15455001444585",
+      "handle": "homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878",
+      "title": "4-Packs Men's Tactical Sport Pants Soft Shell Fleece Cargo Trousers",
+      "variantsCount": {
+        "count": 1
+      },
+      "options": [
+        {
+          "name": "Title",
+          "optionValues": [
+            {
+              "name": "Default Title"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

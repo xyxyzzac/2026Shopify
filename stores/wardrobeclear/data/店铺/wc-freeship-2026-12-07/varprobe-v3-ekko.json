@@ -1,0 +1,97 @@
+{
+  "url": "https://xhj8pg-ir.myshopify.com/products/ekko-lifestyle-beater-true-to-size-soft-fit-everyday-219762637284?preview_theme_id=191130042601&v=134410853685682936",
+  "rows": [
+    {
+      "step": "init",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "size:XS",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "size:S",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "size:M",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "size:L",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "size:XL",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "size:XXL",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "size:3XL",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "size:4XL",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "color:Core 4PK (2 Black, 2 Whi",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": "67879881933033"
+    },
+    {
+      "step": "color:Variety 3pk (Black,White",
+      "qty": "1",
+      "base": 1599,
+      "msg": "You're $14.01 away from free shipping.",
+      "vid": "67879882195177"
+    },
+    {
+      "step": "color:Black 3pk",
+      "qty": "1",
+      "base": 1599,
+      "msg": "You're $14.01 away from free shipping.",
+      "vid": "67879882457321"
+    },
+    {
+      "step": "color:Black 6pk",
+      "qty": "1",
+      "base": 2599,
+      "msg": "You're $4.01 away from free shipping.",
+      "vid": "67879882719465"
+    }
+  ],
+  "bad": []
+}

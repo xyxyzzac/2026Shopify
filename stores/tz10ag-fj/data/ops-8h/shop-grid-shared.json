@@ -1,0 +1,214 @@
+{
+  "snippet": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "snippets/gmx-grid.liquid",
+        "size": "2619"
+      }
+    ],
+    "userErrors": []
+  },
+  "gridSec": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "sections/gmx-product-grid.liquid",
+        "size": "2079"
+      }
+    ],
+    "userErrors": []
+  },
+  "shopSec": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "sections/shop-grid.liquid",
+        "size": "2077"
+      }
+    ],
+    "userErrors": []
+  },
+  "schemaBefore": 58459,
+  "schema": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "config/settings_schema.json",
+        "size": "58947"
+      }
+    ],
+    "userErrors": []
+  },
+  "dataBefore": {
+    "size": 13157,
+    "checksum": "7dd28bdf6890c0a25482f13468a3a05d",
+    "keys": 176
+  },
+  "data": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "config/settings_data.json",
+        "size": "13379"
+      }
+    ],
+    "userErrors": []
+  },
+  "dataAfter": {
+    "size": 13379,
+    "checksum": "a51ddc3e34898ebcf3283f91020a1ca8",
+    "keys": 177,
+    "handles": "brightmas-smart-balcony-lights\ndiy-led-pixel-curtain-lights\nglowlume-lights\nchristmas\nmerryglow-christmas-sky-projector-220307684601\nglomyx-motor-scent\nglomyx-4k-64mp-flip-screen-digital-camera"
+  },
+  "index": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/index.json",
+        "size": "72090"
+      }
+    ],
+    "userErrors": []
+  },
+  "indexAfter": {
+    "size": 72090,
+    "checksum": "4eae7b4050389254008a23cd24479202",
+    "gridSettings": {
+      "heading": "Shop",
+      "products_count": 12,
+      "image_ratio": "asos",
+      "color_scheme": "scheme-2",
+      "padding_top": 14,
+      "padding_bottom": 100,
+      "padding_rate": 50
+    }
+  },
+  "pageTpl": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/page.shop.json",
+        "size": "417"
+      }
+    ],
+    "userErrors": []
+  },
+  "pageTplAfter": {
+    "size": 417,
+    "checksum": "cbd2a290d02b7b46cc1f83a52321f46a",
+    "same": true
+  },
+  "motorBefore": {
+    "id": "gid://shopify/Product/15581340008536",
+    "title": "Glomyx™Motor-Scent",
+    "variants": {
+      "nodes": [
+        {
+          "id": "gid://shopify/ProductVariant/68351468863576",
+          "title": "Black 911 GT3 RS",
+          "price": "29.99",
+          "compareAtPrice": "59.98",
+          "inventoryQuantity": 1000,
+          "sku": "MS-BLACK-911-GT3-RS"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68351485149272",
+          "title": "Olive Green 911 GT3 RS",
+          "price": "29.99",
+          "compareAtPrice": "59.98",
+          "inventoryQuantity": 1000,
+          "sku": "MS-OLIVE-GREEN-911-GT3-RS"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68351485182040",
+          "title": "Pink 911 GT3 RS",
+          "price": "29.99",
+          "compareAtPrice": "59.98",
+          "inventoryQuantity": 1000,
+          "sku": "MS-PINK-911-GT3-RS"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68351485214808",
+          "title": "Black RS6 Avant",
+          "price": "29.99",
+          "compareAtPrice": "59.98",
+          "inventoryQuantity": 1000,
+          "sku": "MS-BLACK-RS6-AVANT"
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68351485247576",
+          "title": "Grey RS6 Avant",
+          "price": "29.99",
+          "compareAtPrice": "59.98",
+          "inventoryQuantity": 1000,
+          "sku": "MS-GREY-RS6-AVANT"
+        }
+      ]
+    }
+  },
+  "motorUpdate": {
+    "productVariants": [
+      {
+        "id": "gid://shopify/ProductVariant/68351468863576",
+        "price": "29.99",
+        "compareAtPrice": "99.90"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/68351485149272",
+        "price": "29.99",
+        "compareAtPrice": "99.90"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/68351485182040",
+        "price": "29.99",
+        "compareAtPrice": "99.90"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/68351485214808",
+        "price": "29.99",
+        "compareAtPrice": "99.90"
+      },
+      {
+        "id": "gid://shopify/ProductVariant/68351485247576",
+        "price": "29.99",
+        "compareAtPrice": "99.90"
+      }
+    ],
+    "userErrors": []
+  },
+  "motorAfter": {
+    "variants": {
+      "nodes": [
+        {
+          "id": "gid://shopify/ProductVariant/68351468863576",
+          "title": "Black 911 GT3 RS",
+          "price": "29.99",
+          "compareAtPrice": "99.90",
+          "inventoryQuantity": 1000
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68351485149272",
+          "title": "Olive Green 911 GT3 RS",
+          "price": "29.99",
+          "compareAtPrice": "99.90",
+          "inventoryQuantity": 1000
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68351485182040",
+          "title": "Pink 911 GT3 RS",
+          "price": "29.99",
+          "compareAtPrice": "99.90",
+          "inventoryQuantity": 1000
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68351485214808",
+          "title": "Black RS6 Avant",
+          "price": "29.99",
+          "compareAtPrice": "99.90",
+          "inventoryQuantity": 1000
+        },
+        {
+          "id": "gid://shopify/ProductVariant/68351485247576",
+          "title": "Grey RS6 Avant",
+          "price": "29.99",
+          "compareAtPrice": "99.90",
+          "inventoryQuantity": 1000
+        }
+      ]
+    }
+  }
+}

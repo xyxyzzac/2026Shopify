@@ -1,0 +1,617 @@
+{
+ "url": "https://glomyx.com/products/diy-led-pixel-curtain-lights",
+ "width": 1440,
+ "docH": 4740,
+ "console": [
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_CONNECTION_RESET"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_CONNECTION_RESET"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_CONNECTION_RESET"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_CONNECTION_RESET"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: net::ERR_CONNECTION_RESET"
+  },
+  {
+   "type": "error",
+   "text": "Framing 'https://shop.app/' violates the following Content Security Policy directive: \"frame-ancestors 'self' https://shop.app https://shop.com https://admin.shopify.com\". The request has been blocked.\n"
+  },
+  {
+   "type": "error",
+   "text": "Failed to load resource: the server responded with a status of 403 ()"
+  }
+ ],
+ "pageErrors": [],
+ "failed": [
+  {
+   "url": "https://cdn.shopify.com/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css",
+   "type": "stylesheet",
+   "err": "net::ERR_CONNECTION_RESET"
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/t/22/assets/vendor.min.js?v=94278592681068290511796036901",
+   "type": "script",
+   "err": "net::ERR_CONNECTION_RESET"
+  },
+  {
+   "url": "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+   "type": "script",
+   "err": "net::ERR_CONNECTION_RESET"
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/t/22/assets/hdt-top-bar.css?v=121912160042840771881796036901",
+   "type": "stylesheet",
+   "err": "net::ERR_CONNECTION_RESET"
+  },
+  {
+   "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/t/22/assets/hdt-announcement-bar.css?v=139227144419250118861796036901",
+   "type": "stylesheet",
+   "err": "net::ERR_CONNECTION_RESET"
+  },
+  {
+   "url": "https://glomyx.com/.well-known/shopify/monorail/unstable/produce_batch",
+   "type": "fetch",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://glomyx.com/.well-known/shopify/monorail/unstable/produce_batch",
+   "type": "fetch",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://glomyx.com/.well-known/shopify/monorail/unstable/produce_batch",
+   "type": "fetch",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://error-analytics-sessions-production.shopifysvc.com/observeonly",
+   "type": "fetch",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://cdn.shopify.com/videos/c/vp/79a430f78fde4d54af98a0c995dde8d5/79a430f78fde4d54af98a0c995dde8d5.SD-480p-0.9Mbps-103109543.mp4",
+   "type": "media",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://cdn.shopify.com/videos/c/vp/5d825be6c11642deb0645058258ea523/5d825be6c11642deb0645058258ea523.SD-480p-0.9Mbps-103109553.mp4",
+   "type": "media",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://monorail-edge.shopifysvc.com/v1/produce",
+   "type": "fetch",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://monorail-edge.shopifysvc.com/v1/produce",
+   "type": "fetch",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://monorail-edge.shopifysvc.com/v1/produce",
+   "type": "fetch",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://monorail-edge.shopifysvc.com/v1/produce",
+   "type": "fetch",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://monorail-edge.shopifysvc.com/v1/produce",
+   "type": "fetch",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://monorail-edge.shopifysvc.com/v1/produce",
+   "type": "fetch",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://monorail-edge.shopifysvc.com/v1/produce",
+   "type": "fetch",
+   "err": "net::ERR_ABORTED"
+  },
+  {
+   "url": "https://shop.app/pay/hop?analytics_trace_id=e617383b-928a-48e0-9856-c7a55c01978f&target_origin=https%3A%2F%2Fglomyx.com&client_handle=tz10ag-fj.myshopify.com",
+   "type": "document",
+   "status": 403
+  },
+  {
+   "url": "https://shop.app/pay/hop?analytics_trace_id=e617383b-928a-48e0-9856-c7a55c01978f&target_origin=https%3A%2F%2Fglomyx.com&client_handle=tz10ag-fj.myshopify.com",
+   "type": "document",
+   "err": "net::ERR_BLOCKED_BY_RESPONSE"
+  },
+  {
+   "url": "https://cdn.shopify.com/videos/c/vp/79a430f78fde4d54af98a0c995dde8d5/79a430f78fde4d54af98a0c995dde8d5.SD-480p-0.9Mbps-103109543.mp4",
+   "type": "media",
+   "err": "net::ERR_ABORTED"
+  }
+ ],
+ "dom": {
+  "docH": 4740,
+  "innerW": 1440,
+  "scrollW": 1440,
+  "probes": {
+   "media": {
+    "sel": "[class*=\"product-media\"], [class*=\"product__media\"], .hdt-pr-media, .hdt-product-media",
+    "w": 658,
+    "h": 830,
+    "text": "",
+    "imgs": [
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/batch1-diy-led-pixel-pos1.png?v=1795716307&width=1426",
+      "nw": 1440,
+      "w": 658,
+      "h": 658,
+      "loading": "auto",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/imgi-86-ChatGPT-Image-Sep-7-2026-04-35-36-PM.png?v=1794037079&width=1206",
+      "nw": 1440,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/78a4db7d-1757-40f8-b560-dbf23c53246d-931313bad588f74b10a53427efea17f6.avif?v=1794037078&width=1206",
+      "nw": 1440,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/e20dfe4c-927b-41a5-953b-9c02be682e2e-e0509101b0e32e494e55d2497053bfb4.avif?v=1794037078&width=1254",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/7d6f1228-18cd-46e6-8d1c-744af6fba407-411b4db249c0508bdde69bd2d5dd2d0e.avif?v=1794037078&width=1254",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/d7ce1978-2965-4ee5-9994-87338669365a-f8658beb7bb0d408e671ea39a0ea054c.avif?v=1794037078&width=1254",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/00f64712-f8d8-4167-9aa3-c67f161a7322-44f58d0e3360311988af43d245ff7767.avif?v=1794037078&width=1254",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9b56b60b-6eb3-4193-bab6-5262e8f667d6-22e561058e4c9183be152266ea547efa.avif?v=1794037078&width=1254",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/00746b7c-602a-4ad0-bbf2-2e328e18ea84-f7b19c9bbc6925784a5b302a1f6dc619.avif?v=1794037078&width=1254",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/4RDPzZ7IzE4grj44.png?v=1794037083&width=2048",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/batch1-diy-led-pixel-pos1.png?v=1795716307&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/imgi-86-ChatGPT-Image-Sep-7-2026-04-35-36-PM.png?v=1794037079&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/78a4db7d-1757-40f8-b560-dbf23c53246d-931313bad588f74b10a53427efea17f6.avif?v=1794037078&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/e20dfe4c-927b-41a5-953b-9c02be682e2e-e0509101b0e32e494e55d2497053bfb4.avif?v=1794037078&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/7d6f1228-18cd-46e6-8d1c-744af6fba407-411b4db249c0508bdde69bd2d5dd2d0e.avif?v=1794037078&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/d7ce1978-2965-4ee5-9994-87338669365a-f8658beb7bb0d408e671ea39a0ea054c.avif?v=1794037078&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/00f64712-f8d8-4167-9aa3-c67f161a7322-44f58d0e3360311988af43d245ff7767.avif?v=1794037078&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9b56b60b-6eb3-4193-bab6-5262e8f667d6-22e561058e4c9183be152266ea547efa.avif?v=1794037078&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/00746b7c-602a-4ad0-bbf2-2e328e18ea84-f7b19c9bbc6925784a5b302a1f6dc619.avif?v=1794037078&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/4RDPzZ7IzE4grj44.png?v=1794037083&width=200",
+      "nw": 150,
+      "w": 124,
+      "h": 124,
+      "loading": "lazy",
+      "cls": ""
+     }
+    ],
+    "html": "<div class=\"hdt-product-media-wrapps hdt-group-blockss hdt-s-gradient hdt-group-block--AeUo4UXd4TExJWnp5M__main-product\" color-scheme=\"scheme-2\"><hdt-product-media section-id=\"template--28031620317272__main-product\" class=\"hdt-product-media hdt-product-media__layout-thumbnail_bottom hdt-product-thumb-size__medium hdt-mobile-media-layout--thumbnails\" form=\"product-form-template--28031620317272__main-product15521516126296\" update-when-variant-change=\"\" image-zoom=\"no\" max-zoom=\"3\" zoom-options=\"{&quot;type&quot;: &quot;external&quot;,&quot;magnify&quot;: 2}\"><div class=\"hdt-product-media__main\">\n            <hdt-slider id=\"slider-AeUo4UXd4TExJWnp5M__main-product-15521516126296\" aria-controls=\""
+   },
+   "gallery": {
+    "sel": "[class*=\"gallery\"], [class*=\"slider\"], .hdt-pr-thumb",
+    "w": 658,
+    "h": 658,
+    "text": "",
+    "imgs": [
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/batch1-diy-led-pixel-pos1.png?v=1795716307&width=1426",
+      "nw": 1440,
+      "w": 658,
+      "h": 658,
+      "loading": "auto",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/imgi-86-ChatGPT-Image-Sep-7-2026-04-35-36-PM.png?v=1794037079&width=1206",
+      "nw": 1440,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/78a4db7d-1757-40f8-b560-dbf23c53246d-931313bad588f74b10a53427efea17f6.avif?v=1794037078&width=1206",
+      "nw": 1440,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/e20dfe4c-927b-41a5-953b-9c02be682e2e-e0509101b0e32e494e55d2497053bfb4.avif?v=1794037078&width=1254",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/7d6f1228-18cd-46e6-8d1c-744af6fba407-411b4db249c0508bdde69bd2d5dd2d0e.avif?v=1794037078&width=1254",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/d7ce1978-2965-4ee5-9994-87338669365a-f8658beb7bb0d408e671ea39a0ea054c.avif?v=1794037078&width=1254",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/00f64712-f8d8-4167-9aa3-c67f161a7322-44f58d0e3360311988af43d245ff7767.avif?v=1794037078&width=1254",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9b56b60b-6eb3-4193-bab6-5262e8f667d6-22e561058e4c9183be152266ea547efa.avif?v=1794037078&width=1254",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/00746b7c-602a-4ad0-bbf2-2e328e18ea84-f7b19c9bbc6925784a5b302a1f6dc619.avif?v=1794037078&width=1254",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/4RDPzZ7IzE4grj44.png?v=1794037083&width=2048",
+      "nw": 0,
+      "w": 658,
+      "h": 658,
+      "loading": "lazy",
+      "cls": ""
+     }
+    ],
+    "html": "<hdt-slider id=\"slider-AeUo4UXd4TExJWnp5M__main-product-15521516126296\" aria-controls=\"slider-thumb-AeUo4UXd4TExJWnp5M__main-product-15521516126296\" autoheight=\"\" class=\"hdt-slider hdt-medias-slider hdt-slider-parent hdt-relative hdt-ratio--adapt_image hdt-slider-has-nav hdt-nav-btns-default hdt-nav-shape_rounded hdt-nav- is--enabled\" config=\"{ &quot;autoHeight&quot;: true, &quot;startIndex&quot;: 1, &quot;slidesToScroll&quot;: 1, &quot;watchDrag&quot;: &quot;onlyTypeImage&quot;, &quot;navUI&quot;: true ,&quot;slides&quot;: &quot;.hdt-slider__slide:not([hidden])&quot; }\">\n              <div class=\"hdt-slider__viewport is-draggable\">\n                <div class=\"hdt-slider__container\" style=\"t"
+   },
+   "price": {
+    "sel": ".gmx-price",
+    "w": 638,
+    "h": 44,
+    "text": "€29,98 €59,96",
+    "imgs": [],
+    "html": "<div class=\"gmx-price\" style=\"display:flex;align-items:baseline;gap:12px;margin:8px 0 16px\">\n  <span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€29,98</span>\n  <span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">€59,96</span>\n</div>"
+   },
+   "now": {
+    "sel": ".gmx-now",
+    "w": 90,
+    "h": 44,
+    "text": "€29,98",
+    "imgs": [],
+    "html": "<span class=\"gmx-now\" style=\"font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414\">€29,98</span>"
+   },
+   "was": {
+    "sel": ".gmx-was",
+    "w": 62,
+    "h": 31,
+    "text": "€59,96",
+    "imgs": [],
+    "html": "<span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">€59,96</span>"
+   },
+   "bundle": null,
+   "picks": {
+    "sel": "[class*=\"variant\"], select",
+    "w": 638,
+    "h": 82,
+    "text": "Size: 3.3 ft x 3.3 ft (1m x 1m) 3.3 ft x 3.3 ft (1m x 1m) 5.5 ft x 5.5 ft (2m x 2m) 9.8 ft x 9.8 ft (3m x 3m)",
+    "imgs": [],
+    "html": "<div class=\"hdt-product-info__item hdt-product__variant-picker hdt-w-full\" data-type=\"@theme\"><hdt-variant-picker id=\"variant-picker-template--28031620317272__main-product\" handle=\"diy-led-pixel-curtain-lights\" form=\"product-form-template--28031620317272__main-product15521516126296\" selected-variant=\"68123669692504\" class=\"hdt-variant-picker no-js-hidden hdt-color-mode__image hdt-color-size__small hdt-selector-mode__block\" update-url=\"68123669692504\" update-status=\"\" data-size=\"1\"><fieldset class=\"hdt-product-form__input is-style-size\" type=\"block\" data-index=\"0\">\n          <legend class=\"hdt-product-form__label hdt-s-text\"><span>Size: <span update-value=\"\" class=\"hdt-font-bold\">3.3 ft x 3.3"
+   },
+   "sticky": {
+    "sel": "[class*=\"sticky\"]",
+    "w": 1440,
+    "h": 100,
+    "text": "Home Shop Contact Us",
+    "imgs": [
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/glomyx-logo-header-20261110.png?v=1794299727&width=194",
+      "nw": 194,
+      "w": 194,
+      "h": 75,
+      "loading": "auto",
+      "cls": "hdt-logo-img"
+     },
+     {
+      "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/glomyx-logo-header-20261110.png?v=1794299727&width=194",
+      "nw": 194,
+      "w": 0,
+      "h": 0,
+      "loading": "auto",
+      "cls": "hdt-logo-img"
+     }
+    ],
+    "html": "<hdt-sticky-header sticky-type=\"on_scroll_up\" prefix=\"header\" class=\"hdt-main-header hdt-header-logo_center hdt-header-fullwidth-false hdt-header-tranparent-false hdt-header-sticky-on_scroll_up hdt-header-sticky--glass is-sticky\" color-scheme=\"scheme-1\">\n  <div class=\"hdt-container\">\n    <div data-header-height=\"\" class=\"hdt-flex hdt-align-center hdt-spacing-15 md:hdt-px-15 hdt-px-10\"><div class=\"lg:hdt-custom-col-5 lg:hdt-block hdt-hidden\">\n          \n<nav class=\"hdt-navigation hdt-text-center hdt-menu-uppercase-false hdt-nav-arrow_true\">\n\t\t<ul id=\"hdt-nav-ul\" class=\"hdt-nav__ul hdt-inline-flex hdt-align-center\"><li class=\"hdt-menu-item hdt-flex hdt-justify-center hdt-flex-col \"><a id=\"hdt-"
+   }
+  },
+  "hollow": [
+   {
+    "cls": "hdt-slider__slide hdt-product__media-item",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 138,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-ratio hdt-product__media",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 138,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-slider__slide hdt-product__media-item",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 138,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-ratio hdt-product__media",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 138,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-slider__slide hdt-product__media-item",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 138,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-ratio hdt-product__media",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 138,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-slider__slide hdt-product__media-item",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 138,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-ratio hdt-product__media",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 138,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-slider__slide hdt-product__media-item",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 138,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-ratio hdt-product__media",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 138,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-slider__slide hdt-product__media-item",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 138,
+    "svg": 0,
+    "imgs": 1
+   },
+   {
+    "cls": "hdt-ratio hdt-product__media",
+    "id": "",
+    "w": 658,
+    "h": 658,
+    "y": 138,
+    "svg": 0,
+    "imgs": 1
+   }
+  ],
+  "imgTotal": 25,
+  "imgBroken": [
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/e20dfe4c-927b-41a5-953b-9c02be682e2e-e0509101b0e32e494e55d2497053bfb4.avif?v=1794037078&width=1254",
+    "nw": 0,
+    "cls": ""
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/7d6f1228-18cd-46e6-8d1c-744af6fba407-411b4db249c0508bdde69bd2d5dd2d0e.avif?v=1794037078&width=1254",
+    "nw": 0,
+    "cls": ""
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/d7ce1978-2965-4ee5-9994-87338669365a-f8658beb7bb0d408e671ea39a0ea054c.avif?v=1794037078&width=1254",
+    "nw": 0,
+    "cls": ""
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/00f64712-f8d8-4167-9aa3-c67f161a7322-44f58d0e3360311988af43d245ff7767.avif?v=1794037078&width=1254",
+    "nw": 0,
+    "cls": ""
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9b56b60b-6eb3-4193-bab6-5262e8f667d6-22e561058e4c9183be152266ea547efa.avif?v=1794037078&width=1254",
+    "nw": 0,
+    "cls": ""
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/00746b7c-602a-4ad0-bbf2-2e328e18ea84-f7b19c9bbc6925784a5b302a1f6dc619.avif?v=1794037078&width=1254",
+    "nw": 0,
+    "cls": ""
+   },
+   {
+    "src": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/4RDPzZ7IzE4grj44.png?v=1794037083&width=2048",
+    "nw": 0,
+    "cls": ""
+   }
+  ]
+ },
+ "liquidError": [],
+ "hasPriceBlock": true,
+ "hasBundle": false
+}

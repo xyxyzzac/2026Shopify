@@ -1,0 +1,92 @@
+{%- comment -%}
+  home-categories.liquid
+  Glomyx 首页品类 1:1 复刻（对标 bdzuml.com 首页 Christmas promotion 区块的前 6 张卡）
+  桌面 4 列 / 移动 2 列；每块 = 商品首图 + 商品标题 + 价格；点击进商品页
+  数据全部来自 block.settings.product，不写死任何价格或图片
+{%- endcomment -%}
+
+{%- if section.blocks.size > 0 -%}
+<style>
+  #HdxCats-{{ section.id }} { padding-top: {{ section.settings.padding_top }}px; padding-bottom: {{ section.settings.padding_bottom }}px; }
+  #HdxCats-{{ section.id }} .hdx-cats__head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; margin-bottom: 22px; }
+  #HdxCats-{{ section.id }} .hdx-cats__title { margin: 0; font-size: 28px; line-height: 1.2; font-weight: 600; letter-spacing: -.2px; color: #1b1b1b; }
+  #HdxCats-{{ section.id }} .hdx-cats__more { font-size: 14px; color: #1b1b1b; text-decoration: underline; text-underline-offset: 3px; white-space: nowrap; }
+  #HdxCats-{{ section.id }} .hdx-cats__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px 22px; }
+  #HdxCats-{{ section.id }} .hdx-cat { display: flex; flex-direction: column; gap: 10px; text-decoration: none; color: inherit; }
+  #HdxCats-{{ section.id }} .hdx-cat__media { position: relative; width: 100%; aspect-ratio: 1 / 1; border-radius: 14px; overflow: hidden; background: #f4f2ef; }
+  #HdxCats-{{ section.id }} .hdx-cat__media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease; }
+  #HdxCats-{{ section.id }} .hdx-cat:hover .hdx-cat__media img { transform: scale(1.04); }
+  #HdxCats-{{ section.id }} .hdx-cat__name { font-size: 15px; line-height: 1.45; font-weight: 500; color: #1b1b1b; margin: 0; }
+  #HdxCats-{{ section.id }} .hdx-cat__price { display: flex; align-items: baseline; gap: 8px; font-size: 15px; font-weight: 600; color: #1b1b1b; }
+  #HdxCats-{{ section.id }} .hdx-cat__was { font-size: 13px; font-weight: 400; color: #9a9a9a; text-decoration: line-through; }
+  #HdxCats-{{ section.id }} .hdx-cat__save { font-size: 12px; font-weight: 500; color: #c0392b; }
+  @media (max-width: 989px) {
+    #HdxCats-{{ section.id }} .hdx-cats__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 14px; }
+    #HdxCats-{{ section.id }} .hdx-cats__title { font-size: 22px; }
+  }
+</style>
+
+<div id="HdxCats-{{ section.id }}" class="hdx-cats">
+  <div class="hdt-container">
+    <div class="hdx-cats__head">
+      {%- if section.settings.heading != blank -%}
+        <h2 class="hdx-cats__title">{{ section.settings.heading }}</h2>
+      {%- endif -%}
+      {%- if section.settings.link_label != blank and section.settings.link != blank -%}
+        <a class="hdx-cats__more" href="{{ section.settings.link }}">{{ section.settings.link_label }}</a>
+      {%- endif -%}
+    </div>
+
+    <div class="hdx-cats__grid">
+      {%- for block in section.blocks -%}
+        {%- assign p = block.settings.product -%}
+        {%- if p == blank -%}{%- continue -%}{%- endif -%}
+        <a class="hdx-cat" href="{{ p.url }}" {{ block.shopify_attributes }}>
+          <div class="hdx-cat__media">
+            {%- if p.featured_image != blank -%}
+              <img src="{{ p.featured_image | image_url: width: 700 }}" alt="{{ p.featured_image.alt | default: p.title | escape }}" width="700" height="700" loading="lazy">
+            {%- elsif block.settings.image != blank -%}
+              <img src="{{ block.settings.image | image_url: width: 700 }}" alt="{{ p.title | escape }}" width="700" height="700" loading="lazy">
+            {%- endif -%}
+          </div>
+          <p class="hdx-cat__name">{{ block.settings.title | default: p.title }}</p>
+          <div class="hdx-cat__price">
+            <span>{{ p.price | money }}</span>
+            {%- if p.compare_at_price > p.price -%}
+              <span class="hdx-cat__was">{{ p.compare_at_price | money }}</span>
+              <span class="hdx-cat__save">Save {{ p.compare_at_price | minus: p.price | money }}</span>
+            {%- endif -%}
+          </div>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Home Categories 1to1",
+  "tag": "section",
+  "class": "hdx-section-home-categories",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Christmas promotion" },
+    { "type": "text", "id": "link_label", "label": "View more label", "default": "View more" },
+    { "type": "url", "id": "link", "label": "View more link" },
+    { "type": "range", "id": "padding_top", "label": "Padding top", "min": 0, "max": 120, "step": 4, "default": 40 },
+    { "type": "range", "id": "padding_bottom", "label": "Padding bottom", "min": 0, "max": 120, "step": 4, "default": 40 }
+  ],
+  "blocks": [
+    {
+      "type": "category",
+      "name": "Category card",
+      "settings": [
+        { "type": "product", "id": "product", "label": "Product" },
+        { "type": "text", "id": "title", "label": "Title override (leave blank to use product title)" },
+        { "type": "image_picker", "id": "image", "label": "Fallback image (used only if product has no image)" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Home Categories 1to1" }]
+}
+{% endschema %}

@@ -1,0 +1,133 @@
+{
+  "tag": "copy-4pack",
+  "url": "https://xhj8pg-ir.myshopify.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants?preview_theme_id=191130042601&v=134410851266378867",
+  "rows": [
+    {
+      "step": "set-qty-1",
+      "qty": "1",
+      "msg": "You're $10.01 away from free shipping.",
+      "debug": {
+        "threshold": 3000,
+        "cartOther": 0,
+        "productLine": 0,
+        "base": 1999,
+        "remaining": 1001,
+        "cartItems": 0
+      },
+      "fill": "66.63%",
+      "done": false
+    },
+    {
+      "step": "set-qty-2",
+      "qty": "2",
+      "msg": "🎉 You've unlocked free shipping!",
+      "debug": {
+        "threshold": 3000,
+        "cartOther": 0,
+        "productLine": 0,
+        "base": 3998,
+        "remaining": -998,
+        "cartItems": 0
+      },
+      "fill": "100%",
+      "done": true
+    },
+    {
+      "step": "set-qty-3",
+      "qty": "3",
+      "msg": "🎉 You've unlocked free shipping!",
+      "debug": {
+        "threshold": 3000,
+        "cartOther": 0,
+        "productLine": 0,
+        "base": 5997,
+        "remaining": -2997,
+        "cartItems": 0
+      },
+      "fill": "100%",
+      "done": true
+    },
+    {
+      "step": "set-qty-5",
+      "qty": "5",
+      "msg": "🎉 You've unlocked free shipping!",
+      "debug": {
+        "threshold": 3000,
+        "cartOther": 0,
+        "productLine": 0,
+        "base": 9995,
+        "remaining": -6995,
+        "cartItems": 0
+      },
+      "fill": "100%",
+      "done": true
+    },
+    {
+      "step": "click-plus-1",
+      "click": {
+        "clicked": true,
+        "name": "plus",
+        "cls": "hdt-quantity__button no-js-hidden is--plus hdt-absolute hdt-",
+        "buttons": 2,
+        "html": "<hdt-quantity-wrapp variant-id=\"\" handle=\"fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants\" class=\"hdt-quantity-wrapp hdt-product__form-qty hdt-s-text hdt-text-center hdt-relative hdt-inline-block\" section-id=\"template--28749914210537__main-product\">\n       <button class=\"hdt-quantity__button no-js-hidden is--minus hdt-absolute hdt-p-0 hdt-top-0 hdt-left-0 hdt-text"
+      },
+      "qty": "2",
+      "msg": "🎉 You've unlocked free shipping!",
+      "debug": {
+        "threshold": 3000,
+        "cartOther": 0,
+        "productLine": 0,
+        "base": 3998,
+        "remaining": -998,
+        "cartItems": 0
+      },
+      "fill": "100%",
+      "done": true
+    },
+    {
+      "step": "click-plus-2",
+      "click": {
+        "clicked": true,
+        "name": "plus",
+        "cls": "hdt-quantity__button no-js-hidden is--plus hdt-absolute hdt-",
+        "buttons": 2,
+        "html": "<hdt-quantity-wrapp variant-id=\"\" handle=\"fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants\" class=\"hdt-quantity-wrapp hdt-product__form-qty hdt-s-text hdt-text-center hdt-relative hdt-inline-block\" section-id=\"template--28749914210537__main-product\">\n       <button class=\"hdt-quantity__button no-js-hidden is--minus hdt-absolute hdt-p-0 hdt-top-0 hdt-left-0 hdt-text"
+      },
+      "qty": "3",
+      "msg": "🎉 You've unlocked free shipping!",
+      "debug": {
+        "threshold": 3000,
+        "cartOther": 0,
+        "productLine": 0,
+        "base": 5997,
+        "remaining": -2997,
+        "cartItems": 0
+      },
+      "fill": "100%",
+      "done": true
+    },
+    {
+      "step": "variant-L",
+      "click": {
+        "ok": false,
+        "cands": 0
+      },
+      "qty": "3",
+      "msg": "🎉 You've unlocked free shipping!",
+      "debug": {
+        "threshold": 3000,
+        "cartOther": 0,
+        "productLine": 0,
+        "base": 5997,
+        "remaining": -2997,
+        "cartItems": 0
+      },
+      "fill": "100%",
+      "done": true
+    }
+  ],
+  "errors": [
+    "CONSOLE Failed to load resource: the server responded with a status of 404 ()"
+  ],
+  "shot": "stores\\wardrobeclear\\data\\店铺\\wc-freeship-2026-12-07\\fsb-copy-4pack.png"
+}

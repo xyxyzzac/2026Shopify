@@ -1,0 +1,53 @@
+{
+  "strategyEnum": [
+    "LEAVE_AS_IS",
+    "MANAGE"
+  ],
+  "mutationArgs": [
+    {
+      "name": "option",
+      "type": "OptionUpdateInput",
+      "kind": "NON_NULL"
+    },
+    {
+      "name": "productId",
+      "type": "ID",
+      "kind": "NON_NULL"
+    },
+    {
+      "name": "optionValuesToAdd",
+      "type": null,
+      "kind": "LIST"
+    },
+    {
+      "name": "optionValuesToUpdate",
+      "type": null,
+      "kind": "LIST"
+    },
+    {
+      "name": "optionValuesToDelete",
+      "type": null,
+      "kind": "LIST"
+    },
+    {
+      "name": "variantStrategy",
+      "type": "ProductOptionUpdateVariantStrategy",
+      "kind": "ENUM"
+    }
+  ],
+  "payloadFields": [
+    "product",
+    "userErrors"
+  ],
+  "optionValueUpdateInput": [
+    "id",
+    "name",
+    "linkedMetafieldValue"
+  ],
+  "optionUpdateInput": [
+    "id",
+    "name",
+    "position",
+    "linkedMetafield"
+  ]
+}

@@ -1,0 +1,222 @@
+{
+ "mode": "dry",
+ "startedAt": "2026-11-29T17:34:30.171Z",
+ "stores": [
+  {
+   "store": "glomyx",
+   "lastUpdated": [
+    {
+     "target": "policy:privacy-policy",
+     "removedLines": [
+      "<p>Last updated: {{ last_updated }}</p>"
+     ],
+     "charsBefore": 18306,
+     "charsAfter": 18264
+    },
+    {
+     "target": "policy:refund-policy",
+     "removedLines": [
+      "<p>Last updated: 28 November 2026</p>"
+     ],
+     "charsBefore": 5705,
+     "charsAfter": 5667
+    },
+    {
+     "target": "policy:shipping-policy",
+     "removedLines": [
+      "<p>Last updated: 12 November 2026</p>"
+     ],
+     "charsBefore": 2806,
+     "charsAfter": 2768
+    },
+    {
+     "target": "policy:terms-of-service",
+     "removedLines": [
+      "<p>Last updated: 10 November 2026</p>"
+     ],
+     "charsBefore": 2836,
+     "charsAfter": 2798
+    },
+    {
+     "target": "page:privacy-policy",
+     "removedLines": [
+      "<p>Last updated: 12 November 2026</p>"
+     ],
+     "charsBefore": 4820,
+     "charsAfter": 4782
+    },
+    {
+     "target": "page:return-policy",
+     "removedLines": [
+      "<p>Last updated: 28 November 2026</p>"
+     ],
+     "charsBefore": 5705,
+     "charsAfter": 5667
+    },
+    {
+     "target": "page:shipping-delivery",
+     "removedLines": [
+      "<p>Last updated: 12 November 2026</p>"
+     ],
+     "charsBefore": 3869,
+     "charsAfter": 3831
+    },
+    {
+     "target": "page:terms-of-service",
+     "removedLines": [
+      "<p>Last updated: 12 November 2026</p>"
+     ],
+     "charsBefore": 4362,
+     "charsAfter": 4324
+    },
+    {
+     "target": "page:intellectual-property-rights",
+     "removedLines": [
+      "<p>Last updated: 12 November 2026</p>"
+     ],
+     "charsBefore": 4955,
+     "charsAfter": 4917
+    }
+   ],
+   "shipping": [
+    {
+     "target": "policy:shipping-policy",
+     "style": "inline",
+     "changed": true,
+     "before": {
+      "9–13": 1,
+      "9–14": 1,
+      "10–18": 1,
+      "9–16": 0,
+      "10–17": 0,
+      "11–18": 0,
+      "15–30": 2,
+      "rows": 6,
+      "dataRows": 5
+     },
+     "after": {
+      "9–13": 0,
+      "9–14": 0,
+      "10–18": 0,
+      "9–16": 1,
+      "10–17": 1,
+      "11–18": 1,
+      "15–30": 2,
+      "rows": 6,
+      "dataRows": 5
+     }
+    },
+    {
+     "target": "page:shipping-delivery",
+     "style": "multiline",
+     "changed": true,
+     "before": {
+      "9–13": 1,
+      "9–14": 1,
+      "10–18": 1,
+      "9–16": 0,
+      "10–17": 0,
+      "11–18": 0,
+      "15–30": 2,
+      "rows": 6,
+      "dataRows": 6
+     },
+     "after": {
+      "9–13": 0,
+      "9–14": 0,
+      "10–18": 0,
+      "9–16": 1,
+      "10–17": 1,
+      "11–18": 1,
+      "15–30": 2,
+      "rows": 6,
+      "dataRows": 6
+     }
+    }
+   ],
+   "errors": []
+  },
+  {
+   "store": "wardrobeclear",
+   "lastUpdated": [
+    {
+     "target": "policy:privacy-policy",
+     "removedLines": [
+      "<p>Last updated: {{ last_updated }}</p>"
+     ],
+     "charsBefore": 18306,
+     "charsAfter": 18264
+    }
+   ],
+   "shipping": [
+    {
+     "target": "policy:shipping-policy",
+     "style": "inline",
+     "changed": true,
+     "before": {
+      "9–13": 0,
+      "9–14": 0,
+      "10–18": 1,
+      "9–16": 0,
+      "10–17": 1,
+      "11–18": 0,
+      "15–30": 2,
+      "rows": 10,
+      "dataRows": 8
+     },
+     "after": {
+      "9–13": 0,
+      "9–14": 0,
+      "10–18": 0,
+      "9–16": 1,
+      "10–17": 1,
+      "11–18": 1,
+      "15–30": 2,
+      "rows": 11,
+      "dataRows": 9
+     }
+    },
+    {
+     "target": "page:shipping-policy",
+     "style": "multiline",
+     "changed": true,
+     "before": {
+      "9–13": 1,
+      "9–14": 1,
+      "10–18": 1,
+      "9–16": 0,
+      "10–17": 0,
+      "11–18": 0,
+      "15–30": 2,
+      "rows": 11,
+      "dataRows": 11
+     },
+     "after": {
+      "9–13": 0,
+      "9–14": 0,
+      "10–18": 0,
+      "9–16": 1,
+      "10–17": 1,
+      "11–18": 1,
+      "15–30": 2,
+      "rows": 11,
+      "dataRows": 11
+     }
+    }
+   ],
+   "errors": []
+  }
+ ],
+ "inlineCss": {
+  "layoutBeforeChars": 4422,
+  "layoutAfterChars": 6117,
+  "layoutPatched": true,
+  "cssBeforeChars": 3580,
+  "cssAfterChars": 1731,
+  "cssMarkerBefore": true,
+  "cssMarkerAfter": false,
+  "cssRulesChars": 1565,
+  "cssRulesScoped": 24,
+  "hasMaxWidth": true
+ }
+}

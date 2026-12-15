@@ -1,0 +1,146 @@
+[
+ {
+  "slot": "avatar-01",
+  "name": "Daniel R.",
+  "file": "stores/wardrobeclear/素材/产出/评论素材/2026-12-01/avatars/avatar-01.jpg",
+  "w": 400,
+  "h": 400,
+  "bytes": 51360,
+  "creator": "cogdogblog",
+  "license": "cc0",
+  "license_version": null,
+  "source": "flickr",
+  "landing_url": "https://www.flickr.com/photos/37996646802@N01/7403767568",
+  "image_url": "https://live.staticflickr.com/5458/7403767568_0e006cabd9_b.jpg",
+  "crop_box": [
+   157,
+   0,
+   805,
+   648
+  ],
+  "raw_size": [
+   1024,
+   683
+  ]
+ },
+ {
+  "slot": "avatar-02",
+  "name": "Peter W.",
+  "file": "stores/wardrobeclear/素材/产出/评论素材/2026-12-01/avatars/avatar-02.jpg",
+  "w": 400,
+  "h": 400,
+  "bytes": 47703,
+  "creator": "Dennis S. Hurd",
+  "license": "cc0",
+  "license_version": null,
+  "source": "flickr",
+  "landing_url": "https://www.flickr.com/photos/43296902@N00/4451892755",
+  "image_url": "https://live.staticflickr.com/2780/4451892755_8781541317_b.jpg",
+  "crop_box": [
+   5,
+   12,
+   1004,
+   1011
+  ],
+  "raw_size": [
+   1010,
+   1024
+  ]
+ },
+ {
+  "slot": "avatar-03",
+  "name": "Marcus J.",
+  "file": "stores/wardrobeclear/素材/产出/评论素材/2026-12-01/avatars/avatar-03.jpg",
+  "w": 400,
+  "h": 400,
+  "bytes": 49746,
+  "creator": "roland",
+  "license": "cc0",
+  "license_version": null,
+  "source": "flickr",
+  "landing_url": "https://www.flickr.com/photos/35034347371@N01/93447440",
+  "image_url": "https://live.staticflickr.com/33/93447440_31006cd93f_b.jpg",
+  "crop_box": [
+   0,
+   0,
+   683,
+   683
+  ],
+  "raw_size": [
+   683,
+   1024
+  ]
+ },
+ {
+  "slot": "avatar-04",
+  "name": "Hannah K.",
+  "file": "stores/wardrobeclear/素材/产出/评论素材/2026-12-01/avatars/avatar-04.jpg",
+  "w": 400,
+  "h": 400,
+  "bytes": 30363,
+  "creator": "Matt Moloney",
+  "license": "cc0",
+  "license_version": null,
+  "source": "stocksnap",
+  "landing_url": "https://stocksnap.io/photo/female-portrait-QRVWBXC99Z",
+  "image_url": "https://cdn.stocksnap.io/img-thumbs/960w/QRVWBXC99Z.jpg",
+  "crop_box": [
+   0,
+   0,
+   640,
+   640
+  ],
+  "raw_size": [
+   960,
+   640
+  ]
+ },
+ {
+  "slot": "avatar-05",
+  "name": "Amanda T.",
+  "file": "stores/wardrobeclear/素材/产出/评论素材/2026-12-01/avatars/avatar-05.jpg",
+  "w": 400,
+  "h": 400,
+  "bytes": 52948,
+  "creator": "Matt Moloney",
+  "license": "cc0",
+  "license_version": null,
+  "source": "stocksnap",
+  "landing_url": "https://stocksnap.io/photo/smiling-woman-W6GFOSFAXA",
+  "image_url": "https://cdn.stocksnap.io/img-thumbs/960w/W6GFOSFAXA.jpg",
+  "crop_box": [
+   99,
+   0,
+   707,
+   608
+  ],
+  "raw_size": [
+   960,
+   640
+  ]
+ },
+ {
+  "slot": "avatar-06",
+  "name": "Linda M.",
+  "file": "stores/wardrobeclear/素材/产出/评论素材/2026-12-01/avatars/avatar-06.jpg",
+  "w": 400,
+  "h": 400,
+  "bytes": 24990,
+  "creator": "Direct Media",
+  "license": "cc0",
+  "license_version": null,
+  "source": "stocksnap",
+  "landing_url": "https://stocksnap.io/photo/business-woman-0XMV6LYGUZ",
+  "image_url": "https://cdn.stocksnap.io/img-thumbs/960w/0XMV6LYGUZ.jpg",
+  "crop_box": [
+   205,
+   13,
+   601,
+   409
+  ],
+  "raw_size": [
+   960,
+   640
+  ]
+ }
+]

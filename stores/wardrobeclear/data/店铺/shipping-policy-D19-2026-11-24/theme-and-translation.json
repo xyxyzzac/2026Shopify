@@ -1,0 +1,175 @@
+{
+ "at": "2026-11-24T15:16:16.947Z",
+ "themes": {
+  "status": 200,
+  "json": {
+   "data": {
+    "themes": {
+     "nodes": [
+      {
+       "id": "gid://shopify/OnlineStoreTheme/189617275113",
+       "name": "Horizon",
+       "role": "UNPUBLISHED",
+       "createdAt": "2026-11-01T14:46:33Z",
+       "updatedAt": "2026-11-15T20:22:43Z"
+      },
+      {
+       "id": "gid://shopify/OnlineStoreTheme/189864935657",
+       "name": "11/6",
+       "role": "UNPUBLISHED",
+       "createdAt": "2026-11-06T03:59:03Z",
+       "updatedAt": "2026-11-08T14:57:27Z"
+      },
+      {
+       "id": "gid://shopify/OnlineStoreTheme/189872472297",
+       "name": "New Theme",
+       "role": "UNPUBLISHED",
+       "createdAt": "2026-11-06T08:09:29Z",
+       "updatedAt": "2026-11-06T08:09:33Z"
+      },
+      {
+       "id": "gid://shopify/OnlineStoreTheme/189955801321",
+       "name": "fix-2026-11-08",
+       "role": "UNPUBLISHED",
+       "createdAt": "2026-11-08T13:43:37Z",
+       "updatedAt": "2026-11-10T04:41:28Z"
+      },
+      {
+       "id": "gid://shopify/OnlineStoreTheme/189961601257",
+       "name": "fix-2026-11-09",
+       "role": "UNPUBLISHED",
+       "createdAt": "2026-11-08T16:52:23Z",
+       "updatedAt": "2026-11-10T04:36:18Z"
+      },
+      {
+       "id": "gid://shopify/OnlineStoreTheme/190024319209",
+       "name": "selector-only-2026-11-10",
+       "role": "UNPUBLISHED",
+       "createdAt": "2026-11-10T04:39:23Z",
+       "updatedAt": "2026-11-10T08:01:35Z"
+      },
+      {
+       "id": "gid://shopify/OnlineStoreTheme/190029922537",
+       "name": "copyright-2026-11-10",
+       "role": "UNPUBLISHED",
+       "createdAt": "2026-11-10T07:57:12Z",
+       "updatedAt": "2026-11-10T08:16:20Z"
+      },
+      {
+       "id": "gid://shopify/OnlineStoreTheme/190030381289",
+       "name": "company-copyright-2026-11-10",
+       "role": "UNPUBLISHED",
+       "createdAt": "2026-11-10T08:14:32Z",
+       "updatedAt": "2026-11-10T11:54:19Z"
+      },
+      {
+       "id": "gid://shopify/OnlineStoreTheme/190034870505",
+       "name": "selector-4items-2026-11-10",
+       "role": "UNPUBLISHED",
+       "createdAt": "2026-11-10T11:28:15Z",
+       "updatedAt": "2026-11-11T16:14:42Z"
+      },
+      {
+       "id": "gid://shopify/OnlineStoreTheme/190090936553",
+       "name": "oceanpayment-2026-11-12",
+       "role": "UNPUBLISHED",
+       "createdAt": "2026-11-11T16:11:27Z",
+       "updatedAt": "2026-11-11T17:15:55Z"
+      }
+     ]
+    }
+   },
+   "extensions": {
+    "cost": {
+     "requestedQueryCost": 6,
+     "actualQueryCost": 6,
+     "throttleStatus": {
+      "maximumAvailable": 2000,
+      "currentlyAvailable": 1994,
+      "restoreRate": 100
+     }
+    }
+   }
+  }
+ },
+ "fileReads": {
+  "UNPUBLISHED": {
+   "themeId": "gid://shopify/OnlineStoreTheme/190090936553",
+   "status": 200,
+   "json": {
+    "data": {
+     "theme": {
+      "files": {
+       "nodes": [
+        {
+         "filename": "blocks/_delivery_return.liquid",
+         "size": "10154",
+         "updatedAt": "2026-11-11T16:11:30Z",
+         "body": {
+          "content": "<div class=\"hdt-product__delivery-return\" {{ block.shopify_attributes }}>\n  <div class=\"hdt-row-grid hdt-grid-cols-1 lg:hdt-grid-cols-2 hdt-inline-block hdt-s-text hdt-text-center\">\n    {%- if block.settings.content_devivery != blank -%}\n      <div class=\"hdt-product__delivery\">\n        {%- if block.settings.icon_delivery != 'none' -%}\n          <div class=\"hdt-product__delivery-icon\">\n            {%- render 'icon_theme_svg', icon_svg: block.settings.icon_delivery -%}\n          </div>\n        {%- endif -%}\n        <div class=\"hdt-product__delivery-content\">{{ block.settings.content_devivery }}</div>\n      </div>\n    {%- endif -%}\n    {%- if block.settings.content_return != blank -%}\n      <div class=\"hdt-product__return\">\n        {%- if block.settings.icon_return != 'none' -%}\n          {%- render 'icon_theme_svg', icon_svg: block.settings.icon_return -%}\n        {%- endif -%}\n        <div class=\"hdt-product__delivery-content\">{{ block.settings.content_return }}</div>\n      </div>\n    {%- endif -%}\n  </div>\n</div>\n{% schema %}\n{\n  \"name\": \"Delivery Return\",\n  \"tag\": null,\n  \"settings\": [\n    {\n      \"type\": \"header\",\n      \"content\": \"Delivery content\"\n    },\n    {\n      \"type\": \"select\",\n      \"id\": \"icon_delivery\",\n      \"options\": [\n        {\n          \"value\": \"none\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__1.label\"\n        },\n        {\n          \"value\": \"box\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__2.label\"\n        },\n        {\n          \"value\": \"box2\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__3.label\"\n        },\n        {\n          \"value\": \"payment\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__4.label\"\n        },\n        {\n          \"value\": \"payment2\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__5.label\"\n        },\n        {\n          \"value\": \"return\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__6.label\"\n        },\n        {\n          \"value\": \"return2\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__7.label\"\n        },\n        {\n          \"value\": \"support\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__8.label\"\n        },\n        {\n          \"value\": \"wave\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__9.label\"\n        },\n        {\n          \"value\": \"plants\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__10.label\"\n        },\n        {\n          \"value\": \"flowerpot\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__11.label\"\n        },\n        {\n          \"value\": \"leaf\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__12.label\"\n        },\n        {\n          \"value\": \"leaf2\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__13.label\"\n        },\n        {\n          \"value\": \"smile\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__14.label\"\n        },\n        {\n          \"value\": \"smile2\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__15.label\"\n        },\n        {\n          \"value\": \"delicious\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__16.label\"\n        },\n        {\n          \"value\": \"health\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__17.label\"\n        },\n        {\n          \"value\": \"energy\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__18.label\"\n        },\n        {\n          \"value\": \"skin\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__19.label\"\n        },\n        {\n          \"value\": \"crescent_moon\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__20.label\"\n        },\n        {\n          \"value\": \"diamond\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__21.label\"\n        },\n        {\n          \"value\": \"various_sizes\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__22.label\"\n        },\n        {\n          \"value\": \"dividing_icon\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__23.label\"\n        },\n        {\n          \"value\": \"arrow_up\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__24.label\"\n        },\n        {\n          \"value\": \"flash\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__25.label\"\n        },\n        {\n          \"value\": \"flash2\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__26.label\"\n        },\n        {\n          \"value\": \"ship\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__27.label\"\n        },\n        {\n          \"value\": \"clock\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__28.label\"\n        },\n        {\n          \"value\": \"fire\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__29.label\"\n        },\n        {\n          \"value\": \"delivery\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__30.label\"\n        },\n        {\n          \"value\": \"return_order\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__31.label\"\n        }\n      ],\n      \"default\": \"ship\",\n      \"label\": \"Icon\"\n    },\n    {\n      \"type\": \"richtext\",\n      \"id\": \"content_devivery\",\n      \"label\": \"Content\",\n      \"default\": \"<p>Estimate delivery times:<strong> 12-26 days</strong> (International),<strong> 3-6 days</strong> (United States).</p>\"\n    },\n    {\n      \"type\": \"header\",\n      \"content\": \"Return content\"\n    },\n    {\n      \"type\": \"select\",\n      \"id\": \"icon_return\",\n      \"options\": [\n        {\n          \"value\": \"none\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__1.label\"\n        },\n        {\n          \"value\": \"box\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__2.label\"\n        },\n        {\n          \"value\": \"box2\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__3.label\"\n        },\n        {\n          \"value\": \"payment\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__4.label\"\n        },\n        {\n          \"value\": \"payment2\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__5.label\"\n        },\n        {\n          \"value\": \"return\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__6.label\"\n        },\n        {\n          \"value\": \"return2\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__7.label\"\n        },\n        {\n          \"value\": \"support\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__8.label\"\n        },\n        {\n          \"value\": \"wave\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__9.label\"\n        },\n        {\n          \"value\": \"plants\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__10.label\"\n        },\n        {\n          \"value\": \"flowerpot\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__11.label\"\n        },\n        {\n          \"value\": \"leaf\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__12.label\"\n        },\n        {\n          \"value\": \"leaf2\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__13.label\"\n        },\n        {\n          \"value\": \"smile\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__14.label\"\n        },\n        {\n          \"value\": \"smile2\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__15.label\"\n        },\n        {\n          \"value\": \"delicious\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__16.label\"\n        },\n        {\n          \"value\": \"health\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__17.label\"\n        },\n        {\n          \"value\": \"energy\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__18.label\"\n        },\n        {\n          \"value\": \"skin\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__19.label\"\n        },\n        {\n          \"value\": \"crescent_moon\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__20.label\"\n        },\n        {\n          \"value\": \"diamond\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__21.label\"\n        },\n        {\n          \"value\": \"various_sizes\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__22.label\"\n        },\n        {\n          \"value\": \"dividing_icon\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__23.label\"\n        },\n        {\n          \"value\": \"arrow_up\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__24.label\"\n        },\n        {\n          \"value\": \"flash\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__25.label\"\n        },\n        {\n          \"value\": \"flash2\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__26.label\"\n        },\n        {\n          \"value\": \"ship\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__27.label\"\n        },\n        {\n          \"value\": \"clock\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__28.label\"\n        },\n        {\n          \"value\": \"fire\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__29.label\"\n        },\n        {\n          \"value\": \"delivery\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__30.label\"\n        },\n        {\n          \"value\": \"return_order\",\n          \"label\": \"t:sections.icon-box.blocks.item.icon_svg.options__31.label\"\n        }\n      ],\n      \"default\": \"return_order\",\n      \"label\": \"Icon\"\n    },\n    {\n      \"type\": \"richtext\",\n      \"id\": \"content_return\",\n      \"label\": \"Content\",\n      \"default\": \"<p>Return within <strong>30 days</strong> of purchase. Duties &amp; taxes are non-refundable.</p>\"\n    }\n  ],\n  \"presets\": [\n    {\n      \"name\": \"Delivery Return\"\n    }\n  ]\n}\n{% endschema %}\n"
+         }
+        },
+        {
+         "filename": "sections/featured-product.liquid",
+         "size": "8525",
+         "updatedAt": "2026-11-11T16:11:30Z",
+         "body": {
+          "content": "<!-- sections / featured-product.liquid -->\n{% liquid\n  assign product = section.settings.product | default: title: \"Example product title\", price: 1999, compare_at_price: 2500, available: true, vendor: \"Ecomus\"\n%}\n{%- style -%}\n  #shopify-section-{{ section.id }} {\n    --pr-media-width: {{ section.settings.media_width }}%; --section-pt:{{ section.settings.padding_top }}px; --section-pb:{{ section.settings.padding_bottom }}px; --section-prate:{{ section.settings.padding_rate }};\n  }\n{%- endstyle -%}\n<div class=\"hdt-s-inner hdt-s-gradient hdt-section-spacing\" color-scheme=\"{{ section.settings.color_scheme }}\" hdt-reveal=\"fade-in\">\n  <div class=\"hdt-container {%- if section.settings.full_width -%}-full{%- endif %}\">\n    <div class=\"hdt-row-grid hdt-grid-cols-1 md:hdt-grid-cols-2\">\n      {% content_for 'block', type: '_product-medias', id: 'featured-product' %}\n      {% content_for \"blocks\" %}\n    </div>\n    {%-liquid\n      if section.settings.product_list_fbt != blank and product != blank\n        render 'product-form-bundle2', product_list: section.settings.product_list_fbt, product: product\n      endif\n    -%}\n  </div>\n</div>\n{% schema %}\n{\n  \"name\": \"Featured product\",\n  \"class\": \"hdt-section hdt-section--feature-product\",\n  \"max_blocks\": 1,\n  \"blocks\": [\n    {\n      \"type\": \"_group-product\"\n    },\n  ],\n  \"disabled_on\": {\n    \"groups\": [\"*\"]\n  },\n  \"settings\": [\n    {\n      \"type\": \"product\",\n      \"id\": \"product\",\n      \"label\": \"Product\"\n    },\n    {\n      \"type\": \"header\",\n      \"content\": \"t:sections.main-product.settings.header_fbt.content\"\n    },\n    {\n      \"type\": \"product_list\",\n      \"id\": \"product_list_fbt\",\n      \"label\": \"t:sections.main-product.settings.product_list_fbt.label\",\n      \"limit\": 10,\n    },\n    {\n      \"type\": \"color_scheme\",\n      \"id\": \"color_scheme\",\n      \"label\": \"Color scheme\"\n    },\n    {\n      \"type\": \"checkbox\",\n      \"id\": \"full_width\",\n      \"label\": \"Make section full width\",\n      \"default\": false\n    },\n    {\n      \"type\": \"header\",\n      \"content\": \"t:sections.all.padding.section_padding_heading\"\n    },\n    {\n      \"type\": \"range\",\n      \"id\": \"padding_top\",\n      \"min\": 0,\n      \"max\": 100,\n      \"step\": 1,\n      \"unit\": \"px\",\n      \"label\": \"t:sections.all.padding.padding_top\",\n      \"default\": 0\n    },\n    {\n      \"type\": \"range\",\n      \"id\": \"padding_bottom\",\n      \"min\": 0,\n      \"max\": 100,\n      \"step\": 1,\n      \"unit\": \"px\",\n      \"label\": \"t:sections.all.padding.padding_bottom\",\n      \"default\": 52\n    },\n    {\n      \"type\": \"range\",\n      \"id\": \"padding_rate\",\n      \"min\": 0,\n      \"max\": 100,\n      \"step\": 1,\n      \"unit\": \"%\",\n      \"label\": \"t:sections.all.padding.padding_rate\",\n      \"default\": 75\n    }\n  ],\n  \"presets\": [\n    {\n      \"name\": \"Featured product\",\n      \"blocks\": [\n        {\n          \"type\": \"_group-product\",\n          \"settings\": {},\n          \"blocks\": [\n            {\n              \"type\": \"_product-title\",\n            },\n            {\n              \"type\": \"_product-badges\",\n              \"settings\": {\n                \"special\": \"\",\n                \"min\": 10,\n                \"max\": 80,\n                \"content\": \"Selling fast! [count] people have this in their carts.\",\n                \"icon_svg\": \"flash\",\n                \"ani\": \"none\"\n              }\n            },\n            {\n              \"type\": \"_product-price\",\n              \"settings\": {}\n            },\n            {\n              \"type\": \"_product-countdown\",\n              \"settings\": {\n                \"color_scheme\": \"\",\n                \"icon\": \"none\",\n                \"svg_upload\": \"<svg xmlns=\\\"http://www.w3.org/2000/svg\\\" class=\\\"hdt-ani-tada is--infinite hdt-inine-block\\\" width=\\\"14\\\" height=\\\"14\\\" viewBox=\\\"0 0 14 14\\\"><path d=\\\"M6.7796 0.828412C3.1501 0.828412 0.193808 3.7847 0.193808 7.41421C0.193808 11.0437 3.1501 14 6.7796 14C10.4091 14 13.3654 11.0437 13.3654 7.41421C13.3654 3.7847 10.4091 0.828412 6.7796 0.828412ZM6.7796 12.5365C3.95503 12.5365 1.65732 10.2388 1.65732 7.41421C1.65732 4.58963 3.95503 2.29192 6.7796 2.29192C9.60418 2.29192 11.9019 4.58963 11.9019 7.41421C11.9019 10.2388 9.60418 12.5365 6.7796 12.5365ZM0.252349 2.65048C-0.0549885 2.38705 -0.0842587 1.91873 0.179173 1.61871C0.669449 1.05526 1.24754 0.550345 1.88416 0.125928C2.22077 -0.100916 2.67446 -0.0131058 2.9013 0.323501C3.12814 0.660109 3.04033 1.1138 2.70373 1.34064C2.17686 1.69188 1.70122 2.1163 1.29144 2.58462C1.14509 2.75293 0.947516 2.83342 0.742624 2.83342C0.564631 2.83384 0.392712 2.76872 0.259666 2.65048H0.252349ZM10.8555 1.34064C10.5189 1.1138 10.4311 0.660109 10.6579 0.323501C10.8847 -0.0131058 11.3384 -0.100916 11.675 0.125928C12.3117 0.550345 12.8824 1.05526 13.38 1.61871C13.6435 1.92604 13.6142 2.38705 13.3069 2.65048C13.2349 2.71418 13.1511 2.76303 13.0602 2.79421C12.9693 2.82539 12.8732 2.83829 12.7773 2.83217C12.6814 2.82605 12.5876 2.80102 12.5015 2.75854C12.4153 2.71606 12.3383 2.65695 12.2751 2.58462C11.859 2.1117 11.3844 1.69368 10.8628 1.34064H10.8555ZM8.71875 8.1606C9.01877 8.43135 9.04804 8.89235 8.77729 9.19237C8.63094 9.35336 8.43337 9.44117 8.22848 9.44117C8.05286 9.44117 7.88455 9.38263 7.74552 9.25823L6.28933 7.96302C6.13566 7.82399 6.04053 7.62642 6.04053 7.41421V4.48719C6.04053 4.08472 6.36982 3.75543 6.77228 3.75543C7.17475 3.75543 7.50404 4.08472 7.50404 4.48719V7.08492L8.71875 8.1606Z\\\"></path></svg>\",\n                \"ani\": \"hdt-ani-flash\",\n                \"content\": \"HURRY UP! SALE ENDS IN:\",\n                \"alignment\": \"center\",\n                \"effect_cd\": \"move_top\"\n              }\n            },\n            {\n              \"type\": \"_product-variant-picker\",\n              \"settings\": {\n                \"enable_historystate\": false,\n                \"color_picker_type\": \"color_rounded\",\n                \"color_size\": \"small\",\n                \"picker_type\": \"block\",\n                \"size_chart_source\": \"page\",\n                \"size_chart_page\": \"\"\n              }\n            },\n            {\n              \"type\": \"_quantity-selector\",\n              \"settings\": {}\n            },\n            {\n              \"type\": \"_product-buy-button\",\n              \"settings\": {\n                \"show_dynamic_checkout\": true,\n                \"show_gift_card_recipient\": true,\n                \"show_wishlist\": true,\n                \"show_compare\": false,\n                \"show_price_variant\": true\n              }\n            },\n            {\n              \"type\": \"_product_back_instock\",\n              \"settings\": {\n                \"only_show_soldout\": true\n              }\n            },\n            {\n              \"type\": \"_delivery_return\",\n              \"settings\": {\n                \"icon_delivery\": \"ship\",\n                \"content_devivery\": \"<p>Estimate delivery times:<strong> 12-26 days</strong> (International),<strong> 3-6 days</strong> (United States).</p>\",\n                \"icon_return\": \"return_order\",\n                \"content_return\": \"<p>Return within <strong>30 days</strong> of purchase. Duties & taxes are non-refundable.</p>\"\n              }\n            },\n            {\n              \"type\": \"_product-trust-badge\",\n              \"settings\": {\n                \"show_icon\": true,\n                \"mess\": \"Guaranteed Safe Checkout\",\n                \"source\": \"1\",\n                \"wimg\": 350,\n                \"svg\": \"amazon_payments,american_express,apple_pay,bitcoin,dankort,diners_club,discover,dogecoin,dwolla,forbrugsforeningen,interac,google_pay,jcb,klarna,klarna-pay-later,litecoin,maestro,master,paypal,shopify_pay,sofort,visa\",\n                \"height\": 30\n              }\n            }\n          ]\n        },\n        {\n          \"type\": \"_product-medias\",\n          \"static\": true,\n          \"id\": \"featured-product\",\n          \"settings\": {\n            \"color_scheme\": \"scheme-2\",\n            \"display_by_block\": true,\n            \"desktop_media_layout\": \"thumbnail_left\",\n            \"media_size\": \"medium\",\n            \"mobile_media_layout\": \"thumbnails\",\n            \"enable_thumb_efect\": true,\n            \"show_first_media\": false,\n            \"use_select_varaint_change_media\": true,\n            \"enable_media_autoplay\": false,\n            \"enable_video_looping\": false,\n            \"image_ratio\": \"adapt_image\",\n            \"image_size\": true,\n            \"image_zoom\": \"zoom\",\n            \"image_zoom_type\": \"external\",\n            \"zoom_level\": 2,\n            \"max_zoom_lightbox\": 3,\n            \"navUI\": true,\n            \"nav_des\": \"default\",\n            \"nav_shape\": \"rounded\"\n          }\n        }\n      ]\n    }\n  ]\n}\n{% endschema %}"
+         }
+        }
+       ]
+      }
+     }
+    },
+    "extensions": {
+     "cost": {
+      "requestedQueryCost": 2,
+      "actualQueryCost": 2,
+      "throttleStatus": {
+       "maximumAvailable": 2000,
+       "currentlyAvailable": 1998,
+       "restoreRate": 100
+      }
+     }
+    }
+   }
+  }
+ },
+ "shippingPolicyId": "gid://shopify/ShopPolicy/48470786281",
+ "policyTranslatable": {
+  "status": 200,
+  "json": {
+   "data": {
+    "translatableResource": {
+     "resourceId": "gid://shopify/ShopPolicy/48470786281",
+     "translatableContent": [
+      {
+       "key": "body",
+       "value": "<p>WardrobeClear ships worldwide from our warehouse in China. Wherever you are, we aim to deliver your order with the same care — the exact list of destination countries available is shown at checkout.</p>\n\n<h2 id=\"worldwide-shipping\">1. Worldwide Shipping</h2>\n<p>We ship worldwide. The exact list of available destination countries is shown at checkout.</p>\n<p>All orders are dispatched from our warehouse in China by <strong>international air express</strong>.</p>\n\n<h2 id=\"processing-time\">2. Processing Time</h2>\n<p>Orders are processed within <strong>3 business days</strong> of being placed. Once your order leaves our warehouse, you will receive a shipping confirmation email.</p>\n\n<h2 id=\"shipping-rates\">3. Shipping Rates</h2>\n<p>We offer <strong>one shipping service: Express</strong>. The rate is based on your order total.</p>\n<table>\n<thead>\n<tr><th>Currency</th><th>Express shipping</th><th>Free shipping threshold</th></tr>\n</thead>\n<tbody>\n<tr><td>USD</td><td>$6.99</td><td>$30.00</td></tr>\n<tr><td>EUR</td><td>€6.49</td><td>€27.49</td></tr>\n<tr><td>GBP</td><td>£5.49</td><td>£23.49</td></tr>\n<tr><td>CAD</td><td>C$9.49</td><td>C$40.99</td></tr>\n</tbody>\n</table>\n<p>Amounts in currencies other than the store currency are approximate and are converted at checkout.</p>\n<p>Orders are charged in USD at checkout. The exact rate for your address is shown before you pay.</p>\n\n<h2 id=\"delivery-time\">4. Delivery Time</h2>\n<p>Orders are delivered within <strong>10–17 business days</strong> after dispatch.</p>\n<p>Delivery times may vary due to customs processing and local postal services in the destination country.</p>\n\n<h2 id=\"shipping-method\">5. Shipping Method</h2>\n<p>All orders are dispatched from our warehouse in China by <strong>international air express</strong>. We offer one shipping service: Express.</p>\n\n<h2 id=\"tracking\">6. Tracking</h2>\n<p>Once your order has been dispatched, you will receive a shipping confirmation email. If your tracking information has not updated for more than 7 business days, email us and we will check with the carrier.</p>\n\n<h2 id=\"duties-and-import-taxes\">7. Duties and Import Taxes</h2>\n<p>All prices include applicable duties and taxes. You will not be asked to pay any additional fees on delivery. If a carrier ever asks you for such a charge, pay it and email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a> — we will reimburse it.</p>\n\n<h2 id=\"delays\">8. Delays</h2>\n<p>Although we aim to meet our delivery estimates, delays caused by weather, natural disasters, customs, public health emergencies (such as the COVID-19 pandemic), or other factors beyond our control may occur. We ask for your understanding during these times, and you can always email us for a status update.</p>\n\n<h2 id=\"contact\">9. Contact</h2>\n<p>If you have any questions about your order or our shipping policy, email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a>. We reply within 1 business day, Monday to Friday.</p>",
+       "digest": "663c56358fa3cc1524505218f1265425b91bca1f86f1627474c106663a50394f",
+       "locale": "en"
+      }
+     ],
+     "translations": [
+      {
+       "key": "body",
+       "value": "<p>WardrobeClear expédie dans le monde entier depuis notre entrepôt situé en Chine. Où que vous soyez, nous nous efforçons de livrer votre commande avec le même soin — la liste exacte des pays de destination disponibles est affichée au moment du paiement.</p>\n\n<h2 id=\"worldwide-shipping\">1. Livraison mondiale</h2>\n<p>Nous livrons dans le monde entier. La liste exacte des pays de destination disponibles est affichée au moment du paiement.</p>\n<p>Toutes les commandes sont expédiées depuis notre entrepôt en Chine par <strong>express aérien international</strong>.</p>\n\n<h2 id=\"processing-time\">2. Délai de traitement</h2>\n<p>Les commandes sont traitées dans un délai de <strong>3 jours ouvrés</strong> après leur passation. Dès que votre commande quitte notre entrepôt, vous recevez un e-mail de confirmation d'expédition.</p>\n\n<h2 id=\"shipping-rates\">3. Tarifs d'expédition</h2>\n<p>Nous proposons <strong>un seul service d'expédition : Express</strong>. Le tarif dépend du montant total de votre commande.</p>\n<table>\n<thead>\n<tr><th>Devise</th><th>Expédition Express</th><th>Seuil de livraison gratuite</th></tr>\n</thead>\n<tbody>\n<tr><td>USD</td><td>$6.99</td><td>$30.00</td></tr>\n<tr><td>EUR</td><td>€6.49</td><td>€27.49</td></tr>\n<tr><td>GBP</td><td>£5.49</td><td>£23.49</td></tr>\n<tr><td>CAD</td><td>C$9.49</td><td>C$40.99</td></tr>\n</tbody>\n</table>\n<p>Les montants dans d'autres devises que la devise de la boutique sont approximatifs et sont convertis au moment du paiement.</p>\n<p>Les commandes sont facturées en USD au moment du paiement. Le tarif exact pour votre adresse est affiché avant le paiement.</p>\n\n<h2 id=\"delivery-time\">4. Délai de livraison</h2>\n<p>Les commandes sont livrées dans un délai de <strong>10 à 17 jours ouvrés</strong> après l'expédition.</p>\n<p>Les délais de livraison peuvent varier en raison du dédouanement et des services postaux locaux du pays de destination.</p>\n\n<h2 id=\"shipping-method\">5. Mode d'expédition</h2>\n<p>Toutes les commandes sont expédiées depuis notre entrepôt en Chine par <strong>express aérien international</strong>. Nous proposons un seul service d'expédition : Express.</p>\n\n<h2 id=\"tracking\">6. Suivi</h2>\n<p>Dès que votre commande a été expédiée, vous recevez un e-mail de confirmation d'expédition. Si vos informations de suivi ne sont pas mises à jour depuis plus de 7 jours ouvrés, écrivez-nous et nous interrogerons le transporteur.</p>\n\n<h2 id=\"duties-and-import-taxes\">7. Droits de douane et taxes à l'importation</h2>\n<p>Tous les prix incluent les droits et taxes applicables. Aucun frais supplémentaire ne vous sera demandé à la livraison. Si un transporteur vous demande un tel frais, payez-le et écrivez à <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a> — nous vous le rembourserons.</p>\n\n<h2 id=\"delays\">8. Retards</h2>\n<p>Bien que nous fassions tout notre possible pour respecter nos délais de livraison estimés, des retards dus aux conditions météorologiques, à des catastrophes naturelles, aux douanes, à des urgences de santé publique (comme la pandémie de COVID-19) ou à d'autres facteurs indépendants de notre volonté peuvent survenir. Nous vous remercions de votre compréhension pendant ces périodes ; vous pouvez à tout moment nous écrire par e-mail pour connaître l'état de votre commande.</p>\n\n<h2 id=\"contact\">9. Contact</h2>\n<p>Si vous avez des questions concernant votre commande ou notre politique d'expédition, écrivez à <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a>. Nous répondons sous 1 jour ouvré, du lundi au vendredi.</p>\n",
+       "outdated": false
+      }
+     ]
+    }
+   },
+   "extensions": {
+    "cost": {
+     "requestedQueryCost": 3,
+     "actualQueryCost": 3,
+     "throttleStatus": {
+      "maximumAvailable": 2000,
+      "currentlyAvailable": 1997,
+      "restoreRate": 100
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,181 @@
+{
+  "measuredAt": "2026-11-14T22:11:30.940Z",
+  "theme": 190093623529,
+  "hits": [
+    {
+      "key": "locales/en.default.json",
+      "counts": {
+        "freeshipword": 3
+      },
+      "ctx": [
+        {
+          "line": 475,
+          "text": "\"intial_html\": \"<p>Free Shipping <span class=\\\"hdt-font-normal\\\">for all orders of<\\/span> {{ money }}<\\/p>\","
+        },
+        {
+          "line": 476,
+          "text": "\"unreached_html\": \"<p><span class=\\\"hdt-font-normal\\\">Buy<\\/span> {{ money }} <span class=\\\"hdt-font-normal\\\"> more to enjoy<\\/span> Free Shipping<\\/p>\","
+        },
+        {
+          "line": 477,
+          "text": "\"success\": \"Your order qualifies for free shipping!\""
+        }
+      ]
+    },
+    {
+      "key": "locales/en.default.schema.json",
+      "counts": {
+        "freeshipword": 5
+      },
+      "ctx": [
+        {
+          "line": 431,
+          "text": "\"content\": \"Free shipping bar\""
+        },
+        {
+          "line": 434,
+          "text": "\"content\": \"Free shipping bar\""
+        },
+        {
+          "line": 438,
+          "text": "\"info\": \"Choose product to taken free shipping minimum amount.\""
+        },
+        {
+          "line": 3438,
+          "text": "\"label\": \"Show free shipping bar\""
+        },
+        {
+          "line": 5483,
+          "text": "\"label\": \"Show free shipping bar\""
+        }
+      ]
+    },
+    {
+      "key": "sections/main-collection.liquid",
+      "counts": {
+        "freeshipword": 1
+      },
+      "ctx": [
+        {
+          "line": 1514,
+          "text": "\"default\": \"Free shipping_ Free iconbox for all US order\""
+        }
+      ]
+    },
+    {
+      "key": "sections/sidebar-product.liquid",
+      "counts": {
+        "freeshipword": 1
+      },
+      "ctx": [
+        {
+          "line": 455,
+          "text": "\"default\": \"Free shipping_ Free iconbox for all US order\""
+        }
+      ]
+    },
+    {
+      "key": "snippets/cart-shipping-bar.liquid",
+      "counts": {
+        "freeshipword": 2
+      },
+      "ctx": [
+        {
+          "line": 2,
+          "text": "Renders a free shipping bar"
+        },
+        {
+          "line": 5,
+          "text": "- shipping_amount: {Number} Free shipping amount (required)"
+        }
+      ]
+    },
+    {
+      "key": "snippets/icon.liquid",
+      "counts": {
+        "n5900": 1
+      },
+      "ctx": [
+        {
+          "line": 107,
+          "text": "{%- when '3d-model' -%}<svg aria-hidden=\"true\" focusable=\"false\" class=\"{{ class }}\" width=\"14\" height=\"16.33\" fill=\"none\"viewBox=\"0 0 18 21\"> <path d=\"M7.67998 20.629L1.28002 16.723C0.886205 16.4784 0.561675 16.1368 0.337572 15.731C0.113468 15.3251 -0.0027462"
+        }
+      ]
+    },
+    {
+      "key": "templates/index.json",
+      "counts": {
+        "freeshipword": 2
+      },
+      "ctx": [
+        {
+          "line": 1391,
+          "text": "\"heading\": \"<p>Free Shipping<\\/p>\","
+        },
+        {
+          "line": 1418,
+          "text": "\"text\": \"<p>Free shipping over order $30<\\/p>\","
+        }
+      ]
+    },
+    {
+      "key": "templates/page.kids.json",
+      "counts": {
+        "freeshipword": 3
+      },
+      "ctx": [
+        {
+          "line": 673,
+          "text": "\"text\": \"<p>Free shipping<\\/p>\","
+        },
+        {
+          "line": 1208,
+          "text": "\"heading\": \"<p>Free Shipping<\\/p>\","
+        },
+        {
+          "line": 1234,
+          "text": "\"text\": \"<p>Free shipping over order $120<\\/p>\","
+        }
+      ]
+    },
+    {
+      "key": "templates/page.men.json",
+      "counts": {
+        "freeshipword": 1
+      },
+      "ctx": [
+        {
+          "line": 921,
+          "text": "\"heading\": \"<p>Free Shipping<\\/p>\","
+        }
+      ]
+    },
+    {
+      "key": "templates/page.women.json",
+      "counts": {
+        "freeshipword": 1
+      },
+      "ctx": [
+        {
+          "line": 1399,
+          "text": "\"heading\": \"<p>Free Shipping<\\/p>\","
+        }
+      ]
+    },
+    {
+      "key": "templates/product.json",
+      "counts": {
+        "n5900": 1,
+        "thresh": 3,
+        "shipcontainer": 4,
+        "freeshipword": 4
+      },
+      "ctx": [
+        {
+          "line": 103,
+          "text": "\"liquid\": \"<div class=\\\"hdt-product-info__item\\\" data-type=\\\"custom_liquid\\\">\\n  <div class=\\\"shipping-container\\\">\\n    <!-- 进度条和消息内容 -->\\n    {% assign free_shipping_threshold = 5900 %}\\n    {% assign amount_remaining = free_shipping_threshold | minus: cart."
+        }
+      ]
+    }
+  ]
+}

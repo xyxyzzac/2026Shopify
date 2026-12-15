@@ -1,0 +1,26 @@
+{
+ "bm-desc-1": {
+  "fileId": "gid://shopify/MediaImage/47398537691224",
+  "src": "desc-img-01.webp",
+  "bytes": 18388,
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-desc-img-01.webp?v=1795804090"
+ },
+ "bm-desc-3": {
+  "fileId": "gid://shopify/MediaImage/47398537756760",
+  "src": "desc-img-03.webp",
+  "bytes": 17560,
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-desc-img-03.webp?v=1795804091"
+ },
+ "bm-desc-4": {
+  "fileId": "gid://shopify/MediaImage/47398537822296",
+  "src": "desc-img-04.webp",
+  "bytes": 211510,
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-desc-img-04.webp?v=1795804093"
+ },
+ "bm-desc-7": {
+  "fileId": "gid://shopify/MediaImage/47398537887832",
+  "src": "desc-img-07.png",
+  "bytes": 2162563,
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/brightmas-desc-img-07.png?v=1795804097"
+ }
+}

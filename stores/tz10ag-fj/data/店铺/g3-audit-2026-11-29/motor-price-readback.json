@@ -1,0 +1,224 @@
+{
+  "generatedAt": "2026-11-29T15:20:56.841Z",
+  "file": {
+    "filename": "templates/product.1to1-motor.json",
+    "apiSize": "23726",
+    "bytes": 23726,
+    "sha1_40": "a9520c92655804d20e6e8688bed7f1ea819bc367",
+    "expectedSha1_40": "a9520c92655804d20e6e8688bed7f1ea819bc367",
+    "shaMatches": true
+  },
+  "contentChecks": {
+    "wildcardBranchPresent": true,
+    "oldOnlyBranchCount": 1,
+    "ssrWasHardcodedForMotor": true,
+    "gmxWasSpan": 1
+  },
+  "variants": [
+    {
+      "title": "Orange Raptor",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Black 911 GT3 RS",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Olive Green 911 GT3 RS",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Pink 911 GT3 RS",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Black RS6 Avant",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Grey RS6 Avant",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "British Green R8 V10 GT RWD",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Red R8 V10 GT RWD",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Grey Audi R8",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Red Bull F1",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Green M4",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Blue Raptor",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Red Raptor",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Green Aventador SVJ",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Orange Aventador SVJ",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Black C63 AMG",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Black G-Wagon",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Silver AMG GT Black Series",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Black Corvette Z06",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Purple Hellcat",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Black Ram TRX",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    },
+    {
+      "title": "Grey Shelby GT500",
+      "priceCents": 2999,
+      "compareCents": 9990,
+      "wasResolved": 9990,
+      "nowText": "€29,99 EUR",
+      "wasText": "€99,90 EUR",
+      "shows": true
+    }
+  ],
+  "allShowWas": true,
+  "live": {
+    "status": 429,
+    "bytes": 18,
+    "gmxWas": 0,
+    "hit9990": 0
+  }
+}

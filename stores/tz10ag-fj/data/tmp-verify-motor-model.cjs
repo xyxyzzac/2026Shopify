@@ -1,0 +1,10 @@
+﻿const fs=require('fs');
+const T=JSON.parse(fs.readFileSync('.tools/secrets/store-token-glomyx.json','utf8'));const G=T.access_token;
+const q=`query{productByHandle(handle:"glomyx-motor-scent"){options{name position values} variants(first:50){nodes{sku price compareAtPrice inventoryQuantity selectedOptions{name value} image{id}}}}}`;
+(async()=>{const r=await fetch('https://tz10ag-fj.myshopify.com/admin/api/2025-07/graphql.json',{method:'POST',headers:{'Content-Type':'application/json','X-Shopify-Access-Token':G},body:JSON.stringify({query:q})});const j=await r.json();const pr=j.data.productByHandle;
+console.log('optionName='+pr.options[0].name,'values='+pr.options[0].values.length,'pos='+pr.options[0].position);
+console.log('first3='+pr.options[0].values.slice(0,3).join(' | '));
+const v=pr.variants.nodes;console.log('variants='+v.length,'withImage='+v.filter(x=>x.image).length,'firstOpt='+JSON.stringify(v[0].selectedOptions));
+console.log('priceSet='+[...new Set(v.map(x=>x.price+'/'+(x.compareAtPrice||'-')))].join(' '));
+console.log('skuNull='+v.filter(x=>!x.sku).length,'invVals='+[...new Set(v.map(x=>x.inventoryQuantity))].join(','));
+})();

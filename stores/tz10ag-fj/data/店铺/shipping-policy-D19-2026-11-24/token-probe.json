@@ -1,0 +1,35 @@
+{
+ "at": "2026-11-24T15:16:49.452Z",
+ "store": "tz10ag-fj.myshopify.com",
+ "results": [
+  {
+   "file": ".tools/secrets/store-token-eu.json",
+   "exists": true,
+   "bytes": 878,
+   "prefix": "shpat_88",
+   "len": 38,
+   "keys": [
+    "access_token",
+    "impersonated_by_employee",
+    "scope",
+    "expires_in",
+    "refresh_token",
+    "associated_user_scope",
+    "session",
+    "account_number",
+    "associated_user",
+    "token_type"
+   ],
+   "status": 401,
+   "body": "{\"errors\":\"[API] Invalid API key or access token (unrecognized login or wrong password)\"}"
+  },
+  {
+   "file": ".tools/secrets/store-token-glomyx.json",
+   "exists": false
+  },
+  {
+   "file": ".tools/secrets/store-token-tz10ag.json",
+   "exists": false
+  }
+ ]
+}

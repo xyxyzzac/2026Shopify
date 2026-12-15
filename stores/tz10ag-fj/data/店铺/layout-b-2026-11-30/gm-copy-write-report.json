@@ -1,0 +1,86 @@
+{
+ "at": "2026-11-30T04:15:34.579Z",
+ "cssChars": 2653,
+ "cssHasAIrule": true,
+ "before": {
+  "theme": {
+   "id": "gid://shopify/OnlineStoreTheme/188255174744",
+   "name": "ZZ-作废-glomyx-staging-2026-11-10-11-28",
+   "role": "UNPUBLISHED",
+   "updatedAt": "2026-11-27T18:32:21Z"
+  },
+  "themesTotal": 20
+ },
+ "manifest": {
+  "fileCount": 461,
+  "totalBytes": 5314615,
+  "path": "C:\\Users\\zachary.liu\\Desktop\\6\\2026shopify\\stores\\tz10ag-fj\\data\\backup-2026-11-30\\theme-188255174744-manifest.json",
+  "indexChars": 74088
+ },
+ "delete": {
+  "deletedThemeId": "gid://shopify/OnlineStoreTheme/188255174744",
+  "userErrors": []
+ },
+ "afterDelete": {
+  "themesTotal": 19,
+  "stillExists": false
+ },
+ "duplicate": {
+  "newTheme": {
+   "id": "gid://shopify/OnlineStoreTheme/189158588504",
+   "name": "layout-b-A-2026-11-30",
+   "role": "UNPUBLISHED"
+  },
+  "userErrors": []
+ },
+ "afterDuplicate": {
+  "themesTotal": 20,
+  "copyInList": true
+ },
+ "copyBefore": {
+  "layoutChars": 6117,
+  "layoutApiSize": "6156",
+  "headClose": 1
+ },
+ "cssUpsert": {
+  "upsertedThemeFiles": [
+   {
+    "filename": "assets/ops-layout-b.css",
+    "size": "3133"
+   }
+  ],
+  "userErrors": []
+ },
+ "layoutUpsert": {
+  "upsertedThemeFiles": [
+   {
+    "filename": "layout/theme.liquid",
+    "size": "6212"
+   }
+  ],
+  "userErrors": [],
+  "expectedChars": 6173
+ },
+ "copyAfter": {
+  "layoutChars": 6173,
+  "layoutApiSize": "6212",
+  "linkCount": 1,
+  "insertLine": "{{ 'ops-layout-b.css' | asset_url | stylesheet_tag }}",
+  "cssChars": 2653,
+  "cssApiSize": "3133",
+  "cssHasAIrule": true
+ },
+ "mainAfter": {
+  "layoutChars": 6117,
+  "layoutApiSize": "6156",
+  "expect": 6117,
+  "unchanged": true,
+  "hasOpsLink": false,
+  "cssExists": false
+ },
+ "copy": {
+  "id": "gid://shopify/OnlineStoreTheme/189158588504",
+  "name": "layout-b-A-2026-11-30"
+ },
+ "preview": "https://glomyx.com/?preview_theme_id=189158588504"
+}

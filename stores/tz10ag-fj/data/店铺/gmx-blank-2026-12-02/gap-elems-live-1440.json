@@ -1,0 +1,33 @@
+{
+ "docH": 14114,
+ "sw": 1440,
+ "iw": 1440,
+ "leftBottom": 936,
+ "rightBottom": 1241,
+ "gaps": [
+  {
+   "y": 7588,
+   "gap": 98,
+   "above": "p.kb-p「Switch between holiday patterns or creat」",
+   "below": "p.kb-eye「UNLIMITED FESTIVE INSPIRATION」"
+  },
+  {
+   "y": 9953,
+   "gap": 95,
+   "above": "div.kb-name「Michael D.」",
+   "below": "div.「🎄 ✨ 🎁」"
+  },
+  {
+   "y": 10275,
+   "gap": 84,
+   "above": "p.「Choose the right size and plug type for 」",
+   "below": "img.[IMG]"
+  },
+  {
+   "y": 12620,
+   "gap": 80,
+   "above": "p.「Please check with your local post office」",
+   "below": "img.[IMG]"
+  }
+ ]
+}

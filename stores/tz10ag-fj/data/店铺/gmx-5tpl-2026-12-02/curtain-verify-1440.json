@@ -1,0 +1,119 @@
+{
+ "tag": "curtain",
+ "handle": "diy-led-pixel-curtain-lights",
+ "width": 1440,
+ "info": {
+  "country": "AT",
+  "currency": "EUR",
+  "scrollW": 2056,
+  "innerW": 1440
+ },
+ "mapEntries": 3,
+ "variants": [
+  {
+   "id": "68123669692504",
+   "title": "3.3 ft x 3.3 ft (1m x 1m)",
+   "price": "29.98",
+   "compareAt": "59.96",
+   "map": [
+    2998,
+    5996
+   ]
+  },
+  {
+   "id": "68123669725272",
+   "title": "5.5 ft x 5.5 ft (2m x 2m)",
+   "price": "36.98",
+   "compareAt": "73.96",
+   "map": [
+    3698,
+    7396
+   ]
+  },
+  {
+   "id": "68123669758040",
+   "title": "9.8 ft x 9.8 ft (3m x 3m)",
+   "price": "44.98",
+   "compareAt": "89.96",
+   "map": [
+    4498,
+    8996
+   ]
+  }
+ ],
+ "mapMismatch": 0,
+ "dom": [
+  {
+   "variant": "68123669692504",
+   "title": "3.3 ft x 3.3 ft (1m x 1m)",
+   "now": "€29,98",
+   "was": "€59,96",
+   "display": "block",
+   "deco": "line-through",
+   "color": "rgb(154, 154, 154)",
+   "fontSize": "18px",
+   "nowBox": [
+    752,
+    222,
+    90,
+    44
+   ],
+   "wasBox": [
+    854,
+    232,
+    62,
+    31
+   ],
+   "scrollW": 1440,
+   "innerW": 1440
+  },
+  {
+   "variant": "68123669725272",
+   "title": "5.5 ft x 5.5 ft (2m x 2m)",
+   "now": "€36,98",
+   "was": "€73,96",
+   "display": "block",
+   "deco": "line-through",
+   "color": "rgb(154, 154, 154)",
+   "fontSize": "18px",
+   "nowBox": [
+    752,
+    222,
+    90,
+    44
+   ],
+   "wasBox": [
+    854,
+    232,
+    61,
+    31
+   ],
+   "scrollW": 1440,
+   "innerW": 1440
+  },
+  {
+   "variant": "68123669758040",
+   "title": "9.8 ft x 9.8 ft (3m x 3m)",
+   "now": "€44,98",
+   "was": "€89,96",
+   "display": "block",
+   "deco": "line-through",
+   "color": "rgb(154, 154, 154)",
+   "fontSize": "18px",
+   "nowBox": [
+    752,
+    222,
+    93,
+    44
+   ],
+   "wasBox": [
+    857,
+    232,
+    63,
+    31
+   ],
+   "scrollW": 1440,
+   "innerW": 1440
+  }
+ ]
+}

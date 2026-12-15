@@ -1,0 +1,2672 @@
+[
+ {
+  "name": "home",
+  "path": "/",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-col hdt-snap-center",
+      "right": 741,
+      "w": 356
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-wrap hdt-flex hdt-align-center hdt-flex-col hdt-text-center",
+      "right": 726,
+      "w": 326
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-icon_wrap hdt-reveal--offscreen",
+      "right": 578,
+      "w": 30
+     },
+     {
+      "tag": "svg",
+      "cls": "[object SVGAnimatedString]",
+      "right": 578,
+      "w": 30
+     },
+     {
+      "tag": "path",
+      "cls": "[object SVGAnimatedString]",
+      "right": 576,
+      "w": 26
+     },
+     {
+      "tag": "path",
+      "cls": "[object SVGAnimatedString]",
+      "right": 573,
+      "w": 10
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-icons-content",
+      "right": 663,
+      "w": 200
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-text-warry hdt-rte hdt-s-text hdt-h_custom hdt-reveal--offscreen",
+      "right": 663,
+      "w": 200
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      14
+     ],
+     [
+      12.3,
+      14
+     ],
+     [
+      14,
+      10
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      12,
+      5
+     ],
+     [
+      16,
+      3
+     ],
+     [
+      18,
+      3
+     ],
+     [
+      22,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Shop"
+     }
+    ],
+    "broken": [],
+    "distorted": [
+     {
+      "alt": "Glomyx smart lights — holiday collection",
+      "nat": "2560x1200",
+      "box": "390x300"
+     },
+     {
+      "alt": "GLOMYX Christmas LED curtain lights across a balco",
+      "nat": "174x174",
+      "box": "174x222"
+     },
+     {
+      "alt": "GLOMYX DIY LED pixel curtain lights – app-controll",
+      "nat": "174x174",
+      "box": "174x222"
+     },
+     {
+      "alt": "GLOMYX Christmas tree LED lights",
+      "nat": "174x174",
+      "box": "174x222"
+     },
+     {
+      "alt": "Custom LED Car Display",
+      "nat": "174x174",
+      "box": "174x222"
+     },
+     {
+      "alt": "GLOMYX Christmas sky projector",
+      "nat": "174x174",
+      "box": "174x222"
+     }
+    ],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 2683
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      17
+     ],
+     [
+      12.3,
+      14
+     ],
+     [
+      13,
+      12
+     ],
+     [
+      17,
+      10
+     ],
+     [
+      16,
+      7
+     ],
+     [
+      12,
+      4
+     ],
+     [
+      14,
+      3
+     ],
+     [
+      18,
+      3
+     ]
+    ],
+    "minEl": {
+     "tag": "SPAN",
+     "cls": "gmx-hero__pill",
+     "fs": 11,
+     "txt": "30-day returns"
+    },
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H2",
+      "fs": 34,
+      "txt": "Shop"
+     }
+    ],
+    "broken": [],
+    "distorted": [
+     {
+      "alt": "Glomyx smart lights — holiday collection",
+      "nat": "2560x1200",
+      "box": "1440x414"
+     },
+     {
+      "alt": "GLOMYX Christmas LED curtain lights across a balco",
+      "nat": "453x453",
+      "box": "317x405"
+     },
+     {
+      "alt": "GLOMYX DIY LED pixel curtain lights – app-controll",
+      "nat": "453x453",
+      "box": "317x405"
+     },
+     {
+      "alt": "GLOMYX Christmas tree LED lights",
+      "nat": "453x453",
+      "box": "317x405"
+     },
+     {
+      "alt": "Custom LED Car Display",
+      "nat": "453x453",
+      "box": "317x405"
+     },
+     {
+      "alt": "GLOMYX Christmas sky projector",
+      "nat": "453x453",
+      "box": "431x550"
+     }
+    ],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 2729
+   }
+  }
+ },
+ {
+  "name": "collection-all",
+  "path": "/collections/all",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      81
+     ],
+     [
+      14,
+      65
+     ],
+     [
+      17,
+      40
+     ],
+     [
+      16,
+      29
+     ],
+     [
+      13,
+      1
+     ],
+     [
+      20,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [],
+    "broken": [],
+    "distorted": [
+     {
+      "alt": "10-in-1 Electric Rotating Steam Mop - Eco-Friendly",
+      "nat": "165x165",
+      "box": "173x242"
+     },
+     {
+      "alt": "10-in-1 Electric Rotating Steam Mop - Eco-Friendly",
+      "nat": "165x165",
+      "box": "173x242"
+     },
+     {
+      "alt": "13-Inch Cordless Electric Snow Shovel – Powerful &",
+      "nat": "165x165",
+      "box": "173x242"
+     },
+     {
+      "alt": "13-Inch Cordless Electric Snow Shovel – Powerful &",
+      "nat": "165x165",
+      "box": "173x242"
+     },
+     {
+      "alt": "18.5-in Lighted Musical Merry Christmas Figurine",
+      "nat": "165x165",
+      "box": "173x242"
+     },
+     {
+      "alt": "18.5-in Lighted Musical Merry Christmas Figurine",
+      "nat": "165x165",
+      "box": "173x242"
+     }
+    ],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 8159
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      160
+     ],
+     [
+      15,
+      95
+     ],
+     [
+      17,
+      43
+     ],
+     [
+      13,
+      14
+     ],
+     [
+      32,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [],
+    "broken": [],
+    "distorted": [
+     {
+      "alt": "10-in-1 Electric Rotating Steam Mop - Eco-Friendly",
+      "nat": "317x317",
+      "box": "317x443"
+     },
+     {
+      "alt": "10-in-1 Electric Rotating Steam Mop - Eco-Friendly",
+      "nat": "317x317",
+      "box": "317x443"
+     },
+     {
+      "alt": "13-Inch Cordless Electric Snow Shovel – Powerful &",
+      "nat": "317x317",
+      "box": "317x443"
+     },
+     {
+      "alt": "13-Inch Cordless Electric Snow Shovel – Powerful &",
+      "nat": "317x317",
+      "box": "317x443"
+     },
+     {
+      "alt": "18.5-in Lighted Musical Merry Christmas Figurine",
+      "nat": "317x317",
+      "box": "317x443"
+     },
+     {
+      "alt": "18.5-in Lighted Musical Merry Christmas Figurine",
+      "nat": "317x317",
+      "box": "317x443"
+     }
+    ],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 6942
+   }
+  }
+ },
+ {
+  "name": "page-shop",
+  "path": "/pages/shop",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      14
+     ],
+     [
+      12.3,
+      14
+     ],
+     [
+      14,
+      7
+     ],
+     [
+      17,
+      7
+     ],
+     [
+      16,
+      3
+     ],
+     [
+      22,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Shop"
+     }
+    ],
+    "broken": [],
+    "distorted": [
+     {
+      "alt": "GLOMYX Christmas LED curtain lights across a balco",
+      "nat": "174x174",
+      "box": "174x222"
+     },
+     {
+      "alt": "GLOMYX DIY LED pixel curtain lights – app-controll",
+      "nat": "174x174",
+      "box": "174x222"
+     },
+     {
+      "alt": "GLOMYX Christmas tree LED lights",
+      "nat": "174x174",
+      "box": "174x222"
+     },
+     {
+      "alt": "Custom LED Car Display",
+      "nat": "174x174",
+      "box": "174x222"
+     },
+     {
+      "alt": "GLOMYX Christmas sky projector",
+      "nat": "174x174",
+      "box": "174x222"
+     },
+     {
+      "alt": "Glomyx Motor-Scent - Black 911 GT3 RS",
+      "nat": "174x174",
+      "box": "174x222"
+     }
+    ],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 2164
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      17
+     ],
+     [
+      12.3,
+      14
+     ],
+     [
+      13,
+      12
+     ],
+     [
+      17,
+      10
+     ],
+     [
+      16,
+      7
+     ],
+     [
+      34,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H2",
+      "fs": 34,
+      "txt": "Shop"
+     }
+    ],
+    "broken": [],
+    "distorted": [
+     {
+      "alt": "GLOMYX Christmas LED curtain lights across a balco",
+      "nat": "453x453",
+      "box": "317x405"
+     },
+     {
+      "alt": "GLOMYX DIY LED pixel curtain lights – app-controll",
+      "nat": "453x453",
+      "box": "317x405"
+     },
+     {
+      "alt": "GLOMYX Christmas tree LED lights",
+      "nat": "453x453",
+      "box": "317x405"
+     },
+     {
+      "alt": "Custom LED Car Display",
+      "nat": "453x453",
+      "box": "317x405"
+     },
+     {
+      "alt": "GLOMYX Christmas sky projector",
+      "nat": "453x453",
+      "box": "431x550"
+     },
+     {
+      "alt": "Glomyx Motor-Scent - Black 911 GT3 RS",
+      "nat": "453x453",
+      "box": "431x550"
+     }
+    ],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 1942
+   }
+  }
+ },
+ {
+  "name": "pdp-balcony",
+  "path": "/products/brightmas-smart-balcony-lights",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 732,
+      "w": 358
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 732,
+      "w": 358
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 732,
+      "w": 358
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 1090,
+      "w": 358
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 1090,
+      "w": 358
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 1090,
+      "w": 358
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 1448,
+      "w": 358
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 1448,
+      "w": 358
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      27
+     ],
+     [
+      12,
+      26
+     ],
+     [
+      13,
+      17
+     ],
+     [
+      14,
+      13
+     ],
+     [
+      19,
+      6
+     ],
+     [
+      10,
+      3
+     ],
+     [
+      18,
+      3
+     ],
+     [
+      22,
+      2
+     ]
+    ],
+    "minEl": {
+     "tag": "SPAN",
+     "cls": "fb-mood",
+     "fs": 10,
+     "txt": "WOW"
+    },
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "Glomyx™ Smart Balcony Lights"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "See Why Everyone’sLighting Up Their Balcony"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Their Own Little World,Above Yours"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "The Best Christmas Decor!"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "FAQ"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 9233
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 2024,
+      "w": 658
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 2024,
+      "w": 658
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 2024,
+      "w": 658
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 2682,
+      "w": 658
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 2682,
+      "w": 658
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 2682,
+      "w": 658
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 3340,
+      "w": 658
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 3340,
+      "w": 658
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      14,
+      25
+     ],
+     [
+      13,
+      23
+     ],
+     [
+      11,
+      10
+     ],
+     [
+      15,
+      10
+     ],
+     [
+      12,
+      7
+     ],
+     [
+      10,
+      6
+     ],
+     [
+      17,
+      6
+     ],
+     [
+      18,
+      6
+     ]
+    ],
+    "minEl": {
+     "tag": "SPAN",
+     "cls": "fb-tag",
+     "fs": 10,
+     "txt": "✨ REAL SETUP"
+    },
+    "maxEl": {
+     "tag": "H2",
+     "cls": "",
+     "fs": 47.52,
+     "txt": "The Best Christmas Decor!"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 24,
+      "txt": "Glomyx™ Smart Balcony Lights"
+     },
+     {
+      "tag": "H2",
+      "fs": 56,
+      "txt": "See Why Everyone’sLighting Up Their Balcony"
+     },
+     {
+      "tag": "H2",
+      "fs": 47.52,
+      "txt": "Their Own Little World,Above Yours"
+     },
+     {
+      "tag": "H2",
+      "fs": 47.52,
+      "txt": "The Best Christmas Decor!"
+     },
+     {
+      "tag": "H2",
+      "fs": 42,
+      "txt": "FAQ"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [
+     {
+      "chars": 121,
+      "w": 748,
+      "txt": "Hundreds of individually controlled LEDs work toge"
+     }
+    ],
+    "bad": [],
+    "cjk": 0,
+    "docH": 6904
+   }
+  }
+ },
+ {
+  "name": "pdp-camera",
+  "path": "/products/glomyx-4k-64mp-flip-screen-digital-camera",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 732,
+      "w": 358
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 732,
+      "w": 358
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 732,
+      "w": 358
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 1090,
+      "w": 358
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 1090,
+      "w": 358
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 1090,
+      "w": 358
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      39
+     ],
+     [
+      14,
+      38
+     ],
+     [
+      13,
+      30
+     ],
+     [
+      12,
+      15
+     ],
+     [
+      11,
+      6
+     ],
+     [
+      15,
+      3
+     ],
+     [
+      26,
+      2
+     ],
+     [
+      17,
+      1
+     ]
+    ],
+    "minEl": {
+     "tag": "SPAN",
+     "cls": "gmx-rev__qual",
+     "fs": 11,
+     "txt": "Qualified"
+    },
+    "maxEl": {
+     "tag": "SPAN",
+     "cls": "gmx-rev__avg",
+     "fs": 40,
+     "txt": "4.9"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32G"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "CUSTOMER REVIEW(12)"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 9339
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 2024,
+      "w": 658
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 2024,
+      "w": 658
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 2024,
+      "w": 658
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      14,
+      39
+     ],
+     [
+      15,
+      37
+     ],
+     [
+      13,
+      32
+     ],
+     [
+      12,
+      15
+     ],
+     [
+      11,
+      6
+     ],
+     [
+      17,
+      6
+     ],
+     [
+      18,
+      2
+     ],
+     [
+      20,
+      2
+     ]
+    ],
+    "minEl": {
+     "tag": "SPAN",
+     "cls": "gmx-rev__qual",
+     "fs": 11,
+     "txt": "Qualified"
+    },
+    "maxEl": {
+     "tag": "SPAN",
+     "cls": "gmx-rev__avg",
+     "fs": 40,
+     "txt": "4.9"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 24,
+      "txt": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32G"
+     },
+     {
+      "tag": "H2",
+      "fs": 20,
+      "txt": "CUSTOMER REVIEW(12)"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [
+     {
+      "chars": 126,
+      "w": 1340,
+      "txt": "Capture everyday moments, travel memories and vlog"
+     },
+     {
+      "chars": 153,
+      "w": 1340,
+      "txt": "Install the battery in the correct direction. Inco"
+     },
+     {
+      "chars": 164,
+      "w": 1340,
+      "txt": "A practical starter kit for travel, family events,"
+     },
+     {
+      "chars": 125,
+      "w": 1080,
+      "txt": "As a teenager who loves vlogging and taking creati"
+     },
+     {
+      "chars": 121,
+      "w": 1080,
+      "txt": "We bought this as a Christmas gift for our daughte"
+     }
+    ],
+    "bad": [],
+    "cjk": 0,
+    "docH": 9392
+   }
+  }
+ },
+ {
+  "name": "pdp-motor",
+  "path": "/products/glomyx-motor-scent",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 732,
+      "w": 358
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 732,
+      "w": 358
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 732,
+      "w": 358
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 1090,
+      "w": 358
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 1090,
+      "w": 358
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 1090,
+      "w": 358
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 1448,
+      "w": 358
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 1448,
+      "w": 358
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      54
+     ],
+     [
+      12,
+      19
+     ],
+     [
+      22,
+      12
+     ],
+     [
+      14,
+      4
+     ],
+     [
+      17,
+      3
+     ],
+     [
+      13,
+      2
+     ],
+     [
+      15,
+      2
+     ],
+     [
+      26,
+      2
+     ]
+    ],
+    "minEl": {
+     "tag": "SPAN",
+     "cls": "gmx-tier__badge",
+     "fs": 11,
+     "txt": "Best value"
+    },
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "Glomyx™ Motor-Scent"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Built For Car Lovers"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Real Mist, No Heat"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Real homes, real mist"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Frequently Asked Questions"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Trustpilot Reviews"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 6369
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 2024,
+      "w": 658
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 2024,
+      "w": 658
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 2024,
+      "w": 658
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 2682,
+      "w": 658
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 2682,
+      "w": 658
+     },
+     {
+      "tag": "IMG",
+      "cls": "",
+      "right": 2682,
+      "w": 658
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-slider__slide hdt-product__media-item",
+      "right": 3340,
+      "w": 658
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-ratio hdt-product__media",
+      "right": 3340,
+      "w": 658
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      25
+     ],
+     [
+      16,
+      18
+     ],
+     [
+      13,
+      12
+     ],
+     [
+      17,
+      11
+     ],
+     [
+      12,
+      9
+     ],
+     [
+      23,
+      8
+     ],
+     [
+      19,
+      7
+     ],
+     [
+      14,
+      4
+     ]
+    ],
+    "minEl": {
+     "tag": "SPAN",
+     "cls": "gmx-tier__badge",
+     "fs": 11,
+     "txt": "Best value"
+    },
+    "maxEl": {
+     "tag": "H2",
+     "cls": "ms-title",
+     "fs": 40,
+     "txt": "Built For Car Lovers"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 24,
+      "txt": "Glomyx™ Motor-Scent"
+     },
+     {
+      "tag": "H2",
+      "fs": 40,
+      "txt": "Built For Car Lovers"
+     },
+     {
+      "tag": "H2",
+      "fs": 40,
+      "txt": "Real Mist, No Heat"
+     },
+     {
+      "tag": "H2",
+      "fs": 38,
+      "txt": "Real homes, real mist"
+     },
+     {
+      "tag": "H2",
+      "fs": 36,
+      "txt": "Frequently Asked Questions"
+     },
+     {
+      "tag": "H2",
+      "fs": 36,
+      "txt": "Trustpilot Reviews"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 5322
+   }
+  }
+ },
+ {
+  "name": "cart",
+  "path": "/cart",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-tetimonials-item hdt-slider__slide hdt-reveal--offscreen",
+      "right": 747,
+      "w": 373
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-testimonial-inner hdt-flex hdt-justify-start hdt-rounded",
+      "right": 747,
+      "w": 358
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-col-wrap hdt-testimonial-info hdt-flex hdt-flex-col hdt-text-start",
+      "right": 726,
+      "w": 316
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-testimonial-rating hdt-flex hdt-justify-start",
+      "right": 726,
+      "w": 316
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-rating-wapper",
+      "right": 528,
+      "w": 118
+     },
+     {
+      "tag": "DIV",
+      "cls": "rating rating_5 hdt-flex",
+      "right": 528,
+      "w": 118
+     },
+     {
+      "tag": "svg",
+      "cls": "[object SVGAnimatedString]",
+      "right": 428,
+      "w": 18
+     },
+     {
+      "tag": "path",
+      "cls": "[object SVGAnimatedString]",
+      "right": 427,
+      "w": 17
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      8
+     ],
+     [
+      19,
+      6
+     ],
+     [
+      17,
+      4
+     ],
+     [
+      16,
+      2
+     ],
+     [
+      26,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "Shopping Cart"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 1947
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [
+     {
+      "tag": "DIV",
+      "cls": "hdt-tetimonials-item hdt-slider__slide hdt-reveal--offscreen",
+      "right": 1846,
+      "w": 456
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-testimonial-inner hdt-flex hdt-justify-start hdt-rounded",
+      "right": 1846,
+      "w": 426
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-col-wrap hdt-testimonial-info hdt-flex hdt-flex-col hdt-text-start",
+      "right": 1809,
+      "w": 352
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-testimonial-rating hdt-flex hdt-justify-start",
+      "right": 1809,
+      "w": 352
+     },
+     {
+      "tag": "DIV",
+      "cls": "hdt-rating-wapper",
+      "right": 1575,
+      "w": 118
+     },
+     {
+      "tag": "DIV",
+      "cls": "rating rating_5 hdt-flex",
+      "right": 1575,
+      "w": 118
+     },
+     {
+      "tag": "svg",
+      "cls": "[object SVGAnimatedString]",
+      "right": 1475,
+      "w": 18
+     },
+     {
+      "tag": "path",
+      "cls": "[object SVGAnimatedString]",
+      "right": 1474,
+      "w": 17
+     }
+    ],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      10
+     ],
+     [
+      19,
+      8
+     ],
+     [
+      17,
+      3
+     ],
+     [
+      40,
+      2
+     ],
+     [
+      31,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H1",
+     "cls": "hdt-h3 hdt-s-text hdt-s-text",
+     "fs": 40,
+     "txt": "Shopping Cart"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 40,
+      "txt": "Shopping Cart"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 2086
+   }
+  }
+ },
+ {
+  "name": "search",
+  "path": "/search?q=lights",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      38
+     ],
+     [
+      15,
+      17
+     ],
+     [
+      13,
+      12
+     ],
+     [
+      17,
+      8
+     ],
+     [
+      20,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 4846
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      32
+     ],
+     [
+      15,
+      23
+     ],
+     [
+      13,
+      12
+     ],
+     [
+      17,
+      11
+     ],
+     [
+      40,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "DIV",
+     "cls": "hdt-collection-heading hdt-text-warry hdt-rte hdt-s-text hdt-h3",
+     "fs": 40,
+     "txt": "Translation missing: en.templates.search.results_with_count"
+    },
+    "heads": [],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 1994
+   }
+  }
+ },
+ {
+  "name": "page-about",
+  "path": "/pages/about-us",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      15
+     ],
+     [
+      26,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "ABOUT US"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 2422
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      15
+     ],
+     [
+      17,
+      3
+     ],
+     [
+      40,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H1",
+     "cls": "hdt-h3 hdt-s-text hdt-s-text",
+     "fs": 40,
+     "txt": "ABOUT US"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 40,
+      "txt": "ABOUT US"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [
+     {
+      "chars": 191,
+      "w": 1340,
+      "txt": "Every product is carefully selected before it goes"
+     }
+    ],
+    "bad": [],
+    "cjk": 0,
+    "docH": 2461
+   }
+  }
+ },
+ {
+  "name": "page-contact",
+  "path": "/pages/contact-us",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      6
+     ],
+     [
+      22,
+      4
+     ],
+     [
+      26,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "CONTACT US"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Email"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Company information"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Response time"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "Business hours"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 1773
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      6
+     ],
+     [
+      24,
+      4
+     ],
+     [
+      17,
+      3
+     ],
+     [
+      40,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H1",
+     "cls": "hdt-h3 hdt-s-text hdt-s-text",
+     "fs": 40,
+     "txt": "CONTACT US"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 40,
+      "txt": "CONTACT US"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "Email"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "Company information"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "Response time"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "Business hours"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 1638
+   }
+  }
+ },
+ {
+  "name": "page-returns",
+  "path": "/pages/return-policy",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      29
+     ],
+     [
+      26,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "Return Policy"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 4581
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      29
+     ],
+     [
+      17,
+      3
+     ],
+     [
+      40,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H1",
+     "cls": "hdt-h3 hdt-s-text hdt-s-text",
+     "fs": 40,
+     "txt": "Return Policy"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 40,
+      "txt": "Return Policy"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [
+     {
+      "chars": 166,
+      "w": 1340,
+      "txt": "Glomyx is a brand operated by Phonixtech Co., Limi"
+     },
+     {
+      "chars": 144,
+      "w": 1340,
+      "txt": "We want you to be happy with your order. This poli"
+     },
+     {
+      "chars": 145,
+      "w": 1340,
+      "txt": "To be eligible for a return, the goods must be in "
+     },
+     {
+      "chars": 145,
+      "w": 1340,
+      "txt": "Refunds are issued to the original payment method."
+     },
+     {
+      "chars": 159,
+      "w": 1340,
+      "txt": "If an item does not arrive, please contact us and "
+     }
+    ],
+    "bad": [],
+    "cjk": 0,
+    "docH": 2453
+   }
+  }
+ },
+ {
+  "name": "page-shipping",
+  "path": "/pages/shipping-delivery",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      15
+     ],
+     [
+      13,
+      12
+     ],
+     [
+      22,
+      8
+     ],
+     [
+      26,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "SHIPPING & DELIVERY"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "1. Shipping costs"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "2. Order processing"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "3. Delivery times"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "4. Shipping methods"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "5. Tracking"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [
+     {
+      "w": 356,
+      "scroll": false
+     }
+    ],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 2952
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      27
+     ],
+     [
+      24,
+      8
+     ],
+     [
+      17,
+      3
+     ],
+     [
+      40,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H1",
+     "cls": "hdt-h3 hdt-s-text hdt-s-text",
+     "fs": 40,
+     "txt": "SHIPPING & DELIVERY"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 40,
+      "txt": "SHIPPING & DELIVERY"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "1. Shipping costs"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "2. Order processing"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "3. Delivery times"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "4. Shipping methods"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "5. Tracking"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [
+     {
+      "w": 858,
+      "scroll": false
+     }
+    ],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 2726
+   }
+  }
+ },
+ {
+  "name": "page-privacy",
+  "path": "/pages/privacy-policy",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      26
+     ],
+     [
+      22,
+      8
+     ],
+     [
+      26,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "Privacy Policy"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "1. Data we collect"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "2. How we use your data"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "3. Sharing your data"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "4. Cookies"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "5. Your rights"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 3670
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      26
+     ],
+     [
+      24,
+      8
+     ],
+     [
+      17,
+      3
+     ],
+     [
+      40,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H1",
+     "cls": "hdt-h3 hdt-s-text hdt-s-text",
+     "fs": 40,
+     "txt": "Privacy Policy"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 40,
+      "txt": "Privacy Policy"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "1. Data we collect"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "2. How we use your data"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "3. Sharing your data"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "4. Cookies"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "5. Your rights"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 2993
+   }
+  }
+ },
+ {
+  "name": "page-terms",
+  "path": "/pages/terms-of-service",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      15,
+      23
+     ],
+     [
+      22,
+      9
+     ],
+     [
+      26,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 26,
+      "txt": "Terms of Service"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "1. Contract formation"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "2. Orders and acceptance"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "3. Pricing and payment"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "4. Delivery"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "5. Returns and refunds"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 3646
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [],
+    "fontSizes": [
+     [
+      16,
+      23
+     ],
+     [
+      24,
+      9
+     ],
+     [
+      17,
+      3
+     ],
+     [
+      40,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": {
+     "tag": "H1",
+     "cls": "hdt-h3 hdt-s-text hdt-s-text",
+     "fs": 40,
+     "txt": "Terms of Service"
+    },
+    "heads": [
+     {
+      "tag": "H1",
+      "fs": 40,
+      "txt": "Terms of Service"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "1. Contract formation"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "2. Orders and acceptance"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "3. Pricing and payment"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "4. Delivery"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "5. Returns and refunds"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [
+     {
+      "chars": 119,
+      "w": 860,
+      "txt": "We reserve the right to refuse or cancel an order "
+     }
+    ],
+    "bad": [],
+    "cjk": 0,
+    "docH": 3171
+   }
+  }
+ },
+ {
+  "name": "policy-refund",
+  "path": "/policies/refund-policy",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [
+     {
+      "from": "shopify-section hdt-section hdt-section-heading hdt-main-hea",
+      "to": "shopify-section shopify-section-group-footer-group hdt-secti",
+      "gap": 3745
+     }
+    ],
+    "fontSizes": [
+     [
+      16,
+      29
+     ],
+     [
+      15,
+      1
+     ],
+     [
+      20,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 4641
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [
+     {
+      "from": "shopify-section hdt-section hdt-section-heading hdt-main-hea",
+      "to": "shopify-section shopify-section-group-footer-group hdt-secti",
+      "gap": 2398
+     }
+    ],
+    "fontSizes": [
+     [
+      15,
+      30
+     ],
+     [
+      17,
+      3
+     ],
+     [
+      32,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [],
+    "broken": [],
+    "distorted": [],
+    "tables": [],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 3234
+   }
+  }
+ },
+ {
+  "name": "policy-shipping",
+  "path": "/policies/shipping-policy",
+  "viewports": {
+   "390": {
+    "status": 200,
+    "vw": 390,
+    "docW": 390,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [
+     {
+      "from": "shopify-section hdt-section hdt-section-heading hdt-main-hea",
+      "to": "shopify-section shopify-section-group-footer-group hdt-secti",
+      "gap": 2048
+     }
+    ],
+    "fontSizes": [
+     [
+      15,
+      16
+     ],
+     [
+      13,
+      12
+     ],
+     [
+      22,
+      8
+     ],
+     [
+      20,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "1. Shipping costs"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "2. Order processing"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "3. Delivery times"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "4. Shipping methods"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "5. Tracking"
+     },
+     {
+      "tag": "H2",
+      "fs": 22,
+      "txt": "6. Customs duties and import taxes"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [
+     {
+      "w": 350,
+      "scroll": false
+     }
+    ],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 2945
+   },
+   "1440": {
+    "status": 200,
+    "vw": 1440,
+    "docW": 1440,
+    "overflowBy": 0,
+    "overflow": [],
+    "gaps": [
+     {
+      "from": "shopify-section hdt-section hdt-section-heading hdt-main-hea",
+      "to": "shopify-section shopify-section-group-footer-group hdt-secti",
+      "gap": 2032
+     }
+    ],
+    "fontSizes": [
+     [
+      16,
+      27
+     ],
+     [
+      24,
+      8
+     ],
+     [
+      17,
+      3
+     ],
+     [
+      15,
+      1
+     ],
+     [
+      32,
+      1
+     ]
+    ],
+    "minEl": null,
+    "maxEl": null,
+    "heads": [
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "1. Shipping costs"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "2. Order processing"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "3. Delivery times"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "4. Shipping methods"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "5. Tracking"
+     },
+     {
+      "tag": "H2",
+      "fs": 24,
+      "txt": "6. Customs duties and import taxes"
+     }
+    ],
+    "broken": [],
+    "distorted": [],
+    "tables": [
+     {
+      "w": 573,
+      "scroll": false
+     }
+    ],
+    "longLines": [],
+    "bad": [],
+    "cjk": 0,
+    "docH": 2869
+   }
+  }
+ }
+]

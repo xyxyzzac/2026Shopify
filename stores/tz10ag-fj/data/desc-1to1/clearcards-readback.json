@@ -1,0 +1,28 @@
+{
+ "suffix": "1to1",
+ "updatedAt": "2026-11-27T21:13:36Z",
+ "charsBefore": 17466,
+ "charsAfter": 20173,
+ "equalToSubmitted": false,
+ "block": {
+  "media": 0.5,
+  "imgs": 1,
+  "pill": 1,
+  "cards": 3,
+  "nums": 3,
+  "titles": 3,
+  "svgs": 3,
+  "p": 3,
+  "h2": 0
+ },
+ "css": {
+  "mediaAspect": true,
+  "cover": true,
+  "pillAbs": true,
+  "cards3": true,
+  "oldCreamBar": 0,
+  "oldGridTwoCol": 0,
+  "oldClearMediaQuery": 0
+ },
+ "textsUnchanged": true
+}

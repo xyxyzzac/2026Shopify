@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-11-27T16:57:42.988Z",
+  "shop": "xhj8pg-ir.myshopify.com",
+  "products": [
+    {
+      "handle": "shecurve-faja-shapewear-bodysuit-for-women-1732131533229822183e1c4e5ae-4c5b-4a91-91d5-511dca77c855",
+      "id": "gid://shopify/Product/15520234504425",
+      "title": "Faja Shapewear Bodysuit for Women",
+      "status": "ACTIVE",
+      "before": {
+        "len": 20170,
+        "img": 10,
+        "table": 1,
+        "h3": 1,
+        "empty_p": 5,
+        "empty_div": 13,
+        "empty_span": 1,
+        "ispz_attr": 11,
+        "spz_tag": 2,
+        "sizer": 0,
+        "aspect_attr": 0
+      },
+      "before_content": {
+        "len": 20170,
+        "img": 10,
+        "table": 1,
+        "h3": 1,
+        "empty_p": 5,
+        "empty_div": 13,
+        "empty_span": 1,
+        "ispz_attr": 11,
+        "spz_tag": 2,
+        "sizer": 0,
+        "aspect_attr": 0
+      },
+      "after": {
+        "len": 18578,
+        "img": 10,
+        "table": 1,
+        "h3": 1,
+        "empty_p": 0,
+        "empty_div": 0,
+        "empty_span": 0,
+        "ispz_attr": 0,
+        "spz_tag": 0,
+        "sizer": 0,
+        "aspect_attr": 0
+      },
+      "strip": {
+        "sizer_removed": 0,
+        "spz_tag_removed": 2,
+        "ispz_attr_removed": 10,
+        "class_tokens_removed": 0,
+        "img_height_removed": 10,
+        "empty_rounds": 2
+      },
+      "checks": {
+        "img_equal": true,
+        "img_before": 10,
+        "img_after": 10,
+        "img_before_raw": 10,
+        "sizer_img_removed": 0,
+        "table_equal": true,
+        "text_equal": true,
+        "text_len_before": 3044,
+        "text_len_after": 3044,
+        "char_delta": -1592
+      }
+    },
+    {
+      "handle": "homug-mens-windproof-warm-tactical-cargo-pants-for-outdoors-1731640525806539670",
+      "id": "gid://shopify/Product/15455001379049",
+      "title": "4-Packs Men's Windproof & Warm Tactical Cargo Pants for Outdoors",
+      "status": "ACTIVE",
+      "before": {
+        "len": 12613,
+        "img": 8,
+        "table": 1,
+        "h3": 1,
+        "empty_p": 2,
+        "empty_div": 15,
+        "empty_span": 0,
+        "ispz_attr": 22,
+        "spz_tag": 2,
+        "sizer": 1,
+        "aspect_attr": 7
+      },
+      "before_content": {
+        "len": 12310,
+        "img": 7,
+        "table": 1,
+        "h3": 1,
+        "empty_p": 2,
+        "empty_div": 15,
+        "empty_span": 0,
+        "ispz_attr": 17,
+        "spz_tag": 2,
+        "sizer": 0,
+        "aspect_attr": 7
+      },
+      "after": {
+        "len": 10562,
+        "img": 7,
+        "table": 1,
+        "h3": 1,
+        "empty_p": 0,
+        "empty_div": 0,
+        "empty_span": 0,
+        "ispz_attr": 0,
+        "spz_tag": 0,
+        "sizer": 0,
+        "aspect_attr": 0
+      },
+      "strip": {
+        "sizer_removed": 1,
+        "spz_tag_removed": 2,
+        "ispz_attr_removed": 8,
+        "class_tokens_removed": 7,
+        "img_height_removed": 7,
+        "empty_rounds": 4
+      },
+      "checks": {
+        "img_equal": true,
+        "img_before": 7,
+        "img_after": 7,
+        "img_before_raw": 8,
+        "sizer_img_removed": 1,
+        "table_equal": true,
+        "text_equal": true,
+        "text_len_before": 2607,
+        "text_len_after": 2607,
+        "char_delta": -2051
+      }
+    }
+  ]
+}

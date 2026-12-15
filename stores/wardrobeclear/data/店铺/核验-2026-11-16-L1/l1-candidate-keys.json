@@ -1,0 +1,14 @@
+[
+  "layout/password.liquid",
+  "layout/theme.liquid",
+  "sections/footer-group.json",
+  "sections/footer.liquid",
+  "sections/header-e-commerce.liquid",
+  "sections/header-group.json",
+  "sections/header-inline.liquid",
+  "sections/header-menu-bottom.liquid",
+  "sections/main-password-header.liquid",
+  "sections/popover-currencies.liquid",
+  "snippets/hdt_currency.liquid",
+  "snippets/popover-currencies.liquid"
+]

@@ -1,0 +1,204 @@
+{
+ "generatedAt": "2026-11-29T17:11:49.725Z",
+ "probe": [
+  {
+   "url": "https://glomyx.com/policies/shipping-policy",
+   "status": 200,
+   "bytes": 160904,
+   "finalUrl": "https://glomyx.com/policies/shipping-policy",
+   "styleTags": 15,
+   "opPage": 2,
+   "mediaMax": 2,
+   "h1": "Shipping policy",
+   "h2s": [
+    "1. Shipping costs",
+    "2. Order processing",
+    "3. Delivery times",
+    "4. Shipping methods"
+   ],
+   "hasPageTitleMixMatch": true
+  },
+  {
+   "url": "https://glomyx.com/pages/shipping-policy",
+   "status": 404,
+   "bytes": 156251,
+   "finalUrl": "https://glomyx.com/pages/shipping-policy",
+   "styleTags": 15,
+   "opPage": 0,
+   "mediaMax": 1,
+   "h1": "404",
+   "h2s": [],
+   "hasPageTitleMixMatch": false
+  },
+  {
+   "url": "https://glomyx.com/policies/refund-policy",
+   "status": 200,
+   "bytes": 162727,
+   "finalUrl": "https://glomyx.com/policies/refund-policy",
+   "styleTags": 15,
+   "opPage": 0,
+   "mediaMax": 1,
+   "h1": "Refund policy",
+   "h2s": [],
+   "hasPageTitleMixMatch": true
+  },
+  {
+   "url": "https://glomyx.com/policies/privacy-policy",
+   "status": 200,
+   "bytes": 173765,
+   "finalUrl": "https://glomyx.com/policies/privacy-policy",
+   "styleTags": 15,
+   "opPage": 0,
+   "mediaMax": 1,
+   "h1": "Privacy policy",
+   "h2s": [
+    "Personal Information We Collect or Process",
+    "Personal Information Sources",
+    "How We Use Your Personal Information",
+    "How We Disclose Personal Information"
+   ],
+   "hasPageTitleMixMatch": true
+  },
+  {
+   "url": "https://glomyx.com/policies/terms-of-service",
+   "status": 200,
+   "bytes": 159723,
+   "finalUrl": "https://glomyx.com/policies/terms-of-service",
+   "styleTags": 15,
+   "opPage": 0,
+   "mediaMax": 1,
+   "h1": "Terms of service",
+   "h2s": [],
+   "hasPageTitleMixMatch": true
+  },
+  {
+   "url": "https://glomyx.com/policies/contact-information",
+   "status": 404,
+   "bytes": 156251,
+   "finalUrl": "https://glomyx.com/policies/contact-information",
+   "styleTags": 15,
+   "opPage": 0,
+   "mediaMax": 1,
+   "h1": "404",
+   "h2s": [],
+   "hasPageTitleMixMatch": false
+  }
+ ],
+ "pages": [
+  {
+   "id": "gid://shopify/Page/167941210200",
+   "title": "Your Privacy Choices",
+   "handle": "data-sharing-opt-out",
+   "templateSuffix": null,
+   "isPublished": false,
+   "updatedAt": "2026-11-12T15:26:42Z",
+   "bodySummary": "As described in our Privacy Policy, we collect personal information from your interactions with us and our website, incl"
+  },
+  {
+   "id": "gid://shopify/Page/167995179096",
+   "title": "ABOUT US",
+   "handle": "about-us",
+   "templateSuffix": "about-us-hero",
+   "isPublished": true,
+   "updatedAt": "2026-11-29T15:34:57Z",
+   "bodySummary": "About Glomyx Glomyx is an online store focused on LED holiday and decorative lighting. Our goal is simple: help you crea"
+  },
+  {
+   "id": "gid://shopify/Page/167995277400",
+   "title": "CONTACT US",
+   "handle": "contact-us",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "updatedAt": "2026-11-11T19:57:21Z",
+   "bodySummary": ".op-page{max-width:860px;margin:0 auto;font-size:16px;line-height:1.75;color:#333} .op-page h1,.op-page h2,.op-page h3{l"
+  },
+  {
+   "id": "gid://shopify/Page/167995408472",
+   "title": "Privacy Policy",
+   "handle": "privacy-policy",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "updatedAt": "2026-11-11T19:58:53Z",
+   "bodySummary": ".op-page{max-width:860px;margin:0 auto;font-size:16px;line-height:1.75;color:#333} .op-page h1,.op-page h2,.op-page h3{l"
+  },
+  {
+   "id": "gid://shopify/Page/167995441240",
+   "title": "Return Policy",
+   "handle": "return-policy",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "updatedAt": "2026-11-27T21:22:22Z",
+   "bodySummary": "Return & Refund Policy Last updated: 28 November 2026 Glomyx is a brand operated by Phonixtech Co., Limited. In this pol"
+  },
+  {
+   "id": "gid://shopify/Page/167995703384",
+   "title": "SHIPPING & DELIVERY",
+   "handle": "shipping-delivery",
+   "templateSuffix": "page",
+   "isPublished": true,
+   "updatedAt": "2026-11-25T16:10:57Z",
+   "bodySummary": ".op-page{max-width:860px;margin:0 auto;font-size:16px;line-height:1.75;color:#333} .op-page h1,.op-page h2,.op-page h3{l"
+  },
+  {
+   "id": "gid://shopify/Page/168211415128",
+   "title": "Terms of Service",
+   "handle": "terms-of-service",
+   "templateSuffix": null,
+   "isPublished": true,
+   "updatedAt": "2026-11-11T19:58:44Z",
+   "bodySummary": ".op-page{max-width:860px;margin:0 auto;font-size:16px;line-height:1.75;color:#333} .op-page h1,.op-page h2,.op-page h3{l"
+  },
+  {
+   "id": "gid://shopify/Page/168213053528",
+   "title": "Intellectual Property Rights",
+   "handle": "intellectual-property-rights",
+   "templateSuffix": null,
+   "isPublished": true,
+   "updatedAt": "2026-11-11T19:58:45Z",
+   "bodySummary": ".op-page{max-width:860px;margin:0 auto;font-size:16px;line-height:1.75;color:#333} .op-page h1,.op-page h2,.op-page h3{l"
+  },
+  {
+   "id": "gid://shopify/Page/169058992216",
+   "title": "Shop",
+   "handle": "shop",
+   "templateSuffix": "shop",
+   "isPublished": true,
+   "updatedAt": "2026-11-28T14:32:52Z",
+   "bodySummary": ""
+  }
+ ],
+ "policies": [
+  {
+   "type": "PRIVACY_POLICY",
+   "url": "https://checkout.shopify.com/86649471064/policies/48946741336.html?locale=en",
+   "bodyChars": 16728,
+   "styleHits": 0,
+   "opPage": 0,
+   "head": "<div>\n  <p>Last updated: November 15, 2026</p>\n  <p>glomyx operates this store and website, including all related information, content, features, tools, product"
+  },
+  {
+   "type": "REFUND_POLICY",
+   "url": "https://checkout.shopify.com/86649471064/policies/49182474328.html?locale=en",
+   "bodyChars": 5705,
+   "styleHits": 0,
+   "opPage": 0,
+   "head": "<p><strong>Return &amp; Refund Policy</strong></p>\n<p>Last updated: 28 November 2026</p>\n<p>Glomyx is a brand operated by Phonixtech Co., Limited. In this polic"
+  },
+  {
+   "type": "SHIPPING_POLICY",
+   "url": "https://checkout.shopify.com/86649471064/policies/49182507096.html?locale=en",
+   "bodyChars": 3851,
+   "styleHits": 1,
+   "opPage": 2,
+   "head": "<style>\n.op-page{max-width:860px;margin:0 auto;font-size:16px;line-height:1.75;color:#333}\n.op-page h1,.op-page h2,.op-page h3{line-height:1.35;font-weight:600;"
+  },
+  {
+   "type": "TERMS_OF_SERVICE",
+   "url": "https://checkout.shopify.com/86649471064/policies/49182441560.html?locale=en",
+   "bodyChars": 2836,
+   "styleHits": 0,
+   "opPage": 0,
+   "head": "<p>Last updated: 10 November 2026</p>\n<p>These Terms of Service govern your access to and use of the Glomyx website and your purchases from us. By placing an or"
+  }
+ ]
+}

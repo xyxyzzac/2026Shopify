@@ -1,0 +1,20 @@
+{
+ "id": "gid://shopify/Menu/276753416280",
+ "handle": "customer-account-main-menu",
+ "title": "main menu-1",
+ "before": "Home | FRONTPAGE | /\nHOT SALE | COLLECTION | /collections/hot-sale",
+ "hotSale": [
+  {
+   "id": "gid://shopify/MenuItem/671504957528",
+   "title": "HOT SALE",
+   "url": "/collections/hot-sale",
+   "type": "COLLECTION"
+  }
+ ],
+ "kept": "Home | FRONTPAGE | /",
+ "userErrors": [],
+ "after": "Home | FRONTPAGE | /",
+ "afterItemCount": 1,
+ "hotSaleInAfter": 0,
+ "remainingHotSale": []
+}

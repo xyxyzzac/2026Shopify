@@ -1,0 +1,19 @@
+{
+ "mode": "dry",
+ "before": {
+  "size": "23687",
+  "pickerType": "block",
+  "vpChars": 914
+ },
+ "after": {
+  "pickerType": "dropdown",
+  "vpChars": 1261,
+  "serializedChars": 23433
+ },
+ "checks": {
+  "hasOtherRule": true,
+  "hasColorRule": true,
+  "stillHasScript": true,
+  "hasSelect": true
+ }
+}

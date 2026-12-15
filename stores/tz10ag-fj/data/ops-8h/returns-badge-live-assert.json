@@ -1,0 +1,47 @@
+[
+ {
+  "url": "https://glomyx.com/",
+  "http": 200,
+  "bytes": 238009,
+  "returns30": 1,
+  "freeReturns": 0,
+  "pill": 2,
+  "crossSell24": 0
+ },
+ {
+  "url": "https://glomyx.com/products/brightmas-smart-balcony-lights",
+  "http": 429,
+  "bytes": 18,
+  "returns30": 0,
+  "freeReturns": 0,
+  "pill": 0,
+  "crossSell24": 0
+ },
+ {
+  "url": "https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera",
+  "http": 429,
+  "bytes": 18,
+  "returns30": 0,
+  "freeReturns": 0,
+  "pill": 0,
+  "crossSell24": 0
+ },
+ {
+  "url": "https://glomyx.com/products/christmas",
+  "http": 200,
+  "bytes": 222703,
+  "returns30": 2,
+  "freeReturns": 0,
+  "pill": 0,
+  "crossSell24": 0
+ },
+ {
+  "url": "https://glomyx.com/products/glomyx-motor-scent",
+  "http": 429,
+  "bytes": 18,
+  "returns30": 0,
+  "freeReturns": 0,
+  "pill": 0,
+  "crossSell24": 0
+ }
+]

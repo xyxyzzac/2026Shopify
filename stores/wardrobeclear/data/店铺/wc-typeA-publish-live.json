@@ -1,0 +1,20 @@
+{
+  "at": "2026-11-28T14:10:10.806Z",
+  "home": {
+    "status": 200,
+    "bytes": 231115,
+    "badge": 1,
+    "freeBar": 4,
+    "wcReturnsBadge": 2,
+    "usd30": 3,
+    "atc": 1
+  },
+  "cssHref": "https://wardrobeclear.com/cdn/shop/t/16/assets/hdt-product-card.scss.css?v=73162948398100541141795864627",
+  "css": {
+    "status": 200,
+    "bytes": 51942,
+    "marker": 0,
+    "rules": 7,
+    "rulesTotal": 7
+  }
+}

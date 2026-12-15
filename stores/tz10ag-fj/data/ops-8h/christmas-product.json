@@ -1,0 +1,117 @@
+{
+ "id": "gid://shopify/Product/15521513701464",
+ "title": "Custom LED Car Display",
+ "handle": "christmas",
+ "status": "ACTIVE",
+ "descriptionHtml": "<p>None</p>",
+ "templateSuffix": null,
+ "onlineStoreUrl": "https://glomyx.com/products/christmas",
+ "options": [
+  {
+   "name": "Size",
+   "values": [
+    "BUY 3 + Mystery Gift",
+    "BUY 2",
+    "BUY 1"
+   ]
+  }
+ ],
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/68123654651992",
+    "title": "BUY 3 + Mystery Gift",
+    "price": "45.00",
+    "compareAtPrice": "0.00",
+    "sku": null,
+    "inventoryQuantity": 1000,
+    "availableForSale": true
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123654684760",
+    "title": "BUY 2",
+    "price": "39.99",
+    "compareAtPrice": "0.00",
+    "sku": null,
+    "inventoryQuantity": 1000,
+    "availableForSale": true
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123654717528",
+    "title": "BUY 1",
+    "price": "29.99",
+    "compareAtPrice": "59.99",
+    "sku": null,
+    "inventoryQuantity": 1000,
+    "availableForSale": true
+   }
+  ]
+ },
+ "images": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductImage/53522696339544",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-2026-10-5-23-39-43.png?v=1794037049",
+    "width": 1254,
+    "height": 1254,
+    "altText": ""
+   },
+   {
+    "id": "gid://shopify/ProductImage/53522696372312",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-29-2026-03-44-46-PM.png?v=1794037050",
+    "width": 1254,
+    "height": 1254,
+    "altText": ""
+   },
+   {
+    "id": "gid://shopify/ProductImage/53522696405080",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-29-2026-03-44-52-PM.png?v=1794037049",
+    "width": 1254,
+    "height": 1254,
+    "altText": ""
+   },
+   {
+    "id": "gid://shopify/ProductImage/53522696437848",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-29-2026-03-44-58-PM.png?v=1794037049",
+    "width": 1254,
+    "height": 1254,
+    "altText": ""
+   },
+   {
+    "id": "gid://shopify/ProductImage/53522696470616",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-29-2026-03-45-05-PM.png?v=1794037049",
+    "width": 1254,
+    "height": 1254,
+    "altText": ""
+   },
+   {
+    "id": "gid://shopify/ProductImage/53522696503384",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-29-2026-09-42-45-PM.png?v=1794037049",
+    "width": 1254,
+    "height": 1254,
+    "altText": ""
+   },
+   {
+    "id": "gid://shopify/ProductImage/53522696536152",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-29-2026-03-45-23-PM.png?v=1794037049",
+    "width": 1254,
+    "height": 1254,
+    "altText": ""
+   },
+   {
+    "id": "gid://shopify/ProductImage/53522696568920",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-28-2026-10-41-05-PM.png?v=1794037050",
+    "width": 1254,
+    "height": 1254,
+    "altText": ""
+   },
+   {
+    "id": "gid://shopify/ProductImage/53522696601688",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ChatGPT-Image-Sep-29-2026-01-37-39-AM.png?v=1794037049",
+    "width": 1254,
+    "height": 1254,
+    "altText": ""
+   }
+  ]
+ }
+}

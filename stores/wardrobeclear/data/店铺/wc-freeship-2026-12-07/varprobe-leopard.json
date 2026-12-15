@@ -1,0 +1,90 @@
+{
+  "url": "https://xhj8pg-ir.myshopify.com/products/leopard-print-casual-trousers-with-side-pockets-1732456197372351207-nlts?preview_theme_id=191130042601&v=134410852107238555",
+  "rows": [
+    {
+      "step": "init",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "size:XXS",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "size:XS",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "size:S",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "size:M",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "size:L",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "size:XL",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "size:XXL",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": ""
+    },
+    {
+      "step": "color:Dark gray+rose red+coffe",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": "67879884685545"
+    },
+    {
+      "step": "color:Khaki + rose red + dark ",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": "67879884914921"
+    },
+    {
+      "step": "color:Rose red + dark gray + d",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": "67879885144297"
+    },
+    {
+      "step": "color:Khaki + rose red + dark ",
+      "qty": "1",
+      "base": 1999,
+      "msg": "You're $10.01 away from free shipping.",
+      "vid": "67879885373673"
+    }
+  ],
+  "bad": []
+}

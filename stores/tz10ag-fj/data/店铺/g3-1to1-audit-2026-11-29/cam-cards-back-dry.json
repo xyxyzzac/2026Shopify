@@ -1,0 +1,11 @@
+{
+ "before": {
+  "chars": 5162,
+  "cards": 5
+ },
+ "after": {
+  "chars": 5510
+ },
+ "gridChanged": true,
+ "apply": false
+}

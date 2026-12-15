@@ -1,0 +1,30 @@
+﻿const fs=require("fs");
+const dir="stores/tz10ag-fj/data/店铺/g2-camera-2026-11-28/";
+const SRC="https://buvoraq.com/products/buvoraq-4k-64mp-flip-screen-digital-camera-with-32gb-card-2-batteries";
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+(async()=>{
+ const v=await (await fetch("http://127.0.0.1:9222/json/version")).json();
+ const ws=new WebSocket(v.webSocketDebuggerUrl);
+ await new Promise((res,rej)=>{ws.onopen=res;ws.onerror=()=>rej(new Error("ws"));setTimeout(()=>rej(new Error("open timeout")),10000);});
+ let id=0;const pend=new Map();
+ ws.onmessage=m=>{const d=JSON.parse(m.data);if(d.id&&pend.has(d.id)){pend.get(d.id)(d);pend.delete(d.id);}};
+ const send=(method,params,sessionId)=>new Promise((res,rej)=>{const i=++id;pend.set(i,res);const o={id:i,method,params:params||{}};if(sessionId)o.sessionId=sessionId;ws.send(JSON.stringify(o));setTimeout(()=>{if(pend.has(i)){pend.delete(i);rej(new Error("timeout "+method));}},25000);});
+ const t=await send("Target.createTarget",{url:"about:blank"});
+ const tid=t.result.targetId;
+ const a=await send("Target.attachToTarget",{targetId:tid,flatten:true});
+ const sid=a.result.sessionId;
+ await send("Page.enable",{},sid);
+ await send("Runtime.enable",{},sid);
+ await send("Emulation.setDeviceMetricsOverride",{width:1440,height:900,deviceScaleFactor:1,mobile:false},sid);
+ await send("Page.navigate",{url:SRC},sid);
+ await sleep(9000);
+ const ev=async(expr)=>{const r=await send("Runtime.evaluate",{expression:expr,returnByValue:true,awaitPromise:true},sid);if(r.result&&r.result.exceptionDetails)return {err:JSON.stringify(r.result.exceptionDetails).slice(0,300)};return r.result&&r.result.result?r.result.result.value:null;};
+ const info=await ev(`(()=>{
+   const body=document.body.innerText||"";
+   const cand=[...document.querySelectorAll("[class*=review],[class*=comment],[id*=review],[id*=comment],[data-comment-source]")].map(e=>({tag:e.tagName,cls:(e.className||"").toString().slice(0,80),id:e.id,txt:(e.innerText||"").slice(0,120),n:e.children.length})).slice(0,25);
+   return {title:document.title,h1:(document.querySelector("h1")||{}).innerText,bodyLen:body.length,hasReview:/review/i.test(body),idx:body.search(/review/i),cand,tail:body.slice(-1800)};
+ })()`);
+ console.log(JSON.stringify(info,null,1).slice(0,4000));
+ fs.writeFileSync(dir+"probe-cdp.json",JSON.stringify(info,null,1));
+ ws.close();process.exit(0);
+})().catch(e=>{console.error("FAIL",e.message);process.exit(1);});

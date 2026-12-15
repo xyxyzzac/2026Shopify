@@ -1,0 +1,23 @@
+{
+  "theme": "gid://shopify/OnlineStoreTheme/189060284504",
+  "role": "UNPUBLISHED",
+  "name": "Copy of ship-timing-2026-11-25",
+  "files": [
+    {
+      "filename": "config/settings_data.json",
+      "size": "13088",
+      "chars": 18346,
+      "lines": 531,
+      "sha256": "e981b17db2c25a95868b62c975f5d71711ebd26e5b501a8049a9492a3ee96673",
+      "bytes": 18346
+    },
+    {
+      "filename": "templates/product.json",
+      "size": "28269",
+      "chars": 28322,
+      "lines": 391,
+      "sha256": "53c7cce7f1e5aadfd866c4c31be3ced34acd02c3cfb05dbfa761f6a95ebe0c3d",
+      "bytes": 28632
+    }
+  ]
+}

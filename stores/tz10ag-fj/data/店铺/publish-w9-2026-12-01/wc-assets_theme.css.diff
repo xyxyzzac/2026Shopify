@@ -1,0 +1,16 @@
+--- MAIN
++++ COPY
+@@ -7380,4 +7380,13 @@
+ }
+ .hdt-sections-heading:empty{
+   display: none;
+-}+}
++/* OPS FONTSIZE 2026-11-30 START — mobile footer copyright readable */
++@media (max-width: 767px){
++  .hdt-footer-copyright .hdt-coppy-right > span{
++    font-size: 12px !important;
++    white-space: normal !important;
++    line-height: 1.5 !important;
++  }
++}
++/* OPS FONTSIZE 2026-11-30 END */

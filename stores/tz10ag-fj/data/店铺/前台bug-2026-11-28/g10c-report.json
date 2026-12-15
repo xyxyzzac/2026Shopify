@@ -1,0 +1,67 @@
+{
+  "bm": {
+    "suffix": "1to1",
+    "media": 7,
+    "beforeLen": 17495,
+    "afterLen": 16921,
+    "beforeHits": {
+      "nineThirteen": 1,
+      "threeFive": 2,
+      "within3": 1,
+      "tenTo17": 0,
+      "upTo7": 0,
+      "within2": 0,
+      "tenDays": 1,
+      "nineFourteen": 1,
+      "otherRanges": 3
+    },
+    "afterHits": {
+      "nineThirteen": 0,
+      "threeFive": 0,
+      "within3": 0,
+      "tenTo17": 1,
+      "upTo7": 1,
+      "within2": 1,
+      "tenDays": 1,
+      "nineFourteen": 0,
+      "otherRanges": 0
+    },
+    "removed": {
+      "delivery": "Orders are processed within 3 business days after payment is confirmed. Delivery times are counted from dispatch: Europe, UK 9–13 business days; Canada, USA, EU 9–14 business days; Australia, New Zealand 10–18 business days; Mexico, Central America, South America 15–30 business days; rest of the world 15–30 business days. This does not include our 3 business days processing time.",
+      "refund": "If your return is approved, we will refund the price you paid for the goods (and the standard delivery cost, where you exercised your right of withdrawal) within 10 business days after we receive the returned goods. Your bank may take an additional 3–5 business days to post the refund to your account. If we approve a refund without requiring you to return the goods, we will process the refund within 5–7 business days after approval, plus 3–5 business days for your bank to post it."
+    },
+    "inserted": null,
+    "readbackEqual": true
+  },
+  "cam": {
+    "suffix": "1to1-cam",
+    "media": 5,
+    "beforeLen": 5978,
+    "afterLen": 6447,
+    "beforeHits": {
+      "nineThirteen": 0,
+      "threeFive": 0,
+      "within3": 0,
+      "tenTo17": 0,
+      "upTo7": 0,
+      "within2": 0,
+      "tenDays": 0,
+      "nineFourteen": 0,
+      "otherRanges": 0
+    },
+    "afterHits": {
+      "nineThirteen": 0,
+      "threeFive": 0,
+      "within3": 0,
+      "tenTo17": 1,
+      "upTo7": 1,
+      "within2": 1,
+      "tenDays": 1,
+      "nineFourteen": 0,
+      "otherRanges": 0
+    },
+    "removed": null,
+    "inserted": "<h3>Shipping &amp; Returns</h3>\n  <p>Orders are processed within 2 business days (Monday–Friday). Delivery takes 10–17 business days after dispatch, and this does not include our processing time. We process refunds within 10 business days of receiving your return, and it can take up to 7 business days to appear on your statement. You may request a return or exchange within 30 days of receiving your order; email support@glomyx.com before sending an item back.</p>\n  ",
+    "readbackEqual": true
+  }
+}

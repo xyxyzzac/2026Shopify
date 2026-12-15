@@ -1,0 +1,81 @@
+{
+  "local": {
+    "groupBlockOrder": [
+      "product_title_JjxmKw",
+      "custom_liquid_priceLine",
+      "custom_liquid_vpLabel",
+      "product_variant_picker_RJxUVf",
+      "custom_liquid_bundle",
+      "custom_liquid_oil",
+      "quantity_selector_6zJAfX",
+      "product_buy_button_9gRLMx",
+      "custom_liquid_promoBar",
+      "custom_liquid_trustRows",
+      "custom_liquid_returnsBadge"
+    ],
+    "priceLineInOrder": true,
+    "priceLineBlock": {
+      "disabled": null,
+      "type": "_custom-liquid"
+    },
+    "groupDisabled": null,
+    "mainBlockOrder": [
+      "group_product_rjwCiM"
+    ]
+  },
+  "admin": {
+    "id": "gid://shopify/Product/15581340008536",
+    "handle": "glomyx-motor-scent",
+    "templateSuffix": "1to1-motor",
+    "status": "ACTIVE",
+    "options": [
+      {
+        "name": "Model",
+        "n": 22
+      }
+    ],
+    "variantCount": 22,
+    "priceValues": [
+      "29.99"
+    ],
+    "compareValues": [
+      "99.90"
+    ],
+    "first": {
+      "id": "gid://shopify/ProductVariant/68351485444184",
+      "title": "Orange Raptor",
+      "price": "29.99",
+      "compareAtPrice": "99.90",
+      "selectedOptions": [
+        {
+          "name": "Model",
+          "value": "Orange Raptor"
+        }
+      ]
+    },
+    "last": {
+      "id": "gid://shopify/ProductVariant/68351485804632",
+      "title": "Grey Shelby GT500",
+      "price": "29.99",
+      "compareAtPrice": "99.90",
+      "selectedOptions": [
+        {
+          "name": "Model",
+          "value": "Grey Shelby GT500"
+        }
+      ]
+    },
+    "mid": {
+      "id": "gid://shopify/ProductVariant/68351485476952",
+      "title": "Blue Raptor",
+      "price": "29.99",
+      "compareAtPrice": "99.90",
+      "selectedOptions": [
+        {
+          "name": "Model",
+          "value": "Blue Raptor"
+        }
+      ]
+    }
+  }
+}

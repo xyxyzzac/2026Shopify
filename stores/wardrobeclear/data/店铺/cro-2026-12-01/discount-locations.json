@@ -1,0 +1,38 @@
+{
+ "templates__product.json": {
+  "bytes": 40642,
+  "hits": [
+   {
+    "section": "main-product",
+    "block": "custom_liquid_Fq6rGT",
+    "type": "_custom-liquid",
+    "chars": 6663,
+    "nested": false
+   }
+  ],
+  "orderInfo": {
+   "section": "main-product",
+   "group": "group_product_rjwCiM",
+   "index": 12,
+   "len": 17
+  }
+ },
+ "templates__product.-2.json": {
+  "bytes": 35059,
+  "hits": [
+   {
+    "section": "main-product",
+    "block": "custom_liquid_Fq6rGT",
+    "type": "_custom-liquid",
+    "chars": 6663,
+    "nested": false
+   }
+  ],
+  "orderInfo": {
+   "section": "main-product",
+   "group": "group_product_rjwCiM",
+   "index": 11,
+   "len": 16
+  }
+ }
+}

@@ -1,0 +1,1208 @@
+{
+ "width": 390,
+ "http": 200,
+ "docH": 14077,
+ "innerW": 390,
+ "blocks": [
+  {
+   "tag": "div",
+   "cls": "section ",
+   "id": "shopline-section-template--product--kavloxel-dengdai__main-product-info",
+   "top": 92,
+   "h": 12980,
+   "padT": "0px",
+   "padB": "0px",
+   "marT": "0px",
+   "marB": "0px",
+   "bandTop": 112,
+   "bandBot": 12973,
+   "blankTop": 20,
+   "blankBot": 99,
+   "gaps": [
+    {
+     "gap": 27,
+     "from": "3",
+     "to": "Smart Pixel Curtain Lights wit",
+     "y": 502
+    },
+    {
+     "gap": 28,
+     "from": "1 Metres (S)",
+     "to": "3 Metres (L)",
+     "y": 695
+    },
+    {
+     "gap": 30,
+     "from": "",
+     "to": "Add to cart",
+     "y": 828
+    },
+    {
+     "gap": 32,
+     "from": "Buy now",
+     "to": "2Pack-30%Off",
+     "y": 956
+    },
+    {
+     "gap": 23,
+     "from": "2Pack-30%Off",
+     "to": "",
+     "y": 1013
+    },
+    {
+     "gap": 35,
+     "from": "Smart Pixel Curtain Lights wit",
+     "to": "Total",
+     "y": 1328
+    },
+    {
+     "gap": 77,
+     "from": "Secure payments",
+     "to": "THE MAGIC OF CHRISTMAS",
+     "y": 1616
+    },
+    {
+     "gap": 41,
+     "from": "✨ Now Available in 1M, 2M & 3M",
+     "to": "",
+     "y": 1851
+    },
+    {
+     "gap": 59,
+     "from": "",
+     "to": "SMART CHRISTMAS LIGHTING",
+     "y": 2243
+    },
+    {
+     "gap": 27,
+     "from": "Transform any space with our S",
+     "to": "",
+     "y": 2561
+    },
+    {
+     "gap": 95,
+     "from": "",
+     "to": "",
+     "y": 2935
+    },
+    {
+     "gap": 37,
+     "from": "",
+     "to": "CREATE YOUR CHRISTMAS MOMENT",
+     "y": 3344
+    },
+    {
+     "gap": 24,
+     "from": "Turn your balcony into a festi",
+     "to": "Enjoy glowing Christmas scenes",
+     "y": 3594
+    },
+    {
+     "gap": 105,
+     "from": "Enjoy glowing Christmas scenes",
+     "to": "From Simple Setup to Holiday M",
+     "y": 3681
+    },
+    {
+     "gap": 72,
+     "from": "Make every evening a magical e",
+     "to": "✨",
+     "y": 3888
+    },
+    {
+     "gap": 22,
+     "from": "✨",
+     "to": "ONE AFTERNOON",
+     "y": 3995
+    },
+    {
+     "gap": 83,
+     "from": "Hang your lights, connect your",
+     "to": "🌙",
+     "y": 4149
+    },
+    {
+     "gap": 22,
+     "from": "🌙",
+     "to": "FIRST EVENING",
+     "y": 4267
+    },
+    {
+     "gap": 83,
+     "from": "Watch your space transform as ",
+     "to": "📱",
+     "y": 4421
+    },
+    {
+     "gap": 22,
+     "from": "📱",
+     "to": "EVERY NIGHT",
+     "y": 4539
+    },
+    {
+     "gap": 83,
+     "from": "Easily swap between festive an",
+     "to": "🎄",
+     "y": 4693
+    },
+    {
+     "gap": 22,
+     "from": "🎄",
+     "to": "SEASON LONG",
+     "y": 4811
+    },
+    {
+     "gap": 145,
+     "from": "Create memories with family an",
+     "to": "SEE THE TRANSFORMATION",
+     "y": 4965
+    },
+    {
+     "gap": 27,
+     "from": "See Lights In Action",
+     "to": "BEFORE",
+     "y": 5178
+    },
+    {
+     "gap": 24,
+     "from": "",
+     "to": "AFTER",
+     "y": 5575
+    },
+    {
+     "gap": 119,
+     "from": "",
+     "to": "CONTROL THE MAGIC",
+     "y": 5969
+    },
+    {
+     "gap": 21,
+     "from": "Watch your balcony glow with p",
+     "to": "See snowflakes and festive sha",
+     "y": 6266
+    },
+    {
+     "gap": 27,
+     "from": "See snowflakes and festive sha",
+     "to": "✓ Bright, colorful seasonal pa",
+     "y": 6349
+    },
+    {
+     "gap": 45,
+     "from": "✓ Quick, stress-free installat",
+     "to": "",
+     "y": 6465
+    },
+    {
+     "gap": 113,
+     "from": "",
+     "to": "Make your balcony a bright hol",
+     "y": 7072
+    },
+    {
+     "gap": 69,
+     "from": "Bring festive magic to life by",
+     "to": "🛠️",
+     "y": 7338
+    },
+    {
+     "gap": 78,
+     "from": "Get decorating done quickly wi",
+     "to": "📱",
+     "y": 7565
+    },
+    {
+     "gap": 78,
+     "from": "Switch between holiday pattern",
+     "to": "🎅",
+     "y": 7801
+    },
+    {
+     "gap": 78,
+     "from": "Watch your home glow with chee",
+     "to": "🌟",
+     "y": 8037
+    },
+    {
+     "gap": 139,
+     "from": "Change your display whenever y",
+     "to": "UNLIMITED FESTIVE INSPIRATION",
+     "y": 8248
+    },
+    {
+     "gap": 30,
+     "from": "Choose your favorite festive p",
+     "to": "",
+     "y": 8535
+    },
+    {
+     "gap": 104,
+     "from": "",
+     "to": "",
+     "y": 8878
+    },
+    {
+     "gap": 37,
+     "from": "",
+     "to": "A BETTER WAY TO DECORATE",
+     "y": 9296
+    },
+    {
+     "gap": 21,
+     "from": "Instead of tangled wires and s",
+     "to": "Turn your balcony into a dynam",
+     "y": 9534
+    },
+    {
+     "gap": 107,
+     "from": "Turn your balcony into a dynam",
+     "to": "The Smart Choice for Christmas",
+     "y": 9594
+    },
+    {
+     "gap": 44,
+     "from": "The Smart Choice for Christmas",
+     "to": "Features",
+     "y": 9773
+    },
+    {
+     "gap": 33,
+     "from": "Features",
+     "to": "✓",
+     "y": 9832
+    },
+    {
+     "gap": 26,
+     "from": "✓",
+     "to": "✓",
+     "y": 9888
+    },
+    {
+     "gap": 26,
+     "from": "✓",
+     "to": "✓",
+     "y": 9937
+    },
+    {
+     "gap": 26,
+     "from": "✓",
+     "to": "✓",
+     "y": 9985
+    },
+    {
+     "gap": 30,
+     "from": "✓",
+     "to": "Multiple Animations",
+     "y": 10034
+    },
+    {
+     "gap": 34,
+     "from": "Multiple Animations",
+     "to": "Comparison is against basic no",
+     "y": 10098
+    },
+    {
+     "gap": 120,
+     "from": "Comparison is against basic no",
+     "to": "★★★★★",
+     "y": 10146
+    },
+    {
+     "gap": 61,
+     "from": "Join our growing community of ",
+     "to": "★★★★★",
+     "y": 10395
+    },
+    {
+     "gap": 22,
+     "from": "★★★★★",
+     "to": "\"These lights completely trans",
+     "y": 10472
+    },
+    {
+     "gap": 23,
+     "from": "\"These lights completely trans",
+     "to": "Sarah M.",
+     "y": 10585
+    },
+    {
+     "gap": 71,
+     "from": "Sarah M.",
+     "to": "★★★★★",
+     "y": 10624
+    },
+    {
+     "gap": 22,
+     "from": "★★★★★",
+     "to": "\"I'm honestly impressed with h",
+     "y": 10711
+    },
+    {
+     "gap": 23,
+     "from": "\"I'm honestly impressed with h",
+     "to": "Emma R.",
+     "y": 10825
+    },
+    {
+     "gap": 71,
+     "from": "Emma R.",
+     "to": "★★★★★",
+     "y": 10863
+    },
+    {
+     "gap": 22,
+     "from": "★★★★★",
+     "to": "\"Our balcony has never looked ",
+     "y": 10950
+    },
+    {
+     "gap": 23,
+     "from": "\"Our balcony has never looked ",
+     "to": "Dave K.",
+     "y": 11064
+    },
+    {
+     "gap": 71,
+     "from": "Dave K.",
+     "to": "★★★★★",
+     "y": 11103
+    },
+    {
+     "gap": 22,
+     "from": "★★★★★",
+     "to": "\"These string lights look so c",
+     "y": 11190
+    },
+    {
+     "gap": 23,
+     "from": "\"These string lights look so c",
+     "to": "Michael D.",
+     "y": 11278
+    },
+    {
+     "gap": 71,
+     "from": "Michael D.",
+     "to": "★★★★★",
+     "y": 11317
+    },
+    {
+     "gap": 22,
+     "from": "★★★★★",
+     "to": "\"Honestly pretty simple to ins",
+     "y": 11404
+    },
+    {
+     "gap": 23,
+     "from": "\"Honestly pretty simple to ins",
+     "to": "Jessica M.",
+     "y": 11493
+    },
+    {
+     "gap": 71,
+     "from": "Jessica M.",
+     "to": "★★★★★",
+     "y": 11531
+    },
+    {
+     "gap": 22,
+     "from": "★★★★★",
+     "to": "\"Installed these myself in one",
+     "y": 11619
+    },
+    {
+     "gap": 23,
+     "from": "\"Installed these myself in one",
+     "to": "Brandon T.",
+     "y": 11707
+    },
+    {
+     "gap": 139,
+     "from": "Brandon T.",
+     "to": "Frequently Asked Questions",
+     "y": 11746
+    },
+    {
+     "gap": 55,
+     "from": "Find quick answers to your com",
+     "to": "What exactly do these lights d",
+     "y": 12012
+    },
+    {
+     "gap": 23,
+     "from": "What exactly do these lights d",
+     "to": "These lights turn your balcony",
+     "y": 12084
+    },
+    {
+     "gap": 44,
+     "from": "These lights turn your balcony",
+     "to": "How do I set up and use the di",
+     "y": 12199
+    },
+    {
+     "gap": 23,
+     "from": "How do I set up and use the di",
+     "to": "Hang the lights on your balcon",
+     "y": 12260
+    },
+    {
+     "gap": 21,
+     "from": "Hang the lights on your balcon",
+     "to": "These are designed for seasona",
+     "y": 12411
+    },
+    {
+     "gap": 50,
+     "from": "Please refer to our store's cu",
+     "to": "🎄 ✨ 🎁",
+     "y": 12622
+    },
+    {
+     "gap": 45,
+     "from": "Bring your balcony to life wit",
+     "to": "Explore The Lights ↑",
+     "y": 12854
+    },
+    {
+     "gap": 44,
+     "from": "Explore The Lights ↑",
+     "to": "Choose the right size and plug",
+     "y": 12916
+    }
+   ]
+  }
+ ],
+ "between": [],
+ "gaps": [
+  {
+   "gap": 145,
+   "from": "Create memories with family an",
+   "to": "SEE THE TRANSFORMATION",
+   "y": 4965,
+   "where": "section "
+  },
+  {
+   "gap": 139,
+   "from": "Change your display whenever y",
+   "to": "UNLIMITED FESTIVE INSPIRATION",
+   "y": 8248,
+   "where": "section "
+  },
+  {
+   "gap": 139,
+   "from": "Brandon T.",
+   "to": "Frequently Asked Questions",
+   "y": 11746,
+   "where": "section "
+  },
+  {
+   "gap": 120,
+   "from": "Comparison is against basic no",
+   "to": "★★★★★",
+   "y": 10146,
+   "where": "section "
+  },
+  {
+   "gap": 119,
+   "from": "",
+   "to": "CONTROL THE MAGIC",
+   "y": 5969,
+   "where": "section "
+  },
+  {
+   "gap": 113,
+   "from": "",
+   "to": "Make your balcony a bright hol",
+   "y": 7072,
+   "where": "section "
+  },
+  {
+   "gap": 107,
+   "from": "Turn your balcony into a dynam",
+   "to": "The Smart Choice for Christmas",
+   "y": 9594,
+   "where": "section "
+  },
+  {
+   "gap": 105,
+   "from": "Enjoy glowing Christmas scenes",
+   "to": "From Simple Setup to Holiday M",
+   "y": 3681,
+   "where": "section "
+  },
+  {
+   "gap": 104,
+   "from": "",
+   "to": "",
+   "y": 8878,
+   "where": "section "
+  },
+  {
+   "gap": 95,
+   "from": "",
+   "to": "",
+   "y": 2935,
+   "where": "section "
+  },
+  {
+   "gap": 83,
+   "from": "Hang your lights, connect your",
+   "to": "🌙",
+   "y": 4149,
+   "where": "section "
+  },
+  {
+   "gap": 83,
+   "from": "Watch your space transform as ",
+   "to": "📱",
+   "y": 4421,
+   "where": "section "
+  },
+  {
+   "gap": 83,
+   "from": "Easily swap between festive an",
+   "to": "🎄",
+   "y": 4693,
+   "where": "section "
+  },
+  {
+   "gap": 78,
+   "from": "Get decorating done quickly wi",
+   "to": "📱",
+   "y": 7565,
+   "where": "section "
+  },
+  {
+   "gap": 78,
+   "from": "Switch between holiday pattern",
+   "to": "🎅",
+   "y": 7801,
+   "where": "section "
+  },
+  {
+   "gap": 78,
+   "from": "Watch your home glow with chee",
+   "to": "🌟",
+   "y": 8037,
+   "where": "section "
+  },
+  {
+   "gap": 77,
+   "from": "Secure payments",
+   "to": "THE MAGIC OF CHRISTMAS",
+   "y": 1616,
+   "where": "section "
+  },
+  {
+   "gap": 72,
+   "from": "Make every evening a magical e",
+   "to": "✨",
+   "y": 3888,
+   "where": "section "
+  },
+  {
+   "gap": 71,
+   "from": "Sarah M.",
+   "to": "★★★★★",
+   "y": 10624,
+   "where": "section "
+  },
+  {
+   "gap": 71,
+   "from": "Emma R.",
+   "to": "★★★★★",
+   "y": 10863,
+   "where": "section "
+  },
+  {
+   "gap": 71,
+   "from": "Dave K.",
+   "to": "★★★★★",
+   "y": 11103,
+   "where": "section "
+  },
+  {
+   "gap": 71,
+   "from": "Michael D.",
+   "to": "★★★★★",
+   "y": 11317,
+   "where": "section "
+  },
+  {
+   "gap": 71,
+   "from": "Jessica M.",
+   "to": "★★★★★",
+   "y": 11531,
+   "where": "section "
+  },
+  {
+   "gap": 69,
+   "from": "Bring festive magic to life by",
+   "to": "🛠️",
+   "y": 7338,
+   "where": "section "
+  },
+  {
+   "gap": 61,
+   "from": "Join our growing community of ",
+   "to": "★★★★★",
+   "y": 10395,
+   "where": "section "
+  },
+  {
+   "gap": 59,
+   "from": "",
+   "to": "SMART CHRISTMAS LIGHTING",
+   "y": 2243,
+   "where": "section "
+  },
+  {
+   "gap": 55,
+   "from": "Find quick answers to your com",
+   "to": "What exactly do these lights d",
+   "y": 12012,
+   "where": "section "
+  },
+  {
+   "gap": 50,
+   "from": "Please refer to our store's cu",
+   "to": "🎄 ✨ 🎁",
+   "y": 12622,
+   "where": "section "
+  },
+  {
+   "gap": 45,
+   "from": "✓ Quick, stress-free installat",
+   "to": "",
+   "y": 6465,
+   "where": "section "
+  },
+  {
+   "gap": 45,
+   "from": "Bring your balcony to life wit",
+   "to": "Explore The Lights ↑",
+   "y": 12854,
+   "where": "section "
+  },
+  {
+   "gap": 44,
+   "from": "The Smart Choice for Christmas",
+   "to": "Features",
+   "y": 9773,
+   "where": "section "
+  },
+  {
+   "gap": 44,
+   "from": "These lights turn your balcony",
+   "to": "How do I set up and use the di",
+   "y": 12199,
+   "where": "section "
+  },
+  {
+   "gap": 44,
+   "from": "Explore The Lights ↑",
+   "to": "Choose the right size and plug",
+   "y": 12916,
+   "where": "section "
+  },
+  {
+   "gap": 41,
+   "from": "✨ Now Available in 1M, 2M & 3M",
+   "to": "",
+   "y": 1851,
+   "where": "section "
+  },
+  {
+   "gap": 37,
+   "from": "",
+   "to": "CREATE YOUR CHRISTMAS MOMENT",
+   "y": 3344,
+   "where": "section "
+  },
+  {
+   "gap": 37,
+   "from": "",
+   "to": "A BETTER WAY TO DECORATE",
+   "y": 9296,
+   "where": "section "
+  },
+  {
+   "gap": 35,
+   "from": "Smart Pixel Curtain Lights wit",
+   "to": "Total",
+   "y": 1328,
+   "where": "section "
+  },
+  {
+   "gap": 34,
+   "from": "Multiple Animations",
+   "to": "Comparison is against basic no",
+   "y": 10098,
+   "where": "section "
+  },
+  {
+   "gap": 33,
+   "from": "Features",
+   "to": "✓",
+   "y": 9832,
+   "where": "section "
+  },
+  {
+   "gap": 32,
+   "from": "Buy now",
+   "to": "2Pack-30%Off",
+   "y": 956,
+   "where": "section "
+  },
+  {
+   "gap": 30,
+   "from": "",
+   "to": "Add to cart",
+   "y": 828,
+   "where": "section "
+  },
+  {
+   "gap": 30,
+   "from": "Choose your favorite festive p",
+   "to": "",
+   "y": 8535,
+   "where": "section "
+  },
+  {
+   "gap": 30,
+   "from": "✓",
+   "to": "Multiple Animations",
+   "y": 10034,
+   "where": "section "
+  },
+  {
+   "gap": 28,
+   "from": "1 Metres (S)",
+   "to": "3 Metres (L)",
+   "y": 695,
+   "where": "section "
+  },
+  {
+   "gap": 27,
+   "from": "3",
+   "to": "Smart Pixel Curtain Lights wit",
+   "y": 502,
+   "where": "section "
+  },
+  {
+   "gap": 27,
+   "from": "Transform any space with our S",
+   "to": "",
+   "y": 2561,
+   "where": "section "
+  },
+  {
+   "gap": 27,
+   "from": "See Lights In Action",
+   "to": "BEFORE",
+   "y": 5178,
+   "where": "section "
+  },
+  {
+   "gap": 27,
+   "from": "See snowflakes and festive sha",
+   "to": "✓ Bright, colorful seasonal pa",
+   "y": 6349,
+   "where": "section "
+  },
+  {
+   "gap": 26,
+   "from": "✓",
+   "to": "✓",
+   "y": 9888,
+   "where": "section "
+  },
+  {
+   "gap": 26,
+   "from": "✓",
+   "to": "✓",
+   "y": 9937,
+   "where": "section "
+  },
+  {
+   "gap": 26,
+   "from": "✓",
+   "to": "✓",
+   "y": 9985,
+   "where": "section "
+  },
+  {
+   "gap": 24,
+   "from": "Turn your balcony into a festi",
+   "to": "Enjoy glowing Christmas scenes",
+   "y": 3594,
+   "where": "section "
+  },
+  {
+   "gap": 24,
+   "from": "",
+   "to": "AFTER",
+   "y": 5575,
+   "where": "section "
+  },
+  {
+   "gap": 23,
+   "from": "2Pack-30%Off",
+   "to": "",
+   "y": 1013,
+   "where": "section "
+  },
+  {
+   "gap": 23,
+   "from": "\"These lights completely trans",
+   "to": "Sarah M.",
+   "y": 10585,
+   "where": "section "
+  },
+  {
+   "gap": 23,
+   "from": "\"I'm honestly impressed with h",
+   "to": "Emma R.",
+   "y": 10825,
+   "where": "section "
+  },
+  {
+   "gap": 23,
+   "from": "\"Our balcony has never looked ",
+   "to": "Dave K.",
+   "y": 11064,
+   "where": "section "
+  },
+  {
+   "gap": 23,
+   "from": "\"These string lights look so c",
+   "to": "Michael D.",
+   "y": 11278,
+   "where": "section "
+  },
+  {
+   "gap": 23,
+   "from": "\"Honestly pretty simple to ins",
+   "to": "Jessica M.",
+   "y": 11493,
+   "where": "section "
+  },
+  {
+   "gap": 23,
+   "from": "\"Installed these myself in one",
+   "to": "Brandon T.",
+   "y": 11707,
+   "where": "section "
+  },
+  {
+   "gap": 23,
+   "from": "What exactly do these lights d",
+   "to": "These lights turn your balcony",
+   "y": 12084,
+   "where": "section "
+  },
+  {
+   "gap": 23,
+   "from": "How do I set up and use the di",
+   "to": "Hang the lights on your balcon",
+   "y": 12260,
+   "where": "section "
+  },
+  {
+   "gap": 22,
+   "from": "✨",
+   "to": "ONE AFTERNOON",
+   "y": 3995,
+   "where": "section "
+  },
+  {
+   "gap": 22,
+   "from": "🌙",
+   "to": "FIRST EVENING",
+   "y": 4267,
+   "where": "section "
+  },
+  {
+   "gap": 22,
+   "from": "📱",
+   "to": "EVERY NIGHT",
+   "y": 4539,
+   "where": "section "
+  },
+  {
+   "gap": 22,
+   "from": "🎄",
+   "to": "SEASON LONG",
+   "y": 4811,
+   "where": "section "
+  },
+  {
+   "gap": 22,
+   "from": "★★★★★",
+   "to": "\"These lights completely trans",
+   "y": 10472,
+   "where": "section "
+  },
+  {
+   "gap": 22,
+   "from": "★★★★★",
+   "to": "\"I'm honestly impressed with h",
+   "y": 10711,
+   "where": "section "
+  },
+  {
+   "gap": 22,
+   "from": "★★★★★",
+   "to": "\"Our balcony has never looked ",
+   "y": 10950,
+   "where": "section "
+  },
+  {
+   "gap": 22,
+   "from": "★★★★★",
+   "to": "\"These string lights look so c",
+   "y": 11190,
+   "where": "section "
+  },
+  {
+   "gap": 22,
+   "from": "★★★★★",
+   "to": "\"Honestly pretty simple to ins",
+   "y": 11404,
+   "where": "section "
+  },
+  {
+   "gap": 22,
+   "from": "★★★★★",
+   "to": "\"Installed these myself in one",
+   "y": 11619,
+   "where": "section "
+  },
+  {
+   "gap": 21,
+   "from": "Watch your balcony glow with p",
+   "to": "See snowflakes and festive sha",
+   "y": 6266,
+   "where": "section "
+  },
+  {
+   "gap": 21,
+   "from": "Instead of tangled wires and s",
+   "to": "Turn your balcony into a dynam",
+   "y": 9534,
+   "where": "section "
+  },
+  {
+   "gap": 21,
+   "from": "Hang the lights on your balcon",
+   "to": "These are designed for seasona",
+   "y": 12411,
+   "where": "section "
+  }
+ ],
+ "totalBlank": 3780,
+ "maxGap": {
+  "gap": 145,
+  "from": "Create memories with family an",
+  "to": "SEE THE TRANSFORMATION",
+  "y": 4965,
+  "where": "section "
+ },
+ "typo": {
+  "h1": [
+   {
+    "fs": "18px",
+    "lh": "21.6px",
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Smart Pixel Curtain Ligh"
+   }
+  ],
+  "h2": [
+   {
+    "fs": "18px",
+    "lh": "21.6px",
+    "mt": "0px",
+    "mb": "24px",
+    "txt": "2Pack-30%Off:"
+   },
+   {
+    "fs": "28px",
+    "lh": "32.2px",
+    "mt": "14px",
+    "mb": "14px",
+    "txt": "Make Your HomeHoliday Re"
+   },
+   {
+    "fs": "26px",
+    "lh": "31.2px",
+    "mt": "13px",
+    "mb": "13px",
+    "txt": "Smart LED Curtain Lights"
+   },
+   {
+    "fs": "27px",
+    "lh": "32.4px",
+    "mt": "14px",
+    "mb": "14px",
+    "txt": "Holiday magic for your h"
+   },
+   {
+    "fs": "27px",
+    "lh": "32.4px",
+    "mt": "0px",
+    "mb": "12px",
+    "txt": "From Simple Setup to Hol"
+   }
+  ],
+  "h3": [
+   {
+    "fs": "19px",
+    "lh": "22.8px",
+    "mt": "6px",
+    "mb": "6px",
+    "txt": "Bring the display to lif"
+   },
+   {
+    "fs": "19px",
+    "lh": "22.8px",
+    "mt": "6px",
+    "mb": "6px",
+    "txt": "See the holiday wonder"
+   },
+   {
+    "fs": "19px",
+    "lh": "22.8px",
+    "mt": "6px",
+    "mb": "6px",
+    "txt": "Keep the spirit bright"
+   },
+   {
+    "fs": "19px",
+    "lh": "22.8px",
+    "mt": "6px",
+    "mb": "6px",
+    "txt": "Make traditions sparkle"
+   },
+   {
+    "fs": "20px",
+    "lh": "24px",
+    "mt": "8px",
+    "mb": "8px",
+    "txt": "Easy Setup"
+   }
+  ],
+  "p": [
+   {
+    "fs": "13px",
+    "lh": "18.2px",
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Secure payments"
+   },
+   {
+    "fs": "16px",
+    "lh": "26.4px",
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "✨ Now Available in 1M, 2"
+   },
+   {
+    "fs": "16px",
+    "lh": "26.4px",
+    "mt": "0px",
+    "mb": "22px",
+    "txt": "Transform any space with"
+   },
+   {
+    "fs": "16px",
+    "lh": "26.4px",
+    "mt": "16px",
+    "mb": "16px",
+    "txt": "Turn your balcony into a"
+   },
+   {
+    "fs": "14px",
+    "lh": "23.1px",
+    "mt": "14px",
+    "mb": "0px",
+    "txt": "Enjoy glowing Christmas "
+   }
+  ],
+  "li": [
+   {
+    "fs": "14.0005px",
+    "lh": "22.4008px",
+    "mt": "0px",
+    "mb": "0px",
+    "txt": ""
+   },
+   {
+    "fs": "14.0005px",
+    "lh": "22.4008px",
+    "mt": "0px",
+    "mb": "0px",
+    "txt": ""
+   },
+   {
+    "fs": "14.0005px",
+    "lh": "22.4008px",
+    "mt": "0px",
+    "mb": "0px",
+    "txt": ""
+   },
+   {
+    "fs": "14.0005px",
+    "lh": "22.4008px",
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Shipped with in 48 hours"
+   },
+   {
+    "fs": "14.0005px",
+    "lh": "22.4008px",
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Worldwide delivery"
+   }
+  ],
+  "table td": [
+   {
+    "fs": "12px",
+    "lh": "19.8px",
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Easy Installation"
+   },
+   {
+    "fs": "21px",
+    "lh": "34.65px",
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "✓"
+   },
+   {
+    "fs": "12px",
+    "lh": "19.8px",
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "—"
+   },
+   {
+    "fs": "12px",
+    "lh": "19.8px",
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "Custom Designs"
+   },
+   {
+    "fs": "21px",
+    "lh": "34.65px",
+    "mt": "0px",
+    "mb": "0px",
+    "txt": "✓"
+   }
+  ]
+ },
+ "nBlocks": 1
+}

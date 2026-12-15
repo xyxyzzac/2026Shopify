@@ -1,0 +1,122 @@
+{
+ "sectionOrder": [
+  "main-product",
+  "desc",
+  "sidebar"
+ ],
+ "sectionKeys": [
+  "main-product",
+  "sidebar",
+  "desc"
+ ],
+ "mainSettings": {
+  "sticky_atc": true,
+  "product_list_fbt": [],
+  "fbt_color_scheme": "",
+  "color_scheme": "",
+  "full_width": false,
+  "padding_top": 0,
+  "padding_bottom": 100,
+  "padding_rate": 50
+ },
+ "blockKeys": [
+  "group_product_rjwCiM",
+  "main-product"
+ ],
+ "block_group_product_rjwCiM": {
+  "type": "_group-product",
+  "block_order": [
+   "product_title_JjxmKw",
+   "custom_liquid_priceLine",
+   "custom_liquid_trustRows",
+   "product_variant_picker_RJxUVf",
+   "quantity_selector_6zJAfX",
+   "product_buy_button_9gRLMx",
+   "custom_liquid_promoBar",
+   "custom_liquid_returnsBadge"
+  ],
+  "settingsKeys": []
+ },
+ "nested_product_title_JjxmKw": {
+  "type": "_product-title",
+  "settings": {
+   "hdt_pr_title_size": "h5"
+  }
+ },
+ "nested_product_variant_picker_RJxUVf": {
+  "type": "_product-variant-picker",
+  "settings": {
+   "enable_historystate": true,
+   "color_picker_type": "image",
+   "color_size": "small",
+   "picker_type": "block",
+   "size_chart_source": "page",
+   "size_chart_page": "size-chart",
+   "title": "Variant picker"
+  }
+ },
+ "nested_quantity_selector_6zJAfX": {
+  "type": "_quantity-selector",
+  "settings": {}
+ },
+ "nested_product_buy_button_9gRLMx": {
+  "type": "_product-buy-button",
+  "settings": {
+   "show_dynamic_checkout": true,
+   "show_gift_card_recipient": false,
+   "show_wishlist": false,
+   "show_compare": false,
+   "show_price_variant": false
+  }
+ },
+ "nested_custom_liquid_promoBar": {
+  "type": "_custom-liquid",
+  "settings": {
+   "html": "…len=0"
+  }
+ },
+ "nested_custom_liquid_trustRows": {
+  "type": "_custom-liquid",
+  "settings": {
+   "html": "…len=0"
+  }
+ },
+ "nested_custom_liquid_priceLine": {
+  "type": "_custom-liquid",
+  "settings": {
+   "html": "…len=0"
+  }
+ },
+ "nested_custom_liquid_returnsBadge": {
+  "type": "_custom-liquid",
+  "settings": {
+   "html": "…len=0"
+  }
+ },
+ "block_main-product": {
+  "type": "_product-medias",
+  "settingsKeys": [
+   "display_by_block",
+   "color_scheme",
+   "desktop_media_layout",
+   "media_size",
+   "mobile_media_layout",
+   "enable_thumb_efect",
+   "show_first_media",
+   "use_select_varaint_change_media",
+   "enable_media_autoplay",
+   "enable_video_looping",
+   "image_ratio",
+   "image_size",
+   "image_zoom",
+   "image_zoom_type",
+   "zoom_level",
+   "max_zoom_lightbox",
+   "navUI",
+   "nav_des",
+   "nav_shape"
+  ]
+ },
+ "priceLineHtml": null,
+ "returnsBadge": null
+}

@@ -1,0 +1,31 @@
+{
+ "handle": "christmas",
+ "before": {
+  "chars": 5947,
+  "h2": 3,
+  "p": 7
+ },
+ "after": {
+  "chars": 5641,
+  "h2": 2,
+  "h3": 3,
+  "p": 5,
+  "img": 4,
+  "details": 0
+ },
+ "removedChars": 704,
+ "injectChars": 398,
+ "applied": true,
+ "removal": "<h2 style=\"margin:0 0 18px;font-size:26px;font-weight:700;line-height:1.35;text-align:center\">Shipping &amp; Returns</h2>\n<p style=\"margin:0 0 12px;font-size:13px;line-height:1.8;letter-spacing:.6px;color:#383838\">Orders are processed within 3 business days and shipped worldwide. Estimated delivery after dispatch: 9–13 business days for Europe/UK, 9–14 for Canada/USA/EU, 10–18 for Australia/New Zealand, 15–30 for Mexico, Central and South America and the rest of the world. You get a tracking link by email.</p>\n<p style=\"margin:0;font-size:13px;line-height:1.8;letter-spacing:.6px;color:#383838\">30 days. If you are not happy with your order, contact us at support@glomyx.com and we sort it out.</p>",
+ "userErrors": [],
+ "readback": {
+  "chars": 5641
+ },
+ "final": {
+  "chars": 5641,
+  "h2": 2,
+  "p": 5,
+  "hasShippingH2": false,
+  "policyTail": true
+ }
+}

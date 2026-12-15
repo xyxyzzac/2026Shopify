@@ -1,0 +1,79 @@
+{
+ "bytes": 230802,
+ "sectionOrder": [
+  {
+   "id": "shopify-section-sections--28629358575849__announcement_bar_eyVba7",
+   "cls": "shopify-section shopify-section-group-header-group hdt-section-group hdt-announcement-hidden hdt-announcement-bar-sectio"
+  },
+  {
+   "id": "shopify-section-sections--28629358575849__top_bar_localization",
+   "cls": "shopify-section shopify-section-group-header-group hdt-section-group hdt-top-bar-section"
+  },
+  {
+   "id": "shopify-section-template--28629365457129__17939462247ff372ec",
+   "cls": "shopify-section"
+  },
+  {
+   "id": "shopify-section-template--28629365457129__icon_box_dcE8bR",
+   "cls": "shopify-section hdt-section hdt-icon-box"
+  },
+  {
+   "id": "shopify-section-sections--28629358379241__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43",
+   "cls": "shopify-section shopify-section-group-footer-group hdt-section-group hdt-footer-section"
+  },
+  {
+   "id": "shopify-section-sections--28629360574697__cart-drawer",
+   "cls": "shopify-section shopify-section-group-system-group hdt-section-group hdt-section-cart-drawer"
+  },
+  {
+   "id": "shopify-section-sections--28629360574697__newsletter-popup",
+   "cls": "shopify-section shopify-section-group-system-group hdt-section-group hdt-section-newsletter-popup"
+  },
+  {
+   "id": "shopify-section-sections--28629360574697__toolbar-mobile",
+   "cls": "shopify-section shopify-section-group-system-group hdt-section-group hdt-section-toolbar-mobile hdt-toolbar-mobile"
+  }
+ ],
+ "allProductsAt": 90384,
+ "allProductsBefore": "href=\"//wardrobeclear.com/cdn/shop/t/16/assets/hdt-top-bar.css?v=121912160042840771881795859635\" rel=\"stylesheet\" type=\"text/css\" media=\"all\" />\n<div class=\"hdt-top-bar hdt-s-gradient\" color-scheme=\"scheme-1\">\n  <div class=\"hdt-container\"></div>\n</div>\n</div><header id=\"shopify-section-sections--28629358575849__header\" class=\"shopify-section shopify-section-group-header-group hdt-section-group hdt-section-header hdt-header-inline\"><!-- header-inline.liquid --><style data-shopify>:root{--sticky-header-enabled: \n    \n      1\n    \n  }\n  html {\n    --header-height2: 79px;\n    --header-height:var(--header-height2);\n    --h-space-tr:0;\n  }\n  @media (min-width:1150px){\n    html {\n      --header-height2: 100px;\n    }\n    .hdt-navigation { \n      --spacing-menu-item:calc(32px * .7);\n    }\n  }\n  @media (min-width:1441px){\n    .hdt-navigation { \n      --spacing-menu-item:32px;\n    }\n  }\n  .hdt-menu-uppercase-true #hdt-nav-ul > li > a ,\n  .hdt-menu-uppercase-true #hdt-nav-ul>li> details > summary,\n  .hdt-menu-uppercase-true #hdt-nav-ul>li> hdt-header-menu > details > summary {\n    text-transform:uppercase;\n    letter-spacing:.6px;\n  }\n  </style><hdt-sticky-header sticky-type=\"on_scroll_up\" prefix=\"header\" class=\"hdt-main-header hdt-header-logo_center hdt-header-fullwidth-false hdt-header-tranparent-false hdt-header-sticky-on_scroll_up hdt-header-sticky--glass is-sticky\" color-scheme=\"scheme-1\">\n  <div class=\"hdt-container\">\n    <div data-header-height class=\"hdt-flex hdt-align-center hdt-spacing-15 md:hdt-px-15 hdt-px-10\"><div class=\"lg:hdt-custom-col-5 lg:hdt-block hdt-hidden\">\n          \n<nav class=\"hdt-navigation hdt-text-center hdt-menu-uppercase-false hdt-nav-arrow_true\">\n\t\t<ul id=\"hdt-nav-ul\" class=\"hdt-nav__ul hdt-inline-flex hdt-align-center\"><li class=\"hdt-menu-item hdt-flex hdt-justify-center hdt-flex-col \" ><a id=\"hdt-menu-home\" href=\"/\" class=\"hdt-menu-link hdt-flex hdt-align-center hdt-justify-between hdt-relative hdt-text-lg hdt-font-medium\"  aria-current=\"page\" >\n\t            <span class=\"hdt-menu-link-text hdt-block\">\n\t              <span class=\"hdt-block hdt-line-clamp\">Home</span></span>\n\t\t\t\t\t\t</a></li><li class=\"hdt-menu-item hdt-flex hdt-justify-center hdt-flex-col \" ><a id=\"hdt-menu-all-products\" href=\"/collections/all-products\" class=\"hdt-menu-link hdt-flex hdt-align-center hdt-justify-between hdt-relative hdt-text-lg hdt-font-medium\" >\n\t            <span class=\"hdt-menu-link-text hdt-block\">\n\t              <span class=\"hdt-block hdt-line-clamp\">All Products</span></span>\n\t\t\t\t\t\t</a></li></ul>\n\t</nav>\n        </div>\n        <div class=\"lg:hdt-hidden md:hdt-custom-col-4 hdt-custom-col-3\">\n          <button aria-controls=\"menu_mobile\" class=\"hdt",
+ "hdt-card-product": 8,
+ "hdt-pr-loop": 4,
+ "hdt-product hdt-pr-loop": 4,
+ "hdt-collection": 0,
+ "hdt-grid-cols-2": 3,
+ "hdt-grid-cols-3": 0,
+ "collectionishSections": [
+  {
+   "id": "shopify-section-sections--28629358575849__announcement_bar_eyVba7",
+   "cls": "shopify-section shopify-section-group-header-group hdt-section-group hdt-announcement-hidden hdt-announcement-bar-sectio"
+  },
+  {
+   "id": "shopify-section-sections--28629358575849__top_bar_localization",
+   "cls": "shopify-section shopify-section-group-header-group hdt-section-group hdt-top-bar-section"
+  },
+  {
+   "id": "shopify-section-template--28629365457129__17939462247ff372ec",
+   "cls": "shopify-section"
+  },
+  {
+   "id": "shopify-section-template--28629365457129__icon_box_dcE8bR",
+   "cls": "shopify-section hdt-section hdt-icon-box"
+  },
+  {
+   "id": "shopify-section-sections--28629358379241__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43",
+   "cls": "shopify-section shopify-section-group-footer-group hdt-section-group hdt-footer-section"
+  },
+  {
+   "id": "shopify-section-sections--28629360574697__cart-drawer",
+   "cls": "shopify-section shopify-section-group-system-group hdt-section-group hdt-section-cart-drawer"
+  },
+  {
+   "id": "shopify-section-sections--28629360574697__newsletter-popup",
+   "cls": "shopify-section shopify-section-group-system-group hdt-section-group hdt-section-newsletter-popup"
+  },
+  {
+   "id": "shopify-section-sections--28629360574697__toolbar-mobile",
+   "cls": "shopify-section shopify-section-group-system-group hdt-section-group hdt-section-toolbar-mobile hdt-toolbar-mobile"
+  }
+ ]
+}

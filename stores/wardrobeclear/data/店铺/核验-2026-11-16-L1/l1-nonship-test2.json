@@ -1,0 +1,55 @@
+{
+  "measuredAt": "2026-11-16T03:18:48.351Z",
+  "tests": [
+    {
+      "label": "ZZ Atlantis（故意写一个不存在的国家）",
+      "addStatus": 429,
+      "addBody": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-wid",
+      "cartCurrency": "USD(from rates)",
+      "ratesStatus": 429,
+      "rateCount": 0,
+      "rates": [],
+      "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Verifying your connection...</title>\n\n    <"
+    },
+    {
+      "label": "SG 新加坡（Domestic 唯一国家）",
+      "addStatus": 429,
+      "addBody": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-wid",
+      "cartCurrency": "USD(from rates)",
+      "ratesStatus": 429,
+      "rateCount": 0,
+      "rates": [],
+      "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Verifying your connection...</title>\n\n    <"
+    },
+    {
+      "label": "IN 印度（31 国外）",
+      "addStatus": 429,
+      "addBody": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-wid",
+      "cartCurrency": "USD(from rates)",
+      "ratesStatus": 429,
+      "rateCount": 0,
+      "rates": [],
+      "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Verifying your connection...</title>\n\n    <"
+    },
+    {
+      "label": "US 美国（31 国内）",
+      "addStatus": 429,
+      "addBody": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-wid",
+      "cartCurrency": "USD(from rates)",
+      "ratesStatus": 429,
+      "rateCount": 0,
+      "rates": [],
+      "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Verifying your connection...</title>\n\n    <"
+    },
+    {
+      "label": "XX 传 ISO 代码 IN 而不是国家名",
+      "addStatus": 429,
+      "addBody": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-wid",
+      "cartCurrency": "USD(from rates)",
+      "ratesStatus": 429,
+      "rateCount": 0,
+      "rates": [],
+      "raw": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"utf-8\" />\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\" />\n    <title>Verifying your connection...</title>\n\n    <"
+    }
+  ]
+}

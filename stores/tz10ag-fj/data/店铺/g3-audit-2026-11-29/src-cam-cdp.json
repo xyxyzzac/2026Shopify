@@ -1,0 +1,15 @@
+{
+  "opened": {
+    "id": "3EFEB298750B3152713EFFEC89876885",
+    "url": "https://buvoraq.com/products/buvoraq-4k-64mp-flip-screen-digital-camera-with-32gb-card-2-batteries"
+  },
+  "steps": [
+    "ws connected 132ms",
+    "Runtime.enable ok 144ms",
+    "poll0: loading | buvoraq 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries | https://buvoraq.com/products/buvoraq-4k-64mp-flip-screen-digital-camera-with-32gb-card-2-batteries",
+    "poll1: interactive | buvoraq 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries | https://buvoraq.com/products/buvoraq-4k-64mp-flip-screen-digital-camera-with-32gb-card-2-batteries",
+    "tab closed"
+  ],
+  "error": "TIMEOUT Runtime.evaluate 25000ms",
+  "elapsedMs": 31300
+}

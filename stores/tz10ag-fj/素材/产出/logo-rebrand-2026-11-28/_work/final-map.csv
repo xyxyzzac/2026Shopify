@@ -1,0 +1,11 @@
+﻿job,final_rel,src_name,replacement,final_size,crop_info
+G01_motor-gallery-1-card.png,motor-scent/gallery/motor-scent-gallery-2.png,motor-scent-1.png,整幅重绘为纯白底 GLOMYX 字标卡；原 hljssy 字标与副标 GREAT DEALS • BETTER LIVING 全部去掉，不加新 tagline,1536x512,"banner crop 1536x512 from (1536, 1024), bg_luma=254, text_bbox=(414, 592)"
+G02_motor-gallery-2-card.png,motor-scent/gallery/motor-scent-gallery-3.png,motor-scent-2.png,整幅重绘为浅暖灰 #F2F2EF 底 GLOMYX 字标卡；同上，无副标,1536x512,"banner crop 1536x512 from (1536, 1024), bg_luma=241, text_bbox=(406, 584)"
+D01_motor-desc01-f1.png,motor-scent/desc/motor-scent-desc-01.png,desc-01-motor-scent-f1.webp,原尾翼 ORACLE → GLOMYX；同时去掉 Mobil 1 端板、Coca-Cola 侧箱、Red Bull 鼻锥涂装、Pirelli 胎侧字；车漆改为中性灰银 livery,1024x1024,"as-is (1024, 1024)"
+D02_motor-desc02-gt3.png,motor-scent/desc/motor-scent-desc-02.png,desc-02-motor-scent-gt3-_1_.webp,尾灯条上 PORSCHE → GLOMYX,1024x1024,"as-is (1024, 1024)"
+A_motor-desc03-glomyx.png,motor-scent/desc/motor-scent-desc-03.png,desc-03-motor-scent-f1-v2.webp,原尾翼车队涂装/字标 → GLOMYX（此张为 CEO 已 1:1 过审的样张 A，原样复用）,1024x1024,"as-is (1024, 1024)"
+D04_motor-desc04-gt3.png,motor-scent/desc/motor-scent-desc-04.png,desc-04-motor-scent-rev2-gt3-v2.webp,尾灯条上 PORSCHE → GLOMYX,1024x1024,"as-is (1024, 1024)"
+D06_motor-desc06-raptor.png,motor-scent/desc/motor-scent-desc-06.png,desc-06-motor-scent-rev4-raptor-v2.webp,尾门 FORD → GLOMYX,1024x1024,"as-is (1024, 1024)"
+D09_motor-desc09-hellcat.png,motor-scent/desc/motor-scent-desc-09.png,desc-09-motor-scent-rev8-hellcat-v2.webp,尾板 DODGE → GLOMYX；去掉 SRT 尾翼标、Hellcat 蜂标与车牌蜂标,1254x1254,"as-is (1254, 1254)"
+C03_camera-whitecard.png,camera/glomyx-camera-whitecard.png,a3e9072763174509ae2ccee6fc431cb1.png,白底 buvoraq 字标 → GLOMYX 主版（深墨字 #101418 ＋ O 位 #FFB84D 金光晕）,1254x1254,"as-is (1254, 1254)"
+B_camera-darkcard-glomyx.png,camera/glomyx-camera-darkcard.png,c591457a2efd48528c5d71a489b38bd1.png,黑底 buvoraq 字标 → GLOMYX 反白字 ＋ O 位金光晕,1536x1024,"as-is (1536, 1024)"

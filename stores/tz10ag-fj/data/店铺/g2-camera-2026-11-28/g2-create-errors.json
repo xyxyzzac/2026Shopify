@@ -1,0 +1,20 @@
+{
+  "error": "GQL [{\"message\":\"Access denied for locations field.\",\"locations\":[{\"line\":1,\"column\":9}],\"extensions\":{\"code\":\"ACCESS_DENIED\",\"documentation\":\"https://shopify.dev/api/usage/access-scopes\"},\"path\":[\"locations\"]}]",
+  "log": [
+    {
+      "at": "2026-11-27T16:37:00.673Z",
+      "step": "introspect ProductVariantsBulkInput",
+      "ok": true,
+      "detail": "barcode,compareAtPrice,id,mediaSrc,inventoryPolicy,inventoryQuantities,quantityAdjustments,inventoryItem,mediaId,metafields,optionValues,price,taxable,taxCode,unitPriceMeasurement,showUnitPrice,requiresComponents"
+    },
+    {
+      "at": "2026-11-27T16:37:01.817Z",
+      "step": "productCreate DRAFT",
+      "ok": true,
+      "detail": {
+        "productId": "gid://shopify/Product/15581384867928",
+        "handle": "glomyx-4k-64mp-flip-screen-digital-camera"
+      }
+    }
+  ]
+}

@@ -1,0 +1,3355 @@
+{
+  "at": "2026-11-15T16:47:13.190Z",
+  "shop": "xhj8pg-ir.myshopify.com",
+  "zoneCountryCount": 31,
+  "marketCountryCount": 237,
+  "inBoth": 31,
+  "onlyInZone": 0,
+  "onlyInMarket": 206,
+  "profileZoneCounts": [
+    {
+      "profileId": "gid://shopify/DeliveryProfile/116452196585",
+      "profileName": "General profile",
+      "default": true,
+      "zoneCountryCountFromAPI": 31,
+      "zones": 2,
+      "uniqueCountries": 31
+    }
+  ],
+  "markets": [
+    {
+      "id": "gid://shopify/Market/65458405609",
+      "name": "globalexpress",
+      "handle": "sg",
+      "status": "ACTIVE",
+      "type": "REGION",
+      "primary": true,
+      "regionCount": 237
+    }
+  ],
+  "onlyInZoneList": [],
+  "onlyInMarketList": [
+    {
+      "code": "AC",
+      "name": "Ascension Island",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AD",
+      "name": "Andorra",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AF",
+      "name": "Afghanistan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AG",
+      "name": "Antigua & Barbuda",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AI",
+      "name": "Anguilla",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AL",
+      "name": "Albania",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AM",
+      "name": "Armenia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AO",
+      "name": "Angola",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AW",
+      "name": "Aruba",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AX",
+      "name": "Åland Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AZ",
+      "name": "Azerbaijan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BA",
+      "name": "Bosnia & Herzegovina",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BB",
+      "name": "Barbados",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BD",
+      "name": "Bangladesh",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BF",
+      "name": "Burkina Faso",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BH",
+      "name": "Bahrain",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BI",
+      "name": "Burundi",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BJ",
+      "name": "Benin",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BL",
+      "name": "St. Barthélemy",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BM",
+      "name": "Bermuda",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BN",
+      "name": "Brunei",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BO",
+      "name": "Bolivia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BQ",
+      "name": "Caribbean Netherlands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BS",
+      "name": "Bahamas",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BT",
+      "name": "Bhutan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BW",
+      "name": "Botswana",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BY",
+      "name": "Belarus",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BZ",
+      "name": "Belize",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CC",
+      "name": "Cocos (Keeling) Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CD",
+      "name": "Congo - Kinshasa",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CF",
+      "name": "Central African Republic",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CG",
+      "name": "Congo - Brazzaville",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CI",
+      "name": "Côte d’Ivoire",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CK",
+      "name": "Cook Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CL",
+      "name": "Chile",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CM",
+      "name": "Cameroon",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CN",
+      "name": "China",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CR",
+      "name": "Costa Rica",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CV",
+      "name": "Cape Verde",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CW",
+      "name": "Curaçao",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CX",
+      "name": "Christmas Island",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "DJ",
+      "name": "Djibouti",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "DM",
+      "name": "Dominica",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "DO",
+      "name": "Dominican Republic",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "DZ",
+      "name": "Algeria",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "EC",
+      "name": "Ecuador",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "EG",
+      "name": "Egypt",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "EH",
+      "name": "Western Sahara",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ER",
+      "name": "Eritrea",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ET",
+      "name": "Ethiopia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "FJ",
+      "name": "Fiji",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "FK",
+      "name": "Falkland Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "FO",
+      "name": "Faroe Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GA",
+      "name": "Gabon",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GD",
+      "name": "Grenada",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GE",
+      "name": "Georgia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GF",
+      "name": "French Guiana",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GG",
+      "name": "Guernsey",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GH",
+      "name": "Ghana",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GI",
+      "name": "Gibraltar",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GL",
+      "name": "Greenland",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GM",
+      "name": "Gambia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GN",
+      "name": "Guinea",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GP",
+      "name": "Guadeloupe",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GQ",
+      "name": "Equatorial Guinea",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GS",
+      "name": "South Georgia & South Sandwich Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GT",
+      "name": "Guatemala",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GW",
+      "name": "Guinea-Bissau",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GY",
+      "name": "Guyana",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "HK",
+      "name": "Hong Kong SAR China",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "HN",
+      "name": "Honduras",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "HT",
+      "name": "Haiti",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "IL",
+      "name": "Israel",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "IM",
+      "name": "Isle of Man",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "IO",
+      "name": "British Indian Ocean Territory",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "IQ",
+      "name": "Iraq",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "JE",
+      "name": "Jersey",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "JM",
+      "name": "Jamaica",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "JO",
+      "name": "Jordan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KE",
+      "name": "Kenya",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KG",
+      "name": "Kyrgyzstan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KH",
+      "name": "Cambodia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KI",
+      "name": "Kiribati",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KM",
+      "name": "Comoros",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KN",
+      "name": "St. Kitts & Nevis",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KW",
+      "name": "Kuwait",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KY",
+      "name": "Cayman Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LA",
+      "name": "Laos",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LB",
+      "name": "Lebanon",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LC",
+      "name": "St. Lucia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LI",
+      "name": "Liechtenstein",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LK",
+      "name": "Sri Lanka",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LR",
+      "name": "Liberia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LS",
+      "name": "Lesotho",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LY",
+      "name": "Libya",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MA",
+      "name": "Morocco",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MC",
+      "name": "Monaco",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MD",
+      "name": "Moldova",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ME",
+      "name": "Montenegro",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MF",
+      "name": "St. Martin",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MG",
+      "name": "Madagascar",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MK",
+      "name": "North Macedonia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ML",
+      "name": "Mali",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MM",
+      "name": "Myanmar (Burma)",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MN",
+      "name": "Mongolia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MO",
+      "name": "Macao SAR China",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MQ",
+      "name": "Martinique",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MR",
+      "name": "Mauritania",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MS",
+      "name": "Montserrat",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MU",
+      "name": "Mauritius",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MV",
+      "name": "Maldives",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MW",
+      "name": "Malawi",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MY",
+      "name": "Malaysia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MZ",
+      "name": "Mozambique",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NA",
+      "name": "Namibia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NC",
+      "name": "New Caledonia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NE",
+      "name": "Niger",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NF",
+      "name": "Norfolk Island",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NG",
+      "name": "Nigeria",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NI",
+      "name": "Nicaragua",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NP",
+      "name": "Nepal",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NR",
+      "name": "Nauru",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NU",
+      "name": "Niue",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NZ",
+      "name": "New Zealand",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "OM",
+      "name": "Oman",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PA",
+      "name": "Panama",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PE",
+      "name": "Peru",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PF",
+      "name": "French Polynesia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PG",
+      "name": "Papua New Guinea",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PH",
+      "name": "Philippines",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PK",
+      "name": "Pakistan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PM",
+      "name": "St. Pierre & Miquelon",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PN",
+      "name": "Pitcairn Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PS",
+      "name": "Palestinian Territories",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PY",
+      "name": "Paraguay",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "QA",
+      "name": "Qatar",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "RE",
+      "name": "Réunion",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "RS",
+      "name": "Serbia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "RU",
+      "name": "Russia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "RW",
+      "name": "Rwanda",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SB",
+      "name": "Solomon Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SC",
+      "name": "Seychelles",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SD",
+      "name": "Sudan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SH",
+      "name": "St. Helena",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SJ",
+      "name": "Svalbard & Jan Mayen",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SL",
+      "name": "Sierra Leone",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SM",
+      "name": "San Marino",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SN",
+      "name": "Senegal",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SO",
+      "name": "Somalia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SR",
+      "name": "Suriname",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SS",
+      "name": "South Sudan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ST",
+      "name": "São Tomé & Príncipe",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SV",
+      "name": "El Salvador",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SX",
+      "name": "Sint Maarten",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SZ",
+      "name": "Eswatini",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TA",
+      "name": "Tristan da Cunha",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TC",
+      "name": "Turks & Caicos Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TD",
+      "name": "Chad",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TF",
+      "name": "French Southern Territories",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TG",
+      "name": "Togo",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TH",
+      "name": "Thailand",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TJ",
+      "name": "Tajikistan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TK",
+      "name": "Tokelau",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TL",
+      "name": "Timor-Leste",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TM",
+      "name": "Turkmenistan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TN",
+      "name": "Tunisia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TO",
+      "name": "Tonga",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TR",
+      "name": "Türkiye",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TT",
+      "name": "Trinidad & Tobago",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TV",
+      "name": "Tuvalu",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TW",
+      "name": "Taiwan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TZ",
+      "name": "Tanzania",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "UG",
+      "name": "Uganda",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "UM",
+      "name": "U.S. Outlying Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "UY",
+      "name": "Uruguay",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "UZ",
+      "name": "Uzbekistan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "VA",
+      "name": "Vatican City",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "VC",
+      "name": "St. Vincent & Grenadines",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "VE",
+      "name": "Venezuela",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "VG",
+      "name": "British Virgin Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "VN",
+      "name": "Vietnam",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "VU",
+      "name": "Vanuatu",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "WF",
+      "name": "Wallis & Futuna",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "WS",
+      "name": "Samoa",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "XK",
+      "name": "Kosovo",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "YE",
+      "name": "Yemen",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "YT",
+      "name": "Mayotte",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ZM",
+      "name": "Zambia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ZW",
+      "name": "Zimbabwe",
+      "markets": [
+        "globalexpress"
+      ]
+    }
+  ],
+  "zoneCountries": [
+    {
+      "code": "AT",
+      "name": "Austria",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "zones": [
+        "General profile / Domestic"
+      ]
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "zones": [
+        "General profile / International"
+      ]
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "zones": [
+        "General profile / International"
+      ]
+    }
+  ],
+  "marketCountries": [
+    {
+      "code": "AC",
+      "name": "Ascension Island",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AD",
+      "name": "Andorra",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AF",
+      "name": "Afghanistan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AG",
+      "name": "Antigua & Barbuda",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AI",
+      "name": "Anguilla",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AL",
+      "name": "Albania",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AM",
+      "name": "Armenia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AO",
+      "name": "Angola",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AR",
+      "name": "Argentina",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AT",
+      "name": "Austria",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AU",
+      "name": "Australia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AW",
+      "name": "Aruba",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AX",
+      "name": "Åland Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "AZ",
+      "name": "Azerbaijan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BA",
+      "name": "Bosnia & Herzegovina",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BB",
+      "name": "Barbados",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BD",
+      "name": "Bangladesh",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BE",
+      "name": "Belgium",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BF",
+      "name": "Burkina Faso",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BG",
+      "name": "Bulgaria",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BH",
+      "name": "Bahrain",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BI",
+      "name": "Burundi",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BJ",
+      "name": "Benin",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BL",
+      "name": "St. Barthélemy",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BM",
+      "name": "Bermuda",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BN",
+      "name": "Brunei",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BO",
+      "name": "Bolivia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BQ",
+      "name": "Caribbean Netherlands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BR",
+      "name": "Brazil",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BS",
+      "name": "Bahamas",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BT",
+      "name": "Bhutan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BW",
+      "name": "Botswana",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BY",
+      "name": "Belarus",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "BZ",
+      "name": "Belize",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CA",
+      "name": "Canada",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CC",
+      "name": "Cocos (Keeling) Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CD",
+      "name": "Congo - Kinshasa",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CF",
+      "name": "Central African Republic",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CG",
+      "name": "Congo - Brazzaville",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CH",
+      "name": "Switzerland",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CI",
+      "name": "Côte d’Ivoire",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CK",
+      "name": "Cook Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CL",
+      "name": "Chile",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CM",
+      "name": "Cameroon",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CN",
+      "name": "China",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CR",
+      "name": "Costa Rica",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CV",
+      "name": "Cape Verde",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CW",
+      "name": "Curaçao",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CX",
+      "name": "Christmas Island",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "DJ",
+      "name": "Djibouti",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "DM",
+      "name": "Dominica",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "DO",
+      "name": "Dominican Republic",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "DZ",
+      "name": "Algeria",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "EC",
+      "name": "Ecuador",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "EG",
+      "name": "Egypt",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "EH",
+      "name": "Western Sahara",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ER",
+      "name": "Eritrea",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ES",
+      "name": "Spain",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ET",
+      "name": "Ethiopia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "FJ",
+      "name": "Fiji",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "FK",
+      "name": "Falkland Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "FO",
+      "name": "Faroe Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GA",
+      "name": "Gabon",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GB",
+      "name": "United Kingdom",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GD",
+      "name": "Grenada",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GE",
+      "name": "Georgia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GF",
+      "name": "French Guiana",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GG",
+      "name": "Guernsey",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GH",
+      "name": "Ghana",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GI",
+      "name": "Gibraltar",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GL",
+      "name": "Greenland",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GM",
+      "name": "Gambia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GN",
+      "name": "Guinea",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GP",
+      "name": "Guadeloupe",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GQ",
+      "name": "Equatorial Guinea",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GR",
+      "name": "Greece",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GS",
+      "name": "South Georgia & South Sandwich Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GT",
+      "name": "Guatemala",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GW",
+      "name": "Guinea-Bissau",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "GY",
+      "name": "Guyana",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "HK",
+      "name": "Hong Kong SAR China",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "HN",
+      "name": "Honduras",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "HT",
+      "name": "Haiti",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ID",
+      "name": "Indonesia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "IL",
+      "name": "Israel",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "IM",
+      "name": "Isle of Man",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "IN",
+      "name": "India",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "IO",
+      "name": "British Indian Ocean Territory",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "IQ",
+      "name": "Iraq",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "JE",
+      "name": "Jersey",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "JM",
+      "name": "Jamaica",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "JO",
+      "name": "Jordan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KE",
+      "name": "Kenya",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KG",
+      "name": "Kyrgyzstan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KH",
+      "name": "Cambodia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KI",
+      "name": "Kiribati",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KM",
+      "name": "Comoros",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KN",
+      "name": "St. Kitts & Nevis",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KR",
+      "name": "South Korea",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KW",
+      "name": "Kuwait",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KY",
+      "name": "Cayman Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "KZ",
+      "name": "Kazakhstan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LA",
+      "name": "Laos",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LB",
+      "name": "Lebanon",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LC",
+      "name": "St. Lucia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LI",
+      "name": "Liechtenstein",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LK",
+      "name": "Sri Lanka",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LR",
+      "name": "Liberia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LS",
+      "name": "Lesotho",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LT",
+      "name": "Lithuania",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LU",
+      "name": "Luxembourg",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "LY",
+      "name": "Libya",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MA",
+      "name": "Morocco",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MC",
+      "name": "Monaco",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MD",
+      "name": "Moldova",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ME",
+      "name": "Montenegro",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MF",
+      "name": "St. Martin",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MG",
+      "name": "Madagascar",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MK",
+      "name": "North Macedonia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ML",
+      "name": "Mali",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MM",
+      "name": "Myanmar (Burma)",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MN",
+      "name": "Mongolia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MO",
+      "name": "Macao SAR China",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MQ",
+      "name": "Martinique",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MR",
+      "name": "Mauritania",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MS",
+      "name": "Montserrat",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MT",
+      "name": "Malta",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MU",
+      "name": "Mauritius",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MV",
+      "name": "Maldives",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MW",
+      "name": "Malawi",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MY",
+      "name": "Malaysia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "MZ",
+      "name": "Mozambique",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NA",
+      "name": "Namibia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NC",
+      "name": "New Caledonia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NE",
+      "name": "Niger",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NF",
+      "name": "Norfolk Island",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NG",
+      "name": "Nigeria",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NI",
+      "name": "Nicaragua",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NP",
+      "name": "Nepal",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NR",
+      "name": "Nauru",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NU",
+      "name": "Niue",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "NZ",
+      "name": "New Zealand",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "OM",
+      "name": "Oman",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PA",
+      "name": "Panama",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PE",
+      "name": "Peru",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PF",
+      "name": "French Polynesia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PG",
+      "name": "Papua New Guinea",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PH",
+      "name": "Philippines",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PK",
+      "name": "Pakistan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PM",
+      "name": "St. Pierre & Miquelon",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PN",
+      "name": "Pitcairn Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PS",
+      "name": "Palestinian Territories",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "PY",
+      "name": "Paraguay",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "QA",
+      "name": "Qatar",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "RE",
+      "name": "Réunion",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "RS",
+      "name": "Serbia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "RU",
+      "name": "Russia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "RW",
+      "name": "Rwanda",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SB",
+      "name": "Solomon Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SC",
+      "name": "Seychelles",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SD",
+      "name": "Sudan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SH",
+      "name": "St. Helena",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SI",
+      "name": "Slovenia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SJ",
+      "name": "Svalbard & Jan Mayen",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SK",
+      "name": "Slovakia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SL",
+      "name": "Sierra Leone",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SM",
+      "name": "San Marino",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SN",
+      "name": "Senegal",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SO",
+      "name": "Somalia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SR",
+      "name": "Suriname",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SS",
+      "name": "South Sudan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ST",
+      "name": "São Tomé & Príncipe",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SV",
+      "name": "El Salvador",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SX",
+      "name": "Sint Maarten",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "SZ",
+      "name": "Eswatini",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TA",
+      "name": "Tristan da Cunha",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TC",
+      "name": "Turks & Caicos Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TD",
+      "name": "Chad",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TF",
+      "name": "French Southern Territories",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TG",
+      "name": "Togo",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TH",
+      "name": "Thailand",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TJ",
+      "name": "Tajikistan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TK",
+      "name": "Tokelau",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TL",
+      "name": "Timor-Leste",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TM",
+      "name": "Turkmenistan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TN",
+      "name": "Tunisia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TO",
+      "name": "Tonga",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TR",
+      "name": "Türkiye",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TT",
+      "name": "Trinidad & Tobago",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TV",
+      "name": "Tuvalu",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TW",
+      "name": "Taiwan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "TZ",
+      "name": "Tanzania",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "UG",
+      "name": "Uganda",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "UM",
+      "name": "U.S. Outlying Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "UY",
+      "name": "Uruguay",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "UZ",
+      "name": "Uzbekistan",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "VA",
+      "name": "Vatican City",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "VC",
+      "name": "St. Vincent & Grenadines",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "VE",
+      "name": "Venezuela",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "VG",
+      "name": "British Virgin Islands",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "VN",
+      "name": "Vietnam",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "VU",
+      "name": "Vanuatu",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "WF",
+      "name": "Wallis & Futuna",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "WS",
+      "name": "Samoa",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "XK",
+      "name": "Kosovo",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "YE",
+      "name": "Yemen",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "YT",
+      "name": "Mayotte",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ZA",
+      "name": "South Africa",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ZM",
+      "name": "Zambia",
+      "markets": [
+        "globalexpress"
+      ]
+    },
+    {
+      "code": "ZW",
+      "name": "Zimbabwe",
+      "markets": [
+        "globalexpress"
+      ]
+    }
+  ]
+}

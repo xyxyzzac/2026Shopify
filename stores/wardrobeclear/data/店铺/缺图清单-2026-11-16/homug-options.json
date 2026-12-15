@@ -1,0 +1,54 @@
+[
+ {
+  "id": "15455001379049",
+  "handle": "homug-mens-windproof-warm-tactical-cargo-pants-for-outdoors-1731640525806539670",
+  "title": "4-Packs Men's Windproof & Warm Tactical Cargo Pants for Outdoors",
+  "options": [
+   {
+    "name": "Title",
+    "values": [
+     "Default Title"
+    ]
+   }
+  ],
+  "variants": 1,
+  "sample": [
+   {
+    "title": "Default Title",
+    "availableForSale": true,
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "15455001444585",
+  "handle": "homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878",
+  "title": "4-Packs Men's Tactical Sport Pants Soft Shell Fleece Cargo Trousers",
+  "options": [
+   {
+    "name": "Title",
+    "values": [
+     "Default Title"
+    ]
+   }
+  ],
+  "variants": 1,
+  "sample": [
+   {
+    "title": "Default Title",
+    "availableForSale": true,
+    "selectedOptions": [
+     {
+      "name": "Title",
+      "value": "Default Title"
+     }
+    ]
+   }
+  ]
+ }
+]

@@ -1,0 +1,54 @@
+[
+ {
+  "url": "https://wardrobeclear.com/policies/shipping-policy",
+  "status": 200,
+  "bytes": 162648,
+  "h1": "Shipping policy",
+  "banner": "Shipping policy",
+  "mixAndMatch": 0,
+  "rawOpPageCss": 0,
+  "rawOpPageCssWholeDoc": 0,
+  "orphanBraceLines": 0,
+  "escapedStyle": 0,
+  "hdtPolicyCssLinked": true
+ },
+ {
+  "url": "https://wardrobeclear.com/policies/refund-policy",
+  "status": 200,
+  "bytes": 162359,
+  "h1": "Refund policy",
+  "banner": "Refund policy",
+  "mixAndMatch": 0,
+  "rawOpPageCss": 0,
+  "rawOpPageCssWholeDoc": 0,
+  "orphanBraceLines": 0,
+  "escapedStyle": 0,
+  "hdtPolicyCssLinked": true
+ },
+ {
+  "url": "https://wardrobeclear.com/policies/privacy-policy",
+  "status": 200,
+  "bytes": 176942,
+  "h1": "Privacy policy",
+  "banner": "Privacy policy",
+  "mixAndMatch": 0,
+  "rawOpPageCss": 0,
+  "rawOpPageCssWholeDoc": 0,
+  "orphanBraceLines": 0,
+  "escapedStyle": 0,
+  "hdtPolicyCssLinked": true
+ },
+ {
+  "url": "https://wardrobeclear.com/policies/terms-of-service",
+  "status": 200,
+  "bytes": 165703,
+  "h1": "Terms of service",
+  "banner": "Terms of service",
+  "mixAndMatch": 0,
+  "rawOpPageCss": 0,
+  "rawOpPageCssWholeDoc": 0,
+  "orphanBraceLines": 0,
+  "escapedStyle": 0,
+  "hdtPolicyCssLinked": true
+ }
+]

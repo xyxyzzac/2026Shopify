@@ -1,0 +1,689 @@
+{
+ "checkedAt": "2026-11-28T17:03:51.637Z",
+ "theme": {
+  "file": "assets/base.css",
+  "bytes": "132110",
+  "mediaRules": 61,
+  "mobile749Blocks": 1,
+  "mobileHasBody16": true,
+  "mobileHasH1": false,
+  "mobileHasBtn48": false,
+  "mobileHasInput44": false,
+  "mobileHasImgMax": false,
+  "marker": 2
+ },
+ "templates": {
+  "motor": {
+   "file": "templates/product.1to1-motor.json",
+   "bytes": "23436",
+   "blocks": [
+    {
+     "id": "custom_liquid_promoBar",
+     "type": "_custom-liquid",
+     "liquidChars": 820,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_trustRows",
+     "type": "_custom-liquid",
+     "liquidChars": 519,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_priceLine",
+     "type": "_custom-liquid",
+     "liquidChars": 2709,
+     "styleBlocks": 1,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_returnsBadge",
+     "type": "_custom-liquid",
+     "liquidChars": 259,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_bundle",
+     "type": "_custom-liquid",
+     "liquidChars": 6445,
+     "styleBlocks": 1,
+     "hasMedia": true,
+     "mediaPrefs": [
+      "@media screen and (max-width:749px)"
+     ]
+    },
+    {
+     "id": "custom_liquid_vpLabel",
+     "type": "_custom-liquid",
+     "liquidChars": 914,
+     "styleBlocks": 1,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_oil",
+     "type": "_custom-liquid",
+     "liquidChars": 6167,
+     "styleBlocks": 1,
+     "hasMedia": false,
+     "mediaPrefs": []
+    }
+   ],
+   "styleChars": 3955,
+   "mediaBlocks": 1,
+   "mediaPrefs": [
+    "@media screen and (max-width:749px)"
+   ],
+   "fixedWidthOver375OutsideMedia": [],
+   "mobileGridSingle": false
+  },
+  "curtain": {
+   "file": "templates/product.1to1-curtain.json",
+   "bytes": "8899",
+   "blocks": [
+    {
+     "id": "custom_liquid_promoBar",
+     "type": "_custom-liquid",
+     "liquidChars": 820,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_trustRows",
+     "type": "_custom-liquid",
+     "liquidChars": 519,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_priceLine",
+     "type": "_custom-liquid",
+     "liquidChars": 3005,
+     "styleBlocks": 1,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_returnsBadge",
+     "type": "_custom-liquid",
+     "liquidChars": 259,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    }
+   ],
+   "styleChars": 107,
+   "mediaBlocks": 0,
+   "mediaPrefs": [],
+   "fixedWidthOver375OutsideMedia": [],
+   "mobileGridSingle": false
+  },
+  "glow": {
+   "file": "templates/product.1to1-glow.json",
+   "bytes": "8732",
+   "blocks": [
+    {
+     "id": "custom_liquid_promoBar",
+     "type": "_custom-liquid",
+     "liquidChars": 820,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_trustRows",
+     "type": "_custom-liquid",
+     "liquidChars": 519,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_priceLine",
+     "type": "_custom-liquid",
+     "liquidChars": 2840,
+     "styleBlocks": 1,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_returnsBadge",
+     "type": "_custom-liquid",
+     "liquidChars": 259,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    }
+   ],
+   "styleChars": 107,
+   "mediaBlocks": 0,
+   "mediaPrefs": [],
+   "fixedWidthOver375OutsideMedia": [],
+   "mobileGridSingle": false
+  },
+  "xmas": {
+   "file": "templates/product.1to1-xmas.json",
+   "bytes": "8778",
+   "blocks": [
+    {
+     "id": "custom_liquid_promoBar",
+     "type": "_custom-liquid",
+     "liquidChars": 820,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_trustRows",
+     "type": "_custom-liquid",
+     "liquidChars": 519,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_priceLine",
+     "type": "_custom-liquid",
+     "liquidChars": 2884,
+     "styleBlocks": 1,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_returnsBadge",
+     "type": "_custom-liquid",
+     "liquidChars": 259,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    }
+   ],
+   "styleChars": 107,
+   "mediaBlocks": 0,
+   "mediaPrefs": [],
+   "fixedWidthOver375OutsideMedia": [],
+   "mobileGridSingle": false
+  },
+  "proj": {
+   "file": "templates/product.1to1-proj.json",
+   "bytes": "8373",
+   "blocks": [
+    {
+     "id": "custom_liquid_promoBar",
+     "type": "_custom-liquid",
+     "liquidChars": 820,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_trustRows",
+     "type": "_custom-liquid",
+     "liquidChars": 519,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_priceLine",
+     "type": "_custom-liquid",
+     "liquidChars": 2490,
+     "styleBlocks": 1,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_returnsBadge",
+     "type": "_custom-liquid",
+     "liquidChars": 259,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    }
+   ],
+   "styleChars": 107,
+   "mediaBlocks": 0,
+   "mediaPrefs": [],
+   "fixedWidthOver375OutsideMedia": [],
+   "mobileGridSingle": false
+  },
+  "balcony": {
+   "file": "templates/product.1to1.json",
+   "bytes": "8509",
+   "blocks": [
+    {
+     "id": "custom_liquid_promoBar",
+     "type": "_custom-liquid",
+     "liquidChars": 820,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_trustRows",
+     "type": "_custom-liquid",
+     "liquidChars": 519,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_priceLine",
+     "type": "_custom-liquid",
+     "liquidChars": 2623,
+     "styleBlocks": 1,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_returnsBadge",
+     "type": "_custom-liquid",
+     "liquidChars": 259,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    }
+   ],
+   "styleChars": 107,
+   "mediaBlocks": 0,
+   "mediaPrefs": [],
+   "fixedWidthOver375OutsideMedia": [],
+   "mobileGridSingle": false
+  },
+  "cam": {
+   "file": "templates/product.1to1-cam.json",
+   "bytes": "11726",
+   "blocks": [
+    {
+     "id": "custom_liquid_promoBar",
+     "type": "_custom-liquid",
+     "liquidChars": 760,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_priceLine",
+     "type": "_custom-liquid",
+     "liquidChars": 2361,
+     "styleBlocks": 1,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_trust3",
+     "type": "_custom-liquid",
+     "liquidChars": 556,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_details",
+     "type": "_custom-liquid",
+     "liquidChars": 2863,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    },
+    {
+     "id": "custom_liquid_returnsBadge",
+     "type": "_custom-liquid",
+     "liquidChars": 259,
+     "styleBlocks": 0,
+     "hasMedia": false,
+     "mediaPrefs": []
+    }
+   ],
+   "styleChars": 52,
+   "mediaBlocks": 0,
+   "mediaPrefs": [],
+   "fixedWidthOver375OutsideMedia": [],
+   "mobileGridSingle": false
+  }
+ },
+ "descriptions": {
+  "motor": {
+   "handle": "glomyx-motor-scent",
+   "updatedAt": "2026-11-28T17:00:15Z",
+   "chars": 35079,
+   "styleBlocks": 6,
+   "mediaBlocks": 13,
+   "mobilePrefs": [
+    "@media(min-width:768px) and (max-width:1050px)",
+    "@media(max-width:767px)",
+    "@media(min-width:768px) and (max-width:1050px)",
+    "@media(max-width:767px)",
+    "@media(hover:hover) and (pointer:fine)",
+    "@media(min-width:768px) and (max-width:1100px)",
+    "@media(max-width:767px)",
+    "@media(hover:hover) and (pointer:fine)",
+    "@media(max-width:767px)",
+    "@media(prefers-reduced-motion:reduce)",
+    "@media(max-width:767px)",
+    "@media(prefers-reduced-motion:reduce)",
+    "@media screen and (max-width:767px)"
+   ],
+   "fixedWidthOver375OutsideMedia": [
+    {
+     "prop": "width",
+     "px": 1400
+    },
+    {
+     "prop": "width",
+     "px": 1400
+    },
+    {
+     "prop": "width",
+     "px": 1450
+    },
+    {
+     "prop": "width",
+     "px": 700
+    },
+    {
+     "prop": "width",
+     "px": 1250
+    }
+   ],
+   "topFontSizesUnder16": [
+    13,
+    15,
+    15,
+    15,
+    13
+   ],
+   "mobileFontSizesUnder16": [
+    14,
+    15,
+    14,
+    14,
+    15,
+    14,
+    14,
+    14,
+    14,
+    12,
+    14,
+    14,
+    14,
+    12,
+    14,
+    12,
+    14,
+    12
+   ],
+   "tables": 0,
+   "iframes": 0,
+   "videos": 0,
+   "imgMaxWidthRule": 5
+  },
+  "curtain": {
+   "handle": "diy-led-pixel-curtain-lights",
+   "updatedAt": "2026-11-28T16:04:44Z",
+   "chars": 10704,
+   "styleBlocks": 1,
+   "mediaBlocks": 1,
+   "mobilePrefs": [
+    "@media screen and (max-width:767px)"
+   ],
+   "fixedWidthOver375OutsideMedia": [],
+   "topFontSizesUnder16": [],
+   "mobileFontSizesUnder16": [
+    13,
+    14
+   ],
+   "tables": 0,
+   "iframes": 0,
+   "videos": 2,
+   "imgMaxWidthRule": 0
+  },
+  "glow": {
+   "handle": "glowlume-lights",
+   "updatedAt": "2026-11-28T16:04:45Z",
+   "chars": 6808,
+   "styleBlocks": 1,
+   "mediaBlocks": 1,
+   "mobilePrefs": [
+    "@media screen and (max-width:767px)"
+   ],
+   "fixedWidthOver375OutsideMedia": [],
+   "topFontSizesUnder16": [],
+   "mobileFontSizesUnder16": [
+    13,
+    15
+   ],
+   "tables": 0,
+   "iframes": 0,
+   "videos": 3,
+   "imgMaxWidthRule": 0
+  },
+  "xmas": {
+   "handle": "christmas",
+   "updatedAt": "2026-11-28T16:04:46Z",
+   "chars": 5634,
+   "styleBlocks": 1,
+   "mediaBlocks": 1,
+   "mobilePrefs": [
+    "@media screen and (max-width:767px)"
+   ],
+   "fixedWidthOver375OutsideMedia": [],
+   "topFontSizesUnder16": [],
+   "mobileFontSizesUnder16": [
+    13
+   ],
+   "tables": 0,
+   "iframes": 0,
+   "videos": 0,
+   "imgMaxWidthRule": 0
+  },
+  "proj": {
+   "handle": "merryglow-christmas-sky-projector-220307684601",
+   "updatedAt": "2026-11-28T16:04:47Z",
+   "chars": 1533,
+   "styleBlocks": 0,
+   "mediaBlocks": 0,
+   "mobilePrefs": [],
+   "fixedWidthOver375OutsideMedia": [],
+   "topFontSizesUnder16": [],
+   "mobileFontSizesUnder16": [],
+   "tables": 0,
+   "iframes": 0,
+   "videos": 0,
+   "imgMaxWidthRule": 0
+  },
+  "balcony": {
+   "handle": "brightmas-smart-balcony-lights",
+   "updatedAt": "2026-11-28T16:54:35Z",
+   "chars": 21939,
+   "styleBlocks": 2,
+   "mediaBlocks": 3,
+   "mobilePrefs": [
+    "@media(max-width:760px)",
+    "@media(max-width:760px)",
+    "@media screen and (max-width:767px)"
+   ],
+   "fixedWidthOver375OutsideMedia": [
+    {
+     "prop": "width",
+     "px": 1500
+    },
+    {
+     "prop": "width",
+     "px": 900
+    }
+   ],
+   "topFontSizesUnder16": [
+    12,
+    12,
+    10,
+    10,
+    14,
+    12,
+    11,
+    14,
+    13,
+    11,
+    11,
+    13,
+    14,
+    14,
+    14,
+    13,
+    14,
+    13,
+    14
+   ],
+   "mobileFontSizesUnder16": [
+    14,
+    12,
+    11,
+    10,
+    14,
+    12,
+    12,
+    12,
+    12,
+    12
+   ],
+   "tables": 0,
+   "iframes": 0,
+   "videos": 0,
+   "imgMaxWidthRule": 0
+  },
+  "cam": {
+   "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+   "updatedAt": "2026-11-28T16:09:00Z",
+   "chars": 5162,
+   "styleBlocks": 1,
+   "mediaBlocks": 1,
+   "mobilePrefs": [
+    "@media screen and (max-width:749px)"
+   ],
+   "fixedWidthOver375OutsideMedia": [
+    {
+     "prop": "width",
+     "px": 980
+    }
+   ],
+   "topFontSizesUnder16": [
+    15,
+    13,
+    13,
+    12,
+    13,
+    14
+   ],
+   "mobileFontSizesUnder16": [
+    14,
+    15
+   ],
+   "tables": 0,
+   "iframes": 0,
+   "videos": 0,
+   "imgMaxWidthRule": 0
+  }
+ },
+ "issues": [
+  {
+   "where": "glomyx-motor-scent",
+   "issue": "描述里固定宽度 >375px 且不在 @media 内",
+   "detail": [
+    {
+     "prop": "width",
+     "px": 1400
+    },
+    {
+     "prop": "width",
+     "px": 1400
+    },
+    {
+     "prop": "width",
+     "px": 1450
+    },
+    {
+     "prop": "width",
+     "px": 700
+    },
+    {
+     "prop": "width",
+     "px": 1250
+    }
+   ]
+  },
+  {
+   "where": "glomyx-motor-scent",
+   "issue": "桌面层 <16px 字号（桌面允许，手机端需看 media）",
+   "detail": [
+    13,
+    15,
+    15,
+    15,
+    13
+   ]
+  },
+  {
+   "where": "brightmas-smart-balcony-lights",
+   "issue": "描述里固定宽度 >375px 且不在 @media 内",
+   "detail": [
+    {
+     "prop": "width",
+     "px": 1500
+    },
+    {
+     "prop": "width",
+     "px": 900
+    }
+   ]
+  },
+  {
+   "where": "brightmas-smart-balcony-lights",
+   "issue": "桌面层 <16px 字号（桌面允许，手机端需看 media）",
+   "detail": [
+    12,
+    12,
+    10,
+    10,
+    14,
+    12,
+    11,
+    14,
+    13,
+    11,
+    11,
+    13
+   ]
+  },
+  {
+   "where": "glomyx-4k-64mp-flip-screen-digital-camera",
+   "issue": "描述里固定宽度 >375px 且不在 @media 内",
+   "detail": [
+    {
+     "prop": "width",
+     "px": 980
+    }
+   ]
+  },
+  {
+   "where": "glomyx-4k-64mp-flip-screen-digital-camera",
+   "issue": "桌面层 <16px 字号（桌面允许，手机端需看 media）",
+   "detail": [
+    15,
+    13,
+    13,
+    12,
+    13,
+    14
+   ]
+  }
+ ]
+}

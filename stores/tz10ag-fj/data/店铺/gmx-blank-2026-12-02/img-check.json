@@ -1,0 +1,22 @@
+[
+ {
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/e20dfe4c-927b-41a5-953b-9c02be682e2e-e0509101b0e32e494e55d2497053bfb4.avif?v=1794037078&width=1254",
+  "error": "read ECONNRESET"
+ },
+ {
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/e20dfe4c-927b-41a5-953b-9c02be682e2e-e0509101b0e32e494e55d2497053bfb4.avif?v=1794037078",
+  "error": "read ECONNRESET"
+ },
+ {
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/e20dfe4c-927b-41a5-953b-9c02be682e2e-e0509101b0e32e494e55d2497053bfb4.avif?v=1794037078&width=533",
+  "error": "read ECONNRESET"
+ },
+ {
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/t/22/assets/base.css?v=1",
+  "error": "read ECONNRESET"
+ },
+ {
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/7d6f1228-18cd-46e6-8d1c-744af6fba407-411b4db249c0508bdde69bd2d5dd2d0e.avif?v=1794037078&width=1254",
+  "error": "read ECONNRESET"
+ }
+]

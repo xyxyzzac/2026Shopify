@@ -1,0 +1,28 @@
+{
+ "at": "2026-11-30T04:27:25.427Z",
+ "beforeChars": 38734,
+ "oldLiquidChars": 5580,
+ "newLiquidChars": 6632,
+ "upsert": {
+  "upsertedThemeFiles": [
+   {
+    "filename": "templates/product.json",
+    "size": "39975"
+   }
+  ],
+  "userErrors": []
+ },
+ "readback": {
+  "chars": 39806,
+  "apiSize": "39975",
+  "liquidChars": 6632,
+  "orderLen": 17,
+  "debugHits": 2,
+  "guardLine": 80,
+  "guardIfLine": 81,
+  "unlockedGuardLine": 82,
+  "noPreAddInBase": true,
+  "serverDebug": true,
+  "hasCartChange": true
+ }
+}

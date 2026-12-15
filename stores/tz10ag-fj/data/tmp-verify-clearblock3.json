@@ -1,0 +1,40 @@
+{
+ "updatedAt": "2026-11-27T21:16:15Z",
+ "len": 20265,
+ "blockLen": 2278,
+ "img": 1,
+ "pill": 1,
+ "cards": 4,
+ "titles": {
+  "stock": 1,
+  "storage": 1,
+  "value": 1
+ },
+ "nums": {
+  "n01": 1,
+  "n02": 1,
+  "n03": 1
+ },
+ "svg": 3,
+ "oldBar": 2,
+ "cssRules": [
+  ".fb-clear{display:block;margin-top:40px;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);width:auto;border:0;border-radius:0;overflow:visible;background:transparent}",
+  ".fb-clear-media{position:relative;width:100%;overflow:hidden;background:#080b09}",
+  ".fb-clear-media img{width:100%;height:auto;aspect-ratio:2.35/1;object-fit:cover;object-position:center;display:block}",
+  ".fb-clear-pill{position:absolute;right:24px;bottom:20px;display:inline-block;background:#1f9d5c;color:#fff;font-size:14px;font-weight:700;line-height:1;letter-spacing:.01em;border-radius:999px;padding:10px 22px;box-shadow:0 4px 14px rgba(0,0,0,.18)}",
+  ".fb-clear-cards{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:0 0 24px 24px;overflow:hidden}",
+  ".fb-clear-card{padding:28px;border-left:1px solid #ece7e2}",
+  ".fb-clear-card:first-child{border-left:0}",
+  ".fb-clear-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}",
+  ".fb-clear-head svg{width:40px;height:40px;color:#1f9d5c;flex:none}",
+  ".fb-clear-num{color:#1f9d5c;font-size:20px;font-weight:800;letter-spacing:.04em}",
+  ".fb-clear-card h3{margin:0 0 12px;font-size:22px;font-weight:800;letter-spacing:-.4px;color:#141414}",
+  ".fb-clear-card p{margin:0;font-size:14px;line-height:1.65;color:#6f6f6f}",
+  ".fb-clear-media img{aspect-ratio:16/10}",
+  ".fb-clear-cards{grid-template-columns:1fr}",
+  ".fb-clear-card{border-left:0;border-top:1px solid #ece7e2}",
+  ".fb-clear-card:first-child{border-top:0}",
+  ".fb-clear-pill{right:14px;bottom:12px;padding:8px 16px;font-size:12px}"
+ ],
+ "blockHead": "class=\"fb-clear\">\n<div class=\"fb-clear-media\">\n<img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/warehouse-glomyx-a-2048.jpg?v=1795813637\" alt=\"Glomyx warehouse clearance\" width=\"2048\" height=\"2048\" loading=\"eager\" fetchpriority=\"high\">\n<span class=\"fb-clear-pill\">Limited Quantity</span>\n</div>\n<div class=\"fb-clear-cards\">\n<div class=\"fb-clear-card\">\n<div class=\"fb-clear-head\">\n<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z\"></path><path d=\"m3.3 7 8.7 5 8.7-5\"></path><path d=\"M12 22V12\"></path></svg><span class=\"fb-clear-num\">01</span>\n</div>\n<h3>Stock Overload</h3>\n<p>This batch is brand new in original packaging. Due to product line adjustments, it is now available at clearance rates.</p>\n</div>\n<div class=\"fb-clear-card\">\n<div class=\"fb-clear-head\">\n<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z\"></path><path d=\"m3.3 7 8.7 5 8.7-5\"></path><path d=\"M12 22V12\"></path></svg><span class=\"fb-clear-num\">02</span>\n</div>\n<h3>"
+}

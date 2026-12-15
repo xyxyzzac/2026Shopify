@@ -1,0 +1,313 @@
+{
+ "docH": 12177,
+ "sections": [
+  {
+   "id": "shopify-section-sections--28031612682328__top_bar_localization",
+   "cls": "shopify-section shopify-section-group-header-group hdt-section-group hdt-top-bar",
+   "top": 0,
+   "bottom": 0,
+   "h": 0,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-sections--28031612682328__announcement_bar_eyVba7",
+   "cls": "shopify-section shopify-section-group-header-group hdt-section-group hdt-announc",
+   "top": 0,
+   "bottom": 45,
+   "h": 45,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-sections--28031612682328__header",
+   "cls": "shopify-section shopify-section-group-header-group hdt-section-group hdt-section",
+   "top": 45,
+   "bottom": 145,
+   "h": 100,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-template--28031620481112__main-product",
+   "cls": "shopify-section hdt-section hdt-section--feature-product",
+   "top": 145,
+   "bottom": 1320,
+   "h": 1175,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-template--28031620481112__balcony-hero",
+   "cls": "shopify-section hdt-section",
+   "top": 1320,
+   "bottom": 2507,
+   "h": 1188,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-template--28031620481112__balcony-smart",
+   "cls": "shopify-section hdt-section",
+   "top": 2507,
+   "bottom": 3710,
+   "h": 1203,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-template--28031620481112__balcony-moment",
+   "cls": "shopify-section hdt-section",
+   "top": 3710,
+   "bottom": 4886,
+   "h": 1176,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-template--28031620481112__balcony-steps",
+   "cls": "shopify-section hdt-section",
+   "top": 4886,
+   "bottom": 5273,
+   "h": 388,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-template--28031620481112__balcony-action",
+   "cls": "shopify-section hdt-section",
+   "top": 5273,
+   "bottom": 6133,
+   "h": 859,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-template--28031620481112__balcony-control",
+   "cls": "shopify-section hdt-section",
+   "top": 6133,
+   "bottom": 6534,
+   "h": 401,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-template--28031620481112__balcony-wonder",
+   "cls": "shopify-section hdt-section",
+   "top": 6534,
+   "bottom": 6991,
+   "h": 457,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-template--28031620481112__balcony-moments",
+   "cls": "shopify-section hdt-section",
+   "top": 6991,
+   "bottom": 7221,
+   "h": 230,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-template--28031620481112__balcony-why",
+   "cls": "shopify-section hdt-section",
+   "top": 7221,
+   "bottom": 7923,
+   "h": 702,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-template--28031620481112__balcony-reviews",
+   "cls": "shopify-section hdt-section",
+   "top": 7923,
+   "bottom": 8560,
+   "h": 637,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-template--28031620481112__balcony-cta",
+   "cls": "shopify-section hdt-section",
+   "top": 8560,
+   "bottom": 8990,
+   "h": 430,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-template--28031620481112__balcony-keep",
+   "cls": "shopify-section hdt-section",
+   "top": 8990,
+   "bottom": 11630,
+   "h": 2640,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-sections--28031612452952__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43",
+   "cls": "shopify-section shopify-section-group-footer-group hdt-section-group hdt-footer-",
+   "top": 11630,
+   "bottom": 12077,
+   "h": 447,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-sections--28031614746712__cart-drawer",
+   "cls": "shopify-section shopify-section-group-system-group hdt-section-group hdt-section",
+   "top": 12077,
+   "bottom": 12077,
+   "h": 0,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-sections--28031614746712__newsletter-popup",
+   "cls": "shopify-section shopify-section-group-system-group hdt-section-group hdt-section",
+   "top": 12077,
+   "bottom": 12077,
+   "h": 0,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-sections--28031614746712__toolbar-mobile",
+   "cls": "shopify-section shopify-section-group-system-group hdt-section-group hdt-section",
+   "top": 12077,
+   "bottom": 12077,
+   "h": 0,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  },
+  {
+   "id": "shopify-section-popover-currencies",
+   "cls": "shopify-section",
+   "top": 12077,
+   "bottom": 12077,
+   "h": 0,
+   "mt": "0px",
+   "pt": "0px",
+   "pb": "0px"
+  }
+ ],
+ "mainKids": [
+  {
+   "tag": "DIV",
+   "id": "shopify-section-template--28031620481112__main-product",
+   "cls": "shopify-section hdt-section hdt-section--feature-product",
+   "h": 1175
+  },
+  {
+   "tag": "SECTION",
+   "id": "shopify-section-template--28031620481112__balcony-hero",
+   "cls": "shopify-section hdt-section",
+   "h": 1188
+  },
+  {
+   "tag": "SECTION",
+   "id": "shopify-section-template--28031620481112__balcony-smart",
+   "cls": "shopify-section hdt-section",
+   "h": 1203
+  },
+  {
+   "tag": "SECTION",
+   "id": "shopify-section-template--28031620481112__balcony-moment",
+   "cls": "shopify-section hdt-section",
+   "h": 1176
+  },
+  {
+   "tag": "SECTION",
+   "id": "shopify-section-template--28031620481112__balcony-steps",
+   "cls": "shopify-section hdt-section",
+   "h": 388
+  },
+  {
+   "tag": "SECTION",
+   "id": "shopify-section-template--28031620481112__balcony-action",
+   "cls": "shopify-section hdt-section",
+   "h": 859
+  },
+  {
+   "tag": "SECTION",
+   "id": "shopify-section-template--28031620481112__balcony-control",
+   "cls": "shopify-section hdt-section",
+   "h": 401
+  },
+  {
+   "tag": "SECTION",
+   "id": "shopify-section-template--28031620481112__balcony-wonder",
+   "cls": "shopify-section hdt-section",
+   "h": 457
+  },
+  {
+   "tag": "SECTION",
+   "id": "shopify-section-template--28031620481112__balcony-moments",
+   "cls": "shopify-section hdt-section",
+   "h": 230
+  },
+  {
+   "tag": "SECTION",
+   "id": "shopify-section-template--28031620481112__balcony-why",
+   "cls": "shopify-section hdt-section",
+   "h": 702
+  },
+  {
+   "tag": "SECTION",
+   "id": "shopify-section-template--28031620481112__balcony-reviews",
+   "cls": "shopify-section hdt-section",
+   "h": 637
+  },
+  {
+   "tag": "SECTION",
+   "id": "shopify-section-template--28031620481112__balcony-cta",
+   "cls": "shopify-section hdt-section",
+   "h": 430
+  },
+  {
+   "tag": "SECTION",
+   "id": "shopify-section-template--28031620481112__balcony-keep",
+   "cls": "shopify-section hdt-section",
+   "h": 2640
+  },
+  {
+   "tag": "P",
+   "id": "",
+   "cls": "",
+   "h": 0
+  },
+  {
+   "tag": "STYLE",
+   "id": "",
+   "cls": "",
+   "h": 0
+  },
+  {
+   "tag": "STYLE",
+   "id": "",
+   "cls": "",
+   "h": 0
+  }
+ ]
+}

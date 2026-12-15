@@ -1,0 +1,48 @@
+{
+  "translatableTypes": [
+    "ARTICLE",
+    "ARTICLE_IMAGE",
+    "BLOG",
+    "COLLECTION",
+    "COLLECTION_IMAGE",
+    "DELIVERY_METHOD_DEFINITION",
+    "EMAIL_TEMPLATE",
+    "FILTER",
+    "LINK",
+    "MEDIA_IMAGE",
+    "MENU",
+    "METAOBJECT",
+    "ONLINE_STORE_THEME",
+    "ONLINE_STORE_THEME_APP_EMBED",
+    "ONLINE_STORE_THEME_JSON_TEMPLATE",
+    "ONLINE_STORE_THEME_LOCALE_CONTENT",
+    "ONLINE_STORE_THEME_SECTION_GROUP",
+    "ONLINE_STORE_THEME_SETTINGS_CATEGORY",
+    "ONLINE_STORE_THEME_SETTINGS_DATA_SECTIONS",
+    "PACKING_SLIP_TEMPLATE",
+    "PAGE",
+    "PAYMENT_GATEWAY",
+    "PRODUCT",
+    "PRODUCT_OPTION",
+    "PRODUCT_OPTION_VALUE",
+    "SELLING_PLAN",
+    "SELLING_PLAN_GROUP",
+    "SHOP",
+    "SHOP_POLICY"
+  ],
+  "ONLINE_STORE_THEME": [
+    "gid://shopify/OnlineStoreTheme/190093623529"
+  ],
+  "ONLINE_STORE_THEME_LOCALE_CONTENT": [
+    "gid://shopify/OnlineStoreThemeLocaleContent/190093623529"
+  ],
+  "copyJsonTemplate": {
+    "resources": 0,
+    "strings": 0,
+    "sampleKeys": []
+  },
+  "headerGroup": {
+    "size": 6102,
+    "updated_at": "2026-11-15T07:05:06+08:00"
+  }
+}

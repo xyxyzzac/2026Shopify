@@ -1,0 +1,79 @@
+{
+ "result": {
+  "themeUpdate": {
+   "theme": {
+    "id": "gid://shopify/OnlineStoreTheme/189061365848",
+    "name": "回滚版-pdp-1to1-2026-11-28",
+    "role": "UNPUBLISHED"
+   },
+   "userErrors": []
+  }
+ },
+ "themes": [
+  {
+   "id": "gid://shopify/OnlineStoreTheme/188078620760",
+   "name": "Horizon",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/188122333272",
+   "name": "c012ad631a8e543ebd09c24a47c861eb",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/188211855448",
+   "name": "ZZ-作废-c012ad631a8e543ebd09c24a47c861eb 的副本-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/188255174744",
+   "name": "ZZ-作废-glomyx-staging-2026-11-10-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/188964012120",
+   "name": "ZZ-作废-ship-timing-2026-11-25-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189060284504",
+   "name": "ZZ-作废-Copy of ship-timing-2026-11-25-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189060415576",
+   "name": "ZZ-作废-Copy of ship-timing-2026-11-25-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189061070936",
+   "name": "ZZ-作废-promo-bar-2026-11-28-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189061136472",
+   "name": "ZZ-作废-pdp-1to1-2026-11-28-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189061333080",
+   "name": "ZZ-作废-Copy of pdp-1to1-2026-11-28-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189061365848",
+   "name": "回滚版-pdp-1to1-2026-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189061595224",
+   "name": "ZZ-作废-pdp-1to1-v2-2026-11-28-11-28",
+   "role": "UNPUBLISHED"
+  },
+  {
+   "id": "gid://shopify/OnlineStoreTheme/189062381656",
+   "name": "pdp-1to1-v3-2026-11-28",
+   "role": "MAIN"
+  }
+ ]
+}

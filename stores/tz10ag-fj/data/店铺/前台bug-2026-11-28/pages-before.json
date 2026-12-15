@@ -1,0 +1,50 @@
+[
+  {
+    "id": 167995179096,
+    "handle": "about-us",
+    "title": "ABOUT US",
+    "updated_at": "2026-11-10T00:36:33-08:00"
+  },
+  {
+    "id": 167995277400,
+    "handle": "contact-us",
+    "title": "CONTACT US",
+    "updated_at": "2026-11-11T11:57:21-08:00"
+  },
+  {
+    "id": 168213053528,
+    "handle": "intellectual-property-rights",
+    "title": "Intellectual Property Rights",
+    "updated_at": "2026-11-11T11:58:45-08:00"
+  },
+  {
+    "id": 167995408472,
+    "handle": "privacy-policy",
+    "title": "Privacy Policy",
+    "updated_at": "2026-11-11T11:58:53-08:00"
+  },
+  {
+    "id": 167995441240,
+    "handle": "return-policy",
+    "title": "Return Policy",
+    "updated_at": "2026-11-11T11:58:45-08:00"
+  },
+  {
+    "id": 167995703384,
+    "handle": "shipping-delivery",
+    "title": "SHIPPING & DELIVERY",
+    "updated_at": "2026-11-25T08:10:57-08:00"
+  },
+  {
+    "id": 168211415128,
+    "handle": "terms-of-service",
+    "title": "Terms of Service",
+    "updated_at": "2026-11-11T11:58:44-08:00"
+  },
+  {
+    "id": 167941210200,
+    "handle": "data-sharing-opt-out",
+    "title": "Your Privacy Choices",
+    "updated_at": "2026-11-12T07:26:42-08:00"
+  }
+]

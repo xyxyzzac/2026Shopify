@@ -1,0 +1,65 @@
+{
+  "measuredAt": "2026-11-14T19:47:32.018Z",
+  "products": {
+    "P1": {
+      "handle": "corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits",
+      "variantsCount": 205,
+      "got": 205,
+      "hasNextPage": false,
+      "priceDist": {
+        "19.99": 60,
+        "14.99": 105,
+        "9.90": 40
+      },
+      "compareAtDist": {
+        "0.00": 205
+      },
+      "availableForSale": 205,
+      "targetVariant": {
+        "id": "gid://shopify/ProductVariant/67879858176233",
+        "title": "Brown / S",
+        "price": "9.90",
+        "compareAtPrice": "0.00",
+        "availableForSale": true,
+        "selectedOptions": [
+          {
+            "name": "Color:",
+            "value": "Brown"
+          },
+          {
+            "name": "Size:",
+            "value": "S"
+          }
+        ]
+      }
+    },
+    "P2": {
+      "handle": "men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1",
+      "variantsCount": 132,
+      "got": 132,
+      "hasNextPage": false,
+      "priceDist": {
+        "19.99": 132
+      },
+      "compareAtDist": {
+        "0.00": 132
+      },
+      "availableForSale": 132,
+      "targetVariant": null
+    },
+    "P3": {
+      "handle": "5-packoversized-unisex-vintage-heavyweight-cotton-t-shirts-2196492748344",
+      "variantsCount": 55,
+      "got": 55,
+      "hasNextPage": false,
+      "priceDist": {
+        "19.99": 55
+      },
+      "compareAtDist": {
+        "45.99": 55
+      },
+      "availableForSale": 55,
+      "targetVariant": null
+    }
+  }
+}

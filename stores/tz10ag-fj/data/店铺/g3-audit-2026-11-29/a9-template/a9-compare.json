@@ -1,0 +1,40 @@
+{
+  "oldFile": "stores/tz10ag-fj/data/店铺/g3-audit-2026-11-29/a9-raw/templates__page.json",
+  "oldBytes": 711,
+  "newFile": "stores\\tz10ag-fj\\data\\店铺\\g3-audit-2026-11-29\\a9-template\\page.about-us-hero.json",
+  "newBytes": 2184,
+  "oldOrder": [
+    "heading",
+    "main"
+  ],
+  "newOrder": [
+    "hero_about",
+    "heading",
+    "main"
+  ],
+  "oldSections": [
+    {
+      "id": "heading",
+      "type": "main-heading"
+    },
+    {
+      "id": "main",
+      "type": "main-page"
+    }
+  ],
+  "newSections": [
+    {
+      "id": "hero_about",
+      "type": "hero-image"
+    },
+    {
+      "id": "heading",
+      "type": "main-heading"
+    },
+    {
+      "id": "main",
+      "type": "main-page"
+    }
+  ],
+  "restIdentical": true
+}

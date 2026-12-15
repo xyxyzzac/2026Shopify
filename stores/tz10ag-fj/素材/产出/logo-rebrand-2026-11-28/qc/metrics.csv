@@ -1,0 +1,11 @@
+﻿file,size,bytes,qc200_w,qc200_h,quiet_patch_std,quiet_patch_max_adjacent_jump,quiet_patch_xy
+D01_motor-desc01-f1.png,1024x1024,1333611,1598,1146,1.84,7,"528,384"
+D02_motor-desc02-gt3.png,1024x1024,1403991,1392,1148,2.23,4,"216,96"
+D04_motor-desc04-gt3.png,1024x1024,1427968,1514,1188,0.99,3,"456,48"
+D06_motor-desc06-raptor.png,1024x1024,1548538,1598,1148,1.65,4,"360,264"
+D09_motor-desc09-hellcat.png,1254x1254,2490775,1856,1356,0.8,3,"264,624"
+D03_motor-desc03-f1-neutral,1254x1254,2154304,1404,652,1.47,3,"168,672"
+C03_camera-whitecard.png,1254x1254,1022722,1856,602,0.45,2,"336,336"
+B_camera-darkcard-glomyx.png,1536x1024,1335656,2336,942,0.31,1,"216,840"
+G01_motor-gallery-1-card.png,1536x1024,1060666,2674,408,0.4,1,"1272,360"
+G02_motor-gallery-2-card.png,1536x1024,1151041,2674,408,0.27,1,"1440,144"

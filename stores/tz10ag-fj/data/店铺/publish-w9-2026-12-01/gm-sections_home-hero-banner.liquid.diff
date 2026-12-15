@@ -1,0 +1,26 @@
+--- MAIN
++++ COPY
+@@ -44,7 +44,7 @@
+     font-weight: 700; font-variant-numeric: tabular-nums; color: #fff;
+   }
+   #shopify-section-{{ section.id }} .gmx-hero__cd-lbl {
+-    display: block; margin-top: 2px; font-size: 8px; letter-spacing: .1em;
++    display: block; margin-top: 2px; font-size: 12px; letter-spacing: .1em;
+     text-transform: uppercase; color: rgba(255,255,255,.72);
+   }
+   #shopify-section-{{ section.id }} .gmx-hero__cd-sep {
+@@ -68,11 +68,11 @@
+     #shopify-section-{{ section.id }} .gmx-hero__title { font-size: clamp(19px, 5.4vw, 26px); margin-bottom: .22em; }
+     #shopify-section-{{ section.id }} .gmx-hero__sub { font-size: clamp(10px, 2.9vw, 13px); line-height: 1.28; }
+     #shopify-section-{{ section.id }} .gmx-hero__cd { justify-content: center; margin-top: .6em; gap: 4px; }
+-    #shopify-section-{{ section.id }} .gmx-hero__cd-item { min-width: 32px; }
++    #shopify-section-{{ section.id }} .gmx-hero__cd-item { min-width: 40px; }
+     #shopify-section-{{ section.id }} .gmx-hero__cd-num { font-size: clamp(14px, 4.2vw, 18px); }
+-    #shopify-section-{{ section.id }} .gmx-hero__cd-lbl { font-size: 12px; letter-spacing: .06em; }
++    #shopify-section-{{ section.id }} .gmx-hero__cd-lbl { font-size: 11px; letter-spacing: .02em; }
+     #shopify-section-{{ section.id }} .gmx-hero__cd-sep { font-size: clamp(14px, 4.2vw, 18px); }
+-    #shopify-section-{{ section.id }} .gmx-hero__pill { margin-top: 9px; padding: 4px 10px; font-size: 12px; }
++    #shopify-section-{{ section.id }} .gmx-hero__pill { margin-top: 9px; padding: 4px 10px; font-size: 10px; }
+   }
+ </style>
+ 

@@ -1,0 +1,24 @@
+{
+ "docH": 14045,
+ "imgTotal": 27,
+ "broken": 7,
+ "brokenList": [
+  "/4947/1064/files/brightmas-balcony-cozy-v3.png?v=1794037084&width=1024",
+  "atGPT-Image-Sep-23-2026-11-44-42-PM-1254x.webp?v=1794037083&width=1254",
+  "les/b2-brightmas-smart-balcony-lights-pos3.png?v=1795721580&width=1536",
+  "les/b2-brightmas-smart-balcony-lights-pos4.png?v=1795721595&width=1254",
+  "/files/1/0866/4947/1064/files/warehouse-glomyx-a-2048.jpg?v=1795813637",
+  "n.shopify.com/s/files/1/0866/4947/1064/files/emma-720.jpg?v=1795805421",
+  ".shopify.com/s/files/1/0866/4947/1064/files/lucas-720.jpg?v=1795805423"
+ ],
+ "gaps": [
+  {
+   "y": 0,
+   "h": 145
+  }
+ ],
+ "gapTotal": 145,
+ "rewritten": 36,
+ "blocked": 29,
+ "errors": []
+}

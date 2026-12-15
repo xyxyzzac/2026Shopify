@@ -1,0 +1,84 @@
+{
+ "generatedAt": "2026-11-29T16:45:05.466Z",
+ "mode": "dry",
+ "file": "templates/product.1to1-cam.json",
+ "slots": [
+  {
+   "hash": "bc450f5166734ebeb036b71fa70b2abb",
+   "cdn": "cdn.shopify.com/s/files/1/0866/4947/1064/files/bc450f5166734ebeb036b71fa70b2abb.png?v=1795970637",
+   "size": "1632x1224"
+  },
+  {
+   "hash": "b1ce699777e44312931ec8581e3bbfc8",
+   "cdn": "cdn.shopify.com/s/files/1/0866/4947/1064/files/b1ce699777e44312931ec8581e3bbfc8.png?v=1795970633",
+   "size": "800x533"
+  },
+  {
+   "hash": "1131ddb49be741fcab0da986efc4bf99",
+   "cdn": "cdn.shopify.com/s/files/1/0866/4947/1064/files/1131ddb49be741fcab0da986efc4bf99.png?v=1795970624",
+   "size": "800x1067"
+  },
+  {
+   "hash": "1618d35f55d54ef18c156fe1b34c3470",
+   "cdn": "cdn.shopify.com/s/files/1/0866/4947/1064/files/1618d35f55d54ef18c156fe1b34c3470.png?v=1795970627",
+   "size": "800x600"
+  },
+  {
+   "hash": "d75777e69e8545aba3cdc73c6ffe4fdf",
+   "cdn": "cdn.shopify.com/s/files/1/0866/4947/1064/files/d75777e69e8545aba3cdc73c6ffe4fdf.png?v=1795970640",
+   "size": "1224x1632"
+  },
+  {
+   "hash": "f36f4b6aebec43379965981837633622",
+   "cdn": "cdn.shopify.com/s/files/1/0866/4947/1064/files/f36f4b6aebec43379965981837633622.png?v=1795970643",
+   "size": "1224x1632"
+  },
+  {
+   "hash": "27642ec95b7e456592f388b757c51533",
+   "cdn": "cdn.shopify.com/s/files/1/0866/4947/1064/files/27642ec95b7e456592f388b757c51533.png?v=1795970630",
+   "size": "1224x1632"
+  }
+ ],
+ "before": {
+  "apiSize": "39399",
+  "rawChars": 39383,
+  "sha1_16": "4846cc2358abbb17",
+  "liquidChars": 19474,
+  "checks": {
+   "cards": 12,
+   "imgs": 7,
+   "cdnImgs": 0,
+   "placeholders": 7,
+   "dataSrc": 7,
+   "writeAReview": 1,
+   "mailto": 1,
+   "header12": 1,
+   "disabledTrue": 0
+  }
+ },
+ "after": {
+  "rawChars": 40586,
+  "delta": 1203,
+  "sha1_16": "0d3156677f518190",
+  "liquidChars": 20585,
+  "checks": {
+   "cards": 12,
+   "imgs": 7,
+   "cdnImgs": 14,
+   "placeholders": 0,
+   "dataSrc": 0,
+   "writeAReview": 0,
+   "mailto": 0,
+   "header12": 1,
+   "disabledTrue": 0
+  }
+ },
+ "parsedOk": true,
+ "disabledAfter": false,
+ "sectionOrderAfter": [
+  "main-product",
+  "desc",
+  "sidebar",
+  "gmx-reviews"
+ ]
+}

@@ -1,0 +1,105 @@
+{
+  "at": "2026-11-30T17:18:45.717Z",
+  "stores": {
+    "wc": {
+      "homeUrl": "https://wardrobeclear.com/?cb=w20live1796059125718",
+      "status": 200,
+      "htmlBytes": 231942,
+      "theme": {
+        "name": "wc-fontsize-fix-2026-11-30",
+        "id": 190849974505,
+        "schema_name": "Ecomus",
+        "schema_version": "2.0.1",
+        "theme_store_id": null,
+        "role": "main"
+      },
+      "checks": {
+        "liveThemeIsNewMain": true,
+        "dataThemeInstanceId": true,
+        "baseCssTableFix": true,
+        "baseCssTapFix": true,
+        "baseCssH1Fix": true,
+        "themeCssFooterFix": true,
+        "themeCssMobileQuery": true,
+        "previewReturnsLive": true,
+        "previewSameHtmlBytes": true
+      },
+      "css": {
+        "themeCss": "https://wardrobeclear.com/cdn/shop/t/19/assets/theme.css?v=45894127023486422671796035751",
+        "baseCss": "https://wardrobeclear.com/cdn/shop/t/19/assets/base.css?v=64177828237286893791796058955"
+      },
+      "baseCss": {
+        "status": 200,
+        "bytes": 84499,
+        "compressed": false
+      },
+      "themeCss": {
+        "status": 200,
+        "bytes": 113823,
+        "compressed": false,
+        "footerRule": ".hdt-footer-copyright .hdt-coppy-right>span{font-size:12px!important;white-space:normal!important;line-height:1.5!important}"
+      },
+      "preview": {
+        "url": "https://wardrobeclear.com/?preview_theme_id=190849974505",
+        "status": 200,
+        "theme": {
+          "name": "wc-fontsize-fix-2026-11-30",
+          "id": 190849974505,
+          "schema_name": "Ecomus",
+          "schema_version": "2.0.1",
+          "theme_store_id": null,
+          "role": "main"
+        }
+      },
+      "pass": true
+    },
+    "gm": {
+      "homeUrl": "https://glomyx.com/?cb=w20live1796059127846",
+      "status": 200,
+      "htmlBytes": 207107,
+      "theme": {
+        "name": "gmx-fontsize-fix-2026-11-30",
+        "id": 189172285528,
+        "schema_name": "Ecomus",
+        "schema_version": "2.0.1",
+        "theme_store_id": null,
+        "role": "main"
+      },
+      "checks": {
+        "liveThemeIsNewMain": true,
+        "dataThemeInstanceId": true,
+        "baseCssTableFix": true,
+        "baseCssTapFix": true,
+        "heroDesktop12": true,
+        "heroMobile12": true,
+        "heroPill12": true,
+        "heroMin40": true,
+        "previewReturnsLive": true,
+        "previewSameHtmlBytes": true
+      },
+      "css": {
+        "themeCss": "https://glomyx.com/cdn/shop/t/22/assets/theme.css?v=147118471888383408561796036901",
+        "baseCss": "https://glomyx.com/cdn/shop/t/22/assets/base.css?v=10921371995919927721796058960"
+      },
+      "baseCss": {
+        "status": 200,
+        "bytes": 85177,
+        "compressed": false
+      },
+      "preview": {
+        "url": "https://glomyx.com/?preview_theme_id=189172285528",
+        "status": 200,
+        "theme": {
+          "name": "gmx-fontsize-fix-2026-11-30",
+          "id": 189172285528,
+          "schema_name": "Ecomus",
+          "schema_version": "2.0.1",
+          "theme_store_id": null,
+          "role": "main"
+        }
+      },
+      "pass": true
+    }
+  },
+  "pass": true
+}

@@ -1,0 +1,12 @@
+﻿const fs=require('fs');
+const T=JSON.parse(fs.readFileSync('.tools/secrets/store-token-glomyx.json','utf8'));const G=T.access_token;
+const q=`query{ a:productByHandle(handle:"glomyx-motor-scent"){descriptionHtml} b:productByHandle(handle:"brightmas-smart-balcony-lights"){descriptionHtml} }`;
+(async()=>{const r=await fetch('https://tz10ag-fj.myshopify.com/admin/api/2025-07/graphql.json',{method:'POST',headers:{'Content-Type':'application/json','X-Shopify-Access-Token':G},body:JSON.stringify({query:q})});const j=await r.json();
+const m=j.data.a.descriptionHtml, b=j.data.b.descriptionHtml;
+const idxAll=(s,re)=>[...s.matchAll(re)].map(x=>x.index);
+const m16=idxAll(m,/font-size:\s*16px/gi), m14=idxAll(m,/font-size:\s*14px/gi);
+console.log('motor len='+m.length,'16px='+m16.length,'14px='+m14.length,'last16='+Math.max(...m16),'last14='+Math.max(...m14),'ok='+(Math.max(...m16)>Math.max(...m14)));
+console.log('motor 749='+(m.match(/max-width:\s*749px/g)||[]).length,'767='+(m.match(/max-width:\s*767px/g)||[]).length);
+const b22=idxAll(b,/repeat\(3,\s*1fr\)/g), b1=idxAll(b,/grid-template-columns:\s*1fr/g);
+console.log('balcony len='+b.length,'749='+(b.match(/max-width:\s*749px/g)||[]).length,'repeat3='+b22.length,'1fr='+b1.length,'lastRepeat3='+(b22.length?Math.max(...b22):-1),'last1fr='+(b1.length?Math.max(...b1):-1));
+})();

@@ -1,0 +1,30 @@
+<style>[data-type="_product-price"]{display:none!important}.gmx-price,.gmx-now,.gmx-now *{color:#141414!important}</style>
+{%- liquid
+  assign v = product.selected_or_first_available_variant
+-%}
+<div class="gmx-price" style="display:flex;align-items:baseline;gap:12px;margin:8px 0 16px;white-space:nowrap">
+  <span class="gmx-now" style="font-size:26px;font-weight:700;letter-spacing:-.2px;color:#141414">{{ v.price | money }}</span>
+  <span class="gmx-was" style="font-size:18px;color:#9a9a9a;text-decoration:line-through{% unless v.compare_at_price > v.price %};display:none{% endunless %}">{% if v.compare_at_price > v.price %}{{ v.compare_at_price | money }}{% endif %}</span>
+</div>
+<div class="gmx-freeship" style="font-size:13px;color:#1a1a1a;margin:0 0 14px">Free shipping &mdash; this order qualifies</div>
+<script>
+(function(){
+  var H = {{ product.handle | json }};
+  function f(c){ return '\u20ac' + (c/100).toFixed(2).replace('.',',') ; }
+  fetch('/products/' + H + '.js').then(function(r){ return r.json(); }).then(function(p){
+    function upd(){
+      var vid = new URLSearchParams(location.search).get('variant');
+      var cur = p.variants.filter(function(x){ return String(x.id) === String(vid); })[0] || p.variants[0];
+      var n = document.querySelector('.gmx-now'), w = document.querySelector('.gmx-was');
+      if(!n || !w || !cur) return;
+      n.textContent = f(cur.price);
+      if(cur.compare_at_price && cur.compare_at_price > cur.price){ w.textContent = f(cur.compare_at_price); w.style.display = ''; }
+      else { w.style.display = 'none'; }
+    }
+    upd();
+    document.addEventListener('change', upd, true);
+    document.addEventListener('click', function(){ setTimeout(upd, 400); }, true);
+    setInterval(upd, 900);
+  }).catch(function(){});
+})();
+</script>

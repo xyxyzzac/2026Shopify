@@ -1,0 +1,17 @@
+{
+ "status": 200,
+ "bytes": 83907,
+ "head": "*,:after,:before{box-sizing:border-box;border-width:0;border-style:solid;border-color:rgb(var(--color-base-text) / .12)}html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;sc",
+ "tail": "w{font-size:26px!important;line-height:1.2!important}.gmx-price .gmx-was{font-size:16px!important;line-height:1.2!important}.hdt-btn,.hdt-product-form__submit,.hdt-sticky-atc__submit,button[type=submit],.shopify-payment-button__button{min-height:48px!important;font-size:16px!important}select,.hdt-select,input[type=text],input[type=email],input[type=number],input[type=tel],textarea{min-height:44px!important;font-size:16px!important}.rte img,.rte video,.rte iframe,#motor-reviews img,#hlj-trust-reviews img,#motor-scent-faq img,.gmx-setup img,.gmx-price img{max-width:100%!important;height:auto!important}}\n/*# sourceMappingURL=/cdn/shop/t/18/assets/base.css.map?v=34126424514730781071795880109 */\n",
+ "checks": {
+  "body{font-size:16px": true,
+  "line-height:1.65": true,
+  "h1 .hdt-product__title 26px": true,
+  "padding 16px on .hdt-px-15": true,
+  "min-height:48px": true,
+  "min-height:44px": true,
+  "gmx-now 26px": true,
+  "gmx-was 16px": true,
+  "max-width:749px": 1
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "checkedAt": "2026-11-29T17:15:43.995Z",
+ "hdtPolicyCss": {
+  "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/t/18/assets/hdt-policy.css?v=134717557387061117031795972496",
+  "href": "//cdn.shopify.com/s/files/1/0866/4947/1064/t/18/assets/hdt-policy.css?v=134717557387061117031795972496",
+  "error": "TypeError: fetch failed"
+ },
+ "pagesShippingDelivery": {
+  "status": 200,
+  "bytes": 161267,
+  "opPageCssHits": 2,
+  "styleTags": 16,
+  "insideStyleTag": true,
+  "contextAroundFirstRule": "=\"hdt-container hdt-section-spacing\"><div class=\"hdt-main-area hdt-rte hdt-relative\">\n      <style>\n.op-page{max-width:860px;margin:0 auto;font-size:16px;line-h"
+ }
+}

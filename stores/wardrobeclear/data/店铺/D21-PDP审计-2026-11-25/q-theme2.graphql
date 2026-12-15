@@ -1,0 +1,8 @@
+query($after: String) {
+  theme(id: "gid://shopify/OnlineStoreTheme/190232166633") {
+    files(first: 250, after: $after) {
+      pageInfo { hasNextPage endCursor }
+      nodes { filename size }
+    }
+  }
+}

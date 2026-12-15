@@ -1,0 +1,110 @@
+{
+  "mode": "apply",
+  "generatedAt": "2026-11-29T15:34:35.399Z",
+  "template": "templates/page.about-us-hero.json",
+  "page": "gid://shopify/Page/167995179096",
+  "images": [
+    {
+      "key": "desktop",
+      "status": "uploaded",
+      "filename": "about-hero-desktop-2400x1350.jpg",
+      "bytes": 344905,
+      "resourceUrl": "https://shopify-staged-uploads.storage.googleapis.com/tmp/86649471064/files/f7bb63aa-7473-4904-af6f-f1264ec57128/about-hero-desktop-2400x1350.jpg",
+      "file": {
+        "id": "gid://shopify/MediaImage/47425742176344",
+        "fileStatus": "UPLOADED",
+        "image": null
+      }
+    },
+    {
+      "key": "mobile",
+      "status": "uploaded",
+      "filename": "about-hero-mobile-1200x1500.jpg",
+      "bytes": 224225,
+      "resourceUrl": "https://shopify-staged-uploads.storage.googleapis.com/tmp/86649471064/files/98bef571-caf6-46a9-b53e-54197738d920/about-hero-mobile-1200x1500.jpg",
+      "file": {
+        "id": "gid://shopify/MediaImage/47425742569560",
+        "fileStatus": "UPLOADED",
+        "image": null
+      }
+    }
+  ],
+  "templateBuild": {
+    "builtPath": "stores\\tz10ag-fj\\data\\店铺\\g3-audit-2026-11-29\\a9-template\\page.about-us-hero.json",
+    "chars": 1621,
+    "orderBefore": [
+      "heading",
+      "main"
+    ],
+    "orderAfter": [
+      "hero_about",
+      "heading",
+      "main"
+    ],
+    "sectionCountBefore": 2,
+    "sectionCountAfter": 3,
+    "preservedSections": [
+      {
+        "id": "heading",
+        "type": "main-heading",
+        "same": true
+      },
+      {
+        "id": "main",
+        "type": "main-page",
+        "same": true
+      }
+    ],
+    "heroHasHeadingBlock": false
+  },
+  "pageBind": {
+    "page": {
+      "id": "gid://shopify/Page/167995179096",
+      "handle": "about-us",
+      "title": "ABOUT US",
+      "templateSuffix": "about-us-hero"
+    },
+    "userErrors": []
+  },
+  "live": {},
+  "pageBefore": {
+    "id": "gid://shopify/Page/167995179096",
+    "handle": "about-us",
+    "title": "ABOUT US",
+    "templateSuffix": "page"
+  },
+  "filesReady": [
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/about-hero-desktop-2400x1350.jpg?v=1795966483",
+      "w": 2400,
+      "h": 1350,
+      "fileStatus": "READY"
+    },
+    {
+      "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/about-hero-mobile-1200x1500.jpg?v=1795966486",
+      "w": 1200,
+      "h": 1500,
+      "fileStatus": "READY"
+    }
+  ],
+  "upsert": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "templates/page.about-us-hero.json",
+        "size": "1071"
+      }
+    ],
+    "userErrors": []
+  },
+  "templateReadback": {
+    "apiSize": "1071",
+    "chars": 1939,
+    "parseOk": true
+  },
+  "pageReadback": {
+    "id": "gid://shopify/Page/167995179096",
+    "handle": "about-us",
+    "title": "ABOUT US",
+    "templateSuffix": "about-us-hero"
+  }
+}

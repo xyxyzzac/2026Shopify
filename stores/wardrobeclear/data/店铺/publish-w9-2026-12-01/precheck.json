@@ -1,0 +1,205 @@
+{
+  "shop": "xhj8pg-ir.myshopify.com",
+  "copy": "190849974505",
+  "main": "190777622761",
+  "token": {
+    "obtainedAt": "2026-11-30T16:20:29.440Z",
+    "ageH": 0.94
+  },
+  "checks": {
+    "themeCountOk": true,
+    "mainUnique": true,
+    "copyUnpublished": true,
+    "copyCount": 458,
+    "mainCount": 458,
+    "missing": [],
+    "extra": [],
+    "changed": [
+      {
+        "key": "assets/theme.css",
+        "mainSize": 205017,
+        "copySize": 205308,
+        "mainChecksum": "6789cf644493b6ae8079c075b486c43b",
+        "copyChecksum": "0b9511c63a36fcf2a92bac205f446517"
+      }
+    ],
+    "diffExactlyTarget": true,
+    "copyFileMatch": true,
+    "mainFileMatch": true,
+    "copyPrefixMain": true,
+    "markersOk": true
+  },
+  "themes": {
+    "count": 20,
+    "list": [
+      {
+        "id": "189617275113",
+        "name": "Horizon",
+        "role": "unpublished",
+        "updated_at": "2026-11-16T04:22:43+08:00"
+      },
+      {
+        "id": "189864935657",
+        "name": "11/6",
+        "role": "unpublished",
+        "updated_at": "2026-11-08T22:57:27+08:00"
+      },
+      {
+        "id": "189872472297",
+        "name": "New Theme",
+        "role": "unpublished",
+        "updated_at": "2026-11-06T16:09:33+08:00"
+      },
+      {
+        "id": "189955801321",
+        "name": "fix-2026-11-08",
+        "role": "unpublished",
+        "updated_at": "2026-11-10T12:41:28+08:00"
+      },
+      {
+        "id": "189961601257",
+        "name": "fix-2026-11-09",
+        "role": "unpublished",
+        "updated_at": "2026-11-10T12:36:18+08:00"
+      },
+      {
+        "id": "190024319209",
+        "name": "selector-only-2026-11-10",
+        "role": "unpublished",
+        "updated_at": "2026-11-10T16:01:35+08:00"
+      },
+      {
+        "id": "190029922537",
+        "name": "copyright-2026-11-10",
+        "role": "unpublished",
+        "updated_at": "2026-11-10T16:16:20+08:00"
+      },
+      {
+        "id": "190030381289",
+        "name": "company-copyright-2026-11-10",
+        "role": "unpublished",
+        "updated_at": "2026-11-10T19:54:19+08:00"
+      },
+      {
+        "id": "190034870505",
+        "name": "selector-4items-2026-11-10",
+        "role": "unpublished",
+        "updated_at": "2026-11-12T00:14:42+08:00"
+      },
+      {
+        "id": "190090936553",
+        "name": "oceanpayment-2026-11-12",
+        "role": "unpublished",
+        "updated_at": "2026-11-12T01:15:55+08:00"
+      },
+      {
+        "id": "190093623529",
+        "name": "contact-unify-2026-11-12",
+        "role": "unpublished",
+        "updated_at": "2026-11-16T14:39:28+08:00"
+      },
+      {
+        "id": "190232166633",
+        "name": "d8-shipping-fix-2026-11-15",
+        "role": "unpublished",
+        "updated_at": "2026-11-25T20:20:46+08:00"
+      },
+      {
+        "id": "190656872681",
+        "name": "d22-pdp-media-fix-2026-11-25",
+        "role": "unpublished",
+        "updated_at": "2026-11-28T01:38:37+08:00"
+      },
+      {
+        "id": "190670962921",
+        "name": "ship-timing-2026-11-25",
+        "role": "unpublished",
+        "updated_at": "2026-11-28T01:06:26+08:00"
+      },
+      {
+        "id": "190755537129",
+        "name": "Copy of ship-timing-2026-11-25",
+        "role": "unpublished",
+        "updated_at": "2026-11-28T22:09:38+08:00"
+      },
+      {
+        "id": "190777622761",
+        "name": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+        "role": "main",
+        "updated_at": "2026-12-01T00:15:00+08:00"
+      },
+      {
+        "id": "190777721065",
+        "name": "Copy of ship-timing-2026-11-25-type-A-orange-20...",
+        "role": "unpublished",
+        "updated_at": "2026-11-28T21:40:46+08:00"
+      },
+      {
+        "id": "190838210793",
+        "name": "layout-b-A-2026-11-30",
+        "role": "unpublished",
+        "updated_at": "2026-11-30T12:10:54+08:00"
+      },
+      {
+        "id": "190849974505",
+        "name": "wc-fontsize-fix-2026-11-30",
+        "role": "unpublished",
+        "updated_at": "2026-12-01T01:15:55+08:00"
+      },
+      {
+        "id": "190861705449",
+        "name": "wc-cro-2026-12-01",
+        "role": "unpublished",
+        "updated_at": "2026-12-01T01:00:37+08:00"
+      }
+    ],
+    "mainCount": 1,
+    "main": [
+      {
+        "id": "190777622761",
+        "name": "Copy of ship-timing-2026-11-25-type-A-2026-11-28"
+      }
+    ],
+    "copyEntry": [
+      {
+        "id": "190849974505",
+        "name": "wc-fontsize-fix-2026-11-30",
+        "role": "unpublished"
+      }
+    ],
+    "mainEntry": [
+      {
+        "id": "190777622761",
+        "name": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+        "role": "main"
+      }
+    ]
+  },
+  "files": {
+    "copy": {
+      "size": 205308,
+      "sha256": "724242fb2bdbd0d05fa9c93aa82705636535947a80d6f88ed987f5bb46f60d9f",
+      "expect": {
+        "size": 205308,
+        "sha256": "724242fb2bdbd0d05fa9c93aa82705636535947a80d6f88ed987f5bb46f60d9f"
+      }
+    },
+    "main": {
+      "size": 205017,
+      "sha256": "91564ef87667686d514eb0de5deac18e66716fd938428d79e60aa4f563eb6024",
+      "expect": {
+        "size": 205017,
+        "sha256": "91564ef87667686d514eb0de5deac18e66716fd938428d79e60aa4f563eb6024"
+      }
+    },
+    "copyEqualsMainPlus": true,
+    "bytesAdded": 291
+  },
+  "markers": {
+    "OPS FONTSIZE 2026-11-30 START": 1,
+    "OPS FONTSIZE 2026-11-30 END": 1,
+    "font-size: 12px !important": 1,
+    "white-space: normal !important": 1
+  },
+  "pass": true
+}

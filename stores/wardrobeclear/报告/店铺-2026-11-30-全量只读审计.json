@@ -1,0 +1,2425 @@
+{
+ "auditedAt": "2026-11-29T17:54:07.984Z",
+ "shop": {
+  "name": "wardrobeclear",
+  "currencyCode": "USD",
+  "enabledPresentmentCurrencies": [
+   "USD"
+  ],
+  "shipsToCountries": [
+   "AC",
+   "AD",
+   "AE",
+   "AF",
+   "AG",
+   "AI",
+   "AL",
+   "AM",
+   "AO",
+   "AR",
+   "AT",
+   "AU",
+   "AW",
+   "AX",
+   "AZ",
+   "BA",
+   "BB",
+   "BD",
+   "BE",
+   "BF",
+   "BG",
+   "BH",
+   "BI",
+   "BJ",
+   "BL",
+   "BM",
+   "BN",
+   "BO",
+   "BQ",
+   "BR",
+   "BS",
+   "BT",
+   "BW",
+   "BY",
+   "BZ",
+   "CA",
+   "CC",
+   "CD",
+   "CF",
+   "CG",
+   "CH",
+   "CI",
+   "CK",
+   "CL",
+   "CM",
+   "CN",
+   "CO",
+   "CR",
+   "CV",
+   "CW",
+   "CX",
+   "CY",
+   "CZ",
+   "DE",
+   "DJ",
+   "DK",
+   "DM",
+   "DO",
+   "DZ",
+   "EC",
+   "EE",
+   "EG",
+   "EH",
+   "ER",
+   "ES",
+   "ET",
+   "FI",
+   "FJ",
+   "FK",
+   "FO",
+   "FR",
+   "GA",
+   "GB",
+   "GD",
+   "GE",
+   "GF",
+   "GG",
+   "GH",
+   "GI",
+   "GL",
+   "GM",
+   "GN",
+   "GP",
+   "GQ",
+   "GR",
+   "GS",
+   "GT",
+   "GW",
+   "GY",
+   "HK",
+   "HN",
+   "HR",
+   "HT",
+   "HU",
+   "ID",
+   "IE",
+   "IL",
+   "IM",
+   "IN",
+   "IO",
+   "IQ",
+   "IS",
+   "IT",
+   "JE",
+   "JM",
+   "JO",
+   "JP",
+   "KE",
+   "KG",
+   "KH",
+   "KI",
+   "KM",
+   "KN",
+   "KR",
+   "KW",
+   "KY",
+   "KZ",
+   "LA",
+   "LB",
+   "LC",
+   "LI",
+   "LK",
+   "LR",
+   "LS",
+   "LT",
+   "LU",
+   "LV",
+   "LY",
+   "MA",
+   "MC",
+   "MD",
+   "ME",
+   "MF",
+   "MG",
+   "MK",
+   "ML",
+   "MM",
+   "MN",
+   "MO",
+   "MQ",
+   "MR",
+   "MS",
+   "MT",
+   "MU",
+   "MV",
+   "MW",
+   "MX",
+   "MY",
+   "MZ",
+   "NA",
+   "NC",
+   "NE",
+   "NF",
+   "NG",
+   "NI",
+   "NL",
+   "NO",
+   "NP",
+   "NR",
+   "NU",
+   "NZ",
+   "OM",
+   "PA",
+   "PE",
+   "PF",
+   "PG",
+   "PH",
+   "PK",
+   "PL",
+   "PM",
+   "PN",
+   "PS",
+   "PT",
+   "PY",
+   "QA",
+   "RE",
+   "RO",
+   "RS",
+   "RU",
+   "RW",
+   "SA",
+   "SB",
+   "SC",
+   "SD",
+   "SE",
+   "SG",
+   "SH",
+   "SI",
+   "SJ",
+   "SK",
+   "SL",
+   "SM",
+   "SN",
+   "SO",
+   "SR",
+   "SS",
+   "ST",
+   "SV",
+   "SX",
+   "SZ",
+   "TA",
+   "TC",
+   "TD",
+   "TF",
+   "TG",
+   "TH",
+   "TJ",
+   "TK",
+   "TL",
+   "TM",
+   "TN",
+   "TO",
+   "TR",
+   "TT",
+   "TV",
+   "TW",
+   "TZ",
+   "UA",
+   "UG",
+   "UM",
+   "US",
+   "UY",
+   "UZ",
+   "VA",
+   "VC",
+   "VE",
+   "VG",
+   "VN",
+   "VU",
+   "WF",
+   "WS",
+   "XK",
+   "YE",
+   "YT",
+   "ZA",
+   "ZM",
+   "ZW"
+  ]
+ },
+ "markets": [
+  {
+   "name": "globalexpress",
+   "primary": true,
+   "enabled": true,
+   "regions": {
+    "nodes": [
+     {
+      "code": "SG"
+     },
+     {
+      "code": "US"
+     },
+     {
+      "code": "AT"
+     },
+     {
+      "code": "BE"
+     },
+     {
+      "code": "BG"
+     },
+     {
+      "code": "CA"
+     },
+     {
+      "code": "CH"
+     },
+     {
+      "code": "CY"
+     },
+     {
+      "code": "CZ"
+     },
+     {
+      "code": "DE"
+     },
+     {
+      "code": "DK"
+     },
+     {
+      "code": "EE"
+     },
+     {
+      "code": "ES"
+     },
+     {
+      "code": "FI"
+     },
+     {
+      "code": "FR"
+     },
+     {
+      "code": "GB"
+     },
+     {
+      "code": "GR"
+     },
+     {
+      "code": "HR"
+     },
+     {
+      "code": "HU"
+     },
+     {
+      "code": "IE"
+     },
+     {
+      "code": "IT"
+     },
+     {
+      "code": "LT"
+     },
+     {
+      "code": "LU"
+     },
+     {
+      "code": "LV"
+     },
+     {
+      "code": "MT"
+     },
+     {
+      "code": "NL"
+     },
+     {
+      "code": "NO"
+     },
+     {
+      "code": "PL"
+     },
+     {
+      "code": "PT"
+     },
+     {
+      "code": "RO"
+     },
+     {
+      "code": "SE"
+     },
+     {
+      "code": "SI"
+     },
+     {
+      "code": "SK"
+     },
+     {
+      "code": "UA"
+     },
+     {
+      "code": "AE"
+     },
+     {
+      "code": "UM"
+     },
+     {
+      "code": "UY"
+     },
+     {
+      "code": "UZ"
+     },
+     {
+      "code": "VU"
+     },
+     {
+      "code": "VE"
+     },
+     {
+      "code": "VN"
+     },
+     {
+      "code": "VG"
+     },
+     {
+      "code": "WF"
+     },
+     {
+      "code": "EH"
+     },
+     {
+      "code": "YE"
+     },
+     {
+      "code": "ZM"
+     },
+     {
+      "code": "ZW"
+     },
+     {
+      "code": "AF"
+     },
+     {
+      "code": "AX"
+     },
+     {
+      "code": "AL"
+     },
+     {
+      "code": "DZ"
+     },
+     {
+      "code": "AD"
+     },
+     {
+      "code": "AO"
+     },
+     {
+      "code": "AI"
+     },
+     {
+      "code": "AG"
+     },
+     {
+      "code": "AR"
+     },
+     {
+      "code": "AM"
+     },
+     {
+      "code": "AW"
+     },
+     {
+      "code": "AC"
+     },
+     {
+      "code": "AU"
+     },
+     {
+      "code": "AZ"
+     },
+     {
+      "code": "BS"
+     },
+     {
+      "code": "BH"
+     },
+     {
+      "code": "BD"
+     },
+     {
+      "code": "BB"
+     },
+     {
+      "code": "BY"
+     },
+     {
+      "code": "BZ"
+     },
+     {
+      "code": "BJ"
+     },
+     {
+      "code": "BM"
+     },
+     {
+      "code": "BT"
+     },
+     {
+      "code": "BO"
+     },
+     {
+      "code": "BA"
+     },
+     {
+      "code": "BW"
+     },
+     {
+      "code": "BR"
+     },
+     {
+      "code": "IO"
+     },
+     {
+      "code": "BN"
+     },
+     {
+      "code": "BF"
+     },
+     {
+      "code": "BI"
+     },
+     {
+      "code": "KH"
+     },
+     {
+      "code": "CV"
+     },
+     {
+      "code": "BQ"
+     },
+     {
+      "code": "KY"
+     },
+     {
+      "code": "CF"
+     },
+     {
+      "code": "TD"
+     },
+     {
+      "code": "CL"
+     },
+     {
+      "code": "CN"
+     },
+     {
+      "code": "CX"
+     },
+     {
+      "code": "CC"
+     },
+     {
+      "code": "CO"
+     },
+     {
+      "code": "KM"
+     },
+     {
+      "code": "CG"
+     },
+     {
+      "code": "CD"
+     },
+     {
+      "code": "CK"
+     },
+     {
+      "code": "CR"
+     },
+     {
+      "code": "CW"
+     },
+     {
+      "code": "CI"
+     },
+     {
+      "code": "DJ"
+     },
+     {
+      "code": "DM"
+     },
+     {
+      "code": "DO"
+     },
+     {
+      "code": "EC"
+     },
+     {
+      "code": "EG"
+     },
+     {
+      "code": "SV"
+     },
+     {
+      "code": "GQ"
+     },
+     {
+      "code": "ER"
+     },
+     {
+      "code": "SZ"
+     },
+     {
+      "code": "ET"
+     },
+     {
+      "code": "FK"
+     },
+     {
+      "code": "FO"
+     },
+     {
+      "code": "FJ"
+     },
+     {
+      "code": "GF"
+     },
+     {
+      "code": "PF"
+     },
+     {
+      "code": "TF"
+     },
+     {
+      "code": "GA"
+     },
+     {
+      "code": "GM"
+     },
+     {
+      "code": "GE"
+     },
+     {
+      "code": "GH"
+     },
+     {
+      "code": "GI"
+     },
+     {
+      "code": "GL"
+     },
+     {
+      "code": "GD"
+     },
+     {
+      "code": "GP"
+     },
+     {
+      "code": "GT"
+     },
+     {
+      "code": "GG"
+     },
+     {
+      "code": "GN"
+     },
+     {
+      "code": "GW"
+     },
+     {
+      "code": "GY"
+     },
+     {
+      "code": "HT"
+     },
+     {
+      "code": "VA"
+     },
+     {
+      "code": "HN"
+     },
+     {
+      "code": "HK"
+     },
+     {
+      "code": "IS"
+     },
+     {
+      "code": "IN"
+     },
+     {
+      "code": "ID"
+     },
+     {
+      "code": "IQ"
+     },
+     {
+      "code": "IM"
+     },
+     {
+      "code": "IL"
+     },
+     {
+      "code": "JM"
+     },
+     {
+      "code": "JP"
+     },
+     {
+      "code": "JE"
+     },
+     {
+      "code": "JO"
+     },
+     {
+      "code": "KZ"
+     },
+     {
+      "code": "KE"
+     },
+     {
+      "code": "KI"
+     },
+     {
+      "code": "XK"
+     },
+     {
+      "code": "KW"
+     },
+     {
+      "code": "KG"
+     },
+     {
+      "code": "LA"
+     },
+     {
+      "code": "LB"
+     },
+     {
+      "code": "LS"
+     },
+     {
+      "code": "LR"
+     },
+     {
+      "code": "LY"
+     },
+     {
+      "code": "LI"
+     },
+     {
+      "code": "MO"
+     },
+     {
+      "code": "MG"
+     },
+     {
+      "code": "MW"
+     },
+     {
+      "code": "MY"
+     },
+     {
+      "code": "MV"
+     },
+     {
+      "code": "ML"
+     },
+     {
+      "code": "MQ"
+     },
+     {
+      "code": "MR"
+     },
+     {
+      "code": "MU"
+     },
+     {
+      "code": "YT"
+     },
+     {
+      "code": "MX"
+     },
+     {
+      "code": "MD"
+     },
+     {
+      "code": "MC"
+     },
+     {
+      "code": "MN"
+     },
+     {
+      "code": "ME"
+     },
+     {
+      "code": "MS"
+     },
+     {
+      "code": "MA"
+     },
+     {
+      "code": "MZ"
+     },
+     {
+      "code": "MM"
+     },
+     {
+      "code": "NA"
+     },
+     {
+      "code": "NR"
+     },
+     {
+      "code": "NP"
+     },
+     {
+      "code": "NC"
+     },
+     {
+      "code": "NZ"
+     },
+     {
+      "code": "NI"
+     },
+     {
+      "code": "NE"
+     },
+     {
+      "code": "NG"
+     },
+     {
+      "code": "NU"
+     },
+     {
+      "code": "NF"
+     },
+     {
+      "code": "MK"
+     },
+     {
+      "code": "OM"
+     },
+     {
+      "code": "PK"
+     },
+     {
+      "code": "PS"
+     },
+     {
+      "code": "PA"
+     },
+     {
+      "code": "PG"
+     },
+     {
+      "code": "PY"
+     },
+     {
+      "code": "PE"
+     },
+     {
+      "code": "PH"
+     },
+     {
+      "code": "PN"
+     },
+     {
+      "code": "QA"
+     },
+     {
+      "code": "CM"
+     },
+     {
+      "code": "RE"
+     },
+     {
+      "code": "RU"
+     },
+     {
+      "code": "RW"
+     },
+     {
+      "code": "BL"
+     },
+     {
+      "code": "SH"
+     },
+     {
+      "code": "KN"
+     },
+     {
+      "code": "LC"
+     },
+     {
+      "code": "MF"
+     },
+     {
+      "code": "PM"
+     },
+     {
+      "code": "WS"
+     },
+     {
+      "code": "SM"
+     },
+     {
+      "code": "ST"
+     },
+     {
+      "code": "SA"
+     },
+     {
+      "code": "SN"
+     },
+     {
+      "code": "RS"
+     },
+     {
+      "code": "SC"
+     },
+     {
+      "code": "SL"
+     },
+     {
+      "code": "SX"
+     },
+     {
+      "code": "SB"
+     },
+     {
+      "code": "SO"
+     },
+     {
+      "code": "ZA"
+     },
+     {
+      "code": "GS"
+     },
+     {
+      "code": "KR"
+     },
+     {
+      "code": "SS"
+     },
+     {
+      "code": "LK"
+     },
+     {
+      "code": "VC"
+     },
+     {
+      "code": "SD"
+     },
+     {
+      "code": "SR"
+     },
+     {
+      "code": "SJ"
+     },
+     {
+      "code": "TW"
+     },
+     {
+      "code": "TJ"
+     },
+     {
+      "code": "TZ"
+     },
+     {
+      "code": "TH"
+     },
+     {
+      "code": "TL"
+     },
+     {
+      "code": "TG"
+     },
+     {
+      "code": "TK"
+     },
+     {
+      "code": "TO"
+     },
+     {
+      "code": "TT"
+     },
+     {
+      "code": "TA"
+     },
+     {
+      "code": "TN"
+     },
+     {
+      "code": "TR"
+     },
+     {
+      "code": "TM"
+     },
+     {
+      "code": "TC"
+     },
+     {
+      "code": "TV"
+     },
+     {
+      "code": "UG"
+     }
+    ]
+   }
+  }
+ ],
+ "productCount": 34,
+ "pageCount": 8,
+ "rows": [
+  {
+   "obj": "商品 fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+   "issue": "占位/异常词 placeholder ×1",
+   "evidence": "标题+描述 命中 1 处",
+   "compliance": "否",
+   "suggest": "删除占位词或填真实内容"
+  },
+  {
+   "obj": "商品 fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×22",
+   "evidence": "标题+描述 命中 22 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+   "issue": "划线价 ≤ 现价 ×207 变体",
+   "evidence": "例：Rose red + navy blue + light gray + black / XXS=0.00/19.99; Rose red + navy blue + light gray + black / XS=0.00/19.99; Rose red + navy blue + light gray + black / S=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 4-pack-men-s-casual-sweat-shorts-stretchable-breathable-knee-length-shorts-with-elastic-waist-219080791335-1",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×18",
+   "evidence": "标题+描述 命中 18 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 4-pack-men-s-casual-sweat-shorts-stretchable-breathable-knee-length-shorts-with-elastic-waist-219080791335-1",
+   "issue": "划线价 ≤ 现价 ×162 变体",
+   "evidence": "例：Light gray + black + rose red + navy blue / XXS=0.00/19.99; Light gray + black + rose red + navy blue / XS=0.00/19.99; Light gray + black + rose red + navy blue / S=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 oversized-thermal-fleece-drawstring-winter-daily-mens-sweatpants",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×28",
+   "evidence": "标题+描述 命中 28 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 oversized-thermal-fleece-drawstring-winter-daily-mens-sweatpants",
+   "issue": "划线价 ≤ 现价 ×120 变体",
+   "evidence": "例：Black+dark gray+light gray / XS=0.00/19.99; Black+dark gray+light gray / S=0.00/19.99; Black+dark gray+light gray / M=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 5-packoversized-unisex-vintage-heavyweight-cotton-t-shirts-2196492748344",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×14",
+   "evidence": "标题+描述 命中 14 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 4-packmens-solid-pocket-lightweight-breathable-casual-workout-shorts-2196492761918",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×22",
+   "evidence": "标题+描述 命中 22 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 cotton-2-piece-all-over-leopard-print-streetwear-set",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×40",
+   "evidence": "标题+描述 命中 40 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 cotton-2-piece-all-over-leopard-print-streetwear-set",
+   "issue": "划线价 ≤ 现价 ×35 变体",
+   "evidence": "例：Dark gray / XXS=0.00/15.00; Dark gray / XS=0.00/15.00; Dark gray / S=0.00/15.00",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 4-pack-oversized-cotton-t-shirts-unisex-1731708399597753084",
+   "issue": "占位/异常词 Mix and Match ×1",
+   "evidence": "标题+描述 命中 1 处",
+   "compliance": "否",
+   "suggest": "删除占位词或填真实内容"
+  },
+  {
+   "obj": "商品 4-pack-oversized-cotton-t-shirts-unisex-1731708399597753084",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×24",
+   "evidence": "标题+描述 命中 24 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 4-pack-oversized-cotton-t-shirts-unisex-1731708399597753084",
+   "issue": "划线价 ≤ 现价 ×54 变体",
+   "evidence": "例：Black+Grey+Coffer+Green / S=0.00/19.99; Black+Grey+Coffer+Green / M=0.00/19.99; Black+Grey+Coffer+Green / L=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 unisex-acid-wash-tank-top-vintage-cotton-tee-219197557818",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×4",
+   "evidence": "标题+描述 命中 4 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 unisex-acid-wash-tank-top-vintage-cotton-tee-219197557818",
+   "issue": "划线价 ≤ 现价 ×40 变体",
+   "evidence": "例：Black + Coffee + Gray / S=0.00/15.99; Black + Coffee + Gray / M=0.00/15.99; Black + Coffee + Gray / L=0.00/15.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×48",
+   "evidence": "标题+描述 命中 48 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1",
+   "issue": "划线价 ≤ 现价 ×132 变体",
+   "evidence": "例：Light gray+Dark gray+Black / XS=0.00/19.99; Light gray+Dark gray+Black / S=0.00/19.99; Light gray+Dark gray+Black / M=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 enchante-floral-lace-plus-size-minimizer-bra-219306657096",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×48",
+   "evidence": "标题+描述 命中 48 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 enchante-floral-lace-plus-size-minimizer-bra-219306657096",
+   "issue": "划线价 ≤ 现价 ×14 变体",
+   "evidence": "例：4-PACKS / S=0.00/19.99; 4-PACKS / M=0.00/19.99; 4-PACKS / L=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 5-packmens-5-pack-quick-dry-athletic-shorts-2196492752046",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×12",
+   "evidence": "标题+描述 命中 12 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 womens-strapless-front-closure-bra-push-up-padded-add-cup-non-slip-wireless-supportive-seamless-comfortable-tube-jelly-bra-a-b-c-cup-summervibe",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×26",
+   "evidence": "标题+描述 命中 26 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 womens-strapless-front-closure-bra-push-up-padded-add-cup-non-slip-wireless-supportive-seamless-comfortable-tube-jelly-bra-a-b-c-cup-summervibe",
+   "issue": "划线价 ≤ 现价 ×72 变体",
+   "evidence": "例：Nude(3-pcs) / S(32A/32B/32C)=0.00/19.99; Nude(3-pcs) / M(34A/34B/34C)=0.00/19.99; Nude(3-pcs) / L(36A/36B/36C)=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 6-pack-12-packmens-crew-neck-cotton-short-sleeve-tees-2196492753280",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×12",
+   "evidence": "标题+描述 命中 12 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 summervibes-mens-cotton-crew-neck-t-shirt-set-3-pack-219720385308-jx72",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×46",
+   "evidence": "标题+描述 命中 46 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 summervibes-mens-cotton-crew-neck-t-shirt-set-3-pack-219720385308-jx72",
+   "issue": "划线价 ≤ 现价 ×45 变体",
+   "evidence": "例：Black + Army Green + Conceal Blue + Gray + White / S=0.00/19.99; Black + Army Green + Conceal Blue + Gray + White / M=0.00/19.99; Black + Army Green + Conceal Blue + Gray + White / L=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 3-packpremium-ultra-soft-cotton-fitted-tank-2196492755748",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×4",
+   "evidence": "标题+描述 命中 4 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 3-packathletic-shorts-lightweight-moisture-wicking-with-zipper-pockets-2196492759450",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×12",
+   "evidence": "标题+描述 命中 12 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×24",
+   "evidence": "标题+描述 命中 24 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits",
+   "issue": "划线价 ≤ 现价 ×205 变体",
+   "evidence": "例：Brown+Apricot+Black / S=0.00/19.99; Brown+Apricot+Black / M=0.00/19.99; Brown+Apricot+Black / L=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 cotton-linen-wide-leg-pants-for-men-women-summer-comfort-219378434976",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×26",
+   "evidence": "标题+描述 命中 26 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 cotton-linen-wide-leg-pants-for-men-women-summer-comfort-219378434976",
+   "issue": "划线价 ≤ 现价 ×78 变体",
+   "evidence": "例：Navy blue + Apricot + Black + White / XS=0.00/19.99; Navy blue + Apricot + Black + White / S=0.00/19.99; Navy blue + Apricot + Black + White / M=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 trailblazer-slim-fit-white-and-black-tees-crewneck-3-pack-218934847161",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×4",
+   "evidence": "标题+描述 命中 4 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 trailblazer-slim-fit-white-and-black-tees-crewneck-3-pack-218934847161",
+   "issue": "划线价 ≤ 现价 ×10 变体",
+   "evidence": "例：Black / S=0.00/19.99; Black / M=0.00/19.99; Black / L=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 vintage-acid-wash-cotton-elastic-drawstring-pocket-casual-athletic-unisex-shorts",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×24",
+   "evidence": "标题+描述 命中 24 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 vintage-acid-wash-cotton-elastic-drawstring-pocket-casual-athletic-unisex-shorts",
+   "issue": "划线价 ≤ 现价 ×20 变体",
+   "evidence": "例：Black+Grey+Army / Small=0.00/17.99; Black+Grey+Army / Medium=0.00/17.99; Black+Grey+Army / Large=0.00/17.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 trailblazer-slim-fit-crewneck-tees-3-pack-1729397879377990041",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×4",
+   "evidence": "标题+描述 命中 4 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 trailblazer-slim-fit-crewneck-tees-3-pack-1729397879377990041",
+   "issue": "划线价 ≤ 现价 ×10 变体",
+   "evidence": "例：Black(3-packs) / S=0.00/19.99; Black(3-packs) / M=0.00/19.99; Black(3-packs) / L=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 6-packpremium-crew-neck-t-shirt-2196492764386",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×4",
+   "evidence": "标题+描述 命中 4 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 mens-zip-up-hoodie-drawstring-sweatpants-set-2-piece-1729468361476706983",
+   "issue": "占位/异常词 placeholder ×1",
+   "evidence": "标题+描述 命中 1 处",
+   "compliance": "否",
+   "suggest": "删除占位词或填真实内容"
+  },
+  {
+   "obj": "商品 mens-zip-up-hoodie-drawstring-sweatpants-set-2-piece-1729468361476706983",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×36",
+   "evidence": "标题+描述 命中 36 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 mens-zip-up-hoodie-drawstring-sweatpants-set-2-piece-1729468361476706983",
+   "issue": "划线价 ≤ 现价 ×16 变体",
+   "evidence": "例：Pebble lime / S=0.00/15.99; Pebble lime / M=0.00/15.99; Pebble lime / L=0.00/15.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 5-packmens-dry-fit-moisture-wicking-fabric-polo-collar-shirt-menswear-stylish-ribbed-sleeve-2196492749578",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×12",
+   "evidence": "标题+描述 命中 12 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 4-packoversized-vintage-washed-cotton-tees-sleeveless-vests-2196492758216",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×12",
+   "evidence": "标题+描述 命中 12 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 mens-knitted-half-zip-fitted-polo-neck-sweater-1731956691537596603",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×38",
+   "evidence": "标题+描述 命中 38 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 mens-knitted-half-zip-fitted-polo-neck-sweater-1731956691537596603",
+   "issue": "划线价 ≤ 现价 ×54 变体",
+   "evidence": "例：White + Khaki + Light Gray / S=0.00/19.99; White + Khaki + Light Gray / M=0.00/19.99; White + Khaki + Light Gray / L=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 mens-solid-polo-shirt-drawstring-waist-shorts-set-219720379035",
+   "issue": "占位/异常词 Mix and Match ×1",
+   "evidence": "标题+描述 命中 1 处",
+   "compliance": "否",
+   "suggest": "删除占位词或填真实内容"
+  },
+  {
+   "obj": "商品 mens-solid-polo-shirt-drawstring-waist-shorts-set-219720379035",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×56",
+   "evidence": "标题+描述 命中 56 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 mens-solid-polo-shirt-drawstring-waist-shorts-set-219720379035",
+   "issue": "划线价 ≤ 现价 ×72 变体",
+   "evidence": "例：White + Lake Blue + Gray / S=0.00/19.99; White + Lake Blue + Gray / M=0.00/19.99; White + Lake Blue + Gray / L=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 mens-cotton-waffle-knit-henley-thermal-shirt-1729627600250638734",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×12",
+   "evidence": "标题+描述 命中 12 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 mens-cotton-waffle-knit-henley-thermal-shirt-1729627600250638734",
+   "issue": "划线价 ≤ 现价 ×48 变体",
+   "evidence": "例：Black+White+Light Grey / S=0.00/19.99; Black+White+Light Grey / M=0.00/19.99; Black+White+Light Grey / L=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 homug-mens-tactical-cargo-pants-4-pack-1732253266243654550",
+   "issue": "占位/异常词 placeholder ×1",
+   "evidence": "标题+描述 命中 1 处",
+   "compliance": "否",
+   "suggest": "删除占位词或填真实内容"
+  },
+  {
+   "obj": "商品 homug-mens-tactical-cargo-pants-4-pack-1732253266243654550",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×22",
+   "evidence": "标题+描述 命中 22 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 homug-mens-tactical-cargo-pants-4-pack-1732253266243654550",
+   "issue": "划线价 ≤ 现价 ×6 变体",
+   "evidence": "例：Black+GREEN+KHAKI+GREY / 31=0.00/19.99; Black+GREEN+KHAKI+GREY / 32=0.00/19.99; Black+GREEN+KHAKI+GREY / 34=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 ekko-lifestyle-beater-true-to-size-soft-fit-everyday-219762637284",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×12",
+   "evidence": "标题+描述 命中 12 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 ekko-lifestyle-beater-true-to-size-soft-fit-everyday-219762637284",
+   "issue": "划线价 ≤ 现价 ×64 变体",
+   "evidence": "例：Core 4PK (2 Black, 2 White) / XS=0.00/19.99; Core 4PK (2 Black, 2 White) / S=0.00/19.99; Core 4PK (2 Black, 2 White) / M=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 leopard-print-casual-trousers-with-side-pockets-1732456197372351207-nlts",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×40",
+   "evidence": "标题+描述 命中 40 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 leopard-print-casual-trousers-with-side-pockets-1732456197372351207-nlts",
+   "issue": "划线价 ≤ 现价 ×133 变体",
+   "evidence": "例：Dark gray+rose red+coffee / XXS=0.00/19.99; Dark gray+rose red+coffee / XS=0.00/19.99; Dark gray+rose red+coffee / S=0.00/19.99",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 homug-mens-windproof-warm-tactical-cargo-pants-for-outdoors-1731640525806539670",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×24",
+   "evidence": "标题+描述 命中 24 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 homug-mens-windproof-warm-tactical-cargo-pants-for-outdoors-1731640525806539670",
+   "issue": "划线价 ≤ 现价 ×1 变体",
+   "evidence": "例：Default Title=0.00/23.98",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×4",
+   "evidence": "标题+描述 命中 4 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878",
+   "issue": "划线价 ≤ 现价 ×1 变体",
+   "evidence": "例：Default Title=0.00/23.98",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "商品 shecurve-faja-shapewear-bodysuit-for-women-1732131533229822183e1c4e5ae-4c5b-4a91-91d5-511dca77c855",
+   "issue": "旧品牌/来源站名残留 Shopline/spz ×13",
+   "evidence": "标题+描述 命中 13 处",
+   "compliance": "否",
+   "suggest": "替换为我方品牌"
+  },
+  {
+   "obj": "商品 shecurve-faja-shapewear-bodysuit-for-women-1732131533229822183e1c4e5ae-4c5b-4a91-91d5-511dca77c855",
+   "issue": "划线价 ≤ 现价 ×72 变体",
+   "evidence": "例：Black+Nude+Coffee / XS=0.00/19.90; Black+Nude+Coffee / S=0.00/19.90; Black+Nude+Coffee / M=0.00/19.90",
+   "compliance": "否",
+   "suggest": "删除无效划线价或修正"
+  },
+  {
+   "obj": "页面 /pages/shipping-policy",
+   "issue": "货币符号混用",
+   "evidence": "页面正文: €/EUR 3 处、$/USD 6 处",
+   "compliance": "否",
+   "suggest": "统一为店铺本位币符号"
+  },
+  {
+   "obj": "页面 /pages/shipping-policy",
+   "issue": "worldwide 表述 ×4",
+   "evidence": "页面正文 命中 4 处",
+   "compliance": "待董事长批",
+   "suggest": "与结账可下单国家范围核对；董事长已定 worldwide 口径保留"
+  },
+  {
+   "obj": "政策 /policies/privacy-policy",
+   "issue": "占位/异常词 Liquid {{ ×7",
+   "evidence": "政策正文 privacy-policy 命中 7 处",
+   "compliance": "否",
+   "suggest": "删除占位词或填真实内容"
+  },
+  {
+   "obj": "政策 /policies/shipping-policy",
+   "issue": "货币符号混用",
+   "evidence": "政策正文 shipping-policy: €/EUR 3 处、$/USD 6 处",
+   "compliance": "否",
+   "suggest": "统一为店铺本位币符号"
+  },
+  {
+   "obj": "政策 /policies/shipping-policy",
+   "issue": "worldwide 表述 ×4",
+   "evidence": "政策正文 shipping-policy 命中 4 处",
+   "compliance": "待董事长批",
+   "suggest": "与结账可下单国家范围核对；董事长已定 worldwide 口径保留"
+  },
+  {
+   "obj": "模板 templates/article.json",
+   "issue": "disabled section ×1",
+   "evidence": "heading-page",
+   "compliance": "非合规问题",
+   "suggest": "确认是否该启用"
+  },
+  {
+   "obj": "模板 templates/cart.json",
+   "issue": "disabled section ×1",
+   "evidence": "recently",
+   "compliance": "非合规问题",
+   "suggest": "确认是否该启用"
+  },
+  {
+   "obj": "模板 templates/index.json",
+   "issue": "同区块类型重复：featured-product×2, featured-collection-carousel×3, lookbook-product×2",
+   "evidence": "sections 里同 type 多实例",
+   "compliance": "否",
+   "suggest": "人工确认为设计需要还是重复"
+  },
+  {
+   "obj": "模板 templates/index.json",
+   "issue": "disabled section ×11",
+   "evidence": "featured_product_UFcY8K, featured_collection_carousel_7FmHaD, featured_product_ERzfX9, collections_list_6fMjgT, lookbook_product_NmegqK",
+   "compliance": "非合规问题",
+   "suggest": "确认是否该启用"
+  },
+  {
+   "obj": "模板 templates/page.about-us.json",
+   "issue": "同区块类型重复：custom-section×2",
+   "evidence": "sections 里同 type 多实例",
+   "compliance": "否",
+   "suggest": "人工确认为设计需要还是重复"
+  },
+  {
+   "obj": "模板 templates/page.brand-v2.json",
+   "issue": "disabled section ×1",
+   "evidence": "main",
+   "compliance": "非合规问题",
+   "suggest": "确认是否该启用"
+  },
+  {
+   "obj": "模板 templates/page.brands.json",
+   "issue": "disabled section ×1",
+   "evidence": "main",
+   "compliance": "非合规问题",
+   "suggest": "确认是否该启用"
+  },
+  {
+   "obj": "模板 templates/page.contact-1.json",
+   "issue": "disabled section ×1",
+   "evidence": "main_page_BEEXVy",
+   "compliance": "非合规问题",
+   "suggest": "确认是否该启用"
+  },
+  {
+   "obj": "模板 templates/page.contact-2.json",
+   "issue": "disabled section ×1",
+   "evidence": "main",
+   "compliance": "非合规问题",
+   "suggest": "确认是否该启用"
+  },
+  {
+   "obj": "模板 templates/page.kids.json",
+   "issue": "disabled section ×1",
+   "evidence": "main",
+   "compliance": "非合规问题",
+   "suggest": "确认是否该启用"
+  },
+  {
+   "obj": "模板 templates/page.men.json",
+   "issue": "disabled section ×1",
+   "evidence": "main",
+   "compliance": "非合规问题",
+   "suggest": "确认是否该启用"
+  },
+  {
+   "obj": "模板 templates/page.our-store.json",
+   "issue": "同区块类型重复：custom-section×3",
+   "evidence": "sections 里同 type 多实例",
+   "compliance": "否",
+   "suggest": "人工确认为设计需要还是重复"
+  },
+  {
+   "obj": "模板 templates/page.store-locations.json",
+   "issue": "disabled section ×1",
+   "evidence": "main",
+   "compliance": "非合规问题",
+   "suggest": "确认是否该启用"
+  },
+  {
+   "obj": "模板 templates/product.-2.json",
+   "issue": "disabled section ×1",
+   "evidence": "sidebar",
+   "compliance": "非合规问题",
+   "suggest": "确认是否该启用"
+  },
+  {
+   "obj": "模板 templates/product.json",
+   "issue": "disabled section ×1",
+   "evidence": "sidebar",
+   "compliance": "非合规问题",
+   "suggest": "确认是否该启用"
+  }
+ ],
+ "perProduct": [
+  {
+   "handle": "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+   "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "占位/异常词 placeholder ×1",
+     "evidence": "标题+描述 命中 1 处",
+     "compliance": "否",
+     "suggest": "删除占位词或填真实内容"
+    },
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×22",
+     "evidence": "标题+描述 命中 22 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×207 变体",
+     "evidence": "例：Rose red + navy blue + light gray + black / XXS=0.00/19.99; Rose red + navy blue + light gray + black / XS=0.00/19.99; Rose red + navy blue + light gray + black / S=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 207,
+    "variantsCount": 207,
+    "withCompareAt": 207,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "4-pack-men-s-casual-sweat-shorts-stretchable-breathable-knee-length-shorts-with-elastic-waist-219080791335-1",
+   "title": "(4-pack)Men’s Casual Sweat Stretchable Breathable Knee-Length Shorts",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×18",
+     "evidence": "标题+描述 命中 18 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×162 变体",
+     "evidence": "例：Light gray + black + rose red + navy blue / XXS=0.00/19.99; Light gray + black + rose red + navy blue / XS=0.00/19.99; Light gray + black + rose red + navy blue / S=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 162,
+    "variantsCount": 162,
+    "withCompareAt": 162,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "oversized-thermal-fleece-drawstring-winter-daily-mens-sweatpants",
+   "title": "Oversized Thermal Fleece Drawstring Winter Daily Mens Sweatpants",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×28",
+     "evidence": "标题+描述 命中 28 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×120 变体",
+     "evidence": "例：Black+dark gray+light gray / XS=0.00/19.99; Black+dark gray+light gray / S=0.00/19.99; Black+dark gray+light gray / M=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 120,
+    "variantsCount": 120,
+    "withCompareAt": 120,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "5-packoversized-unisex-vintage-heavyweight-cotton-t-shirts-2196492748344",
+   "title": "Oversized Unisex Vintage Heavyweight Cotton T-Shirts",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×14",
+     "evidence": "标题+描述 命中 14 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    }
+   ],
+   "stats": {
+    "variants": 55,
+    "variantsCount": 55,
+    "withCompareAt": 55,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "4-packmens-solid-pocket-lightweight-breathable-casual-workout-shorts-2196492761918",
+   "title": "Men's Solid Pocket Lightweight Breathable Casual Workout Shorts",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×22",
+     "evidence": "标题+描述 命中 22 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    }
+   ],
+   "stats": {
+    "variants": 25,
+    "variantsCount": 25,
+    "withCompareAt": 25,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "cotton-2-piece-all-over-leopard-print-streetwear-set",
+   "title": "Cotton 2-Piece All-Over Leopard Print Streetwear Set",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×40",
+     "evidence": "标题+描述 命中 40 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×35 变体",
+     "evidence": "例：Dark gray / XXS=0.00/15.00; Dark gray / XS=0.00/15.00; Dark gray / S=0.00/15.00",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 35,
+    "variantsCount": 35,
+    "withCompareAt": 35,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "4-pack-oversized-cotton-t-shirts-unisex-1731708399597753084",
+   "title": "4-Pack Oversized Cotton T-Shirts, Unisex",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "占位/异常词 Mix and Match ×1",
+     "evidence": "标题+描述 命中 1 处",
+     "compliance": "否",
+     "suggest": "删除占位词或填真实内容"
+    },
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×24",
+     "evidence": "标题+描述 命中 24 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×54 变体",
+     "evidence": "例：Black+Grey+Coffer+Green / S=0.00/19.99; Black+Grey+Coffer+Green / M=0.00/19.99; Black+Grey+Coffer+Green / L=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 54,
+    "variantsCount": 54,
+    "withCompareAt": 54,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "unisex-acid-wash-tank-top-vintage-cotton-tee-219197557818",
+   "title": "(3-pack)Unisex Acid Wash Tank Top - Vintage Cotton Tee",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×4",
+     "evidence": "标题+描述 命中 4 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×40 变体",
+     "evidence": "例：Black + Coffee + Gray / S=0.00/15.99; Black + Coffee + Gray / M=0.00/15.99; Black + Coffee + Gray / L=0.00/15.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 40,
+    "variantsCount": 40,
+    "withCompareAt": 40,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1",
+   "title": "Men's Cotton Blend Hoodie Long Sleeve Regular Fit",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×48",
+     "evidence": "标题+描述 命中 48 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×132 变体",
+     "evidence": "例：Light gray+Dark gray+Black / XS=0.00/19.99; Light gray+Dark gray+Black / S=0.00/19.99; Light gray+Dark gray+Black / M=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 132,
+    "variantsCount": 132,
+    "withCompareAt": 132,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "enchante-floral-lace-plus-size-minimizer-bra-219306657096",
+   "title": "Enchante Floral Lace Plus Size Minimizer Bra",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×48",
+     "evidence": "标题+描述 命中 48 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×14 变体",
+     "evidence": "例：4-PACKS / S=0.00/19.99; 4-PACKS / M=0.00/19.99; 4-PACKS / L=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 14,
+    "variantsCount": 14,
+    "withCompareAt": 14,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "5-packmens-5-pack-quick-dry-athletic-shorts-2196492752046",
+   "title": "Men's 5-Pack Quick-Dry Athletic Shorts",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×12",
+     "evidence": "标题+描述 命中 12 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    }
+   ],
+   "stats": {
+    "variants": 30,
+    "variantsCount": 30,
+    "withCompareAt": 30,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "womens-strapless-front-closure-bra-push-up-padded-add-cup-non-slip-wireless-supportive-seamless-comfortable-tube-jelly-bra-a-b-c-cup-summervibe",
+   "title": "Womens Strapless Front Closure Bra Push Up Padded Add Cup Non Slip Wireless Supportive  Seamless Comfortable Tube Jelly Bra A B C Cup#SummerVibe",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×26",
+     "evidence": "标题+描述 命中 26 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×72 变体",
+     "evidence": "例：Nude(3-pcs) / S(32A/32B/32C)=0.00/19.99; Nude(3-pcs) / M(34A/34B/34C)=0.00/19.99; Nude(3-pcs) / L(36A/36B/36C)=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 72,
+    "variantsCount": 72,
+    "withCompareAt": 72,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "6-pack-12-packmens-crew-neck-cotton-short-sleeve-tees-2196492753280",
+   "title": "Men's Crew Neck Cotton Short Sleeve Tees",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×12",
+     "evidence": "标题+描述 命中 12 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    }
+   ],
+   "stats": {
+    "variants": 24,
+    "variantsCount": 24,
+    "withCompareAt": 24,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "summervibes-mens-cotton-crew-neck-t-shirt-set-3-pack-219720385308-jx72",
+   "title": "Summervibes Men's Cotton Crew Neck T-Shirt Set - 5 Pack",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×46",
+     "evidence": "标题+描述 命中 46 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×45 变体",
+     "evidence": "例：Black + Army Green + Conceal Blue + Gray + White / S=0.00/19.99; Black + Army Green + Conceal Blue + Gray + White / M=0.00/19.99; Black + Army Green + Conceal Blue + Gray + White / L=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 45,
+    "variantsCount": 45,
+    "withCompareAt": 45,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "3-packpremium-ultra-soft-cotton-fitted-tank-2196492755748",
+   "title": "Premium Ultra-Soft Cotton Fitted Tank",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×4",
+     "evidence": "标题+描述 命中 4 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    }
+   ],
+   "stats": {
+    "variants": 35,
+    "variantsCount": 35,
+    "withCompareAt": 35,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "3-packathletic-shorts-lightweight-moisture-wicking-with-zipper-pockets-2196492759450",
+   "title": "athletic shorts lightweight moisture wicking with zipper pockets",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×12",
+     "evidence": "标题+描述 命中 12 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    }
+   ],
+   "stats": {
+    "variants": 55,
+    "variantsCount": 55,
+    "withCompareAt": 55,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits",
+   "title": "Corduroy Polo collar sweater couple autumn and winter style plus velvet thickened simple fashion lamb wool coat Comfort Long Sleeve Clothes Vintage streetwear vacation outfits",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×24",
+     "evidence": "标题+描述 命中 24 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×205 变体",
+     "evidence": "例：Brown+Apricot+Black / S=0.00/19.99; Brown+Apricot+Black / M=0.00/19.99; Brown+Apricot+Black / L=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 205,
+    "variantsCount": 205,
+    "withCompareAt": 205,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "cotton-linen-wide-leg-pants-for-men-women-summer-comfort-219378434976",
+   "title": "(4-Pack)Summer Casual Elastic Waist Drawstring Wide Leg Breathable Pants",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×26",
+     "evidence": "标题+描述 命中 26 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×78 变体",
+     "evidence": "例：Navy blue + Apricot + Black + White / XS=0.00/19.99; Navy blue + Apricot + Black + White / S=0.00/19.99; Navy blue + Apricot + Black + White / M=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 78,
+    "variantsCount": 78,
+    "withCompareAt": 78,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "trailblazer-slim-fit-white-and-black-tees-crewneck-3-pack-218934847161",
+   "title": "Slim Fit White and Black Tees Crewneck",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×4",
+     "evidence": "标题+描述 命中 4 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×10 变体",
+     "evidence": "例：Black / S=0.00/19.99; Black / M=0.00/19.99; Black / L=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 10,
+    "variantsCount": 10,
+    "withCompareAt": 10,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "vintage-acid-wash-cotton-elastic-drawstring-pocket-casual-athletic-unisex-shorts",
+   "title": "(3-Pack)Vintage Acid Wash Cotton Elastic Drawstring Pocket Casual Athletic Unisex Shorts",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×24",
+     "evidence": "标题+描述 命中 24 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×20 变体",
+     "evidence": "例：Black+Grey+Army / Small=0.00/17.99; Black+Grey+Army / Medium=0.00/17.99; Black+Grey+Army / Large=0.00/17.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 20,
+    "variantsCount": 20,
+    "withCompareAt": 20,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "trailblazer-slim-fit-crewneck-tees-3-pack-1729397879377990041",
+   "title": "Slim Fit Crewneck Tees 3 Pack",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×4",
+     "evidence": "标题+描述 命中 4 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×10 变体",
+     "evidence": "例：Black(3-packs) / S=0.00/19.99; Black(3-packs) / M=0.00/19.99; Black(3-packs) / L=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 10,
+    "variantsCount": 10,
+    "withCompareAt": 10,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "6-packpremium-crew-neck-t-shirt-2196492764386",
+   "title": "Premium Crew Neck T‐Shirt",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×4",
+     "evidence": "标题+描述 命中 4 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    }
+   ],
+   "stats": {
+    "variants": 10,
+    "variantsCount": 10,
+    "withCompareAt": 10,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "mens-zip-up-hoodie-drawstring-sweatpants-set-2-piece-1729468361476706983",
+   "title": "Men's Zip-Up Hoodie & Drawstring Sweatpants Set, 2-Piece",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "占位/异常词 placeholder ×1",
+     "evidence": "标题+描述 命中 1 处",
+     "compliance": "否",
+     "suggest": "删除占位词或填真实内容"
+    },
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×36",
+     "evidence": "标题+描述 命中 36 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×16 变体",
+     "evidence": "例：Pebble lime / S=0.00/15.99; Pebble lime / M=0.00/15.99; Pebble lime / L=0.00/15.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 16,
+    "variantsCount": 16,
+    "withCompareAt": 16,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "5-packmens-dry-fit-moisture-wicking-fabric-polo-collar-shirt-menswear-stylish-ribbed-sleeve-2196492749578",
+   "title": "Men's Dry Fit Moisture-Wicking Fabric Polo Collar Shirt Menswear Stylish Ribbed Sleeve",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×12",
+     "evidence": "标题+描述 命中 12 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    }
+   ],
+   "stats": {
+    "variants": 72,
+    "variantsCount": 72,
+    "withCompareAt": 72,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "4-packoversized-vintage-washed-cotton-tees-sleeveless-vests-2196492758216",
+   "title": "Oversized Vintage Washed Cotton Tees & Sleeveless Vests",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×12",
+     "evidence": "标题+描述 命中 12 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    }
+   ],
+   "stats": {
+    "variants": 36,
+    "variantsCount": 36,
+    "withCompareAt": 36,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "mens-knitted-half-zip-fitted-polo-neck-sweater-1731956691537596603",
+   "title": "Men's Knitted Half-Zip Fitted Polo Neck Sweater",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×38",
+     "evidence": "标题+描述 命中 38 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×54 变体",
+     "evidence": "例：White + Khaki + Light Gray / S=0.00/19.99; White + Khaki + Light Gray / M=0.00/19.99; White + Khaki + Light Gray / L=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 54,
+    "variantsCount": 54,
+    "withCompareAt": 54,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "mens-solid-polo-shirt-drawstring-waist-shorts-set-219720379035",
+   "title": "Men's Solid Polo Shirt & Drawstring Waist Shorts Set",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "占位/异常词 Mix and Match ×1",
+     "evidence": "标题+描述 命中 1 处",
+     "compliance": "否",
+     "suggest": "删除占位词或填真实内容"
+    },
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×56",
+     "evidence": "标题+描述 命中 56 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×72 变体",
+     "evidence": "例：White + Lake Blue + Gray / S=0.00/19.99; White + Lake Blue + Gray / M=0.00/19.99; White + Lake Blue + Gray / L=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 72,
+    "variantsCount": 72,
+    "withCompareAt": 72,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "mens-cotton-waffle-knit-henley-thermal-shirt-1729627600250638734",
+   "title": "Men's Cotton Waffle-Knit Henley Thermal Shirt",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×12",
+     "evidence": "标题+描述 命中 12 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×48 变体",
+     "evidence": "例：Black+White+Light Grey / S=0.00/19.99; Black+White+Light Grey / M=0.00/19.99; Black+White+Light Grey / L=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 48,
+    "variantsCount": 48,
+    "withCompareAt": 48,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "homug-mens-tactical-cargo-pants-4-pack-1732253266243654550",
+   "title": "Men's Tactical Cargo Pants 4-Pack",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "占位/异常词 placeholder ×1",
+     "evidence": "标题+描述 命中 1 处",
+     "compliance": "否",
+     "suggest": "删除占位词或填真实内容"
+    },
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×22",
+     "evidence": "标题+描述 命中 22 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×6 变体",
+     "evidence": "例：Black+GREEN+KHAKI+GREY / 31=0.00/19.99; Black+GREEN+KHAKI+GREY / 32=0.00/19.99; Black+GREEN+KHAKI+GREY / 34=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 6,
+    "variantsCount": 6,
+    "withCompareAt": 6,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "ekko-lifestyle-beater-true-to-size-soft-fit-everyday-219762637284",
+   "title": "Lifestyle Beater True to Size Soft Fit Everyday",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×12",
+     "evidence": "标题+描述 命中 12 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×64 变体",
+     "evidence": "例：Core 4PK (2 Black, 2 White) / XS=0.00/19.99; Core 4PK (2 Black, 2 White) / S=0.00/19.99; Core 4PK (2 Black, 2 White) / M=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 64,
+    "variantsCount": 64,
+    "withCompareAt": 64,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "leopard-print-casual-trousers-with-side-pockets-1732456197372351207-nlts",
+   "title": "Men’s leopard-print casual trousers with side pockets, lightweight and breathable soft fabric, loose comfortable casual sweatpants",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×40",
+     "evidence": "标题+描述 命中 40 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×133 变体",
+     "evidence": "例：Dark gray+rose red+coffee / XXS=0.00/19.99; Dark gray+rose red+coffee / XS=0.00/19.99; Dark gray+rose red+coffee / S=0.00/19.99",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 133,
+    "variantsCount": 133,
+    "withCompareAt": 133,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "homug-mens-windproof-warm-tactical-cargo-pants-for-outdoors-1731640525806539670",
+   "title": "4-Packs Men's Windproof & Warm Tactical Cargo Pants for Outdoors",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×24",
+     "evidence": "标题+描述 命中 24 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×1 变体",
+     "evidence": "例：Default Title=0.00/23.98",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 1,
+    "variantsCount": 1,
+    "withCompareAt": 1,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878",
+   "title": "4-Packs Men's Tactical Sport Pants Soft Shell Fleece Cargo Trousers",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×4",
+     "evidence": "标题+描述 命中 4 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×1 变体",
+     "evidence": "例：Default Title=0.00/23.98",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 1,
+    "variantsCount": 1,
+    "withCompareAt": 1,
+    "currency": "USD"
+   }
+  },
+  {
+   "handle": "shecurve-faja-shapewear-bodysuit-for-women-1732131533229822183e1c4e5ae-4c5b-4a91-91d5-511dca77c855",
+   "title": "Faja Shapewear Bodysuit for Women",
+   "status": "ACTIVE",
+   "suffix": "",
+   "findings": [
+    {
+     "issue": "旧品牌/来源站名残留 Shopline/spz ×13",
+     "evidence": "标题+描述 命中 13 处",
+     "compliance": "否",
+     "suggest": "替换为我方品牌"
+    },
+    {
+     "issue": "划线价 ≤ 现价 ×72 变体",
+     "evidence": "例：Black+Nude+Coffee / XS=0.00/19.90; Black+Nude+Coffee / S=0.00/19.90; Black+Nude+Coffee / M=0.00/19.90",
+     "compliance": "否",
+     "suggest": "删除无效划线价或修正"
+    }
+   ],
+   "stats": {
+    "variants": 72,
+    "variantsCount": 72,
+    "withCompareAt": 72,
+    "currency": "USD"
+   }
+  }
+ ]
+}

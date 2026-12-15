@@ -1,0 +1,52 @@
+[
+ {
+  "store": "glomyx",
+  "shop": "tz10ag-fj.myshopify.com",
+  "pagesTotal": 9,
+  "published": 8,
+  "groups": {
+   "政策条款类": 4,
+   "普通页": 5
+  },
+  "suffix": {
+   "about-us-hero": 1,
+   "page": 4,
+   "(default: page)": 3,
+   "shop": 1
+  },
+  "policiesTotal": 4,
+  "policyStyleHits": 0,
+  "policyOpPage": 0,
+  "file": "stores\\tz10ag-fj\\data\\店铺\\pages-inventory-2026-11-30\\pages-glomyx-2026-11-30.json",
+  "policyRows": [
+   "privacy-policy:0/0/0",
+   "refund-policy:0/0/0",
+   "shipping-policy:0/0/1",
+   "terms-of-service:0/0/0"
+  ]
+ },
+ {
+  "store": "wardrobeclear",
+  "shop": "xhj8pg-ir.myshopify.com",
+  "pagesTotal": 8,
+  "published": 8,
+  "groups": {
+   "政策条款类": 4,
+   "普通页": 4
+  },
+  "suffix": {
+   "page": 5,
+   "(default: page)": 3
+  },
+  "policiesTotal": 4,
+  "policyStyleHits": 0,
+  "policyOpPage": 0,
+  "file": "stores\\wardrobeclear\\data\\店铺\\pages-inventory-2026-11-30\\pages-wardrobeclear-2026-11-30.json",
+  "policyRows": [
+   "privacy-policy:0/0/0",
+   "refund-policy:0/0/0",
+   "shipping-policy:0/0/0",
+   "terms-of-service:0/0/0"
+  ]
+ }
+]

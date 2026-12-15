@@ -1,0 +1,45 @@
+{
+ "freeHits": [
+  "Free shipping on orders over €29",
+  "$59.0 away from free shipping",
+  "Free shipping on orders over $59! Add €59,00 to qualify."
+ ],
+ "freeHtml": [
+  "\n          \n            $59.0 away from free shipping\n          \n        ",
+  "\n        Free shipping on orders over $59! Add €59,00 to qualify.\n      "
+ ],
+ "scripts": [
+  "//glomyx.com/cdn/shop/t/5/assets/vendor.min.js?v=94278592681068290511795622089",
+  "/checkouts/internal/preloads.js?locale=en-AT",
+  "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+  "//glomyx.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+  "//cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-6af5f5e9.js",
+  "https://glomyx.com/cdn/shopifycloud/portable-wallets/latest/portable-wallets.en.js",
+  "https://glomyx.com/cdn/shopifycloud/privacy-banner/privacy-banner.js",
+  "https://glomyx.com/cdn/wpm/b15451528w2c618d7fpfa16f52dm59493539m.js",
+  "//glomyx.com/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js",
+  "https://glomyx.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.16.1.min.js",
+  "//glomyx.com/cdn/shopifycloud/storefront/assets/storefront/webmcp-f2c7e115.js",
+  "//glomyx.com/cdn/shop/t/5/assets/global.min.js?v=32489699233509058441795622089",
+  "//glomyx.com/cdn/shop/t/5/assets/custom.js?v=96071092326208126061795622089",
+  "https://cdn.shopify.com/storefront/standard-actions.js"
+ ],
+ "styles": [
+  "https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap",
+  "//glomyx.com/cdn/shop/t/5/assets/base.css?v=56656235276060024091795622089",
+  "//glomyx.com/cdn/shop/t/5/assets/theme.css?v=147118471888383408561795622089",
+  "//glomyx.com/cdn/shop/t/5/assets/hdt-product-card.scss.css?v=1641697591673219241795622089",
+  "https://glomyx.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css",
+  "//glomyx.com/cdn/shop/t/5/assets/hdt-top-bar.css?v=121912160042840771881795622089",
+  "//glomyx.com/cdn/shop/t/5/assets/hdt-announcement-bar.css?v=139227144419250118861795622089",
+  "//glomyx.com/cdn/shop/t/5/assets/hdt-sticky-atc.css?v=169718678008647427001795622089",
+  "//glomyx.com/cdn/shop/t/5/assets/hdt-product-tabs.css?v=11112334327943515021795622089",
+  "//glomyx.com/cdn/shop/t/5/assets/newsletter.css?v=178739567109845155021795622089",
+  "//glomyx.com/cdn/shop/t/5/assets/hdt-icon-social.css?v=97746197690081763391795622089",
+  "//glomyx.com/cdn/shop/t/5/assets/hdt-cart-drawer.css?v=172614043346481953661795622089",
+  "//glomyx.com/cdn/shop/t/5/assets/hdt-compare.css?v=122473356326263841231795622089",
+  "//glomyx.com/cdn/shop/t/5/assets/hdt-search-form.css?v=102438511743636002221795622089",
+  "//glomyx.com/cdn/shop/t/5/assets/hdt-customer.css?v=16845108636880370971795622089"
+ ],
+ "lang": "en"
+}

@@ -1,0 +1,32 @@
+{
+ "url": "https://glomyx.com/products/glomyx-motor-scent?cb=1795879562618",
+ "status": 200,
+ "bytes": 377382,
+ "select": 2,
+ "option": 44,
+ "chooseModel": 2,
+ "completeSetup": 1,
+ "oilName": 2,
+ "oilSub": 1,
+ "yourSelection": 1,
+ "gmxWas": 2,
+ "wasBlock": "<span class=\"gmx-was\" style=\"font-size:18px;color:#9a9a9a;text-decoration:line-through\">€99,90 EUR",
+ "has9990": 1,
+ "has2999": 69,
+ "swatchImg": 0,
+ "pickerImg": 0,
+ "pickerOptionBtns": 22,
+ "oil5packImg": 0,
+ "idx": {
+  "iTitle": -1,
+  "iPrice": 203066,
+  "iPicker": 205500,
+  "iSetup": 222527
+ },
+ "priceBeforePicker": true,
+ "setupAfterPicker": true,
+ "selectSample": [
+  "<select name=\"id\" id=\"Variants-template--28005677858904__main-product\" class=\"hdt-select\" form=\"product-form-template--28005677858904__main-product15581340008536\" >",
+  "<select name=\"id\" class=\"hdt-select hdt-s-text hdt-truncate\" tag-select>"
+ ]
+}

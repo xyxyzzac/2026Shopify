@@ -1,0 +1,9 @@
+{
+  "disabledCtx": [
+    "ip-screen-digital-camera\" class=\"hdt-quantity-wrapp hdt-product__form-qty hdt-s-text hdt-text-center hdt-relative hdt-inline-block\" section-id=\"template--27996298772568__main-product\"> <button class=\"hdt-quantity__button no-js-hidden disabled is--minus hdt-absolute hdt-p-0 hdt-top-0 hdt-left-0 hdt-text-start\" name=\"minus\" type=\"button\"> <span class=\"sr-only\">Decrease quantity for G"
+  ],
+  "atcCtx": [
+    "=\"hdt-flex hdt-product-form-buttons\"> <button type=\"submit\" name=\"add\" class=\"hdt-product-form__submit hdt-btn hdt-oh hdt-btn-solid hdt-font-semibold hdt-relative hdt-truncate hdt-btn-loading__svg\"> <span class=\"hdt-btn-atc_text\">Add to cart</span><span class=\"hdt-loading__spinner hdt-absolute\" hidden> <svg width=\"16\" height=\"16\" class=\"hdt-svg-spinner\" focusable=\"false\" role=\"presentation\" viewBox=\"0 0 66 66\" xmlns=\"http://www.w3.org/2000/svg\" /> </sp",
+    "li> <li id=\"a11y-new-window-external-message\">Opens external website in a new window.</li> </ul> <script> window.themeHDN.routes = { search_url: \"/search\", predictive_search_url: '/search/suggest' }; window.themeHDN.extras = { addToCart: `Add to cart`, soldOut: `Sold out`, preOrder: `Pre-order`, unavailable: `Unavailable`, savePercent: `-[sale]%`, quantity: { increment: `Increments of 1904`, min: `Minimum of 1904`, max: `Maximum of 1904` }, pswp: { "
+  ]
+}

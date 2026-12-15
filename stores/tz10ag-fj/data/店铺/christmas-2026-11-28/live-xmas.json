@@ -1,0 +1,26 @@
+{
+ "status": 200,
+ "bytes": 214903,
+ "cb": "1795880911984",
+ "descRegion": {
+  "h2": 2,
+  "h3": 3,
+  "p": 9,
+  "shippingH2": false,
+  "threeBiz": 2,
+  "delivery": true,
+  "myshopline": 0,
+  "bdzuml": 0,
+  "glomyx": 6,
+  "img": 8,
+  "details": 0
+ },
+ "page": {
+  "gmxPrice": 2,
+  "gmxWas": 2,
+  "eur4590": 1,
+  "returnsPill": 2,
+  "select": 2,
+  "option": 6
+ }
+}

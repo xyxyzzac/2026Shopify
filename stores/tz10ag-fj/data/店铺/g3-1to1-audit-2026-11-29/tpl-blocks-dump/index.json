@@ -1,0 +1,293 @@
+{
+ "1to1": {
+  "filename": "templates/product.1to1.json",
+  "size": "8509",
+  "chars": 8870,
+  "trustRows": {
+   "id": "custom_liquid_trustRows",
+   "len": 519,
+   "trust48": 0,
+   "trust30": 1,
+   "gmxTrust": 1,
+   "clock": 0,
+   "free": 0,
+   "shipsAny": 0
+  },
+  "priceLine": {
+   "id": "custom_liquid_priceLine",
+   "len": 2623,
+   "trust48": 1,
+   "trust30": 0,
+   "gmxTrust": 0,
+   "clock": 0,
+   "free": 1,
+   "shipsAny": 1
+  },
+  "returnsBadge": {
+   "id": "custom_liquid_returnsBadge",
+   "len": 259,
+   "trust48": 0,
+   "trust30": 1,
+   "gmxTrust": 0,
+   "clock": 0,
+   "free": 0,
+   "shipsAny": 0
+  },
+  "blockIds": [
+   "custom_liquid_promoBar",
+   "custom_liquid_trustRows",
+   "custom_liquid_priceLine",
+   "custom_liquid_returnsBadge"
+  ]
+ },
+ "1to1-curtain": {
+  "filename": "templates/product.1to1-curtain.json",
+  "size": "8899",
+  "chars": 9260,
+  "trustRows": {
+   "id": "custom_liquid_trustRows",
+   "len": 519,
+   "trust48": 0,
+   "trust30": 1,
+   "gmxTrust": 1,
+   "clock": 0,
+   "free": 0,
+   "shipsAny": 0
+  },
+  "priceLine": {
+   "id": "custom_liquid_priceLine",
+   "len": 3005,
+   "trust48": 1,
+   "trust30": 0,
+   "gmxTrust": 0,
+   "clock": 0,
+   "free": 1,
+   "shipsAny": 1
+  },
+  "returnsBadge": {
+   "id": "custom_liquid_returnsBadge",
+   "len": 259,
+   "trust48": 0,
+   "trust30": 1,
+   "gmxTrust": 0,
+   "clock": 0,
+   "free": 0,
+   "shipsAny": 0
+  },
+  "blockIds": [
+   "custom_liquid_promoBar",
+   "custom_liquid_trustRows",
+   "custom_liquid_priceLine",
+   "custom_liquid_returnsBadge"
+  ]
+ },
+ "1to1-glow": {
+  "filename": "templates/product.1to1-glow.json",
+  "size": "8732",
+  "chars": 9093,
+  "trustRows": {
+   "id": "custom_liquid_trustRows",
+   "len": 519,
+   "trust48": 0,
+   "trust30": 1,
+   "gmxTrust": 1,
+   "clock": 0,
+   "free": 0,
+   "shipsAny": 0
+  },
+  "priceLine": {
+   "id": "custom_liquid_priceLine",
+   "len": 2840,
+   "trust48": 1,
+   "trust30": 0,
+   "gmxTrust": 0,
+   "clock": 0,
+   "free": 1,
+   "shipsAny": 1
+  },
+  "returnsBadge": {
+   "id": "custom_liquid_returnsBadge",
+   "len": 259,
+   "trust48": 0,
+   "trust30": 1,
+   "gmxTrust": 0,
+   "clock": 0,
+   "free": 0,
+   "shipsAny": 0
+  },
+  "blockIds": [
+   "custom_liquid_promoBar",
+   "custom_liquid_trustRows",
+   "custom_liquid_priceLine",
+   "custom_liquid_returnsBadge"
+  ]
+ },
+ "1to1-xmas": {
+  "filename": "templates/product.1to1-xmas.json",
+  "size": "8778",
+  "chars": 9139,
+  "trustRows": {
+   "id": "custom_liquid_trustRows",
+   "len": 519,
+   "trust48": 0,
+   "trust30": 1,
+   "gmxTrust": 1,
+   "clock": 0,
+   "free": 0,
+   "shipsAny": 0
+  },
+  "priceLine": {
+   "id": "custom_liquid_priceLine",
+   "len": 2884,
+   "trust48": 1,
+   "trust30": 0,
+   "gmxTrust": 0,
+   "clock": 0,
+   "free": 1,
+   "shipsAny": 1
+  },
+  "returnsBadge": {
+   "id": "custom_liquid_returnsBadge",
+   "len": 259,
+   "trust48": 0,
+   "trust30": 1,
+   "gmxTrust": 0,
+   "clock": 0,
+   "free": 0,
+   "shipsAny": 0
+  },
+  "blockIds": [
+   "custom_liquid_promoBar",
+   "custom_liquid_trustRows",
+   "custom_liquid_priceLine",
+   "custom_liquid_returnsBadge"
+  ]
+ },
+ "1to1-proj": {
+  "filename": "templates/product.1to1-proj.json",
+  "size": "8373",
+  "chars": 8734,
+  "trustRows": {
+   "id": "custom_liquid_trustRows",
+   "len": 519,
+   "trust48": 0,
+   "trust30": 1,
+   "gmxTrust": 1,
+   "clock": 0,
+   "free": 0,
+   "shipsAny": 0
+  },
+  "priceLine": {
+   "id": "custom_liquid_priceLine",
+   "len": 2490,
+   "trust48": 1,
+   "trust30": 0,
+   "gmxTrust": 0,
+   "clock": 0,
+   "free": 1,
+   "shipsAny": 1
+  },
+  "returnsBadge": {
+   "id": "custom_liquid_returnsBadge",
+   "len": 259,
+   "trust48": 0,
+   "trust30": 1,
+   "gmxTrust": 0,
+   "clock": 0,
+   "free": 0,
+   "shipsAny": 0
+  },
+  "blockIds": [
+   "custom_liquid_promoBar",
+   "custom_liquid_trustRows",
+   "custom_liquid_priceLine",
+   "custom_liquid_returnsBadge"
+  ]
+ },
+ "1to1-motor": {
+  "filename": "templates/product.1to1-motor.json",
+  "size": "23436",
+  "chars": 23547,
+  "trustRows": {
+   "id": "custom_liquid_trustRows",
+   "len": 519,
+   "trust48": 0,
+   "trust30": 1,
+   "gmxTrust": 1,
+   "clock": 0,
+   "free": 0,
+   "shipsAny": 0
+  },
+  "priceLine": {
+   "id": "custom_liquid_priceLine",
+   "len": 2709,
+   "trust48": 1,
+   "trust30": 0,
+   "gmxTrust": 0,
+   "clock": 0,
+   "free": 1,
+   "shipsAny": 1
+  },
+  "returnsBadge": {
+   "id": "custom_liquid_returnsBadge",
+   "len": 259,
+   "trust48": 0,
+   "trust30": 1,
+   "gmxTrust": 0,
+   "clock": 0,
+   "free": 0,
+   "shipsAny": 0
+  },
+  "blockIds": [
+   "custom_liquid_promoBar",
+   "custom_liquid_trustRows",
+   "custom_liquid_priceLine",
+   "custom_liquid_returnsBadge",
+   "custom_liquid_bundle",
+   "custom_liquid_vpLabel",
+   "custom_liquid_oil"
+  ]
+ },
+ "1to1-cam": {
+  "filename": "templates/product.1to1-cam.json",
+  "size": "11726",
+  "chars": 11724,
+  "priceLine": {
+   "id": "custom_liquid_priceLine",
+   "len": 2361,
+   "trust48": 1,
+   "trust30": 0,
+   "gmxTrust": 0,
+   "clock": 0,
+   "free": 1,
+   "shipsAny": 1
+  },
+  "trustRows": {
+   "id": "custom_liquid_trust3",
+   "len": 556,
+   "trust48": 0,
+   "trust30": 1,
+   "gmxTrust": 1,
+   "clock": 0,
+   "free": 0,
+   "shipsAny": 0
+  },
+  "returnsBadge": {
+   "id": "custom_liquid_returnsBadge",
+   "len": 259,
+   "trust48": 0,
+   "trust30": 1,
+   "gmxTrust": 0,
+   "clock": 0,
+   "free": 0,
+   "shipsAny": 0
+  },
+  "blockIds": [
+   "custom_liquid_promoBar",
+   "custom_liquid_priceLine",
+   "custom_liquid_trust3",
+   "custom_liquid_details",
+   "custom_liquid_returnsBadge"
+  ]
+ }
+}

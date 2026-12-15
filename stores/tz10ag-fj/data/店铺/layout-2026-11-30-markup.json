@@ -1,0 +1,34 @@
+{
+ "gm": {
+  "titleMarkup": "></div> </div> </div> <div class=\"hdt-card-product__info hdt-card-align-left\"><a data-pr-url href=\"/products/brightmas-smart-balcony-lights\" class=\"hdt-card-product__title hdt-text-lg hdt-font-normal hdt-line-clamp \" data-instant>Glomyx™ Smart Balcony Lights</a><div class=\"hdt-price-wrapp hdt-text-base hdt-font-semibold\"> <div class=\"hdt-price__list\"><hdt-compare-at-price class=\"hdt-compare-at-price\"> ",
+  "priceMarkup": "rmal hdt-line-clamp \" data-instant>Glomyx™ Smart Balcony Lights</a><div class=\"hdt-price-wrapp hdt-text-base hdt-font-semibold\"> <div class=\"hdt-price__list\"><hdt-compare-at-price class=\"hdt-compare-at-price\"> <span class=\"sr-only sr-only--inline\">Regular price</span> <span class=\"hdt-money\">€159,99</span> </hdt-compare-at-price><hdt-price class=\"hdt-price hdt-",
+  "gridClasses": [
+   "class=\"hdt-row-grid md:hdt-grid-cols-2 hdt-grid-cols-1  hdt-align-center hdt-footer-bt-bar\"",
+   "class=\"hdt-row-grid hdt-row-products xl:hdt-grid-cols-4 lg:hdt-grid-cols-4 hdt-grid-cols-1 hdt-text-start\""
+  ],
+  "cardClassSample": "\"><hdt-card-product class=\"hdt-card-product gmx-grid__item hdt-pr-style1\"> <div class=\"hdt-card-product__wrapper\" hdt-reveal=\"slide-in\" timeline> <div class=\"hdt-card-product__media hdt-relative hdt-oh hdt-has-size-list\"> ",
+  "policy": {
+   "bytes": 160591,
+   "h1": "<h1>Shipping policy</h1> </div> <div class=\"shopify-policy__body\"> <div class=\"rte\"> <div class=\"op-page\"> <p><strong>Shipping &amp; Delivery</strong></p> <p>We ship <strong>worldwide",
+   "bodyOpen": "('DOMContentLoaded', () => { document.querySelector('.shopify-policy__body .rte').classList.add('hdt-rte'); });</script> <script>if (!(HTMLScriptElement.supports && HTMLScriptElement.supports('importmap'))) { const importMap = document.createElement('script'); importMap.async = true; importMap.src = \"//glomyx",
+   "inlineStyleHasMaxWidth": true,
+   "styleTagCount": 16
+  }
+ },
+ "wc": {
+  "titleMarkup": null,
+  "priceMarkup": null,
+  "gridClasses": [
+   "class=\"hdt-row-grid md:hdt-grid-cols-2 hdt-grid-cols-1  hdt-align-center hdt-footer-bt-bar\"",
+   "class=\"hdt-row-grid hdt-row-products xl:hdt-grid-cols-4 lg:hdt-grid-cols-4 hdt-grid-cols-1 hdt-text-start\""
+  ],
+  "cardClassSample": null,
+  "policy": {
+   "bytes": 162290,
+   "h1": "<h1>Shipping policy</h1> </div> <div class=\"shopify-policy__body\"> <div class=\"rte\"> <p>WardrobeClear ships worldwide from our warehouse in China. Wherever you are, we aim to deliver ",
+   "bodyOpen": "('DOMContentLoaded', () => { document.querySelector('.shopify-policy__body .rte').classList.add('hdt-rte'); });</script> <script>if (!(HTMLScriptElement.supports && HTMLScriptElement.supports('importmap'))) { const importMap = document.createElement('script'); importMap.async = true; importMap.src = \"//wardro",
+   "inlineStyleHasMaxWidth": false,
+   "styleTagCount": 14
+  }
+ }
+}

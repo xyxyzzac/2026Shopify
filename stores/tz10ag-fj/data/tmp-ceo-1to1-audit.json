@@ -1,0 +1,513 @@
+[
+  {
+    "handle": "brightmas-smart-balcony-lights",
+    "title": "Glomyx™ Smart Balcony Lights",
+    "suffix": "1to1",
+    "descLen": 17326,
+    "media": 7,
+    "updatedAt": "2026-11-28T16:04:48Z",
+    "h2": 5,
+    "h3": 6,
+    "p": 24,
+    "img": 7,
+    "details": 0,
+    "svg": 0,
+    "fbClear": 9,
+    "fbCard": 8,
+    "mrCard": 0,
+    "trCard": 0,
+    "style": 2,
+    "script": 1,
+    "brand": 0,
+    "glomyx": 4,
+    "shipsWithin": 0,
+    "freeShip": 0,
+    "worldwide": 0,
+    "ret30": 0,
+    "secure": 0,
+    "p3bd": 1,
+    "p2bd": 0,
+    "p48": 2,
+    "p1017": 0,
+    "variants": [
+      {
+        "sku": "BOE100153-AB",
+        "price": "29.99",
+        "compare": "159.99",
+        "inv": 1000,
+        "opt": "1x1m (3'3\"x3'3\")"
+      },
+      {
+        "sku": "BOE100153-AC",
+        "price": "34.99",
+        "compare": null,
+        "inv": 1000,
+        "opt": "2x2m (6'7\"x6'7\")"
+      },
+      {
+        "sku": "BOE100153-AC-1",
+        "price": "39.99",
+        "compare": null,
+        "inv": 1000,
+        "opt": "3x3m (9'10\"x9'10\")"
+      }
+    ]
+  },
+  {
+    "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+    "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+    "suffix": "1to1-cam",
+    "descLen": 5162,
+    "media": 3,
+    "updatedAt": "2026-11-28T16:09:00Z",
+    "h2": 0,
+    "h3": 1,
+    "p": 14,
+    "img": 5,
+    "details": 0,
+    "svg": 0,
+    "fbClear": 0,
+    "fbCard": 0,
+    "mrCard": 0,
+    "trCard": 0,
+    "style": 1,
+    "script": 0,
+    "brand": 0,
+    "glomyx": 10,
+    "shipsWithin": 0,
+    "freeShip": 0,
+    "worldwide": 0,
+    "ret30": 0,
+    "secure": 0,
+    "p3bd": 0,
+    "p2bd": 0,
+    "p48": 0,
+    "p1017": 0,
+    "variants": [
+      {
+        "sku": "GLX-CAM-BK",
+        "price": "36.90",
+        "compare": "139.90",
+        "inv": 1000,
+        "opt": "Black"
+      },
+      {
+        "sku": "GLX-CAM-PK",
+        "price": "36.90",
+        "compare": "139.90",
+        "inv": 1000,
+        "opt": "Pink"
+      },
+      {
+        "sku": "GLX-CAM-WH",
+        "price": "36.90",
+        "compare": "139.90",
+        "inv": 1000,
+        "opt": "White"
+      }
+    ]
+  },
+  {
+    "handle": "glomyx-motor-scent",
+    "title": "Glomyx™Motor-Scent",
+    "suffix": "1to1-motor",
+    "descLen": 35079,
+    "media": 22,
+    "updatedAt": "2026-11-28T16:04:43Z",
+    "h2": 5,
+    "h3": 14,
+    "p": 29,
+    "img": 9,
+    "details": 6,
+    "svg": 0,
+    "fbClear": 0,
+    "fbCard": 0,
+    "mrCard": 13,
+    "trCard": 24,
+    "style": 6,
+    "script": 1,
+    "brand": 0,
+    "glomyx": 1,
+    "shipsWithin": 0,
+    "freeShip": 0,
+    "worldwide": 0,
+    "ret30": 0,
+    "secure": 0,
+    "p3bd": 1,
+    "p2bd": 0,
+    "p48": 1,
+    "p1017": 0,
+    "variants": [
+      {
+        "sku": "MS-ORANGE-RAPTOR",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Orange Raptor"
+      },
+      {
+        "sku": "MS-BLACK-911-GT3-RS",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Black 911 GT3 RS"
+      },
+      {
+        "sku": "MS-OLIVE-GREEN-911-GT3-RS",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Olive Green 911 GT3 RS"
+      },
+      {
+        "sku": "MS-PINK-911-GT3-RS",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Pink 911 GT3 RS"
+      },
+      {
+        "sku": "MS-BLACK-RS6-AVANT",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Black RS6 Avant"
+      },
+      {
+        "sku": "MS-GREY-RS6-AVANT",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Grey RS6 Avant"
+      },
+      {
+        "sku": "MS-BRITISH-GREEN-R8-V10-G",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "British Green R8 V10 GT RWD"
+      },
+      {
+        "sku": "MS-RED-R8-V10-GT-RWD",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Red R8 V10 GT RWD"
+      },
+      {
+        "sku": "MS-GREY-AUDI-R8",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Grey Audi R8"
+      },
+      {
+        "sku": "MS-RED-BULL-F1",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Red Bull F1"
+      },
+      {
+        "sku": "MS-GREEN-M4",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Green M4"
+      },
+      {
+        "sku": "MS-BLUE-RAPTOR",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Blue Raptor"
+      },
+      {
+        "sku": "MS-RED-RAPTOR",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Red Raptor"
+      },
+      {
+        "sku": "MS-GREEN-AVENTADOR-SVJ",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Green Aventador SVJ"
+      },
+      {
+        "sku": "MS-ORANGE-AVENTADOR-SVJ",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Orange Aventador SVJ"
+      },
+      {
+        "sku": "MS-BLACK-C63-AMG",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Black C63 AMG"
+      },
+      {
+        "sku": "MS-BLACK-G-WAGON",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Black G-Wagon"
+      },
+      {
+        "sku": "MS-SILVER-AMG-GT-BLACK-SE",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Silver AMG GT Black Series"
+      },
+      {
+        "sku": "MS-BLACK-CORVETTE-Z06",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Black Corvette Z06"
+      },
+      {
+        "sku": "MS-PURPLE-HELLCAT",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Purple Hellcat"
+      },
+      {
+        "sku": "MS-BLACK-RAM-TRX",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Black Ram TRX"
+      },
+      {
+        "sku": "MS-GREY-SHELBY-GT500",
+        "price": "29.99",
+        "compare": "99.90",
+        "inv": 1000,
+        "opt": "Grey Shelby GT500"
+      }
+    ]
+  },
+  {
+    "handle": "diy-led-pixel-curtain-lights",
+    "title": "DIY LED Pixel Curtain Lights – App-Controlled Animated Christmas Display Screen",
+    "suffix": "1to1-curtain",
+    "descLen": 10704,
+    "media": 10,
+    "updatedAt": "2026-11-28T16:04:44Z",
+    "h2": 5,
+    "h3": 3,
+    "p": 9,
+    "img": 4,
+    "details": 7,
+    "svg": 0,
+    "fbClear": 0,
+    "fbCard": 0,
+    "mrCard": 0,
+    "trCard": 0,
+    "style": 1,
+    "script": 0,
+    "brand": 0,
+    "glomyx": 1,
+    "shipsWithin": 0,
+    "freeShip": 0,
+    "worldwide": 0,
+    "ret30": 0,
+    "secure": 0,
+    "p3bd": 1,
+    "p2bd": 0,
+    "p48": 1,
+    "p1017": 0,
+    "variants": [
+      {
+        "sku": "BOE100153-AB",
+        "price": "29.98",
+        "compare": "59.96",
+        "inv": 1000,
+        "opt": "3.3 ft x 3.3 ft (1m x 1m)"
+      },
+      {
+        "sku": "BOE100153-AC",
+        "price": "36.98",
+        "compare": "73.96",
+        "inv": 1000,
+        "opt": "5.5 ft x 5.5 ft (2m x 2m)"
+      },
+      {
+        "sku": "BOE100153-AC-1",
+        "price": "44.98",
+        "compare": "89.96",
+        "inv": 1000,
+        "opt": "9.8 ft x 9.8 ft (3m x 3m)"
+      }
+    ]
+  },
+  {
+    "handle": "glowlume-lights",
+    "title": "Glomyx™ — Christmas Tree LED Lights",
+    "suffix": "1to1-glow",
+    "descLen": 6808,
+    "media": 5,
+    "updatedAt": "2026-11-28T16:04:45Z",
+    "h2": 3,
+    "h3": 3,
+    "p": 5,
+    "img": 1,
+    "details": 0,
+    "svg": 0,
+    "fbClear": 0,
+    "fbCard": 0,
+    "mrCard": 0,
+    "trCard": 0,
+    "style": 1,
+    "script": 0,
+    "brand": 0,
+    "glomyx": 1,
+    "shipsWithin": 0,
+    "freeShip": 0,
+    "worldwide": 0,
+    "ret30": 0,
+    "secure": 0,
+    "p3bd": 1,
+    "p2bd": 0,
+    "p48": 1,
+    "p1017": 0,
+    "variants": [
+      {
+        "sku": "GLX-GLOW-2100",
+        "price": "45.00",
+        "compare": "90.00",
+        "inv": 1000,
+        "opt": "2.1m-400leds"
+      },
+      {
+        "sku": "GLX-GLOW-1800",
+        "price": "29.99",
+        "compare": "59.98",
+        "inv": 1000,
+        "opt": "1.8m-400leds"
+      },
+      {
+        "sku": "GLX-GLOW-1500",
+        "price": "29.99",
+        "compare": "59.98",
+        "inv": 1000,
+        "opt": "1.5m-400leds"
+      }
+    ]
+  },
+  {
+    "handle": "christmas",
+    "title": "Custom LED Car Display",
+    "suffix": "1to1-xmas",
+    "descLen": 5634,
+    "media": 9,
+    "updatedAt": "2026-11-28T16:04:46Z",
+    "h2": 2,
+    "h3": 3,
+    "p": 5,
+    "img": 4,
+    "details": 0,
+    "svg": 0,
+    "fbClear": 0,
+    "fbCard": 0,
+    "mrCard": 0,
+    "trCard": 0,
+    "style": 1,
+    "script": 0,
+    "brand": 0,
+    "glomyx": 1,
+    "shipsWithin": 0,
+    "freeShip": 0,
+    "worldwide": 0,
+    "ret30": 0,
+    "secure": 0,
+    "p3bd": 1,
+    "p2bd": 0,
+    "p48": 1,
+    "p1017": 0,
+    "variants": [
+      {
+        "sku": "GLX-XMAS-BUY3",
+        "price": "45.00",
+        "compare": "90.00",
+        "inv": 1000,
+        "opt": "BUY 3 + Mystery Gift"
+      },
+      {
+        "sku": "GLX-XMAS-BUY2",
+        "price": "39.99",
+        "compare": "79.98",
+        "inv": 1000,
+        "opt": "BUY 2"
+      },
+      {
+        "sku": "GLX-XMAS-BUY1",
+        "price": "29.99",
+        "compare": "59.98",
+        "inv": 1000,
+        "opt": "BUY 1"
+      }
+    ]
+  },
+  {
+    "handle": "merryglow-christmas-sky-projector-220307684601",
+    "title": "Glomyx™️ Christmas Sky Projector",
+    "suffix": "1to1-proj",
+    "descLen": 1533,
+    "media": 11,
+    "updatedAt": "2026-11-28T16:04:47Z",
+    "h2": 0,
+    "h3": 0,
+    "p": 1,
+    "img": 0,
+    "details": 0,
+    "svg": 0,
+    "fbClear": 0,
+    "fbCard": 0,
+    "mrCard": 0,
+    "trCard": 0,
+    "style": 0,
+    "script": 0,
+    "brand": 0,
+    "glomyx": 3,
+    "shipsWithin": 0,
+    "freeShip": 0,
+    "worldwide": 0,
+    "ret30": 0,
+    "secure": 0,
+    "p3bd": 1,
+    "p2bd": 0,
+    "p48": 1,
+    "p1017": 0,
+    "variants": [
+      {
+        "sku": "2203076846032-2 Projectors",
+        "price": "36.99",
+        "compare": "184.95",
+        "inv": 1000,
+        "opt": "2 Projectors"
+      },
+      {
+        "sku": "2203076846043-4 Projectors",
+        "price": "39.99",
+        "compare": "199.95",
+        "inv": 1000,
+        "opt": "4 Projectors"
+      },
+      {
+        "sku": "2203076846054-6 Projectors",
+        "price": "44.99",
+        "compare": "224.95",
+        "inv": 1000,
+        "opt": "6 Projectors"
+      }
+    ]
+  }
+]

@@ -1,0 +1,243 @@
+{
+ "scannedAt": "2026-11-29T17:39:34.326Z",
+ "policies": [
+  {
+   "store": "glomyx",
+   "handle": "privacy-policy",
+   "chars": 18306,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "glomyx",
+   "handle": "refund-policy",
+   "chars": 5667,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "glomyx",
+   "handle": "shipping-policy",
+   "chars": 2765,
+   "hits2": 1,
+   "hits3": 0,
+   "hitsAny": 1,
+   "lines": [
+    "<p>*This does not include our 2 business days processing time.</p>"
+   ]
+  },
+  {
+   "store": "glomyx",
+   "handle": "terms-of-service",
+   "chars": 2798,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "wardrobeclear",
+   "handle": "privacy-policy",
+   "chars": 18306,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "wardrobeclear",
+   "handle": "refund-policy",
+   "chars": 3434,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "wardrobeclear",
+   "handle": "shipping-policy",
+   "chars": 3720,
+   "hits2": 0,
+   "hits3": 1,
+   "hitsAny": 1,
+   "lines": [
+    "<p>*This does not include our 3 business days processing time. Orders are processed within 3 business days of being placed.</p>"
+   ]
+  },
+  {
+   "store": "wardrobeclear",
+   "handle": "terms-of-service",
+   "chars": 5688,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  }
+ ],
+ "pages": [
+  {
+   "store": "glomyx",
+   "handle": "data-sharing-opt-out",
+   "chars": 2686,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "glomyx",
+   "handle": "about-us",
+   "chars": 1288,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "glomyx",
+   "handle": "contact-us",
+   "chars": 1767,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "glomyx",
+   "handle": "privacy-policy",
+   "chars": 4782,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "glomyx",
+   "handle": "return-policy",
+   "chars": 5667,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "glomyx",
+   "handle": "shipping-delivery",
+   "chars": 3828,
+   "hits2": 0,
+   "hits3": 1,
+   "hitsAny": 1,
+   "lines": [
+    "<p>*This does not include our 3 business days processing time.</p>"
+   ]
+  },
+  {
+   "store": "glomyx",
+   "handle": "terms-of-service",
+   "chars": 4324,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "glomyx",
+   "handle": "intellectual-property-rights",
+   "chars": 4917,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "glomyx",
+   "handle": "shop",
+   "chars": 0,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "wardrobeclear",
+   "handle": "about-us",
+   "chars": 620,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "wardrobeclear",
+   "handle": "terms-of-service",
+   "chars": 6731,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "wardrobeclear",
+   "handle": "return-policy",
+   "chars": 4382,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "wardrobeclear",
+   "handle": "shipping-policy",
+   "chars": 4486,
+   "hits2": 0,
+   "hits3": 1,
+   "hitsAny": 1,
+   "lines": [
+    "<p>*This does not include our 3 business days processing time.</p>"
+   ]
+  },
+  {
+   "store": "wardrobeclear",
+   "handle": "privacy-policy",
+   "chars": 5653,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "wardrobeclear",
+   "handle": "data-sharing-opt-out",
+   "chars": 2686,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "wardrobeclear",
+   "handle": "intellectual-property-rights",
+   "chars": 5644,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  },
+  {
+   "store": "wardrobeclear",
+   "handle": "contact-us",
+   "chars": 1850,
+   "hits2": 0,
+   "hits3": 0,
+   "hitsAny": 0,
+   "lines": []
+  }
+ ],
+ "themeFiles": [],
+ "glomyx_themeFileCount": 475,
+ "wardrobeclear_themeFileCount": 458
+}

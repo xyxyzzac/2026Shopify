@@ -1,0 +1,58 @@
+{
+ "at": "2026-11-30T04:10:51.621Z",
+ "cssChars": 2653,
+ "linkLine": "{{ 'ops-layout-b.css' | asset_url | stylesheet_tag }}",
+ "stores": {
+  "gm": {
+   "main": "gid://shopify/OnlineStoreTheme/189095772248",
+   "themesTotal": 20,
+   "duplicated": false,
+   "dupUserErrors": [],
+   "blocked": "themeDuplicate 返回 null（店铺主题数 20，Shopify 上限 20；未删任何主题）"
+  },
+  "wc": {
+   "main": "gid://shopify/OnlineStoreTheme/190777622761",
+   "themesTotal": 18,
+   "reusedExistingCopy": true,
+   "copy": {
+    "id": "gid://shopify/OnlineStoreTheme/190838210793",
+    "name": "layout-b-A-2026-11-30",
+    "role": "UNPUBLISHED"
+   },
+   "copyBefore": {
+    "apiSize": "4478",
+    "chars": 4478,
+    "headClose": 1
+   },
+   "cssUpsert": {
+    "upsertedThemeFiles": [
+     {
+      "filename": "assets/ops-layout-b.css",
+      "size": "3133"
+     }
+    ],
+    "userErrors": []
+   },
+   "copyAfter": {
+    "layoutChars": 4478,
+    "layoutApiSize": "4478",
+    "linkCount": 1,
+    "insertLine": "{{ 'ops-layout-b.css' | asset_url | stylesheet_tag }}",
+    "cssChars": 2653,
+    "cssApiSize": "3133",
+    "cssHasBodyFontRule": true,
+    "cssHasH3": true,
+    "cssHasCompareDirect": true
+   },
+   "mainAfter": {
+    "layoutChars": 4422,
+    "layoutApiSize": "4422",
+    "expectChars": 4422,
+    "unchanged": true,
+    "hasOpsLink": false,
+    "cssExists": false
+   },
+   "preview": "https://wardrobeclear.com/?preview_theme_id=190838210793"
+  }
+ }
+}

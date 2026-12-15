@@ -1,0 +1,191 @@
+[
+  {
+    "file": "templates/product.1to1-motor.json",
+    "removed": 1,
+    "sizeBefore": "21121",
+    "sizeAfter": 20599,
+    "shaAfter": "24c9c675f099970a",
+    "before": {
+      "ships": 2,
+      "free": 1,
+      "worldwide": 1,
+      "returns": 2,
+      "secure": 1,
+      "three": 0,
+      "twodays": 0,
+      "h48": 2
+    },
+    "after": {
+      "ships": 1,
+      "free": 1,
+      "worldwide": 1,
+      "returns": 2,
+      "secure": 1,
+      "three": 0,
+      "twodays": 0,
+      "h48": 1
+    }
+  },
+  {
+    "file": "templates/product.1to1-curtain.json",
+    "removed": 1,
+    "sizeBefore": "9421",
+    "sizeAfter": 8899,
+    "shaAfter": "bb4f0dec8f7b49b5",
+    "before": {
+      "ships": 2,
+      "free": 1,
+      "worldwide": 1,
+      "returns": 2,
+      "secure": 1,
+      "three": 0,
+      "twodays": 0,
+      "h48": 2
+    },
+    "after": {
+      "ships": 1,
+      "free": 1,
+      "worldwide": 1,
+      "returns": 2,
+      "secure": 1,
+      "three": 0,
+      "twodays": 0,
+      "h48": 1
+    }
+  },
+  {
+    "file": "templates/product.1to1-glow.json",
+    "removed": 1,
+    "sizeBefore": "9254",
+    "sizeAfter": 8732,
+    "shaAfter": "93ebcea9ec3e4f2c",
+    "before": {
+      "ships": 2,
+      "free": 1,
+      "worldwide": 1,
+      "returns": 2,
+      "secure": 1,
+      "three": 0,
+      "twodays": 0,
+      "h48": 2
+    },
+    "after": {
+      "ships": 1,
+      "free": 1,
+      "worldwide": 1,
+      "returns": 2,
+      "secure": 1,
+      "three": 0,
+      "twodays": 0,
+      "h48": 1
+    }
+  },
+  {
+    "file": "templates/product.1to1-xmas.json",
+    "removed": 1,
+    "sizeBefore": "9300",
+    "sizeAfter": 8778,
+    "shaAfter": "ddcf65cb89b6940c",
+    "before": {
+      "ships": 2,
+      "free": 1,
+      "worldwide": 1,
+      "returns": 2,
+      "secure": 1,
+      "three": 0,
+      "twodays": 0,
+      "h48": 2
+    },
+    "after": {
+      "ships": 1,
+      "free": 1,
+      "worldwide": 1,
+      "returns": 2,
+      "secure": 1,
+      "three": 0,
+      "twodays": 0,
+      "h48": 1
+    }
+  },
+  {
+    "file": "templates/product.1to1-proj.json",
+    "removed": 1,
+    "sizeBefore": "8895",
+    "sizeAfter": 8373,
+    "shaAfter": "fc3388c6a757001f",
+    "before": {
+      "ships": 2,
+      "free": 1,
+      "worldwide": 1,
+      "returns": 2,
+      "secure": 1,
+      "three": 0,
+      "twodays": 0,
+      "h48": 2
+    },
+    "after": {
+      "ships": 1,
+      "free": 1,
+      "worldwide": 1,
+      "returns": 2,
+      "secure": 1,
+      "three": 0,
+      "twodays": 0,
+      "h48": 1
+    }
+  },
+  {
+    "file": "templates/product.1to1.json",
+    "removed": 1,
+    "sizeBefore": "9031",
+    "sizeAfter": 8509,
+    "shaAfter": "eb2e6ea1279fc562",
+    "before": {
+      "ships": 2,
+      "free": 1,
+      "worldwide": 1,
+      "returns": 2,
+      "secure": 1,
+      "three": 0,
+      "twodays": 0,
+      "h48": 2
+    },
+    "after": {
+      "ships": 1,
+      "free": 1,
+      "worldwide": 1,
+      "returns": 2,
+      "secure": 1,
+      "three": 0,
+      "twodays": 0,
+      "h48": 1
+    }
+  },
+  {
+    "file": "templates/product.1to1-cam.json",
+    "removed": 0,
+    "sizeBefore": "11726",
+    "sizeAfter": 11363,
+    "shaAfter": "2671fa4e9aae7fc5",
+    "before": {
+      "ships": 1,
+      "free": 1,
+      "worldwide": 0,
+      "returns": 2,
+      "secure": 1,
+      "three": 0,
+      "twodays": 0,
+      "h48": 3
+    },
+    "after": {
+      "ships": 1,
+      "free": 1,
+      "worldwide": 0,
+      "returns": 2,
+      "secure": 1,
+      "three": 0,
+      "twodays": 0,
+      "h48": 3
+    }
+  }
+]

@@ -1,0 +1,67 @@
+2626:           --w: 4.4rem;
+2627:         }
+2628:         .hdt-share-button__header {
+2629:           justify-content: space-between;
+2630:           gap: 1rem;
+2631:         }
+2632:         .hdt-share-buttons .hdt-popover {
+2633:           max-width: max-content;
+2634:           box-shadow: 0px 10px 22px 0 rgba(0,0,0, 0.15);
+2635:           border-radius: 0.3rem;
+2636:         }
+2637:         .hdt-desktop-media-position-right {
+2638:           flex-direction: row-reverse;
+2639:         }
+2640:       }
+2641:       @media only screen and (min-width: 1150px) {
+2642:         .hdt-product-media__layout-column .hdt-product-media__main .hdt-slider__container {
+2643:           --grid-media-spacing-y: 2rem;
+2644:           --grid-media-spacing-x: 0;
+2645:         }
+2646:         :is(.hdt-product-media__layout-stacked, .hdt-product-media__layout-column, .hdt-product-media__layout-2_columns) .hdt-product-media__main .hdt-slider__container {
+2647:           --grid-media-spacing-y: 1rem;
+2648:           --grid-media-spacing-x: 1rem;
+2649:           flex-wrap: wrap;
+2650:           align-items: normal;
+2651:           gap: var(--grid-media-spacing-y) var(--grid-media-spacing-x);
+2652:         }
+2653:         :is(.hdt-product-media__layout-stacked, .hdt-product-media__layout-2_columns) .hdt-product-media__main .hdt-slider__slide {
+2654:           max-width: calc(50% - var(--grid-media-spacing-x) / 2);
+2655:         }
+2656:         .hdt-product-media__layout-stacked .hdt-product-media__main .hdt-slider__slide:not([hidden]):not(.hdt-slider__slide:not([hidden])~.hdt-slider__slide:not([hidden])) {
+2657:           max-width: 100%;
+2658:         }
+2659:         .hdt-product-media-wrapp {
+2660:         width: calc(var(--pr-media-width) - (var(--spacing-x, 0px) / 2)) !important
+2661:         }
+2662:         .hdt-product-info-wrapp {
+2663:         width: calc(100% - var(--pr-media-width) - (var(--spacing-x, 0px) / 2)) !important
+2664:         }
+2665:       }
+2666: 
+2667:       :is(.hdt-icon__color-error, .hdt-icon-error) {
+2668:         color: rgb(var(--color-error-text));
+2669:       }
+2670:       :is(.hdt-icon__color-success, .hdt-icon-success) {
+2671:         color: rgb(var(--color-success-text));
+2672:       }
+2673:       .js .hdt-recipient-fields,
+2674:       .no-js :is(.hdt-recipient-checkbox,.hdt-recipient-label),
+2675:       .hdt-recipient-form>input[type=checkbox]:not(:checked,:disabled)~.hdt-recipient-fields,
+2676:       .hdt-recipient-form>input[type=checkbox]:not(:checked)~.hdt-form__message-wrapper,
+2677:       .hdt-recipient-email-label  {
+2678:         display: none;
+2679:       }
+2680:       .hdt-recipient-form {
+2681:         display: block;
+2682:         margin-bottom: 2rem;
+2683:       }
+2684:       .hdt-recipient-form>input[type=checkbox]:checked~.hdt-recipient-fields {
+2685:         display: block;
+2686:         animation: animateMenuOpen var(--duration-default) ease;
+2687:       }
+2688:       .js .hdt-recipient-email-label.required,
+2689:       .no-js .hdt-recipient-email-label.optional {
+2690:         display: inline;
+2691:       }
+2692:       .hdt-field {

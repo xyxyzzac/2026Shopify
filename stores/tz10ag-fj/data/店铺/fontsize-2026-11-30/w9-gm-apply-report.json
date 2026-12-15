@@ -1,0 +1,39 @@
+{
+  "startedAt": "2026-11-30T11:08:44.842Z",
+  "newTheme": "189172285528",
+  "mainTheme": "189095772248",
+  "pre": {
+    "size": "7403",
+    "sha256": "bd651b5e97c2e5deb7ed480f5fe8cdbe349cf373d510fdec55c2eb4aa4bf2093",
+    "anchors": {
+      "s1": 1,
+      "s2": 1
+    },
+    "eightPx": 1,
+    "sevenPx": 1
+  },
+  "upsert": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "sections/home-hero-banner.liquid"
+      }
+    ],
+    "userErrors": []
+  },
+  "post": {
+    "size": "7405",
+    "sha256": "002fb0c2d85d003e80af5cc016e0ead56c53847c459e80e8018c10764f0d6760",
+    "equal": true,
+    "twelvePx": 1,
+    "elevenPx": 2,
+    "eightPx": 0,
+    "sevenPx": 0
+  },
+  "mainUntouched": {
+    "size": "7403",
+    "sha256": "bd651b5e97c2e5deb7ed480f5fe8cdbe349cf373d510fdec55c2eb4aa4bf2093",
+    "eightPx": 1,
+    "sevenPx": 1,
+    "equalsPost": false
+  }
+}

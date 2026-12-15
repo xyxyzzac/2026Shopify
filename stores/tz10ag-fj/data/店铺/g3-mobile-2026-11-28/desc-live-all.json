@@ -1,0 +1,50 @@
+{
+ "diy-led-pixel-curtain-lights": {
+  "cb": 1795880396060,
+  "status": 200,
+  "bytes": 234232,
+  "marker": true,
+  "tagInPage": true,
+  "wrapper": true,
+  "media767": 3,
+  "h2": 5,
+  "img": 36,
+  "grid1fr": 4
+ },
+ "glowlume-lights": {
+  "cb": 1795880428479,
+  "status": 200,
+  "bytes": 209522,
+  "marker": true,
+  "tagInPage": true,
+  "wrapper": true,
+  "media767": 3,
+  "h2": 3,
+  "img": 23,
+  "grid1fr": 4
+ },
+ "christmas": {
+  "cb": 1795880460826,
+  "status": 200,
+  "bytes": 215591,
+  "marker": true,
+  "tagInPage": true,
+  "wrapper": true,
+  "media767": 3,
+  "h2": 3,
+  "img": 34,
+  "grid1fr": 4
+ },
+ "brightmas-smart-balcony-lights": {
+  "cb": 1795880493216,
+  "status": 200,
+  "bytes": 241072,
+  "marker": true,
+  "tagInPage": true,
+  "wrapper": false,
+  "media767": 3,
+  "h2": 5,
+  "img": 33,
+  "grid1fr": 0
+ }
+}

@@ -1,0 +1,52 @@
+{
+  "gmx": {
+    "cssSize": 56376,
+    "cssSha8": "210918eb",
+    "bClass": 0,
+    "infoOverride": 0,
+    "gapOverride": 0,
+    "settingsSize": 13379,
+    "settingsSha8": "a51ddc3e",
+    "card1Size": 6535,
+    "card1Sha8": "fcd6f52e",
+    "tpl": {
+      "templates/product.1to1.json": {
+        "size": 8682,
+        "checksum": "b217ba48f7f932cf02cef93f5dd12946"
+      },
+      "templates/product.1to1-cam.json": {
+        "size": 11384,
+        "checksum": "9a6f1c03dd7c34a8dc7d27e79ec5bcd8"
+      },
+      "templates/product.christmas.json": {
+        "size": 6004,
+        "checksum": "787088eb0a9a559b995f729362c9d43d"
+      }
+    }
+  },
+  "wc": {
+    "cssSize": 56376,
+    "cssSha8": "210918eb",
+    "bClass": 0,
+    "infoOverride": 0,
+    "gapOverride": 0,
+    "settingsSize": 13310,
+    "settingsSha8": "8d0b8203",
+    "card1Size": 6535,
+    "card1Sha8": "fcd6f52e",
+    "tpl": {
+      "templates/product.json": {
+        "size": 36201,
+        "checksum": "7c72369bb8b10fe71a75b5cd690fe9cf"
+      },
+      "templates/product.-2.json": {
+        "size": 30577,
+        "checksum": "26bdffdd0b7a5deaf5b25fe1b59a3438"
+      },
+      "templates/product.only_config.json": {
+        "size": 6808,
+        "checksum": "e0321ee52f663ae18e84a479e05e73c2"
+      }
+    }
+  }
+}

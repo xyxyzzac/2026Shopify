@@ -1,0 +1,23 @@
+{
+ "brightmas": {
+  "error": "[{\"message\":\"Variable $id is declared by anonymous query but not used\",\"locations\":[{\"line\":1,\"column\":1}],\"path\":[\"query\"],\"extensions\":{\"code\":\"variableNotUsed\",\"variableName\":\"id\"}}]"
+ },
+ "curtain": {
+  "error": "[{\"message\":\"Variable $id is declared by anonymous query but not used\",\"locations\":[{\"line\":1,\"column\":1}],\"path\":[\"query\"],\"extensions\":{\"code\":\"variableNotUsed\",\"variableName\":\"id\"}}]"
+ },
+ "glow": {
+  "error": "[{\"message\":\"Variable $id is declared by anonymous query but not used\",\"locations\":[{\"line\":1,\"column\":1}],\"path\":[\"query\"],\"extensions\":{\"code\":\"variableNotUsed\",\"variableName\":\"id\"}}]"
+ },
+ "xmas": {
+  "error": "[{\"message\":\"Variable $id is declared by anonymous query but not used\",\"locations\":[{\"line\":1,\"column\":1}],\"path\":[\"query\"],\"extensions\":{\"code\":\"variableNotUsed\",\"variableName\":\"id\"}}]"
+ },
+ "proj": {
+  "error": "[{\"message\":\"Variable $id is declared by anonymous query but not used\",\"locations\":[{\"line\":1,\"column\":1}],\"path\":[\"query\"],\"extensions\":{\"code\":\"variableNotUsed\",\"variableName\":\"id\"}}]"
+ },
+ "cam": {
+  "error": "[{\"message\":\"Variable $id is declared by anonymous query but not used\",\"locations\":[{\"line\":1,\"column\":1}],\"path\":[\"query\"],\"extensions\":{\"code\":\"variableNotUsed\",\"variableName\":\"id\"}}]"
+ },
+ "motor": {
+  "error": "[{\"message\":\"Variable $id is declared by anonymous query but not used\",\"locations\":[{\"line\":1,\"column\":1}],\"path\":[\"query\"],\"extensions\":{\"code\":\"variableNotUsed\",\"variableName\":\"id\"}}]"
+ }
+}

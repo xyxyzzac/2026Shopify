@@ -1,0 +1,45 @@
+{
+  "headingId": "template--28005636276312__heading",
+  "mainId": "template--28005636276312__main",
+  "heading": {
+    "bytes": 1283,
+    "classes": [
+      "content-for-layout focus-none",
+      "shopify-section hdt-section hdt-section-heading hdt-main-heading",
+      "hdt-heading-template hdt-section-spacing hdt-s-gradient section-template--28005636276312__heading hdt-relative",
+      "hdt-heading-banner hdt-full-width-link",
+      "hdt-heading-full-page",
+      "hdt-container",
+      "hdt-main-heading hdt-flex hdt-flex-col hdt-text-center hdt-align-center hdt-spacing_hd hdt-relative",
+      "hdt-heading-template-text",
+      "hdt-h3 hdt-s-text hdt-s-text"
+    ],
+    "bgImages": [],
+    "imgs": [],
+    "h1h2": [
+      "ABOUT US"
+    ],
+    "styleVars": []
+  },
+  "main": {
+    "bytes": 2101,
+    "classes": [
+      "hdt-heading-template-text",
+      "hdt-h3 hdt-s-text hdt-s-text",
+      "shopify-section hdt-section hdt-section-main-page",
+      "hdt-main-page hdt-relative hdt-s-gradient",
+      "hdt-container hdt-section-spacing",
+      "hdt-main-area hdt-rte hdt-relative"
+    ],
+    "bgImages": [],
+    "imgs": [],
+    "h1h2": [
+      "ABOUT US"
+    ],
+    "styleVars": []
+  },
+  "cdnFiles": [
+    "//glomyx.com/cdn/shop/files/glomyx-favicon-20261110.png",
+    "//glomyx.com/cdn/shop/files/glomyx-logo-header-20261110.png"
+  ]
+}

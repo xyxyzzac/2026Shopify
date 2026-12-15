@@ -1,0 +1,21 @@
+{
+ "cb": 1795882197011,
+ "home": {
+  "url": "https://glomyx.com/?cb=1795882197011",
+  "status": 200,
+  "bytes": 234894,
+  "hotSaleText": 0,
+  "hotSaleHref": 0,
+  "homeText": 1,
+  "shopText": 2
+ },
+ "shop": {
+  "url": "https://glomyx.com/pages/shop?cb=1795882197011",
+  "status": 200,
+  "bytes": 205159,
+  "hotSaleText": 0,
+  "hotSaleHref": 0,
+  "homeText": 1,
+  "shopText": 2
+ }
+}

@@ -1,0 +1,126 @@
+{
+ "mode": "apply",
+ "items": [
+  {
+   "store": "glomyx",
+   "target": "policy:shipping-policy",
+   "charsBefore": 2765,
+   "charsAfter": 2698,
+   "hitsBefore": 1,
+   "hitsAfter": 0,
+   "removed": [
+    "plain-2bd"
+   ],
+   "shipBefore": {
+    "9–16": 1,
+    "10–17": 1,
+    "11–18": 1,
+    "15–30": 2,
+    "rows": 6
+   },
+   "shipAfter": {
+    "9–16": 1,
+    "10–17": 1,
+    "11–18": 1,
+    "15–30": 2,
+    "rows": 6
+   },
+   "blankRunsBefore": 0,
+   "blankRunsAfter": 0,
+   "changed": true,
+   "userErrors": [],
+   "apiSize": 2698
+  },
+  {
+   "store": "wardrobeclear",
+   "target": "policy:shipping-policy",
+   "charsBefore": 3720,
+   "charsAfter": 3660,
+   "hitsBefore": 1,
+   "hitsAfter": 0,
+   "removed": [
+    "combined-3bd(with Orders sentence kept)"
+   ],
+   "shipBefore": {
+    "9–16": 1,
+    "10–17": 1,
+    "11–18": 1,
+    "15–30": 2,
+    "rows": 11
+   },
+   "shipAfter": {
+    "9–16": 1,
+    "10–17": 1,
+    "11–18": 1,
+    "15–30": 2,
+    "rows": 11
+   },
+   "blankRunsBefore": 0,
+   "blankRunsAfter": 0,
+   "changed": true,
+   "userErrors": [],
+   "apiSize": 3660
+  },
+  {
+   "store": "glomyx",
+   "target": "page:shipping-delivery",
+   "charsBefore": 3828,
+   "charsAfter": 3761,
+   "hitsBefore": 1,
+   "hitsAfter": 0,
+   "removed": [
+    "plain-3bd"
+   ],
+   "shipBefore": {
+    "9–16": 1,
+    "10–17": 1,
+    "11–18": 1,
+    "15–30": 2,
+    "rows": 6
+   },
+   "shipAfter": {
+    "9–16": 1,
+    "10–17": 1,
+    "11–18": 1,
+    "15–30": 2,
+    "rows": 6
+   },
+   "blankRunsBefore": 0,
+   "blankRunsAfter": 0,
+   "changed": true,
+   "userErrors": [],
+   "apiSize": 3761
+  },
+  {
+   "store": "wardrobeclear",
+   "target": "page:shipping-policy",
+   "charsBefore": 4486,
+   "charsAfter": 4419,
+   "hitsBefore": 1,
+   "hitsAfter": 0,
+   "removed": [
+    "plain-3bd"
+   ],
+   "shipBefore": {
+    "9–16": 1,
+    "10–17": 1,
+    "11–18": 1,
+    "15–30": 2,
+    "rows": 11
+   },
+   "shipAfter": {
+    "9–16": 1,
+    "10–17": 1,
+    "11–18": 1,
+    "15–30": 2,
+    "rows": 11
+   },
+   "blankRunsBefore": 0,
+   "blankRunsAfter": 0,
+   "changed": true,
+   "userErrors": [],
+   "apiSize": 4419
+  }
+ ],
+ "errors": []
+}

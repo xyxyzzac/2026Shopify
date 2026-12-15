@@ -1,0 +1,35 @@
+{
+ "checkedAt": "2026-11-29T17:23:51.633Z",
+ "asset": {
+  "filename": "assets/hdt-policy.css",
+  "apiSizeBytes": "3709",
+  "typename": "OnlineStoreThemeFile",
+  "chars": 3580,
+  "first300": ".shopify-policy__title h1{\n  font-size: calc(var(--font-heading-scale) * 4.2rem);\n  color: #000;\n}\n.hdt-page-popup-delivery h4 {\n  font-size: 20px;\n  font-weight: 400;\n  display: inline-block;\n  position: relative;\n  line-height: 40px;\n  margin-bottom: 25px;\n  color: #000;\n}\n.hdt-page-popup-delivery",
+  "firstLine": ".shopify-policy__title h1{",
+  "openBraces": 43,
+  "closeBraces": 43,
+  "startsWithScopedRule": false,
+  "hasMarker": true,
+  "scopedSelectors": 25,
+  "opPageRuleOpeners": 2,
+  "scopedRuleOpeners": 2,
+  "unscopedRuleOpeners": 0,
+  "maxWidthRule": ".shopify-policy__body .op-page{max-width:860px;margin:0 auto;font-size:16px;line-height:1.75;color:#333}",
+  "commentBlocks": 5,
+  "commentBalance": [
+   5,
+   5
+  ]
+ },
+ "dom": {
+  "opPageDivAt": 103944,
+  "contextBefore": "em hdt-inline-block hdt-s-text2\">\n                  Shipping policy<style>.shopify-policy__title{display: none !important}</style>\n                </li>\n              </ul>\n            </nav></div>\n  </div></div>\n</div>\n\n</section><div class=\"shopify-policy__container\">\n  <div class=\"shopify-policy__title\">\n    <h1>Shipping policy</h1>\n  </div>\n\n  <div class=\"shopify-policy__body\">\n    <div class=\"rte\">\n        <div class=\"op-page\">\n<p><strong>Shipping &amp; Delivery</strong>",
+  "shopifyPolicyBodyPresent": true,
+  "rteClass": [
+   "<div class=\"rte\""
+  ],
+  "cssLinkTag": "<link href=\"//cdn.shopify.com/s/files/1/0866/4947/1064/t/18/assets/hdt-policy.css?v=134717557387061117031795972496\" rel=\"stylesheet\" type=\"text/css\" media=\"all\" />",
+  "mainContentWrap": "<main id=\"MainContent\" class=\"content-for-layout focus-none\" role=\"main\" tabindex=\"-1\">"
+ }
+}

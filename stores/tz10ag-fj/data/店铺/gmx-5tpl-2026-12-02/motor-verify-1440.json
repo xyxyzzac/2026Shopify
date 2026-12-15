@@ -1,0 +1,309 @@
+{
+ "tag": "motor",
+ "handle": "glomyx-motor-scent",
+ "width": 1440,
+ "info": {
+  "country": "AT",
+  "currency": "EUR",
+  "scrollW": 1440,
+  "innerW": 1440
+ },
+ "mapEntries": 22,
+ "variants": [
+  {
+   "id": "68351485444184",
+   "title": "Orange Raptor",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351468863576",
+   "title": "Black 911 GT3 RS",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485149272",
+   "title": "Olive Green 911 GT3 RS",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485182040",
+   "title": "Pink 911 GT3 RS",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485214808",
+   "title": "Black RS6 Avant",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485247576",
+   "title": "Grey RS6 Avant",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485280344",
+   "title": "British Green R8 V10 GT RWD",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485313112",
+   "title": "Red R8 V10 GT RWD",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485345880",
+   "title": "Grey Audi R8",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485378648",
+   "title": "Red Bull F1",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485411416",
+   "title": "Green M4",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485476952",
+   "title": "Blue Raptor",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485509720",
+   "title": "Red Raptor",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485542488",
+   "title": "Green Aventador SVJ",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485575256",
+   "title": "Orange Aventador SVJ",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485608024",
+   "title": "Black C63 AMG",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485640792",
+   "title": "Black G-Wagon",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485673560",
+   "title": "Silver AMG GT Black Series",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485706328",
+   "title": "Black Corvette Z06",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485739096",
+   "title": "Purple Hellcat",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485771864",
+   "title": "Black Ram TRX",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  },
+  {
+   "id": "68351485804632",
+   "title": "Grey Shelby GT500",
+   "price": "29.99",
+   "compareAt": "99.90",
+   "map": [
+    2999,
+    9990
+   ]
+  }
+ ],
+ "mapMismatch": 0,
+ "dom": [
+  {
+   "variant": "68351485444184",
+   "title": "Orange Raptor",
+   "now": "€29,99",
+   "was": "€99,90",
+   "display": "block",
+   "deco": "line-through",
+   "color": "rgb(154, 154, 154)",
+   "fontSize": "18px",
+   "nowBox": [
+    752,
+    193,
+    90,
+    44
+   ],
+   "wasBox": [
+    854,
+    203,
+    63,
+    31
+   ],
+   "scrollW": 1440,
+   "innerW": 1440
+  },
+  {
+   "variant": "68351485476952",
+   "title": "Blue Raptor",
+   "now": "€29,99",
+   "was": "€99,90",
+   "display": "block",
+   "deco": "line-through",
+   "color": "rgb(154, 154, 154)",
+   "fontSize": "18px",
+   "nowBox": [
+    752,
+    193,
+    90,
+    44
+   ],
+   "wasBox": [
+    854,
+    203,
+    63,
+    31
+   ],
+   "scrollW": 1440,
+   "innerW": 1440
+  },
+  {
+   "variant": "68351485804632",
+   "title": "Grey Shelby GT500",
+   "now": "€29,99",
+   "was": "€99,90",
+   "display": "block",
+   "deco": "line-through",
+   "color": "rgb(154, 154, 154)",
+   "fontSize": "18px",
+   "nowBox": [
+    752,
+    193,
+    90,
+    44
+   ],
+   "wasBox": [
+    854,
+    203,
+    63,
+    31
+   ],
+   "scrollW": 1440,
+   "innerW": 1440
+  }
+ ]
+}

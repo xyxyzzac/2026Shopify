@@ -1,0 +1,27 @@
+{
+ "status": 200,
+ "bytes": 383945,
+ "realHomes": 2,
+ "sub": 2,
+ "faqTitle": 2,
+ "faqItems": 6,
+ "trustTitle": 2,
+ "excellent": 2,
+ "mrCard": 7,
+ "trCard": 3,
+ "amber": 2,
+ "green": 2,
+ "names": {
+  "tom": 2,
+  "daniel": 4,
+  "sarah": 2,
+  "chris": 2,
+  "alex": 4,
+  "marcus": 4
+ },
+ "cdnImg": 9,
+ "myshopline": 0,
+ "hljssy": 0,
+ "price": 69,
+ "was": 1
+}

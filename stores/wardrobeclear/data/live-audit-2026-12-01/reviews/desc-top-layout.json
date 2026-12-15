@@ -1,0 +1,398 @@
+{
+ "m1440": {
+  "vw": 1440,
+  "panel": {
+   "x": 86,
+   "y": 2539,
+   "w": 1268,
+   "h": 6173
+  },
+  "kids": [
+   {
+    "tag": "section",
+    "cls": "",
+    "x": 86,
+    "y": 2539,
+    "w": 1268,
+    "h": 5170,
+    "text": "Description\nElevate your athletic style\n"
+   },
+   {
+    "tag": "h2",
+    "cls": "",
+    "x": 86,
+    "y": 7724,
+    "w": 1268,
+    "h": 62,
+    "text": "Find Your Fit"
+   },
+   {
+    "tag": "p",
+    "cls": "",
+    "x": 86,
+    "y": 7801,
+    "w": 1268,
+    "h": 51,
+    "text": "The final measurements for this style ar"
+   },
+   {
+    "tag": "h3",
+    "cls": "",
+    "x": 86,
+    "y": 7867,
+    "w": 1268,
+    "h": 48,
+    "text": "How to measure"
+   },
+   {
+    "tag": "div",
+    "cls": "hdt-scrollable-wrapper",
+    "x": 86,
+    "y": 7930,
+    "w": 1268,
+    "h": 304,
+    "text": "Measurement\tHow to take it\tBody or garme"
+   },
+   {
+    "tag": "h3",
+    "cls": "",
+    "x": 86,
+    "y": 8249,
+    "w": 1268,
+    "h": 48,
+    "text": "Garment flat vs body measurement"
+   },
+   {
+    "tag": "p",
+    "cls": "",
+    "x": 86,
+    "y": 8312,
+    "w": 1268,
+    "h": 102,
+    "text": "Our size figures are garment measurement"
+   },
+   {
+    "tag": "p",
+    "cls": "",
+    "x": 86,
+    "y": 8429,
+    "w": 1268,
+    "h": 51,
+    "text": "To check against a pair you already own:"
+   },
+   {
+    "tag": "h3",
+    "cls": "",
+    "x": 86,
+    "y": 8495,
+    "w": 1268,
+    "h": 48,
+    "text": "Fit of this style"
+   },
+   {
+    "tag": "p",
+    "cls": "",
+    "x": 86,
+    "y": 8558,
+    "w": 1268,
+    "h": 51,
+    "text": "This style has a wide leg and a loose-fi"
+   },
+   {
+    "tag": "h3",
+    "cls": "",
+    "x": 86,
+    "y": 8624,
+    "w": 1268,
+    "h": 48,
+    "text": "Not sure which size?"
+   },
+   {
+    "tag": "p",
+    "cls": "",
+    "x": 86,
+    "y": 8687,
+    "w": 1268,
+    "h": 26,
+    "text": "Not sure which size? Email support@wardr"
+   }
+  ],
+  "firstTable": {
+   "x": 87,
+   "y": 7931,
+   "w": 1266,
+   "h": 302
+  },
+  "tableWrap": {
+   "tag": "div",
+   "cls": "hdt-scrollable-wrapper",
+   "x": 86,
+   "y": 7930,
+   "w": 1268,
+   "h": 304
+  },
+  "tableStyle": {
+   "margin": "0px",
+   "float": "none",
+   "display": "table",
+   "width": "1266px"
+  },
+  "headings": [
+   {
+    "text": "Description",
+    "x": 86,
+    "y": 2539,
+    "w": 1268,
+    "h": 48
+   },
+   {
+    "text": "Find Your Fit",
+    "x": 86,
+    "y": 7724,
+    "w": 1268,
+    "h": 62
+   },
+   {
+    "text": "How to measure",
+    "x": 86,
+    "y": 7867,
+    "w": 1268,
+    "h": 48
+   }
+  ],
+  "tabBtns": [
+   {
+    "text": "Description",
+    "color": "rgb(17, 17, 17)",
+    "fontSize": "19px",
+    "opacity": "1",
+    "fontWeight": "600",
+    "x": 89,
+    "y": 2444,
+    "w": 102,
+    "h": 60
+   },
+   {
+    "text": "Additional Information",
+    "color": "rgb(17, 17, 17)",
+    "fontSize": "19px",
+    "opacity": "1",
+    "fontWeight": "600",
+    "x": 241,
+    "y": 2444,
+    "w": 196,
+    "h": 60
+   },
+   {
+    "text": "Return Policies",
+    "color": "rgb(17, 17, 17)",
+    "fontSize": "19px",
+    "opacity": "1",
+    "fontWeight": "600",
+    "x": 487,
+    "y": 2444,
+    "w": 131,
+    "h": 60
+   }
+  ],
+  "panelBg": "rgba(0, 0, 0, 0)"
+ },
+ "m390": {
+  "vw": 390,
+  "panel": {
+   "x": 31,
+   "y": 3625,
+   "w": 328,
+   "h": 5157
+  },
+  "kids": [
+   {
+    "tag": "section",
+    "cls": "",
+    "x": 31,
+    "y": 3625,
+    "w": 328,
+    "h": 3327,
+    "text": "Description\nElevate your athletic style\n"
+   },
+   {
+    "tag": "h2",
+    "cls": "",
+    "x": 31,
+    "y": 6967,
+    "w": 328,
+    "h": 30,
+    "text": "Find Your Fit"
+   },
+   {
+    "tag": "p",
+    "cls": "",
+    "x": 31,
+    "y": 7011,
+    "w": 328,
+    "h": 128,
+    "text": "The final measurements for this style ar"
+   },
+   {
+    "tag": "h3",
+    "cls": "",
+    "x": 31,
+    "y": 7154,
+    "w": 328,
+    "h": 24,
+    "text": "How to measure"
+   },
+   {
+    "tag": "div",
+    "cls": "hdt-scrollable-wrapper",
+    "x": 31,
+    "y": 7193,
+    "w": 328,
+    "h": 672,
+    "text": "Measurement\tHow to take it\tBody or garme"
+   },
+   {
+    "tag": "h3",
+    "cls": "",
+    "x": 31,
+    "y": 7880,
+    "w": 328,
+    "h": 24,
+    "text": "Garment flat vs body measurement"
+   },
+   {
+    "tag": "p",
+    "cls": "",
+    "x": 31,
+    "y": 7919,
+    "w": 328,
+    "h": 332,
+    "text": "Our size figures are garment measurement"
+   },
+   {
+    "tag": "p",
+    "cls": "",
+    "x": 31,
+    "y": 8265,
+    "w": 328,
+    "h": 179,
+    "text": "To check against a pair you already own:"
+   },
+   {
+    "tag": "h3",
+    "cls": "",
+    "x": 31,
+    "y": 8459,
+    "w": 328,
+    "h": 24,
+    "text": "Fit of this style"
+   },
+   {
+    "tag": "p",
+    "cls": "",
+    "x": 31,
+    "y": 8498,
+    "w": 328,
+    "h": 128,
+    "text": "This style has a wide leg and a loose-fi"
+   },
+   {
+    "tag": "h3",
+    "cls": "",
+    "x": 31,
+    "y": 8640,
+    "w": 328,
+    "h": 24,
+    "text": "Not sure which size?"
+   },
+   {
+    "tag": "p",
+    "cls": "",
+    "x": 31,
+    "y": 8679,
+    "w": 328,
+    "h": 102,
+    "text": "Not sure which size? Email support@wardr"
+   }
+  ],
+  "firstTable": {
+   "x": 32,
+   "y": 7194,
+   "w": 326,
+   "h": 670
+  },
+  "tableWrap": {
+   "tag": "div",
+   "cls": "hdt-scrollable-wrapper",
+   "x": 31,
+   "y": 7193,
+   "w": 328,
+   "h": 672
+  },
+  "tableStyle": {
+   "margin": "0px",
+   "float": "none",
+   "display": "table",
+   "width": "326px"
+  },
+  "headings": [
+   {
+    "text": "Description",
+    "x": 31,
+    "y": 3625,
+    "w": 328,
+    "h": 24
+   },
+   {
+    "text": "Find Your Fit",
+    "x": 31,
+    "y": 6967,
+    "w": 328,
+    "h": 30
+   },
+   {
+    "text": "How to measure",
+    "x": 31,
+    "y": 7154,
+    "w": 328,
+    "h": 24
+   }
+  ],
+  "tabBtns": [
+   {
+    "text": "Description",
+    "color": "rgb(17, 17, 17)",
+    "fontSize": "15px",
+    "opacity": "1",
+    "fontWeight": "600",
+    "x": 31,
+    "y": 3563,
+    "w": 80,
+    "h": 42
+   },
+   {
+    "text": "Additional Information",
+    "color": "rgb(17, 17, 17)",
+    "fontSize": "15px",
+    "opacity": "1",
+    "fontWeight": "600",
+    "x": 136,
+    "y": 3563,
+    "w": 155,
+    "h": 42
+   },
+   {
+    "text": "Return Policies",
+    "color": "rgb(17, 17, 17)",
+    "fontSize": "15px",
+    "opacity": "1",
+    "fontWeight": "600",
+    "x": 316,
+    "y": 3563,
+    "w": 104,
+    "h": 42
+   }
+  ],
+  "panelBg": "rgba(0, 0, 0, 0)"
+ }
+}

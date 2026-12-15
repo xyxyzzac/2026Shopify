@@ -1,0 +1,20 @@
+[
+ {
+  "key": "title",
+  "value": "Contact Us",
+  "digest": "98b67063cf8e584d75e53b88472ee85473e01e0ea16f29ece9cc98f4a2710494",
+  "locale": "en"
+ },
+ {
+  "key": "body_html",
+  "value": "<style>\n.op-page{max-width:860px;margin:0 auto;font-size:16px;line-height:1.75;color:#333}\n.op-page h1,.op-page h2,.op-page h3{line-height:1.35;font-weight:600;margin:1.6em 0 .55em}\n.op-page h1{font-size:28px}\n.op-page h2{font-size:24px;margin-top:2em}\n.op-page h3{font-size:19px}\n.op-page p{margin:0 0 1em}\n.op-page ul,.op-page ol{margin:0 0 1em;padding-left:1.4em}\n.op-page li{margin:.4em 0}\n.op-page a{text-decoration:underline}\n.op-page object{display:block;margin:1em 0}\n.op-page strong{font-weight:600}\n.op-page table{width:100%;border-collapse:collapse;margin:1em 0}\n.op-page th,.op-page td{padding:10px 12px;border-bottom:1px solid #e5e5e5;text-align:left}\n.op-page th{font-weight:600}\n.op-page .op-toc{margin:0 0 1.5em;padding-left:1.4em}\n@media (max-width:749px){.op-page{font-size:15px;line-height:1.7}.op-page h2{font-size:20px}.op-page h3{font-size:17px}.op-page th,.op-page td{padding:8px 10px}}\n</style>\n<div class=\"op-page\">\n<p>We are here to help with any questions about your order, our products or our services.</p>\n\n<h2 id=\"customer-support\">1. Customer Support</h2>\n<p>Email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a> and include your order number if applicable. Our team is here to assist you with any concerns.</p>\n\n<h2 id=\"response-time\">2. Response Time</h2>\n<p>We reply within 1 business day, Monday to Friday. Refund requests may take a further business day for approval.</p>\n\n<h2 id=\"business-hours\">3. Business Hours</h2>\n<p>Monday to Friday: 09:00–18:00. Weekends: 09:00–17:00.</p>\n\n<h2 id=\"company-information\">4. Company Information</h2>\n<p>WardrobeClear is a brand operated by Winway International Trade Co., Limited.</p>\n<p><strong>Winway International Trade Co., Limited</strong><br>\nUnit 903E, 9/F., Cameron Commercial Centre, 458-468 Hennessy Road, Causeway Bay, Hong Kong</p>\n</div>",
+  "digest": "7910ed74b48b2106f3e8c519b30c4924dc862a5d9733bd7158f3d181f9d46d3d",
+  "locale": "en"
+ },
+ {
+  "key": "handle",
+  "value": "contact-us",
+  "digest": "b46c3766f5b728b4aceba6ff97e2fbe5b927b62c4cc2c67833778dc400902db5",
+  "locale": "en"
+ }
+]

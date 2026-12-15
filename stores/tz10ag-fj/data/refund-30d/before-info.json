@@ -1,0 +1,12 @@
+{
+ "policyId": "gid://shopify/ShopPolicy/49182474328",
+ "policyUrl": "https://checkout.shopify.com/86649471064/policies/49182474328.html?locale=en",
+ "policyChars": 4997,
+ "policySha": "c47bc66aae6bb7e9ec8da9af93079deb3fa1159c6780cfece417841aaa162e85",
+ "pageId": "gid://shopify/Page/167995441240",
+ "pageHandle": "return-policy",
+ "pageChars": 6116,
+ "pageSha": "23fa0a2129b4100f63c0b7b5134e065bffcc849448699becd40100908f350802",
+ "pageUpdatedAt": "2026-11-27T20:59:18Z",
+ "equal": false
+}

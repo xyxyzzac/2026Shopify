@@ -1,0 +1,68 @@
+{
+ "1750-current": {
+  "secMt": "56px",
+  "rvPt": "64px",
+  "cardToHead": 201,
+  "headToCards": 32,
+  "nextSectionGap": 0,
+  "overlap": false,
+  "pageH": 11415,
+  "overflow": 0,
+  "items": 6
+ },
+ "1750-A": {
+  "secMt": "56px",
+  "rvPt": "64px",
+  "cardToHead": 201,
+  "headToCards": 32,
+  "nextSectionGap": 0,
+  "overlap": false,
+  "pageH": 11415,
+  "overflow": 0,
+  "items": 6
+ },
+ "1440-current": {
+  "secMt": "56px",
+  "rvPt": "64px",
+  "cardToHead": 201,
+  "headToCards": 32,
+  "nextSectionGap": 0,
+  "overlap": false,
+  "pageH": 11638,
+  "overflow": 0,
+  "items": 6
+ },
+ "1440-A": {
+  "secMt": "56px",
+  "rvPt": "64px",
+  "cardToHead": 201,
+  "headToCards": 32,
+  "nextSectionGap": 0,
+  "overlap": false,
+  "pageH": 11638,
+  "overflow": 0,
+  "items": 6
+ },
+ "390-current": {
+  "secMt": "39px",
+  "rvPt": "40px",
+  "cardToHead": 120,
+  "headToCards": 32,
+  "nextSectionGap": 0,
+  "overlap": false,
+  "pageH": 13233,
+  "overflow": 0,
+  "items": 6
+ },
+ "390-A": {
+  "secMt": "-40px",
+  "rvPt": "40px",
+  "cardToHead": 41,
+  "headToCards": 32,
+  "nextSectionGap": 0,
+  "overlap": false,
+  "pageH": 13618,
+  "overflow": 0,
+  "items": 6
+ }
+}

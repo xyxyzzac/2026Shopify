@@ -1,0 +1,55 @@
+[
+  {
+    "file": "sections/main-product.liquid",
+    "len": 10628,
+    "showPriceVariant": [],
+    "dataMoney": 1,
+    "stickyPriceSpan": 2,
+    "addToCartDashPrice": false,
+    "typoProduc": 0
+  },
+  {
+    "file": "templates/product.1to1-cam.json",
+    "len": 10439,
+    "showPriceVariant": [
+      "false"
+    ],
+    "dataMoney": 0,
+    "stickyPriceSpan": 0,
+    "addToCartDashPrice": false,
+    "typoProduc": 0
+  },
+  {
+    "file": "templates/product.1to1.json",
+    "len": 7806,
+    "showPriceVariant": [
+      "false"
+    ],
+    "dataMoney": 0,
+    "stickyPriceSpan": 0,
+    "addToCartDashPrice": false,
+    "typoProduc": 0
+  },
+  {
+    "file": "templates/product.christmas.json",
+    "len": 5137,
+    "showPriceVariant": [
+      "false"
+    ],
+    "dataMoney": 0,
+    "stickyPriceSpan": 0,
+    "addToCartDashPrice": false,
+    "typoProduc": 0
+  },
+  {
+    "file": "templates/product.json",
+    "len": 28927,
+    "showPriceVariant": [
+      "true"
+    ],
+    "dataMoney": 0,
+    "stickyPriceSpan": 0,
+    "addToCartDashPrice": false,
+    "typoProduc": 0
+  }
+]

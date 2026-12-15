@@ -1,0 +1,35 @@
+[
+ {
+  "key": "templates/product.1to1.json",
+  "size": 8682,
+  "chars": 8680,
+  "show_price_variant_false": 1,
+  "show_price_variant_true": 0,
+  "returnsBadge": 2,
+  "returnsText": 2,
+  "sticky_atc_true": 1,
+  "priceLine": 2
+ },
+ {
+  "key": "templates/product.1to1-cam.json",
+  "size": 11384,
+  "chars": 11382,
+  "show_price_variant_false": 1,
+  "show_price_variant_true": 0,
+  "returnsBadge": 2,
+  "returnsText": 2,
+  "sticky_atc_true": 1,
+  "priceLine": 2
+ },
+ {
+  "key": "templates/product.christmas.json",
+  "size": 6004,
+  "chars": 5993,
+  "show_price_variant_false": 1,
+  "show_price_variant_true": 0,
+  "returnsBadge": 2,
+  "returnsText": 2,
+  "sticky_atc_true": 1,
+  "priceLine": 2
+ }
+]

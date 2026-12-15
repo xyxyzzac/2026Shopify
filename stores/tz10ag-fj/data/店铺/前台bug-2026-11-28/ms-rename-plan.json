@@ -1,0 +1,481 @@
+{
+  "generatedAt": "2026-11-27T18:10:19.468Z",
+  "productId": "gid://shopify/Product/15581340008536",
+  "optionId": "gid://shopify/ProductOption/18073319899224",
+  "optionName": "Color",
+  "rows": [
+    {
+      "old": "Black 911 GT3 RS",
+      "new": "Black Coupe",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521030701144",
+      "variantId": "gid://shopify/ProductVariant/68351468863576",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-BLACK-911-GT3-RS",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Olive Green 911 GT3 RS",
+      "new": "Olive Green Coupe",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521030733912",
+      "variantId": "gid://shopify/ProductVariant/68351485149272",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-OLIVE-GREEN-911-GT3-RS",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Pink 911 GT3 RS",
+      "new": "Pink Coupe",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521030766680",
+      "variantId": "gid://shopify/ProductVariant/68351485182040",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-PINK-911-GT3-RS",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Black RS6 Avant",
+      "new": "Black Estate",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521030799448",
+      "variantId": "gid://shopify/ProductVariant/68351485214808",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-BLACK-RS6-AVANT",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Grey RS6 Avant",
+      "new": "Grey Estate",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521030832216",
+      "variantId": "gid://shopify/ProductVariant/68351485247576",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-GREY-RS6-AVANT",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "British Green R8 V10 GT RWD",
+      "new": "British Green Sports Coupe",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521030864984",
+      "variantId": "gid://shopify/ProductVariant/68351485280344",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-BRITISH-GREEN-R8-V10-G",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Red R8 V10 GT RWD",
+      "new": "Red Sports Coupe",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521030897752",
+      "variantId": "gid://shopify/ProductVariant/68351485313112",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-RED-R8-V10-GT-RWD",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Grey Audi R8",
+      "new": "Grey Sports Coupe",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521030930520",
+      "variantId": "gid://shopify/ProductVariant/68351485345880",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-GREY-AUDI-R8",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Red Bull F1",
+      "new": "Red Racing",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521030963288",
+      "variantId": "gid://shopify/ProductVariant/68351485378648",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-RED-BULL-F1",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Green M4",
+      "new": "Green Sports Coupe",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521030996056",
+      "variantId": "gid://shopify/ProductVariant/68351485411416",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-GREEN-M4",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Orange Raptor",
+      "new": "Orange Pickup",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521031028824",
+      "variantId": "gid://shopify/ProductVariant/68351485444184",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-ORANGE-RAPTOR",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Blue Raptor",
+      "new": "Blue Pickup",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521031061592",
+      "variantId": "gid://shopify/ProductVariant/68351485476952",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-BLUE-RAPTOR",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Red Raptor",
+      "new": "Red Pickup",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521031094360",
+      "variantId": "gid://shopify/ProductVariant/68351485509720",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-RED-RAPTOR",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Green Aventador SVJ",
+      "new": "Green Supercar",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521031127128",
+      "variantId": "gid://shopify/ProductVariant/68351485542488",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-GREEN-AVENTADOR-SVJ",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Orange Aventador SVJ",
+      "new": "Orange Supercar",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521031159896",
+      "variantId": "gid://shopify/ProductVariant/68351485575256",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-ORANGE-AVENTADOR-SVJ",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Black C63 AMG",
+      "new": "Black Sedan",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521031192664",
+      "variantId": "gid://shopify/ProductVariant/68351485608024",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-BLACK-C63-AMG",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Black G-Wagon",
+      "new": "Black SUV",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521031225432",
+      "variantId": "gid://shopify/ProductVariant/68351485640792",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-BLACK-G-WAGON",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Silver AMG GT Black Series",
+      "new": "Silver Sports Coupe",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521031258200",
+      "variantId": "gid://shopify/ProductVariant/68351485673560",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-SILVER-AMG-GT-BLACK-SE",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Black Corvette Z06",
+      "new": "Black Muscle Coupe",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521031290968",
+      "variantId": "gid://shopify/ProductVariant/68351485706328",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-BLACK-CORVETTE-Z06",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Purple Hellcat",
+      "new": "Purple Muscle Coupe",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521031323736",
+      "variantId": "gid://shopify/ProductVariant/68351485739096",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-PURPLE-HELLCAT",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Black Ram TRX",
+      "new": "Black Pickup",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521031356504",
+      "variantId": "gid://shopify/ProductVariant/68351485771864",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-BLACK-RAM-TRX",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    },
+    {
+      "old": "Grey Shelby GT500",
+      "new": "Grey Muscle Coupe",
+      "optionValueId": "gid://shopify/ProductOptionValue/15521031389272",
+      "variantId": "gid://shopify/ProductVariant/68351485804632",
+      "price": "29.99",
+      "compareAtPrice": null,
+      "barcode": null,
+      "sku": "MS-GREY-SHELBY-GT500",
+      "imageId": null,
+      "inventoryPolicy": "CONTINUE"
+    }
+  ],
+  "forward": {
+    "productId": "gid://shopify/Product/15581340008536",
+    "option": {
+      "id": "gid://shopify/ProductOption/18073319899224"
+    },
+    "optionValuesToUpdate": [
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030701144",
+        "name": "Black Coupe"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030733912",
+        "name": "Olive Green Coupe"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030766680",
+        "name": "Pink Coupe"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030799448",
+        "name": "Black Estate"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030832216",
+        "name": "Grey Estate"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030864984",
+        "name": "British Green Sports Coupe"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030897752",
+        "name": "Red Sports Coupe"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030930520",
+        "name": "Grey Sports Coupe"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030963288",
+        "name": "Red Racing"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030996056",
+        "name": "Green Sports Coupe"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031028824",
+        "name": "Orange Pickup"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031061592",
+        "name": "Blue Pickup"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031094360",
+        "name": "Red Pickup"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031127128",
+        "name": "Green Supercar"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031159896",
+        "name": "Orange Supercar"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031192664",
+        "name": "Black Sedan"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031225432",
+        "name": "Black SUV"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031258200",
+        "name": "Silver Sports Coupe"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031290968",
+        "name": "Black Muscle Coupe"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031323736",
+        "name": "Purple Muscle Coupe"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031356504",
+        "name": "Black Pickup"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031389272",
+        "name": "Grey Muscle Coupe"
+      }
+    ],
+    "variantStrategy": "LEAVE_AS_IS"
+  },
+  "reverse": {
+    "productId": "gid://shopify/Product/15581340008536",
+    "option": {
+      "id": "gid://shopify/ProductOption/18073319899224"
+    },
+    "optionValuesToUpdate": [
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030701144",
+        "name": "Black 911 GT3 RS"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030733912",
+        "name": "Olive Green 911 GT3 RS"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030766680",
+        "name": "Pink 911 GT3 RS"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030799448",
+        "name": "Black RS6 Avant"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030832216",
+        "name": "Grey RS6 Avant"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030864984",
+        "name": "British Green R8 V10 GT RWD"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030897752",
+        "name": "Red R8 V10 GT RWD"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030930520",
+        "name": "Grey Audi R8"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030963288",
+        "name": "Red Bull F1"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521030996056",
+        "name": "Green M4"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031028824",
+        "name": "Orange Raptor"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031061592",
+        "name": "Blue Raptor"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031094360",
+        "name": "Red Raptor"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031127128",
+        "name": "Green Aventador SVJ"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031159896",
+        "name": "Orange Aventador SVJ"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031192664",
+        "name": "Black C63 AMG"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031225432",
+        "name": "Black G-Wagon"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031258200",
+        "name": "Silver AMG GT Black Series"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031290968",
+        "name": "Black Corvette Z06"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031323736",
+        "name": "Purple Hellcat"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031356504",
+        "name": "Black Ram TRX"
+      },
+      {
+        "id": "gid://shopify/ProductOptionValue/15521031389272",
+        "name": "Grey Shelby GT500"
+      }
+    ],
+    "variantStrategy": "LEAVE_AS_IS"
+  },
+  "classes": [
+    "Coupe",
+    "Sports Coupe",
+    "Muscle Coupe",
+    "Supercar",
+    "Racing",
+    "Estate",
+    "Sedan",
+    "SUV",
+    "Pickup"
+  ],
+  "checks": {
+    "uniqueNewNames": true,
+    "errors": []
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "docH": 12310,
+  "secs": [
+    {
+      "top": 128,
+      "h": 10789,
+      "tag": "div",
+      "cls": "section ",
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px"
+    },
+    {
+      "top": 10997,
+      "h": 382,
+      "tag": "section",
+      "cls": "kavloxel-care-box",
+      "padT": "0px",
+      "padB": "0px",
+      "marT": "0px"
+    }
+  ]
+}

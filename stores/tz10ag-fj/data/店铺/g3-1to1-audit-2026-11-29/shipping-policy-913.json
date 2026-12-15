@@ -1,0 +1,29 @@
+{
+ "before": {
+  "len": 3851,
+  "sha": "b8429a7337e3b244",
+  "n912": 1,
+  "n913": 0,
+  "n914": 1,
+  "n1018": 1,
+  "n1530": 2,
+  "ctx912": [
+   "tion</th><th>Estimated shipping time</th></tr></thead> <tbody> <tr><td>Europe, UK</td><td>9–12 business days</td></tr> <tr><td>Canada, USA, EU</td><td>9–14 business days</td></tr> <tr>"
+  ]
+ },
+ "after": {
+  "len": 3851,
+  "sha": "2ff04dabec21b936",
+  "n912": 0,
+  "n913": 1,
+  "n914": 1,
+  "n1018": 1,
+  "n1530": 2,
+  "ctx913": [
+   "tion</th><th>Estimated shipping time</th></tr></thead> <tbody> <tr><td>Europe, UK</td><td>9–13 business days</td></tr> <tr><td>Canada, USA, EU</td><td>9–14 business days</td></tr> <tr>"
+  ],
+  "otherDiff": true
+ },
+ "userErrors": [],
+ "at": "2026-11-28T17:11:39.889Z"
+}

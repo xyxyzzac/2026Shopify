@@ -1,0 +1,31 @@
+{
+  "at": "2026-11-28T14:20:22.674Z",
+  "before": [
+    "glomyx-4k-64mp-flip-screen-digital-camera",
+    "glomyx-motor-scent",
+    "brightmas-smart-balcony-lights",
+    "diy-led-pixel-curtain-lights",
+    "merryglow-christmas-sky-projector-220307684601",
+    "glowlume-lights",
+    "christmas"
+  ],
+  "moves": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ],
+  "userErrors": [],
+  "after": [
+    "brightmas-smart-balcony-lights",
+    "diy-led-pixel-curtain-lights",
+    "glowlume-lights",
+    "christmas",
+    "merryglow-christmas-sky-projector-220307684601",
+    "glomyx-motor-scent",
+    "glomyx-4k-64mp-flip-screen-digital-camera"
+  ]
+}

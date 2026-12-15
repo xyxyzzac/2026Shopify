@@ -1,0 +1,743 @@
+{
+ "glomyx": {
+  "themes": [
+   {
+    "id": "gid://shopify/OnlineStoreTheme/188078620760",
+    "name": "Horizon",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/188122333272",
+    "name": "c012ad631a8e543ebd09c24a47c861eb",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/188211855448",
+    "name": "ZZ-作废-c012ad631a8e543ebd09c24a47c861eb 的副本-11-28",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/188255174744",
+    "name": "ZZ-作废-glomyx-staging-2026-11-10-11-28",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/188964012120",
+    "name": "ZZ-作废-ship-timing-2026-11-25-11-28",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189060284504",
+    "name": "ZZ-作废-Copy of ship-timing-2026-11-25-11-28",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189060415576",
+    "name": "ZZ-作废-Copy of ship-timing-2026-11-25-11-28",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189061070936",
+    "name": "ZZ-作废-promo-bar-2026-11-28-11-28",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189061136472",
+    "name": "ZZ-作废-pdp-1to1-2026-11-28-11-28",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189061333080",
+    "name": "ZZ-作废-Copy of pdp-1to1-2026-11-28-11-28",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189061365848",
+    "name": "回滚版-pdp-1to1-2026-11-28",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189061595224",
+    "name": "ZZ-作废-pdp-1to1-v2-2026-11-28-11-28",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189062381656",
+    "name": "pdp-1to1-v3-2026-11-28",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189064249432",
+    "name": "home-cats-2026-11-28",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189067198552",
+    "name": "pdp-cam-1to1-2026-11-28",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189088039000",
+    "name": "pdp-cam-1to1-2026-11-28-type-A-2026-11-28",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189088202840",
+    "name": "pdp-cam-1to1-2026-11-28-type-A-orange-2026-11-28",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189095772248",
+    "name": "pdp-motor-1to1-2026-11-28",
+    "role": "MAIN"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189095968856",
+    "name": "pdp-curtain-1to1-2026-11-28",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189096034392",
+    "name": "pdp-glow-1to1-2026-11-28",
+    "role": "UNPUBLISHED"
+   }
+  ],
+  "main": {
+   "id": "gid://shopify/OnlineStoreTheme/189095772248",
+   "name": "pdp-motor-1to1-2026-11-28",
+   "role": "MAIN"
+  },
+  "fileCount": 250,
+  "footerish": [
+   "assets/hdt-newsletter-popup.css",
+   "assets/newsletter.css",
+   "blocks/_newsletter.liquid",
+   "blocks/_newsletter_2.liquid",
+   "blocks/_payment_icons.liquid",
+   "blocks/_product-payment-terms.liquid",
+   "sections/footer-group.json",
+   "sections/footer.liquid"
+  ],
+  "sections": [
+   "sections/404.liquid",
+   "sections/accordion.liquid",
+   "sections/accordion_inline.liquid",
+   "sections/announcement-bar.liquid",
+   "sections/apps.liquid",
+   "sections/back_top.liquid",
+   "sections/banner-carousel.liquid",
+   "sections/banner-masonry.liquid",
+   "sections/banner-product-grid.liquid",
+   "sections/banner.liquid",
+   "sections/blog.liquid",
+   "sections/blog_new.liquid",
+   "sections/brands.liquid",
+   "sections/brc-nav-product.liquid",
+   "sections/bundle-product.liquid",
+   "sections/cart-drawer.liquid",
+   "sections/categories-section.liquid",
+   "sections/collection-list-simple.liquid",
+   "sections/collections-list-manual.liquid",
+   "sections/collections-list-tabs.liquid",
+   "sections/collections-list.liquid",
+   "sections/color-swatch.liquid",
+   "sections/compare-offcanvas.liquid",
+   "sections/config-group.json",
+   "sections/cookie-popup.liquid",
+   "sections/cookies.liquid",
+   "sections/custom-line.liquid",
+   "sections/custom-liquid.liquid",
+   "sections/custom-section.liquid",
+   "sections/desc-fullwidth.liquid",
+   "sections/discount-collection.liquid",
+   "sections/exit-popup.liquid",
+   "sections/featured-collection-carousel.liquid",
+   "sections/featured-collection-grid.liquid",
+   "sections/featured-product.liquid",
+   "sections/footer-group.json",
+   "sections/footer.liquid",
+   "sections/form_contact-width-text.liquid",
+   "sections/gmx-product-grid.liquid",
+   "sections/hdt_predictive-search.liquid",
+   "sections/hdt_predictive-search2.liquid",
+   "sections/header-e-commerce.liquid",
+   "sections/header-group.json",
+   "sections/header-inline.liquid",
+   "sections/header-menu-bottom.liquid",
+   "sections/heading-article.liquid",
+   "sections/heading-collection.liquid",
+   "sections/hero-image.liquid",
+   "sections/home-catcards.liquid",
+   "sections/home-hero-banner.liquid",
+   "sections/icon-box.liquid",
+   "sections/image-gallery-manual.liquid",
+   "sections/image-gallery.liquid",
+   "sections/image-with-tabs-content.liquid",
+   "sections/image_text.liquid",
+   "sections/infinite-loop-slider.liquid",
+   "sections/instagram-feed-api.liquid",
+   "sections/lookbook-carousel.liquid",
+   "sections/lookbook-product.liquid",
+   "sections/main-account.liquid",
+   "sections/main-activate-account.liquid",
+   "sections/main-addresses.liquid"
+  ],
+  "filesRead": [
+   [
+    "sections/footer-group.json",
+    4102
+   ],
+   [
+    "sections/footer.liquid",
+    33865
+   ]
+  ],
+  "footer": {
+   "AM-18:00": 1,
+   "AM – 18": 0,
+   "klarna(any case)": 1,
+   "AM-17:00": 1
+  },
+  "index": {
+   "size": 72845,
+   "newsletterKeys": 0,
+   "subscribeKeys": 0,
+   "sectionTypes": [
+    "hero-image",
+    "heading",
+    "spacer",
+    "paragraph",
+    "spacer",
+    "button",
+    "spacer",
+    "slideshow",
+    "_slide-item",
+    "text",
+    "heading",
+    "spacer",
+    "text",
+    "spacer",
+    "button",
+    "_slide-item",
+    "heading",
+    "spacer",
+    "text",
+    "spacer",
+    "button",
+    "_slide-item",
+    "heading",
+    "spacer",
+    "text",
+    "spacer",
+    "button",
+    "featured-product",
+    "_group-product",
+    "_product-title",
+    "_product-badges",
+    "_product-price",
+    "_product-countdown",
+    "_product-variant-picker",
+    "_quantity-selector",
+    "_product-buy-button",
+    "_product_back_instock",
+    "_delivery_return",
+    "_product-trust-badge",
+    "_product-medias",
+    "featured-collection-carousel",
+    "_collection_heading",
+    "heading",
+    "_heading_slider_button",
+    "featured-product",
+    "_group-product",
+    "_product-title",
+    "_product-badges",
+    "_product-price",
+    "_product-countdown",
+    "_product-variant-picker",
+    "_quantity-selector",
+    "_product-buy-button",
+    "_product_back_instock",
+    "_delivery_return",
+    "_product-trust-badge",
+    "_product-medias",
+    "collections-list",
+    "collection_item",
+    "collection_item",
+    "collection_item",
+    "collection_item",
+    "collection_item",
+    "collection_item",
+    "collection_item",
+    "lookbook-product",
+    "pin_product",
+    "pin_product",
+    "pin_product",
+    "pin_product",
+    "pin_product",
+    "pin_product",
+    "featured-collection-carousel",
+    "_collection_heading",
+    "heading",
+    "_heading_slider_button",
+    "hero-image",
+    "heading",
+    "spacer",
+    "text",
+    "spacer",
+    "_countdown",
+    "spacer",
+    "button",
+    "icon-box",
+    "_icon_block",
+    "heading",
+    "spacer",
+    "text",
+    "_icon_block",
+    "heading",
+    "spacer",
+    "text",
+    "_icon_block",
+    "heading",
+    "spacer",
+    "text",
+    "section-heading",
+    "image-gallery",
+    "_gallery_item",
+    "_gallery_item",
+    "_gallery_item",
+    "_gallery_item",
+    "_gallery_item",
+    "section-heading",
+    "heading",
+    "text",
+    "lookbook-product",
+    "pin_product",
+    "pin_product",
+    "_blocks",
+    "ai_gen_block_f849b00",
+    "home-hero-banner",
+    "gmx-product-grid"
+   ]
+  },
+  "footerGroup": {
+   "size": 4102,
+   "klarna": 1,
+   "am18": 1
+  }
+ },
+ "wc": {
+  "themes": [
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189617275113",
+    "name": "Horizon",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189864935657",
+    "name": "11/6",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189872472297",
+    "name": "New Theme",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189955801321",
+    "name": "fix-2026-11-08",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/189961601257",
+    "name": "fix-2026-11-09",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/190024319209",
+    "name": "selector-only-2026-11-10",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/190029922537",
+    "name": "copyright-2026-11-10",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/190030381289",
+    "name": "company-copyright-2026-11-10",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/190034870505",
+    "name": "selector-4items-2026-11-10",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/190090936553",
+    "name": "oceanpayment-2026-11-12",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/190093623529",
+    "name": "contact-unify-2026-11-12",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/190232166633",
+    "name": "d8-shipping-fix-2026-11-15",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/190656872681",
+    "name": "d22-pdp-media-fix-2026-11-25",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/190670962921",
+    "name": "ship-timing-2026-11-25",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/190755537129",
+    "name": "Copy of ship-timing-2026-11-25",
+    "role": "UNPUBLISHED"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/190777622761",
+    "name": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+    "role": "MAIN"
+   },
+   {
+    "id": "gid://shopify/OnlineStoreTheme/190777721065",
+    "name": "Copy of ship-timing-2026-11-25-type-A-orange-20...",
+    "role": "UNPUBLISHED"
+   }
+  ],
+  "main": {
+   "id": "gid://shopify/OnlineStoreTheme/190777622761",
+   "name": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+   "role": "MAIN"
+  },
+  "fileCount": 250,
+  "footerish": [
+   "assets/hdt-newsletter-popup.css",
+   "assets/newsletter.css",
+   "blocks/_newsletter.liquid",
+   "blocks/_newsletter_2.liquid",
+   "blocks/_payment_icons.liquid",
+   "blocks/_product-payment-terms.liquid",
+   "sections/footer-group.json",
+   "sections/footer.liquid"
+  ],
+  "sections": [
+   "sections/404.liquid",
+   "sections/accordion.liquid",
+   "sections/accordion_inline.liquid",
+   "sections/announcement-bar.liquid",
+   "sections/apps.liquid",
+   "sections/back_top.liquid",
+   "sections/banner-carousel.liquid",
+   "sections/banner-masonry.liquid",
+   "sections/banner-product-grid.liquid",
+   "sections/banner.liquid",
+   "sections/blog.liquid",
+   "sections/blog_new.liquid",
+   "sections/brands.liquid",
+   "sections/brc-nav-product.liquid",
+   "sections/bundle-product.liquid",
+   "sections/cart-drawer.liquid",
+   "sections/categories-section.liquid",
+   "sections/collection-list-simple.liquid",
+   "sections/collections-list-manual.liquid",
+   "sections/collections-list-tabs.liquid",
+   "sections/collections-list.liquid",
+   "sections/color-swatch.liquid",
+   "sections/compare-offcanvas.liquid",
+   "sections/config-group.json",
+   "sections/cookie-popup.liquid",
+   "sections/cookies.liquid",
+   "sections/custom-line.liquid",
+   "sections/custom-liquid.liquid",
+   "sections/custom-section.liquid",
+   "sections/discount-collection.liquid",
+   "sections/exit-popup.liquid",
+   "sections/featured-collection-carousel.liquid",
+   "sections/featured-collection-grid.liquid",
+   "sections/featured-product.liquid",
+   "sections/footer-group.json",
+   "sections/footer.liquid",
+   "sections/form_contact-width-text.liquid",
+   "sections/hdt_predictive-search.liquid",
+   "sections/hdt_predictive-search2.liquid",
+   "sections/header-e-commerce.liquid",
+   "sections/header-group.json",
+   "sections/header-inline.liquid",
+   "sections/header-menu-bottom.liquid",
+   "sections/heading-article.liquid",
+   "sections/heading-collection.liquid",
+   "sections/hero-image.liquid",
+   "sections/icon-box.liquid",
+   "sections/image-gallery-manual.liquid",
+   "sections/image-gallery.liquid",
+   "sections/image-with-tabs-content.liquid",
+   "sections/image_text.liquid",
+   "sections/infinite-loop-slider.liquid",
+   "sections/instagram-feed-api.liquid",
+   "sections/lookbook-carousel.liquid",
+   "sections/lookbook-product.liquid",
+   "sections/main-account.liquid",
+   "sections/main-activate-account.liquid",
+   "sections/main-addresses.liquid",
+   "sections/main-article.liquid",
+   "sections/main-blog.liquid",
+   "sections/main-brands.liquid",
+   "sections/main-cart.liquid",
+   "sections/main-collection.liquid",
+   "sections/main-compare.liquid",
+   "sections/main-gift-cart.liquid"
+  ],
+  "filesRead": [
+   [
+    "sections/footer-group.json",
+    3966
+   ],
+   [
+    "sections/footer.liquid",
+    33221
+   ]
+  ],
+  "footer": {
+   "AM-18:00": 1,
+   "AM – 18": 0,
+   "klarna(any case)": 1,
+   "AM-17:00": 1
+  },
+  "index": {
+   "size": 72501,
+   "newsletterKeys": 0,
+   "subscribeKeys": 0,
+   "sectionTypes": [
+    "slideshow",
+    "_slide-item",
+    "heading",
+    "spacer",
+    "text",
+    "spacer",
+    "button",
+    "_slide-item",
+    "heading",
+    "spacer",
+    "text",
+    "spacer",
+    "button",
+    "_slide-item",
+    "heading",
+    "spacer",
+    "text",
+    "spacer",
+    "button",
+    "featured-product",
+    "_group-product",
+    "_product-title",
+    "_product-badges",
+    "_product-price",
+    "_product-countdown",
+    "_product-variant-picker",
+    "_quantity-selector",
+    "_product-buy-button",
+    "_product_back_instock",
+    "_delivery_return",
+    "_product-trust-badge",
+    "_product-medias",
+    "featured-collection-carousel",
+    "_collection_heading",
+    "heading",
+    "_heading_slider_button",
+    "featured-product",
+    "_group-product",
+    "_product-title",
+    "_product-badges",
+    "_product-price",
+    "_product-countdown",
+    "_product-variant-picker",
+    "_quantity-selector",
+    "_product-buy-button",
+    "_product_back_instock",
+    "_delivery_return",
+    "_product-trust-badge",
+    "_product-medias",
+    "collections-list",
+    "collection_item",
+    "collection_item",
+    "collection_item",
+    "collection_item",
+    "collection_item",
+    "collection_item",
+    "collection_item",
+    "lookbook-product",
+    "pin_product",
+    "pin_product",
+    "pin_product",
+    "pin_product",
+    "pin_product",
+    "pin_product",
+    "featured-collection-carousel",
+    "_collection_heading",
+    "heading",
+    "_heading_slider_button",
+    "featured-collection-carousel",
+    "_collection_heading",
+    "heading",
+    "_heading_slider_button",
+    "hero-image",
+    "heading",
+    "spacer",
+    "text",
+    "spacer",
+    "_countdown",
+    "spacer",
+    "button",
+    "_blocks",
+    "ai_gen_block_a4eda67",
+    "tabs-collections-grid",
+    "tab_item",
+    "tab_item",
+    "tab_item",
+    "icon-box",
+    "_icon_block",
+    "heading",
+    "spacer",
+    "text",
+    "_icon_block",
+    "heading",
+    "spacer",
+    "text",
+    "_icon_block",
+    "heading",
+    "spacer",
+    "text",
+    "section-heading",
+    "image-gallery",
+    "_gallery_item",
+    "_gallery_item",
+    "_gallery_item",
+    "_gallery_item",
+    "_gallery_item",
+    "section-heading",
+    "heading",
+    "text",
+    "lookbook-product",
+    "pin_product",
+    "pin_product",
+    "custom-liquid"
+   ]
+  },
+  "footerGroup": {
+   "size": 3966,
+   "klarna": 1,
+   "am18": 1
+  }
+ },
+ "glomyxTitles": [
+  {
+   "handle": "hanging-santa",
+   "title": "The Hanging Santa",
+   "badSpace": false
+  },
+  {
+   "handle": "drawstring-push-up-bra",
+   "title": "Drawstring Push-Up Bra",
+   "badSpace": false
+  },
+  {
+   "handle": "mr-crimbo-6ft-pop-up-pre-lit-christmas-tree-baubles-flocked-holly-leaf",
+   "title": "Mr Crimbo 6ft Pop Up Pre-Lit Christmas Tree Baubles Flocked Holly Leaf",
+   "badSpace": false
+  },
+  {
+   "handle": "retro-lowrider-car-shaped-velvet-lounger",
+   "title": "Retro Lowrider Car-Shaped Velvet Lounger",
+   "badSpace": false
+  },
+  {
+   "handle": "amberloom-curtain",
+   "title": "Glomyx Curtain Lights",
+   "badSpace": false
+  },
+  {
+   "handle": "jdm-advent-calendar",
+   "title": "JDM Advent Calendar",
+   "badSpace": false
+  },
+  {
+   "handle": "car-head-up-display-hud",
+   "title": "M2 GPS Head-Up Display – USB Windshield Speedometer (KM/H)",
+   "badSpace": false
+  },
+  {
+   "handle": "rod-glow-neon-fishing-rod",
+   "title": "Rod Glow - Neon Fishing Rod",
+   "badSpace": false
+  },
+  {
+   "handle": "star-wars-inspired-spaceship-shower-head",
+   "title": "Star Wars Inspired Spaceship Shower Head for Sci Fi Fans",
+   "badSpace": false
+  },
+  {
+   "handle": "turf-glow-tractor-led-shower-head",
+   "title": "Turf Glow™ Tractor LED Shower Head",
+   "badSpace": true
+  },
+  {
+   "handle": "multiple-colors300leds-fairy-curtain-lights-silver-copper-wire",
+   "title": "300 LED Fairy Curtain Lights",
+   "badSpace": false
+  },
+  {
+   "handle": "toothless-dragon-shower-head",
+   "title": "Toothless Dragon Shower Head",
+   "badSpace": false
+  },
+  {
+   "handle": "body-pillow-for-car-travel",
+   "title": "Car Body Pillow for Sleeping – J-Shaped Passenger Seat Pillow for Road Trips",
+   "badSpace": false
+  },
+  {
+   "handle": "qingsong1-amz-b0bjzs9nmv",
+   "title": "DULEFUN Clear Acrylic Icicle Ornaments, 24 Pieces in 4 Designs",
+   "badSpace": false
+  },
+  {
+   "handle": "qingsong1-amz-b09ph8zhmk",
+   "title": "Jishi Clear Acrylic Hanging Ornaments, 30-Piece Waterdrop Set",
+   "badSpace": false
+  },
+  {
+   "handle": "qingsong1-amz-b0b525fvyp",
+   "title": "IndianShelf Clear Glass Teardrop Ornaments, 20 Pieces",
+   "badSpace": false
+  },
+  {
+   "handle": "qingsong1-amz-b0d8t5clnt",
+   "title": "LOYIM Clear Glass Raindrop Ornaments, 22 Pieces in 4 Medium Sizes",
+   "badSpace": false
+  },
+  {
+   "handle": "qingsong1-amz-b07jp25dww",
+   "title": "ToBeIT Clear Acrylic Icicle Ornaments, 25 Pieces",
+   "badSpace": false
+  },
+  {
+   "handle": "qingsong1-amz-b0f8ql3nbg",
+   "title": "Obralitic Silver Starburst Tree Topper, 15 Inches with 150 LEDs",
+   "badSpace": false
+  },
+  {
+   "handle": "qingsong1-amz-b0fm3vvyc3",
+   "title": "LOULIQIGIFT Clear Glass Icicle Ornaments, 12 Pieces",
+   "badSpace": false
+  }
+ ]
+}

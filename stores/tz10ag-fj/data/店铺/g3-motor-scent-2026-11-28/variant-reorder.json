@@ -1,0 +1,389 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/15581340008536",
+  "handle": "glomyx-motor-scent",
+  "title": "Glomyx™Motor-Scent",
+  "status": "ACTIVE"
+ },
+ "option": {
+  "name": "Color",
+  "id": "gid://shopify/ProductOption/18073319899224",
+  "values": [
+   "Black 911 GT3 RS",
+   "Olive Green 911 GT3 RS",
+   "Pink 911 GT3 RS",
+   "Black RS6 Avant",
+   "Grey RS6 Avant",
+   "British Green R8 V10 GT RWD",
+   "Red R8 V10 GT RWD",
+   "Grey Audi R8",
+   "Red Bull F1",
+   "Green M4",
+   "Orange Raptor",
+   "Blue Raptor",
+   "Red Raptor",
+   "Green Aventador SVJ",
+   "Orange Aventador SVJ",
+   "Black C63 AMG",
+   "Black G-Wagon",
+   "Silver AMG GT Black Series",
+   "Black Corvette Z06",
+   "Purple Hellcat",
+   "Black Ram TRX",
+   "Grey Shelby GT500"
+  ]
+ },
+ "before": [
+  {
+   "pos": 1,
+   "title": "Black 911 GT3 RS",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351468863576"
+  },
+  {
+   "pos": 2,
+   "title": "Olive Green 911 GT3 RS",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485149272"
+  },
+  {
+   "pos": 3,
+   "title": "Pink 911 GT3 RS",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485182040"
+  },
+  {
+   "pos": 4,
+   "title": "Black RS6 Avant",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485214808"
+  },
+  {
+   "pos": 5,
+   "title": "Grey RS6 Avant",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485247576"
+  },
+  {
+   "pos": 6,
+   "title": "British Green R8 V10 GT RWD",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485280344"
+  },
+  {
+   "pos": 7,
+   "title": "Red R8 V10 GT RWD",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485313112"
+  },
+  {
+   "pos": 8,
+   "title": "Grey Audi R8",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485345880"
+  },
+  {
+   "pos": 9,
+   "title": "Red Bull F1",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485378648"
+  },
+  {
+   "pos": 10,
+   "title": "Green M4",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485411416"
+  },
+  {
+   "pos": 11,
+   "title": "Orange Raptor",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485444184"
+  },
+  {
+   "pos": 12,
+   "title": "Blue Raptor",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485476952"
+  },
+  {
+   "pos": 13,
+   "title": "Red Raptor",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485509720"
+  },
+  {
+   "pos": 14,
+   "title": "Green Aventador SVJ",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485542488"
+  },
+  {
+   "pos": 15,
+   "title": "Orange Aventador SVJ",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485575256"
+  },
+  {
+   "pos": 16,
+   "title": "Black C63 AMG",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485608024"
+  },
+  {
+   "pos": 17,
+   "title": "Black G-Wagon",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485640792"
+  },
+  {
+   "pos": 18,
+   "title": "Silver AMG GT Black Series",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485673560"
+  },
+  {
+   "pos": 19,
+   "title": "Black Corvette Z06",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485706328"
+  },
+  {
+   "pos": 20,
+   "title": "Purple Hellcat",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485739096"
+  },
+  {
+   "pos": 21,
+   "title": "Black Ram TRX",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485771864"
+  },
+  {
+   "pos": 22,
+   "title": "Grey Shelby GT500",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000,
+   "id": "gid://shopify/ProductVariant/68351485804632"
+  }
+ ],
+ "targetIdxBefore": 10,
+ "reorder": {
+  "product": {
+   "id": "gid://shopify/Product/15581340008536"
+  },
+  "userErrors": []
+ },
+ "after": [
+  {
+   "pos": 1,
+   "title": "Orange Raptor",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 2,
+   "title": "Black 911 GT3 RS",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 3,
+   "title": "Olive Green 911 GT3 RS",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 4,
+   "title": "Pink 911 GT3 RS",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 5,
+   "title": "Black RS6 Avant",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 6,
+   "title": "Grey RS6 Avant",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 7,
+   "title": "British Green R8 V10 GT RWD",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 8,
+   "title": "Red R8 V10 GT RWD",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 9,
+   "title": "Grey Audi R8",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 10,
+   "title": "Red Bull F1",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 11,
+   "title": "Green M4",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 12,
+   "title": "Blue Raptor",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 13,
+   "title": "Red Raptor",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 14,
+   "title": "Green Aventador SVJ",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 15,
+   "title": "Orange Aventador SVJ",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 16,
+   "title": "Black C63 AMG",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 17,
+   "title": "Black G-Wagon",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 18,
+   "title": "Silver AMG GT Black Series",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 19,
+   "title": "Black Corvette Z06",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 20,
+   "title": "Purple Hellcat",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 21,
+   "title": "Black Ram TRX",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  },
+  {
+   "pos": 22,
+   "title": "Grey Shelby GT500",
+   "price": "29.99",
+   "cmp": "99.90",
+   "inv": 1000
+  }
+ ],
+ "first": {
+  "id": "gid://shopify/ProductVariant/68351485444184",
+  "title": "Orange Raptor",
+  "position": 1,
+  "price": "29.99",
+  "compareAtPrice": "99.90",
+  "sku": "MS-ORANGE-RAPTOR",
+  "inventoryQuantity": 1000
+ },
+ "priceUnchanged": true,
+ "invUnchanged": true,
+ "sameSet": true
+}

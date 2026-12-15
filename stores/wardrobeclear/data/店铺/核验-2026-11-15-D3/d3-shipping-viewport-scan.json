@@ -1,0 +1,287 @@
+{
+  "measuredAt": "2026-11-14T21:35:29.007Z",
+  "result": {
+    "P1": {
+      "totalLines": 859,
+      "viewport": [
+        {
+          "line": 1,
+          "text": "[[VIEWPORT ]]"
+        }
+      ],
+      "forms": [
+        {
+          "line": 369,
+          "text": "[[FORM method=\"post\" action=\"/cart/add\" id=\"product-form-template--28395287707881__main-product15454999314665\" accept-charset=\"UTF-8\" class=\"hdt-main-product-form\" enctype=\"multipart/form-data\" data-g"
+        },
+        {
+          "line": 391,
+          "text": "[[FORM method=\"post\" action=\"/contact#ContactFormAsk15454999314665\" id=\"ContactFormAsk15454999314665\" accept-charset=\"UTF-8\" class=\"contact-form\"]]"
+        },
+        {
+          "line": 419,
+          "text": "[[FORM method=\"post\" action=\"/cart/add\" id=\"form-product-sticky15454999314665\" accept-charset=\"UTF-8\" class=\"hdt-sticky-atc__form hdt-flex hdt-align-center\" enctype=\"multipart/form-data\" data-gift-car"
+        },
+        {
+          "line": 791,
+          "text": "[[FORM method=\"post\" action=\"/contact#hdt-form-sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-newsletter-1\" id=\"hdt-form-sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-"
+        },
+        {
+          "line": 808,
+          "text": "[[FORM will-change-cart action=\"/cart\" id=\"CartDrawer-Form\" method=\"POST\"]]"
+        },
+        {
+          "line": 830,
+          "text": "[[FORM data-frm-search action=\"/search\" method=\"get\" class=\"hdt-mini-search__frm hdt-pr\" role=\"search\"]]"
+        },
+        {
+          "line": 833,
+          "text": "[[FORM method=\"post\" action=\"/account/recover\" id=\"recover-customer-password-modal-0\" accept-charset=\"UTF-8\"]]"
+        },
+        {
+          "line": 841,
+          "text": "[[FORM method=\"post\" action=\"/account/login\" id=\"customer-login-modal-0\" accept-charset=\"UTF-8\" data-login-with-shop-sign-in=\"true\" novalidate=\"novalidate\"]]"
+        }
+      ],
+      "cartAdd": [
+        {
+          "line": 369,
+          "text": "[[FORM method=\"post\" action=\"/cart/add\" id=\"product-form-template--28395287707881__main-product15454999314665\" accept-charset=\"UTF-8\" class=\"hdt-main-product-form\" enctype=\"multipart/form-data\" data-g"
+        },
+        {
+          "line": 419,
+          "text": "[[FORM method=\"post\" action=\"/cart/add\" id=\"form-product-sticky15454999314665\" accept-charset=\"UTF-8\" class=\"hdt-sticky-atc__form hdt-flex hdt-align-center\" enctype=\"multipart/form-data\" data-gift-car"
+        }
+      ],
+      "addToCartText": [
+        {
+          "line": 371,
+          "text": "Add to cart"
+        },
+        {
+          "line": 632,
+          "text": "Add to cart"
+        }
+      ],
+      "shippingTier": [
+        {
+          "line": 6,
+          "text": "Enjoy Free Express Shipping on orders over $30"
+        },
+        {
+          "line": 367,
+          "text": "$59.0 away from free shipping"
+        },
+        {
+          "line": 368,
+          "text": "Free shipping on orders over $59! Add $59.00 to qualify."
+        }
+      ],
+      "deliveryDays": [
+        {
+          "line": 415,
+          "text": "Estimate delivery times: 12-26 days (International), 3-6 days (United States)."
+        }
+      ],
+      "shippingPolicyLink": [
+        {
+          "line": 783,
+          "text": "[[A href=/pages/shipping-policy]]"
+        }
+      ],
+      "cartPolicyLinks": {
+        "refund": [],
+        "privacy": [
+          {
+            "line": 785,
+            "text": "[[A href=/pages/privacy-policy]]"
+          }
+        ],
+        "terms": [
+          {
+            "line": 777,
+            "text": "[[A href=/pages/terms-of-service]]"
+          }
+        ],
+        "contact": [
+          {
+            "line": 28,
+            "text": "[[A href=/pages/contact-us]]"
+          },
+          {
+            "line": 727,
+            "text": "[[A href=#contact]]"
+          },
+          {
+            "line": 772,
+            "text": "[[A href=/pages/contact-us]]"
+          },
+          {
+            "line": 779,
+            "text": "[[A href=/pages/contact-us]]"
+          }
+        ]
+      },
+      "cartJsEvidence": [],
+      "stickyOrBar": [
+        {
+          "line": 4,
+          "text": "[[BUTTON aria-controls=\"Slider-sections--28395280269545__announcement_bar_eyVba7\" class=\"hdt-slider__button hdt-slider__button--prev hdt-inline-flex hdt-align-center hdt]]"
+        },
+        {
+          "line": 7,
+          "text": "[[BUTTON aria-controls=\"Slider-sections--28395280269545__announcement_bar_eyVba7\" class=\"hdt-slider__button hdt-slider__button--next hdt-inline-flex hdt-align-center hdt]]"
+        },
+        {
+          "line": 419,
+          "text": "[[FORM method=\"post\" action=\"/cart/add\" id=\"form-product-sticky15454999314665\" accept-charset=\"UTF-8\" class=\"hdt-sticky-atc__form hdt-flex hdt-align-center\" enctype=\"multipart/form-data\" data-gift-car"
+        },
+        {
+          "line": 631,
+          "text": "[[BUTTON type=\"submit\" name=\"add\" class=\"hdt-sticky-atc__submit hdt-btn hdt-oh hdt-btn-solid hdt-font-semibold hdt-relative hdt-truncate hdt-btn-loading__svg\"]]"
+        }
+      ]
+    },
+    "P2": {
+      "totalLines": 646,
+      "viewport": [
+        {
+          "line": 1,
+          "text": "[[VIEWPORT ]]"
+        }
+      ],
+      "forms": [
+        {
+          "line": 260,
+          "text": "[[FORM method=\"post\" action=\"/cart/add\" id=\"product-form-template--28395287707881__main-product15454998298857\" accept-charset=\"UTF-8\" class=\"hdt-main-product-form\" enctype=\"multipart/form-data\" data-g"
+        },
+        {
+          "line": 282,
+          "text": "[[FORM method=\"post\" action=\"/contact#ContactFormAsk15454998298857\" id=\"ContactFormAsk15454998298857\" accept-charset=\"UTF-8\" class=\"contact-form\"]]"
+        },
+        {
+          "line": 310,
+          "text": "[[FORM method=\"post\" action=\"/cart/add\" id=\"form-product-sticky15454998298857\" accept-charset=\"UTF-8\" class=\"hdt-sticky-atc__form hdt-flex hdt-align-center\" enctype=\"multipart/form-data\" data-gift-car"
+        },
+        {
+          "line": 578,
+          "text": "[[FORM method=\"post\" action=\"/contact#hdt-form-sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-newsletter-1\" id=\"hdt-form-sections--20958099472688__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43-"
+        },
+        {
+          "line": 595,
+          "text": "[[FORM will-change-cart action=\"/cart\" id=\"CartDrawer-Form\" method=\"POST\"]]"
+        },
+        {
+          "line": 617,
+          "text": "[[FORM data-frm-search action=\"/search\" method=\"get\" class=\"hdt-mini-search__frm hdt-pr\" role=\"search\"]]"
+        },
+        {
+          "line": 620,
+          "text": "[[FORM method=\"post\" action=\"/account/recover\" id=\"recover-customer-password-modal-0\" accept-charset=\"UTF-8\"]]"
+        },
+        {
+          "line": 628,
+          "text": "[[FORM method=\"post\" action=\"/account/login\" id=\"customer-login-modal-0\" accept-charset=\"UTF-8\" data-login-with-shop-sign-in=\"true\" novalidate=\"novalidate\"]]"
+        }
+      ],
+      "cartAdd": [
+        {
+          "line": 260,
+          "text": "[[FORM method=\"post\" action=\"/cart/add\" id=\"product-form-template--28395287707881__main-product15454998298857\" accept-charset=\"UTF-8\" class=\"hdt-main-product-form\" enctype=\"multipart/form-data\" data-g"
+        },
+        {
+          "line": 310,
+          "text": "[[FORM method=\"post\" action=\"/cart/add\" id=\"form-product-sticky15454998298857\" accept-charset=\"UTF-8\" class=\"hdt-sticky-atc__form hdt-flex hdt-align-center\" enctype=\"multipart/form-data\" data-gift-car"
+        }
+      ],
+      "addToCartText": [
+        {
+          "line": 262,
+          "text": "Add to cart"
+        },
+        {
+          "line": 450,
+          "text": "Add to cart"
+        }
+      ],
+      "shippingTier": [
+        {
+          "line": 6,
+          "text": "Enjoy Free Express Shipping on orders over $30"
+        },
+        {
+          "line": 258,
+          "text": "$59.0 away from free shipping"
+        },
+        {
+          "line": 259,
+          "text": "Free shipping on orders over $59! Add $59.00 to qualify."
+        }
+      ],
+      "deliveryDays": [
+        {
+          "line": 306,
+          "text": "Estimate delivery times: 12-26 days (International), 3-6 days (United States)."
+        }
+      ],
+      "shippingPolicyLink": [
+        {
+          "line": 570,
+          "text": "[[A href=/pages/shipping-policy]]"
+        }
+      ],
+      "cartPolicyLinks": {
+        "refund": [],
+        "privacy": [
+          {
+            "line": 572,
+            "text": "[[A href=/pages/privacy-policy]]"
+          }
+        ],
+        "terms": [
+          {
+            "line": 564,
+            "text": "[[A href=/pages/terms-of-service]]"
+          }
+        ],
+        "contact": [
+          {
+            "line": 28,
+            "text": "[[A href=/pages/contact-us]]"
+          },
+          {
+            "line": 514,
+            "text": "[[A href=#contact]]"
+          },
+          {
+            "line": 559,
+            "text": "[[A href=/pages/contact-us]]"
+          },
+          {
+            "line": 566,
+            "text": "[[A href=/pages/contact-us]]"
+          }
+        ]
+      },
+      "cartJsEvidence": [],
+      "stickyOrBar": [
+        {
+          "line": 4,
+          "text": "[[BUTTON aria-controls=\"Slider-sections--28395280269545__announcement_bar_eyVba7\" class=\"hdt-slider__button hdt-slider__button--prev hdt-inline-flex hdt-align-center hdt]]"
+        },
+        {
+          "line": 7,
+          "text": "[[BUTTON aria-controls=\"Slider-sections--28395280269545__announcement_bar_eyVba7\" class=\"hdt-slider__button hdt-slider__button--next hdt-inline-flex hdt-align-center hdt]]"
+        },
+        {
+          "line": 310,
+          "text": "[[FORM method=\"post\" action=\"/cart/add\" id=\"form-product-sticky15454998298857\" accept-charset=\"UTF-8\" class=\"hdt-sticky-atc__form hdt-flex hdt-align-center\" enctype=\"multipart/form-data\" data-gift-car"
+        },
+        {
+          "line": 449,
+          "text": "[[BUTTON type=\"submit\" name=\"add\" class=\"hdt-sticky-atc__submit hdt-btn hdt-oh hdt-btn-solid hdt-font-semibold hdt-relative hdt-truncate hdt-btn-loading__svg\"]]"
+        }
+      ]
+    }
+  }
+}

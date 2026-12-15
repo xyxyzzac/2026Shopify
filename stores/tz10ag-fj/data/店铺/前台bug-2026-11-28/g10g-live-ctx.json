@@ -1,0 +1,42 @@
+{
+  "res": {
+    "cam": {
+      "len": 183119,
+      "soldOut": 3,
+      "soldOutAny": 4,
+      "addToCart": 2,
+      "disabledBtn": 1,
+      "thirtyDay": 6,
+      "fourteen": 0
+    },
+    "bm": {
+      "soldOut": 3,
+      "soldOutAny": 4,
+      "addToCart": 2,
+      "disabledBtn": 1
+    },
+    "refund": {
+      "len": 138004,
+      "fourteen": 9,
+      "thirty": 0,
+      "sample": [
+        "licy</h1> </div> <div class=\"shopify-policy__body\"> <div class=\"rte\"> <p><strong>Return Policy</strong></p> <p>We want you to be happy with your order. This policy explains your rights when shopping with Glomyx, including your 14-day right of withdrawal as an EU consumer.</p> <p><strong>1. Order cancellation (before shipping)</strong></p> <p>You can cancel your order for a full refund (including any shipping paid) at any time before it is shipped. Email us at <a href=\"mailto:support@glomyx.com\">sup",
+        "ailto:support@glomyx.com\">support@glomyx.com</a> with your order number. Approved cancellations are refunded within 5–7 business days after approval; your bank may take an additional 3–5 business days to post the refund.</p> <p><strong>2. Your 14-day right of withdrawal (EU consumers)</strong></p> <p>If you are a consumer in the European Union, you have the right to withdraw from this contract within <strong>14 calendar days</strong> of receiving the goods, without giving any reason. The withdrawal period ends 14 c"
+      ]
+    }
+  },
+  "camSoldOutCtx": [
+    "x.com/cdn/shop/files/camera-black-no-logo.png?v=1795797525&width=100 100w, //glomyx.com/cdn/shop/files/camera-black-no-logo.png?v=1795797525&width=160 160w\" width=\"160\" height=\"160\" loading=\"lazy\"> <span class=\"sr-only\">Variant sold out</span><span class=\"hdt-form-color-name sr-only\">Black</span> </hdt-tooltip> </label><input autocomplete=\"off\" is-value=\"\" type=\"radio\" id=\"template--27996298772568__main-product-1-1",
+    "myx.com/cdn/shop/files/camera-pink-no-logo.png?v=1795797525&width=100 100w, //glomyx.com/cdn/shop/files/camera-pink-no-logo.png?v=1795797525&width=160 160w\" width=\"160\" height=\"160\" loading=\"lazy\"> <span class=\"sr-only\">Variant sold out</span><span class=\"hdt-form-color-name sr-only\">Pink</span> </hdt-tooltip> </label><input autocomplete=\"off\" is-value=\"\" type=\"radio\" id=\"template--27996298772568__main-product-1-2\"",
+    "x.com/cdn/shop/files/camera-white-no-logo.png?v=1795797525&width=100 100w, //glomyx.com/cdn/shop/files/camera-white-no-logo.png?v=1795797525&width=160 160w\" width=\"160\" height=\"160\" loading=\"lazy\"> <span class=\"sr-only\">Variant sold out</span><span class=\"hdt-form-color-name sr-only\">White</span> </hdt-tooltip> </label></div></fieldset></hdt-variant-picker> <noscript class=\"product-form__noscript-wrapper-templa"
+  ],
+  "camReturnsCtx": [
+    "ter;gap:10px;font-size:14px\"><span style=\"font-size:16px\">🌐</span><span>Worldwide shipping</span></div> <div style=\"display:flex;align-items:center;gap:10px;font-size:14px\"><span style=\"font-size:16px\">↩️</span><span>30-day returns &amp; exchanges</span></div> <div style=\"display:flex;align-items:center;gap:10px;font-size:14px\"><span style=\"font-size:16px\">🔒</span><span>Secure payments</span></div> </div> <div class=\"hdt-product",
+    "yx 4K 64MP flip-screen digital camera in white\" loading=\"lazy\"> <figcaption>White</figcaption> </figure> </div> <div class=\"gmx-cam-icons\"> <div>🚚 Free shipping on qualifying orders</div> <div>↩️ 30-day returns &amp; exchanges</div> <div>🛡️ Secure Payment</div> <div>📞 24/7 customer support</div> </div> <div class=\"gmx-cam-cards\"> <div> <b>Shipping</b><span>Free standard shipping on eligible ord",
+    "igible orders.</span> </div> <div> <b>Chat with us</b><span>We offer 24-hour chat support.</span> </div> <div> <b>Secure payments</b><span>Secure checkout with trusted payment methods.</span> </div> <div> <b>30-day returns &amp; exchanges</b><span>Shop with confidence.</span> </div> </div> <div class=\"gmx-cam-care\"> <p class=\"gmx-kicker\">Customer care</p> <h3 style=\"margin-top:0\">Need help with an order?</h3> "
+  ],
+  "addToCartCtx": [
+    "uttons hdt-flex\"> <div class=\"hdt-flex hdt-product-form-buttons\"> <button type=\"submit\" name=\"add\" class=\"hdt-product-form__submit hdt-btn hdt-oh hdt-btn-solid hdt-font-semibold hdt-relative hdt-truncate hdt-btn-loading__svg\"> <span class=\"hdt-btn-atc_text\">Add to cart</span><span class=\"hdt-loading__spinner hdt-absolute\" hidden> <svg width=\"16\" height=\"16\" class=\"hdt-svg-spinner\" focusable=\"false\" role=\"presentation\" viewBox=\"0 0 66 66\" xmlns=\"http://www.w3.org/2000/svg\" /> </span> </button></div><div da",
+    "ernal-message\">Opens external website.</li> <li id=\"a11y-new-window-external-message\">Opens external website in a new window.</li> </ul> <script> window.themeHDN.routes = { search_url: \"/search\", predictive_search_url: '/search/suggest' }; window.themeHDN.extras = { addToCart: `Add to cart`, soldOut: `Sold out`, preOrder: `Pre-order`, unavailable: `Unavailable`, savePercent: `-[sale]%`, quantity: { increment: `Increments of 1904`, min: `Minimum of 1904`, max: `Maximum of 1904` }, pswp: { close: `Close`, zoom: `Zoom`"
+  ]
+}

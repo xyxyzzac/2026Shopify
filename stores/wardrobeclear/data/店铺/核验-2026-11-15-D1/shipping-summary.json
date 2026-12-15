@@ -1,0 +1,86 @@
+{
+  "measuredAt": "2026-11-14T19:18:59.891Z",
+  "us_address": "United States / California / 90001",
+  "results": [
+    {
+      "label": "A_9.90",
+      "expected_subtotal": "9.90",
+      "cart_status": 200,
+      "subtotal": 9.9,
+      "currency": "USD",
+      "rates_status": 200,
+      "rate_url": "https://wardrobeclear.com/cart/shipping_rates.json?shipping_address[country]=United%20States&shipping_address[province]=California&shipping_address[zip]=90001",
+      "rates": [
+        {
+          "name": "Express",
+          "price": "6.99",
+          "currency": "USD",
+          "delivery_days": [
+            10,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "label": "B_25.60",
+      "expected_subtotal": "25.60",
+      "cart_status": 200,
+      "subtotal": 25.6,
+      "currency": "USD",
+      "rates_status": 200,
+      "rate_url": "https://wardrobeclear.com/cart/shipping_rates.json?shipping_address[country]=United%20States&shipping_address[province]=California&shipping_address[zip]=90001",
+      "rates": [
+        {
+          "name": "Express",
+          "price": "6.99",
+          "currency": "USD",
+          "delivery_days": [
+            10,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "label": "C_35.50",
+      "expected_subtotal": "35.50",
+      "cart_status": 200,
+      "subtotal": 35.5,
+      "currency": "USD",
+      "rates_status": 200,
+      "rate_url": "https://wardrobeclear.com/cart/shipping_rates.json?shipping_address[country]=United%20States&shipping_address[province]=California&shipping_address[zip]=90001",
+      "rates": [
+        {
+          "name": "Express",
+          "price": "0.00",
+          "currency": "USD",
+          "delivery_days": [
+            10,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "label": "D_51.20",
+      "expected_subtotal": "51.20",
+      "cart_status": 200,
+      "subtotal": 51.2,
+      "currency": "USD",
+      "rates_status": 200,
+      "rate_url": "https://wardrobeclear.com/cart/shipping_rates.json?shipping_address[country]=United%20States&shipping_address[province]=California&shipping_address[zip]=90001",
+      "rates": [
+        {
+          "name": "Express",
+          "price": "0.00",
+          "currency": "USD",
+          "delivery_days": [
+            10,
+            17
+          ]
+        }
+      ]
+    }
+  ]
+}

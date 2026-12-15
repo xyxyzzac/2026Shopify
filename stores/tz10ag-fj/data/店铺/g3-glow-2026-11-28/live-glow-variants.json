@@ -1,0 +1,20 @@
+{
+ "68123657371736": {
+  "status": 200,
+  "bytes": 209574,
+  "now": "€29,99 EUR",
+  "was": "€59,98 EUR",
+  "wasLine": true,
+  "wasHidden": false,
+  "selectValue": "1.8m-400leds - €29,99"
+ },
+ "68123657404504": {
+  "status": 200,
+  "bytes": 210910,
+  "now": "€29,99 EUR",
+  "was": "€59,98 EUR",
+  "wasLine": true,
+  "wasHidden": false,
+  "selectValue": "1.5m-400leds - €29,99"
+ }
+}

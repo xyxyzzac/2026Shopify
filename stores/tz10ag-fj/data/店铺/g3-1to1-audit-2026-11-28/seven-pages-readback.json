@@ -1,0 +1,615 @@
+{
+ "christmas": {
+  "id": "gid://shopify/Product/15521513701464",
+  "title": "Custom LED Car Display",
+  "status": "ACTIVE",
+  "suffix": "1to1-xmas",
+  "media": 9,
+  "descChars": 5634,
+  "h2": 2,
+  "h3": 3,
+  "img": 4,
+  "video": 0,
+  "details": 0,
+  "star": 0,
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "BUY 3 + Mystery Gift",
+     "BUY 2",
+     "BUY 1"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "t": "BUY 3 + Mystery Gift",
+    "sku": "GLX-XMAS-BUY3",
+    "p": "45.00",
+    "c": "90.00",
+    "q": 1000
+   },
+   {
+    "t": "BUY 2",
+    "sku": "GLX-XMAS-BUY2",
+    "p": "39.99",
+    "c": "79.98",
+    "q": 1000
+   },
+   {
+    "t": "BUY 1",
+    "sku": "GLX-XMAS-BUY1",
+    "p": "29.99",
+    "c": "59.98",
+    "q": 1000
+   }
+  ]
+ },
+ "diy-led-pixel-curtain-lights": {
+  "id": "gid://shopify/Product/15521516126296",
+  "title": "DIY LED Pixel Curtain Lights – App-Controlled Animated Christmas Display Screen",
+  "status": "ACTIVE",
+  "suffix": "1to1-curtain",
+  "media": 10,
+  "descChars": 10704,
+  "h2": 5,
+  "h3": 3,
+  "img": 4,
+  "video": 2,
+  "details": 7,
+  "star": 21,
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "3.3 ft x 3.3 ft (1m x 1m)",
+     "5.5 ft x 5.5 ft (2m x 2m)",
+     "9.8 ft x 9.8 ft (3m x 3m)"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "t": "3.3 ft x 3.3 ft (1m x 1m)",
+    "sku": "BOE100153-AB",
+    "p": "29.98",
+    "c": "59.96",
+    "q": 1000
+   },
+   {
+    "t": "5.5 ft x 5.5 ft (2m x 2m)",
+    "sku": "BOE100153-AC",
+    "p": "36.98",
+    "c": "73.96",
+    "q": 1000
+   },
+   {
+    "t": "9.8 ft x 9.8 ft (3m x 3m)",
+    "sku": "BOE100153-AC-1",
+    "p": "44.98",
+    "c": "89.96",
+    "q": 1000
+   }
+  ]
+ },
+ "glowlume-lights": {
+  "id": "gid://shopify/Product/15521514160216",
+  "title": "Glomyx™ — Christmas Tree LED Lights",
+  "status": "ACTIVE",
+  "suffix": "1to1-glow",
+  "media": 5,
+  "descChars": 6808,
+  "h2": 3,
+  "h3": 3,
+  "img": 1,
+  "video": 3,
+  "details": 0,
+  "star": 5,
+  "options": [
+   {
+    "name": "Size",
+    "values": [
+     "2.1m-400leds",
+     "1.8m-400leds",
+     "1.5m-400leds"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "t": "2.1m-400leds",
+    "sku": "GLX-GLOW-2100",
+    "p": "45.00",
+    "c": "90.00",
+    "q": 1000
+   },
+   {
+    "t": "1.8m-400leds",
+    "sku": "GLX-GLOW-1800",
+    "p": "29.99",
+    "c": "59.98",
+    "q": 1000
+   },
+   {
+    "t": "1.5m-400leds",
+    "sku": "GLX-GLOW-1500",
+    "p": "29.99",
+    "c": "59.98",
+    "q": 1000
+   }
+  ]
+ },
+ "brightmas-smart-balcony-lights": {
+  "id": "gid://shopify/Product/15521516421208",
+  "title": "Glomyx™ Smart Balcony Lights",
+  "status": "ACTIVE",
+  "suffix": "1to1",
+  "media": 7,
+  "descChars": 22472,
+  "h2": 4,
+  "h3": 9,
+  "img": 9,
+  "video": 0,
+  "details": 0,
+  "star": 0,
+  "options": [
+   {
+    "name": "size",
+    "values": [
+     "1x1m (3'3\"x3'3\")",
+     "2x2m (6'7\"x6'7\")",
+     "3x3m (9'10\"x9'10\")"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "t": "1x1m (3'3\"x3'3\")",
+    "sku": "BOE100153-AB",
+    "p": "29.99",
+    "c": "159.99",
+    "q": 1000
+   },
+   {
+    "t": "2x2m (6'7\"x6'7\")",
+    "sku": "BOE100153-AC",
+    "p": "34.99",
+    "c": null,
+    "q": 1000
+   },
+   {
+    "t": "3x3m (9'10\"x9'10\")",
+    "sku": "BOE100153-AC-1",
+    "p": "39.99",
+    "c": null,
+    "q": 1000
+   }
+  ]
+ },
+ "glomyx-4k-64mp-flip-screen-digital-camera": {
+  "id": "gid://shopify/Product/15581384867928",
+  "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+  "status": "ACTIVE",
+  "suffix": "1to1-cam",
+  "media": 3,
+  "descChars": 5162,
+  "h2": 0,
+  "h3": 1,
+  "img": 5,
+  "video": 0,
+  "details": 0,
+  "star": 0,
+  "options": [
+   {
+    "name": "Color",
+    "values": [
+     "Black",
+     "Pink",
+     "White"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "t": "Black",
+    "sku": "GLX-CAM-BK",
+    "p": "36.90",
+    "c": "139.90",
+    "q": 1000
+   },
+   {
+    "t": "Pink",
+    "sku": "GLX-CAM-PK",
+    "p": "36.90",
+    "c": "139.90",
+    "q": 1000
+   },
+   {
+    "t": "White",
+    "sku": "GLX-CAM-WH",
+    "p": "36.90",
+    "c": "139.90",
+    "q": 1000
+   }
+  ]
+ },
+ "glomyx-motor-scent": {
+  "id": "gid://shopify/Product/15581340008536",
+  "title": "Glomyx™Motor-Scent",
+  "status": "ACTIVE",
+  "suffix": "1to1-motor",
+  "media": 22,
+  "descChars": 35603,
+  "h2": 5,
+  "h3": 14,
+  "img": 9,
+  "video": 0,
+  "details": 6,
+  "star": 55,
+  "options": [
+   {
+    "name": "Model",
+    "values": [
+     "Orange Raptor",
+     "Black 911 GT3 RS",
+     "Olive Green 911 GT3 RS",
+     "Pink 911 GT3 RS",
+     "Black RS6 Avant",
+     "Grey RS6 Avant",
+     "British Green R8 V10 GT RWD",
+     "Red R8 V10 GT RWD",
+     "Grey Audi R8",
+     "Red Bull F1",
+     "Green M4",
+     "Blue Raptor",
+     "Red Raptor",
+     "Green Aventador SVJ",
+     "Orange Aventador SVJ",
+     "Black C63 AMG",
+     "Black G-Wagon",
+     "Silver AMG GT Black Series",
+     "Black Corvette Z06",
+     "Purple Hellcat",
+     "Black Ram TRX",
+     "Grey Shelby GT500"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "t": "Orange Raptor",
+    "sku": "MS-ORANGE-RAPTOR",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Black 911 GT3 RS",
+    "sku": "MS-BLACK-911-GT3-RS",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Olive Green 911 GT3 RS",
+    "sku": "MS-OLIVE-GREEN-911-GT3-RS",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Pink 911 GT3 RS",
+    "sku": "MS-PINK-911-GT3-RS",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Black RS6 Avant",
+    "sku": "MS-BLACK-RS6-AVANT",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Grey RS6 Avant",
+    "sku": "MS-GREY-RS6-AVANT",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "British Green R8 V10 GT RWD",
+    "sku": "MS-BRITISH-GREEN-R8-V10-G",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Red R8 V10 GT RWD",
+    "sku": "MS-RED-R8-V10-GT-RWD",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Grey Audi R8",
+    "sku": "MS-GREY-AUDI-R8",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Red Bull F1",
+    "sku": "MS-RED-BULL-F1",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Green M4",
+    "sku": "MS-GREEN-M4",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Blue Raptor",
+    "sku": "MS-BLUE-RAPTOR",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Red Raptor",
+    "sku": "MS-RED-RAPTOR",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Green Aventador SVJ",
+    "sku": "MS-GREEN-AVENTADOR-SVJ",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Orange Aventador SVJ",
+    "sku": "MS-ORANGE-AVENTADOR-SVJ",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Black C63 AMG",
+    "sku": "MS-BLACK-C63-AMG",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Black G-Wagon",
+    "sku": "MS-BLACK-G-WAGON",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Silver AMG GT Black Series",
+    "sku": "MS-SILVER-AMG-GT-BLACK-SE",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Black Corvette Z06",
+    "sku": "MS-BLACK-CORVETTE-Z06",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Purple Hellcat",
+    "sku": "MS-PURPLE-HELLCAT",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Black Ram TRX",
+    "sku": "MS-BLACK-RAM-TRX",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   },
+   {
+    "t": "Grey Shelby GT500",
+    "sku": "MS-GREY-SHELBY-GT500",
+    "p": "29.99",
+    "c": "99.90",
+    "q": 1000
+   }
+  ]
+ },
+ "merryglow-christmas-sky-projector-220307684601": {
+  "id": "gid://shopify/Product/15521515536472",
+  "title": "Glomyx™️ Christmas Sky Projector",
+  "status": "ACTIVE",
+  "suffix": "1to1-proj",
+  "media": 11,
+  "descChars": 1533,
+  "h2": 0,
+  "h3": 0,
+  "img": 0,
+  "video": 0,
+  "details": 0,
+  "star": 0,
+  "options": [
+   {
+    "name": "Option 1",
+    "values": [
+     "2 Projectors",
+     "4 Projectors",
+     "6 Projectors"
+    ]
+   }
+  ],
+  "variants": [
+   {
+    "t": "2 Projectors",
+    "sku": "2203076846032-2 Projectors",
+    "p": "36.99",
+    "c": "184.95",
+    "q": 1000
+   },
+   {
+    "t": "4 Projectors",
+    "sku": "2203076846043-4 Projectors",
+    "p": "39.99",
+    "c": "199.95",
+    "q": 1000
+   },
+   {
+    "t": "6 Projectors",
+    "sku": "2203076846054-6 Projectors",
+    "p": "44.99",
+    "c": "224.95",
+    "q": 1000
+   }
+  ]
+ },
+ "__summary": {
+  "skuTotal": 460,
+  "dupCount": 18,
+  "dupes": [
+   [
+    "Gastly Humidifier1.0",
+    [
+     "gastlyhumidifier-1",
+     "gastlyhumidifier"
+    ]
+   ],
+   [
+    "JOVRELMIST-BLADE-01",
+    [
+     "jovrelmist-blade-1",
+     "jovrelmist-blade"
+    ]
+   ],
+   [
+    "TRUCK-MIST-F150-WHITE",
+    [
+     "tailagate-mist-scented-trucks-1-1",
+     "tailagate-mist-scented-trucks"
+    ]
+   ],
+   [
+    "TRUCK-MIST-RAM-BLACK",
+    [
+     "tailagate-mist-scented-trucks-1-1",
+     "tailagate-mist-scented-trucks"
+    ]
+   ],
+   [
+    "TRUCK-MIST-RAPTOR-BLACK",
+    [
+     "tailagate-mist-scented-trucks-1-1",
+     "tailagate-mist-scented-trucks"
+    ]
+   ],
+   [
+    "TRUCK-MIST-TRX-BLUE",
+    [
+     "tailagate-mist-scented-trucks-1-1",
+     "tailagate-mist-scented-trucks"
+    ]
+   ],
+   [
+    "TRUCK-MIST-RAM-RED",
+    [
+     "tailagate-mist-scented-trucks-1-1",
+     "tailagate-mist-scented-trucks"
+    ]
+   ],
+   [
+    "TRUCK-MIST-TACOMA",
+    [
+     "tailagate-mist-scented-trucks-1-1",
+     "tailagate-mist-scented-trucks"
+    ]
+   ],
+   [
+    "TRUCK-MIST-SILVERADO",
+    [
+     "tailagate-mist-scented-trucks-1-1",
+     "tailagate-mist-scented-trucks"
+    ]
+   ],
+   [
+    "SNOW-SHOVEL-PREM",
+    [
+     "cordless-electric-snow-shovel-1",
+     "cordless-electric-snow-shovel"
+    ]
+   ],
+   [
+    "SNOW-SHOVEL-STD",
+    [
+     "cordless-electric-snow-shovel-1",
+     "cordless-electric-snow-shovel"
+    ]
+   ],
+   [
+    "BOE100153-AB",
+    [
+     "diy-led-pixel-curtain-lights",
+     "brightmas-smart-balcony-lights"
+    ]
+   ],
+   [
+    "BOE100153-AC",
+    [
+     "diy-led-pixel-curtain-lights",
+     "brightmas-smart-balcony-lights"
+    ]
+   ],
+   [
+    "BOE100153-AC-1",
+    [
+     "diy-led-pixel-curtain-lights",
+     "brightmas-smart-balcony-lights"
+    ]
+   ],
+   [
+    "1731391728885535265",
+    [
+     "no-chemicals-vm6-10-in-1-electric-rotating-steam-mop-for-floors-tiles-walls",
+     "devoac-vm6-electric-rotating-steam-mop-1731391728885535262"
+    ]
+   ],
+   [
+    "1731391728885535266",
+    [
+     "no-chemicals-vm6-10-in-1-electric-rotating-steam-mop-for-floors-tiles-walls",
+     "devoac-vm6-electric-rotating-steam-mop-1731391728885535262"
+    ]
+   ],
+   [
+    "1729422730210742305",
+    [
+     "dovety-bc-02-electric-spin-scrubber-for-household-cordless-1729422730210742304-1",
+     "dovety-bc-02-electric-spin-scrubber-for-household-cordless-1729422730210742304"
+    ]
+   ],
+   [
+    "1730870280227623087",
+    [
+     "3000-psi-high-pressure-stand-airless-paint-sprayer-650w-efficient-electric-model-with-extended-spray-range-for-home-interior-ceiling-outdoor-furniture-fences-handheld-design-for-fine-even-coats",
+     "vevor-stand-airless-paint-sprayer-650w-for-home-interior-1730870280227623086"
+    ]
+   ]
+  ]
+ }
+}

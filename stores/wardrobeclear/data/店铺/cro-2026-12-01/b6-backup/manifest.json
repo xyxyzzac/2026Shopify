@@ -1,0 +1,21 @@
+{
+  "theme": "190861705449",
+  "createdAt": "2026-11-30T17:21:41.288Z",
+  "files": [
+    {
+      "key": "templates/product.json",
+      "bytes": 33899,
+      "sha256": "60ef51b4149be248ef83fbef406a7baf40204e82b212397119f43f6a2652ac5a"
+    },
+    {
+      "key": "templates/product.-2.json",
+      "bytes": 28108,
+      "sha256": "ccc2a8eb9d11d5fa130fd85ba2e43e4585bdaa51bb185bbef310838be4dd87b9"
+    },
+    {
+      "key": "sections/ops-reviews.liquid",
+      "bytes": 15985,
+      "sha256": "f5843d775d3d4d4b0b0cb6aaa2f88f8d09777d481ac9d5048a4e466e2f4ef058"
+    }
+  ]
+}

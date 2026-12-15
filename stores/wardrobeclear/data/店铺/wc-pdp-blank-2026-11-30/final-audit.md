@@ -1,0 +1,36 @@
+| # | handle | 字符 前→后 | textSame | spz 前→后 | i-spzhtml 前→后 | 图 前/后 | 外链 | height | width | 判定 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 1 | 3-packathletic-shorts-lightweight-moisture-wicking-with-zipper-pockets-2196492759450 | 2768→2023 | true | 12→0 | 10→0 | 1/1 | 0 | 0 | 0 | OK |
+| 2 | 3-packpremium-ultra-soft-cotton-fitted-tank-2196492755748 | 5567→5155 | true | 4→0 | 2→0 | 0/0 | 0 | 0 | 0 | OK |
+| 3 | 4-pack-men-s-casual-sweat-shorts-stretchable-breathable-knee-length-shorts-with-elastic-waist-219080791335-1 | 4944→3971 | true | 18→0 | 16→0 | 4/4 | 0 | 0 | 0 | OK |
+| 4 | 4-pack-oversized-cotton-t-shirts-unisex-1731708399597753084 | 16273→10248 | true | 24→0 | 22→0 | 7/7 | 0 | 0 | 0 | OK |
+| 5 | 4-packmens-solid-pocket-lightweight-breathable-casual-workout-shorts-2196492761918 | 6642→5600 | true | 22→0 | 20→0 | 6/6 | 0 | 0 | 0 | OK |
+| 6 | 4-packoversized-vintage-washed-cotton-tees-sleeveless-vests-2196492758216 | 4381→3574 | true | 12→0 | 10→0 | 1/1 | 0 | 0 | 0 | OK |
+| 7 | 5-packmens-5-pack-quick-dry-athletic-shorts-2196492752046 | 2728→1921 | true | 12→0 | 10→0 | 1/1 | 0 | 0 | 0 | OK |
+| 8 | 5-packmens-dry-fit-moisture-wicking-fabric-polo-collar-shirt-menswear-stylish-ribbed-sleeve-2196492749578 | 3965→3154 | true | 12→0 | 10→0 | 1/1 | 0 | 0 | 0 | OK |
+| 9 | 5-packoversized-unisex-vintage-heavyweight-cotton-t-shirts-2196492748344 | 7446→6748 | true | 14→0 | 12→0 | 2/2 | 0 | 0 | 0 | OK |
+| 10 | 6-pack-12-packmens-crew-neck-cotton-short-sleeve-tees-2196492753280 | 2854→2134 | true | 12→0 | 10→0 | 1/1 | 0 | 0 | 0 | OK |
+| 11 | 6-packpremium-crew-neck-t-shirt-2196492764386 | 4788→4332 | true | 4→0 | 2→0 | 0/0 | 0 | 0 | 0 | OK |
+| 12 | corduroy-polo-collar-sweater-couple-autumn-and-winter-style-plus-velvet-thickened-simple-fashion-lamb-wool-coat-comfort-long-sleeve-clothes-vintage-streetwear-vacation-outfits | 14097→12966 | true | 24→0 | 22→0 | 7/7 | 0 | 0 | 0 | OK |
+| 13 | cotton-2-piece-all-over-leopard-print-streetwear-set | 15703→14027 | true | 40→0 | 38→0 | 15/15 | 0 | 0 | 0 | OK |
+| 14 | cotton-linen-wide-leg-pants-for-men-women-summer-comfort-219378434976 | 7229→5991 | true | 26→0 | 24→0 | 8/8 | 0 | 0 | 0 | OK |
+| 15 | ekko-lifestyle-beater-true-to-size-soft-fit-everyday-219762637284 | 6621→5834 | true | 12→0 | 10→0 | 1/1 | 0 | 0 | 0 | OK |
+| 16 | enchante-floral-lace-plus-size-minimizer-bra-219306657096 | 5178→4765 | true | 48→0 | 46→0 | 19/19 | 0 | 0 | 0 | OK |
+| 17 | fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants | 10526→8113 | true | 22→0 | 20→0 | 6/6 | 0 | 0 | 0 | OK |
+| 18 | homug-mens-tactical-cargo-pants-4-pack-1732253266243654550 | 13385→12281 | true | 22→0 | 20→0 | 6/6 | 0 | 0 | 0 | OK |
+| 19 | homug-mens-tactical-sport-pants-soft-shell-fleece-cargo-trousers-1731407336453673878 | 189→0 | true | 4→0 | 2→0 | 0/0 | 0 | 0 | 0 | OK |
+| 20 | homug-mens-windproof-warm-tactical-cargo-pants-for-outdoors-1731640525806539670 | 12613→11348 | true | 24→0 | 22→0 | 7/7 | 0 | 0 | 0 | OK |
+| 21 | leopard-print-casual-trousers-with-side-pockets-1732456197372351207-nlts | 15703→14027 | true | 40→0 | 38→0 | 15/15 | 0 | 0 | 0 | OK |
+| 22 | men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1 | 16345→14418 | true | 48→0 | 46→0 | 19/19 | 0 | 0 | 0 | OK |
+| 23 | mens-cotton-waffle-knit-henley-thermal-shirt-1729627600250638734 | 7532→6747 | true | 12→0 | 10→0 | 1/1 | 0 | 0 | 0 | OK |
+| 24 | mens-knitted-half-zip-fitted-polo-neck-sweater-1731956691537596603 | 15955→14325 | true | 38→0 | 36→0 | 14/14 | 0 | 0 | 0 | OK |
+| 25 | mens-solid-polo-shirt-drawstring-waist-shorts-set-219720379035 | 18054→17090 | true | 56→0 | 54→0 | 23/23 | 0 | 0 | 0 | OK |
+| 26 | mens-zip-up-hoodie-drawstring-sweatpants-set-2-piece-1729468361476706983 | 16292→14726 | true | 36→0 | 34→0 | 13/13 | 0 | 0 | 0 | OK |
+| 27 | oversized-thermal-fleece-drawstring-winter-daily-mens-sweatpants | 8483→7188 | true | 28→0 | 26→0 | 9/9 | 0 | 0 | 0 | OK |
+| 28 | shecurve-faja-shapewear-bodysuit-for-women-1732131533229822183e1c4e5ae-4c5b-4a91-91d5-511dca77c855 | 20170→14201 | true | 13→0 | 11→0 | 10/10 | 0 | 0 | 0 | OK |
+| 29 | summervibes-mens-cotton-crew-neck-t-shirt-set-3-pack-219720385308-jx72 | 15490→13634 | true | 46→0 | 44→0 | 18/18 | 0 | 0 | 0 | OK |
+| 30 | trailblazer-slim-fit-crewneck-tees-3-pack-1729397879377990041 | 4928→4540 | true | 4→0 | 2→0 | 0/0 | 0 | 0 | 0 | OK |
+| 31 | trailblazer-slim-fit-white-and-black-tees-crewneck-3-pack-218934847161 | 3196→1340 | true | 4→0 | 2→0 | 0/0 | 0 | 0 | 0 | OK |
+| 32 | unisex-acid-wash-tank-top-vintage-cotton-tee-219197557818 | 189→0 | true | 4→0 | 2→0 | 0/0 | 0 | 0 | 0 | OK |
+| 33 | vintage-acid-wash-cotton-elastic-drawstring-pocket-casual-athletic-unisex-shorts | 5643→4828 | true | 24→0 | 22→0 | 7/7 | 0 | 0 | 0 | OK |
+| 34 | womens-strapless-front-closure-bra-push-up-padded-add-cup-non-slip-wireless-supportive-seamless-comfortable-tube-jelly-bra-a-b-c-cup-summervibe | 7426→6862 | true | 26→0 | 24→0 | 8/8 | 0 | 0 | 0 | OK |

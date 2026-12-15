@@ -1,0 +1,284 @@
+{
+ "live": {
+  "kids": [
+   {
+    "cls": "hdt-product__title hdt-h5",
+    "top": 145,
+    "bottom": 202,
+    "h": 58
+   },
+   {
+    "cls": "",
+    "top": 0,
+    "bottom": 0,
+    "h": 0
+   },
+   {
+    "cls": "gmx-price",
+    "top": 222,
+    "bottom": 266,
+    "h": 44
+   },
+   {
+    "cls": "",
+    "top": 282,
+    "bottom": 302,
+    "h": 20
+   },
+   {
+    "cls": "",
+    "top": 0,
+    "bottom": 0,
+    "h": 0
+   },
+   {
+    "cls": "hdt-product-info__item hdt-produ",
+    "top": 304,
+    "bottom": 386,
+    "h": 82
+   },
+   {
+    "cls": "hdt-product-info__item",
+    "top": 416,
+    "bottom": 492,
+    "h": 77
+   },
+   {
+    "cls": "gmx-stockline",
+    "top": 522,
+    "bottom": 540,
+    "h": 18
+   },
+   {
+    "cls": "hdt-product-info__item hdt-produ",
+    "top": 554,
+    "bottom": 604,
+    "h": 50
+   },
+   {
+    "cls": "",
+    "top": 0,
+    "bottom": 0,
+    "h": 0
+   },
+   {
+    "cls": "gmx-bundle",
+    "top": 634,
+    "bottom": 985,
+    "h": 351
+   },
+   {
+    "cls": "",
+    "top": 0,
+    "bottom": 0,
+    "h": 0
+   },
+   {
+    "cls": "gmx-trust",
+    "top": 1015,
+    "bottom": 1126,
+    "h": 111
+   },
+   {
+    "cls": "",
+    "top": 1156,
+    "bottom": 1185,
+    "h": 29
+   }
+  ],
+  "mediaBottom": 1132,
+  "infoBottom": 1187,
+  "docH": 14060
+ },
+ "preview": {
+  "kids": [
+   {
+    "cls": "hdt-product__title hdt-h5",
+    "top": 145,
+    "bottom": 202,
+    "h": 58
+   },
+   {
+    "cls": "",
+    "top": 0,
+    "bottom": 0,
+    "h": 0
+   },
+   {
+    "cls": "gmx-price",
+    "top": 222,
+    "bottom": 266,
+    "h": 44
+   },
+   {
+    "cls": "",
+    "top": 282,
+    "bottom": 302,
+    "h": 20
+   },
+   {
+    "cls": "",
+    "top": 0,
+    "bottom": 0,
+    "h": 0
+   },
+   {
+    "cls": "hdt-product-info__item hdt-produ",
+    "top": 304,
+    "bottom": 386,
+    "h": 82
+   },
+   {
+    "cls": "hdt-product-info__item",
+    "top": 416,
+    "bottom": 492,
+    "h": 77
+   },
+   {
+    "cls": "gmx-stockline",
+    "top": 522,
+    "bottom": 540,
+    "h": 18
+   },
+   {
+    "cls": "hdt-product-info__item hdt-produ",
+    "top": 554,
+    "bottom": 648,
+    "h": 94
+   },
+   {
+    "cls": "",
+    "top": 0,
+    "bottom": 0,
+    "h": 0
+   },
+   {
+    "cls": "gmx-bundle",
+    "top": 678,
+    "bottom": 1067,
+    "h": 389
+   },
+   {
+    "cls": "",
+    "top": 0,
+    "bottom": 0,
+    "h": 0
+   },
+   {
+    "cls": "gmx-trust",
+    "top": 1097,
+    "bottom": 1208,
+    "h": 111
+   },
+   {
+    "cls": "",
+    "top": 1238,
+    "bottom": 1267,
+    "h": 29
+   }
+  ],
+  "mediaBottom": 1132,
+  "infoBottom": 1269,
+  "docH": 14226
+ },
+ "table": [
+  {
+   "cls": "hdt-product__title hdt-h5",
+   "liveTop": 145,
+   "prevTop": 145,
+   "liveH": 58,
+   "prevH": 58
+  },
+  {
+   "cls": "",
+   "liveTop": 0,
+   "prevTop": 0,
+   "liveH": 0,
+   "prevH": 0
+  },
+  {
+   "cls": "gmx-price",
+   "liveTop": 222,
+   "prevTop": 222,
+   "liveH": 44,
+   "prevH": 44
+  },
+  {
+   "cls": "",
+   "liveTop": 282,
+   "prevTop": 282,
+   "liveH": 20,
+   "prevH": 20
+  },
+  {
+   "cls": "",
+   "liveTop": 0,
+   "prevTop": 0,
+   "liveH": 0,
+   "prevH": 0
+  },
+  {
+   "cls": "hdt-product-info__item hdt-produ",
+   "liveTop": 304,
+   "prevTop": 304,
+   "liveH": 82,
+   "prevH": 82
+  },
+  {
+   "cls": "hdt-product-info__item",
+   "liveTop": 416,
+   "prevTop": 416,
+   "liveH": 77,
+   "prevH": 77
+  },
+  {
+   "cls": "gmx-stockline",
+   "liveTop": 522,
+   "prevTop": 522,
+   "liveH": 18,
+   "prevH": 18
+  },
+  {
+   "cls": "hdt-product-info__item hdt-produ",
+   "liveTop": 554,
+   "prevTop": 554,
+   "liveH": 50,
+   "prevH": 94
+  },
+  {
+   "cls": "",
+   "liveTop": 0,
+   "prevTop": 0,
+   "liveH": 0,
+   "prevH": 0
+  },
+  {
+   "cls": "gmx-bundle",
+   "liveTop": 634,
+   "prevTop": 678,
+   "liveH": 351,
+   "prevH": 389
+  },
+  {
+   "cls": "",
+   "liveTop": 0,
+   "prevTop": 0,
+   "liveH": 0,
+   "prevH": 0
+  },
+  {
+   "cls": "gmx-trust",
+   "liveTop": 1015,
+   "prevTop": 1097,
+   "liveH": 111,
+   "prevH": 111
+  },
+  {
+   "cls": "",
+   "liveTop": 1156,
+   "prevTop": 1238,
+   "liveH": 29,
+   "prevH": 29
+  }
+ ]
+}

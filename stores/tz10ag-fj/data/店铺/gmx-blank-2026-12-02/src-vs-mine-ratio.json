@@ -1,0 +1,104 @@
+{
+ "mine": [
+  {
+   "i": 1,
+   "id": 53962178035800,
+   "file": "brightmas-smart-balcony-lights-main_4f170bcd-1eee-4deb-bf9d-d11b11a58443.jpg",
+   "apiWidth": 1254,
+   "apiHeight": 1254,
+   "ratio": "1.0000"
+  },
+  {
+   "i": 2,
+   "id": 53522715181144,
+   "file": "ChatGPT-Image-Sep-24-2026-12-09-19-AM-1254x.webp",
+   "apiWidth": 1254,
+   "apiHeight": 1254,
+   "ratio": "1.0000"
+  },
+  {
+   "i": 3,
+   "id": 53522715279448,
+   "file": "ChatGPT-Image-Sep-24-2026-01-20-04-AM-1254x.webp",
+   "apiWidth": 1254,
+   "apiHeight": 1254,
+   "ratio": "1.0000"
+  },
+  {
+   "i": 4,
+   "id": 53522715312216,
+   "file": "brightmas-balcony-cozy-v3.png",
+   "apiWidth": 1024,
+   "apiHeight": 1024,
+   "ratio": "1.0000"
+  },
+  {
+   "i": 5,
+   "id": 53522715344984,
+   "file": "ChatGPT-Image-Sep-23-2026-11-44-42-PM-1254x.webp",
+   "apiWidth": 1254,
+   "apiHeight": 1254,
+   "ratio": "1.0000"
+  },
+  {
+   "i": 6,
+   "id": 53946112966744,
+   "file": "b2-brightmas-smart-balcony-lights-pos3.png",
+   "apiWidth": 1536,
+   "apiHeight": 1536,
+   "ratio": "1.0000"
+  },
+  {
+   "i": 7,
+   "id": 53946114637912,
+   "file": "b2-brightmas-smart-balcony-lights-pos4.png",
+   "apiWidth": 1254,
+   "apiHeight": 1254,
+   "ratio": "1.0000"
+  }
+ ],
+ "source": {
+  "src": "e62d395-103d-4889-8d43-39729beea972-2f950790-81f3-4259-839b-0ac6562c09ca.webp?w=1000&h=997",
+  "rect": {
+   "w": 860,
+   "h": 857,
+   "ratio": "1.0030"
+  },
+  "natural": {
+   "w": 1000,
+   "h": 997,
+   "ratio": "1.0030"
+  },
+  "computed": {
+   "objectFit": "fill",
+   "aspectRatio": "auto",
+   "width": "860px",
+   "height": "857.406px"
+  },
+  "container": {
+   "tag": "div",
+   "cls": "",
+   "w": 1200,
+   "h": 1104,
+   "ratio": "1.0866"
+  },
+  "candidates": [
+   {
+    "r": "860x857",
+    "nat": "1000x997"
+   },
+   {
+    "r": "850x850",
+    "nat": "1024x1024"
+   },
+   {
+    "r": "680x749",
+    "nat": "1170x1289"
+   },
+   {
+    "r": "662x662",
+    "nat": "720x720"
+   }
+  ]
+ }
+}

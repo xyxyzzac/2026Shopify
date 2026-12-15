@@ -1,0 +1,49 @@
+{
+  "code": "CT1FXZS2Y90X",
+  "cart_subtotal_tested": "9.90",
+  "add_status": 200,
+  "before": {
+    "total_price": 990,
+    "item_count": 1,
+    "discount_codes": [],
+    "rates": [
+      {
+        "name": "Express",
+        "price": "6.99",
+        "currency": "USD"
+      }
+    ]
+  },
+  "discount_endpoint": {
+    "status": 302,
+    "location": "https://wardrobeclear.com/cart"
+  },
+  "after": {
+    "total_price": 0,
+    "item_count": 1,
+    "discount_codes": [
+      {
+        "code": "CT1FXZS2Y90X",
+        "applicable": true
+      }
+    ],
+    "cart_level_discount_applications": [],
+    "rates": [
+      {
+        "name": "Express",
+        "price": "6.99",
+        "currency": "USD"
+      }
+    ]
+  },
+  "cart_page_discount_signals": [
+    "{try{return Sr(t)===\"InvalidStateError\"}catch{return!1}},Ze=(t,e,n)=",
+    "d=!0}}function A(e){B(\"manager_api_unavailable\",void 0===e?void 0:Q(e))}function x(){B(\"script_load_failed\",\"\".concat(I,\" has failed to load\"))}function B(e,t){T||(T=!0,q(),w.emit({status:\"failed\",err",
+    "ul class=\"hdt-discounts hdt-cart_discounts hdt-font-normal\" role=\"list\" aria-label=\"Discount\"",
+    "li class=\"hdt-discounts__discount hdt-page-cart-discount_item\"",
+    "svg aria-hidden=\"true\" focusable=\"false\" class=\"hdt-icon hdt-icon-discount\" width=\"12\" height=\"12\" viewBox=\"0 0 12 12\"",
+    "div class=\"hdt-cart-totals-discounts\"",
+    "unavailable: `Unavailable`,",
+    "min: `Minimum of 1904`,"
+  ]
+}

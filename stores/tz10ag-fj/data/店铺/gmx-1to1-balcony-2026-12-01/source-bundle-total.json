@@ -1,0 +1,46 @@
+{
+ "totalMatches": [
+  {
+   "tag": "SPAN",
+   "cls": "_mr_8_13rc1_262",
+   "fontSize": "16px",
+   "lineHeight": "25.6px",
+   "fontWeight": "500",
+   "color": "rgb(41, 37, 44)",
+   "pad": "0px",
+   "h": 23,
+   "w": 233.7,
+   "text": "Total: €41,99 EUR€59,98 EUR",
+   "parentHTML": "<div class=\"_info_price_13rc1_102\"><span class=\"_mr_8_13rc1_262\"><span class=\"bundle-product-subtotal-amount _total_13rc1_117\">Total: <span class=\"isolate sales-currency-object\">€41,99 EUR</span></span><span class=\"bundle-product-subtotal-original-amount _priceAfterDiscount_13rc1_121 isolate\"><object class=\"sales-currency-object\">€59,98 EUR</object></span></span><span class=\"bundle-product-subtotal-save _savings_13rc1_85\">Save <span class=\"isolate\"><object class=\"sales-currency-object\">€17,99 EU"
+  },
+  {
+   "tag": "SPAN",
+   "cls": "bundle-product-subtotal-amount _total_13rc1_117",
+   "fontSize": "16px",
+   "lineHeight": "25.6px",
+   "fontWeight": "500",
+   "color": "rgb(41, 37, 44)",
+   "pad": "0px",
+   "h": 25.6,
+   "w": 134.8,
+   "text": "Total: €41,99 EUR",
+   "parentHTML": "<span class=\"_mr_8_13rc1_262\"><span class=\"bundle-product-subtotal-amount _total_13rc1_117\">Total: <span class=\"isolate sales-currency-object\">€41,99 EUR</span></span><span class=\"bundle-product-subtotal-original-amount _priceAfterDiscount_13rc1_121 isolate\"><object class=\"sales-currency-object\">€59,98 EUR</object></span></span>"
+  }
+ ],
+ "saveMatches": [
+  {
+   "tag": "SPAN",
+   "cls": "bundle-product-subtotal-save _savings_13rc1_85",
+   "fontSize": "16px",
+   "lineHeight": "25.6px",
+   "fontWeight": "500",
+   "color": "rgb(238, 71, 0)",
+   "pad": "0px",
+   "h": 25.6,
+   "w": 128.8,
+   "text": "Save €17,99 EUR"
+  }
+ ],
+ "rowProductName": null,
+ "rowWrap": null
+}

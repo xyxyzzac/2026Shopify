@@ -1,0 +1,48 @@
+{
+ "fetchedAt": "2026-11-22T16:24:59.625Z",
+ "host": "wardrobeclear.com",
+ "items": {
+  "15454997283049": {
+   "handle": "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+   "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+   "variants": 207,
+   "images": 28,
+   "priceMinCents": 2560,
+   "priceMaxCents": 2560,
+   "priceDistinctCents": [
+    2560
+   ],
+   "colorsFromOption1": 23,
+   "sizesFromOption2": 9,
+   "file": "snapshot-15454997283049.json"
+  },
+  "15455001116905": {
+   "handle": "4-packfall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants-d845",
+   "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+   "variants": 180,
+   "images": 25,
+   "priceMinCents": 1999,
+   "priceMaxCents": 1999,
+   "priceDistinctCents": [
+    1999
+   ],
+   "colorsFromOption1": 20,
+   "sizesFromOption2": 9,
+   "file": "snapshot-15455001116905.json"
+  },
+  "15455000953065": {
+   "handle": "4-packfall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpantsthickened-version-a0mn",
+   "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants(Thickened version)",
+   "variants": 180,
+   "images": 25,
+   "priceMinCents": 2398,
+   "priceMaxCents": 2398,
+   "priceDistinctCents": [
+    2398
+   ],
+   "colorsFromOption1": 20,
+   "sizesFromOption2": 9,
+   "file": "snapshot-15455000953065.json"
+  }
+ }
+}

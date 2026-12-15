@@ -1,0 +1,89 @@
+{
+ "fetchedAt": "2026-11-29T17:44:03.602Z",
+ "sources": {
+  "markets": "QueryRoot.markets.nodes[].regions (MarketRegionCountry.code)",
+  "shipsToCountries": "Shop.shipsToCountries"
+ },
+ "marketCount": 1,
+ "markets": [
+  {
+   "id": "gid://shopify/Market/65584988248",
+   "name": "International",
+   "handle": "international",
+   "enabled": true,
+   "primary": true,
+   "codes": [
+    "AT",
+    "BE",
+    "CH",
+    "CZ",
+    "DE",
+    "DK",
+    "ES",
+    "FI",
+    "FR",
+    "GB",
+    "IE",
+    "IT",
+    "NL",
+    "NO",
+    "PL",
+    "PT",
+    "SE",
+    "BG",
+    "HR",
+    "CY",
+    "EE",
+    "GR",
+    "HU",
+    "LT",
+    "LU",
+    "LV",
+    "MT",
+    "RO",
+    "SI",
+    "SK"
+   ]
+  }
+ ],
+ "shipsToCountries": [
+  "AT",
+  "BE",
+  "BG",
+  "CH",
+  "CY",
+  "CZ",
+  "DE",
+  "DK",
+  "EE",
+  "ES",
+  "FI",
+  "FR",
+  "GB",
+  "GR",
+  "HR",
+  "HU",
+  "IE",
+  "IT",
+  "LT",
+  "LU",
+  "LV",
+  "MT",
+  "NL",
+  "NO",
+  "PL",
+  "PT",
+  "RO",
+  "SE",
+  "SI",
+  "SK"
+ ],
+ "shipsCountriesCount": 30,
+ "twoSourcesAgree": true,
+ "shop": {
+  "currencyCode": "EUR",
+  "enabledPresentmentCurrencies": [
+   "EUR"
+  ]
+ }
+}

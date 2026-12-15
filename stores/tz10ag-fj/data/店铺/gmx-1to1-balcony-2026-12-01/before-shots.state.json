@@ -1,0 +1,8 @@
+{
+ "phase": "before-written",
+ "before": {
+  "status": 200,
+  "size": 52273,
+  "checksum": "13571fafd643fa4618d2a49b78fe45f0"
+ }
+}

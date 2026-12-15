@@ -1,0 +1,25 @@
+{
+ "size": "23436",
+ "tplColor": 0,
+ "bundleColor": 0,
+ "bundleColorColon": 0,
+ "oilColor": 0,
+ "vpLabelColor": 0,
+ "priceColor": 0,
+ "hasModelSelect": 4,
+ "optionsInSelect": 1,
+ "hiddenRule": 1,
+ "blockOrder": [
+  "product_title_JjxmKw",
+  "custom_liquid_priceLine",
+  "custom_liquid_vpLabel",
+  "product_variant_picker_RJxUVf",
+  "custom_liquid_bundle",
+  "custom_liquid_oil",
+  "quantity_selector_6zJAfX",
+  "product_buy_button_9gRLMx",
+  "custom_liquid_promoBar",
+  "custom_liquid_trustRows",
+  "custom_liquid_returnsBadge"
+ ]
+}

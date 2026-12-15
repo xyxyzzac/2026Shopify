@@ -1,0 +1,80 @@
+{
+ "mode": "live",
+ "width": 1440,
+ "http": 200,
+ "rewritten": 0,
+ "docH": 11622,
+ "innerW": 1440,
+ "page": "Smart Pixel Curtain Lights with APP Control, Remote & Custom",
+ "mainImg": {
+  "tag": "img",
+  "cls": "kb-img",
+  "t": 1488,
+  "b": 2388,
+  "l": 270,
+  "w": 900,
+  "h": 900,
+  "txt": ""
+ },
+ "mainImgNatural": {
+  "w": 1254,
+  "h": 1254
+ },
+ "row": {
+  "l": 0,
+  "w": 1440
+ },
+ "left": {
+  "t": 1488,
+  "b": 2388,
+  "l": 270,
+  "r": 1170,
+  "w": 900,
+  "h": 900
+ },
+ "right": {
+  "t": 145,
+  "b": 1269,
+  "l": 0,
+  "r": 1440,
+  "w": 1440,
+  "h": 1124
+ },
+ "imgCount": 26,
+ "belowImg": [],
+ "rightBlocks": [
+  {
+   "tag": "div",
+   "cls": "hdt-s-inner.hdt-s-gradient",
+   "t": 145,
+   "b": 1269,
+   "l": 0,
+   "w": 1440,
+   "h": 1124,
+   "txt": "Smart Pixel Curtain Lights wit",
+   "children": [
+    {
+     "tag": "div",
+     "cls": "hdt-container",
+     "t": 145,
+     "b": 1269,
+     "l": 0,
+     "w": 1440,
+     "h": 1124,
+     "txt": "Smart Pixel Curtain Lights wit"
+    },
+    {
+     "tag": "hdt-sticky-btn-atc",
+     "cls": "hdt-sticky-btn-atc.hdt-sticky_layout_mb--minim",
+     "t": 900,
+     "b": 1000,
+     "l": 0,
+     "w": 1440,
+     "h": 100,
+     "txt": "Smart Pixel Curtain Lights wit"
+    }
+   ]
+  }
+ ],
+ "truncs": 25
+}

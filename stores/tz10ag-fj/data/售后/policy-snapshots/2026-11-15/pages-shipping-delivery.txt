@@ -1,0 +1,97 @@
+1: SHIPPING & DELIVERY
+2: – glomyx
+3: Austria Belgium Bulgaria Croatia Cyprus Czechia Denmark Estonia Finland France Germany Greece Hungary Ireland Italy Latvia Lithuania Luxembourg Malta Netherlands Poland Portugal Romania Slovakia Slovenia Spain Sweden United Kingdom
+4: EUR
+5: Free shipping on orders over €29
+6: Home
+7: HOT SALE
+8: 0
+9: 0
+10: Wishlist
+11: Search
+12: Login
+13: EUR
+14: SHIPPING & DELIVERY
+15: Shipping & Delivery
+16: Last updated: 12 November 2026
+17: We currently ship to Europe — the European Union (27 countries), the United Kingdom, Switzerland and Norway . Shipping charges are calculated and displayed at checkout before you pay.
+18: 1. Shipping costs
+19: All prices and shipping charges are in EUR (€).
+20: Order value €0.01 – €28.99 : shipping €3.99
+21: Order value €29.00 or more : free shipping
+22: The final shipping cost for your order is calculated and displayed at checkout before you pay.
+23: 2. Order processing
+24: Orders are processed within 3 business days after payment is confirmed. You will receive a shipping confirmation email with tracking information once your order has been dispatched.
+25: 3. Delivery times
+26: Delivery times below are counted from dispatch and are estimates. They may vary depending on the destination and carrier.
+27: Destination
+28: Delivery time (business days)
+29: Europe — EU 27, United Kingdom, Switzerland and Norway
+30: 10–17
+31: 4. Shipping methods
+32: Orders are dispatched from our warehouse using international tracked delivery services (standard shipping). The available shipping method and carrier for your destination are shown at checkout. Once your order has been dispatched, we will send you a tracking number by email.
+33: 5. Tracking
+34: When your order ships, we will send you an email with a tracking number. You can also track your package on the carrier's website.
+35: 6. Customs duties and import taxes
+36: For destinations outside the European Union (the United Kingdom, Switzerland and Norway), your local customs authority may charge import duties or taxes. These charges are not included in the product price or shipping cost and are the responsibility of the recipient.
+37: 7. Delays
+38: Delivery times are estimates and may occasionally be affected by customs processing, carrier delays, bad weather or other events beyond our control. If your order is delayed, please contact us at support@glomyx.com and we will help track it.
+39: 8. Questions
+40: If you have any questions about shipping or delivery, email support@glomyx.com .
+41: If you have any questions or require further assistance, please contact us:
+42: Mon – Fri : 09:00 AM-18:00 PM
+43: Weekend : 09:00 AM-17:00 PM
+44: Email Us：support@glomyx.com
+45: INFO
+46: ABOUT US
+47: CONTACT US
+48: Privacy Policy
+49: Return Policy
+50: SHIPPING & DELIVERY
+51: Terms & Conditions
+52: Intellectual Property Rights
+53: Sign Up for Email
+54: Sign up for festive lighting ideas, new arrivals and seasonal offers — straight to your inbox.
+55: Subscribe
+56: EUR
+57: © 2026 Glomyx. All rights reserved. Powered by Shopify.
+58: Phonixtech Co., Limited · Terms of Service
+59: Skip to content
+60: Shopping cart
+61: Your cart is empty
+62: You may check out all the available products and buy some in the shop
+63: Return to shop
+64: Shop
+65: 0
+66: Wishlist
+67: 0
+68: Cart
+69: Account
+70: Search
+71: Compare Products
+72: Compare
+73: Clear All
+74: Choosing a selection results in a full page refresh.
+75: Opens in a new tab.
+76: Opens external website.
+77: Opens external website in a new window.
+78: Search our site
+79: Reset your password
+80: We will send you an email to reset your password
+81: Email *
+82: Cancel
+83: Reset password
+84: Log in
+85: Email *
+86: Password *
+87: Forgot your password?
+88: Log in
+89: New customer? Create your account
+90: Register
+91: First name
+92: Last name
+93: Email *
+94: Password *
+95: Register
+96: Already have an account? Log in here
+97: English

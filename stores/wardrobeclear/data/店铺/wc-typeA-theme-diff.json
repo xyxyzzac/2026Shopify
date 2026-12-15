@@ -1,0 +1,11 @@
+{
+ "main": 190755537129,
+ "copy": 190777622761,
+ "mainAssets": 458,
+ "copyAssets": 458,
+ "missingInCopy": [],
+ "extraInCopy": [],
+ "contentDifferent": [
+  "config/settings_data.json"
+ ]
+}

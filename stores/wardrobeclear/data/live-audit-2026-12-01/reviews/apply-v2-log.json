@@ -1,0 +1,108 @@
+{
+ "at": "2026-11-30T19:10:31.922Z",
+ "apply": true,
+ "order": [
+  4,
+  1,
+  2,
+  3,
+  5,
+  6
+ ],
+ "theme": {
+  "id": "gid://shopify/OnlineStoreTheme/190861705449",
+  "name": "wc-cro-2026-12-01",
+  "role": "MAIN"
+ },
+ "productBefore": {
+  "id": "gid://shopify/Product/15454997283049",
+  "handle": "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+  "title": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+  "templateSuffix": "reviews-sweatpants"
+ },
+ "v1": [
+  {
+   "key": "rv_1",
+   "name": "Daniel R.",
+   "avatar": "shopify://shop_images/avatar-01.jpg",
+   "photo": "shopify://shop_images/review-01.jpg",
+   "textLen": 292
+  },
+  {
+   "key": "rv_2",
+   "name": "Peter W.",
+   "avatar": "shopify://shop_images/avatar-02.jpg",
+   "photo": "shopify://shop_images/review-02.jpg",
+   "textLen": 326
+  },
+  {
+   "key": "rv_3",
+   "name": "Marcus J.",
+   "avatar": "shopify://shop_images/avatar-03.jpg",
+   "photo": "shopify://shop_images/review-03.jpg",
+   "textLen": 309
+  },
+  {
+   "key": "rv_4",
+   "name": "Hannah K.",
+   "avatar": "shopify://shop_images/avatar-04.jpg",
+   "photo": "shopify://shop_images/review-04.jpg",
+   "textLen": 287
+  },
+  {
+   "key": "rv_5",
+   "name": "Amanda T.",
+   "avatar": "shopify://shop_images/avatar-05.jpg",
+   "photo": "shopify://shop_images/review-05.jpg",
+   "textLen": 250
+  },
+  {
+   "key": "rv_6",
+   "name": "Linda M.",
+   "avatar": "shopify://shop_images/avatar-06.jpg",
+   "photo": "shopify://shop_images/review-06.jpg",
+   "textLen": 275
+  }
+ ],
+ "templateBytes": 37920,
+ "newOrder": [
+  "rv_4",
+  "rv_1",
+  "rv_2",
+  "rv_3",
+  "rv_5",
+  "rv_6"
+ ],
+ "upsert": {
+  "userErrors": [],
+  "upsertedThemeFiles": [
+   {
+    "filename": "templates/product.reviews-sweatpants.json",
+    "size": "37920"
+   }
+  ]
+ },
+ "readback": {
+  "bytes": 37920,
+  "deepEqual": true,
+  "order": [
+   "rv_4",
+   "rv_1",
+   "rv_2",
+   "rv_3",
+   "rv_5",
+   "rv_6"
+  ],
+  "names": [
+   "Hannah K.",
+   "Daniel R.",
+   "Peter W.",
+   "Marcus J.",
+   "Amanda T.",
+   "Linda M."
+  ]
+ },
+ "productReadback": {
+  "templateSuffix": "reviews-sweatpants"
+ }
+}

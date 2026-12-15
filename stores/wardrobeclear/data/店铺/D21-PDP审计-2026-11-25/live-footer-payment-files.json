@@ -1,0 +1,20 @@
+[
+ "assets/hdt-icon-box.css",
+ "assets/hdt-icon-social.css",
+ "blocks/_icon.liquid",
+ "blocks/_icon_block.liquid",
+ "blocks/_img_trust.liquid",
+ "blocks/_payment_icons.liquid",
+ "blocks/_product-payment-terms.liquid",
+ "blocks/_product-trust-badge.liquid",
+ "sections/footer-group.json",
+ "sections/footer.liquid",
+ "sections/icon-box.liquid",
+ "snippets/header_group_icons.liquid",
+ "snippets/icon-error.liquid",
+ "snippets/icon.liquid",
+ "snippets/icons.liquid",
+ "snippets/icon_socials.liquid",
+ "snippets/icon_theme_svg.liquid",
+ "snippets/payment-terms.liquid"
+]

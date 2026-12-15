@@ -1,0 +1,40 @@
+{
+ "glomyx": {
+  "main": "gid://shopify/OnlineStoreTheme/189067198552",
+  "products": [
+   {
+    "id": "gid://shopify/Product/15521502167128",
+    "handle": "whimsical-christmas-elf-tree-decor",
+    "hits": {
+     "bare_amp_space": 2,
+     "amp_no_space": 2
+    }
+   }
+  ],
+  "pages": [],
+  "themes": [
+   {
+    "file": "blocks/_product-pickup.liquid",
+    "double_amp": 0,
+    "nbsp": 2
+   }
+  ]
+ },
+ "wardrobeclear": {
+  "main": "gid://shopify/OnlineStoreTheme/190755537129",
+  "products": [],
+  "pages": [],
+  "themes": [
+   {
+    "file": "blocks/_product-pickup.liquid",
+    "double_amp": 0,
+    "nbsp": 2
+   },
+   {
+    "file": "sections/header-group.json",
+    "double_amp": 0,
+    "nbsp": 1
+   }
+  ]
+ }
+}

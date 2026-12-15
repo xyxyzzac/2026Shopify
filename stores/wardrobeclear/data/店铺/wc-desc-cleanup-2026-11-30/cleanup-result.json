@@ -1,0 +1,285 @@
+[
+ {
+  "handle": "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+  "before": {
+   "chars": 8113,
+   "bulletDot": 3,
+   "bulletRound": 0,
+   "spanBullet": 3,
+   "zwAll": 2,
+   "cnComment": 1,
+   "cnChars": 7
+  },
+  "after": {
+   "chars": 8068,
+   "bulletDot": 0,
+   "bulletRound": 0,
+   "spanBullet": 0,
+   "zwAll": 0,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "removed": {
+   "spanBullet": 3,
+   "bulletDot": 3,
+   "bulletRound": 0,
+   "orphanZW": 2,
+   "cnComment": 1
+  },
+  "textSame": true,
+  "lengthDelta": 45,
+  "userErrors": [],
+  "readback": {
+   "chars": 8068,
+   "bulletDot": 0,
+   "bulletRound": 0,
+   "spanBullet": 0,
+   "zwAll": 0,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "textSameReadback": true,
+  "applied": "OK"
+ },
+ {
+  "handle": "mens-solid-polo-shirt-drawstring-waist-shorts-set-219720379035",
+  "before": {
+   "chars": 17090,
+   "bulletDot": 0,
+   "bulletRound": 8,
+   "spanBullet": 8,
+   "zwAll": 0,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "after": {
+   "chars": 17082,
+   "bulletDot": 0,
+   "bulletRound": 0,
+   "spanBullet": 0,
+   "zwAll": 0,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "removed": {
+   "spanBullet": 8,
+   "bulletDot": 0,
+   "bulletRound": 8,
+   "orphanZW": 0,
+   "cnComment": 0
+  },
+  "textSame": true,
+  "lengthDelta": 8,
+  "userErrors": [],
+  "readback": {
+   "chars": 17082,
+   "bulletDot": 0,
+   "bulletRound": 0,
+   "spanBullet": 0,
+   "zwAll": 0,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "textSameReadback": true,
+  "applied": "OK"
+ },
+ {
+  "handle": "oversized-thermal-fleece-drawstring-winter-daily-mens-sweatpants",
+  "before": {
+   "chars": 7188,
+   "bulletDot": 3,
+   "bulletRound": 5,
+   "spanBullet": 1,
+   "zwAll": 1,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "after": {
+   "chars": 7180,
+   "bulletDot": 0,
+   "bulletRound": 0,
+   "spanBullet": 0,
+   "zwAll": 1,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "removed": {
+   "spanBullet": 1,
+   "bulletDot": 3,
+   "bulletRound": 5,
+   "orphanZW": 0,
+   "cnComment": 0
+  },
+  "textSame": true,
+  "lengthDelta": 8,
+  "userErrors": [],
+  "readback": {
+   "chars": 7180,
+   "bulletDot": 0,
+   "bulletRound": 0,
+   "spanBullet": 0,
+   "zwAll": 1,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "textSameReadback": true,
+  "applied": "OK"
+ },
+ {
+  "handle": "men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1",
+  "before": {
+   "chars": 14418,
+   "bulletDot": 4,
+   "bulletRound": 5,
+   "spanBullet": 1,
+   "zwAll": 1,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "after": {
+   "chars": 14409,
+   "bulletDot": 0,
+   "bulletRound": 0,
+   "spanBullet": 0,
+   "zwAll": 1,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "removed": {
+   "spanBullet": 1,
+   "bulletDot": 4,
+   "bulletRound": 5,
+   "orphanZW": 0,
+   "cnComment": 0
+  },
+  "textSame": true,
+  "lengthDelta": 9,
+  "userErrors": [],
+  "readback": {
+   "chars": 14409,
+   "bulletDot": 0,
+   "bulletRound": 0,
+   "spanBullet": 0,
+   "zwAll": 1,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "textSameReadback": true,
+  "applied": "OK"
+ },
+ {
+  "handle": "6-pack-12-packmens-crew-neck-cotton-short-sleeve-tees-2196492753280",
+  "before": {
+   "chars": 2134,
+   "bulletDot": 0,
+   "bulletRound": 0,
+   "spanBullet": 0,
+   "zwAll": 1,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "after": {
+   "chars": 2134,
+   "bulletDot": 0,
+   "bulletRound": 0,
+   "spanBullet": 0,
+   "zwAll": 1,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "removed": {
+   "spanBullet": 0,
+   "bulletDot": 0,
+   "bulletRound": 0,
+   "orphanZW": 0,
+   "cnComment": 0
+  },
+  "textSame": true,
+  "lengthDelta": 0,
+  "applied": "skip-clean"
+ },
+ {
+  "handle": "mens-zip-up-hoodie-drawstring-sweatpants-set-2-piece-1729468361476706983",
+  "before": {
+   "chars": 14726,
+   "bulletDot": 0,
+   "bulletRound": 11,
+   "spanBullet": 11,
+   "zwAll": 0,
+   "cnComment": 1,
+   "cnChars": 7
+  },
+  "after": {
+   "chars": 14675,
+   "bulletDot": 0,
+   "bulletRound": 0,
+   "spanBullet": 0,
+   "zwAll": 0,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "removed": {
+   "spanBullet": 11,
+   "bulletDot": 0,
+   "bulletRound": 11,
+   "orphanZW": 0,
+   "cnComment": 1
+  },
+  "textSame": true,
+  "lengthDelta": 51,
+  "userErrors": [],
+  "readback": {
+   "chars": 14675,
+   "bulletDot": 0,
+   "bulletRound": 0,
+   "spanBullet": 0,
+   "zwAll": 0,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "textSameReadback": true,
+  "applied": "OK"
+ },
+ {
+  "handle": "homug-mens-tactical-cargo-pants-4-pack-1732253266243654550",
+  "before": {
+   "chars": 12281,
+   "bulletDot": 0,
+   "bulletRound": 11,
+   "spanBullet": 11,
+   "zwAll": 0,
+   "cnComment": 1,
+   "cnChars": 7
+  },
+  "after": {
+   "chars": 12230,
+   "bulletDot": 0,
+   "bulletRound": 0,
+   "spanBullet": 0,
+   "zwAll": 0,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "removed": {
+   "spanBullet": 11,
+   "bulletDot": 0,
+   "bulletRound": 11,
+   "orphanZW": 0,
+   "cnComment": 1
+  },
+  "textSame": true,
+  "lengthDelta": 51,
+  "userErrors": [],
+  "readback": {
+   "chars": 12230,
+   "bulletDot": 0,
+   "bulletRound": 0,
+   "spanBullet": 0,
+   "zwAll": 0,
+   "cnComment": 0,
+   "cnChars": 0
+  },
+  "textSameReadback": true,
+  "applied": "OK"
+ }
+]

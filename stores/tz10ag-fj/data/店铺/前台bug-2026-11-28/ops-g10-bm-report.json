@@ -1,0 +1,33 @@
+{
+  "appliedAt": "2026-11-27T20:44:11.369Z",
+  "updatedAt": "2026-11-27T20:44:11Z",
+  "beforeLen": 17495,
+  "afterLen": 16921,
+  "equal": true,
+  "before": {
+    "twoDays": 0,
+    "threeDays": 1,
+    "ten17": 0,
+    "upTo7": 0,
+    "nine13": 1,
+    "nine14": 1,
+    "three5": 2,
+    "fifteen30": 2,
+    "tenDays": 1
+  },
+  "after": {
+    "twoDays": 1,
+    "threeDays": 0,
+    "ten17": 1,
+    "upTo7": 1,
+    "nine13": 0,
+    "nine14": 0,
+    "three5": 0,
+    "fifteen30": 0,
+    "tenDays": 1
+  },
+  "removed": {
+    "delivery": "Orders are processed within 3 business days after payment is confirmed. Delivery times are counted from dispatch: Europe, UK 9–13 business days; Canada, USA, EU 9–14 business days; Australia, New Zealand 10–18 business days; Mexico, Central America, South America 15–30 business days; rest of the world 15–30 business days. This does not include our 3 business days processing time.",
+    "refund": "If your return is approved, we will refund the price you paid for the goods (and the standard delivery cost, where you exercised your right of withdrawal) within 10 business days after we receive the returned goods. Your bank may take an additional 3–5 business days to post the refund to your account. If we approve a refund without requiring you to return the goods, we will process the refund within 5–7 business days after approval, plus 3–5 business days for your bank to post it."
+  }
+}

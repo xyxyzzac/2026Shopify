@@ -1,0 +1,346 @@
+[
+ {
+  "tag": "curtain",
+  "handle": "diy-led-pixel-curtain-lights",
+  "id": "gid://shopify/Product/15521516126296",
+  "suffix": "1to1-curtain",
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123669692504",
+    "title": "3.3 ft x 3.3 ft (1m x 1m)",
+    "sku": "BOE100153-AB",
+    "price": "29.98",
+    "compareAtPrice": "59.96",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123669725272",
+    "title": "5.5 ft x 5.5 ft (2m x 2m)",
+    "sku": "BOE100153-AC",
+    "price": "36.98",
+    "compareAtPrice": "73.96",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123669758040",
+    "title": "9.8 ft x 9.8 ft (3m x 3m)",
+    "sku": "BOE100153-AC-1",
+    "price": "44.98",
+    "compareAtPrice": "89.96",
+    "inventoryQuantity": 1000
+   }
+  ]
+ },
+ {
+  "tag": "glow",
+  "handle": "glowlume-lights",
+  "id": "gid://shopify/Product/15521514160216",
+  "suffix": "1to1-glow",
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123657338968",
+    "title": "2.1m-400leds",
+    "sku": "GLX-GLOW-2100",
+    "price": "45.00",
+    "compareAtPrice": "90.00",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123657371736",
+    "title": "1.8m-400leds",
+    "sku": "GLX-GLOW-1800",
+    "price": "29.99",
+    "compareAtPrice": "59.98",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123657404504",
+    "title": "1.5m-400leds",
+    "sku": "GLX-GLOW-1500",
+    "price": "29.99",
+    "compareAtPrice": "59.98",
+    "inventoryQuantity": 1000
+   }
+  ]
+ },
+ {
+  "tag": "motor",
+  "handle": "glomyx-motor-scent",
+  "id": "gid://shopify/Product/15581340008536",
+  "suffix": "1to1-motor",
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68351485444184",
+    "title": "Orange Raptor",
+    "sku": "MS-ORANGE-RAPTOR",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351468863576",
+    "title": "Black 911 GT3 RS",
+    "sku": "MS-BLACK-911-GT3-RS",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485149272",
+    "title": "Olive Green 911 GT3 RS",
+    "sku": "MS-OLIVE-GREEN-911-GT3-RS",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485182040",
+    "title": "Pink 911 GT3 RS",
+    "sku": "MS-PINK-911-GT3-RS",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485214808",
+    "title": "Black RS6 Avant",
+    "sku": "MS-BLACK-RS6-AVANT",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485247576",
+    "title": "Grey RS6 Avant",
+    "sku": "MS-GREY-RS6-AVANT",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485280344",
+    "title": "British Green R8 V10 GT RWD",
+    "sku": "MS-BRITISH-GREEN-R8-V10-G",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485313112",
+    "title": "Red R8 V10 GT RWD",
+    "sku": "MS-RED-R8-V10-GT-RWD",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485345880",
+    "title": "Grey Audi R8",
+    "sku": "MS-GREY-AUDI-R8",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485378648",
+    "title": "Red Bull F1",
+    "sku": "MS-RED-BULL-F1",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485411416",
+    "title": "Green M4",
+    "sku": "MS-GREEN-M4",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485476952",
+    "title": "Blue Raptor",
+    "sku": "MS-BLUE-RAPTOR",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485509720",
+    "title": "Red Raptor",
+    "sku": "MS-RED-RAPTOR",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485542488",
+    "title": "Green Aventador SVJ",
+    "sku": "MS-GREEN-AVENTADOR-SVJ",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485575256",
+    "title": "Orange Aventador SVJ",
+    "sku": "MS-ORANGE-AVENTADOR-SVJ",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485608024",
+    "title": "Black C63 AMG",
+    "sku": "MS-BLACK-C63-AMG",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485640792",
+    "title": "Black G-Wagon",
+    "sku": "MS-BLACK-G-WAGON",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485673560",
+    "title": "Silver AMG GT Black Series",
+    "sku": "MS-SILVER-AMG-GT-BLACK-SE",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485706328",
+    "title": "Black Corvette Z06",
+    "sku": "MS-BLACK-CORVETTE-Z06",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485739096",
+    "title": "Purple Hellcat",
+    "sku": "MS-PURPLE-HELLCAT",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485771864",
+    "title": "Black Ram TRX",
+    "sku": "MS-BLACK-RAM-TRX",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351485804632",
+    "title": "Grey Shelby GT500",
+    "sku": "MS-GREY-SHELBY-GT500",
+    "price": "29.99",
+    "compareAtPrice": "99.90",
+    "inventoryQuantity": 1000
+   }
+  ]
+ },
+ {
+  "tag": "proj",
+  "handle": "merryglow-christmas-sky-projector-220307684601",
+  "id": "gid://shopify/Product/15521515536472",
+  "suffix": "1to1-proj",
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123666874456",
+    "title": "2 Projectors",
+    "sku": "2203076846032-2 Projectors",
+    "price": "36.99",
+    "compareAtPrice": "184.95",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123666907224",
+    "title": "4 Projectors",
+    "sku": "2203076846043-4 Projectors",
+    "price": "39.99",
+    "compareAtPrice": "199.95",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123666939992",
+    "title": "6 Projectors",
+    "sku": "2203076846054-6 Projectors",
+    "price": "44.99",
+    "compareAtPrice": "224.95",
+    "inventoryQuantity": 1000
+   }
+  ]
+ },
+ {
+  "tag": "xmas",
+  "handle": "christmas",
+  "id": "gid://shopify/Product/15521513701464",
+  "suffix": "1to1-xmas",
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68123654651992",
+    "title": "BUY 3 + Mystery Gift",
+    "sku": "GLX-XMAS-BUY3",
+    "price": "45.00",
+    "compareAtPrice": "90.00",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123654684760",
+    "title": "BUY 2",
+    "sku": "GLX-XMAS-BUY2",
+    "price": "39.99",
+    "compareAtPrice": "79.98",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68123654717528",
+    "title": "BUY 1",
+    "sku": "GLX-XMAS-BUY1",
+    "price": "29.99",
+    "compareAtPrice": "59.98",
+    "inventoryQuantity": 1000
+   }
+  ]
+ },
+ {
+  "tag": "cam",
+  "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+  "id": "gid://shopify/Product/15581384867928",
+  "suffix": "1to1-cam",
+  "variants": [
+   {
+    "id": "gid://shopify/ProductVariant/68351697387608",
+    "title": "Black",
+    "sku": "GLX-CAM-BK",
+    "price": "36.90",
+    "compareAtPrice": "139.90",
+    "inventoryQuantity": 998
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351699779672",
+    "title": "Pink",
+    "sku": "GLX-CAM-PK",
+    "price": "36.90",
+    "compareAtPrice": "139.90",
+    "inventoryQuantity": 1000
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351699812440",
+    "title": "White",
+    "sku": "GLX-CAM-WH",
+    "price": "36.90",
+    "compareAtPrice": "139.90",
+    "inventoryQuantity": 1000
+   }
+  ]
+ }
+]

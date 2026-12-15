@@ -1,0 +1,100 @@
+{%- liquid
+  assign rv_count = 0
+  assign rv_sum = 0
+  for block in section.blocks
+    if block.type == 'review'
+      assign rv_count = rv_count | plus: 1
+      assign rv_sum = rv_sum | plus: block.settings.rating
+    endif
+  endfor
+  assign rv_avg = 0
+  if rv_count > 0
+    assign rv_avg = rv_sum | times: 1.0 | divided_by: rv_count | round: 1
+  endif
+  assign rv_guard = true
+  if section.settings.for_handle != blank and product.handle != section.settings.for_handle
+    assign rv_guard = false
+  endif
+-%}
+{%- if rv_guard and rv_count > 0 -%}
+<section class="ops-rv" aria-label="{{ section.settings.heading | escape }}">
+  <div class="ops-rv__inner">
+    <div class="ops-rv__head">
+      <h2 class="ops-rv__heading">{{ section.settings.heading | escape }}</h2>
+      <p class="ops-rv__meta">
+        <span class="ops-rv__avg">{{ rv_avg }}</span>
+        <span class="ops-rv__stars" aria-hidden="true">★★★★★</span>
+        <span class="ops-rv__count">{{ rv_count }} review{% if rv_count != 1 %}s{% endif %}</span>
+      </p>
+    </div>
+    <ul class="ops-rv__list" role="list">
+      {%- for block in section.blocks -%}
+        {%- if block.type == 'review' -%}
+        <li class="ops-rv__item" {{ block.shopify_attributes }}>
+          <div class="ops-rv__top">
+            {%- if block.settings.avatar != blank -%}
+              {{ block.settings.avatar | image_url: width: 80 | image_tag: class: 'ops-rv__avatar', width: 40, height: 40, loading: 'lazy', alt: block.settings.avatar_alt }}
+            {%- endif -%}
+            <div class="ops-rv__who">
+              <span class="ops-rv__name">{{ block.settings.name | escape }}</span>
+              <span class="ops-rv__item-stars" role="img" aria-label="{{ block.settings.rating }} out of 5 stars">{% for i in (1..5) %}{% if i <= block.settings.rating %}★{% else %}☆{% endif %}{% endfor %}</span>
+            </div>
+          </div>
+          <p class="ops-rv__text">{{ block.settings.text | escape | newline_to_br }}</p>
+          {%- if block.settings.photo != blank -%}
+            {{ block.settings.photo | image_url: width: 800 | image_tag: class: 'ops-rv__photo', loading: 'lazy', alt: block.settings.photo_alt }}
+          {%- endif -%}
+        </li>
+        {%- endif -%}
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+{%- endif -%}
+{% style %}
+.ops-rv{padding:0;background:#fff;color:#111}
+.shopify-section:has(>.ops-rv){margin-top:0}
+.ops-rv__inner{max-width:1200px;margin:0 auto;padding:0 80px}
+.ops-rv__heading{font-size:28px;line-height:1.3;margin:0 0 8px;font-weight:600;color:#111}
+.ops-rv__meta{display:flex;gap:10px;align-items:baseline;margin:0 0 32px;font-size:13px;color:#5a5a5a}
+.ops-rv__avg{font-size:17px;font-weight:600;color:#111}
+.ops-rv__stars{color:#db1215;letter-spacing:2px;font-size:13px}
+.ops-rv__list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr;gap:24px}
+.ops-rv__item{border:1px solid #e5e5e5;border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:12px;background:#fff}
+.ops-rv__top{display:flex;gap:12px;align-items:center}
+.ops-rv__avatar{width:40px;height:40px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.ops-rv__who{display:flex;flex-direction:column;gap:2px;min-width:0}
+.ops-rv__name{font-size:17px;font-weight:600;line-height:1.3;color:#111}
+.ops-rv__item-stars{font-size:13px;color:#db1215;letter-spacing:1px}
+.ops-rv__text{font-size:17px;line-height:1.65;margin:0;color:#333}
+.ops-rv__photo{width:100%;height:auto;aspect-ratio:1 / 1;object-fit:cover;border-radius:8px;display:block}
+@media screen and (min-width:990px){.ops-rv__list{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media screen and (min-width:1200px){.ops-rv__list{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media screen and (max-width:749px){.ops-rv{padding:0}.ops-rv__inner{padding:0 16px}.ops-rv__heading{font-size:22px}.ops-rv__list{gap:16px}}
+{% endstyle %}
+{% schema %}
+{
+  "name": "OPS Reviews",
+  "class": "hdt-section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Customer Reviews" },
+    { "type": "text", "id": "for_handle", "label": "Only for product handle (leave empty for any)" }
+  ],
+  "blocks": [
+    {
+      "type": "review",
+      "name": "Review",
+      "settings": [
+        { "type": "text", "id": "name", "label": "Name", "default": "Customer" },
+        { "type": "range", "id": "rating", "min": 1, "max": 5, "step": 1, "default": 5, "label": "Rating" },
+        { "type": "textarea", "id": "text", "label": "Review text" },
+        { "type": "image_picker", "id": "avatar", "label": "Avatar" },
+        { "type": "text", "id": "avatar_alt", "label": "Avatar alt" },
+        { "type": "image_picker", "id": "photo", "label": "Photo" },
+        { "type": "text", "id": "photo_alt", "label": "Photo alt" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "OPS Reviews" }]
+}
+{% endschema %}

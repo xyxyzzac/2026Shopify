@@ -1,0 +1,174 @@
+[
+ {
+  "id": "gid://shopify/Product/15521516421208",
+  "handle": "brightmas-smart-balcony-lights",
+  "title": "Glomyx™ Smart Balcony Lights",
+  "status": "ACTIVE",
+  "templateSuffix": "1to1",
+  "publishedAt": "2026-11-07T07:38:01Z",
+  "updatedAt": "2026-11-27T17:49:18Z",
+  "descriptionHtml": "<style>\n#festive-balcony,#festive-balcony *{box-sizing:border-box;min-width:0}#festive-balcony{max-width:1500px;margin:0 auto;padding:24px 16px;color:#10392c;background:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.5}#festive-balcony h2,#festive-balcony h3,#festive-balcony p{margin:0}#festive-balcony .fb-head{text-align:center;margin-bottom:28px}#festive-balcony .fb-pill{display:inline-block;padding:8px 17px;border:1px solid #ead4ae;border-radius:99px;background:#fbf4e6;font-size:12px;font-weight:700;letter-spacing:1.4px}#festive-balcony .fb-dot{color:#25a463}#festive-balcony .fb-head h2{font-size:clamp(28px,4.1vw,56px);line-height:1.06;letter-spacing:-1.8px;margin:16px auto 12px;font-weight:800;max-width:900px}#festive-balcony .fb-sub{color:#79766e;font-size:18px;font-weight:600}#festive-balcony .fb-social{display:inline-block;margin-top:16px;padding:7px 15px;background:#fcf6ed;border:1px solid #eddec6;border-radius:99px;font-size:12px;color:#756c60}#festive-balcony .fb-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}#festive-balcony .fb-card{overflow:hidden;border:1px solid #e8d8bc;border-radius:24px;background:#fff;box-shadow:0 10px 28px #1136280c}#festive-balcony .fb-photo{position:relative;background:#080b09}#festive-balcony .fb-photo img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain}#festive-balcony .fb-tag{position:absolute;left:12px;top:12px;border-radius:99px;background:#fffef2ed;padding:6px 11px;font-size:10px;font-weight:800}#festive-balcony .fb-mood{position:absolute;right:12px;bottom:12px;padding:5px 12px;border-radius:99px;background:#103c2e;color:white;font-size:10px;font-weight:800}#festive-balcony .fb-body{padding:18px}#festive-balcony .fb-body h3{font-size:18px;font-weight:800;line-height:1.3;margin:0 0 8px}#festive-balcony .fb-body p{font-size:14px;color:#827c72}#festive-balcony .fb-note{margin-top:14px;padding:10px 12px;border:1px solid #f1dfb8;background:#fcf3df;border-radius:13px;font-size:12px;color:#786f62}#festive-balcony .fb-caption{margin-top:14px;font-size:11px;color:#8f877b}#festive-balcony .fb-proof{background:linear-gradient(110deg,#0b3025,#194c39);padding:22px;border-radius:24px;color:white;margin-top:22px;box-shadow:0 14px 28px #103b2815}#festive-balcony .fb-proof-head{display:flex;align-items:center;gap:14px;margin-bottom:16px}#festive-balcony .fb-icon{display:grid;place-items:center;flex:0 0 52px;height:52px;border-radius:15px;background:#efba43;font-size:26px}#festive-balcony .fb-proof h3{font-size:18px;font-weight:800;margin-bottom:3px}#festive-balcony .fb-proof p{font-size:14px;color:#c5d9ce}#festive-balcony .fb-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#festive-balcony .fb-feature{display:flex;gap:12px;align-items:center;padding:12px 15px;border:1px solid #ffffff20;border-radius:14px;background:#ffffff12}#festive-balcony .fb-feature>span{font-size:24px}#festive-balcony .fb-feature strong,#festive-balcony .fb-benefit strong{display:block;font-size:13px}#festive-balcony .fb-feature small{display:block;font-size:11px;color:#bdd4c7}#festive-balcony .fb-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:15px}#festive-balcony .fb-benefit{display:flex;align-items:center;gap:10px;padding:12px;background:#fcf7ed;border:1px solid #ecdcc2;border-radius:17px}#festive-balcony .fb-benefit>span{display:grid;place-items:center;flex:0 0 42px;height:42px;border-radius:13px;background:#f4e2bf;font-size:22px}#festive-balcony .fb-benefit small{display:block;font-size:11px;color:#9b9388}#festive-balcony .fb-split{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:start;margin-top:56px}#festive-balcony .fb-split img{display:block;width:100%;height:auto;object-fit:contain;border-radius:18px}#festive-balcony .fb-copy{padding:38px 0}#festive-balcony .fb-copy h2{font-size:clamp(28px,3.3vw,48px);line-height:1.15;letter-spacing:-1px;color:#141414;font-weight:800}#festive-balcony .fb-copy p{margin-top:24px;font-size:19px;color:#4a4a47;line-height:1.5}#festive-balcony .fb-shop{display:inline-block;margin-top:28px;padding:16px 34px;border:0;border-radius:11px;color:white;background:#35682b;text-decoration:none;font-size:20px;font-weight:800;cursor:pointer}#festive-balcony .fb-shop:hover{background:#244d1d}#festive-balcony .fb-shop:focus-visible{outline:3px solid #dfb246;outline-offset:4px}\n@media(max-width:760px){#festive-balcony{padding:20px 12px}#festive-balcony .fb-head h2{letter-spacing:-.8px}#festive-balcony .fb-sub{font-size:14px}#festive-balcony .fb-cards{grid-template-columns:1fr;gap:16px}#festive-balcony .fb-photo img{max-height:460px}#festive-balcony .fb-body{padding:16px}#festive-balcony .fb-proof{padding:17px;border-radius:19px}#festive-balcony .fb-proof-head{align-items:flex-start;gap:11px}#festive-balcony .fb-proof h3{font-size:16px}#festive-balcony .fb-proof p{font-size:12px}#festive-balcony .fb-icon{flex-basis:44px;height:44px}#festive-balcony .fb-features{grid-template-columns:1fr;gap:8px}#festive-balcony .fb-benefits{grid-template-columns:1fr 1fr;gap:8px}#festive-balcony .fb-benefit{padding:10px;gap:8px}#festive-balcony .fb-benefit>span{flex-basis:32px;height:34px;font-size:18px}#festive-balcony .fb-benefit strong{font-size:11px}#festive-balcony .fb-benefit small{font-size:10px}#festive-balcony .fb-split{grid-template-columns:1fr;gap:0;margin-top:32px}#festive-balcony .fb-copy{padding:22px 4px 0}#festive-balcony .fb-copy p{font-size:16px;margin-top:14px}#festive-balcony .fb-shop{margin-top:20px;padding:13px 28px;font-size:17px}}\n</style>\r\r\n<section id=\"festive-balcony\"><header class=\"fb-head\"><span class=\"fb-pill\"><span class=\"fb-dot\">●</span> BALCONY CHRISTMAS MAGIC</span>\r\r\n<h2>See Why Everyone’s<br>Lighting Up Their Balcony</h2>\r\r\n<p class=\"fb-sub\">Colourful LEDs. Seriously fun Christmas displays.</p>\r\r\n<span class=\"fb-social\">✨ A little inspiration for your festive balcony</span></header>\r\r\n<div class=\"fb-cards\">\r\r\n<article class=\"fb-card\">\r\r\n<div class=\"fb-photo\">\n<img src=\"https://img-va.myshopline.com/image/store/1789023882548/blobid0.webp?w=352&amp;h=332\" alt=\"Christmas balcony display inspiration\" width=\"400\" height=\"400\" loading=\"lazy\"><span class=\"fb-tag\">✨ REAL SETUP</span><span class=\"fb-mood\">WOW</span>\n</div>\r\r\n<div class=\"fb-body\">\r\r\n<h3>A balcony worth celebrating.</h3>\r\r\n<p>Bring a little Christmas magic outside with colourful lights that turn your balcony into the highlight of the evening.</p>\r\r\n<div class=\"fb-note\">🎅 <strong>Biggest surprise:</strong> the designs bring the whole space to life.</div>\r\r\n<div class=\"fb-caption\">Display inspiration</div>\r\r\n</div>\r\r\n</article>\r\r\n<article class=\"fb-card\">\r\r\n<div class=\"fb-photo\">\n<img src=\"https://img-va.myshopline.com/image/store/1789023882548/blobid1.webp?w=334&amp;h=316\" alt=\"Christmas balcony display inspiration\" width=\"400\" height=\"400\" loading=\"lazy\"><span class=\"fb-tag\">📱 PHONE CONTROLLED</span><span class=\"fb-mood\">EASY</span>\n</div>\r\r\n<div class=\"fb-body\">\r\r\n<h3>Change the magic from your phone.</h3>\r\r\n<p>Choose a festive design and give your balcony a fresh look whenever the mood takes you.</p>\r\r\n<div class=\"fb-note\">⚡ <strong>Easy control:</strong> switch designs without rearranging the lights.</div>\r\r\n<div class=\"fb-caption\">Display inspiration</div>\r\r\n</div>\r\r\n</article>\r\r\n<article class=\"fb-card\">\r\r\n<div class=\"fb-photo\">\n<img src=\"https://img-va.myshopline.com/image/store/1789023882548/blobid2.webp?w=332&amp;h=308\" alt=\"Christmas balcony display inspiration\" width=\"400\" height=\"400\" loading=\"lazy\"><span class=\"fb-tag\">🎄 FAMILY FAVOURITE</span><span class=\"fb-mood\">LOVE</span>\n</div>\r\r\n<div class=\"fb-body\">\r\r\n<h3>A little wonder for the whole family.</h3>\r\r\n<p>Santa, snowmen, reindeer and snowflakes — find a festive look that makes your home feel extra special.</p>\r\r\n<div class=\"fb-note\">🎅 <strong>Favourite part:</strong> a different design for every festive mood.</div>\r\r\n<div class=\"fb-caption\">Display inspiration</div>\r\r\n</div>\r\r\n</article>\r\r\n</div>\r\r\n<div class=\"fb-proof\">\r\r\n<div class=\"fb-proof-head\">\n<span class=\"fb-icon\">✨</span>\r\r\n<div>\r\r\n<h3>Yes — those designs are really made by the lights.</h3>\r\r\n<p>Hundreds of individually controlled LEDs work together to create colourful animated designs directly across your balcony.</p>\r\r\n</div>\r\r\n</div>\r\r\n<div class=\"fb-features\">\r\r\n<div class=\"fb-feature\">📱\r\r\n<div>\n<strong>Phone Controlled</strong><small>Change designs in seconds</small>\n</div>\r\r\n</div>\r\r\n<div class=\"fb-feature\">🎨\r\r\n<div>\n<strong>100s of Designs</strong><small>More than basic lights</small>\n</div>\r\r\n</div>\r\r\n<div class=\"fb-feature\">✨\r\r\n<div>\n<strong>Animated LEDs</strong><small>Real moving displays</small>\n</div>\r\r\n</div>\r\r\n</div>\r\r\n</div>\r\r\n<div class=\"fb-benefits\">\r\r\n<div class=\"fb-benefit\">📦\r\r\n<div>\n<strong>Tracked Shipping</strong><small>Follow it home</small>\n</div>\r\r\n</div>\r\r\n<div class=\"fb-benefit\">📱\r\r\n<div>\n<strong>App Controlled</strong><small>Tap. Change. Wow.</small>\n</div>\r\r\n</div>\r\r\n<div class=\"fb-benefit\">🎄\r\r\n<div>\n<strong>Christmas Ready</strong><small>Loads of designs</small>\n</div>\r\r\n</div>\r\r\n<div class=\"fb-benefit\">🏠\r\r\n<div>\n<strong>Balcony Magic</strong><small>Made to stand out</small>\n</div>\r\r\n</div>\r\r\n</div>\r\r\n<div class=\"fb-split\">\n<img src=\"https://img-va.myshopline.com/image/store/1789023882548/blobid3.webp?w=1000&amp;h=1000\" alt=\"Christmas light design collection\" width=\"1000\" height=\"1000\" loading=\"lazy\">\r\r\n<div class=\"fb-copy\">\r\r\n<h2>Their Own Little World,<br>Above Yours</h2>\r\r\n<p>Turn your balcony into an animated Christmas display with colourful designs the whole family will love. Control it straight from your phone and change the magic anytime.</p>\r\r\n<button class=\"fb-shop\" type=\"button\">Shop Now</button>\n</div>\r\r\n</div>\r\r\n<div class=\"fb-split\">\n<img src=\"https://img-va.myshopline.com/image/store/1789023882548/blobid4.webp?w=1000&amp;h=1000\" alt=\"Festive balcony light display\" width=\"1000\" height=\"1000\" loading=\"lazy\">\r\r\n<div class=\"fb-copy\">\r\r\n<h2>The Best Christmas Decor!</h2>\r\r\n<p>Get Your Very Own Light Set Below!</p>\r\r\n<button class=\"fb-shop\" type=\"button\">Shop Now</button>\n</div>\r\r\n</div>\r\r\n</section>\r\r\n<p>\r\r\n<script>(function(){var root=document.getElementById('festive-balcony');if(!root)return;root.querySelectorAll('.fb-shop').forEach(function(btn){btn.addEventListener('click',function(){var target=document.querySelector('form[action*=\"/cart/add\"]')||document.querySelector('[data-product-info]')||document.querySelector('.product-info')||document.querySelector('.product-form');if(target){target.scrollIntoView({behavior:'smooth',block:'center'});}else{window.scrollTo({top:0,behavior:'smooth'});}});});})();</script>\r\r\n</p>",
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/68123671887960",
+     "title": "1x1m (3'3\"x3'3\")",
+     "sku": "BOE100153-AB",
+     "price": "29.99",
+     "compareAtPrice": "159.99",
+     "inventoryQuantity": 1000,
+     "availableForSale": true,
+     "inventoryPolicy": "CONTINUE",
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "1x1m (3'3\"x3'3\")"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68123671920728",
+     "title": "2x2m (6'7x6'7\")",
+     "sku": "BOE100153-AC",
+     "price": "34.99",
+     "compareAtPrice": null,
+     "inventoryQuantity": 1000,
+     "availableForSale": true,
+     "inventoryPolicy": "CONTINUE",
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "2x2m (6'7x6'7\")"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68123671953496",
+     "title": "3x3m (9'10\"x9'10\")",
+     "sku": "BOE100153-AC-1",
+     "price": "39.99",
+     "compareAtPrice": null,
+     "inventoryQuantity": 1000,
+     "availableForSale": true,
+     "inventoryPolicy": "CONTINUE",
+     "selectedOptions": [
+      {
+       "name": "size",
+       "value": "3x3m (9'10\"x9'10\")"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/47382251339864",
+     "mediaContentType": "IMAGE"
+    },
+    {
+     "id": "gid://shopify/MediaImage/46961372856408",
+     "mediaContentType": "IMAGE"
+    },
+    {
+     "id": "gid://shopify/MediaImage/46961372954712",
+     "mediaContentType": "IMAGE"
+    },
+    {
+     "id": "gid://shopify/MediaImage/46961372987480",
+     "mediaContentType": "IMAGE"
+    },
+    {
+     "id": "gid://shopify/MediaImage/46961373020248",
+     "mediaContentType": "IMAGE"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47382609068120",
+     "mediaContentType": "IMAGE"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47382610640984",
+     "mediaContentType": "IMAGE"
+    }
+   ]
+  }
+ },
+ {
+  "id": "gid://shopify/Product/15581384867928",
+  "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+  "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+  "status": "ACTIVE",
+  "templateSuffix": "1to1",
+  "publishedAt": "2026-11-27T17:04:59Z",
+  "updatedAt": "2026-11-27T17:47:04Z",
+  "descriptionHtml": "<h2>A compact camera for everyday photos and clips</h2>\n<p>Capture everyday moments, travel memories and vlogs with a compact point-and-shoot camera made for beginners and casual creators.</p>\n<h2>Key features</h2>\n<ul>\n<li>\n<strong>64MP still photos and 4K video at 30 fps</strong> — enough detail for daily photos, short clips and social posts.</li>\n<li>\n<strong>3-inch LCD screen that flips 180°</strong> — frame yourself for selfies and vlogs without guessing.</li>\n<li>\n<strong>18X digital zoom, autofocus, built-in flash, microphone and speaker</strong> — one pocketable body for both photos and sound.</li>\n<li>\n<strong>Wi-Fi transfer</strong> — send shots to your phone or tablet without a cable.</li>\n<li>\n<strong>Webcam mode over USB</strong> — plug into a computer and use it for video calls or live streaming.</li>\n<li>\n<strong>390 g travel-friendly body</strong> — light enough to keep in a bag all day.</li>\n</ul>\n<h2>What’s in the box</h2>\n<ul>\n<li>Glomyx 4K digital camera</li>\n<li>32GB TF / Micro SD card (pre-installed in the camera)</li>\n<li>Two 1150mAh rechargeable batteries</li>\n<li>Type-C cable</li>\n<li>Camera bag</li>\n<li>Lanyard</li>\n<li>User manual</li>\n</ul>\n<h2>Colors</h2>\n<p>Three colorways: <strong>Black</strong>, <strong>Pink</strong>, <strong>White</strong>. The gallery shows the matching color and its included accessories.</p>\n<h2>Battery note</h2>\n<p>Install the battery in the correct direction. Incorrect installation may prevent charging and may allow the camera to work only while connected to power.</p>\n<p>A practical starter kit for travel, family events, gifting, vlogging and everyday photography.</p>",
+  "variants": {
+   "nodes": [
+    {
+     "id": "gid://shopify/ProductVariant/68351697387608",
+     "title": "Black",
+     "sku": null,
+     "price": "36.90",
+     "compareAtPrice": "142.00",
+     "inventoryQuantity": 1000,
+     "availableForSale": true,
+     "inventoryPolicy": "CONTINUE",
+     "selectedOptions": [
+      {
+       "name": "Color",
+       "value": "Black"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68351699779672",
+     "title": "Pink",
+     "sku": null,
+     "price": "36.90",
+     "compareAtPrice": "139.90",
+     "inventoryQuantity": 1000,
+     "availableForSale": true,
+     "inventoryPolicy": "CONTINUE",
+     "selectedOptions": [
+      {
+       "name": "Color",
+       "value": "Pink"
+      }
+     ]
+    },
+    {
+     "id": "gid://shopify/ProductVariant/68351699812440",
+     "title": "White",
+     "sku": null,
+     "price": "36.90",
+     "compareAtPrice": "139.90",
+     "inventoryQuantity": 1000,
+     "availableForSale": true,
+     "inventoryPolicy": "CONTINUE",
+     "selectedOptions": [
+      {
+       "name": "Color",
+       "value": "White"
+      }
+     ]
+    }
+   ]
+  },
+  "media": {
+   "nodes": [
+    {
+     "id": "gid://shopify/MediaImage/47398192447576",
+     "mediaContentType": "IMAGE"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47398192480344",
+     "mediaContentType": "IMAGE"
+    },
+    {
+     "id": "gid://shopify/MediaImage/47398192513112",
+     "mediaContentType": "IMAGE"
+    }
+   ]
+  }
+ }
+]

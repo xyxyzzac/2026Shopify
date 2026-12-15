@@ -1,0 +1,7 @@
+﻿node.exe : ERR Cannot read properties of null (reading 'id')
+所在位置 行:1 字符: 261
++ ... node\bin\node.exe"; & $n ".tools\ops-fontsize-apply.cjs" 2>&1 | Out-F ...
++                         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (ERR Cannot read... (reading 'id'):String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

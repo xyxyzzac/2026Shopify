@@ -1,0 +1,18 @@
+== FILE C:\Users\zachary.liu\Desktop\6\2026shopify\stores\wardrobeclear\data\live-audit-2026-11-29\wardrobeclear-com-products-fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-a.html bytes=18
+== TITLE: NONE
+== META DESC: NONE
+
+== HEADINGS
+
+== IMAGES (0 tags)
+hosts: {}
+missing-alt: 0 / 0
+non-shopify hosts: []
+
+== LINKS (unique paths)
+
+== SUSPICIOUS TEXT PATTERNS
+
+== FULL VISIBLE TEXT (deduped short lines)
+unique segments: 1
+  · local_rate_limited

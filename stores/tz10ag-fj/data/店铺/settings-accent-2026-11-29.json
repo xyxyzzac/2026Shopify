@@ -1,0 +1,34 @@
+{
+  "GM": {
+    "theme": "189095772248",
+    "cfgSize": "13379",
+    "accent": {
+      "accent_color": "#db1215",
+      "sale_price": "#db1215",
+      "accent": null,
+      "color_accent": "#db1215",
+      "button_bg": null
+    },
+    "db1215Count": 27,
+    "fweight": true,
+    "sections56": true,
+    "h3_40": true,
+    "text111": true
+  },
+  "WC": {
+    "theme": "190777622761",
+    "cfgSize": "13310",
+    "accent": {
+      "accent_color": "#db1215",
+      "sale_price": "#db1215",
+      "accent": null,
+      "color_accent": "#db1215",
+      "button_bg": null
+    },
+    "db1215Count": 27,
+    "fweight": true,
+    "sections56": true,
+    "h3_40": true,
+    "text111": true
+  }
+}

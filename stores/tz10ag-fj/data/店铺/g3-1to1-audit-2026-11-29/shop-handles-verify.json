@@ -1,0 +1,27 @@
+{
+ "sizes": {
+  "config/settings_data.json": "13379",
+  "config/settings_schema.json": "58706",
+  "sections/gmx-product-grid.liquid": "6246",
+  "templates/index.json": "72500",
+  "templates/page.shop.json": "835"
+ },
+ "schemaHasKey": 1,
+ "schemaHasLabel": 1,
+ "schemaGroup": 2,
+ "settingsHandles": [
+  "brightmas-smart-balcony-lights",
+  "diy-led-pixel-curtain-lights",
+  "glowlume-lights",
+  "christmas",
+  "merryglow-christmas-sky-projector-220307684601",
+  "glomyx-motor-scent",
+  "glomyx-4k-64mp-flip-screen-digital-camera"
+ ],
+ "settingsCount": 7,
+ "settingsBareMotorScent": 0,
+ "gridLiquidRefs": 2,
+ "gridLiquidAllProducts": 1,
+ "indexProductList": 5,
+ "shopProductList": 1
+}

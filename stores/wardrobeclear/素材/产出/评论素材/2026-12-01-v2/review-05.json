@@ -1,0 +1,49 @@
+{
+  "review_id": "review-05",
+  "version": "v2",
+  "product_handle": "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+  "product_id": "15454997283049",
+  "name": "Amanda T.",
+  "avatar": "stores/wardrobeclear/素材/产出/评论素材/2026-12-01-v2/avatars/avatar-05.jpg",
+  "avatar_file": "avatars/avatar-05.jpg",
+  "avatar_source": {
+    "provider": "stocksnap",
+    "landing_url": "https://stocksnap.io/photo/smiling-woman-W6GFOSFAXA",
+    "image_url": "https://cdn.stocksnap.io/img-thumbs/960w/W6GFOSFAXA.jpg",
+    "creator": "Matt Moloney",
+    "license": "CC0 1.0 (Public Domain Dedication)",
+    "attribution_required": false,
+    "model_release": "none"
+  },
+  "rating": 5,
+  "text": "Wore the navy pair on a long walk and forgot I had them on. Breathable, not heavy, and the drawstring sits where I want it.",
+  "word_count": 25,
+  "sentence_count": 2,
+  "images": [
+    "stores/wardrobeclear/素材/产出/评论素材/2026-12-01-v2/images/review-05-img.jpg"
+  ],
+  "images_file": [
+    "images/review-05-img.jpg"
+  ],
+  "image_source": {
+    "type": "ai_generated",
+    "subtype": "on_body",
+    "generated_by": "easytec-img/nx-gpt-image-2.5-sunburst",
+    "requested_size": "1254x1254",
+    "delivered_size": "1024x1024",
+    "generated_at": "2026-12-01 03:00:04",
+    "prompt": "Candid phone shot, waist down, Black woman in her thirties walking on a city sidewalk in navy blue sweatpants with wide straight legs and open hems falling loose over gray sneakers, both hands in the side pockets, no cuffs and no elastic ankles, drawstring waist, fallen leaves, dusk streetlight, slight motion blur, no visible hands, face out of frame, no text, no logos.",
+    "prompt_words": 63,
+    "colorway": "Navy blue",
+    "colorway_fact_ref": "产品事实库 :57 `Navy blue + dark gray + rose red + light gray`",
+    "disclosure": "AI 生成图，非真实买家拍摄；上线需按平台规则标注或不用于宣称真实评价（董事长已选定方案 4）。"
+  },
+  "colorway_in_text": "navy",
+  "fact_basis": [
+    "一单 4 条 = 事实库 :13",
+    "soft / wide-leg / straight / drawstring / breathable / machine washable / pockets = 事实库 :92-95",
+    "篮球/跑步/健身 = 事实库 :95",
+    "配色（事实库原名）= 产品事实库 :57 `Navy blue + dark gray + rose red + light gray`，图中可见 Navy blue"
+  ],
+  "created": "2026-12-01"
+}

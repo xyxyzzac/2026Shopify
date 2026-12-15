@@ -1,0 +1,35 @@
+{
+  "themeCount": 19,
+  "mainId": "190777622761",
+  "files": {
+    "templates/product.json": {
+      "size": 41322,
+      "sha256": "d1871ef0af6e9204e4ab607557dab61c12f13cdd5794394ba9058255b78d2f0b"
+    },
+    "templates/product.-2.json": {
+      "size": 35636,
+      "sha256": "35b7384f22bb2ef43276e44374c584a1272a22ff80e092935d1fcd042b83872b"
+    },
+    "config/settings_data.json": {
+      "size": 13289,
+      "sha256": "9ce686b094a4ce9417e23962b0f9b392299e5152e1eaac8ed5e93cd9c758cb93"
+    },
+    "sections/main-product.liquid": {
+      "size": 10086,
+      "sha256": "8796b318b127d64ce49f11c20d65ba1df1aae2a26bcf6bcd48e88fd6ed3a6bdc"
+    },
+    "sections/heading-collection.liquid": {
+      "size": 13113,
+      "sha256": "d4134bacb82a307c046c06b31eb5856f95a560b103c83855a0db379c5b66adc8"
+    },
+    "templates/cart.json": {
+      "size": 8590,
+      "sha256": "86eca83ad97b319734e6363fb233f063d2b9ded3a55463995d19861fbf293b81"
+    }
+  },
+  "ordersCount": 67,
+  "ordersScanned": 67,
+  "allDiscountCodes": [],
+  "withCode": [],
+  "testOrder": null
+}

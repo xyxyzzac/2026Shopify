@@ -1,0 +1,26 @@
+{
+ "https://wardrobeclear.com/?preview_theme_id=190838210793": {
+  "firstStatus": 302,
+  "firstLocation": "https://wardrobeclear.com/",
+  "setCookieCount": 1,
+  "cookieNames": [
+   "_shopify_essential"
+  ],
+  "secondStatus": 302,
+  "bytes": 0,
+  "linkTag": null,
+  "linkCount": 0
+ },
+ "https://xhj8pg-ir.myshopify.com/?preview_theme_id=190838210793": {
+  "firstStatus": 301,
+  "firstLocation": "https://wardrobeclear.com/?preview_theme_id=190838210793",
+  "setCookieCount": 1,
+  "cookieNames": [
+   "_shopify_essential"
+  ],
+  "secondStatus": 301,
+  "bytes": 0,
+  "linkTag": null,
+  "linkCount": 0
+ }
+}

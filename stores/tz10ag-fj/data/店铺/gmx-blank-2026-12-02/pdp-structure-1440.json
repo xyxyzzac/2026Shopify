@@ -1,0 +1,116 @@
+{
+ "found": true,
+ "docH": 11108,
+ "out": [
+  {
+   "d": 0,
+   "tag": "div",
+   "cls": "hdt-s-inner hdt-s-gradient",
+   "top": 145,
+   "bottom": 1571,
+   "h": 1426,
+   "w": 1440,
+   "fixed": "static"
+  },
+  {
+   "d": 1,
+   "tag": "div",
+   "cls": "hdt-container",
+   "top": 145,
+   "bottom": 1571,
+   "h": 1426,
+   "w": 1440,
+   "fixed": "static"
+  },
+  {
+   "d": 2,
+   "tag": "div",
+   "cls": "hdt-section-spacing",
+   "top": 145,
+   "bottom": 1571,
+   "h": 1426,
+   "w": 1340,
+   "fixed": "static"
+  },
+  {
+   "d": 3,
+   "tag": "div",
+   "cls": "hdt-secion-main-product--template--28049820057688__main-product hdt-row-grid hdt-grid-cols",
+   "top": 145,
+   "bottom": 1471,
+   "h": 1326,
+   "w": 1340,
+   "fixed": "static"
+  },
+  {
+   "d": 4,
+   "tag": "div",
+   "cls": "hdt-product-media-wrapps hdt-group-blockss hdt-s-gradient hdt-group-block--ASWt4dzFSdHUzQU",
+   "top": 145,
+   "bottom": 1471,
+   "h": 1326,
+   "w": 658,
+   "fixed": "sticky"
+  },
+  {
+   "d": 4,
+   "tag": "div",
+   "cls": "hdt-group-product-block hdt-s-gradient hdt-relative",
+   "top": 145,
+   "bottom": 1471,
+   "h": 1326,
+   "w": 658,
+   "fixed": "sticky"
+  },
+  {
+   "d": 1,
+   "tag": "hdt-sticky-btn-atc",
+   "cls": "hdt-sticky-btn-atc hdt-sticky_layout_mb--minimal hdt-s-gradient",
+   "top": 1000,
+   "bottom": 1100,
+   "h": 100,
+   "w": 1440,
+   "fixed": "fixed"
+  },
+  {
+   "d": 2,
+   "tag": "div",
+   "cls": "hdt-container",
+   "top": 1000,
+   "bottom": 1100,
+   "h": 100,
+   "w": 1440,
+   "fixed": "static"
+  },
+  {
+   "d": 3,
+   "tag": "hdt-height-observer",
+   "cls": "hdt-flex hdt-align-center hdt-justify-center",
+   "top": 1000,
+   "bottom": 1100,
+   "h": 100,
+   "w": 1340,
+   "fixed": "static"
+  },
+  {
+   "d": 4,
+   "tag": "div",
+   "cls": "hdt-sticky-atc__product hdt-flex hdt-align-center",
+   "top": 1010,
+   "bottom": 1090,
+   "h": 80,
+   "w": 718,
+   "fixed": "static"
+  },
+  {
+   "d": 4,
+   "tag": "div",
+   "cls": "hdt-sticky-atc__infos",
+   "top": 1013,
+   "bottom": 1087,
+   "h": 75,
+   "w": 617,
+   "fixed": "static"
+  }
+ ]
+}

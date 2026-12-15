@@ -1,0 +1,1018 @@
+{
+  "d1440": {
+    "docH": 12367,
+    "viewportW": 1440,
+    "gaps": [
+      {
+        "gap": 247,
+        "y0": 8445,
+        "y1": 8692,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "div",
+            "cls": "kb-name",
+            "id": "",
+            "top": 8423,
+            "bot": 8445
+          },
+          {
+            "kind": "text",
+            "tag": "div",
+            "cls": "kb-name",
+            "id": "",
+            "top": 8423,
+            "bot": 8445
+          },
+          {
+            "kind": "text",
+            "tag": "div",
+            "cls": "kb-name",
+            "id": "",
+            "top": 8423,
+            "bot": 8445
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "div",
+            "cls": "",
+            "id": "",
+            "top": 8692,
+            "bot": 8730
+          }
+        ]
+      },
+      {
+        "gap": 240,
+        "y0": 8932,
+        "y1": 9172,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "",
+            "id": "",
+            "top": 8910,
+            "bot": 8932
+          }
+        ],
+        "below": [
+          {
+            "kind": "media",
+            "tag": "img",
+            "cls": "",
+            "id": "",
+            "top": 9172,
+            "bot": 10612
+          }
+        ]
+      },
+      {
+        "gap": 214,
+        "y0": 1281,
+        "y1": 1495,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "span",
+            "cls": "",
+            "id": "",
+            "top": 1252,
+            "bot": 1281
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-eye",
+            "id": "",
+            "top": 1495,
+            "bot": 1516
+          }
+        ]
+      },
+      {
+        "gap": 210,
+        "y0": 6615,
+        "y1": 6825,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-p",
+            "id": "",
+            "top": 6500,
+            "bot": 6615
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-eye",
+            "id": "",
+            "top": 6825,
+            "bot": 6846
+          }
+        ]
+      },
+      {
+        "gap": 192,
+        "y0": 6100,
+        "y1": 6292,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "li",
+            "cls": "",
+            "id": "",
+            "top": 6073,
+            "bot": 6100
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "h2",
+            "cls": "kb-h",
+            "id": "",
+            "top": 6292,
+            "bot": 6336
+          }
+        ]
+      },
+      {
+        "gap": 185,
+        "y0": 4216,
+        "y1": 4401,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-p",
+            "id": "",
+            "top": 4187,
+            "bot": 4216
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "h2",
+            "cls": "kb-h",
+            "id": "",
+            "top": 4401,
+            "bot": 4445
+          }
+        ]
+      },
+      {
+        "gap": 185,
+        "y0": 4686,
+        "y1": 4871,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-p",
+            "id": "",
+            "top": 4599,
+            "bot": 4686
+          },
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-p",
+            "id": "",
+            "top": 4599,
+            "bot": 4686
+          },
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-p",
+            "id": "",
+            "top": 4599,
+            "bot": 4686
+          },
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-p",
+            "id": "",
+            "top": 4599,
+            "bot": 4686
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-eye",
+            "id": "",
+            "top": 4871,
+            "bot": 4891
+          }
+        ]
+      },
+      {
+        "gap": 185,
+        "y0": 6950,
+        "y1": 7135,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-p",
+            "id": "",
+            "top": 6922,
+            "bot": 6950
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-eye",
+            "id": "",
+            "top": 7135,
+            "bot": 7156
+          }
+        ]
+      },
+      {
+        "gap": 168,
+        "y0": 2595,
+        "y1": 2763,
+        "above": [
+          {
+            "kind": "media",
+            "tag": "img",
+            "cls": "kb-img",
+            "id": "",
+            "top": 1695,
+            "bot": 2595
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-eye",
+            "id": "",
+            "top": 2763,
+            "bot": 2783
+          }
+        ]
+      },
+      {
+        "gap": 168,
+        "y0": 3877,
+        "y1": 4045,
+        "above": [
+          {
+            "kind": "media",
+            "tag": "img",
+            "cls": "kb-img",
+            "id": "",
+            "top": 2977,
+            "bot": 3877
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-eye",
+            "id": "",
+            "top": 4045,
+            "bot": 4066
+          }
+        ]
+      },
+      {
+        "gap": 168,
+        "y0": 5642,
+        "y1": 5810,
+        "above": [
+          {
+            "kind": "media",
+            "tag": "img",
+            "cls": "",
+            "id": "",
+            "top": 4967,
+            "bot": 5642
+          },
+          {
+            "kind": "media",
+            "tag": "img",
+            "cls": "kb-after",
+            "id": "",
+            "top": 4967,
+            "bot": 5642
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-eye",
+            "id": "",
+            "top": 5810,
+            "bot": 5830
+          }
+        ]
+      },
+      {
+        "gap": 168,
+        "y0": 7749,
+        "y1": 7917,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-note",
+            "id": "",
+            "top": 7727,
+            "bot": 7749
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "h2",
+            "cls": "kb-h",
+            "id": "",
+            "top": 7917,
+            "bot": 7961
+          }
+        ]
+      }
+    ],
+    "allGaps": 14,
+    "totalBlank": 2523,
+    "secs": [
+      {
+        "id": "shopify-section-sections--28049812258904__announcement_bar_eyVba7",
+        "cls": "shopify-section shopify-section-group-header-group hdt-section-group h",
+        "top": 0,
+        "h": 45,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "0px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-sections--28049812258904__header",
+        "cls": "shopify-section shopify-section-group-header-group hdt-section-group h",
+        "top": 45,
+        "h": 100,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "0px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__main-product",
+        "cls": "shopify-section hdt-section hdt-section--feature-product",
+        "top": 145,
+        "h": 1239,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "0px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-hero",
+        "cls": "shopify-section hdt-section",
+        "top": 1439,
+        "h": 1212,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "56px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-smart",
+        "cls": "shopify-section hdt-section",
+        "top": 2707,
+        "h": 1227,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "56px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-moment",
+        "cls": "shopify-section hdt-section",
+        "top": 3989,
+        "h": 300,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "56px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-steps",
+        "cls": "shopify-section hdt-section",
+        "top": 4345,
+        "h": 414,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "56px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-action",
+        "cls": "shopify-section hdt-section",
+        "top": 4815,
+        "h": 883,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "56px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-control",
+        "cls": "shopify-section hdt-section",
+        "top": 5754,
+        "h": 426,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "56px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-wonder",
+        "cls": "shopify-section hdt-section",
+        "top": 6236,
+        "h": 477,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "56px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-moments",
+        "cls": "shopify-section hdt-section",
+        "top": 6769,
+        "h": 254,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "56px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-why",
+        "cls": "shopify-section hdt-section",
+        "top": 7079,
+        "h": 726,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "56px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-reviews",
+        "cls": "shopify-section hdt-section",
+        "top": 7861,
+        "h": 663,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "56px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-cta",
+        "cls": "shopify-section hdt-section",
+        "top": 8580,
+        "h": 472,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "56px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-keep",
+        "cls": "shopify-section hdt-section",
+        "top": 9108,
+        "h": 2712,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "56px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-sections--28049812029528__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43",
+        "cls": "shopify-section shopify-section-group-footer-group hdt-section-group h",
+        "top": 11820,
+        "h": 447,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "0px",
+        "marB": "0px"
+      }
+    ],
+    "clips": [
+      "stores\\tz10ag-fj\\data\\店铺\\gmx-1to1-balcony-2026-12-01\\blank-1440-gap1.png",
+      "stores\\tz10ag-fj\\data\\店铺\\gmx-1to1-balcony-2026-12-01\\blank-1440-gap2.png",
+      "stores\\tz10ag-fj\\data\\店铺\\gmx-1to1-balcony-2026-12-01\\blank-1440-gap3.png"
+    ]
+  },
+  "d390": {
+    "docH": 14229,
+    "viewportW": 390,
+    "gaps": [
+      {
+        "gap": 233,
+        "y0": 10298,
+        "y1": 10531,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "",
+            "id": "",
+            "top": 10255,
+            "bot": 10298
+          }
+        ],
+        "below": [
+          {
+            "kind": "media",
+            "tag": "img",
+            "cls": "",
+            "id": "",
+            "top": 10531,
+            "bot": 10697
+          }
+        ]
+      },
+      {
+        "gap": 198,
+        "y0": 9768,
+        "y1": 9966,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "div",
+            "cls": "kb-name",
+            "id": "",
+            "top": 9746,
+            "bot": 9768
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "div",
+            "cls": "",
+            "id": "",
+            "top": 9966,
+            "bot": 10002
+          }
+        ]
+      },
+      {
+        "gap": 158,
+        "y0": 6904,
+        "y1": 7062,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-p",
+            "id": "",
+            "top": 6820,
+            "bot": 6904
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-eye",
+            "id": "",
+            "top": 7062,
+            "bot": 7082
+          }
+        ]
+      },
+      {
+        "gap": 143,
+        "y0": 5685,
+        "y1": 5828,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "li",
+            "cls": "",
+            "id": "",
+            "top": 5657,
+            "bot": 5685
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "h2",
+            "cls": "kb-h",
+            "id": "",
+            "top": 5828,
+            "bot": 5914
+          }
+        ]
+      },
+      {
+        "gap": 133,
+        "y0": 3691,
+        "y1": 3824,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-p",
+            "id": "",
+            "top": 3607,
+            "bot": 3691
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "h2",
+            "cls": "kb-h",
+            "id": "",
+            "top": 3824,
+            "bot": 3881
+          }
+        ]
+      },
+      {
+        "gap": 133,
+        "y0": 4700,
+        "y1": 4833,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-p",
+            "id": "",
+            "top": 4616,
+            "bot": 4700
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-eye",
+            "id": "",
+            "top": 4833,
+            "bot": 4853
+          }
+        ]
+      },
+      {
+        "gap": 133,
+        "y0": 7228,
+        "y1": 7361,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-p",
+            "id": "",
+            "top": 7171,
+            "bot": 7228
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-eye",
+            "id": "",
+            "top": 7361,
+            "bot": 7380
+          }
+        ]
+      },
+      {
+        "gap": 133,
+        "y0": 8145,
+        "y1": 8278,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-note",
+            "id": "",
+            "top": 8102,
+            "bot": 8145
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "h2",
+            "cls": "kb-h",
+            "id": "",
+            "top": 8278,
+            "bot": 8307
+          }
+        ]
+      },
+      {
+        "gap": 131,
+        "y0": 1897,
+        "y1": 2028,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "span",
+            "cls": "",
+            "id": "",
+            "top": 1868,
+            "bot": 1897
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-eye",
+            "id": "",
+            "top": 2028,
+            "bot": 2048
+          }
+        ]
+      },
+      {
+        "gap": 121,
+        "y0": 13420,
+        "y1": 13541,
+        "above": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "",
+            "id": "",
+            "top": 13394,
+            "bot": 13420
+          },
+          {
+            "kind": "text",
+            "tag": "a",
+            "cls": "",
+            "id": "",
+            "top": 13398,
+            "bot": 13415
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "",
+            "id": "",
+            "top": 13541,
+            "bot": 13591
+          }
+        ]
+      },
+      {
+        "gap": 119,
+        "y0": 2545,
+        "y1": 2664,
+        "above": [
+          {
+            "kind": "media",
+            "tag": "img",
+            "cls": "kb-img",
+            "id": "",
+            "top": 2219,
+            "bot": 2545
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-eye",
+            "id": "",
+            "top": 2664,
+            "bot": 2684
+          }
+        ]
+      },
+      {
+        "gap": 119,
+        "y0": 3282,
+        "y1": 3401,
+        "above": [
+          {
+            "kind": "media",
+            "tag": "img",
+            "cls": "kb-img",
+            "id": "",
+            "top": 2956,
+            "bot": 3282
+          }
+        ],
+        "below": [
+          {
+            "kind": "text",
+            "tag": "p",
+            "cls": "kb-eye",
+            "id": "",
+            "top": 3401,
+            "bot": 3420
+          }
+        ]
+      }
+    ],
+    "allGaps": 14,
+    "totalBlank": 1983,
+    "secs": [
+      {
+        "id": "shopify-section-sections--28049812258904__announcement_bar_eyVba7",
+        "cls": "shopify-section shopify-section-group-header-group hdt-section-group h",
+        "top": 0,
+        "h": 58,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "0px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-sections--28049812258904__header",
+        "cls": "shopify-section shopify-section-group-header-group hdt-section-group h",
+        "top": 58,
+        "h": 79,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "0px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__main-product",
+        "cls": "shopify-section hdt-section hdt-section--feature-product",
+        "top": 137,
+        "h": 1812,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "0px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-hero",
+        "cls": "shopify-section hdt-section",
+        "top": 1988,
+        "h": 597,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "39px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-smart",
+        "cls": "shopify-section hdt-section",
+        "top": 2624,
+        "h": 697,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "39px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-moment",
+        "cls": "shopify-section hdt-section",
+        "top": 3361,
+        "h": 385,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "39px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-steps",
+        "cls": "shopify-section hdt-section",
+        "top": 3784,
+        "h": 970,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "39px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-action",
+        "cls": "shopify-section hdt-section",
+        "top": 4793,
+        "h": 344,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "39px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-control",
+        "cls": "shopify-section hdt-section",
+        "top": 5176,
+        "h": 574,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "39px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-wonder",
+        "cls": "shopify-section hdt-section",
+        "top": 5788,
+        "h": 1195,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "39px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-moments",
+        "cls": "shopify-section hdt-section",
+        "top": 7022,
+        "h": 259,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "39px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-why",
+        "cls": "shopify-section hdt-section",
+        "top": 7321,
+        "h": 879,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "39px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-reviews",
+        "cls": "shopify-section hdt-section",
+        "top": 8238,
+        "h": 1593,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "39px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-cta",
+        "cls": "shopify-section hdt-section",
+        "top": 9870,
+        "h": 563,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "39px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-template--28049820057688__balcony-keep",
+        "cls": "shopify-section hdt-section",
+        "top": 10471,
+        "h": 3016,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "39px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-sections--28049812029528__8b1cf2b6-9e6b-4ace-85e5-e52ad96e7b43",
+        "cls": "shopify-section shopify-section-group-footer-group hdt-section-group h",
+        "top": 13501,
+        "h": 507,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "0px",
+        "marB": "0px"
+      },
+      {
+        "id": "shopify-section-sections--28049814323288__toolbar-mobile",
+        "cls": "shopify-section shopify-section-group-system-group hdt-section-group h",
+        "top": 14008,
+        "h": 67,
+        "padT": "0px",
+        "padB": "0px",
+        "marT": "0px",
+        "marB": "0px"
+      }
+    ],
+    "clips": [
+      "stores\\tz10ag-fj\\data\\店铺\\gmx-1to1-balcony-2026-12-01\\blank-390-gap1.png",
+      "stores\\tz10ag-fj\\data\\店铺\\gmx-1to1-balcony-2026-12-01\\blank-390-gap2.png",
+      "stores\\tz10ag-fj\\data\\店铺\\gmx-1to1-balcony-2026-12-01\\blank-390-gap3.png"
+    ]
+  }
+}

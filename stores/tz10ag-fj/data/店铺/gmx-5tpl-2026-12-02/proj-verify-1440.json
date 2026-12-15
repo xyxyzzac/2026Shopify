@@ -1,0 +1,119 @@
+{
+ "tag": "proj",
+ "handle": "merryglow-christmas-sky-projector-220307684601",
+ "width": 1440,
+ "info": {
+  "country": "AT",
+  "currency": "EUR",
+  "scrollW": 1544,
+  "innerW": 1440
+ },
+ "mapEntries": 3,
+ "variants": [
+  {
+   "id": "68123666874456",
+   "title": "2 Projectors",
+   "price": "36.99",
+   "compareAt": "184.95",
+   "map": [
+    3699,
+    18495
+   ]
+  },
+  {
+   "id": "68123666907224",
+   "title": "4 Projectors",
+   "price": "39.99",
+   "compareAt": "199.95",
+   "map": [
+    3999,
+    19995
+   ]
+  },
+  {
+   "id": "68123666939992",
+   "title": "6 Projectors",
+   "price": "44.99",
+   "compareAt": "224.95",
+   "map": [
+    4499,
+    22495
+   ]
+  }
+ ],
+ "mapMismatch": 0,
+ "dom": [
+  {
+   "variant": "68123666874456",
+   "title": "2 Projectors",
+   "now": "€36,99",
+   "was": "€184,95",
+   "display": "block",
+   "deco": "line-through",
+   "color": "rgb(154, 154, 154)",
+   "fontSize": "18px",
+   "nowBox": [
+    752,
+    193,
+    90,
+    44
+   ],
+   "wasBox": [
+    854,
+    203,
+    70,
+    31
+   ],
+   "scrollW": 1440,
+   "innerW": 1440
+  },
+  {
+   "variant": "68123666907224",
+   "title": "4 Projectors",
+   "now": "€39,99",
+   "was": "€199,95",
+   "display": "block",
+   "deco": "line-through",
+   "color": "rgb(154, 154, 154)",
+   "fontSize": "18px",
+   "nowBox": [
+    752,
+    193,
+    90,
+    44
+   ],
+   "wasBox": [
+    854,
+    203,
+    68,
+    31
+   ],
+   "scrollW": 1440,
+   "innerW": 1440
+  },
+  {
+   "variant": "68123666939992",
+   "title": "6 Projectors",
+   "now": "€44,99",
+   "was": "€224,95",
+   "display": "block",
+   "deco": "line-through",
+   "color": "rgb(154, 154, 154)",
+   "fontSize": "18px",
+   "nowBox": [
+    752,
+    193,
+    92,
+    44
+   ],
+   "wasBox": [
+    856,
+    203,
+    74,
+    31
+   ],
+   "scrollW": 1440,
+   "innerW": 1440
+  }
+ ]
+}

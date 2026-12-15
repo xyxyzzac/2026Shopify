@@ -1,0 +1,23 @@
+[
+ {
+  "id": "gid://shopify/ProductVariant/68123654651992",
+  "title": "BUY 3 + Mystery Gift",
+  "sku": "GLX-XMAS-BUY3",
+  "price": "45.00",
+  "compareAtPrice": "90.00"
+ },
+ {
+  "id": "gid://shopify/ProductVariant/68123654684760",
+  "title": "BUY 2",
+  "sku": "GLX-XMAS-BUY2",
+  "price": "39.99",
+  "compareAtPrice": "79.98"
+ },
+ {
+  "id": "gid://shopify/ProductVariant/68123654717528",
+  "title": "BUY 1",
+  "sku": "GLX-XMAS-BUY1",
+  "price": "29.99",
+  "compareAtPrice": "59.98"
+ }
+]

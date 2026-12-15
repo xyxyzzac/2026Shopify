@@ -1,0 +1,26 @@
+{
+ "price": {
+  "text": "€29,99 €99,00",
+  "empty": false
+ },
+ "total": {
+  "text": "Total: €42,00€59,98 Save €17,98",
+  "empty": false
+ },
+ "msg": {
+  "text": "",
+  "empty": true
+ },
+ "bundle": {
+  "text": "2Pack-30%Off: Choose a length for each item: Smart Pixel Curtain Lights with APP",
+  "empty": false
+ },
+ "now": {
+  "text": "€29,99",
+  "empty": false
+ },
+ "was": {
+  "text": "€99,00",
+  "empty": false
+ }
+}

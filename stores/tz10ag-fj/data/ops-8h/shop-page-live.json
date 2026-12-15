@@ -1,0 +1,29 @@
+{
+  "shopPageStatus": 200,
+  "shopPage": {
+    "bytes": 200636,
+    "handles": {
+      "brightmas-smart-balcony-lights": 2,
+      "diy-led-pixel-curtain-lights": 2,
+      "glowlume-lights": 2,
+      "christmas": 2,
+      "merryglow-christmas-sky-projector-220307684601": 2,
+      "glomyx-motor-scent": 3,
+      "glomyx-4k-64mp-flip-screen-digital-camera": 3
+    },
+    "cards": 7,
+    "arrow": 0,
+    "viewAll": 0,
+    "title": 3
+  },
+  "homeStatus": 200,
+  "home": {
+    "bytes": 230365,
+    "navShop": 1,
+    "oldColl": 0,
+    "cards": 7,
+    "arrow": 0,
+    "viewAll": 0,
+    "titleShop": 1
+  }
+}

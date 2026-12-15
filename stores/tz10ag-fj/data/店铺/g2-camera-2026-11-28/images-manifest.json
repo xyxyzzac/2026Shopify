@@ -1,0 +1,28 @@
+{
+  "fetched_at": "2026-11-27T16:32:57.213Z",
+  "unique_urls": 3,
+  "rows": [
+    {
+      "base": "camera-pink-no-logo.png",
+      "url": "https://img-va.myshopline.com/image/store/1788506522386/camera-pink-no-logo.png",
+      "file": "camera-pink-no-logo.png",
+      "bytes": 1808011,
+      "sha256": "907901c4fbcecd2b489fb5e393b556c7be864bfec672aa600dbca931c95f9409"
+    },
+    {
+      "base": "camera-black-no-logo.png",
+      "url": "https://img-va.myshopline.com/image/store/1788506522386/camera-black-no-logo.png",
+      "file": "camera-black-no-logo.png",
+      "bytes": 1935535,
+      "sha256": "612c9738b115d1b2818489dab7fbb9115973da065de56982fb18a904a747b387"
+    },
+    {
+      "base": "camera-white-no-logo.png",
+      "url": "https://img-va.myshopline.com/image/store/1788506522386/camera-white-no-logo.png",
+      "file": "camera-white-no-logo.png",
+      "bytes": 1846723,
+      "sha256": "9655a01fd00670716e5e79fbee9bc86722357cd8bade4637dbe377dc5e252f51"
+    }
+  ],
+  "duplicate_groups": []
+}

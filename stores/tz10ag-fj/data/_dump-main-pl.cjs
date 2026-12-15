@@ -1,0 +1,10 @@
+﻿const fs=require("fs");
+const raw=fs.readFileSync("stores/tz10ag-fj/data/theme-1to1/templates__product.1to1.json","utf8");
+const j=JSON.parse(raw.replace(/^\s*\/\*[\s\S]*?\*\/\s*/,""));
+const g=j.sections["main-product"].blocks["group_product_rjwCiM"];
+console.log("group order:",g.block_order.join(","));
+const pl=g.blocks["custom_liquid_priceLine"];
+console.log("priceLine type:",pl.type,"settings keys:",Object.keys(pl.settings));
+const c=pl.settings.custom_liquid;
+console.log("len:",c.length);
+console.log(c);

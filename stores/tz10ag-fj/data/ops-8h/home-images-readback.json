@@ -1,0 +1,47 @@
+{
+ "readAt": "2026-11-27T23:23:31.447Z",
+ "theme": {
+  "id": "189067198552",
+  "name": "pdp-cam-1to1-2026-11-28",
+  "role": "main"
+ },
+ "indexJsonBytes": 76556,
+ "order": [
+  "gmx_hero_banner_a",
+  "hero_image_ML3hHK",
+  "slideshow_tBCD9z",
+  "featured_product_UFcY8K",
+  "featured_collection_carousel_7FmHaD",
+  "featured_product_ERzfX9",
+  "collections_list_6fMjgT",
+  "lookbook_product_NmegqK",
+  "featured_collection_carousel_ViDM6V",
+  "gmx_catcards_a",
+  "featured_collection_carousel_FhgUeU",
+  "hero_image_wbxzqd",
+  "icon_box_dcE8bR",
+  "image_gallery_DkLwX7",
+  "lookbook_product_GpJwtr",
+  "17940435076320647f"
+ ],
+ "heroPosition": 0,
+ "catsPosition": 9,
+ "heroPresent": true,
+ "catsBlocks": 6,
+ "catsHeadings": [
+  "DIY LED Pixel Curtain Lights",
+  "Custom LED Car Display",
+  "Christmas Tree LED Lights",
+  "Christmas Sky Projector",
+  "Smart Balcony Lights",
+  "Smart Animated Balcony Lights"
+ ],
+ "catImages": [
+  "home-cat-01-960x1226.jpg?v=1795821407",
+  "home-cat-02-960x1226.jpg?v=1795821409",
+  "home-cat-03-960x1226.jpg?v=1795821411",
+  "home-cat-04-960x1226.jpg?v=1795821414",
+  "home-cat-05-960x1226.jpg?v=1795821416",
+  "home-cat-06-960x1226.jpg?v=1795821419"
+ ]
+}

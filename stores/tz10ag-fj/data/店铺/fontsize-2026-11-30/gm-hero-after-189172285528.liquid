@@ -1,0 +1,140 @@
+{%- comment -%}
+  Glomyx home hero banner — single desktop art (CDN hosted), fixed height + object-fit cover.
+  One image for both breakpoints: 2560x1200, cropped to height min(46vh, 440px) on desktop and 300px on mobile.
+  Content: title, subtitle, live countdown, 30-day returns pill. No CTA button (removed 2026-11-28 on request).
+  Countdown deadline comes from setting "countdown_end" (default 2026-12-10T23:59:59+01:00 = 2026-12-10 23:59:59 CET);
+  when it passes the digits hide themselves — no "This Deal Has Ended" copy, ever.
+  Safe zone used by the copy block: image width 0%–27% on desktop (from 27% the art gets brighter), top band on mobile.
+{%- endcomment -%}
+{%- assign img_dk = 'https://cdn.shopify.com/s/files/1/0866/4947/1064/files/home-hero-desktop-2560x1200.jpg?v=1795821423' -%}
+{%- assign h1 = section.settings.heading | default: 'Christmas Promotion' -%}
+{%- assign h2 = section.settings.subheading | default: 'Limited-time offers on festive lights' -%}
+{%- assign cd_end = section.settings.countdown_end | default: '2026-12-10T23:59:59+01:00' -%}
+
+<style>
+  #shopify-section-{{ section.id }} .gmx-hero { position: relative; display: block; width: 100%; overflow: hidden; }
+  #shopify-section-{{ section.id }} .gmx-hero img {
+    display: block; width: 100%; height: min(46vh, 440px);
+    object-fit: cover; object-position: center;
+  }
+  #shopify-section-{{ section.id }} .gmx-hero__scrim {
+    position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(90deg, rgba(6,10,24,.55) 0%, rgba(6,10,24,.42) 22%, rgba(6,10,24,.16) 40%, rgba(6,10,24,0) 58%);
+  }
+  #shopify-section-{{ section.id }} .gmx-hero__copy {
+    position: absolute; top: 48%; left: 5%; transform: translateY(-50%);
+    width: 22%; max-width: 340px; min-width: 232px; color: #fff;
+    text-shadow: 0 2px 14px rgba(0,0,0,.45);
+  }
+  #shopify-section-{{ section.id }} .gmx-hero__title {
+    margin: 0 0 .3em; font-size: clamp(20px, 2.15vw, 32px); line-height: 1.08;
+    letter-spacing: -.01em; font-weight: 700; color: #fff;
+  }
+  #shopify-section-{{ section.id }} .gmx-hero__sub {
+    margin: 0; font-size: clamp(11px, .95vw, 15px); line-height: 1.35;
+    font-weight: 400; color: rgba(255,255,255,.92);
+  }
+  #shopify-section-{{ section.id }} .gmx-hero__cd {
+    display: flex; align-items: flex-start; gap: 6px; margin-top: .85em;
+  }
+  #shopify-section-{{ section.id }} .gmx-hero__cd[hidden] { display: none; }
+  #shopify-section-{{ section.id }} .gmx-hero__cd-item { min-width: 34px; text-align: center; }
+  #shopify-section-{{ section.id }} .gmx-hero__cd-num {
+    display: block; font-size: clamp(15px, 1.55vw, 22px); line-height: 1.05;
+    font-weight: 700; font-variant-numeric: tabular-nums; color: #fff;
+  }
+  #shopify-section-{{ section.id }} .gmx-hero__cd-lbl {
+    display: block; margin-top: 2px; font-size: 12px; letter-spacing: .1em;
+    text-transform: uppercase; color: rgba(255,255,255,.72);
+  }
+  #shopify-section-{{ section.id }} .gmx-hero__cd-sep {
+    font-size: clamp(15px, 1.55vw, 22px); line-height: 1.05; font-weight: 700;
+    color: rgba(255,255,255,.45);
+  }
+  #shopify-section-{{ section.id }} .gmx-hero__pill {
+    display: inline-block; margin-top: 12px; padding: 5px 12px; border-radius: 999px;
+    border: 1px solid rgba(255,255,255,.55); background: rgba(255,255,255,.14);
+    font-size: 11px; font-weight: 600; letter-spacing: .04em; color: #fff; text-shadow: none;
+  }
+  @media (max-width: 749px) {
+    #shopify-section-{{ section.id }} .gmx-hero img { height: 300px; }
+    #shopify-section-{{ section.id }} .gmx-hero__scrim {
+      background: linear-gradient(180deg, rgba(6,10,24,.52) 0%, rgba(6,10,24,.30) 34%, rgba(6,10,24,.08) 60%, rgba(6,10,24,0) 78%);
+    }
+    #shopify-section-{{ section.id }} .gmx-hero__copy {
+      top: 4%; left: 6%; right: 6%; width: auto; max-width: none; min-width: 0;
+      transform: none; text-align: center;
+    }
+    #shopify-section-{{ section.id }} .gmx-hero__title { font-size: clamp(19px, 5.4vw, 26px); margin-bottom: .22em; }
+    #shopify-section-{{ section.id }} .gmx-hero__sub { font-size: clamp(10px, 2.9vw, 13px); line-height: 1.28; }
+    #shopify-section-{{ section.id }} .gmx-hero__cd { justify-content: center; margin-top: .6em; gap: 4px; }
+    #shopify-section-{{ section.id }} .gmx-hero__cd-item { min-width: 32px; }
+    #shopify-section-{{ section.id }} .gmx-hero__cd-num { font-size: clamp(14px, 4.2vw, 18px); }
+    #shopify-section-{{ section.id }} .gmx-hero__cd-lbl { font-size: 11px; letter-spacing: .06em; }
+    #shopify-section-{{ section.id }} .gmx-hero__cd-sep { font-size: clamp(14px, 4.2vw, 18px); }
+    #shopify-section-{{ section.id }} .gmx-hero__pill { margin-top: 9px; padding: 4px 10px; font-size: 10px; }
+  }
+</style>
+
+<div class="gmx-hero">
+  <img src="{{ img_dk }}" width="2560" height="1200" alt="Glomyx smart lights — holiday collection" loading="eager" fetchpriority="high">
+  <div class="gmx-hero__scrim"></div>
+  <div class="gmx-hero__copy">
+    <p class="gmx-hero__title">{{ h1 }}</p>
+    <p class="gmx-hero__sub">{{ h2 }}</p>
+    <div class="gmx-hero__cd" id="gmx-cd-{{ section.id }}" data-end="{{ cd_end }}" hidden>
+      <span class="gmx-hero__cd-item"><span class="gmx-hero__cd-num" data-cd="d">--</span><span class="gmx-hero__cd-lbl">Days</span></span>
+      <span class="gmx-hero__cd-sep">:</span>
+      <span class="gmx-hero__cd-item"><span class="gmx-hero__cd-num" data-cd="h">--</span><span class="gmx-hero__cd-lbl">Hrs</span></span>
+      <span class="gmx-hero__cd-sep">:</span>
+      <span class="gmx-hero__cd-item"><span class="gmx-hero__cd-num" data-cd="m">--</span><span class="gmx-hero__cd-lbl">Min</span></span>
+      <span class="gmx-hero__cd-sep">:</span>
+      <span class="gmx-hero__cd-item"><span class="gmx-hero__cd-num" data-cd="s">--</span><span class="gmx-hero__cd-lbl">Sec</span></span>
+    </div>
+    <span class="gmx-hero__pill">30-day returns</span>
+  </div>
+</div>
+
+<script>
+(function () {
+  var box = document.getElementById('gmx-cd-{{ section.id }}');
+  if (!box) return;
+  var end = Date.parse(box.getAttribute('data-end'));
+  if (isNaN(end)) return;
+  var d = box.querySelector('[data-cd="d"]'),
+      h = box.querySelector('[data-cd="h"]'),
+      m = box.querySelector('[data-cd="m"]'),
+      s = box.querySelector('[data-cd="s"]');
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function tick() {
+    var left = end - Date.now();
+    if (left <= 0) {
+      box.setAttribute('hidden', 'hidden');
+      clearInterval(timer);
+      return;
+    }
+    var sec = Math.floor(left / 1000);
+    d.textContent = pad(Math.floor(sec / 86400));
+    h.textContent = pad(Math.floor(sec / 3600) % 24);
+    m.textContent = pad(Math.floor(sec / 60) % 60);
+    s.textContent = pad(sec % 60);
+    box.removeAttribute('hidden');
+  }
+  var timer = setInterval(tick, 1000);
+  tick();
+})();
+</script>
+
+{% schema %}
+{
+  "name": "Home hero banner",
+  "tag": "section",
+  "class": "gmx-hero-section",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Title", "default": "Christmas Promotion" },
+    { "type": "text", "id": "subheading", "label": "Subtitle", "default": "Limited-time offers on festive lights" },
+    { "type": "text", "id": "countdown_end", "label": "Countdown end (ISO 8601, e.g. 2026-12-10T23:59:59+01:00)", "default": "2026-12-10T23:59:59+01:00" }
+  ],
+  "presets": [{ "name": "Home hero banner" }]
+}
+{% endschema %}

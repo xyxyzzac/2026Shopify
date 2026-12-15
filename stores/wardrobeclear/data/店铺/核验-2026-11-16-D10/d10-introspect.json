@@ -1,0 +1,793 @@
+{
+  "DeliveryProfile": {
+    "data": {
+      "__type": {
+        "name": "DeliveryProfile",
+        "kind": "OBJECT",
+        "fields": [
+          {
+            "name": "activeMethodDefinitionsCount",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "Int"
+              }
+            }
+          },
+          {
+            "name": "createdAt",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "DateTime"
+              }
+            }
+          },
+          {
+            "name": "default",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "Boolean"
+              }
+            }
+          },
+          {
+            "name": "id",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "ID"
+              }
+            }
+          },
+          {
+            "name": "legacyMode",
+            "isDeprecated": true,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "Boolean"
+              }
+            }
+          },
+          {
+            "name": "locationsWithoutRatesCount",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "Int"
+              }
+            }
+          },
+          {
+            "name": "name",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "String"
+              }
+            }
+          },
+          {
+            "name": "originLocationCount",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "Int"
+              }
+            }
+          },
+          {
+            "name": "productVariantsCount",
+            "isDeprecated": false,
+            "type": {
+              "kind": "OBJECT",
+              "name": "Count",
+              "ofType": null
+            }
+          },
+          {
+            "name": "productVariantsCountV2",
+            "isDeprecated": true,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "OBJECT",
+                "name": "DeliveryProductVariantsCount"
+              }
+            }
+          },
+          {
+            "name": "profileItems",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "OBJECT",
+                "name": "DeliveryProfileItemConnection"
+              }
+            }
+          },
+          {
+            "name": "profileLocationGroups",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "LIST",
+                "name": null
+              }
+            }
+          },
+          {
+            "name": "sellingPlanGroups",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "OBJECT",
+                "name": "SellingPlanGroupConnection"
+              }
+            }
+          },
+          {
+            "name": "unassignedLocations",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "LIST",
+                "name": null
+              }
+            }
+          },
+          {
+            "name": "unassignedLocationsPaginated",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "OBJECT",
+                "name": "LocationConnection"
+              }
+            }
+          },
+          {
+            "name": "version",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "Int"
+              }
+            }
+          },
+          {
+            "name": "zoneCountryCount",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "Int"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 4,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1996,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "DeliveryProfileLocationGroup": {
+    "data": {
+      "__type": {
+        "name": "DeliveryProfileLocationGroup",
+        "kind": "OBJECT",
+        "fields": [
+          {
+            "name": "countriesInAnyZone",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "LIST",
+                "name": null
+              }
+            }
+          },
+          {
+            "name": "locationGroup",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "OBJECT",
+                "name": "DeliveryLocationGroup"
+              }
+            }
+          },
+          {
+            "name": "locationGroupZones",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "OBJECT",
+                "name": "DeliveryLocationGroupZoneConnection"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 4,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1996,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "DeliveryLocationGroupZone": {
+    "data": {
+      "__type": {
+        "name": "DeliveryLocationGroupZone",
+        "kind": "OBJECT",
+        "fields": [
+          {
+            "name": "methodDefinitionCounts",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "OBJECT",
+                "name": "DeliveryMethodDefinitionCounts"
+              }
+            }
+          },
+          {
+            "name": "methodDefinitions",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "OBJECT",
+                "name": "DeliveryMethodDefinitionConnection"
+              }
+            }
+          },
+          {
+            "name": "zone",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "OBJECT",
+                "name": "DeliveryZone"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 4,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1996,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "DeliveryZone": {
+    "data": {
+      "__type": {
+        "name": "DeliveryZone",
+        "kind": "OBJECT",
+        "fields": [
+          {
+            "name": "countries",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "LIST",
+                "name": null
+              }
+            }
+          },
+          {
+            "name": "id",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "ID"
+              }
+            }
+          },
+          {
+            "name": "name",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "String"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 4,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1996,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "Market": {
+    "data": {
+      "__type": {
+        "name": "Market",
+        "kind": "OBJECT",
+        "fields": [
+          {
+            "name": "assignedCustomization",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "Boolean"
+              }
+            }
+          },
+          {
+            "name": "catalogs",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "OBJECT",
+                "name": "MarketCatalogConnection"
+              }
+            }
+          },
+          {
+            "name": "catalogsCount",
+            "isDeprecated": false,
+            "type": {
+              "kind": "OBJECT",
+              "name": "Count",
+              "ofType": null
+            }
+          },
+          {
+            "name": "conditions",
+            "isDeprecated": false,
+            "type": {
+              "kind": "OBJECT",
+              "name": "MarketConditions",
+              "ofType": null
+            }
+          },
+          {
+            "name": "createdAt",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "DateTime"
+              }
+            }
+          },
+          {
+            "name": "currencySettings",
+            "isDeprecated": false,
+            "type": {
+              "kind": "OBJECT",
+              "name": "MarketCurrencySettings",
+              "ofType": null
+            }
+          },
+          {
+            "name": "enabled",
+            "isDeprecated": true,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "Boolean"
+              }
+            }
+          },
+          {
+            "name": "handle",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "String"
+              }
+            }
+          },
+          {
+            "name": "id",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "ID"
+              }
+            }
+          },
+          {
+            "name": "metafield",
+            "isDeprecated": false,
+            "type": {
+              "kind": "OBJECT",
+              "name": "Metafield",
+              "ofType": null
+            }
+          },
+          {
+            "name": "metafieldDefinitions",
+            "isDeprecated": true,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "OBJECT",
+                "name": "MetafieldDefinitionConnection"
+              }
+            }
+          },
+          {
+            "name": "metafields",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "OBJECT",
+                "name": "MetafieldConnection"
+              }
+            }
+          },
+          {
+            "name": "name",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "String"
+              }
+            }
+          },
+          {
+            "name": "priceInclusions",
+            "isDeprecated": false,
+            "type": {
+              "kind": "OBJECT",
+              "name": "MarketPriceInclusions",
+              "ofType": null
+            }
+          },
+          {
+            "name": "priceList",
+            "isDeprecated": true,
+            "type": {
+              "kind": "OBJECT",
+              "name": "PriceList",
+              "ofType": null
+            }
+          },
+          {
+            "name": "primary",
+            "isDeprecated": true,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "Boolean"
+              }
+            }
+          },
+          {
+            "name": "regions",
+            "isDeprecated": true,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "OBJECT",
+                "name": "MarketRegionConnection"
+              }
+            }
+          },
+          {
+            "name": "status",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "ENUM",
+                "name": "MarketStatus"
+              }
+            }
+          },
+          {
+            "name": "type",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "ENUM",
+                "name": "MarketType"
+              }
+            }
+          },
+          {
+            "name": "webPresence",
+            "isDeprecated": true,
+            "type": {
+              "kind": "OBJECT",
+              "name": "MarketWebPresence",
+              "ofType": null
+            }
+          },
+          {
+            "name": "webPresences",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "OBJECT",
+                "name": "MarketWebPresenceConnection"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 4,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1996,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "MarketRegion": {
+    "data": {
+      "__type": {
+        "name": "MarketRegion",
+        "kind": "INTERFACE",
+        "fields": [
+          {
+            "name": "id",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "ID"
+              }
+            }
+          },
+          {
+            "name": "name",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "String"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 4,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1996,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "MarketRegionCountry": {
+    "data": {
+      "__type": {
+        "name": "MarketRegionCountry",
+        "kind": "OBJECT",
+        "fields": [
+          {
+            "name": "code",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "ENUM",
+                "name": "CountryCode"
+              }
+            }
+          },
+          {
+            "name": "currency",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "OBJECT",
+                "name": "CurrencySetting"
+              }
+            }
+          },
+          {
+            "name": "id",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "ID"
+              }
+            }
+          },
+          {
+            "name": "name",
+            "isDeprecated": false,
+            "type": {
+              "kind": "NON_NULL",
+              "name": null,
+              "ofType": {
+                "kind": "SCALAR",
+                "name": "String"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 4,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1996,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "Country": {
+    "data": {
+      "__type": null
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 1,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1999,
+          "restoreRate": 100
+        }
+      }
+    }
+  },
+  "CountryDisplay": {
+    "data": {
+      "__type": null
+    },
+    "extensions": {
+      "cost": {
+        "requestedQueryCost": 4,
+        "actualQueryCost": 1,
+        "throttleStatus": {
+          "maximumAvailable": 2000,
+          "currentlyAvailable": 1999,
+          "restoreRate": 100
+        }
+      }
+    }
+  }
+}

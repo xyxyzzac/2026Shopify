@@ -1,0 +1,261 @@
+{
+  "measuredAt": "2026-11-14T19:32:56.547Z",
+  "results": {
+    "discounts": {
+      "status": 200,
+      "errors": null,
+      "data": {
+        "shop": {
+          "name": "wardrobeclear",
+          "currencyCode": "USD"
+        },
+        "discountNodes": {
+          "nodes": [
+            {
+              "id": "gid://shopify/DiscountCodeNode/1776116760809",
+              "discount": {
+                "__typename": "DiscountCodeBasic",
+                "title": "CT1FXZS2Y90X",
+                "status": "ACTIVE",
+                "startsAt": "2026-11-14T17:35:48Z",
+                "endsAt": null,
+                "usageLimit": 1,
+                "appliesOncePerCustomer": false,
+                "codes": {
+                  "nodes": [
+                    {
+                      "code": "CT1FXZS2Y90X"
+                    }
+                  ]
+                },
+                "minimumRequirement": null,
+                "customerGets": {
+                  "value": {
+                    "__typename": "DiscountPercentage",
+                    "percentage": 1
+                  },
+                  "items": {
+                    "__typename": "DiscountCollections"
+                  }
+                }
+              }
+            },
+            {
+              "id": "gid://shopify/DiscountCodeNode/1776118464745",
+              "discount": {
+                "__typename": "DiscountCodeBasic",
+                "title": "Z5R6MG3DZC4G",
+                "status": "ACTIVE",
+                "startsAt": "2026-11-14T17:45:08Z",
+                "endsAt": null,
+                "usageLimit": 1,
+                "appliesOncePerCustomer": false,
+                "codes": {
+                  "nodes": [
+                    {
+                      "code": "Z5R6MG3DZC4G"
+                    }
+                  ]
+                },
+                "minimumRequirement": null,
+                "customerGets": {
+                  "value": {
+                    "__typename": "DiscountPercentage",
+                    "percentage": 1
+                  },
+                  "items": {
+                    "__typename": "DiscountCollections"
+                  }
+                }
+              }
+            },
+            {
+              "id": "gid://shopify/DiscountCodeNode/1776119611625",
+              "discount": {
+                "__typename": "DiscountCodeBasic",
+                "title": "2366JPFZZPR5",
+                "status": "ACTIVE",
+                "startsAt": "2026-11-14T17:49:09Z",
+                "endsAt": null,
+                "usageLimit": 1,
+                "appliesOncePerCustomer": false,
+                "codes": {
+                  "nodes": [
+                    {
+                      "code": "2366JPFZZPR5"
+                    }
+                  ]
+                },
+                "minimumRequirement": null,
+                "customerGets": {
+                  "value": {
+                    "__typename": "DiscountPercentage",
+                    "percentage": 1
+                  },
+                  "items": {
+                    "__typename": "AllDiscountItems",
+                    "allItems": true
+                  }
+                }
+              }
+            },
+            {
+              "id": "gid://shopify/DiscountCodeNode/1776120004841",
+              "discount": {
+                "__typename": "DiscountCodeFreeShipping",
+                "title": "81BG12YST2CM",
+                "status": "ACTIVE",
+                "startsAt": "2026-11-14T17:51:51Z",
+                "endsAt": null,
+                "usageLimit": 1,
+                "appliesOncePerCustomer": false,
+                "codes": {
+                  "nodes": [
+                    {
+                      "code": "81BG12YST2CM"
+                    }
+                  ]
+                },
+                "minimumRequirement": null,
+                "maximumShippingPrice": null
+              }
+            }
+          ]
+        }
+      }
+    },
+    "shipping": {
+      "status": 200,
+      "errors": null,
+      "data": {
+        "deliveryProfiles": {
+          "nodes": [
+            {
+              "id": "gid://shopify/DeliveryProfile/116452196585",
+              "name": "通用方案",
+              "default": true,
+              "profileLocationGroups": [
+                {
+                  "locationGroupZones": {
+                    "nodes": [
+                      {
+                        "zone": {
+                          "id": "gid://shopify/DeliveryZone/514957082857",
+                          "name": "Domestic"
+                        },
+                        "methodDefinitions": {
+                          "nodes": [
+                            {
+                              "id": "gid://shopify/DeliveryMethodDefinition/946412945641",
+                              "name": "Standard",
+                              "active": true,
+                              "rateProvider": {
+                                "__typename": "DeliveryRateDefinition",
+                                "price": {
+                                  "amount": "6.0",
+                                  "currencyCode": "SGD"
+                                }
+                              },
+                              "methodConditions": []
+                            },
+                            {
+                              "id": "gid://shopify/DeliveryMethodDefinition/946412945641?source=RateRangeCondition&source_id=283442151657",
+                              "name": "Standard",
+                              "active": true,
+                              "rateProvider": {
+                                "__typename": "DeliveryRateDefinition",
+                                "price": {
+                                  "amount": "0.0",
+                                  "currencyCode": "SGD"
+                                }
+                              },
+                              "methodConditions": [
+                                {
+                                  "__typename": "DeliveryCondition",
+                                  "field": "TOTAL_PRICE",
+                                  "operator": "GREATER_THAN_OR_EQUAL_TO"
+                                }
+                              ]
+                            },
+                            {
+                              "id": "gid://shopify/DeliveryMethodDefinition/946412978409",
+                              "name": "Express",
+                              "active": true,
+                              "rateProvider": {
+                                "__typename": "DeliveryRateDefinition",
+                                "price": {
+                                  "amount": "15.0",
+                                  "currencyCode": "SGD"
+                                }
+                              },
+                              "methodConditions": []
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "zone": {
+                          "id": "gid://shopify/DeliveryZone/515371008233",
+                          "name": "International"
+                        },
+                        "methodDefinitions": {
+                          "nodes": [
+                            {
+                              "id": "gid://shopify/DeliveryMethodDefinition/961590690025",
+                              "name": "Standard",
+                              "active": true,
+                              "rateProvider": {
+                                "__typename": "DeliveryRateDefinition",
+                                "price": {
+                                  "amount": "4.99",
+                                  "currencyCode": "SGD"
+                                }
+                              },
+                              "methodConditions": []
+                            },
+                            {
+                              "id": "gid://shopify/DeliveryMethodDefinition/961590755561",
+                              "name": "Express",
+                              "active": true,
+                              "rateProvider": {
+                                "__typename": "DeliveryRateDefinition",
+                                "price": {
+                                  "amount": "25.0",
+                                  "currencyCode": "SGD"
+                                }
+                              },
+                              "methodConditions": []
+                            },
+                            {
+                              "id": "gid://shopify/DeliveryMethodDefinition/962116288745",
+                              "name": "Standard",
+                              "active": true,
+                              "rateProvider": {
+                                "__typename": "DeliveryRateDefinition",
+                                "price": {
+                                  "amount": "0.0",
+                                  "currencyCode": "SGD"
+                                }
+                              },
+                              "methodConditions": [
+                                {
+                                  "__typename": "DeliveryCondition",
+                                  "field": "TOTAL_PRICE",
+                                  "operator": "GREATER_THAN_OR_EQUAL_TO"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

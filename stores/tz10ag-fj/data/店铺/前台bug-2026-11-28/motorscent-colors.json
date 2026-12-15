@@ -1,0 +1,83 @@
+{
+  "id": "gid://shopify/Product/15581340008536",
+  "title": "Glomyx™Motor-Scent",
+  "handle": "glomyx-motor-scent",
+  "status": "ACTIVE",
+  "options": [
+    {
+      "name": "Color",
+      "position": 1,
+      "optionValues": [
+        {
+          "name": "Black 911 GT3 RS"
+        },
+        {
+          "name": "Olive Green 911 GT3 RS"
+        },
+        {
+          "name": "Pink 911 GT3 RS"
+        },
+        {
+          "name": "Black RS6 Avant"
+        },
+        {
+          "name": "Grey RS6 Avant"
+        },
+        {
+          "name": "British Green R8 V10 GT RWD"
+        },
+        {
+          "name": "Red R8 V10 GT RWD"
+        },
+        {
+          "name": "Grey Audi R8"
+        },
+        {
+          "name": "Red Bull F1"
+        },
+        {
+          "name": "Green M4"
+        },
+        {
+          "name": "Orange Raptor"
+        },
+        {
+          "name": "Blue Raptor"
+        },
+        {
+          "name": "Red Raptor"
+        },
+        {
+          "name": "Green Aventador SVJ"
+        },
+        {
+          "name": "Orange Aventador SVJ"
+        },
+        {
+          "name": "Black C63 AMG"
+        },
+        {
+          "name": "Black G-Wagon"
+        },
+        {
+          "name": "Silver AMG GT Black Series"
+        },
+        {
+          "name": "Black Corvette Z06"
+        },
+        {
+          "name": "Purple Hellcat"
+        },
+        {
+          "name": "Black Ram TRX"
+        },
+        {
+          "name": "Grey Shelby GT500"
+        }
+      ]
+    }
+  ],
+  "variantsCount": {
+    "count": 22
+  }
+}

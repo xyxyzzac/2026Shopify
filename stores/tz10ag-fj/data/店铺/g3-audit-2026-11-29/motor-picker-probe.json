@@ -1,0 +1,119 @@
+{
+ "product": {
+  "id": "gid://shopify/Product/15581340008536",
+  "handle": "glomyx-motor-scent",
+  "title": "Glomyx™Motor-Scent",
+  "templateSuffix": "1to1-motor",
+  "status": "ACTIVE",
+  "optionName": "Model",
+  "optionCount": 22
+ },
+ "template": {
+  "size": "23687",
+  "sections": [
+   [
+    "main-product",
+    "main-product"
+   ],
+   [
+    "sidebar",
+    "sidebar-product"
+   ],
+   [
+    "desc",
+    "desc-fullwidth"
+   ]
+  ],
+  "groupOrder": [
+   "product_title_JjxmKw",
+   "custom_liquid_priceLine",
+   "custom_liquid_vpLabel",
+   "product_variant_picker_RJxUVf",
+   "custom_liquid_bundle",
+   "custom_liquid_oil",
+   "quantity_selector_6zJAfX",
+   "product_buy_button_9gRLMx",
+   "custom_liquid_promoBar",
+   "custom_liquid_trustRows",
+   "custom_liquid_returnsBadge"
+  ],
+  "blocks": [
+   {
+    "id": "product_title_JjxmKw",
+    "type": "_product-title",
+    "liquidLen": 0
+   },
+   {
+    "id": "custom_liquid_priceLine",
+    "type": "_custom-liquid",
+    "liquidLen": 2604
+   },
+   {
+    "id": "custom_liquid_vpLabel",
+    "type": "_custom-liquid",
+    "liquidLen": 914
+   },
+   {
+    "id": "product_variant_picker_RJxUVf",
+    "type": "_product-variant-picker",
+    "liquidLen": 0
+   },
+   {
+    "id": "custom_liquid_bundle",
+    "type": "_custom-liquid",
+    "liquidLen": 6445
+   },
+   {
+    "id": "custom_liquid_oil",
+    "type": "_custom-liquid",
+    "liquidLen": 6167
+   },
+   {
+    "id": "quantity_selector_6zJAfX",
+    "type": "_quantity-selector",
+    "liquidLen": 0
+   },
+   {
+    "id": "product_buy_button_9gRLMx",
+    "type": "_product-buy-button",
+    "liquidLen": 0
+   },
+   {
+    "id": "custom_liquid_promoBar",
+    "type": "_custom-liquid",
+    "liquidLen": 820
+   },
+   {
+    "id": "custom_liquid_trustRows",
+    "type": "_custom-liquid",
+    "liquidLen": 518
+   },
+   {
+    "id": "custom_liquid_returnsBadge",
+    "type": "_custom-liquid",
+    "liquidLen": 259
+   }
+  ],
+  "inOrder": {
+   "bundle": true,
+   "vpLabel": true,
+   "picker": true
+  }
+ },
+ "bundle": {
+  "chars": 6445,
+  "modelSelect": 4,
+  "optionTags": 1,
+  "clicksThemeOption": false,
+  "sample": "<select class=\"gmx-model-select\" aria-label=\"Choose your model\">{% for v in product.variants %}<option value=\"{{ v.title | escape }}\"{% if v.id == product.selected_or_first_available_variant.id %} selected{% endif %}>{{ v.title }}</option>{% endfor %}</select></span></label>\n  <label class=\"gmx-tier\" data-qty=\"2\"><input type=\"radio\" name=\"gmx-tier\" value=\"2\"><span class=\"gmx-tier__dot\"></span><span class=\"gmx-tier__l"
+ },
+ "vpLabel": {
+  "chars": 914,
+  "css": "<style>\n/* 变体选择器已按源页移进 Buy 1 卡内的下拉框，主题自带的按钮列表隐藏（仍在 DOM 里，供表单与 JS 用） */\n.hdt-product-form__input.is-style-color{display:none!important}\n</style>"
+ },
+ "pickerClassLines": [
+  "100: <fieldset class=\"hdt-product-form__input is-style-{{ option_type }}{% if size_list contains name_downcase and show_dialog_size_chart %} hdt-has-btn-size-chart{% endif %}\" type=\"{% if option_type == 'color' %}{{ block.settings.color_picker_type }}{% else %}{{ block.settings.picker_type }}{% endif %}\" data-index=\"{{ forloop.index0 }}\">",
+  "123: <div class=\"hdt-product-form__input\">"
+ ],
+ "pickerSize": 16654
+}

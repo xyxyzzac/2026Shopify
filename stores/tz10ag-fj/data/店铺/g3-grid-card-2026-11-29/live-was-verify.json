@@ -1,0 +1,63 @@
+{
+ "cb": 1795895048988,
+ "status": 200,
+ "bytes": 214950,
+ "priceWraps": 7,
+ "compareBlocks": 22,
+ "rows": [
+  {
+   "hasCompare": true,
+   "values": [
+    "€159,99",
+    "€29,99"
+   ]
+  },
+  {
+   "hasCompare": true,
+   "values": [
+    "€59,96",
+    "€29,98"
+   ]
+  },
+  {
+   "hasCompare": true,
+   "values": [
+    "€59,98",
+    "€29,99"
+   ]
+  },
+  {
+   "hasCompare": true,
+   "values": [
+    "€59,98",
+    "€29,99"
+   ]
+  },
+  {
+   "hasCompare": true,
+   "values": [
+    "€184,95",
+    "€36,99"
+   ]
+  },
+  {
+   "hasCompare": true,
+   "values": [
+    "€99,90",
+    "€29,99"
+   ]
+  },
+  {
+   "hasCompare": true,
+   "values": [
+    "€139,90",
+    "€36,90"
+   ]
+  }
+ ],
+ "addToCompare": 1,
+ "quickView": 0,
+ "quickAdd": 7,
+ "gridItems": 11,
+ "cssRowReverse": 1
+}

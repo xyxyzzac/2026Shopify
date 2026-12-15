@@ -1,0 +1,137 @@
+{
+ "at": "2026-11-30T18:28:10.063Z",
+ "checks": {
+  "390": {
+   "status": 200,
+   "url": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants?cb=rv1796063290063",
+   "height": 14386,
+   "scrollWidth": 390,
+   "innerWidth": 390,
+   "bodyScrollWidth": 390,
+   "rvCount": 6,
+   "rvBox": {
+    "y": 8881,
+    "h": 4195,
+    "w": 390
+   },
+   "rvInner": {
+    "y": 8921,
+    "h": 4115,
+    "w": 390
+   },
+   "listCols": "358px",
+   "itemBoxes": [
+    {
+     "y": 9013,
+     "h": 653,
+     "w": 358
+    },
+    {
+     "y": 9682,
+     "h": 681,
+     "w": 358
+    }
+   ],
+   "stars": [
+    "5 out of 5 stars",
+    "5 out of 5 stars",
+    "5 out of 5 stars",
+    "5 out of 5 stars",
+    "5 out of 5 stars",
+    "5 out of 5 stars"
+   ],
+   "avg": "5.0",
+   "count": "6 reviews",
+   "heading": "Customer Reviews",
+   "avatarN": 6,
+   "photoN": 6,
+   "imgBroken": 0,
+   "imgNatural": [
+    "390x390",
+    "390x390",
+    "390x390"
+   ],
+   "hasWriteReview": false,
+   "descH": null,
+   "h1Size": "26px",
+   "h1Text": "(4-Pack) Fall Winter Ultra Soft Wide Leg",
+   "priceSize": "27px",
+   "priceText": "Sale price\n        $",
+   "atcH": 48
+  },
+  "1440": {
+   "status": 200,
+   "url": "https://wardrobeclear.com/products/fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants?cb=rv1796063307125",
+   "height": 11862,
+   "scrollWidth": 1440,
+   "innerWidth": 1440,
+   "bodyScrollWidth": 1440,
+   "rvCount": 6,
+   "rvBox": {
+    "y": 8884,
+    "h": 1585,
+    "w": 1440
+   },
+   "rvInner": {
+    "y": 8948,
+    "h": 1457,
+    "w": 1200
+   },
+   "listCols": "330.656px 330.672px 330.656px",
+   "itemBoxes": [
+    {
+     "y": 9047,
+     "h": 681,
+     "w": 331
+    },
+    {
+     "y": 9047,
+     "h": 681,
+     "w": 331
+    }
+   ],
+   "stars": [
+    "5 out of 5 stars",
+    "5 out of 5 stars",
+    "5 out of 5 stars",
+    "5 out of 5 stars",
+    "5 out of 5 stars",
+    "5 out of 5 stars"
+   ],
+   "avg": "5.0",
+   "count": "6 reviews",
+   "heading": "Customer Reviews",
+   "avatarN": 6,
+   "photoN": 6,
+   "imgBroken": 0,
+   "imgNatural": [
+    "1440x1440",
+    "1440x1440",
+    "1440x1440"
+   ],
+   "hasWriteReview": false,
+   "descH": null,
+   "h1Size": "24px",
+   "h1Text": "(4-Pack) Fall Winter Ultra Soft Wide Leg",
+   "priceSize": "29px",
+   "priceText": "Sale price\n        $",
+   "atcH": 49
+  }
+ },
+ "others": [
+  {
+   "handle": "cotton-2-piece-all-over-leopard-print-streetwear-set",
+   "status": 200,
+   "height": 19499,
+   "rv": 0,
+   "suffixReview": false
+  },
+  {
+   "handle": "shecurve-faja-shapewear-bodysuit-for-women-1732131533229822183e1c4e5ae-4c5b-4a91-91d5-511dca77c855",
+   "status": 200,
+   "height": 11534,
+   "rv": 0,
+   "suffixReview": false
+  }
+ ]
+}

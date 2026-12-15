@@ -1,0 +1,38 @@
+[
+  {
+    "tag": "myshopify",
+    "url": "https://tz10ag-fj.myshopify.com/products/glomyx-motor-scent?variant=68351485444184",
+    "status": 429,
+    "bytes": 1568,
+    "gmxPrice": 0,
+    "gmxWas": 0,
+    "hit9990": 0,
+    "hit9990dot": 0,
+    "head": "<!DOCTYPE html> <html lang=\"en\">   <head>     <meta charset=\"utf-8\">     <meta name=\"referrer\" content=\"never\">     <meta name=\"viewport\" content=\"width=device-",
+    "priceExcerpt": "(no gmx-price)"
+  },
+  {
+    "tag": "section",
+    "url": "https://glomyx.com/products/glomyx-motor-scent?variant=68351485444184&section_id=main-product&cb=1795965581234",
+    "status": 429,
+    "bytes": 1568,
+    "gmxPrice": 0,
+    "gmxWas": 0,
+    "hit9990": 0,
+    "hit9990dot": 0,
+    "head": "<!DOCTYPE html> <html lang=\"en\">   <head>     <meta charset=\"utf-8\">     <meta name=\"referrer\" content=\"never\">     <meta name=\"viewport\" content=\"width=device-",
+    "priceExcerpt": "(no gmx-price)"
+  },
+  {
+    "tag": "plain",
+    "url": "https://glomyx.com/products/glomyx-motor-scent?variant=68351485444184&_fd=0&pb=0&cb=1795965581234",
+    "status": 429,
+    "bytes": 1568,
+    "gmxPrice": 0,
+    "gmxWas": 0,
+    "hit9990": 0,
+    "hit9990dot": 0,
+    "head": "<!DOCTYPE html> <html lang=\"en\">   <head>     <meta charset=\"utf-8\">     <meta name=\"referrer\" content=\"never\">     <meta name=\"viewport\" content=\"width=device-",
+    "priceExcerpt": "(no gmx-price)"
+  }
+]

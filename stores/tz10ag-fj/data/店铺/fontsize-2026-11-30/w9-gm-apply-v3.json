@@ -1,0 +1,22 @@
+{
+  "upsert": {
+    "upsertedThemeFiles": [
+      {
+        "filename": "sections/home-hero-banner.liquid"
+      }
+    ],
+    "userErrors": []
+  },
+  "size": "7405",
+  "sha256": "4f79aeb7c41d38731d1cda3dd6f21d4dd73237f7e799745150f1a1b06575f6d3",
+  "equal": true,
+  "pre_counts": {
+    "a1": 1,
+    "a2": 1
+  },
+  "checks": {
+    "elevenPx": 2,
+    "ls02": 1,
+    "item40": 1
+  }
+}

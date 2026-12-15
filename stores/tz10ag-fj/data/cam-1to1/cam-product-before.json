@@ -1,0 +1,82 @@
+{
+ "id": "gid://shopify/Product/15581384867928",
+ "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+ "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+ "templateSuffix": "1to1",
+ "descriptionHtml": "<h2>A compact camera for everyday photos and clips</h2>\n<p>Capture everyday moments, travel memories and vlogs with a compact point-and-shoot camera made for beginners and casual creators.</p>\n<h2>Key features</h2>\n<ul>\n<li>\n<strong>64MP still photos and 4K video at 30 fps</strong> — enough detail for daily photos, short clips and social posts.</li>\n<li>\n<strong>3-inch LCD screen that flips 180°</strong> — frame yourself for selfies and vlogs without guessing.</li>\n<li>\n<strong>18X digital zoom, autofocus, built-in flash, microphone and speaker</strong> — one pocketable body for both photos and sound.</li>\n<li>\n<strong>Wi-Fi transfer</strong> — send shots to your phone or tablet without a cable.</li>\n<li>\n<strong>Webcam mode over USB</strong> — plug into a computer and use it for video calls or live streaming.</li>\n<li>\n<strong>390 g travel-friendly body</strong> — light enough to keep in a bag all day.</li>\n</ul>\n<h2>What’s in the box</h2>\n<ul>\n<li>Glomyx 4K digital camera</li>\n<li>32GB TF / Micro SD card (pre-installed in the camera)</li>\n<li>Two 1150mAh rechargeable batteries</li>\n<li>Type-C cable</li>\n<li>Camera bag</li>\n<li>Lanyard</li>\n<li>User manual</li>\n</ul>\n<h2>Colors</h2>\n<p>Three colorways: <strong>Black</strong>, <strong>Pink</strong>, <strong>White</strong>. The gallery shows the matching color and its included accessories.</p>\n<h2>Battery note</h2>\n<p>Install the battery in the correct direction. Incorrect installation may prevent charging and may allow the camera to work only while connected to power.</p>\n<p>A practical starter kit for travel, family events, gifting, vlogging and everyday photography.</p>",
+ "images": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductImage/53961819291736",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-black-no-logo.png?v=1795797525",
+    "width": 1254,
+    "height": 1254
+   },
+   {
+    "id": "gid://shopify/ProductImage/53961819324504",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-pink-no-logo.png?v=1795797525",
+    "width": 1254,
+    "height": 1254
+   },
+   {
+    "id": "gid://shopify/ProductImage/53961819357272",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-white-no-logo.png?v=1795797525",
+    "width": 1254,
+    "height": 1254
+   },
+   {
+    "id": "gid://shopify/ProductImage/53962172072024",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/glomyx-camera-whitecard.jpg?v=1795804118",
+    "width": 1254,
+    "height": 1254
+   },
+   {
+    "id": "gid://shopify/ProductImage/53962172104792",
+    "url": "https://cdn.shopify.com/s/files/1/0866/4947/1064/files/glomyx-camera-darkcard.jpg?v=1795804118",
+    "width": 1536,
+    "height": 768
+   }
+  ]
+ },
+ "variants": {
+  "nodes": [
+   {
+    "id": "gid://shopify/ProductVariant/68351697387608",
+    "title": "Black",
+    "sku": "GLX-CAM-BK",
+    "price": "36.90",
+    "compareAtPrice": "142.00",
+    "inventoryQuantity": 1000,
+    "inventoryPolicy": "CONTINUE"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351699779672",
+    "title": "Pink",
+    "sku": "GLX-CAM-PK",
+    "price": "36.90",
+    "compareAtPrice": "139.90",
+    "inventoryQuantity": 1000,
+    "inventoryPolicy": "CONTINUE"
+   },
+   {
+    "id": "gid://shopify/ProductVariant/68351699812440",
+    "title": "White",
+    "sku": "GLX-CAM-WH",
+    "price": "36.90",
+    "compareAtPrice": "139.90",
+    "inventoryQuantity": 1000,
+    "inventoryPolicy": "CONTINUE"
+   }
+  ]
+ },
+ "options": [
+  {
+   "name": "Color",
+   "values": [
+    "Black",
+    "Pink",
+    "White"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+[
+ {
+  "store": "wc",
+  "file": "assets/base.css",
+  "before": 130603,
+  "alreadyThere": false,
+  "applied": true,
+  "after": 132322,
+  "userErrors": [],
+  "readbackLen": 130603,
+  "markerHits": 0
+ },
+ {
+  "store": "gmx",
+  "file": "assets/base.css",
+  "before": 131952,
+  "alreadyThere": false,
+  "applied": true,
+  "after": 133396,
+  "userErrors": [],
+  "readbackLen": 131952,
+  "markerHits": 0
+ },
+ {
+  "store": "gmx",
+  "file": "sections/home-hero-banner.liquid",
+  "before": 7395,
+  "changed": 2,
+  "after": 7396,
+  "userErrors": [],
+  "readback7or10": 0,
+  "readback12": 2,
+  "applied": true
+ }
+]

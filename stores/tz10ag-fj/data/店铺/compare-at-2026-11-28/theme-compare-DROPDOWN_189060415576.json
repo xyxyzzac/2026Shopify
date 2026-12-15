@@ -1,0 +1,20 @@
+{
+ "out": {
+  "label": "DROPDOWN_189060415576",
+  "blocks": 16,
+  "block_order": 16,
+  "threshold": "5900",
+  "dollar_literal_in_ship": true,
+  "b6cTB9_exists": true,
+  "JCkTRG": true,
+  "M84j8r": true,
+  "badges": true,
+  "Fq6rGT": true,
+  "has_lang_currency_header": true,
+  "settings_keys": [
+   "currency_code_enabled",
+   "auto_currency"
+  ]
+ },
+ "productJson": ""
+}

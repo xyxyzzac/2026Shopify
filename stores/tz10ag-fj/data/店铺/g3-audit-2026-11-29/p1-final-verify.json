@@ -1,0 +1,139 @@
+{
+ "at": "2026-11-29T15:27:51.354Z",
+ "live": {
+  "glomyx": {
+   "status": 200,
+   "bytes": 207315,
+   "klarna": 0,
+   "footerDash": 1,
+   "footerOld": 0,
+   "emailColonFull": 0,
+   "emailColonHalf": 1,
+   "aiBlock": 0,
+   "containRule": 1,
+   "hideSecondary": 0,
+   "hoverImgs": 0,
+   "mainImgs": 7,
+   "compareAt": 22,
+   "emailInputs": 1
+  },
+  "wc": {
+   "status": 200,
+   "bytes": 233120,
+   "klarna": 0,
+   "footerDash": 1,
+   "footerOld": 0,
+   "emailColonFull": 0,
+   "emailColonHalf": 1,
+   "aiBlock": 0,
+   "containRule": 0,
+   "hideSecondary": 0,
+   "hoverImgs": 0,
+   "mainImgs": 0,
+   "compareAt": 0,
+   "emailInputs": 1
+  }
+ },
+ "cardUsage": {
+  "scannedFiles": 415,
+  "filesUsing": [
+   {
+    "filename": "blocks/_pin-product.liquid",
+    "renders": 1,
+    "hideSecondaryPassed": 0,
+    "hideSecondaryMentioned": 0
+   },
+   {
+    "filename": "sections/banner-product-grid.liquid",
+    "renders": 1,
+    "hideSecondaryPassed": 0,
+    "hideSecondaryMentioned": 0
+   },
+   {
+    "filename": "sections/discount-collection.liquid",
+    "renders": 1,
+    "hideSecondaryPassed": 0,
+    "hideSecondaryMentioned": 0
+   },
+   {
+    "filename": "sections/featured-collection-carousel.liquid",
+    "renders": 1,
+    "hideSecondaryPassed": 0,
+    "hideSecondaryMentioned": 0
+   },
+   {
+    "filename": "sections/featured-collection-grid.liquid",
+    "renders": 1,
+    "hideSecondaryPassed": 0,
+    "hideSecondaryMentioned": 0
+   },
+   {
+    "filename": "sections/gmx-product-grid.liquid",
+    "renders": 3,
+    "hideSecondaryPassed": 3,
+    "hideSecondaryMentioned": 3
+   },
+   {
+    "filename": "sections/lookbook-product.liquid",
+    "renders": 1,
+    "hideSecondaryPassed": 0,
+    "hideSecondaryMentioned": 0
+   },
+   {
+    "filename": "sections/main-collection.liquid",
+    "renders": 1,
+    "hideSecondaryPassed": 0,
+    "hideSecondaryMentioned": 0
+   },
+   {
+    "filename": "sections/main-search.liquid",
+    "renders": 2,
+    "hideSecondaryPassed": 0,
+    "hideSecondaryMentioned": 0
+   },
+   {
+    "filename": "sections/recently-products.liquid",
+    "renders": 1,
+    "hideSecondaryPassed": 0,
+    "hideSecondaryMentioned": 0
+   },
+   {
+    "filename": "sections/related-products.liquid",
+    "renders": 1,
+    "hideSecondaryPassed": 0,
+    "hideSecondaryMentioned": 0
+   },
+   {
+    "filename": "sections/tabs-collections-carousel.liquid",
+    "renders": 1,
+    "hideSecondaryPassed": 0,
+    "hideSecondaryMentioned": 0
+   },
+   {
+    "filename": "sections/tabs-collections-grid.liquid",
+    "renders": 1,
+    "hideSecondaryPassed": 0,
+    "hideSecondaryMentioned": 0
+   },
+   {
+    "filename": "snippets/mega_menu_blocks.liquid",
+    "renders": 1,
+    "hideSecondaryPassed": 0,
+    "hideSecondaryMentioned": 0
+   },
+   {
+    "filename": "snippets/mega_menu_e_blocks.liquid",
+    "renders": 1,
+    "hideSecondaryPassed": 0,
+    "hideSecondaryMentioned": 0
+   },
+   {
+    "filename": "snippets/search-form.liquid",
+    "renders": 1,
+    "hideSecondaryPassed": 0,
+    "hideSecondaryMentioned": 0
+   }
+  ],
+  "filesMentioningFlagOnly": []
+ }
+}

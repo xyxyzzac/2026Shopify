@@ -1,0 +1,101 @@
+<style>
+.gmx-bundle{margin:6px 0 18px;font-size:14px;color:#2b2b2b}
+.gmx-bundle__t{display:flex;align-items:center;gap:12px;margin:0 0 12px;font-size:15px;font-weight:800;letter-spacing:.3px;color:#6b2f24}
+.gmx-bundle__t:before,.gmx-bundle__t:after{content:"";flex:1;height:1px;background:#8c4a3c}
+.gmx-tier{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 10px;padding:14px 16px;border:1px solid #e3d6cf;border-radius:14px;background:#fbf7f3;cursor:pointer}
+.gmx-tier input{position:absolute;opacity:0;pointer-events:none}
+.gmx-tier__dot{flex:0 0 18px;width:18px;height:18px;border:2px solid #b9a49b;border-radius:50%}
+.gmx-tier--on{border-color:#6b2f24;box-shadow:0 0 0 1px #6b2f24 inset}
+.gmx-tier--on .gmx-tier__dot{border-color:#6b2f24;background:radial-gradient(circle,#6b2f24 0 45%,transparent 46%)}
+.gmx-tier__l{flex:1;min-width:0;font-weight:800;font-size:16px}
+.gmx-tier__sub{display:block;margin-top:2px;font-weight:400;font-size:12px;color:#7a6a62}
+.gmx-tier__r{text-align:right;font-weight:800;font-size:17px;white-space:nowrap}
+.gmx-tier__was{display:block;font-weight:400;font-size:12px;color:#9a9a9a;text-decoration:line-through}
+.gmx-tier__badge{position:absolute;top:-9px;right:12px;padding:2px 8px;border-radius:999px;background:#6b2f24;color:#fff;font-size:11px;font-weight:800;letter-spacing:.2px}
+.gmx-bundle__hint{margin:2px 0 0;font-size:12px;color:#7a6a62}
+/* 源页 Buy 1 卡：标题 → 灰字 Choose your model → #1 + 下拉框（占满整卡宽度） */
+.gmx-tier--model{flex-wrap:wrap}
+.gmx-tier__extra{flex:0 0 100%;display:flex;align-items:center;gap:10px;margin-top:10px}
+.gmx-buy1-num{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:46px;padding:0 12px;border-radius:8px;background:#6b2f24;color:#fff;font-weight:800;font-size:16px}
+.gmx-model-select{flex:1 1 auto;min-width:0;height:46px;border:1px solid #d8c9c0;border-radius:10px;background:#fff;color:#2b2b2b;font-size:15px;font-weight:600;padding:0 36px 0 14px;appearance:auto;-webkit-appearance:auto}
+@media screen and (max-width:749px){
+  .gmx-tier{padding:14px}
+  .gmx-model-select{height:48px;font-size:16px}
+  .gmx-buy1-num{height:48px;min-width:48px}
+}
+</style>
+<div class="gmx-bundle" data-product="{{ product.handle }}">
+  <div class="gmx-bundle__t">Bundle &amp; Save More</div>
+  <label class="gmx-tier gmx-tier--on gmx-tier--model" data-qty="1"><input type="radio" name="gmx-tier" value="1" checked><span class="gmx-tier__dot"></span><span class="gmx-tier__l">Buy 1<span class="gmx-tier__sub">Choose your model</span></span><span class="gmx-tier__r">&euro;29,99</span><span class="gmx-tier__extra"><span class="gmx-buy1-num">#1</span><select class="gmx-model-select" aria-label="Choose your model">{% for v in product.variants %}<option value="{{ v.title | escape }}"{% if v.id == product.selected_or_first_available_variant.id %} selected{% endif %}>{{ v.title }}</option>{% endfor %}</select></span></label>
+  <label class="gmx-tier" data-qty="2"><input type="radio" name="gmx-tier" value="2"><span class="gmx-tier__dot"></span><span class="gmx-tier__l">Buy 2<span class="gmx-tier__sub">30% OFF &middot; Save &euro;17,99</span></span><span class="gmx-tier__r">&euro;41,99<span class="gmx-tier__was">&euro;59,98</span></span></label>
+  <label class="gmx-tier" data-qty="3"><input type="radio" name="gmx-tier" value="3"><span class="gmx-tier__badge">Best value</span><span class="gmx-tier__dot"></span><span class="gmx-tier__l">Buy 3<span class="gmx-tier__sub">40% OFF &middot; Save &euro;35,99</span></span><span class="gmx-tier__r">&euro;53,98<span class="gmx-tier__was">&euro;89,97</span></span></label>
+  <p class="gmx-bundle__hint">Pick your model above &mdash; the 30% / 40% bundle discount is applied automatically at checkout.</p>
+</div>
+<script>
+(function(){
+  var root = document.querySelector('.gmx-bundle');
+  if (!root || root.dataset.ready) return;
+  root.dataset.ready = '1';
+  var tiers = root.querySelectorAll('.gmx-tier');
+  var sel = root.querySelector('.gmx-model-select');
+  var selWrap = sel ? sel.closest('.gmx-tier__extra') : null;
+  var extNode = selWrap ? selWrap.parentNode : null;
+  function qtyInput(){
+    return document.querySelector('form[action*="/cart/add"] input[name="quantity"]') || document.querySelector('.hdt-quantity input[name="quantity"]') || document.querySelector('input[name="quantity"]');
+  }
+  function apply(n){
+    var q = qtyInput();
+    if (!q) return;
+    q.value = n;
+    q.dispatchEvent(new Event('input', { bubbles: true }));
+    q.dispatchEvent(new Event('change', { bubbles: true }));
+  }
+  function pickerButtons(){
+    var list = document.querySelector('hdt-variant-picker hdt-richlist');
+    return list ? list.querySelectorAll('button[role=option]') : document.querySelectorAll('.hdt-product-form__input.is-style-color button[role=option]');
+  }
+  function clickModel(name){
+    var btns = pickerButtons();
+    for (var i = 0; i < btns.length; i++) {
+      if ((btns[i].textContent || '').trim() === name) {
+        if (btns[i].getAttribute('aria-selected') !== 'true') btns[i].click();
+        return true;
+      }
+    }
+    return false;
+  }
+  function syncSelect(){
+    if (!sel) return;
+    var btns = pickerButtons();
+    for (var i = 0; i < btns.length; i++) {
+      if (btns[i].getAttribute('aria-selected') === 'true') { sel.value = (btns[i].textContent || '').trim(); return; }
+    }
+  }
+  tiers.forEach(function(t){
+    t.addEventListener('click', function(e){
+      if (e.target && (e.target.tagName === 'SELECT' || e.target.tagName === 'OPTION')) return;
+      tiers.forEach(function(x){ x.classList.remove('gmx-tier--on'); });
+      t.classList.add('gmx-tier--on');
+      t.querySelector('input').checked = true;
+      apply(t.dataset.qty);
+    });
+  });
+  if (sel){
+    if (sel.value) clickModel(sel.value);
+    sel.addEventListener('change', function(){
+      var v = sel.value;
+      clickModel(v);
+      var m = document.querySelector('[data-oil-model]');
+      if (m) m.textContent = v;
+    });
+    // 主题选择器（隐藏）被其它逻辑改动时，反向下拉框
+    document.addEventListener('click', function(e){
+      var t = e.target && e.target.closest ? e.target.closest('button[role=option]') : null;
+      if (t) setTimeout(syncSelect, 60);
+    }, true);
+    setTimeout(syncSelect, 400);
+  }
+  // 移动端：Buy 1 卡内的下拉行不参与「整卡点击」时的数量切换
+  if (extNode) extNode.addEventListener('click', function(e){ e.stopPropagation(); });
+})();
+</script>

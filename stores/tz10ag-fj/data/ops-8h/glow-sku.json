@@ -1,0 +1,13 @@
+{
+  "before": [
+    "2.1m-400leds sku=null",
+    "1.8m-400leds sku=null",
+    "1.5m-400leds sku=null"
+  ],
+  "errors": [],
+  "after": [
+    "2.1m-400leds | GLX-GLOW-2100 | 45.00 / 90.00 | qty 1000",
+    "1.8m-400leds | GLX-GLOW-1800 | 29.99 / 59.98 | qty 1000",
+    "1.5m-400leds | GLX-GLOW-1500 | 29.99 / 59.98 | qty 1000"
+  ]
+}

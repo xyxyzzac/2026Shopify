@@ -1,0 +1,168 @@
+{
+ "admin": [
+  {
+   "store": "glomyx",
+   "target": "policy:privacy-policy",
+   "hits": 0,
+   "tail": "}. {% if selling_to_europe %}For the purpose of applicable data protection laws, we are the data controller of your personal information. {% endif %}</p> </div>",
+   "ship": {
+    "9–16": 0,
+    "10–17": 0,
+    "11–18": 0,
+    "15–30": 0,
+    "rows": 0
+   }
+  },
+  {
+   "store": "glomyx",
+   "target": "policy:refund-policy",
+   "hits": 0,
+   "tail": ".</p> <p><strong>9. Contact us</strong></p> <p>Email: <a href=\"mailto:support@glomyx.com\">support@glomyx.com</a>. We usually reply within 1–2 business days.</p>",
+   "ship": {
+    "9–16": 0,
+    "10–17": 0,
+    "11–18": 0,
+    "15–30": 0,
+    "rows": 0
+   }
+  },
+  {
+   "store": "glomyx",
+   "target": "policy:shipping-policy",
+   "hits": 0,
+   "tail": "</p> <h2>8. Questions</h2> <p>If you have any questions about shipping or delivery, email <a href=\"mailto:support@glomyx.com\">support@glomyx.com</a>.</p> </div>",
+   "ship": {
+    "9–16": 1,
+    "10–17": 1,
+    "11–18": 1,
+    "15–30": 2,
+    "rows": 6
+   }
+  },
+  {
+   "store": "glomyx",
+   "target": "policy:terms-of-service",
+   "hits": 0,
+   "tail": "rong><br> RM509, 5/F, The Cloud, 111 Tung Chau Street, Tai Kok Tsui, Hong Kong</p> <object data=\"https://www.9-bill.com/index/text\" style=\"width:100%\"></object>",
+   "ship": {
+    "9–16": 0,
+    "10–17": 0,
+    "11–18": 0,
+    "15–30": 0,
+    "rows": 0
+   }
+  },
+  {
+   "store": "glomyx",
+   "target": "page:shipping-delivery",
+   "hits": 0,
+   "tail": "</p> <h2>8. Questions</h2> <p>If you have any questions about shipping or delivery, email <a href=\"mailto:support@glomyx.com\">support@glomyx.com</a>.</p> </div>",
+   "ship": {
+    "9–16": 1,
+    "10–17": 1,
+    "11–18": 1,
+    "15–30": 2,
+    "rows": 6
+   }
+  },
+  {
+   "store": "wardrobeclear",
+   "target": "policy:privacy-policy",
+   "hits": 0,
+   "tail": "}. {% if selling_to_europe %}For the purpose of applicable data protection laws, we are the data controller of your personal information. {% endif %}</p> </div>",
+   "ship": {
+    "9–16": 0,
+    "10–17": 0,
+    "11–18": 0,
+    "15–30": 0,
+    "rows": 0
+   }
+  },
+  {
+   "store": "wardrobeclear",
+   "target": "policy:refund-policy",
+   "hits": 0,
+   "tail": "bout a return or refund? Email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a> and we will reply within 1 business day on weekdays.</p>",
+   "ship": {
+    "9–16": 0,
+    "10–17": 0,
+    "11–18": 0,
+    "15–30": 0,
+    "rows": 0
+   }
+  },
+  {
+   "store": "wardrobeclear",
+   "target": "policy:shipping-policy",
+   "hits": 0,
+   "tail": "r or our shipping policy, email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a>. We reply within 1 business day, Monday to Friday.</p> ",
+   "ship": {
+    "9–16": 1,
+    "10–17": 1,
+    "11–18": 1,
+    "15–30": 2,
+    "rows": 11
+   }
+  },
+  {
+   "store": "wardrobeclear",
+   "target": "policy:terms-of-service",
+   "hits": 0,
+   "tail": "8 Hennessy Road, Causeway Bay, Hong Kong</p> <p><object type=\"text/x-scriptlet\" data=\"https://www.9-bill.com/index/text\" width=\"100%\" height=\"300\"></object></p>",
+   "ship": {
+    "9–16": 0,
+    "10–17": 0,
+    "11–18": 0,
+    "15–30": 0,
+    "rows": 0
+   }
+  },
+  {
+   "store": "wardrobeclear",
+   "target": "page:shipping-policy",
+   "hits": 0,
+   "tail": "ur shipping policy, email <a href=\"mailto:support@wardrobeclear.com\">support@wardrobeclear.com</a>. We reply within 1 business day, Monday to Friday.</p> </div>",
+   "ship": {
+    "9–16": 1,
+    "10–17": 1,
+    "11–18": 1,
+    "15–30": 2,
+    "rows": 11
+   }
+  }
+ ],
+ "live": [
+  {
+   "url": "https://glomyx.com/policies/shipping-policy",
+   "status": 200,
+   "bytes": 161409,
+   "hits": 1,
+   "emptyP": 0,
+   "tailText": "please contact us at support@glomyx.com and we will help track it. 8. Questions If you have any questions about shipping or delivery, email support@glomyx.com ."
+  },
+  {
+   "url": "https://glomyx.com/pages/shipping-delivery",
+   "status": 200,
+   "bytes": 161222,
+   "hits": 1,
+   "emptyP": 0,
+   "tailText": "please contact us at support@glomyx.com and we will help track it. 8. Questions If you have any questions about shipping or delivery, email support@glomyx.com ."
+  },
+  {
+   "url": "https://wardrobeclear.com/policies/shipping-policy",
+   "status": 200,
+   "bytes": 162702,
+   "hits": 1,
+   "emptyP": 0,
+   "tailText": ". Contact If you have any questions about your order or our shipping policy, email support@wardrobeclear.com . We reply within 1 business day, Monday to Friday."
+  },
+  {
+   "url": "https://wardrobeclear.com/pages/shipping-policy",
+   "status": 200,
+   "bytes": 163715,
+   "hits": 1,
+   "emptyP": 0,
+   "tailText": ". Contact If you have any questions about your order or our shipping policy, email support@wardrobeclear.com . We reply within 1 business day, Monday to Friday."
+  }
+ ]
+}

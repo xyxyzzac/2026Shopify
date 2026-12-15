@@ -1,0 +1,87 @@
+{
+ "brightmas": {
+  "title": "Glomyx™ Smart Balcony Lights",
+  "handle": "brightmas-smart-balcony-lights",
+  "suffix": "1to1",
+  "htmlLen": 16841,
+  "textLen": 12599,
+  "options": [
+   {
+    "name": "size",
+    "values": [
+     "1x1m (3'3\"x3'3\")",
+     "2x2m (6'7\"x6'7\")",
+     "3x3m (9'10\"x9'10\")"
+    ]
+   }
+  ],
+  "hasWorldwide": true,
+  "has3bd": true,
+  "has9_13": true,
+  "oldResidual": [],
+  "variants": [
+   {
+    "t": "1x1m (3'3\"x3'3\")",
+    "sku": "BOE100153-AB",
+    "p": "29.99",
+    "c": "159.99",
+    "q": 1000,
+    "pol": "CONTINUE",
+    "avail": true
+   },
+   {
+    "t": "2x2m (6'7\"x6'7\")",
+    "sku": "BOE100153-AC",
+    "p": "34.99",
+    "c": null,
+    "q": 1000,
+    "pol": "CONTINUE",
+    "avail": true
+   },
+   {
+    "t": "3x3m (9'10\"x9'10\")",
+    "sku": "BOE100153-AC-1",
+    "p": "39.99",
+    "c": null,
+    "q": 1000,
+    "pol": "CONTINUE",
+    "avail": true
+   }
+  ]
+ },
+ "camera": {
+  "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+  "suffix": "1to1",
+  "htmlLen": 1649,
+  "hasShipReturns": false,
+  "variants": [
+   {
+    "t": "Black",
+    "sku": "GLX-CAM-BK",
+    "p": "36.90",
+    "c": "142.00",
+    "q": 1000,
+    "pol": "CONTINUE",
+    "avail": true
+   },
+   {
+    "t": "Pink",
+    "sku": "GLX-CAM-PK",
+    "p": "36.90",
+    "c": "139.90",
+    "q": 1000,
+    "pol": "CONTINUE",
+    "avail": true
+   },
+   {
+    "t": "White",
+    "sku": "GLX-CAM-WH",
+    "p": "36.90",
+    "c": "139.90",
+    "q": 1000,
+    "pol": "CONTINUE",
+    "avail": true
+   }
+  ]
+ }
+}

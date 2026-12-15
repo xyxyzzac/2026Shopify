@@ -1,0 +1,17 @@
+{
+  "reviewsDesktop": null,
+  "mobile": null,
+  "collection": {
+    "text": "Your connection needs to be verified before you can proceed",
+    "tag": "H1",
+    "font": "20px",
+    "weight": "400"
+  },
+  "cart": {
+    "variantUsed": true,
+    "cards": 0,
+    "heading": null,
+    "hscroll": false,
+    "items": 0
+  }
+}
