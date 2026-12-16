@@ -1,0 +1,490 @@
+{
+  "fetchedAt": "2026-12-15T20:25:57.352Z",
+  "total_orders": 112,
+  "targets": [
+    {
+      "name": "wardrobeclear1100",
+      "created_at": "2026-12-06T05:05:24+08:00",
+      "processed_at": "2026-12-06T05:05:23+08:00",
+      "cancelled_at": null,
+      "financial_status": "paid",
+      "fulfillment_status": "fulfilled",
+      "total_price": "26.98",
+      "currency": "USD",
+      "email": "ale_o_a@yahoo.com",
+      "customer_name": "alejandra Rizo",
+      "items": [
+        {
+          "title": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+          "variant": "Black + Concealed Blue + Coffee + Dark Gray / M",
+          "sku": null,
+          "qty": 1,
+          "price": "19.99",
+          "fulfillment_status": "fulfilled"
+        }
+      ],
+      "fulfillments": [
+        {
+          "id": 7407946006761,
+          "created_at": "2026-12-07T01:28:34+08:00",
+          "status": "success",
+          "updated_at": "2026-12-07T01:28:34+08:00",
+          "tracking_company": "4PX",
+          "tracking_number": "SSJ2382923176YQ",
+          "tracking_numbers": [
+            "SSJ2382923176YQ"
+          ],
+          "tracking_url": "https://t.17track.net/#nums=SSJ2382923176YQ",
+          "shipment_status": null,
+          "location_id": 96449298665,
+          "line_items": [
+            {
+              "title": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+              "qty": 1,
+              "sku": null
+            }
+          ]
+        }
+      ],
+      "refunds": [],
+      "shipping_lines": [
+        {
+          "title": "Express",
+          "price": "6.99",
+          "code": "Express"
+        }
+      ],
+      "tags": ""
+    },
+    {
+      "name": "wardrobeclear1091",
+      "created_at": "2026-12-04T04:51:08+08:00",
+      "processed_at": "2026-12-04T04:51:07+08:00",
+      "cancelled_at": null,
+      "financial_status": "paid",
+      "fulfillment_status": "fulfilled",
+      "total_price": "59.97",
+      "currency": "USD",
+      "email": "cindyparkd@yahoo.com",
+      "customer_name": "Cindy Parks",
+      "items": [
+        {
+          "title": "Men's Cotton Blend Hoodie Long Sleeve Regular Fit",
+          "variant": "Black+Light Gray+Dark blue / XL",
+          "sku": null,
+          "qty": 1,
+          "price": "19.99",
+          "fulfillment_status": "fulfilled"
+        },
+        {
+          "title": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+          "variant": "Light gray + light gray + black + black / M",
+          "sku": null,
+          "qty": 1,
+          "price": "19.99",
+          "fulfillment_status": "fulfilled"
+        },
+        {
+          "title": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+          "variant": "Dark gray + navy blue + light gray + black / L",
+          "sku": null,
+          "qty": 1,
+          "price": "19.99",
+          "fulfillment_status": "fulfilled"
+        }
+      ],
+      "fulfillments": [
+        {
+          "id": 7407945580777,
+          "created_at": "2026-12-07T01:28:22+08:00",
+          "status": "success",
+          "updated_at": "2026-12-07T01:28:22+08:00",
+          "tracking_company": "4PX",
+          "tracking_number": "SSJ2382951147YQ",
+          "tracking_numbers": [
+            "SSJ2382951147YQ"
+          ],
+          "tracking_url": "https://t.17track.net/#nums=SSJ2382951147YQ",
+          "shipment_status": null,
+          "location_id": 96449298665,
+          "line_items": [
+            {
+              "title": "Men's Cotton Blend Hoodie Long Sleeve Regular Fit",
+              "qty": 1,
+              "sku": null
+            },
+            {
+              "title": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+              "qty": 1,
+              "sku": null
+            },
+            {
+              "title": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+              "qty": 1,
+              "sku": null
+            }
+          ]
+        }
+      ],
+      "refunds": [],
+      "shipping_lines": [
+        {
+          "title": "Express",
+          "price": "0.00",
+          "code": "Express"
+        }
+      ],
+      "tags": ""
+    },
+    {
+      "name": "wardrobeclear1089",
+      "created_at": "2026-12-03T22:09:23+08:00",
+      "processed_at": "2026-12-03T22:09:21+08:00",
+      "cancelled_at": null,
+      "financial_status": "paid",
+      "fulfillment_status": "fulfilled",
+      "total_price": "39.98",
+      "currency": "USD",
+      "email": "hans.canpbell@icloud.com",
+      "customer_name": "Hans Campbell",
+      "items": [
+        {
+          "title": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+          "variant": "Rose red + navy blue + light gray + black / S",
+          "sku": null,
+          "qty": 2,
+          "price": "19.99",
+          "fulfillment_status": "fulfilled"
+        }
+      ],
+      "fulfillments": [
+        {
+          "id": 7407945482473,
+          "created_at": "2026-12-07T01:28:19+08:00",
+          "status": "success",
+          "updated_at": "2026-12-07T01:28:19+08:00",
+          "tracking_company": "4PX",
+          "tracking_number": "SSJ2382904906YQ",
+          "tracking_numbers": [
+            "SSJ2382904906YQ"
+          ],
+          "tracking_url": "https://t.17track.net/#nums=SSJ2382904906YQ",
+          "shipment_status": null,
+          "location_id": 96449298665,
+          "line_items": [
+            {
+              "title": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+              "qty": 2,
+              "sku": null
+            }
+          ]
+        }
+      ],
+      "refunds": [],
+      "shipping_lines": [
+        {
+          "title": "Express",
+          "price": "0.00",
+          "code": "Express"
+        }
+      ],
+      "tags": ""
+    },
+    {
+      "name": "wardrobeclear1058",
+      "created_at": "2026-11-30T12:00:03+08:00",
+      "processed_at": "2026-11-30T12:00:01+08:00",
+      "cancelled_at": null,
+      "financial_status": "paid",
+      "fulfillment_status": "fulfilled",
+      "total_price": "39.98",
+      "currency": "USD",
+      "email": "jinezarmijo@yahoo.com",
+      "customer_name": "Jinez Armijo",
+      "items": [
+        {
+          "title": "Men's Solid Pocket Lightweight Breathable Casual Workout Shorts",
+          "variant": "Black+light blue+dark gray+rose red / S",
+          "sku": "sku2196492761924",
+          "qty": 1,
+          "price": "19.99",
+          "fulfillment_status": "fulfilled"
+        },
+        {
+          "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+          "variant": "Dark gray + Apricot color + Concealed blue + Light gray / S",
+          "sku": null,
+          "qty": 1,
+          "price": "19.99",
+          "fulfillment_status": "fulfilled"
+        }
+      ],
+      "fulfillments": [
+        {
+          "id": 7395126935785,
+          "created_at": "2026-12-02T03:16:31+08:00",
+          "status": "success",
+          "updated_at": "2026-12-02T03:16:31+08:00",
+          "tracking_company": "4PX",
+          "tracking_number": "SYD8382941771YQ",
+          "tracking_numbers": [
+            "SYD8382941771YQ"
+          ],
+          "tracking_url": "https://t.17track.net/#nums=SYD8382941771YQ",
+          "shipment_status": null,
+          "location_id": 96449298665,
+          "line_items": [
+            {
+              "title": "Men's Solid Pocket Lightweight Breathable Casual Workout Shorts",
+              "qty": 1,
+              "sku": "sku2196492761924"
+            },
+            {
+              "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+              "qty": 1,
+              "sku": null
+            }
+          ]
+        }
+      ],
+      "refunds": [],
+      "shipping_lines": [
+        {
+          "title": "Express",
+          "price": "0.00",
+          "code": "Express"
+        }
+      ],
+      "tags": ""
+    },
+    {
+      "name": "wardrobeclear1046",
+      "created_at": "2026-11-29T22:14:26+08:00",
+      "processed_at": "2026-11-29T22:14:25+08:00",
+      "cancelled_at": null,
+      "financial_status": "paid",
+      "fulfillment_status": "fulfilled",
+      "total_price": "26.89",
+      "currency": "USD",
+      "email": "normaguerraguate@hotmail.com",
+      "customer_name": "Norma Guerra",
+      "items": [
+        {
+          "title": "Faja Shapewear Bodysuit for Women",
+          "variant": "Black+Nude+Coffee / L",
+          "sku": null,
+          "qty": 1,
+          "price": "19.90",
+          "fulfillment_status": "fulfilled"
+        }
+      ],
+      "fulfillments": [
+        {
+          "id": 7388270493929,
+          "created_at": "2026-11-30T11:07:36+08:00",
+          "status": "success",
+          "updated_at": "2026-11-30T11:07:36+08:00",
+          "tracking_company": "4PX",
+          "tracking_number": "SYD8382755254YQ",
+          "tracking_numbers": [
+            "SYD8382755254YQ"
+          ],
+          "tracking_url": "https://t.17track.net/#nums=SYD8382755254YQ",
+          "shipment_status": null,
+          "location_id": 96449298665,
+          "line_items": [
+            {
+              "title": "Faja Shapewear Bodysuit for Women",
+              "qty": 1,
+              "sku": null
+            }
+          ]
+        }
+      ],
+      "refunds": [],
+      "shipping_lines": [
+        {
+          "title": "Express",
+          "price": "6.99",
+          "code": "Express"
+        }
+      ],
+      "tags": ""
+    },
+    {
+      "name": "wardrobeclear1093",
+      "created_at": "2026-12-04T08:48:12+08:00",
+      "processed_at": "2026-12-04T08:48:11+08:00",
+      "cancelled_at": null,
+      "financial_status": "paid",
+      "fulfillment_status": "fulfilled",
+      "total_price": "26.98",
+      "currency": "USD",
+      "email": "aidenezeir618@gmail.com",
+      "customer_name": "Aiden E",
+      "items": [
+        {
+          "title": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+          "variant": "Light gray + black + black + dark gray / XXS",
+          "sku": null,
+          "qty": 1,
+          "price": "19.99",
+          "fulfillment_status": "fulfilled"
+        }
+      ],
+      "fulfillments": [
+        {
+          "id": 7407945679081,
+          "created_at": "2026-12-07T01:28:25+08:00",
+          "status": "success",
+          "updated_at": "2026-12-07T01:28:25+08:00",
+          "tracking_company": "4PX",
+          "tracking_number": "SSJ2382856034YQ",
+          "tracking_numbers": [
+            "SSJ2382856034YQ"
+          ],
+          "tracking_url": "https://t.17track.net/#nums=SSJ2382856034YQ",
+          "shipment_status": null,
+          "location_id": 96449298665,
+          "line_items": [
+            {
+              "title": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+              "qty": 1,
+              "sku": null
+            }
+          ]
+        }
+      ],
+      "refunds": [],
+      "shipping_lines": [
+        {
+          "title": "Express",
+          "price": "6.99",
+          "code": "Express"
+        }
+      ],
+      "tags": ""
+    },
+    {
+      "name": "wardrobeclear1088",
+      "created_at": "2026-12-03T19:13:38+08:00",
+      "processed_at": "2026-12-03T19:13:37+08:00",
+      "cancelled_at": null,
+      "financial_status": "paid",
+      "fulfillment_status": "fulfilled",
+      "total_price": "39.98",
+      "currency": "USD",
+      "email": "kfeliciano16@icloud.com",
+      "customer_name": "Kaiden Feliciano",
+      "items": [
+        {
+          "title": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+          "variant": "Black + Concealed Blue + Coffee + Dark Gray / M",
+          "sku": null,
+          "qty": 1,
+          "price": "19.99",
+          "fulfillment_status": "fulfilled"
+        },
+        {
+          "title": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+          "variant": "White + Rose Pink + Light Gray + Black / M",
+          "sku": null,
+          "qty": 1,
+          "price": "19.99",
+          "fulfillment_status": "fulfilled"
+        }
+      ],
+      "fulfillments": [
+        {
+          "id": 7407945449705,
+          "created_at": "2026-12-07T01:28:17+08:00",
+          "status": "success",
+          "updated_at": "2026-12-07T01:28:17+08:00",
+          "tracking_company": "4PX",
+          "tracking_number": "SSJ2382965965YQ",
+          "tracking_numbers": [
+            "SSJ2382965965YQ"
+          ],
+          "tracking_url": "https://t.17track.net/#nums=SSJ2382965965YQ",
+          "shipment_status": null,
+          "location_id": 96449298665,
+          "line_items": [
+            {
+              "title": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+              "qty": 1,
+              "sku": null
+            },
+            {
+              "title": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+              "qty": 1,
+              "sku": null
+            }
+          ]
+        }
+      ],
+      "refunds": [],
+      "shipping_lines": [
+        {
+          "title": "Express",
+          "price": "0.00",
+          "code": "Express"
+        }
+      ],
+      "tags": ""
+    },
+    {
+      "name": "#1008",
+      "created_at": "2026-11-24T23:25:57+08:00",
+      "processed_at": "2026-11-24T23:25:56+08:00",
+      "cancelled_at": null,
+      "financial_status": "paid",
+      "fulfillment_status": "fulfilled",
+      "total_price": "26.98",
+      "currency": "USD",
+      "email": "aiden.egeli@gmail.com",
+      "customer_name": "Aiden Egeli",
+      "items": [
+        {
+          "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+          "variant": "Light gray + light gray + black + black / L",
+          "sku": null,
+          "qty": 1,
+          "price": "19.99",
+          "fulfillment_status": "fulfilled"
+        }
+      ],
+      "fulfillments": [
+        {
+          "id": 7378931974377,
+          "created_at": "2026-11-26T11:32:45+08:00",
+          "status": "success",
+          "updated_at": "2026-11-26T11:32:45+08:00",
+          "tracking_company": "4PX",
+          "tracking_number": "SYD8382683989YQ",
+          "tracking_numbers": [
+            "SYD8382683989YQ"
+          ],
+          "tracking_url": "https://t.17track.net/#nums=SYD8382683989YQ",
+          "shipment_status": null,
+          "location_id": 96449298665,
+          "line_items": [
+            {
+              "title": "(4-Pack)Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+              "qty": 1,
+              "sku": null
+            }
+          ]
+        }
+      ],
+      "refunds": [],
+      "shipping_lines": [
+        {
+          "title": "Express",
+          "price": "6.99",
+          "code": "Express"
+        }
+      ],
+      "tags": ""
+    }
+  ]
+}
