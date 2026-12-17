@@ -4,10 +4,10 @@
 
 | 文件 | 证明什么 |
 |---|---|
-| 01-customer-events-list-tiktok-installed.png | 设置 → 客户事件 列表里已有 **TikTok** 像素，状态 **服务器 + 网页**，已优化 |
-| 02-customer-events-tiktok-row.png | 同上，TikTok 行 |
-| 03-tiktok-pixel-detail-server-web-optimized.png | 点进 TikTok 像素详情：**服务器 / Web 两个绿灯 + 「已优化」+ 「访问已开启：已检测到引荐流量和…」** |
-| 04-tiktok-app-installed.png | 后台「TikTok」App 已安装（TikTok Ads Ready，需关联 TikTok 用户账号才能投放） |
+| 01-customer-events-list-tiktok-installed.jpg | 设置 → 客户事件 列表里已有 **TikTok** 像素，状态 **服务器 + 网页**，已优化 |
+| 02-customer-events-tiktok-row.jpg | 同上，TikTok 行 |
+| 03-tiktok-pixel-detail-server-web-optimized.jpg | 点进 TikTok 像素详情：**服务器 / Web 两个绿灯 + 「已优化」+ 「访问已开启：已检测到引荐流量和…」** |
+| 04-tiktok-app-installed.jpg | 后台「TikTok」App 已安装（TikTok Ads Ready，需关联 TikTok 用户账号才能投放） |
 
 ## 结论
 - **TikTok 像素已由官方 App 安装并运行中（Web + 服务器/Events API）**，页面 HTML 里搜不到是正常现象（App 像素由 web-pixels-manager 运行时注入）。

@@ -71,7 +71,7 @@ price: "€29,99 €99,00"
 
 **截图**
 
-- 改后 bundle：`stores/tz10ag-fj/data/店铺/gmx-blank-2026-12-02/bundle-after-firstpaint-1440.png`（638×384）、`...-390.png`（358×494）
+- 改后 bundle：`stores/tz10ag-fj/data/店铺/gmx-blank-2026-12-02/bundle-after-firstpaint-1440.jpg`（638×384）、`...-390.png`（358×494）
 - 改后首屏：`page-after-firstpaint-1440-p1.png`（1440×1500）、`page-after-firstpaint-390-p1.png`（390×1500）
 - 改前同位置：`brightmas-smart-balc-before-1440-00000..13500.png`
 
@@ -159,8 +159,8 @@ SAME size=false checksum=false value=true
 
 ### 8.5 截图与数据
 
-- 改前：`stores/tz10ag-fj/data/店铺/gmx-blank-2026-12-02/final-before-1440-p1..p4.png`（1440×3000/3000/3000/2634）
-- 改后（线上）：`final-live-1440-p1..p4.png`（1440×3000/3000/3000/2634）、`final-live-390-p1..p5.png`（390×3000 ×4 + 797）
+- 改前：`stores/tz10ag-fj/data/店铺/gmx-blank-2026-12-02/final-before-1440-p1..p4.jpg`（1440×3000/3000/3000/2634）
+- 改后（线上）：`final-live-1440-p1..p4.jpg`（1440×3000/3000/3000/2634）、`final-live-390-p1..p5.jpg`（390×3000 ×4 + 797）
 - 数据：`final-geometry.json`、`live-final-geometry.json`、`gaps-live.json`、`gaps-preview.json`、`main.after-spacing.json`、`copy.after-spacing.json`、`final-copy.json`
 - 脚本：`.tools/_gm-final.cjs`、`.tools/_gm-final2.cjs`、`.tools/_gm-final3.cjs`、`.tools/_gm-media-size.cjs`、`.tools/_gm-gap-after.cjs`、`.tools/_gm-live-final.cjs`、`.tools/_gm-body-diff.cjs`、`.tools/_gm-pdp-structure.cjs`、`.tools/_gm-sec-css.cjs`
 
@@ -197,7 +197,7 @@ SAME size=false checksum=false value=true
 | 页面高度 | 13,534 | 13,474 | **13,368** |
 
 - 写入回读（REST 各自下载）：round2 `size=52688 / checksum=5de404406a6a9a321b1306d414505699 / updated_at=2026-12-01T12:02:28-08:00`；round3 `size=52685 / checksum=0e0f7b31b0edde9a29ce7820e6926e52 / updated_at=2026-12-01T12:03:41-08:00`。MAIN 其它文件未动，未整本发布。
-- 改后截图：`stores/tz10ag-fj/data/店铺/gmx-blank-2026-12-02/brightmas-smart-balc-round3-after-1440-00000.png` ~ `-12000.png`（8 段，1440×1500×7 + 1440×1368）。
+- 改后截图：`stores/tz10ag-fj/data/店铺/gmx-blank-2026-12-02/brightmas-smart-balc-round3-after-1440-00000.jpg` ~ `-12000.png`（8 段，1440×1500×7 + 1440×1368）。
 - 剩下的最大白条：98px（y=7,534，`p.kb-p` → 下一节 `p.kb-eye`）。比 96 目标高 2px，**没有动**——它不在 CEO 圈出的两条里，再收就要改无关于空白的段落边距，等指令。
 
 ### 9.3 预览 91 与线上 135 那 44px 差：查到了
@@ -259,7 +259,7 @@ SAME size=false checksum=false value=true
 | 两栏底差 | 55 | **249** |
 
 - 三值回读（REST）：`size 52,685 → 52,688`、`checksum 0e0f7b31b0edde9a29ce7820e6926e52 → baf4fb187527c9f3b1186acab87e154f`、`updated_at 2026-12-01T12:09:34-08:00`。
-- 截图：`stores/tz10ag-fj/data/店铺/gmx-blank-2026-12-02/revert11-1440-p1.png`（1,049,786 字节）。
+- 截图：`stores/tz10ag-fj/data/店铺/gmx-blank-2026-12-02/revert11-1440-p1.jpg`（1,049,786 字节）。
 - 说明：底差变大是必然的——1:1 主图比 2:3 矮 329px，左栏自然更短；这是「页面干净优先」的代价，底下要不要补内容由 CEO/董事长定。
 
 ### 10.2 对照表「Custom Designs」那格：真因是数据坏了，不是字体缺字形
@@ -346,7 +346,7 @@ SAME size=false checksum=false value=true
 | 右栏 `.hdt-product-info__list .gmx-trust` | **0 个**（已删干净） |
 
 预览链接：https://glomyx.com/products/brightmas-smart-balcony-lights?preview_theme_id=189225238616&variant=68123671887960
-截图：`stores/tz10ag-fj/data/店铺/gmx-blank-2026-12-02/copy-trustmove-1440-p1.png`（1440×1500，已去 cookie 层与 sticky 加购条）
+截图：`stores/tz10ag-fj/data/店铺/gmx-blank-2026-12-02/copy-trustmove-1440-p1.jpg`（1440×1500，已去 cookie 层与 sticky 加购条）
 
 ### 11.3 未解决 / 待定
 

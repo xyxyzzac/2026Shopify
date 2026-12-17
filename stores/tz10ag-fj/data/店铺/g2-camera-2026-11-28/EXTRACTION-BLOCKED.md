@@ -24,7 +24,7 @@
 ## 4. 第三方渲染服务也拿不到
 
 - `r.jina.ai`（默认 / `X-Wait-For-Selector:.plugin-product-comment` / `X-Target-Selector:.plugin-product-comment` 三种）：返回 311–16,222 字符，评价条目 **0 条**（`Reviews`/`Rating`/`Verified` 命中 0）；`sel-comment` 那次只回 311 字符 —— 容器存在但内容为空。
-- `thum.io` 整页截图：拿到的是 **Cloudflare「Performing security verification」页面**（`src-fullpage-1440.png`，1440×1065）。
+- `thum.io` 整页截图：拿到的是 **Cloudflare「Performing security verification」页面**（`src-fullpage-1440.jpg`，1440×1065）。
 - `microlink`：`Your daily rate limit has been reached`。
 
 ## 5. 本机 Chrome 的 CDP：渲染进程 IPC 被沙箱挡死
@@ -57,4 +57,4 @@
 | `jina-wait-plugin.txt` | jina 渲染全文（16,222 字符，无评价） |
 | `jina-sel-comment.txt` | jina 只取容器（311 字符，空） |
 | `api-list-a.txt` | API 直连 403 Cloudflare 挑战页 |
-| `src-fullpage-1440.png` | thum.io 截图（403 → CF 验证页） |
+| `src-fullpage-1440.jpg` | thum.io 截图（403 → CF 验证页） |

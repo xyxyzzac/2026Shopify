@@ -513,7 +513,7 @@ C:\Users\zachary.liu\Desktop\6\2026shopify\
 |---|---|
 | `collectionUpdate` | All Products 排序 `MOST_RELEVANT` → **`MANUAL`** |
 | `collectionReorderProducts` | 截图 8 个商品移到位置 0–7，按截图顺序 |
-| 新 logo 生成 | `data\店铺\fix\logo_new.png`（Georgia Bold 词标，深棕 #4A2B25，896×136） |
+| 新 logo 生成 | `data\店铺\fix\logo_new.jpg`（Georgia Bold 词标，深棕 #4A2B25，896×136） |
 | 上传 Files | `stagedUploadsCreate` → curl POST → `fileCreate` → `wardrobeclear-logo.png` |
 | 主题设置 | `logo` = 新图，`logo_width` 194→234，`logo_width_mb` 137→150（schema 上限 150、步长 2） |
 | **`theme publish`** | `fix-2026-11-08` → **MAIN（live）**；原 `11/6` 变 UNPUBLISHED，可随时回滚 |

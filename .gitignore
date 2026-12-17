@@ -99,3 +99,23 @@ stores/wardrobeclear/报告/售后/2026-12-15-0600.md
 stores/wardrobeclear/报告/售后/2026-12-15-值班-0600.md
 stores/wardrobeclear/报告/售后/2026-12-15-1200.md
 stores/wardrobeclear/报告/售后/2026-12-15-值班-1200.md
+
+# ---- 2026-12-17：仓库瘦身（1.5GB → 见 docs/2026-12-17-仓库瘦身.md）----
+# 自动化浏览器的用户配置目录（缓存、登录数据）
+**/_chromeprofile/
+**/_edgeprofile/
+# Python 安装包 / 下载缓存 / 字节码
+.tmp-pip/
+*.whl
+__pycache__/
+*.pyc
+# data/ 下的截图与录屏：PNG/MP4 原图只留本机。
+# 需要入库作证据时，先运行 tools/shrink-shots.ps1 转成 JPG（宽≤1920，质量80），提交 .jpg。
+stores/*/data/**/*.png
+stores/*/data/**/*.mp4
+# tools/mail.mjs 写入根目录 data/售后/（客户 PII，与 stores/*/data/售后/ 同规则）
+data/售后/inbox/
+data/售后/outbox/
+data/售后/drafts/
+data/售后/disputes/
+data/售后/sent.log
