@@ -119,3 +119,6 @@ data/售后/outbox/
 data/售后/drafts/
 data/售后/disputes/
 data/售后/sent.log
+
+# ---- 2026-12-18：每日汇报（含订单号/客户首字母/物流单号，只留本机；桌面 邮件情况.txt 为阅读入口）----
+docs/每日汇报/

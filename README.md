@@ -1,20 +1,21 @@
 # WardrobeClear AI 团队 · 使用手册
 
 ## 打开方式
-用 OpenCode 打开 `C:\Users\zachary.liu\Desktop\6\2026shopify` 文件夹，默认进入 **ceo** 代理。直接对 CEO 说目标，它会派活。
-也可以手动切换到某个员工（agent 选择器）：
+在 `C:\Users\zachary.liu\Desktop\6\2026shopify` 目录运行 `claude`（Claude Code），默认进入 **ceo** 身份。直接对 CEO 说目标，它会派活给员工子代理（`.claude/agents/`）。
+Anthropic API 不可用时，运行 `tools\claude-deepseek.ps1` 用 DeepSeek 备用启动。
 
-| 员工 | agent ID | 模型 | 典型指令 |
+| 员工 | 子代理 | 模型 | 典型指令 |
 |---|---|---|---|
-| CEO | `ceo` | Claude Opus 5.5 | "这周把拒付率压下来，ROAS 拉到 2.5" |
+| CEO | `ceo`（主会话） | Claude Opus 5.5 | "这周把拒付率压下来，ROAS 拉到 2.5" |
 | 独立站运营 | `store-ops` | Claude Opus 5.5 | "审计 <产品> 详情页并修复" |
 | 广告素材 | `creative` | Claude Opus 5.5 + gpt-image + Seedance 2.5 | "给 <产品> 做 5 条 TikTok 素材" |
 | 售后客服 | `support` | Claude Opus 5.5 | "处理今天的售后邮件" |
 | 投放分析 | `analytics` | Claude Opus 5.5 | "出昨天的真实 ROAS 日报" |
-| 质检（子代理） | `qc-reviewer` | GPT-6 Astra | 素材/页面交叉审核 |
-| 批量处理（子代理） | `triage` | DeepSeek V4.1 Flash | 邮件分类、数据清洗 |
+| 质检 | `qc-reviewer` | Claude Opus 5.5 | 素材/页面交叉审核（只读，只写 qc.md） |
+| 批量处理 | `triage` | Claude Opus 5.5 | 邮件分类、数据清洗（不执行命令，只写 data/） |
+| 每日汇报 | `daily-report` | Claude Opus 5.5 | 10:00 / 22:00 自动写桌面 `邮件情况.txt` |
 
-## 需要老板审批的动作（会弹窗）
+## 需要老板审批的动作（`.claude/hooks/guard.mjs` 强制，会弹窗）
 - 任何带 `--allow-mutations` 的店铺写入
 - `shopify theme push / publish`
 - `node tools/mail.mjs send`（发邮件）
