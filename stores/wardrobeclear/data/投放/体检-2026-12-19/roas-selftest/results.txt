@@ -1,0 +1,54 @@
+=== T0-baseline (tiktok-9col) ===
+[roas] month=2026-12 rows(tiktok)=1 rows(pay)=5
+[roas] spend=100.00 gmv=1,200.00 refund=30.00 dispute=40.00 fee=15.00 net=1,115.00
+[roas] ROAS platform=1.50 nominal=12.00 real=11.15
+[roas] refundRate=2.50% DRR=2.08%(observe) VAMP=0.00%(ok) ECM=10.00%(na)
+[roas] wrote C:\Users\zachary.liu\Desktop\6\2026shopify\stores\wardrobeclear\data\投放\体检-2026-12-19\roas-selftest\out-T0-baseline.md
+exit=0
+=== T1-negative-sign (tiktok-9col) ===
+[roas] month=2026-12 rows(tiktok)=1 rows(pay)=5
+[roas] spend=100.00 gmv=1,200.00 refund=-30.00 dispute=-40.00 fee=-15.00 net=1,285.00
+[roas] ROAS platform=1.50 nominal=12.00 real=12.85
+[roas] refundRate=-2.50% DRR=2.08%(observe) VAMP=0.00%(ok) ECM=10.00%(na)
+[roas] wrote C:\Users\zachary.liu\Desktop\6\2026shopify\stores\wardrobeclear\data\投放\体检-2026-12-19\roas-selftest\out-T1-negative-sign.md
+exit=0
+=== T2-eur-suffix (tiktok-9col) ===
+[roas] month=2026-12 rows(tiktok)=1 rows(pay)=5
+[roas] spend=100.00 gmv=1,000.00 refund=30.00 dispute=40.00 fee=15.00 net=915.00
+[roas] ROAS platform=1.50 nominal=10.00 real=9.15
+[roas] refundRate=3.00% DRR=2.08%(observe) VAMP=0.00%(ok) ECM=10.00%(na)
+[roas] wrote C:\Users\zachary.liu\Desktop\6\2026shopify\stores\wardrobeclear\data\投放\体检-2026-12-19\roas-selftest\out-T2-eur-suffix.md
+exit=0
+=== T3-eu-decimal (tiktok-9col) ===
+[roas] month=2026-12 rows(tiktok)=1 rows(pay)=5
+[roas] spend=100.00 gmv=120,000.00 refund=3,000.00 dispute=4,000.00 fee=1,500.00 net=111,500.00
+[roas] ROAS platform=1.50 nominal=1200.00 real=1115.00
+[roas] refundRate=2.50% DRR=2.08%(observe) VAMP=0.00%(ok) ECM=10.00%(na)
+[roas] wrote C:\Users\zachary.liu\Desktop\6\2026shopify\stores\wardrobeclear\data\投放\体检-2026-12-19\roas-selftest\out-T3-eu-decimal.md
+exit=0
+=== T4-type-payment (tiktok-9col) ===
+[roas] month=2026-12 rows(tiktok)=1 rows(pay)=5
+[roas] spend=100.00 gmv=0.00 refund=30.00 dispute=40.00 fee=15.00 net=-85.00
+[roas] ROAS platform=1.50 nominal=N/A real=N/A (no payment records for month)
+[roas] refundRate=N/A DRR=N/A(na) VAMP=N/A(na) ECM=N/A(na)
+[roas] wrote C:\Users\zachary.liu\Desktop\6\2026shopify\stores\wardrobeclear\data\投放\体检-2026-12-19\roas-selftest\out-T4-type-payment.md
+exit=0
+=== T5-fee-row (tiktok-9col) ===
+[roas] month=2026-12 rows(tiktok)=1 rows(pay)=6
+[roas] spend=100.00 gmv=1,200.00 refund=30.00 dispute=40.00 fee=0.00 net=1,130.00
+[roas] ROAS platform=1.50 nominal=12.00 real=11.30
+[roas] refundRate=2.50% DRR=2.08%(observe) VAMP=0.00%(ok) ECM=10.00%(na)
+[roas] wrote C:\Users\zachary.liu\Desktop\6\2026shopify\stores\wardrobeclear\data\投放\体检-2026-12-19\roas-selftest\out-T5-fee-row.md
+exit=0
+=== T6 native TikTok headers + T0 pay ===
+[roas] month=2026-12 rows(tiktok)=1 rows(pay)=5
+[roas] spend=100.00 gmv=1,200.00 refund=30.00 dispute=40.00 fee=15.00 net=1,115.00
+[roas] ROAS platform=0.00 nominal=12.00 real=11.15
+[roas] refundRate=2.50% DRR=2.08%(observe) VAMP=0.00%(ok) ECM=10.00%(na)
+[roas] wrote C:\Users\zachary.liu\Desktop\6\2026shopify\stores\wardrobeclear\data\投放\体检-2026-12-19\roas-selftest\out-T6-native-headers.md
+exit=0
+[roas] month=2026-12 rows(tiktok)=1 rows(pay)=6
+[roas] spend=100.00 gmv=1,200.00 refund=0.00 dispute=0.00 fee=0.00 net=1,200.00
+[roas] ROAS platform=1.50 nominal=12.00 real=12.00
+[roas] refundRate=0.00% DRR=0.00%(ok) VAMP=0.00%(ok) ECM=0.00%(na)
+[roas] wrote C:\Users\zachary.liu\Desktop\6\2026shopify\stores\wardrobeclear\data\投放\体检-2026-12-19\roas-selftest\out-T7-compound-types.md

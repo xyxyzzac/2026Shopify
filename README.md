@@ -21,20 +21,25 @@ Anthropic API 不可用时，运行 `tools\claude-deepseek.ps1` 用 DeepSeek 备
 - `node tools/mail.mjs send`（发邮件）
 永远禁止：删除主题、删除商品、分析员工修改任何东西、自动提交拒付申诉。
 
-## 一次性配置清单
-1. Shopify：每家店各授权一次（店铺清单见 `STORES.md`）：
-   - wardrobeclear：`shopify store auth --store xhj8pg-ir.myshopify.com --scopes ...`
-   - tz10ag-fj：`shopify store auth --store tz10ag-fj.myshopify.com --scopes ...`
-2. 邮箱（sharemail）：网页版开启 IMAP/SMTP，生成客户端授权码，然后在 PowerShell 执行：
-   ```powershell
-   [Environment]::SetEnvironmentVariable("SHAREMAIL_USER","你的邮箱@wardrobeclear.com","User")
-   [Environment]::SetEnvironmentVariable("SHAREMAIL_PASS","客户端授权码","User")
-   ```
-   重启 OpenCode 后测试：`node tools/mail.mjs check`
-   默认服务器 `imap.share-email.com:993` / `smtp.share-email.com:465`，不同时设置 `SHAREMAIL_IMAP_HOST` / `SHAREMAIL_SMTP_HOST`。
-3. TikTok Ads：暂用 Ads Manager 每日导出 CSV 到 `data/投放/tiktok/`（按广告粒度，含 spend / conversions / value）。
-4. Oceanpayment：拒付与预警报表导出到 `data/投放/oceanpayment/`。
-5. 产品事实库：每个在投产品按 `stores/<商店>/产品事实库/_模板.md` 补齐，标"[老板确认]"的才能进广告。
+## 配置与数据接入
+
+### Shopify
+令牌由计划任务 `ShopifyTokenRenew`（`.tools/token-renew.ps1`）自动续期（24 小时 client_credentials），不需要手动授权。
+
+### 邮箱（sharemail）
+网页版开启 IMAP/SMTP，生成客户端授权码，在 PowerShell 设置环境变量：
+```powershell
+[Environment]::SetEnvironmentVariable("SHAREMAIL_USER","你的邮箱@wardrobeclear.com","User")
+[Environment]::SetEnvironmentVariable("SHAREMAIL_PASS","客户端授权码","User")
+```
+重启终端后测试：`node tools/mail.mjs check`
+
+### TikTok Ads 与 Oceanpayment
+- TikTok Ads：暂用 Ads Manager 每日导出 CSV 到 `stores/*/data/投放/tiktok/`
+- Oceanpayment：拒付与预警报表导出到 `stores/*/data/投放/oceanpayment/`（**当前未对接，优先级 P0**）
+
+### 产品事实库
+每个在投产品按 `stores/<商店>/产品事实库/_模板.md` 补齐，标"[老板确认]"的才能进广告。
 
 ## 目录约定
 - `stores/<商店>/`：各店独立的产品事实库、数据、素材、报告、变更单（详见 `AGENTS.md`、`STORES.md`）。
@@ -49,6 +54,6 @@ Anthropic API 不可用时，运行 `tools\claude-deepseek.ps1` 用 DeepSeek 备
 - 文件名不要直接用超长的商品 handle 拼路径（Windows 路径上限 260 字符），可用商品 ID 或截断。
 - 首次在新电脑上克隆前建议执行：`git config --global core.longpaths true`。
 
-## 已安装技能（.agents/skills）
+## 已安装技能（.claude/skills）
 `shopify`（官方 AI Toolkit，遥测已关闭）· `shopify-cro-audit` · `product-page-conversion-review-ecommerce` · `ad-conversion-tracking` · `tiktok-ads` · `support-ticket-triage` · `refunds-and-disputes`
 全局：`seedance` · `awesome-ai-product-video-workflows` · `find-skills`

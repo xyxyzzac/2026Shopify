@@ -1,0 +1,126 @@
+{
+  "menus": {
+    "nodes": [
+      {
+        "handle": "main-menu",
+        "title": "菜单-1",
+        "items": [
+          {
+            "title": "Home",
+            "url": "/",
+            "type": "FRONTPAGE",
+            "items": []
+          },
+          {
+            "title": "All Products",
+            "url": "/collections/all-products",
+            "type": "COLLECTION",
+            "items": []
+          }
+        ]
+      },
+      {
+        "handle": "footer",
+        "title": "页脚菜单",
+        "items": [
+          {
+            "title": "搜索",
+            "url": "/search",
+            "type": "SEARCH",
+            "items": []
+          },
+          {
+            "title": "Your Privacy Choices",
+            "url": "/pages/data-sharing-opt-out",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "Terms & Conditions",
+            "url": "/pages/terms-of-service",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "Intellectual Property Rights",
+            "url": "/pages/intellectual-property-rights",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "Contact Us",
+            "url": "/pages/contact-us",
+            "type": "PAGE",
+            "items": []
+          }
+        ]
+      },
+      {
+        "handle": "customer-account-main-menu",
+        "title": "客户账户主菜单",
+        "items": [
+          {
+            "title": "订单",
+            "url": "https://shopify.com/85252604137/account/orders",
+            "type": "CUSTOMER_ACCOUNT_PAGE",
+            "items": []
+          },
+          {
+            "title": "个人资料",
+            "url": "https://shopify.com/85252604137/account/profile",
+            "type": "CUSTOMER_ACCOUNT_PAGE",
+            "items": []
+          }
+        ]
+      },
+      {
+        "handle": "help",
+        "title": "Help",
+        "items": [
+          {
+            "title": "About Us",
+            "url": "/pages/about-us",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "Terms of Service",
+            "url": "/pages/terms-of-service",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "Contact Us",
+            "url": "/pages/contact-us",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "Return Policy",
+            "url": "/pages/return-policy",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "Shipping Policy",
+            "url": "/pages/shipping-policy",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "Privacy Policy",
+            "url": "/pages/privacy-policy",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "Intellectual Property Rights",
+            "url": "/pages/intellectual-property-rights",
+            "type": "PAGE",
+            "items": []
+          }
+        ]
+      }
+    ]
+  }
+}

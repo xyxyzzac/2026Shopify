@@ -55,6 +55,13 @@ function Invoke-Claude([hashtable]$envOverride) {
 
 $engine = 'claude'
 $r = Invoke-Claude @{}
+# 网络 / 过载类失败（如 12-19 10:00 的 ECONNREFUSED，多半是电脑刚唤醒网络未就绪）：等 3 分钟重试一次 Claude 再降级。
+# 额度类失败（429 / 日限额）不重试，直接走 DeepSeek。
+if ((-not (Test-Path -LiteralPath $Md) -or $r -notmatch 'REPORT_OK') -and $r -match 'ECONNREFUSED|Connection refused|ETIMEDOUT|ENOTFOUND|ECONNRESET|socket hang up|fetch failed|Overloaded|\b529\b') {
+  Log "WARN Claude 首次失败（网络/过载类），180 秒后重试：$($r.Trim() -replace "`r?`n", ' | ')"
+  Start-Sleep -Seconds 180
+  $r = Invoke-Claude @{}
+}
 if (-not (Test-Path -LiteralPath $Md) -or $r -notmatch 'REPORT_OK') {
   Log "WARN Claude 生成失败：$($r.Trim() -replace "`r?`n", ' | ')"
   $ds = [Environment]::GetEnvironmentVariable('DEEPSEEK_API_KEY', 'User')

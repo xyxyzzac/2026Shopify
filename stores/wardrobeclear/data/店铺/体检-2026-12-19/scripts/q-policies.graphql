@@ -1,0 +1,15 @@
+query PolicyAudit {
+  shop {
+    name
+    currencyCode
+    shipsToCountries
+    shopPolicies {
+      id
+      type
+      title
+      url
+      body
+      updatedAt
+    }
+  }
+}

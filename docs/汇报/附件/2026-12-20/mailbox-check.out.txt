@@ -1,0 +1,70 @@
+# 邮箱只读体检 · 运行于 北京 12-20 10:32 · 统计起点 北京 12-14 00:00
+
+## WardrobeClear（s***@wardrobeclear.com）
+- 登录：成功
+- 收件箱：共 119 封；最新一封 北京 12-20 01:02（发件域 @shopify.com）；统计起点以来 54 封，其中退信 18 封
+- 已发送箱「Sent」：共 51 封；统计起点以来 16 封（北京 12-16 04:13 → 12-17 02:27）
+- 本地 sent/ 落档（脚本直发）：统计起点以来 16 封
+
+| 发出时间（北京） | 渠道 | 收件人（打码） | 对应订单 | 结果 |
+|---|---|---|---|---|
+| 12-14 15:36 | 脚本 | s***@icloud.com | wardrobeclear1087 | 未见退信 |
+| 12-14 15:36 | 脚本 | a***@gmail.com | #1008 | 未见退信 |
+| 12-14 15:36 | 脚本 | h***@icloud.com | （未匹配订单） | **退信** 5.7.1 rejected |
+| 12-14 15:36 | 脚本 | a***@yahoo.com | wardrobeclear1100 | **退信** 5.7.25 reverse DNS |
+| 12-14 15:36 | 脚本 | c***@yahoo.com | wardrobeclear1091 | **退信** 5.7.25 reverse DNS |
+| 12-14 15:37 | 脚本 | a***@gmail.com | wardrobeclear1047 | 未见退信 |
+| 12-14 15:37 | 脚本 | n***@hotmail.com | wardrobeclear1046 | **退信**   |
+| 12-14 15:37 | 脚本 | m***@icloud.com | （未匹配订单） | 未见退信 |
+| 12-15 11:09 | 脚本 | e***@icloud.com | #1010 | **退信** 5.7.1 rejected |
+| 12-15 11:09 | 脚本 | c***@yahoo.com | wardrobeclear1091 | **退信** 5.7.25 reverse DNS |
+| 12-16 02:19 | 脚本 | j***@icloud.com | （未匹配订单） | **退信** 5.7.1 rejected |
+| 12-16 02:19 | 脚本 | f***@muse.ai | wardrobeclear1091 | 未见退信 |
+| 12-16 03:54 | 脚本 | a***@gmail.com | （未匹配订单） | 未见退信 |
+| 12-16 03:54 | 脚本 | g***@gmail.com | （未匹配订单） | 未见退信 |
+| 12-16 03:54 | 脚本 | b***@gmail.com | （未匹配订单） | 未见退信 |
+| 12-16 03:54 | 脚本 | d***@gmail.com | （未匹配订单） | 未见退信 |
+| 12-16 04:13 | 网页端 | f***@muse.ai | wardrobeclear1091 | 未见退信 |
+| 12-16 04:15 | 网页端 | n***@hotmail.com | wardrobeclear1046 | **退信**   |
+| 12-16 04:17 | 网页端 | j***@icloud.com | （未匹配订单） | **退信** 5.7.1 rejected |
+| 12-16 04:17 | 网页端 | h***@icloud.com | （未匹配订单） | 未见退信 |
+| 12-16 04:20 | 网页端 | a***@gmail.com | #1008 | 未见退信 |
+| 12-16 15:59 | 网页端 | e***@icloud.com | #1010 | **退信** 5.7.1 rejected |
+| 12-16 21:10 | 网页端 | e***@icloud.com | #1010 | **退信** 5.7.1 rejected |
+| 12-16 21:10 | 网页端 | j***@icloud.com | （未匹配订单） | **退信** 5.7.1 rejected |
+| 12-16 21:11 | 网页端 | f***@muse.ai | wardrobeclear1091 | 未见退信 |
+| 12-16 21:11 | 网页端 | n***@hotmail.com | wardrobeclear1046 | **退信**   |
+| 12-16 21:11 | 网页端 | a***@yahoo.com | wardrobeclear1100 | **退信** 5.7.25 reverse DNS |
+| 12-17 02:26 | 网页端 | e***@icloud.com | #1010 | **退信** 5.7.1 rejected |
+| 12-17 02:26 | 网页端 | j***@icloud.com | （未匹配订单） | **退信** 5.7.1 rejected |
+| 12-17 02:26 | 网页端 | n***@hotmail.com | wardrobeclear1046 | **退信**   |
+| 12-17 02:27 | 网页端 | a***@yahoo.com | wardrobeclear1100 | **退信** 5.7.25 reverse DNS |
+| 12-17 02:27 | 网页端 | s***@yahoo.com | wardrobeclear1097 | **退信** 5.7.25 reverse DNS |
+
+合计：发出 32 个收件人次，其中被退 19
+
+退信明细：
+- 北京 12-14 15:36 → h***@icloud.com（（未匹配订单））｜5.7.1 rejected｜cloud.com Remote mail server told me: 550 5.7.1 Mail from IP 104.22.193.144 was rejected due to listing in Spamhaus XBL. For details please see http://www.spamhaus.org/
+- 北京 12-14 15:36 → a***@yahoo.com（wardrobeclear1100）｜5.7.25 reverse DNS｜age. a***@yahoo.com Remote mail server told me: 550 5.7.25 Forward-confirmed reverse DNS failed tnmpmscs 
+- 北京 12-14 15:36 → c***@yahoo.com（wardrobeclear1091）｜5.7.25 reverse DNS｜. c***@yahoo.com Remote mail server told me: 550 5.7.25 Forward-confirmed reverse DNS failed tnmpmscs 
+- 北京 12-14 15:38 → n***@hotmail.com（wardrobeclear1046）｜ ｜Hi. This is the Corporate Email server. I'm afraid I wasn't able to deliver your message to the following addresses. This is a permanent error; I've given up. S
+- 北京 12-15 11:09 → c***@yahoo.com（wardrobeclear1091）｜5.7.25 reverse DNS｜. c***@yahoo.com Remote mail server told me: 550 5.7.25 Forward-confirmed reverse DNS failed tnmpmscs 
+- 北京 12-16 02:19 → j***@icloud.com（（未匹配订单））｜5.7.1 rejected｜cloud.com Remote mail server told me: 550 5.7.1 Mail from IP 104.23.251.225 was rejected due to listing in Spamhaus SBL. For details please see http://www.spamhaus.org/
+- 北京 12-16 04:15 → n***@hotmail.com（wardrobeclear1046）｜ ｜Hi. This is the Corporate Email server. I'm afraid I wasn't able to deliver your message to the following addresses. This is a permanent error; I've given up. S
+- 北京 12-16 04:17 → j***@icloud.com（（未匹配订单））｜5.7.1 rejected｜icloud.com Remote mail server told me: 550 5.7.1 Mail from IP 172.69.34.207 was rejected due to listing in Spamhaus SBL. For details please see http://www.spamhaus.org/
+- 北京 12-16 15:59 → e***@icloud.com（#1010）｜5.7.1 rejected｜icloud.com Remote mail server told me: 550 5.7.1 Mail from IP 172.70.214.61 was rejected due to listing in Spamhaus SBL. For details please see http://www.spamhaus.org/
+- 北京 12-16 21:10 → e***@icloud.com（#1010）｜5.7.1 rejected｜cloud.com Remote mail server told me: 550 5.7.1 Mail from IP 104.23.251.172 was rejected due to listing in Spamhaus SBL. For details please see http://www.spamhaus.org/
+- 北京 12-16 21:10 → j***@icloud.com（（未匹配订单））｜5.7.1 rejected｜unable to deliver your message. j***@icloud.com 554 5.7.1 [HM08] Message rejected due to local policy. Please visit https://support.apple.com/en-us/HT204137. Txn
+- 北京 12-16 21:11 → a***@yahoo.com（wardrobeclear1100）｜5.7.25 reverse DNS｜age. a***@yahoo.com Remote mail server told me: 550 5.7.25 Forward-confirmed reverse DNS failed tnmpmscs 
+- 北京 12-16 21:12 → n***@hotmail.com（wardrobeclear1046）｜ ｜Hi. This is the Corporate Email server. I'm afraid I wasn't able to deliver your message to the following addresses. This is a permanent error; I've given up. S
+- 北京 12-17 02:26 → e***@icloud.com（#1010）｜5.7.1 rejected｜icloud.com Remote mail server told me: 550 5.7.1 Mail from IP 172.69.34.163 was rejected due to listing in Spamhaus SBL. For details please see http://www.spamhaus.org/
+- 北京 12-17 02:26 → j***@icloud.com（（未匹配订单））｜5.7.1 rejected｜cloud.com Remote mail server told me: 550 5.7.1 Mail from IP 162.158.186.99 was rejected due to listing in Spamhaus SBL. For details please see http://www.spamhaus.org/
+- 北京 12-17 02:27 → a***@yahoo.com（wardrobeclear1100）｜5.7.25 reverse DNS｜age. a***@yahoo.com Remote mail server told me: 550 5.7.25 Forward-confirmed reverse DNS failed tnmpmscs 
+- 北京 12-17 02:27 → n***@hotmail.com（wardrobeclear1046）｜ ｜Hi. This is the Corporate Email server. I'm afraid I wasn't able to deliver your message to the following addresses. This is a permanent error; I've given up. S
+- 北京 12-17 02:27 → s***@yahoo.com（wardrobeclear1097）｜5.7.25 reverse DNS｜ s***@yahoo.com Remote mail server told me: 550 5.7.25 Forward-confirmed reverse DNS failed tnmpmscs 
+
+## Glomyx（s***@glomyx.com）
+- 登录：成功
+- 收件箱：共 89 封；最新一封 北京 12-17 00:26（发件域 @gmail.com）；统计起点以来 2 封，其中退信 0 封
+- 已发送箱「Sent」：共 8 封；统计起点以来 0 封（北京 - → -）
+- 本地 sent/ 落档（脚本直发）：统计起点以来 0 封

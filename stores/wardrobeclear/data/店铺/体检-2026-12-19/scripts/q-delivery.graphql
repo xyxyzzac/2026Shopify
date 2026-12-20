@@ -1,0 +1,42 @@
+query DeliveryAudit {
+  deliveryProfiles(first: 10) {
+    nodes {
+      id
+      name
+      default
+      profileLocationGroups {
+        locationGroup { id }
+        locationGroupZones(first: 50) {
+          nodes {
+            zone {
+              id
+              name
+              countries {
+                code { countryCode restOfWorld }
+              }
+            }
+            methodDefinitions(first: 20) {
+              nodes {
+                id
+                name
+                active
+                description
+                rateProvider {
+                  ... on DeliveryRateDefinition { price { amount currencyCode } }
+                }
+                methodConditions {
+                  field
+                  operator
+                  conditionCriteria {
+                    __typename
+                    ... on MoneyV2 { amount currencyCode }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

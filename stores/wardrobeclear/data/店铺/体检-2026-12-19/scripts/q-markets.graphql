@@ -1,0 +1,20 @@
+query MarketAudit {
+  markets(first: 20) {
+    nodes {
+      id
+      name
+      handle
+      status
+      type
+      conditions {
+        regionsCondition {
+          regions(first: 250) {
+            nodes {
+              ... on MarketRegionCountry { code }
+            }
+          }
+        }
+      }
+    }
+  }
+}

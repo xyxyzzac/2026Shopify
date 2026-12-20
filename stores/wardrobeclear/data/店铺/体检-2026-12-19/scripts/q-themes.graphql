@@ -1,0 +1,5 @@
+query ThemeList {
+  themes(first: 30) {
+    nodes { id name role updatedAt }
+  }
+}

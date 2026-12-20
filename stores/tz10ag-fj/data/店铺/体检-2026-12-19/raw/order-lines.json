@@ -1,0 +1,157 @@
+{
+ "fetchedAt": "2026-12-19T03:58:36.333Z",
+ "store": "tz10ag-fj",
+ "count": 10,
+ "nodes": [
+  {
+   "name": "#1001",
+   "cancelledAt": "2026-11-28T13:33:27Z",
+   "lineItems": {
+    "nodes": [
+     {
+      "quantity": 1,
+      "product": {
+       "id": "gid://shopify/Product/15521516421208",
+       "handle": "brightmas-smart-balcony-lights"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "#1002",
+   "cancelledAt": null,
+   "lineItems": {
+    "nodes": [
+     {
+      "quantity": 1,
+      "product": {
+       "id": "gid://shopify/Product/15521515274328",
+       "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "#1003",
+   "cancelledAt": null,
+   "lineItems": {
+    "nodes": [
+     {
+      "quantity": 1,
+      "product": {
+       "id": "gid://shopify/Product/15521515274328",
+       "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "#Glomyx21004",
+   "cancelledAt": null,
+   "lineItems": {
+    "nodes": [
+     {
+      "quantity": 1,
+      "product": {
+       "id": "gid://shopify/Product/15581384867928",
+       "handle": "glomyx-4k-64mp-flip-screen-digital-camera"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "#Glomyx21005",
+   "cancelledAt": null,
+   "lineItems": {
+    "nodes": [
+     {
+      "quantity": 1,
+      "product": {
+       "id": "gid://shopify/Product/15521515274328",
+       "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "#Glomyx21006",
+   "cancelledAt": null,
+   "lineItems": {
+    "nodes": [
+     {
+      "quantity": 1,
+      "product": {
+       "id": "gid://shopify/Product/15581384867928",
+       "handle": "glomyx-4k-64mp-flip-screen-digital-camera"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "#Glomyx21007",
+   "cancelledAt": null,
+   "lineItems": {
+    "nodes": [
+     {
+      "quantity": 1,
+      "product": {
+       "id": "gid://shopify/Product/15521515274328",
+       "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "#Glomyx21008",
+   "cancelledAt": null,
+   "lineItems": {
+    "nodes": [
+     {
+      "quantity": 1,
+      "product": {
+       "id": "gid://shopify/Product/15521515274328",
+       "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "#Glomyx21009",
+   "cancelledAt": null,
+   "lineItems": {
+    "nodes": [
+     {
+      "quantity": 1,
+      "product": {
+       "id": "gid://shopify/Product/15581384867928",
+       "handle": "glomyx-4k-64mp-flip-screen-digital-camera"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "#Glomyx21010",
+   "cancelledAt": null,
+   "lineItems": {
+    "nodes": [
+     {
+      "quantity": 1,
+      "product": {
+       "id": "gid://shopify/Product/15581384867928",
+       "handle": "glomyx-4k-64mp-flip-screen-digital-camera"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

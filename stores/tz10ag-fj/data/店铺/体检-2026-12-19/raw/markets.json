@@ -1,0 +1,111 @@
+{
+  "markets": {
+    "nodes": [
+      {
+        "id": "gid://shopify/Market/65584988248",
+        "name": "International",
+        "handle": "international",
+        "status": "ACTIVE",
+        "type": "REGION",
+        "conditions": {
+          "regionsCondition": {
+            "regions": {
+              "nodes": [
+                {
+                  "code": "AT"
+                },
+                {
+                  "code": "BE"
+                },
+                {
+                  "code": "CH"
+                },
+                {
+                  "code": "CZ"
+                },
+                {
+                  "code": "DE"
+                },
+                {
+                  "code": "DK"
+                },
+                {
+                  "code": "ES"
+                },
+                {
+                  "code": "FI"
+                },
+                {
+                  "code": "FR"
+                },
+                {
+                  "code": "GB"
+                },
+                {
+                  "code": "IE"
+                },
+                {
+                  "code": "IT"
+                },
+                {
+                  "code": "NL"
+                },
+                {
+                  "code": "NO"
+                },
+                {
+                  "code": "PL"
+                },
+                {
+                  "code": "PT"
+                },
+                {
+                  "code": "SE"
+                },
+                {
+                  "code": "BG"
+                },
+                {
+                  "code": "HR"
+                },
+                {
+                  "code": "CY"
+                },
+                {
+                  "code": "EE"
+                },
+                {
+                  "code": "GR"
+                },
+                {
+                  "code": "HU"
+                },
+                {
+                  "code": "LT"
+                },
+                {
+                  "code": "LU"
+                },
+                {
+                  "code": "LV"
+                },
+                {
+                  "code": "MT"
+                },
+                {
+                  "code": "RO"
+                },
+                {
+                  "code": "SI"
+                },
+                {
+                  "code": "SK"
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  }
+}

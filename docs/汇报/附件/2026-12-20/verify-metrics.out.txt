@@ -1,0 +1,14 @@
+== wardrobeclear (fetchedAt 2026-12-19T03:32:48.699Z)
+orders(excl 0元测试)=113 cancelled=1 gmvGross=3377.04 refunded=26.98 refundOrders=1
+risk={"ACCEPT":99,"INVESTIGATE":13,"CANCEL":1} riskFlaggedShipped=14
+tiktokPaidFirstTouch=81 gmv=2398.66 share=71.03% lastPaidTouch=2026-12-18T04:35:55Z
+successSaleByMonth={"2026-11":{"all":70,"Visa":29,"Mastercard":6,"wallet":32},"2026-12":{"all":43,"Visa":20,"Mastercard":9,"wallet":13}}
+firstOrder=2026-11-23T11:51:11Z lastOrder=2026-12-18T04:38:43Z ordersFrom12-05=18
+top amounts=[["26.98",79],["39.98",21],["34.99",3],["16.89",3]]
+== tz10ag-fj (fetchedAt 2026-12-19T03:33:40.957Z)
+orders(excl 0元测试)=10 cancelled=1 gmvGross=374.54 refunded=29.99 refundOrders=1
+risk={"NONE":1,"ACCEPT":9} riskFlaggedShipped=0
+tiktokPaidFirstTouch=8 gmv=304.56 share=81.32% lastPaidTouch=2026-12-02T19:35:57Z
+successSaleByMonth={"2026-11":{"all":6,"Visa":4,"Mastercard":1,"wallet":1},"2026-12":{"all":3,"Visa":2,"Mastercard":1,"wallet":0}}
+firstOrder=2026-11-28T13:31:54Z lastOrder=2026-12-02T19:40:08Z ordersFrom12-05=0
+top amounts=[["39.99",4],["36.9",4],["29.99",1],["36.99",1]]

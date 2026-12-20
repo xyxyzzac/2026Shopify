@@ -1,0 +1,46 @@
+{
+  "pages": {
+    "nodes": [
+      {
+        "handle": "about-us",
+        "templateSuffix": "page",
+        "isPublished": true
+      },
+      {
+        "handle": "terms-of-service",
+        "templateSuffix": "page",
+        "isPublished": true
+      },
+      {
+        "handle": "return-policy",
+        "templateSuffix": "page",
+        "isPublished": true
+      },
+      {
+        "handle": "shipping-policy",
+        "templateSuffix": "page",
+        "isPublished": true
+      },
+      {
+        "handle": "privacy-policy",
+        "templateSuffix": "page",
+        "isPublished": true
+      },
+      {
+        "handle": "data-sharing-opt-out",
+        "templateSuffix": null,
+        "isPublished": true
+      },
+      {
+        "handle": "intellectual-property-rights",
+        "templateSuffix": null,
+        "isPublished": true
+      },
+      {
+        "handle": "contact-us",
+        "templateSuffix": null,
+        "isPublished": true
+      }
+    ]
+  }
+}

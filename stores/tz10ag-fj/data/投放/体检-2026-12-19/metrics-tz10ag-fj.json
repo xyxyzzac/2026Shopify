@@ -1,0 +1,276 @@
+{
+  "store": "tz10ag-fj",
+  "generatedAt": "2026-12-19T03:49:52.992Z",
+  "source": {
+    "ordersFile": "stores/tz10ag-fj/data/投放/体检-2026-12-19/orders-tz10ag-fj-since-2026-11-01.json",
+    "fetchedAt": "2026-12-19T03:33:40.957Z",
+    "since": "2026-11-01",
+    "script": "stores/wardrobeclear/data/投放/体检-2026-12-19/analyze.mjs"
+  },
+  "fx": {
+    "EURUSD": 1.0704,
+    "note": "ECB 欧元参考汇率 2026-12-18（1 EUR = 1.0704 USD），源文件 stores/tz10ag-fj/data/投放/体检-2026-12-19/fx/ecb-eurofxref-daily.xml；非钱海结算汇率，仅供汇总"
+  },
+  "window": {
+    "firstOrder": "2026-11-28T18:28:16Z",
+    "lastOrder": "2026-12-02T19:40:08Z",
+    "testOrdersExcluded": [
+      "#1001"
+    ]
+  },
+  "orders": {
+    "total": 9,
+    "cancelled": 0,
+    "effective": 9,
+    "currency": [
+      "EUR"
+    ],
+    "gmvGross": 344.55,
+    "gmvGrossUSD": 368.81,
+    "gmvEffective": 344.55,
+    "gmvEffectiveUSD": 368.81,
+    "refundOrders": 0,
+    "refundAmount": 0,
+    "refundAmountUSD": 0,
+    "gmvNet": 344.55,
+    "gmvNetUSD": 368.81,
+    "aovEffective": 38.28,
+    "aovEffectiveUSD": 40.98,
+    "refundRateCountPct": 0,
+    "refundRateAmountPct": 0,
+    "shippingCollected": 0,
+    "discounts": 0,
+    "refundedDetail": [],
+    "amountDist": {
+      "39.99": 4,
+      "36.90": 4,
+      "36.99": 1
+    },
+    "byDay": {
+      "2026-11-29": {
+        "orders": 3,
+        "gmv": 116.88
+      },
+      "2026-11-30": {
+        "orders": 2,
+        "gmv": 73.89
+      },
+      "2026-12-01": {
+        "orders": 1,
+        "gmv": 39.99
+      },
+      "2026-12-02": {
+        "orders": 2,
+        "gmv": 76.89
+      },
+      "2026-12-03": {
+        "orders": 1,
+        "gmv": 36.9
+      }
+    },
+    "check1215": {
+      "orders": 9,
+      "gmv": 344.55
+    }
+  },
+  "payments": {
+    "saleSuccessTx": 9,
+    "saleFailTx": 2,
+    "refundTx": 0,
+    "gatewayMix": {
+      "Oceanpayment(direct)": {
+        "tx": 8,
+        "amount": 304.56
+      },
+      "Apple Pay": {
+        "tx": 1,
+        "amount": 39.99
+      }
+    },
+    "brandMix": {
+      "Mastercard": 2,
+      "Visa": 6,
+      "未知卡组织(Apple Pay)": 1
+    },
+    "failByCode": {
+      "CARD_DECLINED:Visa": 2
+    },
+    "failOrders": {
+      "#Glomyx21005": 2
+    },
+    "oceanAttempts": 10,
+    "oceanDeclineRatePct": 20
+  },
+  "chargebacks": {
+    "shopifyDisputes": 0,
+    "status": "数据缺失：钱海（Oceanpayment）不是 Shopify Payments，Shopify disputes 恒为空；stores/*/data/投放/oceanpayment/ 目录为空",
+    "monthly": {
+      "2026-11": {
+        "successAll": 5,
+        "visaKnown": 4,
+        "mcKnown": 1,
+        "amex": 0,
+        "discover": 0,
+        "walletUnknownBrand": 0,
+        "afterpay": 0,
+        "drr": {
+          "denom": 5,
+          "onePct": 20,
+          "breachObserve08": 1,
+          "breachWarn3": 1
+        },
+        "vamp": {
+          "denomRange": [
+            4,
+            4
+          ],
+          "onePctRange": [
+            25,
+            25
+          ],
+          "breach15Range": [
+            1,
+            1
+          ]
+        }
+      },
+      "2026-12": {
+        "successAll": 4,
+        "visaKnown": 2,
+        "mcKnown": 1,
+        "amex": 0,
+        "discover": 0,
+        "walletUnknownBrand": 1,
+        "afterpay": 0,
+        "drr": {
+          "denom": 4,
+          "onePct": 25,
+          "breachObserve08": 1,
+          "breachWarn3": 1
+        },
+        "vamp": {
+          "denomRange": [
+            2,
+            3
+          ],
+          "onePctRange": [
+            33.33,
+            50
+          ],
+          "breach15Range": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "ecm": {
+      "2026-12": {
+        "denomMonth": "2026-11",
+        "denomRange": [
+          1,
+          1
+        ],
+        "onePctRange": [
+          100,
+          100
+        ],
+        "breach15Range": [
+          1,
+          1
+        ],
+        "schemeMinChargebacks": 100
+      }
+    }
+  },
+  "risk": {
+    "recommendation": {
+      "ACCEPT": 9
+    },
+    "flagged": 0,
+    "flaggedShipped": 0,
+    "avsCvvUnavailableOrders": 9,
+    "watchlist": [
+      {
+        "order": "#Glomyx21005",
+        "initials": "M.D.",
+        "createdCST": "2026-11-30",
+        "amount": 36.99,
+        "currency": "EUR",
+        "pay": "Oceanpayment(direct) / Visa",
+        "risk": "ACCEPT",
+        "signals": [
+          "付款前失败 2 次（CARD_DECLINED）",
+          "尝试 2 张卡"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-03-29"
+      }
+    ],
+    "openExposureCount": 1,
+    "openExposureAmount": 36.99
+  },
+  "attribution": {
+    "tiktokPaidAnyTouch": 8,
+    "tiktokPaidFirstTouch": 8,
+    "tiktokPaidLastTouch": 5,
+    "tiktokPaidGMV": 304.56,
+    "tiktokPaidRefunds": 0,
+    "tiktokPaidSharePct": 88.89,
+    "nonPaidOrders": 1,
+    "nonPaidGMV": 39.99,
+    "nonPaidSources": {
+      "(none)": 1
+    },
+    "latestPaidClickCST": "2026-12-03",
+    "utmContentFilledOrders": 0,
+    "byCampaign": {
+      "11.28-bran-灯带": {
+        "orders": 2,
+        "gmv": 79.98,
+        "refunds": 0,
+        "riskFlagged": 0,
+        "firstClick": "2026-11-29",
+        "lastClick": "2026-12-02"
+      },
+      "1128-bran-相机": {
+        "orders": 4,
+        "gmv": 147.6,
+        "refunds": 0,
+        "riskFlagged": 0,
+        "firstClick": "2026-11-29",
+        "lastClick": "2026-12-03"
+      },
+      "11.28-bran-灯带 的副本 1": {
+        "orders": 2,
+        "gmv": 76.98,
+        "refunds": 0,
+        "riskFlagged": 0,
+        "firstClick": "2026-11-30",
+        "lastClick": "2026-12-01"
+      }
+    },
+    "riskByChannel": {
+      "tiktokPaid": {
+        "orders": 8,
+        "riskFlagged": 0
+      },
+      "other": {
+        "orders": 1,
+        "riskFlagged": 0
+      }
+    }
+  },
+  "productMix": {
+    "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights": {
+      "orders": 5,
+      "units": 5
+    },
+    "glomyx-4k-64mp-flip-screen-digital-camera": {
+      "orders": 4,
+      "units": 4
+    }
+  }
+}

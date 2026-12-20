@@ -1,0 +1,114 @@
+{
+  "themes": {
+    "nodes": [
+      {
+        "id": "gid://shopify/OnlineStoreTheme/189617275113",
+        "name": "Horizon",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-11-15T20:22:43Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/189961601257",
+        "name": "fix-2026-11-09",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-11-10T04:36:18Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/190024319209",
+        "name": "selector-only-2026-11-10",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-11-10T08:01:35Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/190029922537",
+        "name": "copyright-2026-11-10",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-11-10T08:16:20Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/190030381289",
+        "name": "company-copyright-2026-11-10",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-11-10T11:54:19Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/190034870505",
+        "name": "selector-4items-2026-11-10",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-11-11T16:14:42Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/190090936553",
+        "name": "oceanpayment-2026-11-12",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-11-11T17:15:55Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/190093623529",
+        "name": "contact-unify-2026-11-12",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-11-16T06:39:28Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/190232166633",
+        "name": "d8-shipping-fix-2026-11-15",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-11-25T12:20:46Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/190656872681",
+        "name": "d22-pdp-media-fix-2026-11-25",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-11-27T17:38:37Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/190670962921",
+        "name": "ship-timing-2026-11-25",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-11-27T17:06:26Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/190755537129",
+        "name": "Copy of ship-timing-2026-11-25",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-11-28T14:09:38Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/190777622761",
+        "name": "Copy of ship-timing-2026-11-25-type-A-2026-11-28",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-11-30T17:17:01Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/190777721065",
+        "name": "Copy of ship-timing-2026-11-25-type-A-orange-20...",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-11-28T13:40:46Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/190838210793",
+        "name": "layout-b-A-2026-11-30",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-11-30T04:10:54Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/190849974505",
+        "name": "wc-fontsize-fix-2026-11-30",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-11-30T17:45:42Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/190861705449",
+        "name": "wc-cro-2026-12-01",
+        "role": "MAIN",
+        "updatedAt": "2026-12-07T06:42:06Z"
+      },
+      {
+        "id": "gid://shopify/OnlineStoreTheme/191130042601",
+        "name": "Copy of wc-cro-2026-12-01",
+        "role": "UNPUBLISHED",
+        "updatedAt": "2026-12-07T02:49:22Z"
+      }
+    ]
+  }
+}

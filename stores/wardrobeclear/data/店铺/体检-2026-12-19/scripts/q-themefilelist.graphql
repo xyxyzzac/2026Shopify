@@ -1,0 +1,8 @@
+query ThemeFileList($themeId: ID!, $cursor: String) {
+  theme(id: $themeId) {
+    files(first: 250, after: $cursor) {
+      nodes { filename size updatedAt }
+      pageInfo { hasNextPage endCursor }
+    }
+  }
+}

@@ -9,25 +9,29 @@
 规模：约 2000 单/月，约 1000 封售后邮件/月
 
 ## 北极星指标
-- 真实 ROAS = (GMV − 退款 − 拒付金额 − 拒付手续费) / 广告花费
-- **内部拒付预警线：DRR = 3%**（老板 2026-11-09 确认，**唯一口径**；此前文中的 4%、0.8%、0.5% 一律作废）。DRR 到 3% 即触发全员以降拒付为第一优先级。
-- 卡组织硬线另算、不可协商：Visa VAMP 1.5% / Mastercard ECM 1.5%（且 ≥100 笔）。
-- ⚠️ 注意口径关系：3% 的预警线**高于** 1.5% 的卡组织硬线，因此 3% 只能作为"内部升级动作"的触发点，不能当提前预警用。真正的踩线信号以 VAMP / ECM 口径为准，两者必须分别计算、分别看。**建议同时设 0.8% 为观察线，仅用于日报提示，不触发升级。**
+- 真实 ROAS = (GMV − 退款 − 拒付金额 − 拒付手续费) / 广告花费（唯一公式）
+- **内部拒付预警线：DRR = 3%**（老板 2026-11-09 确认，**唯一口径**）。DRR 到 3% 即触发全员"降拒付为第一优先级"。
+- **观察线 0.8%**：仅用于日报提示，不触发升级。
+- 卡组织硬线另算、不可协商：Visa VAMP **1.5%** / Mastercard ECM **1.5%**（且 ≥100 笔）。
+- ⚠️ 口径关系：3% 预警线**高于** 1.5% 卡组织硬线。3% 只能作为"内部升级动作"的触发点，不能当提前预警用。真正的踩线信号以 VAMP / ECM 口径为准，两者**分别计算、分别看**。
 - 赢下的拒付和退款同样计入拒付率；能退款就别让客户去发卡行拒付。
 
-## 模型使用规则（2026-12-18 起：Claude Code + Claude 模型）
+## 模型使用规则（2026-12-18 起）
 
-- 运行环境：**Claude Code**（配置在 `.claude/`，主会话默认 `ceo` 身份），所有角色统一用 **Claude Opus 5.5**（`claude-opus-5-5`，Anthropic API 按量付费）。不为省钱降级模型。
-- 备用：Anthropic API 不可用（持续报错/限流）时，运行 `tools/claude-deepseek.ps1` 用 DeepSeek 启动同一套团队；Anthropic 恢复后切回。每日汇报脚本会自动按 Claude → DeepSeek → 脚本基础版 的顺序降级。
+- 运行环境：**Claude Code**（配置在 `.claude/`，主会话默认 `ceo` 身份）
+- 模型：所有角色统一用 **Claude Opus 5.5**（`claude-opus-5-5`，Anthropic API 按量付费）。不为省钱降级模型。
+- 备用：Anthropic API 不可用时，运行 `tools/claude-deepseek.ps1` 用 DeepSeek 启动同一套团队。每日汇报脚本会自动按 **Claude → DeepSeek → 脚本基础版** 三级降级。
 - 查数据只走 `tools/store-query.mjs`（只读，拒绝 mutation）/ Shopify Admin API，不抓店铺前台页面。
 - 生图固定 easytec `cx/gpt-image-2.5-sunburst`（脚本 `stores/wardrobeclear/素材/产出/工具/gen-image.py` / `edit-image.py`）；生视频固定 Seedance 2.5（`dreamina-seedance-2.5-260628`）。
 - 能用脚本算的，不要让模型算。
+- **API 有日限额**（2026-12-19 三个员工并行跑重活，把当日额度打满，全部中断）：同时在跑的重型子代理不超过 2 个；每日汇报 10:00 / 22:00 前后 30 分钟不派重活。
 - 安全红线由 `.claude/hooks/guard.mjs` 强制执行（店铺写入/主题发布/发邮件需批准，删主题/删商品禁止）。
 
 ## 单一事实来源
 - `stores/<商店>/产品事实库/` 是所有产品信息的唯一来源。广告、详情页、客服回复里的每一条卖点、尺码、材质、发货时效、退换政策，都必须在事实库里找得到。
 - 事实库里没有的承诺，一律不许写、不许说。夸大宣传 = "货不对板"拒付。
-- 各店政策口径不可混用：Glomyx 的时效/退款逐字抄 Glomyx 线上政策页（处理 3 business days、Europe/UK 9–13、退款 10 business days + 银行 3–5 business days 等），WardrobeClear 的 `10–17 business days`、`up to 7 business days`、`2 business days` 在 Glomyx 一律作废；WardrobeClear 保持自己口径。
+- 各店政策口径不可混用，一律**逐字抄各店线上政策页原文**，不凭记忆写数字。2026-12-20 老板确认统一口径：WardrobeClear 与 Glomyx **均为 2 business days** 内发货（付款确认后 → 发货）；运输时效自发出日起算：Europe/UK `9–16`、Canada/USA `10–17`、Australia/New Zealand `11–18`、其余 `15–30` business days；退款均为收到退货后 `10 business days` + 银行 `3–5 business days`。
+- 这些数字同时维护在 `tools/lib/promises.mjs`（日报与拒付雷达据此判断超时）：政策页一改，两处同步。
 - 发现事实库缺信息或互相矛盾，写进 `stores/<商店>/报告/待老板确认.md`，不要自己编。
 
 ## 目录（多店结构 · 2026-11-09 重构，店铺清单见 STORES.md）

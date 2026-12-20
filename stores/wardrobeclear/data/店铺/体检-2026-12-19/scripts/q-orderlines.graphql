@@ -1,0 +1,12 @@
+query OrderLines($cursor: String) {
+  orders(first: 100, after: $cursor, sortKey: CREATED_AT) {
+    pageInfo { hasNextPage endCursor }
+    nodes {
+      name
+      cancelledAt
+      lineItems(first: 10) {
+        nodes { quantity product { id handle } }
+      }
+    }
+  }
+}

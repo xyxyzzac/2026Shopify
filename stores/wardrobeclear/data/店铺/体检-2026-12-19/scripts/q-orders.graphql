@@ -1,0 +1,30 @@
+query OrderTiming($cursor: String) {
+  orders(first: 100, after: $cursor, sortKey: CREATED_AT) {
+    pageInfo { hasNextPage endCursor }
+    nodes {
+      name
+      createdAt
+      processedAt
+      cancelledAt
+      displayFinancialStatus
+      displayFulfillmentStatus
+      currencyCode
+      subtotalPriceSet { shopMoney { amount currencyCode } }
+      totalShippingPriceSet { shopMoney { amount currencyCode } }
+      totalRefundedSet { shopMoney { amount currencyCode } }
+      shippingAddress { countryCodeV2 }
+      shippingLines(first: 3) {
+        nodes { title originalPriceSet { shopMoney { amount currencyCode } } }
+      }
+      fulfillments(first: 5) {
+        createdAt
+        deliveredAt
+        inTransitAt
+        estimatedDeliveryAt
+        displayStatus
+        status
+        trackingInfo(first: 2) { company }
+      }
+    }
+  }
+}

@@ -1,0 +1,2119 @@
+{
+  "store": "tz10ag-fj",
+  "since": "2026-11-01",
+  "fetchedAt": "2026-12-19T03:33:40.957Z",
+  "source": "Shopify Admin GraphQL 2025-07 via tools/store-query.mjs (read-only)",
+  "count": 10,
+  "orders": [
+    {
+      "id": "gid://shopify/Order/19036428861528",
+      "name": "#1001",
+      "createdAt": "2026-11-28T13:31:54Z",
+      "processedAt": "2026-11-28T13:31:52Z",
+      "cancelledAt": "2026-11-28T13:33:27Z",
+      "cancelReason": "CUSTOMER",
+      "test": true,
+      "sourceName": "web",
+      "displayFinancialStatus": "REFUNDED",
+      "displayFulfillmentStatus": "UNFULFILLED",
+      "returnStatus": "NO_RETURN",
+      "paymentGatewayNames": [
+        "Oceanpayment(Direct)"
+      ],
+      "tags": [],
+      "totalPriceSet": {
+        "shopMoney": {
+          "amount": "29.99",
+          "currencyCode": "EUR"
+        },
+        "presentmentMoney": {
+          "amount": "29.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "subtotalPriceSet": {
+        "shopMoney": {
+          "amount": "29.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalShippingPriceSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalDiscountsSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalTaxSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "currentTotalPriceSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalRefundedSet": {
+        "shopMoney": {
+          "amount": "29.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalReceivedSet": {
+        "shopMoney": {
+          "amount": "29.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "shippingAddress": {
+        "countryCodeV2": "GB"
+      },
+      "billingAddress": {
+        "countryCodeV2": "GB"
+      },
+      "disputes": [],
+      "risk": {
+        "recommendation": "NONE",
+        "assessments": [
+          {
+            "riskLevel": "NONE",
+            "provider": null,
+            "facts": [
+              {
+                "description": "Shipping address is 6816 miles from location of IP address",
+                "sentiment": "NEGATIVE"
+              },
+              {
+                "description": "The billing address is listed as United Kingdom, but the order was placed from Singapore",
+                "sentiment": "NEGATIVE"
+              },
+              {
+                "description": "Card Verification Value (CVV) isn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address or credit card's address wasn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address ZIP or postal code isn't available to match with credit card's registered address",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Location of IP address used to place the order is Singapore, Singapore",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "There was 1 payment attempt",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Payment was made with 1 credit card",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "The IP address used to place the order isn't a high risk internet connection (web proxy)",
+                "sentiment": "POSITIVE"
+              }
+            ]
+          }
+        ]
+      },
+      "refunds": [
+        {
+          "createdAt": "2026-11-28T13:33:26Z",
+          "totalRefundedSet": {
+            "shopMoney": {
+              "amount": "29.99",
+              "currencyCode": "EUR"
+            }
+          }
+        }
+      ],
+      "transactions": [
+        {
+          "kind": "SALE",
+          "status": "SUCCESS",
+          "gateway": "Oceanpayment(Direct)",
+          "formattedGateway": "Oceanpayment(direct)",
+          "createdAt": "2026-11-28T13:31:49Z",
+          "test": true,
+          "errorCode": null,
+          "amountSet": {
+            "shopMoney": {
+              "amount": "29.99",
+              "currencyCode": "EUR"
+            }
+          },
+          "paymentDetails": {
+            "__typename": "CardPaymentDetails",
+            "company": "Visa",
+            "paymentMethodName": "card",
+            "wallet": null,
+            "avsResultCode": null,
+            "cvvResultCode": null
+          }
+        },
+        {
+          "kind": "REFUND",
+          "status": "SUCCESS",
+          "gateway": "Oceanpayment(Direct)",
+          "formattedGateway": "Oceanpayment(direct)",
+          "createdAt": "2026-11-28T13:33:26Z",
+          "test": true,
+          "errorCode": null,
+          "amountSet": {
+            "shopMoney": {
+              "amount": "29.99",
+              "currencyCode": "EUR"
+            }
+          },
+          "paymentDetails": {
+            "__typename": "CardPaymentDetails",
+            "company": "Visa",
+            "paymentMethodName": "card",
+            "wallet": null,
+            "avsResultCode": null,
+            "cvvResultCode": null
+          }
+        }
+      ],
+      "lineItems": {
+        "nodes": [
+          {
+            "title": "Glomyx™ Smart Balcony Lights",
+            "quantity": 1,
+            "sku": "BOE100153-AB",
+            "variantTitle": "1x1m (3'3\"x3'3\")",
+            "product": {
+              "handle": "brightmas-smart-balcony-lights"
+            },
+            "originalUnitPriceSet": {
+              "shopMoney": {
+                "amount": "29.99",
+                "currencyCode": "EUR"
+              }
+            }
+          }
+        ]
+      },
+      "customerJourneySummary": {
+        "ready": true,
+        "customerOrderIndex": 0,
+        "daysToConversion": 1,
+        "momentsCount": {
+          "count": 22
+        },
+        "firstVisit": {
+          "source": "direct",
+          "sourceType": null,
+          "sourceDescription": null,
+          "referrerUrl": null,
+          "landingPage": "https://glomyx.com/",
+          "occurredAt": "2026-11-10T10:15:22Z",
+          "utmParameters": null
+        },
+        "lastVisit": {
+          "source": "direct",
+          "sourceType": null,
+          "sourceDescription": "Converted after a direct visit",
+          "referrerUrl": null,
+          "landingPage": "https://glomyx.com/",
+          "occurredAt": "2026-11-28T13:27:25Z",
+          "utmParameters": null
+        }
+      }
+    },
+    {
+      "id": "gid://shopify/Order/19037503127640",
+      "name": "#1002",
+      "createdAt": "2026-11-28T18:28:16Z",
+      "processedAt": "2026-11-28T18:28:15Z",
+      "cancelledAt": null,
+      "cancelReason": null,
+      "test": false,
+      "sourceName": "web",
+      "displayFinancialStatus": "PAID",
+      "displayFulfillmentStatus": "FULFILLED",
+      "returnStatus": "NO_RETURN",
+      "paymentGatewayNames": [
+        "Oceanpayment(Direct)"
+      ],
+      "tags": [],
+      "totalPriceSet": {
+        "shopMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        },
+        "presentmentMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "subtotalPriceSet": {
+        "shopMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalShippingPriceSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalDiscountsSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalTaxSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "currentTotalPriceSet": {
+        "shopMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalRefundedSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalReceivedSet": {
+        "shopMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "shippingAddress": {
+        "countryCodeV2": "SI"
+      },
+      "billingAddress": {
+        "countryCodeV2": "SI"
+      },
+      "disputes": [],
+      "risk": {
+        "recommendation": "ACCEPT",
+        "assessments": [
+          {
+            "riskLevel": "LOW",
+            "provider": null,
+            "facts": [
+              {
+                "description": "Characteristics of this order are similar to non-fraudulent orders observed in the past",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "There was 1 payment attempt",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Payment was made with 1 credit card",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Shipping address is 31 miles from location of IP address",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Billing country matches the country from which the order was placed",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "The IP address used to place the order isn't a high risk internet connection (web proxy)",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Card Verification Value (CVV) isn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address or credit card's address wasn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address ZIP or postal code isn't available to match with credit card's registered address",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Location of IP address used to place the order is Pragersko, Municipality of Slovenska Bistrica, Slovenia",
+                "sentiment": "NEUTRAL"
+              }
+            ]
+          }
+        ]
+      },
+      "refunds": [],
+      "transactions": [
+        {
+          "kind": "SALE",
+          "status": "SUCCESS",
+          "gateway": "Oceanpayment(Direct)",
+          "formattedGateway": "Oceanpayment(direct)",
+          "createdAt": "2026-11-28T18:28:12Z",
+          "test": false,
+          "errorCode": null,
+          "amountSet": {
+            "shopMoney": {
+              "amount": "39.99",
+              "currencyCode": "EUR"
+            }
+          },
+          "paymentDetails": {
+            "__typename": "CardPaymentDetails",
+            "company": "Mastercard",
+            "paymentMethodName": "card",
+            "wallet": null,
+            "avsResultCode": null,
+            "cvvResultCode": null
+          }
+        }
+      ],
+      "lineItems": {
+        "nodes": [
+          {
+            "title": "Glomyx™ Smart Animated Christmas Balcony Lights",
+            "quantity": 1,
+            "sku": null,
+            "variantTitle": "3 Metres(L)",
+            "product": {
+              "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights"
+            },
+            "originalUnitPriceSet": {
+              "shopMoney": {
+                "amount": "39.99",
+                "currencyCode": "EUR"
+              }
+            }
+          }
+        ]
+      },
+      "customerJourneySummary": {
+        "ready": true,
+        "customerOrderIndex": 1,
+        "daysToConversion": null,
+        "momentsCount": {
+          "count": 0
+        },
+        "firstVisit": null,
+        "lastVisit": null
+      }
+    },
+    {
+      "id": "gid://shopify/Order/19037710254168",
+      "name": "#1003",
+      "createdAt": "2026-11-28T19:22:08Z",
+      "processedAt": "2026-11-28T19:22:07Z",
+      "cancelledAt": null,
+      "cancelReason": null,
+      "test": false,
+      "sourceName": "web",
+      "displayFinancialStatus": "PAID",
+      "displayFulfillmentStatus": "FULFILLED",
+      "returnStatus": "NO_RETURN",
+      "paymentGatewayNames": [
+        "Oceanpayment(Direct)"
+      ],
+      "tags": [],
+      "totalPriceSet": {
+        "shopMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        },
+        "presentmentMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "subtotalPriceSet": {
+        "shopMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalShippingPriceSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalDiscountsSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalTaxSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "currentTotalPriceSet": {
+        "shopMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalRefundedSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalReceivedSet": {
+        "shopMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "shippingAddress": {
+        "countryCodeV2": "ES"
+      },
+      "billingAddress": {
+        "countryCodeV2": "ES"
+      },
+      "disputes": [],
+      "risk": {
+        "recommendation": "ACCEPT",
+        "assessments": [
+          {
+            "riskLevel": "LOW",
+            "provider": null,
+            "facts": [
+              {
+                "description": "Characteristics of this order are similar to non-fraudulent orders observed in the past",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "There was 1 payment attempt",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Payment was made with 1 credit card",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Shipping address is 3 miles from location of IP address",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Billing country matches the country from which the order was placed",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "The IP address used to place the order isn't a high risk internet connection (web proxy)",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Card Verification Value (CVV) isn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address or credit card's address wasn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address ZIP or postal code isn't available to match with credit card's registered address",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Location of IP address used to place the order is Valencia, Valencia, Spain",
+                "sentiment": "NEUTRAL"
+              }
+            ]
+          }
+        ]
+      },
+      "refunds": [],
+      "transactions": [
+        {
+          "kind": "SALE",
+          "status": "SUCCESS",
+          "gateway": "Oceanpayment(Direct)",
+          "formattedGateway": "Oceanpayment(direct)",
+          "createdAt": "2026-11-28T19:22:04Z",
+          "test": false,
+          "errorCode": null,
+          "amountSet": {
+            "shopMoney": {
+              "amount": "39.99",
+              "currencyCode": "EUR"
+            }
+          },
+          "paymentDetails": {
+            "__typename": "CardPaymentDetails",
+            "company": "Visa",
+            "paymentMethodName": "card",
+            "wallet": null,
+            "avsResultCode": null,
+            "cvvResultCode": null
+          }
+        }
+      ],
+      "lineItems": {
+        "nodes": [
+          {
+            "title": "Glomyx™ Smart Animated Christmas Balcony Lights",
+            "quantity": 1,
+            "sku": null,
+            "variantTitle": "3 Metres(L)",
+            "product": {
+              "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights"
+            },
+            "originalUnitPriceSet": {
+              "shopMoney": {
+                "amount": "39.99",
+                "currencyCode": "EUR"
+              }
+            }
+          }
+        ]
+      },
+      "customerJourneySummary": {
+        "ready": true,
+        "customerOrderIndex": 1,
+        "daysToConversion": 1,
+        "momentsCount": {
+          "count": 1
+        },
+        "firstVisit": {
+          "source": "an unknown source",
+          "sourceType": null,
+          "sourceDescription": "1st session from an unknown source",
+          "referrerUrl": null,
+          "landingPage": "https://glomyx.com/products/glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+          "occurredAt": "2026-11-28T19:12:51Z",
+          "utmParameters": {
+            "source": "tiktok",
+            "medium": "paid",
+            "campaign": "11.28-bran-灯带",
+            "content": null,
+            "term": null
+          }
+        },
+        "lastVisit": {
+          "source": "an unknown source",
+          "sourceType": null,
+          "sourceDescription": "1st session from an unknown source",
+          "referrerUrl": null,
+          "landingPage": "https://glomyx.com/products/glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+          "occurredAt": "2026-11-28T19:12:51Z",
+          "utmParameters": {
+            "source": "tiktok",
+            "medium": "paid",
+            "campaign": "11.28-bran-灯带",
+            "content": null,
+            "term": null
+          }
+        }
+      }
+    },
+    {
+      "id": "gid://shopify/Order/19040173293656",
+      "name": "#Glomyx21004",
+      "createdAt": "2026-11-29T13:28:35Z",
+      "processedAt": "2026-11-29T13:28:33Z",
+      "cancelledAt": null,
+      "cancelReason": null,
+      "test": false,
+      "sourceName": "web",
+      "displayFinancialStatus": "PAID",
+      "displayFulfillmentStatus": "FULFILLED",
+      "returnStatus": "NO_RETURN",
+      "paymentGatewayNames": [
+        "Oceanpayment(Direct)"
+      ],
+      "tags": [],
+      "totalPriceSet": {
+        "shopMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        },
+        "presentmentMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        }
+      },
+      "subtotalPriceSet": {
+        "shopMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalShippingPriceSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalDiscountsSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalTaxSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "currentTotalPriceSet": {
+        "shopMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalRefundedSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalReceivedSet": {
+        "shopMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        }
+      },
+      "shippingAddress": {
+        "countryCodeV2": "PT"
+      },
+      "billingAddress": {
+        "countryCodeV2": "PT"
+      },
+      "disputes": [],
+      "risk": {
+        "recommendation": "ACCEPT",
+        "assessments": [
+          {
+            "riskLevel": "LOW",
+            "provider": null,
+            "facts": [
+              {
+                "description": "Characteristics of this order are similar to non-fraudulent orders observed in the past",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "There was 1 payment attempt",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Payment was made with 1 credit card",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Billing country matches the country from which the order was placed",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "The IP address used to place the order isn't a high risk internet connection (web proxy)",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Card Verification Value (CVV) isn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address or credit card's address wasn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address ZIP or postal code isn't available to match with credit card's registered address",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Location of IP address used to place the order is Portugal",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Shipping address is 111 miles from location of IP address",
+                "sentiment": "NEUTRAL"
+              }
+            ]
+          }
+        ]
+      },
+      "refunds": [],
+      "transactions": [
+        {
+          "kind": "SALE",
+          "status": "SUCCESS",
+          "gateway": "Oceanpayment(Direct)",
+          "formattedGateway": "Oceanpayment(direct)",
+          "createdAt": "2026-11-29T13:28:29Z",
+          "test": false,
+          "errorCode": null,
+          "amountSet": {
+            "shopMoney": {
+              "amount": "36.9",
+              "currencyCode": "EUR"
+            }
+          },
+          "paymentDetails": {
+            "__typename": "CardPaymentDetails",
+            "company": "Visa",
+            "paymentMethodName": "card",
+            "wallet": null,
+            "avsResultCode": null,
+            "cvvResultCode": null
+          }
+        }
+      ],
+      "lineItems": {
+        "nodes": [
+          {
+            "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+            "quantity": 1,
+            "sku": "GLX-CAM-BK",
+            "variantTitle": "Black",
+            "product": {
+              "handle": "glomyx-4k-64mp-flip-screen-digital-camera"
+            },
+            "originalUnitPriceSet": {
+              "shopMoney": {
+                "amount": "36.9",
+                "currencyCode": "EUR"
+              }
+            }
+          }
+        ]
+      },
+      "customerJourneySummary": {
+        "ready": true,
+        "customerOrderIndex": 1,
+        "daysToConversion": 1,
+        "momentsCount": {
+          "count": 2
+        },
+        "firstVisit": {
+          "source": "https://www.tiktok.com/",
+          "sourceType": null,
+          "sourceDescription": "1st session from tiktok.com",
+          "referrerUrl": "https://www.tiktok.com/",
+          "landingPage": "https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera",
+          "occurredAt": "2026-11-29T13:22:51Z",
+          "utmParameters": {
+            "source": "tiktok",
+            "medium": "paid",
+            "campaign": "1128-bran-相机",
+            "content": null,
+            "term": null
+          }
+        },
+        "lastVisit": {
+          "source": "direct",
+          "sourceType": null,
+          "sourceDescription": "Converted after a direct visit",
+          "referrerUrl": null,
+          "landingPage": "https://glomyx.com/checkouts/cn/hWNJhyYtuT9qdmpYm0mBEw3X/en-pt",
+          "occurredAt": "2026-11-29T13:25:09Z",
+          "utmParameters": null
+        }
+      }
+    },
+    {
+      "id": "gid://shopify/Order/19041426145368",
+      "name": "#Glomyx21005",
+      "createdAt": "2026-11-29T19:37:40Z",
+      "processedAt": "2026-11-29T19:37:39Z",
+      "cancelledAt": null,
+      "cancelReason": null,
+      "test": false,
+      "sourceName": "web",
+      "displayFinancialStatus": "PAID",
+      "displayFulfillmentStatus": "FULFILLED",
+      "returnStatus": "NO_RETURN",
+      "paymentGatewayNames": [
+        "Oceanpayment(Direct)"
+      ],
+      "tags": [],
+      "totalPriceSet": {
+        "shopMoney": {
+          "amount": "36.99",
+          "currencyCode": "EUR"
+        },
+        "presentmentMoney": {
+          "amount": "36.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "subtotalPriceSet": {
+        "shopMoney": {
+          "amount": "36.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalShippingPriceSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalDiscountsSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalTaxSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "currentTotalPriceSet": {
+        "shopMoney": {
+          "amount": "36.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalRefundedSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalReceivedSet": {
+        "shopMoney": {
+          "amount": "36.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "shippingAddress": {
+        "countryCodeV2": "IE"
+      },
+      "billingAddress": {
+        "countryCodeV2": "IE"
+      },
+      "disputes": [],
+      "risk": {
+        "recommendation": "ACCEPT",
+        "assessments": [
+          {
+            "riskLevel": "LOW",
+            "provider": null,
+            "facts": [
+              {
+                "description": "Characteristics of this order are similar to non-fraudulent orders observed in the past",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "There were 3 payment attempts",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Payment was attempted with 2 credit cards",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Shipping address is 10 miles from location of IP address",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Billing country matches the country from which the order was placed",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "The IP address used to place the order isn't a high risk internet connection (web proxy)",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Card Verification Value (CVV) isn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address or credit card's address wasn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address ZIP or postal code isn't available to match with credit card's registered address",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Location of IP address used to place the order is Tralee, Co Kerry, Ireland",
+                "sentiment": "NEUTRAL"
+              }
+            ]
+          }
+        ]
+      },
+      "refunds": [],
+      "transactions": [
+        {
+          "kind": "SALE",
+          "status": "FAILURE",
+          "gateway": "Oceanpayment(Direct)",
+          "formattedGateway": "Oceanpayment(direct)",
+          "createdAt": "2026-11-29T19:35:42Z",
+          "test": false,
+          "errorCode": "CARD_DECLINED",
+          "amountSet": {
+            "shopMoney": {
+              "amount": "36.99",
+              "currencyCode": "EUR"
+            }
+          },
+          "paymentDetails": {
+            "__typename": "CardPaymentDetails",
+            "company": "Visa",
+            "paymentMethodName": "card",
+            "wallet": null,
+            "avsResultCode": null,
+            "cvvResultCode": null
+          }
+        },
+        {
+          "kind": "SALE",
+          "status": "FAILURE",
+          "gateway": "Oceanpayment(Direct)",
+          "formattedGateway": "Oceanpayment(direct)",
+          "createdAt": "2026-11-29T19:36:11Z",
+          "test": false,
+          "errorCode": "CARD_DECLINED",
+          "amountSet": {
+            "shopMoney": {
+              "amount": "36.99",
+              "currencyCode": "EUR"
+            }
+          },
+          "paymentDetails": {
+            "__typename": "CardPaymentDetails",
+            "company": "Visa",
+            "paymentMethodName": "card",
+            "wallet": null,
+            "avsResultCode": null,
+            "cvvResultCode": null
+          }
+        },
+        {
+          "kind": "SALE",
+          "status": "SUCCESS",
+          "gateway": "Oceanpayment(Direct)",
+          "formattedGateway": "Oceanpayment(direct)",
+          "createdAt": "2026-11-29T19:37:35Z",
+          "test": false,
+          "errorCode": null,
+          "amountSet": {
+            "shopMoney": {
+              "amount": "36.99",
+              "currencyCode": "EUR"
+            }
+          },
+          "paymentDetails": {
+            "__typename": "CardPaymentDetails",
+            "company": "Visa",
+            "paymentMethodName": "card",
+            "wallet": null,
+            "avsResultCode": null,
+            "cvvResultCode": null
+          }
+        }
+      ],
+      "lineItems": {
+        "nodes": [
+          {
+            "title": "Glomyx™ Smart Animated Christmas Balcony Lights",
+            "quantity": 1,
+            "sku": null,
+            "variantTitle": "2 Metres (M)",
+            "product": {
+              "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights"
+            },
+            "originalUnitPriceSet": {
+              "shopMoney": {
+                "amount": "36.99",
+                "currencyCode": "EUR"
+              }
+            }
+          }
+        ]
+      },
+      "customerJourneySummary": {
+        "ready": true,
+        "customerOrderIndex": 1,
+        "daysToConversion": 1,
+        "momentsCount": {
+          "count": 1
+        },
+        "firstVisit": {
+          "source": "an unknown source",
+          "sourceType": null,
+          "sourceDescription": "1st session from an unknown source",
+          "referrerUrl": null,
+          "landingPage": "https://glomyx.com/products/glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+          "occurredAt": "2026-11-29T19:34:04Z",
+          "utmParameters": {
+            "source": "tiktok",
+            "medium": "paid",
+            "campaign": "11.28-bran-灯带 的副本 1",
+            "content": null,
+            "term": null
+          }
+        },
+        "lastVisit": {
+          "source": "an unknown source",
+          "sourceType": null,
+          "sourceDescription": "1st session from an unknown source",
+          "referrerUrl": null,
+          "landingPage": "https://glomyx.com/products/glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+          "occurredAt": "2026-11-29T19:34:04Z",
+          "utmParameters": {
+            "source": "tiktok",
+            "medium": "paid",
+            "campaign": "11.28-bran-灯带 的副本 1",
+            "content": null,
+            "term": null
+          }
+        }
+      }
+    },
+    {
+      "id": "gid://shopify/Order/19044458758232",
+      "name": "#Glomyx21006",
+      "createdAt": "2026-11-30T15:09:23Z",
+      "processedAt": "2026-11-30T15:09:22Z",
+      "cancelledAt": null,
+      "cancelReason": null,
+      "test": false,
+      "sourceName": "web",
+      "displayFinancialStatus": "PAID",
+      "displayFulfillmentStatus": "FULFILLED",
+      "returnStatus": "NO_RETURN",
+      "paymentGatewayNames": [
+        "Oceanpayment(Direct)"
+      ],
+      "tags": [],
+      "totalPriceSet": {
+        "shopMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        },
+        "presentmentMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        }
+      },
+      "subtotalPriceSet": {
+        "shopMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalShippingPriceSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalDiscountsSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalTaxSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "currentTotalPriceSet": {
+        "shopMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalRefundedSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalReceivedSet": {
+        "shopMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        }
+      },
+      "shippingAddress": {
+        "countryCodeV2": "IE"
+      },
+      "billingAddress": {
+        "countryCodeV2": "IE"
+      },
+      "disputes": [],
+      "risk": {
+        "recommendation": "ACCEPT",
+        "assessments": [
+          {
+            "riskLevel": "LOW",
+            "provider": null,
+            "facts": [
+              {
+                "description": "Characteristics of this order are similar to non-fraudulent orders observed in the past",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "There was 1 payment attempt",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Payment was made with 1 credit card",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Billing country matches the country from which the order was placed",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "The IP address used to place the order isn't a high risk internet connection (web proxy)",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Card Verification Value (CVV) isn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address or credit card's address wasn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address ZIP or postal code isn't available to match with credit card's registered address",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Location of IP address used to place the order is Ireland",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Shipping address is 156 miles from location of IP address",
+                "sentiment": "NEGATIVE"
+              }
+            ]
+          }
+        ]
+      },
+      "refunds": [],
+      "transactions": [
+        {
+          "kind": "SALE",
+          "status": "SUCCESS",
+          "gateway": "Oceanpayment(Direct)",
+          "formattedGateway": "Oceanpayment(direct)",
+          "createdAt": "2026-11-30T15:09:19Z",
+          "test": false,
+          "errorCode": null,
+          "amountSet": {
+            "shopMoney": {
+              "amount": "36.9",
+              "currencyCode": "EUR"
+            }
+          },
+          "paymentDetails": {
+            "__typename": "CardPaymentDetails",
+            "company": "Visa",
+            "paymentMethodName": "card",
+            "wallet": null,
+            "avsResultCode": null,
+            "cvvResultCode": null
+          }
+        }
+      ],
+      "lineItems": {
+        "nodes": [
+          {
+            "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+            "quantity": 1,
+            "sku": "GLX-CAM-BK",
+            "variantTitle": "Black",
+            "product": {
+              "handle": "glomyx-4k-64mp-flip-screen-digital-camera"
+            },
+            "originalUnitPriceSet": {
+              "shopMoney": {
+                "amount": "36.9",
+                "currencyCode": "EUR"
+              }
+            }
+          }
+        ]
+      },
+      "customerJourneySummary": {
+        "ready": true,
+        "customerOrderIndex": 1,
+        "daysToConversion": 1,
+        "momentsCount": {
+          "count": 7
+        },
+        "firstVisit": {
+          "source": "https://www.tiktok.com/",
+          "sourceType": null,
+          "sourceDescription": "1st session from tiktok.com",
+          "referrerUrl": "https://www.tiktok.com/",
+          "landingPage": "https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera",
+          "occurredAt": "2026-11-29T22:14:35Z",
+          "utmParameters": {
+            "source": "tiktok",
+            "medium": "paid",
+            "campaign": "1128-bran-相机",
+            "content": null,
+            "term": null
+          }
+        },
+        "lastVisit": {
+          "source": "https://www.tiktok.com",
+          "sourceType": null,
+          "sourceDescription": "Converted after a visit from tiktok.com",
+          "referrerUrl": "https://www.tiktok.com",
+          "landingPage": "https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera",
+          "occurredAt": "2026-11-30T15:07:23Z",
+          "utmParameters": {
+            "source": "tiktok",
+            "medium": "paid",
+            "campaign": "1128-bran-相机",
+            "content": null,
+            "term": null
+          }
+        }
+      }
+    },
+    {
+      "id": "gid://shopify/Order/19045427642456",
+      "name": "#Glomyx21007",
+      "createdAt": "2026-11-30T19:08:39Z",
+      "processedAt": "2026-11-30T19:08:37Z",
+      "cancelledAt": null,
+      "cancelReason": null,
+      "test": false,
+      "sourceName": "web",
+      "displayFinancialStatus": "PAID",
+      "displayFulfillmentStatus": "FULFILLED",
+      "returnStatus": "NO_RETURN",
+      "paymentGatewayNames": [
+        "ApplePay"
+      ],
+      "tags": [],
+      "totalPriceSet": {
+        "shopMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        },
+        "presentmentMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "subtotalPriceSet": {
+        "shopMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalShippingPriceSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalDiscountsSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalTaxSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "currentTotalPriceSet": {
+        "shopMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalRefundedSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalReceivedSet": {
+        "shopMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "shippingAddress": {
+        "countryCodeV2": "CH"
+      },
+      "billingAddress": {
+        "countryCodeV2": "CH"
+      },
+      "disputes": [],
+      "risk": {
+        "recommendation": "ACCEPT",
+        "assessments": [
+          {
+            "riskLevel": "LOW",
+            "provider": null,
+            "facts": [
+              {
+                "description": "Characteristics of this order are similar to non-fraudulent orders observed in the past",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "There was 1 payment attempt",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Shipping address is 5 miles from location of IP address",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Billing country matches the country from which the order was placed",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "The IP address used to place the order isn't a high risk internet connection (web proxy)",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Card Verification Value (CVV) isn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address or credit card's address wasn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address ZIP or postal code isn't available to match with credit card's registered address",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "A payment method other than a credit card was used",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Location of IP address used to place the order is Lucerne, Lucerne, Switzerland",
+                "sentiment": "NEUTRAL"
+              }
+            ]
+          }
+        ]
+      },
+      "refunds": [],
+      "transactions": [
+        {
+          "kind": "SALE",
+          "status": "SUCCESS",
+          "gateway": "ApplePay",
+          "formattedGateway": "Apple Pay",
+          "createdAt": "2026-11-30T19:08:14Z",
+          "test": false,
+          "errorCode": null,
+          "amountSet": {
+            "shopMoney": {
+              "amount": "39.99",
+              "currencyCode": "EUR"
+            }
+          },
+          "paymentDetails": null
+        }
+      ],
+      "lineItems": {
+        "nodes": [
+          {
+            "title": "Glomyx™ Smart Animated Christmas Balcony Lights",
+            "quantity": 1,
+            "sku": null,
+            "variantTitle": "3 Metres(L)",
+            "product": {
+              "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights"
+            },
+            "originalUnitPriceSet": {
+              "shopMoney": {
+                "amount": "39.99",
+                "currencyCode": "EUR"
+              }
+            }
+          }
+        ]
+      },
+      "customerJourneySummary": {
+        "ready": true,
+        "customerOrderIndex": 1,
+        "daysToConversion": 1,
+        "momentsCount": {
+          "count": 3
+        },
+        "firstVisit": {
+          "source": "an unknown source",
+          "sourceType": "AD",
+          "sourceDescription": "1st session from an unknown source",
+          "referrerUrl": null,
+          "landingPage": "https://glomyx.com/products/glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+          "occurredAt": "2026-11-30T18:41:42Z",
+          "utmParameters": {
+            "source": "tiktok",
+            "medium": "paid",
+            "campaign": "11.28-bran-灯带 的副本 1",
+            "content": null,
+            "term": null
+          }
+        },
+        "lastVisit": {
+          "source": "https://shopify.com/",
+          "sourceType": null,
+          "sourceDescription": "Converted after a visit from shopify.com",
+          "referrerUrl": "https://shopify.com/",
+          "landingPage": "https://glomyx.com/",
+          "occurredAt": "2026-11-30T19:05:23Z",
+          "utmParameters": null
+        }
+      }
+    },
+    {
+      "id": "gid://shopify/Order/19050292248664",
+      "name": "#Glomyx21008",
+      "createdAt": "2026-12-01T20:15:08Z",
+      "processedAt": "2026-12-01T20:15:06Z",
+      "cancelledAt": null,
+      "cancelReason": null,
+      "test": false,
+      "sourceName": "web",
+      "displayFinancialStatus": "PAID",
+      "displayFulfillmentStatus": "FULFILLED",
+      "returnStatus": "NO_RETURN",
+      "paymentGatewayNames": [
+        "Oceanpayment(Direct)"
+      ],
+      "tags": [],
+      "totalPriceSet": {
+        "shopMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        },
+        "presentmentMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "subtotalPriceSet": {
+        "shopMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalShippingPriceSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalDiscountsSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalTaxSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "currentTotalPriceSet": {
+        "shopMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalRefundedSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalReceivedSet": {
+        "shopMoney": {
+          "amount": "39.99",
+          "currencyCode": "EUR"
+        }
+      },
+      "shippingAddress": {
+        "countryCodeV2": "IT"
+      },
+      "billingAddress": {
+        "countryCodeV2": "IT"
+      },
+      "disputes": [],
+      "risk": {
+        "recommendation": "ACCEPT",
+        "assessments": [
+          {
+            "riskLevel": "LOW",
+            "provider": null,
+            "facts": [
+              {
+                "description": "Characteristics of this order are similar to non-fraudulent orders observed in the past",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "There was 1 payment attempt",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Payment was made with 1 credit card",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Shipping address is 35 miles from location of IP address",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Billing country matches the country from which the order was placed",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "The IP address used to place the order isn't a high risk internet connection (web proxy)",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Card Verification Value (CVV) isn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address or credit card's address wasn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address ZIP or postal code isn't available to match with credit card's registered address",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Location of IP address used to place the order is Brescia, Province of Brescia, Italy",
+                "sentiment": "NEUTRAL"
+              }
+            ]
+          }
+        ]
+      },
+      "refunds": [],
+      "transactions": [
+        {
+          "kind": "SALE",
+          "status": "SUCCESS",
+          "gateway": "Oceanpayment(Direct)",
+          "formattedGateway": "Oceanpayment(direct)",
+          "createdAt": "2026-12-01T20:15:02Z",
+          "test": false,
+          "errorCode": null,
+          "amountSet": {
+            "shopMoney": {
+              "amount": "39.99",
+              "currencyCode": "EUR"
+            }
+          },
+          "paymentDetails": {
+            "__typename": "CardPaymentDetails",
+            "company": "Mastercard",
+            "paymentMethodName": "card",
+            "wallet": null,
+            "avsResultCode": null,
+            "cvvResultCode": null
+          }
+        }
+      ],
+      "lineItems": {
+        "nodes": [
+          {
+            "title": "Glomyx™ Smart Animated Christmas Balcony Lights",
+            "quantity": 1,
+            "sku": null,
+            "variantTitle": "3 Metres(L)",
+            "product": {
+              "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights"
+            },
+            "originalUnitPriceSet": {
+              "shopMoney": {
+                "amount": "39.99",
+                "currencyCode": "EUR"
+              }
+            }
+          }
+        ]
+      },
+      "customerJourneySummary": {
+        "ready": true,
+        "customerOrderIndex": 1,
+        "daysToConversion": 1,
+        "momentsCount": {
+          "count": 1
+        },
+        "firstVisit": {
+          "source": "an unknown source",
+          "sourceType": "AD",
+          "sourceDescription": "1st session from an unknown source",
+          "referrerUrl": null,
+          "landingPage": "https://glomyx.com/products/glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+          "occurredAt": "2026-12-01T20:11:01Z",
+          "utmParameters": {
+            "source": "tiktok",
+            "medium": "paid",
+            "campaign": "11.28-bran-灯带",
+            "content": null,
+            "term": null
+          }
+        },
+        "lastVisit": {
+          "source": "an unknown source",
+          "sourceType": "AD",
+          "sourceDescription": "1st session from an unknown source",
+          "referrerUrl": null,
+          "landingPage": "https://glomyx.com/products/glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+          "occurredAt": "2026-12-01T20:11:01Z",
+          "utmParameters": {
+            "source": "tiktok",
+            "medium": "paid",
+            "campaign": "11.28-bran-灯带",
+            "content": null,
+            "term": null
+          }
+        }
+      }
+    },
+    {
+      "id": "gid://shopify/Order/19051991990360",
+      "name": "#Glomyx21009",
+      "createdAt": "2026-12-02T12:12:47Z",
+      "processedAt": "2026-12-02T12:12:46Z",
+      "cancelledAt": null,
+      "cancelReason": null,
+      "test": false,
+      "sourceName": "web",
+      "displayFinancialStatus": "PAID",
+      "displayFulfillmentStatus": "FULFILLED",
+      "returnStatus": "NO_RETURN",
+      "paymentGatewayNames": [
+        "Oceanpayment(Direct)"
+      ],
+      "tags": [],
+      "totalPriceSet": {
+        "shopMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        },
+        "presentmentMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        }
+      },
+      "subtotalPriceSet": {
+        "shopMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalShippingPriceSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalDiscountsSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalTaxSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "currentTotalPriceSet": {
+        "shopMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalRefundedSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalReceivedSet": {
+        "shopMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        }
+      },
+      "shippingAddress": {
+        "countryCodeV2": "IE"
+      },
+      "billingAddress": {
+        "countryCodeV2": "IE"
+      },
+      "disputes": [],
+      "risk": {
+        "recommendation": "ACCEPT",
+        "assessments": [
+          {
+            "riskLevel": "LOW",
+            "provider": null,
+            "facts": [
+              {
+                "description": "Characteristics of this order are similar to non-fraudulent orders observed in the past",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "There was 1 payment attempt",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Payment was made with 1 credit card",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Billing country matches the country from which the order was placed",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "The IP address used to place the order isn't a high risk internet connection (web proxy)",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Card Verification Value (CVV) isn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address or credit card's address wasn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address ZIP or postal code isn't available to match with credit card's registered address",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Location of IP address used to place the order is Ireland",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Shipping address is 132 miles from location of IP address",
+                "sentiment": "NEUTRAL"
+              }
+            ]
+          }
+        ]
+      },
+      "refunds": [],
+      "transactions": [
+        {
+          "kind": "SALE",
+          "status": "SUCCESS",
+          "gateway": "Oceanpayment(Direct)",
+          "formattedGateway": "Oceanpayment(direct)",
+          "createdAt": "2026-12-02T12:12:42Z",
+          "test": false,
+          "errorCode": null,
+          "amountSet": {
+            "shopMoney": {
+              "amount": "36.9",
+              "currencyCode": "EUR"
+            }
+          },
+          "paymentDetails": {
+            "__typename": "CardPaymentDetails",
+            "company": "Visa",
+            "paymentMethodName": "card",
+            "wallet": null,
+            "avsResultCode": null,
+            "cvvResultCode": null
+          }
+        }
+      ],
+      "lineItems": {
+        "nodes": [
+          {
+            "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+            "quantity": 1,
+            "sku": "GLX-CAM-BK",
+            "variantTitle": "Black",
+            "product": {
+              "handle": "glomyx-4k-64mp-flip-screen-digital-camera"
+            },
+            "originalUnitPriceSet": {
+              "shopMoney": {
+                "amount": "36.9",
+                "currencyCode": "EUR"
+              }
+            }
+          }
+        ]
+      },
+      "customerJourneySummary": {
+        "ready": true,
+        "customerOrderIndex": 1,
+        "daysToConversion": 1,
+        "momentsCount": {
+          "count": 2
+        },
+        "firstVisit": {
+          "source": "https://www.tiktok.com/",
+          "sourceType": null,
+          "sourceDescription": "1st session from tiktok.com",
+          "referrerUrl": "https://www.tiktok.com/",
+          "landingPage": "https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera",
+          "occurredAt": "2026-12-02T11:27:13Z",
+          "utmParameters": {
+            "source": "tiktok",
+            "medium": "paid",
+            "campaign": "1128-bran-相机",
+            "content": null,
+            "term": null
+          }
+        },
+        "lastVisit": {
+          "source": "direct",
+          "sourceType": null,
+          "sourceDescription": "Converted after a direct visit",
+          "referrerUrl": "https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera",
+          "landingPage": "https://glomyx.com/checkouts/cn/hWNJoqVSD682TWccebX8fUg7/en-ie",
+          "occurredAt": "2026-12-02T12:11:37Z",
+          "utmParameters": null
+        }
+      }
+    },
+    {
+      "id": "gid://shopify/Order/19052907724888",
+      "name": "#Glomyx21010",
+      "createdAt": "2026-12-02T19:40:08Z",
+      "processedAt": "2026-12-02T19:40:07Z",
+      "cancelledAt": null,
+      "cancelReason": null,
+      "test": false,
+      "sourceName": "web",
+      "displayFinancialStatus": "PAID",
+      "displayFulfillmentStatus": "FULFILLED",
+      "returnStatus": "NO_RETURN",
+      "paymentGatewayNames": [
+        "Oceanpayment(Direct)"
+      ],
+      "tags": [],
+      "totalPriceSet": {
+        "shopMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        },
+        "presentmentMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        }
+      },
+      "subtotalPriceSet": {
+        "shopMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalShippingPriceSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalDiscountsSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalTaxSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "currentTotalPriceSet": {
+        "shopMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalRefundedSet": {
+        "shopMoney": {
+          "amount": "0.0",
+          "currencyCode": "EUR"
+        }
+      },
+      "totalReceivedSet": {
+        "shopMoney": {
+          "amount": "36.9",
+          "currencyCode": "EUR"
+        }
+      },
+      "shippingAddress": {
+        "countryCodeV2": "RO"
+      },
+      "billingAddress": {
+        "countryCodeV2": "RO"
+      },
+      "disputes": [],
+      "risk": {
+        "recommendation": "ACCEPT",
+        "assessments": [
+          {
+            "riskLevel": "LOW",
+            "provider": null,
+            "facts": [
+              {
+                "description": "Characteristics of this order are similar to non-fraudulent orders observed in the past",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "There was 1 payment attempt",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Payment was made with 1 credit card",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Shipping address is 1 mile from location of IP address",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Billing country matches the country from which the order was placed",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "The IP address used to place the order isn't a high risk internet connection (web proxy)",
+                "sentiment": "POSITIVE"
+              },
+              {
+                "description": "Card Verification Value (CVV) isn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address or credit card's address wasn't available",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Billing address ZIP or postal code isn't available to match with credit card's registered address",
+                "sentiment": "NEUTRAL"
+              },
+              {
+                "description": "Location of IP address used to place the order is Bistriţa, Bistrița-Năsăud County, Romania",
+                "sentiment": "NEUTRAL"
+              }
+            ]
+          }
+        ]
+      },
+      "refunds": [],
+      "transactions": [
+        {
+          "kind": "SALE",
+          "status": "SUCCESS",
+          "gateway": "Oceanpayment(Direct)",
+          "formattedGateway": "Oceanpayment(direct)",
+          "createdAt": "2026-12-02T19:40:03Z",
+          "test": false,
+          "errorCode": null,
+          "amountSet": {
+            "shopMoney": {
+              "amount": "36.9",
+              "currencyCode": "EUR"
+            }
+          },
+          "paymentDetails": {
+            "__typename": "CardPaymentDetails",
+            "company": "Visa",
+            "paymentMethodName": "card",
+            "wallet": null,
+            "avsResultCode": null,
+            "cvvResultCode": null
+          }
+        }
+      ],
+      "lineItems": {
+        "nodes": [
+          {
+            "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+            "quantity": 1,
+            "sku": "GLX-CAM-WH",
+            "variantTitle": "White",
+            "product": {
+              "handle": "glomyx-4k-64mp-flip-screen-digital-camera"
+            },
+            "originalUnitPriceSet": {
+              "shopMoney": {
+                "amount": "36.9",
+                "currencyCode": "EUR"
+              }
+            }
+          }
+        ]
+      },
+      "customerJourneySummary": {
+        "ready": true,
+        "customerOrderIndex": 1,
+        "daysToConversion": 1,
+        "momentsCount": {
+          "count": 1
+        },
+        "firstVisit": {
+          "source": "https://www.tiktok.com/",
+          "sourceType": null,
+          "sourceDescription": "1st session from tiktok.com",
+          "referrerUrl": "https://www.tiktok.com/",
+          "landingPage": "https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera",
+          "occurredAt": "2026-12-02T19:35:57Z",
+          "utmParameters": {
+            "source": "tiktok",
+            "medium": "paid",
+            "campaign": "1128-bran-相机",
+            "content": null,
+            "term": null
+          }
+        },
+        "lastVisit": {
+          "source": "https://www.tiktok.com/",
+          "sourceType": null,
+          "sourceDescription": "1st session from tiktok.com",
+          "referrerUrl": "https://www.tiktok.com/",
+          "landingPage": "https://glomyx.com/products/glomyx-4k-64mp-flip-screen-digital-camera",
+          "occurredAt": "2026-12-02T19:35:57Z",
+          "utmParameters": {
+            "source": "tiktok",
+            "medium": "paid",
+            "campaign": "1128-bran-相机",
+            "content": null,
+            "term": null
+          }
+        }
+      }
+    }
+  ]
+}

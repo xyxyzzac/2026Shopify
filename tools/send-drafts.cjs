@@ -16,8 +16,12 @@ const LEDGER = '.tools/sent-ledger.json';
 const ledger = fs.existsSync(LEDGER) ? JSON.parse(fs.readFileSync(LEDGER, 'utf8')) : {};
 const keyOf = (o) => crypto.createHash('sha256').update([o.from, o.to, o.subject || '', o.text || ''].join('\u0000')).digest('hex').slice(0, 32);
 
+// MAIL_SMTP_HOST / MAIL_SMTP_PORT / MAIL_SMTP_SECURE 环境变量可覆盖（同 mail-send.cjs，2026-12-20）
+const smtpHost = process.env.MAIL_SMTP_HOST || creds.smtpHost;
+const smtpPort = Number(process.env.MAIL_SMTP_PORT || creds.smtpPort);
+const smtpSecure = process.env.MAIL_SMTP_SECURE ? String(process.env.MAIL_SMTP_SECURE).toLowerCase() === 'true' : smtpPort === 465;
 const transport = nodemailer.createTransport({
-  host: creds.smtpHost, port: creds.smtpPort, secure: true,
+  host: smtpHost, port: smtpPort, secure: smtpSecure, requireTLS: !smtpSecure,
   auth: { user: from, pass },
   tls: { rejectUnauthorized: false },
 });

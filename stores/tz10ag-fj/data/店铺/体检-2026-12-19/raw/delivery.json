@@ -1,0 +1,89 @@
+{
+  "deliveryProfiles": {
+    "nodes": [
+      {
+        "id": "gid://shopify/DeliveryProfile/118891413592",
+        "name": "General profile",
+        "default": true,
+        "profileLocationGroups": [
+          {
+            "locationGroup": {
+              "id": "gid://shopify/DeliveryLocationGroup/120416600152"
+            },
+            "locationGroupZones": {
+              "nodes": [
+                {
+                  "zone": {
+                    "id": "gid://shopify/DeliveryZone/517470715992",
+                    "name": "Domestic",
+                    "countries": [
+                      {
+                        "code": {
+                          "countryCode": "US",
+                          "restOfWorld": false
+                        }
+                      }
+                    ]
+                  },
+                  "methodDefinitions": {
+                    "nodes": [
+                      {
+                        "id": "gid://shopify/DeliveryMethodDefinition/972107317336",
+                        "name": "Standard",
+                        "active": true,
+                        "description": null,
+                        "rateProvider": {
+                          "price": {
+                            "amount": "8.0",
+                            "currencyCode": "USD"
+                          }
+                        },
+                        "methodConditions": []
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryMethodDefinition/972107317336?source=RateRangeCondition&source_id=316063973464",
+                        "name": "Standard",
+                        "active": true,
+                        "description": null,
+                        "rateProvider": {
+                          "price": {
+                            "amount": "0.0",
+                            "currencyCode": "USD"
+                          }
+                        },
+                        "methodConditions": [
+                          {
+                            "field": "TOTAL_PRICE",
+                            "operator": "GREATER_THAN_OR_EQUAL_TO",
+                            "conditionCriteria": {
+                              "__typename": "MoneyV2",
+                              "amount": "70.0",
+                              "currencyCode": "USD"
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "gid://shopify/DeliveryMethodDefinition/972107350104",
+                        "name": "Express",
+                        "active": true,
+                        "description": null,
+                        "rateProvider": {
+                          "price": {
+                            "amount": "15.0",
+                            "currencyCode": "USD"
+                          }
+                        },
+                        "methodConditions": []
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

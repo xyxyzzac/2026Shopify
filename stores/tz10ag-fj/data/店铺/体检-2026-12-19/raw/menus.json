@@ -1,0 +1,126 @@
+{
+  "menus": {
+    "nodes": [
+      {
+        "handle": "main-menu",
+        "title": "Main menu",
+        "items": [
+          {
+            "title": "Home",
+            "url": "/",
+            "type": "FRONTPAGE",
+            "items": []
+          },
+          {
+            "title": "Shop",
+            "url": "/pages/shop",
+            "type": "HTTP",
+            "items": []
+          },
+          {
+            "title": "Contact Us",
+            "url": "/pages/contact-us",
+            "type": "PAGE",
+            "items": []
+          }
+        ]
+      },
+      {
+        "handle": "footer",
+        "title": "Footer menu",
+        "items": [
+          {
+            "title": "Search",
+            "url": "/search",
+            "type": "SEARCH",
+            "items": []
+          },
+          {
+            "title": "Your Privacy Choices",
+            "url": "/pages/data-sharing-opt-out",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "Terms & Conditions",
+            "url": "/pages/terms-of-service",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "Intellectual Property Rights",
+            "url": "/pages/intellectual-property-rights",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "Contact Us",
+            "url": "/pages/contact-us",
+            "type": "PAGE",
+            "items": []
+          }
+        ]
+      },
+      {
+        "handle": "customer-account-main-menu",
+        "title": "main menu-1",
+        "items": [
+          {
+            "title": "Home",
+            "url": "/",
+            "type": "FRONTPAGE",
+            "items": []
+          }
+        ]
+      },
+      {
+        "handle": "info",
+        "title": "INFO",
+        "items": [
+          {
+            "title": "ABOUT US",
+            "url": "/pages/about-us",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "CONTACT US",
+            "url": "/pages/contact-us",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "Privacy Policy",
+            "url": "/pages/privacy-policy",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "Return Policy",
+            "url": "/pages/return-policy",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "SHIPPING & DELIVERY",
+            "url": "/pages/shipping-delivery",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "Terms & Conditions",
+            "url": "/pages/terms-of-service",
+            "type": "PAGE",
+            "items": []
+          },
+          {
+            "title": "Intellectual Property Rights",
+            "url": "/pages/intellectual-property-rights",
+            "type": "PAGE",
+            "items": []
+          }
+        ]
+      }
+    ]
+  }
+}

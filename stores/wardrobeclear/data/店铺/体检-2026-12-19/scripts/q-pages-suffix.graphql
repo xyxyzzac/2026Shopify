@@ -1,0 +1,5 @@
+query PageSuffix {
+  pages(first: 50) {
+    nodes { handle templateSuffix isPublished }
+  }
+}

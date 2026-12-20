@@ -1,0 +1,14 @@
+query MenuAudit {
+  menus(first: 20) {
+    nodes {
+      handle
+      title
+      items {
+        title
+        url
+        type
+        items { title url type }
+      }
+    }
+  }
+}

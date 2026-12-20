@@ -1,0 +1,2377 @@
+[
+ {
+  "filename": "assets/base.css",
+  "size": "135504",
+  "updatedAt": "2026-12-01T10:00:30Z"
+ },
+ {
+  "filename": "assets/categories-section.min.css",
+  "size": "3469",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/cursor-close.svg",
+  "size": "797",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/cursor-zoom-in.svg",
+  "size": "312",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/custom.js",
+  "size": "80221",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/customer.min.js",
+  "size": "2167",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/day.js",
+  "size": "8377",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/day.min.js",
+  "size": "7134",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/ecomposer.json",
+  "size": "6368",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/es-photoswipe.min.js",
+  "size": "60033",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/facets.css",
+  "size": "16092",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/facets.min.js",
+  "size": "15418",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/global.min.js",
+  "size": "157766",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-accordion.css",
+  "size": "5662",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-announcement-bar.css",
+  "size": "3638",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-banner.css",
+  "size": "3863",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-blog-post.css",
+  "size": "5642",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-bundle-product.css",
+  "size": "8990",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-cart-drawer.css",
+  "size": "17625",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-collections-list.css",
+  "size": "19608",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-compare.css",
+  "size": "3234",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-contact.css",
+  "size": "3584",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-countdown.css",
+  "size": "3607",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-currencies.js",
+  "size": "25450",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-customer.css",
+  "size": "11109",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-exit-popup.css",
+  "size": "3930",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-hero.css",
+  "size": "5148",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-icon-box.css",
+  "size": "10156",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-icon-social.css",
+  "size": "7704",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-image-with-text.css",
+  "size": "8105",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-list-categories.css",
+  "size": "4779",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-lookbook-products.css",
+  "size": "6933",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-lookbook.css",
+  "size": "7468",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-main-article.css",
+  "size": "7973",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-main-blog.css",
+  "size": "1582",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-main-cart.css",
+  "size": "13742",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-main-collection.css",
+  "size": "15032",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-main-compare.css",
+  "size": "4000",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-newsletter-popup.css",
+  "size": "2716",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-pagination.css",
+  "size": "1755",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-pickup-availability.css",
+  "size": "1902",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-policy.css",
+  "size": "1731",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-price-tables.css",
+  "size": "2805",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-product-card.scss.css",
+  "size": "56376",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-product-tabs.css",
+  "size": "6372",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-quick-order-list.css",
+  "size": "3382",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-search-form.css",
+  "size": "18368",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-section-password.css",
+  "size": "0",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-slideshow.css",
+  "size": "15010",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-sticky-atc.css",
+  "size": "2016",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-tabs-collections.css",
+  "size": "3408",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-top-bar.css",
+  "size": "2533",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/hdt-widget.css",
+  "size": "11527",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/heading.css",
+  "size": "2843",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/importmap.min.js",
+  "size": "33126",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/newsletter.css",
+  "size": "5158",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/testimonials.css",
+  "size": "30068",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/theme.css",
+  "size": "205017",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/top-head.css",
+  "size": "1495",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "assets/vendor.min.js",
+  "size": "125829",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/ai_gen_block_025b81a.liquid",
+  "size": "2300",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/ai_gen_block_f849b00.liquid",
+  "size": "5670",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/button.liquid",
+  "size": "10744",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/group.liquid",
+  "size": "1758",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/heading.liquid",
+  "size": "3874",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/line.liquid",
+  "size": "3239",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/paragraph.liquid",
+  "size": "4865",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/section-heading.liquid",
+  "size": "1030",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/spacer.liquid",
+  "size": "1059",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/text.liquid",
+  "size": "4093",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/video.liquid",
+  "size": "1919",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_agree.liquid",
+  "size": "1167",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_article-comments.liquid",
+  "size": "7156",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_article-content.liquid",
+  "size": "1263",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_article-image.liquid",
+  "size": "1881",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_article-navigation.liquid",
+  "size": "3431",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_article-related.liquid",
+  "size": "17737",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_article-tag-shares.liquid",
+  "size": "16980",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_article-title.liquid",
+  "size": "6273",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_banner-item.liquid",
+  "size": "10418",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_banner_item_column.liquid",
+  "size": "985",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_banner_item_split.liquid",
+  "size": "7656",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_cart_line.liquid",
+  "size": "271",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_category.liquid",
+  "size": "2761",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_collection_heading.liquid",
+  "size": "1514",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_collection_item_manual.liquid",
+  "size": "9588",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_compare_color.liquid",
+  "size": "10437",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_countdown.liquid",
+  "size": "6566",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_currency.liquid",
+  "size": "518",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_custom-liquid.liquid",
+  "size": "430",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_delivery_return.liquid",
+  "size": "10221",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_gallery_item.liquid",
+  "size": "3248",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_group-product-tab.liquid",
+  "size": "1310",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_group-product.liquid",
+  "size": "2095",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_heading_slider_button.liquid",
+  "size": "4710",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_icon.liquid",
+  "size": "6506",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_icon_block.liquid",
+  "size": "7763",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_image-gallery_manual.liquid",
+  "size": "2392",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_image-masonry.liquid",
+  "size": "5392",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_image-text-col.liquid",
+  "size": "2604",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_image-text-column.liquid",
+  "size": "1487",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_image.liquid",
+  "size": "4066",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_img_trust.liquid",
+  "size": "2809",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_incoming-mess.liquid",
+  "size": "3796",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_item-masonry.liquid",
+  "size": "7631",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_language.liquid",
+  "size": "502",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_load-more.liquid",
+  "size": "5111",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_logo-item.liquid",
+  "size": "1935",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_lookbook.liquid",
+  "size": "5314",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_media.liquid",
+  "size": "4837",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_menu.liquid",
+  "size": "1436",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_multi_column.liquid",
+  "size": "11494",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_multi_column_2.liquid",
+  "size": "10901",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_multi_row.liquid",
+  "size": "1104",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_multi_row_2.liquid",
+  "size": "1106",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_newsletter.liquid",
+  "size": "3901",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_newsletter_2.liquid",
+  "size": "2414",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_payment_icons.liquid",
+  "size": "1653",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_pin-product.liquid",
+  "size": "15801",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_pin-text.liquid",
+  "size": "5759",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_pin_product_2.liquid",
+  "size": "6447",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_price_table_item.liquid",
+  "size": "4993",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-ask-question.liquid",
+  "size": "5921",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-badges.liquid",
+  "size": "8278",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-brands.liquid",
+  "size": "937",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-buy-button.liquid",
+  "size": "8804",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-countdown.liquid",
+  "size": "13475",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-delivery-return.liquid",
+  "size": "2633",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-description.liquid",
+  "size": "3461",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-extra-link.liquid",
+  "size": "681",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-inventory.liquid",
+  "size": "8850",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-item-property.liquid",
+  "size": "12842",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-link-custom.liquid",
+  "size": "779",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-linked.liquid",
+  "size": "12391",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-live-review.liquid",
+  "size": "2452",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-medias.liquid",
+  "size": "24578",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-meta-barcode.liquid",
+  "size": "1200",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-meta-options.liquid",
+  "size": "748",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-meta-sku.liquid",
+  "size": "1112",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-meta-type.liquid",
+  "size": "939",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-meta-vendor.liquid",
+  "size": "970",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-meta.liquid",
+  "size": "613",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-order.liquid",
+  "size": "14148",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-payment-terms.liquid",
+  "size": "1132",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-pickup.liquid",
+  "size": "7269",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-price.liquid",
+  "size": "1196",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-size-chart.liquid",
+  "size": "3538",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-sold.liquid",
+  "size": "13490",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-tab-add.liquid",
+  "size": "1600",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-tab-customliquid.liquid",
+  "size": "1276",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-tab-des.liquid",
+  "size": "1089",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-tab-html.liquid",
+  "size": "1461",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-tab-review.liquid",
+  "size": "1001",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-tax-ship.liquid",
+  "size": "775",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-title.liquid",
+  "size": "1910",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-trust-badge.liquid",
+  "size": "5236",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-variant-picker.liquid",
+  "size": "16656",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product-video.liquid",
+  "size": "6437",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product_back_instock.liquid",
+  "size": "5794",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product_bundle.liquid",
+  "size": "12052",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_product_complimentary.liquid",
+  "size": "1521",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_quantity-selector.liquid",
+  "size": "4207",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_quickview-content.liquid",
+  "size": "1687",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_quickview-medias.liquid",
+  "size": "9864",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_quote.liquid",
+  "size": "9181",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_rating-star.liquid",
+  "size": "9529",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_share_buttons.liquid",
+  "size": "5394",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_slide-item.liquid",
+  "size": "12970",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_slide-split-item.liquid",
+  "size": "9155",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_slide_product-title.liquid",
+  "size": "1213",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_socials.liquid",
+  "size": "3633",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_subtotal_price.liquid",
+  "size": "1358",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_tax.liquid",
+  "size": "843",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_testimonial-ba-item.liquid",
+  "size": "5046",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_testimonial-item.liquid",
+  "size": "7026",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_time-line.liquid",
+  "size": "4619",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_user-infomation.liquid",
+  "size": "1043",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_variant-info.liquid",
+  "size": "1866",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_view-all-heading.liquid",
+  "size": "5520",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_view-all.liquid",
+  "size": "4632",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "blocks/_view-product-detail.liquid",
+  "size": "757",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "config/settings_data.json",
+  "size": "13381",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "config/settings_schema.json",
+  "size": "58706",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "layout/password.liquid",
+  "size": "2490",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "layout/theme.liquid",
+  "size": "7534",
+  "updatedAt": "2026-12-01T04:23:19Z"
+ },
+ {
+  "filename": "locales/de.json",
+  "size": "27145",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "locales/en.default.json",
+  "size": "30281",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "locales/en.default.schema.json",
+  "size": "176771",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/404.liquid",
+  "size": "9797",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/accordion.liquid",
+  "size": "15781",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/accordion_inline.liquid",
+  "size": "11411",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/announcement-bar.liquid",
+  "size": "9788",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/apps.liquid",
+  "size": "668",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/back_top.liquid",
+  "size": "6447",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/banner-carousel.liquid",
+  "size": "18582",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/banner-masonry.liquid",
+  "size": "7783",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/banner-product-grid.liquid",
+  "size": "15321",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/banner.liquid",
+  "size": "19661",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/blog.liquid",
+  "size": "23151",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/blog_new.liquid",
+  "size": "20231",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/brands.liquid",
+  "size": "9560",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/brc-nav-product.liquid",
+  "size": "9044",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/bundle-product.liquid",
+  "size": "21084",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/cart-drawer.liquid",
+  "size": "42846",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/categories-section.liquid",
+  "size": "7440",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/collection-list-simple.liquid",
+  "size": "6739",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/collections-list-manual.liquid",
+  "size": "10235",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/collections-list-tabs.liquid",
+  "size": "21625",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/collections-list.liquid",
+  "size": "27894",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/color-swatch.liquid",
+  "size": "9260",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/compare-offcanvas.liquid",
+  "size": "5577",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/config-group.json",
+  "size": "779",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/cookie-popup.liquid",
+  "size": "137",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/cookies.liquid",
+  "size": "6747",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/custom-line.liquid",
+  "size": "3456",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/custom-liquid.liquid",
+  "size": "1956",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/custom-section.liquid",
+  "size": "8150",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/desc-fullwidth.liquid",
+  "size": "568",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/discount-collection.liquid",
+  "size": "29944",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/exit-popup.liquid",
+  "size": "19405",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/featured-collection-carousel.liquid",
+  "size": "28401",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/featured-collection-grid.liquid",
+  "size": "25136",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/featured-product.liquid",
+  "size": "8592",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/footer-group.json",
+  "size": "4113",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/footer.liquid",
+  "size": "33867",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/form_contact-width-text.liquid",
+  "size": "5070",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/gmx-product-grid.liquid",
+  "size": "8527",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/hdt_predictive-search.liquid",
+  "size": "16261",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/hdt_predictive-search2.liquid",
+  "size": "6804",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/header-e-commerce.liquid",
+  "size": "30484",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/header-group.json",
+  "size": "5049",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/header-inline.liquid",
+  "size": "31497",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/header-menu-bottom.liquid",
+  "size": "47996",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/heading-article.liquid",
+  "size": "4540",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/heading-collection.liquid",
+  "size": "13113",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/hero-image.liquid",
+  "size": "15247",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/home-catcards.liquid",
+  "size": "2919",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/home-hero-banner.liquid",
+  "size": "7405",
+  "updatedAt": "2026-11-30T17:16:03Z"
+ },
+ {
+  "filename": "sections/icon-box.liquid",
+  "size": "7812",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/image-gallery-manual.liquid",
+  "size": "8541",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/image-gallery.liquid",
+  "size": "14038",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/image-with-tabs-content.liquid",
+  "size": "20140",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/image_text.liquid",
+  "size": "6858",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/infinite-loop-slider.liquid",
+  "size": "50029",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/instagram-feed-api.liquid",
+  "size": "16281",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/lookbook-carousel.liquid",
+  "size": "11080",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/lookbook-product.liquid",
+  "size": "18811",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-account.liquid",
+  "size": "8477",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-activate-account.liquid",
+  "size": "6343",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-addresses.liquid",
+  "size": "21538",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-article.liquid",
+  "size": "2936",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-blog.liquid",
+  "size": "38312",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-brands.liquid",
+  "size": "17835",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-cart.liquid",
+  "size": "39917",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-collection.liquid",
+  "size": "96512",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-compare.liquid",
+  "size": "16946",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-gift-cart.liquid",
+  "size": "7601",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-heading.liquid",
+  "size": "6573",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-list-collections.liquid",
+  "size": "15460",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-login.liquid",
+  "size": "17406",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-order.liquid",
+  "size": "20022",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-page.liquid",
+  "size": "2603",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-password-header.liquid",
+  "size": "6507",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-password.liquid",
+  "size": "10580",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-product-tabs.liquid",
+  "size": "19785",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-product.liquid",
+  "size": "10628",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-quick-add.liquid",
+  "size": "2610",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-quick-view.liquid",
+  "size": "2132",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-register.liquid",
+  "size": "8061",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-reset-password.liquid",
+  "size": "6093",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-search.liquid",
+  "size": "51582",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/main-wishlist.liquid",
+  "size": "18422",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/map-pin-info.liquid",
+  "size": "10867",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/map-with-text.liquid",
+  "size": "5124",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/marquee.liquid",
+  "size": "16246",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/newsletter-modal.liquid",
+  "size": "9146",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/newsletter-popup.liquid",
+  "size": "145",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/newsletter-with-image.liquid",
+  "size": "8389",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/newsletter.liquid",
+  "size": "5364",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/pickup-availability.liquid",
+  "size": "156",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/popover-currencies.liquid",
+  "size": "35",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/price_tables.liquid",
+  "size": "8620",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/product-group-media.liquid",
+  "size": "8065",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/product-video.liquid",
+  "size": "8170",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/quick-order-list.liquid",
+  "size": "9093",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/recently-products.liquid",
+  "size": "26531",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/related-products.liquid",
+  "size": "26730",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/sidebar-product.liquid",
+  "size": "37882",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/slideshow-center.liquid",
+  "size": "14682",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/slideshow-split.liquid",
+  "size": "14199",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/slideshow.liquid",
+  "size": "15934",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/store-locator.liquid",
+  "size": "10560",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/store-tabs.liquid",
+  "size": "16562",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/system-group.json",
+  "size": "2749",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/tabs-collections-carousel.liquid",
+  "size": "37703",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/tabs-collections-grid.liquid",
+  "size": "35323",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/testimonial-before-after.liquid",
+  "size": "15922",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/testimonial-image.liquid",
+  "size": "14462",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/testimonials-2.liquid",
+  "size": "16814",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/testimonials-3.liquid",
+  "size": "16848",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/testimonials.liquid",
+  "size": "10286",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/timeline.liquid",
+  "size": "8329",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/toolbar-mobile.liquid",
+  "size": "52172",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/top-bar.liquid",
+  "size": "14582",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/video-2.liquid",
+  "size": "4487",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/video-with-text.liquid",
+  "size": "17334",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/video-with-text2.liquid",
+  "size": "33503",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "sections/video.liquid",
+  "size": "11113",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/account-sidebar.liquid",
+  "size": "17165",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/active-filters.liquid",
+  "size": "2369",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/article_loop_1.liquid",
+  "size": "5076",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/article_loop_2.liquid",
+  "size": "5137",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/article_loop_item.liquid",
+  "size": "1103",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/article_sidebar.liquid",
+  "size": "2491",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/back-instock.liquid",
+  "size": "5124",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/badges.liquid",
+  "size": "7553",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/blog-post-item.liquid",
+  "size": "5461",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/btn-compare.liquid",
+  "size": "2147",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/btn-quick-view.liquid",
+  "size": "1106",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/btn-ultra.liquid",
+  "size": "5316",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/btn-wishlist.liquid",
+  "size": "3118",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/bundle-product-placeholder.liquid",
+  "size": "1600",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/buy-buttons.liquid",
+  "size": "3922",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-price.liquid",
+  "size": "5442",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product-discount2.liquid",
+  "size": "7852",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product-discount3.liquid",
+  "size": "8024",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product-list.liquid",
+  "size": "6627",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product-placeholder.liquid",
+  "size": "1424",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product-price-tables.liquid",
+  "size": "6312",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product-wishlist.liquid",
+  "size": "6444",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product1.liquid",
+  "size": "7144",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product10.liquid",
+  "size": "6657",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product11.liquid",
+  "size": "6536",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product2.liquid",
+  "size": "6544",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product3.liquid",
+  "size": "6538",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product4.liquid",
+  "size": "6538",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product5.liquid",
+  "size": "6397",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product6.liquid",
+  "size": "6598",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product7.liquid",
+  "size": "6607",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product8.liquid",
+  "size": "6584",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/card-product9.liquid",
+  "size": "6319",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/cart-checkbox.liquid",
+  "size": "774",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/cart-complementary.liquid",
+  "size": "5835",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/cart-shipping-bar.liquid",
+  "size": "3254",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/choose_style.liquid",
+  "size": "3840",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/collection_item1.liquid",
+  "size": "2059",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/collection_item2.liquid",
+  "size": "2735",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/collection_item3.liquid",
+  "size": "3791",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/collection_loop_item.liquid",
+  "size": "1475",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/collection_manual_item.liquid",
+  "size": "2212",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/color-list.liquid",
+  "size": "5832",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/comment.liquid",
+  "size": "813",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/compare-color.liquid",
+  "size": "9152",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/compare-offcanvas.liquid",
+  "size": "1559",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/countdown.liquid",
+  "size": "1445",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/countdown2.liquid",
+  "size": "2395",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/css-variables.liquid",
+  "size": "16073",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/exits-card.liquid",
+  "size": "3953",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/facets.liquid",
+  "size": "21635",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/form-status.liquid",
+  "size": "1877",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/gift-card-recipient-form.liquid",
+  "size": "6853",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/hdt-pr-card-rating.liquid",
+  "size": "2085",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/hdt-pr-single-rating.liquid",
+  "size": "0",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/hdt-pr-single-review.liquid",
+  "size": "0",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/hdt-quick-order-list-row.liquid",
+  "size": "6849",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/hdt_currency.liquid",
+  "size": "2679",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/hdt_customer_form_popup.liquid",
+  "size": "7953",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/hdt_language.liquid",
+  "size": "805",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/hdt_logo.liquid",
+  "size": "3945",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/header_group_icons.liquid",
+  "size": "12714",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/heading_page.liquid",
+  "size": "3607",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/icon-error.liquid",
+  "size": "1073",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/icon.liquid",
+  "size": "11706",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/icons.liquid",
+  "size": "50851",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/icon_socials.liquid",
+  "size": "15740",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/icon_theme_svg.liquid",
+  "size": "112050",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/incoming-mess.liquid",
+  "size": "1881",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/inventory.liquid",
+  "size": "7009",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/item-cart-page.liquid",
+  "size": "3781",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/item-cart.liquid",
+  "size": "5707",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/js-head.liquid",
+  "size": "2378",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/layout-switch.liquid",
+  "size": "3423",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/line-item-price.liquid",
+  "size": "3027",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/line-item-properties.liquid",
+  "size": "5973",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/linked-products.liquid",
+  "size": "8372",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/lookbook-card-product.liquid",
+  "size": "4436",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/media-thumb.liquid",
+  "size": "2199",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/media.liquid",
+  "size": "4935",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/mega_menu_blocks.liquid",
+  "size": "35063",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/mega_menu_e_blocks.liquid",
+  "size": "22250",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/menu_blocks.liquid",
+  "size": "5253",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/menu_blocks_ecomerce.liquid",
+  "size": "6006",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/menu_mobile.liquid",
+  "size": "17840",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/meta-tags.liquid",
+  "size": "1776",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/nav_slider.liquid",
+  "size": "1580",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/newsletter.liquid",
+  "size": "4121",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/pagination.liquid",
+  "size": "4573",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/payment-terms.liquid",
+  "size": "404",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/pickup-availability.liquid",
+  "size": "6654",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/pin-product.liquid",
+  "size": "1901",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/popover-currencies.liquid",
+  "size": "3556",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/price.liquid",
+  "size": "7336",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/product-form-bundle.liquid",
+  "size": "9730",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/product-form-bundle2.liquid",
+  "size": "11052",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/product-qty-selector.liquid",
+  "size": "2722",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/product-variant-options.liquid",
+  "size": "12220",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/pr_loop_item.liquid",
+  "size": "1595",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/quote_1.liquid",
+  "size": "6986",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/quote_2.liquid",
+  "size": "5867",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/quote_3.liquid",
+  "size": "3438",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/rating_star.liquid",
+  "size": "8445",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/s-dom-temp.liquid",
+  "size": "6402",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/scrolling_badge.liquid",
+  "size": "2903",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/search-form.liquid",
+  "size": "20487",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/section-layout-design.liquid",
+  "size": "1856",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/section-top-head.liquid",
+  "size": "13406",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/share-buttons.liquid",
+  "size": "5302",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/shipping-calculator.liquid",
+  "size": "5806",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/size-list.liquid",
+  "size": "1556",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/sizes.liquid",
+  "size": "601",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/social-meta-tags.liquid",
+  "size": "1776",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/social_sharing.liquid",
+  "size": "2016",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/sort-by-popover.liquid",
+  "size": "1928",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/structured-data.liquid",
+  "size": "8665",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/sub_menu_blocks.liquid",
+  "size": "5751",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/system-bottom.liquid",
+  "size": "8059",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/type.liquid",
+  "size": "616",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/variant-picker.liquid",
+  "size": "11967",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/var_adm.liquid",
+  "size": "7215",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "snippets/vendor.liquid",
+  "size": "657",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/404.json",
+  "size": "1659",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/article.json",
+  "size": "5224",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/blog.json",
+  "size": "4357",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/cart.json",
+  "size": "8589",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/collection.json",
+  "size": "1347",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/customers/account.json",
+  "size": "943",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/customers/activate_account.json",
+  "size": "922",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/customers/addresses.json",
+  "size": "971",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/customers/login.json",
+  "size": "1910",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/customers/order.json",
+  "size": "874",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/customers/register.json",
+  "size": "1058",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/customers/reset_password.json",
+  "size": "920",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/gift_card.liquid",
+  "size": "23704",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/index.json",
+  "size": "71918",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/list-collections.json",
+  "size": "2105",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/page.about-us-hero.json",
+  "size": "1071",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/page.about-us.json",
+  "size": "46019",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/page.brand-v2.json",
+  "size": "1527",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/page.brands.json",
+  "size": "1422",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/page.contact-1.json",
+  "size": "8883",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/page.contact-2.json",
+  "size": "5104",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/page.faq-01.json",
+  "size": "13622",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/page.faq-02.json",
+  "size": "13236",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/page.json",
+  "size": "449",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/page.kids.json",
+  "size": "63467",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/page.men.json",
+  "size": "44694",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/page.our-store.json",
+  "size": "29707",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/page.shop.json",
+  "size": "1116",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/page.store-locations.json",
+  "size": "5731",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/page.timeline.json",
+  "size": "13529",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/page.women.json",
+  "size": "58743",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/password.json",
+  "size": "789",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/product.1to1-cam.json",
+  "size": "38391",
+  "updatedAt": "2026-12-01T04:20:47Z"
+ },
+ {
+  "filename": "templates/product.1to1-curtain.json",
+  "size": "8177",
+  "updatedAt": "2026-12-01T18:55:57Z"
+ },
+ {
+  "filename": "templates/product.1to1-glow.json",
+  "size": "8177",
+  "updatedAt": "2026-12-01T18:56:24Z"
+ },
+ {
+  "filename": "templates/product.1to1-motor.json",
+  "size": "23309",
+  "updatedAt": "2026-12-01T18:57:32Z"
+ },
+ {
+  "filename": "templates/product.1to1-proj.json",
+  "size": "8177",
+  "updatedAt": "2026-12-01T18:56:30Z"
+ },
+ {
+  "filename": "templates/product.1to1-xmas.json",
+  "size": "8177",
+  "updatedAt": "2026-12-01T18:56:36Z"
+ },
+ {
+  "filename": "templates/product.1to1.json",
+  "size": "54514",
+  "updatedAt": "2026-12-01T20:25:49Z"
+ },
+ {
+  "filename": "templates/product.christmas.json",
+  "size": "6359",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/product.json",
+  "size": "29230",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/product.only_config.json",
+  "size": "6808",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/search.compare.json",
+  "size": "2682",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/search.json",
+  "size": "2259",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ },
+ {
+  "filename": "templates/search.wishlist.json",
+  "size": "2409",
+  "updatedAt": "2026-11-30T11:08:21Z"
+ }
+]

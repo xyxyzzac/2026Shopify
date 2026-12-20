@@ -1,0 +1,738 @@
+{
+  "store": "wardrobeclear",
+  "generatedAt": "2026-12-19T03:49:51.911Z",
+  "source": {
+    "ordersFile": "stores/wardrobeclear/data/投放/体检-2026-12-19/orders-wardrobeclear-since-2026-11-01.json",
+    "fetchedAt": "2026-12-19T03:32:48.699Z",
+    "since": "2026-11-01",
+    "script": "stores/wardrobeclear/data/投放/体检-2026-12-19/analyze.mjs"
+  },
+  "fx": null,
+  "window": {
+    "firstOrder": "2026-11-23T11:51:11Z",
+    "lastOrder": "2026-12-18T04:38:43Z",
+    "testOrdersExcluded": []
+  },
+  "orders": {
+    "total": 113,
+    "cancelled": 1,
+    "effective": 112,
+    "currency": [
+      "USD"
+    ],
+    "gmvGross": 3377.04,
+    "gmvGrossUSD": null,
+    "gmvEffective": 3350.06,
+    "gmvEffectiveUSD": null,
+    "refundOrders": 1,
+    "refundAmount": 26.98,
+    "refundAmountUSD": null,
+    "gmvNet": 3350.06,
+    "gmvNetUSD": null,
+    "aovEffective": 29.91,
+    "aovEffectiveUSD": null,
+    "refundRateCountPct": 0.88,
+    "refundRateAmountPct": 0.8,
+    "shippingCollected": 594.15,
+    "discounts": 0,
+    "refundedDetail": [
+      {
+        "order": "#1020",
+        "initials": "A.F.",
+        "amount": 26.98,
+        "cancelReason": "FRAUD",
+        "refundedCST": [
+          "2026-11-26"
+        ]
+      }
+    ],
+    "amountDist": {
+      "26.98": 79,
+      "39.98": 21,
+      "34.99": 3,
+      "16.89": 3,
+      "26.89": 3,
+      "39.80": 1,
+      "34.98": 2,
+      "59.97": 1
+    },
+    "byDay": {
+      "2026-11-23": {
+        "orders": 1,
+        "gmv": 26.98
+      },
+      "2026-11-24": {
+        "orders": 5,
+        "gmv": 147.9
+      },
+      "2026-11-25": {
+        "orders": 5,
+        "gmv": 134.9
+      },
+      "2026-11-26": {
+        "orders": 14,
+        "gmv": 416.72
+      },
+      "2026-11-27": {
+        "orders": 7,
+        "gmv": 188.86
+      },
+      "2026-11-28": {
+        "orders": 6,
+        "gmv": 161.88
+      },
+      "2026-11-29": {
+        "orders": 6,
+        "gmv": 149.62
+      },
+      "2026-11-30": {
+        "orders": 23,
+        "gmv": 688.18
+      },
+      "2026-12-01": {
+        "orders": 8,
+        "gmv": 249.75
+      },
+      "2026-12-02": {
+        "orders": 5,
+        "gmv": 173.9
+      },
+      "2026-12-03": {
+        "orders": 7,
+        "gmv": 240.86
+      },
+      "2026-12-04": {
+        "orders": 8,
+        "gmv": 261.83
+      },
+      "2026-12-05": {
+        "orders": 1,
+        "gmv": 26.98
+      },
+      "2026-12-06": {
+        "orders": 3,
+        "gmv": 88.95
+      },
+      "2026-12-07": {
+        "orders": 5,
+        "gmv": 155.9
+      },
+      "2026-12-08": {
+        "orders": 2,
+        "gmv": 53.96
+      },
+      "2026-12-10": {
+        "orders": 1,
+        "gmv": 39.98
+      },
+      "2026-12-12": {
+        "orders": 1,
+        "gmv": 26.98
+      },
+      "2026-12-14": {
+        "orders": 2,
+        "gmv": 61.97
+      },
+      "2026-12-15": {
+        "orders": 1,
+        "gmv": 26.98
+      },
+      "2026-12-16": {
+        "orders": 1,
+        "gmv": 26.98
+      },
+      "2026-12-18": {
+        "orders": 1,
+        "gmv": 26.98
+      }
+    },
+    "check1215": {
+      "orders": 110,
+      "gmv": 3296.1
+    }
+  },
+  "payments": {
+    "saleSuccessTx": 113,
+    "saleFailTx": 10,
+    "refundTx": 1,
+    "gatewayMix": {
+      "Oceanpayment(direct)": {
+        "tx": 68,
+        "amount": 1994.3
+      },
+      "Apple Pay": {
+        "tx": 43,
+        "amount": 1282.79
+      },
+      "Google Pay": {
+        "tx": 1,
+        "amount": 39.98
+      },
+      "Afterpay": {
+        "tx": 1,
+        "amount": 59.97
+      }
+    },
+    "brandMix": {
+      "Visa": 49,
+      "未知卡组织(Apple Pay)": 43,
+      "American Express": 2,
+      "Mastercard": 15,
+      "Discover": 2,
+      "未知卡组织(Google Pay)": 1,
+      "Afterpay(BNPL)": 1
+    },
+    "failByCode": {
+      "INVALID_CVC:Visa": 6,
+      "CARD_DECLINED:Visa": 1,
+      "CARD_DECLINED:Mastercard": 3
+    },
+    "failOrders": {
+      "#1026": 4,
+      "wardrobeclear1062": 1,
+      "wardrobeclear1063": 1,
+      "wardrobeclear1073": 1,
+      "wardrobeclear1087": 3
+    },
+    "oceanAttempts": 78,
+    "oceanDeclineRatePct": 12.82
+  },
+  "chargebacks": {
+    "shopifyDisputes": 0,
+    "status": "数据缺失：钱海（Oceanpayment）不是 Shopify Payments，Shopify disputes 恒为空；stores/*/data/投放/oceanpayment/ 目录为空",
+    "monthly": {
+      "2026-11": {
+        "successAll": 67,
+        "visaKnown": 26,
+        "mcKnown": 6,
+        "amex": 2,
+        "discover": 1,
+        "walletUnknownBrand": 32,
+        "afterpay": 0,
+        "drr": {
+          "denom": 67,
+          "onePct": 1.49,
+          "breachObserve08": 1,
+          "breachWarn3": 3
+        },
+        "vamp": {
+          "denomRange": [
+            26,
+            58
+          ],
+          "onePctRange": [
+            1.72,
+            3.85
+          ],
+          "breach15Range": [
+            1,
+            1
+          ]
+        }
+      },
+      "2026-12": {
+        "successAll": 46,
+        "visaKnown": 23,
+        "mcKnown": 9,
+        "amex": 0,
+        "discover": 1,
+        "walletUnknownBrand": 12,
+        "afterpay": 1,
+        "drr": {
+          "denom": 46,
+          "onePct": 2.17,
+          "breachObserve08": 1,
+          "breachWarn3": 2
+        },
+        "vamp": {
+          "denomRange": [
+            23,
+            35
+          ],
+          "onePctRange": [
+            2.86,
+            4.35
+          ],
+          "breach15Range": [
+            1,
+            1
+          ]
+        }
+      }
+    },
+    "ecm": {
+      "2026-12": {
+        "denomMonth": "2026-11",
+        "denomRange": [
+          6,
+          38
+        ],
+        "onePctRange": [
+          2.63,
+          16.67
+        ],
+        "breach15Range": [
+          1,
+          1
+        ],
+        "schemeMinChargebacks": 100
+      }
+    }
+  },
+  "risk": {
+    "recommendation": {
+      "ACCEPT": 99,
+      "INVESTIGATE": 13,
+      "CANCEL": 1
+    },
+    "flagged": 14,
+    "flaggedShipped": 14,
+    "avsCvvUnavailableOrders": 113,
+    "watchlist": [
+      {
+        "order": "#1010",
+        "initials": "E.A.",
+        "createdCST": "2026-11-25",
+        "amount": 26.98,
+        "currency": "USD",
+        "pay": "Oceanpayment(direct) / Visa",
+        "risk": "INVESTIGATE",
+        "signals": [
+          "Shopify 风险 MEDIUM（建议调查）"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-03-24"
+      },
+      {
+        "order": "#1020",
+        "initials": "A.F.",
+        "createdCST": "2026-11-26",
+        "amount": 26.98,
+        "currency": "USD",
+        "pay": "Oceanpayment(direct) / Visa",
+        "risk": "ACCEPT",
+        "signals": [
+          "已按 FRAUD 取消并退款"
+        ],
+        "fulfillment": "UNFULFILLED",
+        "financial": "REFUNDED",
+        "refunded": 26.98,
+        "fraudWindowEnd120d": "2027-03-26"
+      },
+      {
+        "order": "#1026",
+        "initials": "G.M.",
+        "createdCST": "2026-11-26",
+        "amount": 26.98,
+        "currency": "USD",
+        "pay": "Oceanpayment(direct) / Visa",
+        "risk": "ACCEPT",
+        "signals": [
+          "付款前失败 4 次（INVALID_CVC）"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-03-26"
+      },
+      {
+        "order": "wardrobeclear1063",
+        "initials": "B.G.",
+        "createdCST": "2026-11-30",
+        "amount": 26.98,
+        "currency": "USD",
+        "pay": "Oceanpayment(direct) / Visa",
+        "risk": "ACCEPT",
+        "signals": [
+          "尝试 2 张卡"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-03-30"
+      },
+      {
+        "order": "wardrobeclear1081",
+        "initials": "O.W.",
+        "createdCST": "2026-12-02",
+        "amount": 39.98,
+        "currency": "USD",
+        "pay": "Oceanpayment(direct) / Visa",
+        "risk": "INVESTIGATE",
+        "signals": [
+          "Shopify 风险 MEDIUM（建议调查）"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-04-01"
+      },
+      {
+        "order": "wardrobeclear1082",
+        "initials": "L.O.",
+        "createdCST": "2026-12-02",
+        "amount": 39.98,
+        "currency": "USD",
+        "pay": "Oceanpayment(direct) / Mastercard",
+        "risk": "INVESTIGATE",
+        "signals": [
+          "Shopify 风险 MEDIUM（建议调查）"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-04-01"
+      },
+      {
+        "order": "wardrobeclear1083",
+        "initials": "A.F.",
+        "createdCST": "2026-12-03",
+        "amount": 26.98,
+        "currency": "USD",
+        "pay": "Oceanpayment(direct) / Mastercard",
+        "risk": "INVESTIGATE",
+        "signals": [
+          "Shopify 风险 MEDIUM（建议调查）"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-04-01"
+      },
+      {
+        "order": "wardrobeclear1086",
+        "initials": "M.S.",
+        "createdCST": "2026-12-03",
+        "amount": 39.98,
+        "currency": "USD",
+        "pay": "Oceanpayment(direct) / Visa",
+        "risk": "INVESTIGATE",
+        "signals": [
+          "Shopify 风险 MEDIUM（建议调查）"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-04-02"
+      },
+      {
+        "order": "wardrobeclear1087",
+        "initials": "E.C.",
+        "createdCST": "2026-12-03",
+        "amount": 39.98,
+        "currency": "USD",
+        "pay": "Oceanpayment(direct) / Mastercard",
+        "risk": "CANCEL",
+        "signals": [
+          "Shopify 风险 HIGH（建议取消）",
+          "付款前失败 3 次（CARD_DECLINED）",
+          "尝试 2 张卡"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-04-02"
+      },
+      {
+        "order": "wardrobeclear1088",
+        "initials": "K.F.",
+        "createdCST": "2026-12-03",
+        "amount": 39.98,
+        "currency": "USD",
+        "pay": "Apple Pay",
+        "risk": "INVESTIGATE",
+        "signals": [
+          "Shopify 风险 MEDIUM（建议调查）"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-04-02"
+      },
+      {
+        "order": "wardrobeclear1089",
+        "initials": "H.C.",
+        "createdCST": "2026-12-03",
+        "amount": 39.98,
+        "currency": "USD",
+        "pay": "Apple Pay",
+        "risk": "INVESTIGATE",
+        "signals": [
+          "Shopify 风险 MEDIUM（建议调查）"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-04-02"
+      },
+      {
+        "order": "wardrobeclear1091",
+        "initials": "C.P.",
+        "createdCST": "2026-12-04",
+        "amount": 59.97,
+        "currency": "USD",
+        "pay": "Afterpay",
+        "risk": "INVESTIGATE",
+        "signals": [
+          "Shopify 风险 MEDIUM（建议调查）"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-04-02"
+      },
+      {
+        "order": "wardrobeclear1108",
+        "initials": "I.C.",
+        "createdCST": "2026-12-08",
+        "amount": 26.98,
+        "currency": "USD",
+        "pay": "Oceanpayment(direct) / Visa",
+        "risk": "INVESTIGATE",
+        "signals": [
+          "Shopify 风险 MEDIUM（建议调查）"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-04-07"
+      },
+      {
+        "order": "wardrobeclear1109",
+        "initials": "M.R.",
+        "createdCST": "2026-12-10",
+        "amount": 39.98,
+        "currency": "USD",
+        "pay": "Oceanpayment(direct) / Visa",
+        "risk": "INVESTIGATE",
+        "signals": [
+          "Shopify 风险 MEDIUM（建议调查）"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-04-09"
+      },
+      {
+        "order": "wardrobeclear1110",
+        "initials": "L.S.",
+        "createdCST": "2026-12-12",
+        "amount": 26.98,
+        "currency": "USD",
+        "pay": "Oceanpayment(direct) / Visa",
+        "risk": "INVESTIGATE",
+        "signals": [
+          "Shopify 风险 MEDIUM（建议调查）"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-04-10"
+      },
+      {
+        "order": "wardrobeclear1111",
+        "initials": "M.R.",
+        "createdCST": "2026-12-14",
+        "amount": 34.99,
+        "currency": "USD",
+        "pay": "Oceanpayment(direct) / Mastercard",
+        "risk": "INVESTIGATE",
+        "signals": [
+          "Shopify 风险 MEDIUM（建议调查）"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-04-13"
+      },
+      {
+        "order": "wardrobeclear1112",
+        "initials": "M.R.",
+        "createdCST": "2026-12-14",
+        "amount": 26.98,
+        "currency": "USD",
+        "pay": "Oceanpayment(direct) / Visa",
+        "risk": "INVESTIGATE",
+        "signals": [
+          "Shopify 风险 MEDIUM（建议调查）"
+        ],
+        "fulfillment": "FULFILLED",
+        "financial": "PAID",
+        "refunded": 0,
+        "fraudWindowEnd120d": "2027-04-13"
+      }
+    ],
+    "openExposureCount": 16,
+    "openExposureAmount": 563.68
+  },
+  "attribution": {
+    "tiktokPaidAnyTouch": 81,
+    "tiktokPaidFirstTouch": 81,
+    "tiktokPaidLastTouch": 64,
+    "tiktokPaidGMV": 2398.66,
+    "tiktokPaidRefunds": 26.98,
+    "tiktokPaidSharePct": 71.68,
+    "nonPaidOrders": 32,
+    "nonPaidGMV": 978.38,
+    "nonPaidSources": {
+      "direct": 27,
+      "android-app://com.google.android.googlequicksearchbox/": 3,
+      "https://facebook.com": 1,
+      "Google": 1
+    },
+    "latestPaidClickCST": "2026-12-15",
+    "utmContentFilledOrders": 0,
+    "byCampaign": {
+      "11.22-bran-1 of 4 pants": {
+        "orders": 5,
+        "gmv": 134.9,
+        "refunds": 0,
+        "riskFlagged": 1,
+        "firstClick": "2026-11-23",
+        "lastClick": "2026-11-26"
+      },
+      "11.22-bran-1 of 4 pants 的副本 1": {
+        "orders": 15,
+        "gmv": 430.7,
+        "refunds": 0,
+        "riskFlagged": 1,
+        "firstClick": "2026-11-24",
+        "lastClick": "2026-12-15"
+      },
+      "11.22-bran-1 of 4 pants 的副本 1 的副本 1": {
+        "orders": 14,
+        "gmv": 437.73,
+        "refunds": 26.98,
+        "riskFlagged": 2,
+        "firstClick": "2026-11-25",
+        "lastClick": "2026-12-10"
+      },
+      "销量20261125230350": {
+        "orders": 3,
+        "gmv": 80.94,
+        "refunds": 0,
+        "riskFlagged": 0,
+        "firstClick": "2026-11-26",
+        "lastClick": "2026-12-01"
+      },
+      "11.24-bran-1 of 4 pants": {
+        "orders": 14,
+        "gmv": 449.71,
+        "refunds": 0,
+        "riskFlagged": 3,
+        "firstClick": "2026-11-27",
+        "lastClick": "2026-12-06"
+      },
+      "销量20261125230350 的副本 1": {
+        "orders": 9,
+        "gmv": 255.82,
+        "refunds": 0,
+        "riskFlagged": 0,
+        "firstClick": "2026-11-29",
+        "lastClick": "2026-12-07"
+      },
+      "11.27-bran-bodysuit 的副本 1": {
+        "orders": 6,
+        "gmv": 144.25,
+        "refunds": 0,
+        "riskFlagged": 0,
+        "firstClick": "2026-11-29",
+        "lastClick": "2026-11-30"
+      },
+      "11.24-bran-1 of 4 pants 的副本 1": {
+        "orders": 10,
+        "gmv": 316.8,
+        "refunds": 0,
+        "riskFlagged": 2,
+        "firstClick": "2026-11-30",
+        "lastClick": "2026-12-03"
+      },
+      "11.28-bran-1 of 4 pants 的副本 1": {
+        "orders": 1,
+        "gmv": 26.98,
+        "refunds": 0,
+        "riskFlagged": 0,
+        "firstClick": "2026-11-30",
+        "lastClick": "2026-11-30"
+      },
+      "11.28-bran-bodysuit": {
+        "orders": 1,
+        "gmv": 26.89,
+        "refunds": 0,
+        "riskFlagged": 0,
+        "firstClick": "2026-11-30",
+        "lastClick": "2026-11-30"
+      },
+      "销量20261125230350 的副本 1 的副本 1": {
+        "orders": 3,
+        "gmv": 93.94,
+        "refunds": 0,
+        "riskFlagged": 2,
+        "firstClick": "2026-12-01",
+        "lastClick": "2026-12-08"
+      }
+    },
+    "riskByChannel": {
+      "tiktokPaid": {
+        "orders": 81,
+        "riskFlagged": 11
+      },
+      "other": {
+        "orders": 32,
+        "riskFlagged": 3
+      }
+    }
+  },
+  "productMix": {
+    "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants": {
+      "orders": 112,
+      "units": 116
+    },
+    "4-packmens-solid-pocket-lightweight-breathable-casual-workout-shorts-2196492761918": {
+      "orders": 4,
+      "units": 4
+    },
+    "cotton-2-piece-all-over-leopard-print-streetwear-set": {
+      "orders": 3,
+      "units": 3
+    },
+    "shecurve-faja-shapewear-bodysuit-for-women-1732131533229822183e1c4e5ae-4c5b-4a91-91d5-511dca77c855": {
+      "orders": 8,
+      "units": 8
+    },
+    "men-s-cotton-blend-hoodie-long-sleeve-regular-fit-1": {
+      "orders": 3,
+      "units": 3
+    },
+    "6-pack-12-packmens-crew-neck-cotton-short-sleeve-tees-2196492753280": {
+      "orders": 1,
+      "units": 1
+    },
+    "4-pack-oversized-cotton-t-shirts-unisex-1731708399597753084": {
+      "orders": 1,
+      "units": 1
+    },
+    "5-packmens-5-pack-quick-dry-athletic-shorts-2196492752046": {
+      "orders": 1,
+      "units": 1
+    },
+    "3-packathletic-shorts-lightweight-moisture-wicking-with-zipper-pockets-2196492759450": {
+      "orders": 2,
+      "units": 2
+    },
+    "oversized-thermal-fleece-drawstring-winter-daily-mens-sweatpants": {
+      "orders": 1,
+      "units": 1
+    },
+    "mens-cotton-waffle-knit-henley-thermal-shirt-1729627600250638734": {
+      "orders": 1,
+      "units": 1
+    },
+    "5-packoversized-unisex-vintage-heavyweight-cotton-t-shirts-2196492748344": {
+      "orders": 1,
+      "units": 1
+    }
+  }
+}

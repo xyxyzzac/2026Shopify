@@ -23,10 +23,11 @@ color: yellow
 
 ## 一、需要你处理的事
 （按紧急程度排序；没有就写"暂无"）
-- 客户来信里提到 chargeback / dispute / 银行 / PayPal 争议 / fraud / 威胁差评 / 二次投诉 → 置顶，标 🔴
-- match = order-number-email-mismatch 的来信 → 标 🟠「订单号对得上但发件邮箱不是下单邮箱，回复前需核实身份」
-- shipping.flagged 里的订单（超处理时效未发货、已发货无单号）→ 标 🟠
-- 汇总中的 errors → 标 ⚠️ 并说明哪部分数据可能不完整
+- 先列每家店 `radar.items` 里 level = C 的（标 🔴），再列 level = B 的（标 🟠）：订单号 / 首字母 / reasons（合成一句中文）/ actions[0]。来信封数与是否已回复照 JSON 写（replied=false 要写明"未回复"）。
+- 客户来信里提到 chargeback / dispute / 银行 / PayPal 争议 / fraud / 威胁差评 / 二次投诉、但雷达里没有的 → 也置顶，标 🔴
+- match = order-number-email-mismatch 的来信 → 标 🟠「订单号对得上但发件邮箱不是下单邮箱，回复前需核实身份」（雷达已列出的不重复列）
+- shipping.flagged 里的订单（超对客处理时效 / 超内部发货 SLA 未发货、风控建议调查或取消但未发货、已发货无单号）→ 标 🟠
+- 汇总中的 errors → 标 ⚠️ 并说明哪部分数据可能不完整（尤其「已发送箱读取失败」= 雷达的"已回复"只按本地落档判断，可能误报未回复）
 
 ## 二、邮件情况（只列真实下单客户）
 每家店一张表：
@@ -39,11 +40,13 @@ color: yellow
 - 表后一行：「另有非客户来信 N 封（未匹配到订单，不列出）」。
 
 ## 三、订单发货情况
-每家店：
+每家店（小标题写：处理时效 `sla.processBizDays` 个工作日〔政策页〕/ 内部发货要求 `sla.shipSlaBizDays` 个工作日；运输时效按收货国家分档，见 `sla.transitTable`）：
 - 本时段新订单 N 单（列订单号）；本时段新发货 N 单；本时段妥投 N 单
-- 未发货订单：订单号 / 下单几个工作日 / 是否超处理时效（承诺见 sla.processBizDays）
+- 未发货订单：订单号 / 下单几个工作日 / 是否超对客处理时效（`sla.processBizDays`）/ 是否超内部发货要求（`sla.shipSlaBizDays`）
 - 近 30 天：订单总数、发货状态分布、付款状态分布（退款单要点名）
-- 在途较久（longTransit，超过 sla.deliverBizDays 个工作日）：列订单号与单号，注明"店铺后台无妥投回传，需查物流确认"
+- 已超运输上限（`longTransit`，每单的上限是 `promiseMax`，按收货国家）：列订单号与单号，注明"店铺后台无妥投回传，需查物流确认"
+- 临近上限（`dueSoon`，离上限 ≤2 个工作日）：写数量，列最多 10 个订单号（含 `transitBizDays/promiseMax`）
+- 拒付雷达：C / B / A 数量（`radar.counts`），一句话说明 `radar.note`
 - 一句话说明：deliveryDataNote
 
 ## 四、数据说明

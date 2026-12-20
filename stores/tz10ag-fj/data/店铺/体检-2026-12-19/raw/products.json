@@ -1,0 +1,1583 @@
+{
+ "fetchedAt": "2026-12-19T03:38:21.959Z",
+ "store": "tz10ag-fj",
+ "count": 197,
+ "nodes": [
+  {
+   "id": "gid://shopify/Product/15521497251928",
+   "handle": "starbucks-bearista-surprise-box-1",
+   "title": "Starbucks Glass Bearista Cold Cup Surprise Box",
+   "status": "DRAFT",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521497350232",
+   "handle": "hanging-santa",
+   "title": "The Hanging Santa",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521497448536",
+   "handle": "console",
+   "title": "RetrotvPixel™ – 60,000 Classic Games Console",
+   "status": "DRAFT",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521497514072",
+   "handle": "starbucks-bearista-surprise-box",
+   "title": "Starbucks Bearista Glass Cold Cup Surprise Box",
+   "status": "DRAFT",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521497612376",
+   "handle": "drawstring-push-up-bra",
+   "title": "Drawstring Push-Up Bra",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521497743448",
+   "handle": "starbucks-pink-bearista-cup",
+   "title": "Starbucks Pink Bearista Glass Cold Cup",
+   "status": "DRAFT",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521497841752",
+   "handle": "starbucks-bearista-cup",
+   "title": "Starbucks Bearista Glass Cold Cup",
+   "status": "DRAFT",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521497940056",
+   "handle": "mr-crimbo-6ft-pop-up-pre-lit-christmas-tree-baubles-flocked-holly-leaf",
+   "title": "Mr Crimbo 6ft Pop Up Pre-Lit Christmas Tree Baubles Flocked Holly Leaf",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521498038360",
+   "handle": "retro-lowrider-car-shaped-velvet-lounger",
+   "title": "Retro Lowrider Car-Shaped Velvet Lounger",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521498169432",
+   "handle": "retrotvpixel-retro-tv-game-console",
+   "title": "RetrotvPixel™ Retro TV Game Console",
+   "status": "DRAFT",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521498267736",
+   "handle": "amberloom-curtain",
+   "title": "Glomyx Curtain Lights",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521498398808",
+   "handle": "jdm-advent-calendar",
+   "title": "JDM Advent Calendar",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521498497112",
+   "handle": "car-head-up-display-hud",
+   "title": "M2 GPS Head-Up Display – USB Windshield Speedometer (KM/H)",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521498628184",
+   "handle": "rod-glow-neon-fishing-rod",
+   "title": "Rod Glow - Neon Fishing Rod",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521498726488",
+   "handle": "star-wars-inspired-spaceship-shower-head",
+   "title": "Star Wars Inspired Spaceship Shower Head for Sci Fi Fans",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521498824792",
+   "handle": "turf-glow-tractor-led-shower-head",
+   "title": "Turf Glow™ Tractor LED Shower Head",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521498955864",
+   "handle": "multiple-colors300leds-fairy-curtain-lights-silver-copper-wire",
+   "title": "300 LED Fairy Curtain Lights",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521499152472",
+   "handle": "toothless-dragon-shower-head",
+   "title": "Toothless Dragon Shower Head",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521499283544",
+   "handle": "body-pillow-for-car-travel",
+   "title": "Car Body Pillow for Sleeping – J-Shaped Passenger Seat Pillow for Road Trips",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521499447384",
+   "handle": "qingsong1-amz-b0bjzs9nmv",
+   "title": "DULEFUN Clear Acrylic Icicle Ornaments, 24 Pieces in 4 Designs",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521499578456",
+   "handle": "qingsong1-amz-b09ph8zhmk",
+   "title": "Jishi Clear Acrylic Hanging Ornaments, 30-Piece Waterdrop Set",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521499742296",
+   "handle": "qingsong1-amz-b0b525fvyp",
+   "title": "IndianShelf Clear Glass Teardrop Ornaments, 20 Pieces",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521499906136",
+   "handle": "qingsong1-amz-b0d8t5clnt",
+   "title": "LOYIM Clear Glass Raindrop Ornaments, 22 Pieces in 4 Medium Sizes",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521500004440",
+   "handle": "qingsong1-amz-b07jp25dww",
+   "title": "ToBeIT Clear Acrylic Icicle Ornaments, 25 Pieces",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521500135512",
+   "handle": "qingsong1-amz-b0f8ql3nbg",
+   "title": "Obralitic Silver Starburst Tree Topper, 15 Inches with 150 LEDs",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521500266584",
+   "handle": "qingsong1-amz-b0fm3vvyc3",
+   "title": "LOULIQIGIFT Clear Glass Icicle Ornaments, 12 Pieces",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521500397656",
+   "handle": "qingsong1-amz-b0dp75s2pm",
+   "title": "LOYIM 44-Piece Clear Glass Raindrop Christmas Ornaments, Four Assorted Sizes",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521500594264",
+   "handle": "qingsong1-amz-b0f8qjgv1b",
+   "title": "Obralitic 15-Inch Gold Starburst Christmas Tree Topper with 150 LEDs and Remote",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521500725336",
+   "handle": "qingsong1-amz-b09phhm83p",
+   "title": "Jishi 30-Pack Clear Acrylic Icicle Christmas Ornaments",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521500856408",
+   "handle": "qingsong1-amz-b09phfzm94",
+   "title": "Jishi 30-Pack Clear Acrylic Teardrop Christmas Ornaments",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521501020248",
+   "handle": "qingsong1-amz-b0brzybmh7",
+   "title": "Jishi 30-Pack Clear Acrylic Snowflake Christmas Ornaments",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521501216856",
+   "handle": "qingsong1-amz-b08dh7f9c4",
+   "title": "ToBeIT Clear Acrylic Icicle Ornaments, 50 Pieces, 5.25 Inches",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521501347928",
+   "handle": "qingsong1-amz-b0fh47hjcl",
+   "title": "Deerher Woven Christmas Tree Collars",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521501511768",
+   "handle": "qingsong1-amz-b0dpqp2xgb",
+   "title": "Ninehaoou Clear Glass Icicle Ornaments",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521501708376",
+   "handle": "qingsong1-amz-b08fzz6sl9",
+   "title": "ToBeIT 6.1-Inch Clear Acrylic Icicle Ornaments",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521501839448",
+   "handle": "qingsong1-amz-b0d9lc978j",
+   "title": "Whaline Clear Crystal Droplet Decorations, 60-Piece Set, 3 Inches",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521501970520",
+   "handle": "indian-shelf-teardrop-glass-ornaments-clear-crystals-hanging-table-centerpieces-3-b0b525fvyp",
+   "title": "Indian Shelf Teardrop Glass Ornaments - Clear Crystals Hanging Table Centerpieces, 3\"",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521502167128",
+   "handle": "whimsical-christmas-elf-tree-decor",
+   "title": "🎉Whimsical Christmas Elf Tree Decor",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<div class=\"product-expander__content\">\n<h3><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/10001-3.png?v=1796016680\"></h3>\n<style>#we-tree,#we-tree *{  box-sizing:border-box;}#we-tree{  width:100%;  max-width:1180px;  margin:0 auto;  background:#fffdf8;  color:#34382f;  font-family:Arial,Helvetica,sans-serif;  font-size:16px;  line-height:1.75;  overflow:hidden;}#we-tree img{  display:block;  width:100%;  max-width:100%;  height:auto;  margin:0;}#we-tree h1,#we-tree h2,#we-tree h3,#we-tree p{  padding:0;}#we-tree p{  margin:0 0 18px;}#we-tree .we-section{  padding:60px 24px;}#we-tree .we-center{  text-align:center;}#we-tree .we-tag{  display:inline-block;  margin:0 0 20px;  padding:7px 16px;  border:1px solid #cfb47c;  border-radius:40px;  background:#f5ecd9;  color:#6d282d;  font-size:12px;  font-weight:700;  letter-spacing:1.4px;  line-height:1.5;}#we-tree .we-title{  margin:0 0 20px;  color:#244738;  font-family:Georgia,'Times New Roman',serif;  font-size:38px;  font-weight:700;  line-height:1.2;  letter-spacing:normal;}#we-tree .we-desc{  color:#616459;  font-size:17px;}#we-tree .we-two{  display:grid;  grid-template-columns:minmax(0,1fr) minmax(0,1fr);  gap:44px;  align-items:center;}#we-tree .we-two>div{  min-width:0;}#we-tree .we-card{  border-radius:18px;  overflow:hidden;  box-shadow:0 15px 40px rgba(34,51,39,.12);}/* HERO */#we-tree .we-hero{  padding:68px 24px 48px;  text-align:center;  color:#fff8ec;  background:    radial-gradient(      ellipse at top,      rgba(213,176,101,.25),      transparent 55%    ),    linear-gradient(      145deg,      #163a2d,      #284d3a 55%,      #632c31    );}#we-tree .we-hero .we-tag,#we-tree .we-dark .we-tag{  background:rgba(255,255,255,.06);  border-color:#c9aa6e;  color:#f3d8a1;}#we-tree .we-hero h1{  max-width:930px;  margin:0 auto 22px;  color:#fff8ec;  font-family:Georgia,'Times New Roman',serif;  font-size:48px;  font-weight:700;  line-height:1.15;  letter-spacing:normal;}#we-tree .we-hero h1 span{  color:#f3d8a1;}#we-tree .we-hero p{  max-width:790px;  margin:0 auto;  color:#f5efe3;  font-size:18px;}#we-tree .we-image{  max-width:900px;  margin:36px auto 0;  border-radius:20px;  overflow:hidden;  box-shadow:0 22px 50px rgba(0,0,0,.2);}#we-tree .we-hero p.we-note{  max-width:760px;  margin:22px auto 0;  color:#f3e4c9;  font-size:13px;  line-height:1.6;}/* FOUR BENEFITS */#we-tree .we-grid{  display:grid;  grid-template-columns:repeat(4,minmax(0,1fr));  gap:15px;}#we-tree .we-box{  padding:24px 14px;  border:1px solid #e6dece;  border-radius:16px;  background:#fff;  text-align:center;}#we-tree .we-box span{  display:block;  margin-bottom:10px;  font-size:30px;  line-height:1.3;}#we-tree .we-box strong{  color:#244738;  font-size:15px;}/* SECTION COLORS */#we-tree .we-cream{  background:#f4efe4;}#we-tree .we-dark{  background:linear-gradient(145deg,#17392c,#2c4d37);  color:#f8f2e7;}#we-tree .we-dark .we-title{  color:#f3d8a1;}#we-tree .we-dark p{  color:#f2eee5;}/* LISTS */#we-tree .we-list{  margin:20px 0 0;  padding:0;  list-style:none;}#we-tree .we-list li{  position:relative;  margin:12px 0;  padding-left:27px;}#we-tree .we-list li::before{  position:absolute;  left:0;  content:'✓';  color:#a33439;  font-weight:700;}#we-tree .we-dark .we-list li::before{  color:#f3d8a1;}/* QUOTE */#we-tree .we-quote{  margin-top:26px;  padding:22px;  border-left:4px solid #a33439;  background:#f3ead9;  color:#35513b;  font-family:Georgia,'Times New Roman',serif;  font-size:22px;  font-style:italic;  line-height:1.5;}#we-tree .we-intro{  max-width:780px;  margin:0 auto;}#we-tree .we-scene{  margin-top:36px;}/* PRODUCT INFORMATION */#we-tree .we-specs{  max-width:850px;  margin:30px auto 0;  padding:12px 28px;  border:1px solid #e6dece;  border-radius:18px;  background:#fff;}#we-tree .we-specs>div{  display:grid;  grid-template-columns:minmax(140px,.8fr) minmax(0,1.5fr);  gap:20px;  padding:15px 0;  border-bottom:1px solid #eee7da;}#we-tree .we-specs>div:last-child{  border-bottom:0;}#we-tree .we-specs dt{  margin:0;  font-weight:700;  color:#244738;}#we-tree .we-specs dd{  margin:0;}/* FAQ */#we-tree .we-faq{  max-width:850px;  margin:28px auto 0;}#we-tree .we-faq details{  margin:0 0 12px;  padding:18px 20px;  border:1px solid #e6dece;  border-radius:12px;  background:#faf7ef;}#we-tree .we-faq summary{  cursor:pointer;  color:#244738;  font-weight:700;  line-height:1.5;}#we-tree .we-faq summary:focus-visible{  outline:2px solid #a33439;  outline-offset:5px;}#we-tree .we-faq details[open] summary{  margin-bottom:14px;}#we-tree .we-faq p{  margin:0;  color:#616459;}/* FINAL CTA */#we-tree .we-final{  padding:70px 24px;  text-align:center;  background:linear-gradient(    135deg,    #63282e,    #8a353b 60%,    #294633  );  color:#fff8ec;}#we-tree .we-final .we-title{  max-width:850px;  margin:0 auto 22px;  color:#f3d8a1;  font-size:42px;}#we-tree .we-final .we-tag{  background:rgba(255,255,255,.07);  color:#f3d8a1;}#we-tree .we-final p{  max-width:760px;  margin:0 auto 18px;  color:#fff8ec;  font-size:18px;}#we-tree .we-final .we-action{  margin:24px auto 0;  color:#f3d8a1;  font-weight:700;}/* MOBILE */@media(max-width:768px){  #we-tree .we-grid,  #we-tree .we-two{    grid-template-columns:minmax(0,1fr);  }  #we-tree .we-section{    padding:42px 18px;  }  #we-tree .we-two{    gap:28px;  }  #we-tree .we-hero{    padding:48px 18px 34px;  }  #we-tree .we-hero h1{    font-size:34px;  }  #we-tree .we-title,  #we-tree .we-final .we-title{    font-size:30px;  }  #we-tree .we-hero p,  #we-tree .we-final p,  #we-tree .we-desc{    font-size:16px;  }  #we-tree .we-specs{    padding:8px 20px;  }  #we-tree .we-specs>div{    grid-template-columns:minmax(0,1fr);    gap:5px;  }  #we-tree .we-final{    padding:48px 18px;  }}</style>\n<div id=\"we-tree\">\n<!-- ================= HERO ================= --><section class=\"we-hero\"><div class=\"we-tag\">🎄 VINTAGE FARMHOUSE CHRISTMAS</div>\n<h1>Christmas Trees With a Playful Twist. <br>And the Cutest Little Red Boots.</h1>\n<p>Bring a little storybook character to your holiday home. With a curved evergreen top, a plaid bow, golden bells and charming red boots, the Whimsical Christmas Elf Tree Decor turns a familiar Christmas shape into a delightful seasonal companion.</p>\n<div class=\"we-image\"><img alt=\"Large and small Christmas elf trees with curved tops, plaid bows and red boots at a sheltered doorway\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/db8209a18c3353db4cad08195757da2d9cef04d9_545b3412-b019-4a72-9a06-951481b2b1a9.jpg?v=1796016684\"></div>\n<p class=\"we-note\">Display photos may show both sizes. Choose Small, Large or Small+Large when ordering.</p></section><!-- ================= FOUR KEY BENEFITS ================= --><section class=\"we-section\"><div class=\"we-grid\">\n<div class=\"we-box\">\n<span aria-hidden=\"true\">🎄</span> <strong>Playful Elf-Style Treetop</strong>\n</div>\n<div class=\"we-box\">\n<span aria-hidden=\"true\">🎀</span> <strong>Plaid Bows &amp; Golden Bells</strong>\n</div>\n<div class=\"we-box\">\n<span aria-hidden=\"true\">📏</span> <strong>Two Sizes to Style</strong>\n</div>\n<div class=\"we-box\">\n<span aria-hidden=\"true\">🏡</span> <strong>Indoor &amp; Covered Porch Decor</strong>\n</div>\n</div></section><!-- ================= PRODUCT STORY ================= --><section class=\"we-section\"><div class=\"we-two\">\n<div>\n<div class=\"we-tag\">A LITTLE CHARACTER, A LOT OF CHRISTMAS</div>\n<h2 class=\"we-title\">Give Your Holiday Corner a Personality of Its Own.</h2>\n<p class=\"we-desc\">Some decorations simply fill a space. These little elf trees give it a character you cannot help smiling at — from the gently curved top to the tiny boots peeking out below.</p>\n<p class=\"we-desc\">Style one beside your favorite chair, add a festive accent to the entryway, or arrange both sizes together for a layered Christmas display.</p>\n<div class=\"we-quote\">“A familiar Christmas tree, with a little extra mischief.”</div>\n</div>\n<div class=\"we-card\"><img alt=\"Two Christmas elf trees beside a cream armchair with plaid cushions and a knitted throw\" loading=\"lazy\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/7ba73c6fd953d6422033e091448b8130271c8747_6037f47b-c255-44d5-865c-a01214908c8c.jpg?v=1796016688\"></div>\n</div></section><!-- ================= DESIGN DETAILS ================= --><section class=\"we-section we-dark\"><div class=\"we-two\">\n<div class=\"we-card\"><img alt=\"Design details showing the curved evergreen treetop, plaid bow, golden bells and red elf boots\" loading=\"lazy\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/e2d989e853d4b43c2c71687bb8029f99ee6b2c50_660a1310-1255-4e51-8e45-ab5005490062.jpg?v=1796016693\"></div>\n<div>\n<div class=\"we-tag\">CHARM FROM TOP TO TOE</div>\n<h2 class=\"we-title\">Every Detail Has a Festive Little Story.</h2>\n<p>The curved silhouette gives each tree an elf-like personality, while familiar Christmas accents bring the whole look together.</p>\n<ul class=\"we-list\">\n<li>A playful curved evergreen treetop</li>\n<li>A classic plaid bow with golden bell details</li>\n<li>Pinecones, red berries and red-and-cream ornaments</li>\n<li>A cream fabric skirt and burgundy red boots with fluffy trim</li>\n</ul>\n</div>\n</div></section><!-- ================= SIZE & STYLING ================= --><section class=\"we-section\"><div class=\"we-two\">\n<div>\n<div class=\"we-tag\">ONE CHARMING ACCENT OR A COORDINATED PAIR</div>\n<h2 class=\"we-title\">Pick Your Size. Create Your Christmas Corner.</h2>\n<p class=\"we-desc\">Choose the smaller tree for a compact seasonal accent, or the larger tree when you want a taller focal point. Pairing both creates a pleasing mix of heights.</p>\n<ul class=\"we-list\">\n<li>\n<strong>Small:</strong> approximately 32 cm high × 19 cm wide</li>\n<li>\n<strong>Large:</strong> approximately 50 cm high × 25 cm wide</li>\n<li>Select Small or Large for an individual size</li>\n<li>Choose Small+Large to create the paired look</li>\n</ul>\n</div>\n<div class=\"we-card\"><img alt=\"Large and small elf trees arranged at different heights on a wooden console table\" loading=\"lazy\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/a76e0a38ffb0affa54c831dfaea6fe1ee26e7237_158b852d-39af-41e1-9993-f4b9c4e2c6bc.jpg?v=1796016695\"></div>\n</div></section><!-- ================= DISPLAY SCENES ================= --><section class=\"we-section we-cream\"><div class=\"we-center we-intro\">\n<div class=\"we-tag\">MAKE THE WELCOME FEEL FESTIVE</div>\n<h2 class=\"we-title\">A Cheerful Greeting, Before the Celebrations Begin.</h2>\n<p class=\"we-desc\">Their evergreen tones, festive bows and little red boots bring a coordinated Christmas touch to entryways and sheltered seasonal displays.</p>\n</div>\n<div class=\"we-two we-scene\">\n<div class=\"we-card\"><img alt=\"Christmas elf trees welcoming visitors beside a red door on a covered porch\" loading=\"lazy\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/3ac06dd326d32a13a58ec9b6f634a700151c161e_31d26ba9-fe99-48e9-b07c-87512b8cf3b0.jpg?v=1796016699\"></div>\n<div>\n<h2 class=\"we-title\">Find Their Favorite Spot in Your Home.</h2>\n<p class=\"we-desc\">Place them on a suitable level surface and let the playful shape become part of your holiday arrangement.</p>\n<ul class=\"we-list\">\n<li>Entryway tables and console displays</li>\n<li>Living room corners and fireplace surroundings</li>\n<li>Mantels and shelves with enough space for the selected size</li>\n<li>Covered porches sheltered from direct rain and snow</li>\n</ul>\n</div>\n</div></section><!-- ================= STYLE & ATMOSPHERE ================= --><section class=\"we-section\"><div class=\"we-two\">\n<div>\n<div class=\"we-tag\">OLD-FASHIONED CHRISTMAS, PLAYFUL NEW CHARACTER</div>\n<h2 class=\"we-title\">Made for Plaid Ribbons, Rustic Wood &amp; Cozy Corners.</h2>\n<p class=\"we-desc\">Evergreen green, burgundy red, cream and gold make an inviting seasonal palette. Pinecone accents and textured details add to the nostalgic farmhouse feel.</p>\n<p class=\"we-desc\">Pair your elf tree with neutral textiles, wooden furniture or traditional Christmas ornaments to create a look that feels comfortably at home.</p>\n<div class=\"we-quote\">Classic Christmas colors. A storybook silhouette. A little joy in the everyday corners.</div>\n</div>\n<div class=\"we-card\"><img alt=\"Farmhouse Christmas styling with close views of evergreen branches, pinecones, berries, ornaments and bows\" loading=\"lazy\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/b412791d2c6172998e33f7219c6303526f4f10ab_ba9eaf0c-75f4-4ca9-8fcd-e94b6a068d1e.jpg?v=1796016703\"></div>\n</div></section><!-- ================= GIFT ================= --><section class=\"we-section we-dark\"><div class=\"we-two\">\n<div class=\"we-card\"><img alt=\"A pair of whimsical elf trees styled beside a staircase and rustic entryway furniture\" loading=\"lazy\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/82b1175fc4baa213ccfba0694ff9f4a68f76c465_d5dd1165-337d-4f96-ae09-9a5ef71a9d46.jpg?v=1796016707\"></div>\n<div>\n<div class=\"we-tag\">GIVE A LITTLE HOLIDAY PERSONALITY</div>\n<h2 class=\"we-title\">For the Person Who Loves Decorating for Christmas.</h2>\n<p>A playful tree with little red boots makes a thoughtful seasonal surprise for someone who enjoys creating a warm, welcoming home.</p>\n<ul class=\"we-list\">\n<li>A Christmas gift idea for farmhouse decor lovers</li>\n<li>A charming seasonal thank-you for a holiday host</li>\n<li>A whimsical addition for Christmas collectors</li>\n<li>A cheerful treat for your own holiday decorating</li>\n</ul>\n</div>\n</div></section><!-- ================= PRODUCT INFORMATION ================= --><section class=\"we-section\"><div class=\"we-center we-intro\">\n<div class=\"we-tag\">PRODUCT INFORMATION</div>\n<h2 class=\"we-title\">Get to Know Your Christmas Elf Tree.</h2>\n<p class=\"we-desc\">Check the dimensions and choose the option that fits your holiday display.</p>\n</div>\n<div>Product NameWhimsical Christmas Elf Tree Decor</div>\n<div>Order OptionsSmall / Large / Small+Large</div>\n<div>Small SizeApprox. 32 cm H × 19 cm W <br>12.6 in H × 7.5 in W</div>\n<div>Large SizeApprox. 50 cm H × 25 cm W <br>19.7 in H × 9.8 in W</div>\n<div>DesignCurved elf-style treetop, cream fabric skirt and red boots</div>\n<div>Decorative DetailsPlaid bow, golden bells, pinecones, red berries and Christmas ornaments</div>\n<div>Color PaletteEvergreen green, burgundy red, cream and gold</div>\n<div>StyleVintage farmhouse, rustic and traditional Christmas</div>\n<div>PlacementIndoor displays and covered porch decor</div></section><!-- ================= DETAIL DISPLAY ================= --><section class=\"we-section we-cream\"><div class=\"we-center we-intro\">\n<div class=\"we-tag\">A CHRISTMAS CHARACTER ALL ITS OWN</div>\n<h2 class=\"we-title\">A Little Twist on a Holiday Favorite.</h2>\n<p class=\"we-desc\">From the bow at the top to the bells on the boots, this elf tree brings playful detail to a classic evergreen look.</p>\n</div>\n<div class=\"we-image\"><img alt=\"Single large Christmas elf tree with plaid bow, golden bells, cream skirt and burgundy boots\" loading=\"lazy\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/81a05f3417955ca9641d023b216fac37ea49c19a_b878f0fc-29d5-45fd-b89f-033426dcfe36.jpg?v=1796016711\"></div></section><!-- ================= FAQ ================= --><section class=\"we-section\"><div class=\"we-center\">\n<div class=\"we-tag\">GOOD TO KNOW</div>\n<h2 class=\"we-title\">Frequently Asked Questions</h2>\n</div>\n<div class=\"we-faq\">\n<details><summary>What sizes are available?</summary><p>The Small tree is approximately 32 cm high × 19 cm wide (12.6 × 7.5 inches). The Large tree is approximately 50 cm high × 25 cm wide (19.7 × 9.8 inches).</p></details><details><summary>Does every order include both sizes?</summary><p>No. Small and Large are individual size options. Choose Small+Large if you want both sizes. Display photos may show a pair, so please check your selected option before ordering.</p></details><details><summary>Can I display it on my porch?</summary><p>The product is intended for indoor and covered porch decorating. For a porch display, choose a sheltered spot protected from direct rain and snow.</p></details><details><summary>What decor styles does it work with?</summary><p>The plaid bow, pinecone accents and red, cream, green and gold palette pair well with vintage farmhouse, rustic, traditional and cozy neutral interiors.</p></details><details><summary>Would it make a good Christmas gift?</summary><p>Its playful shape and classic festive details make it a thoughtful gift idea for Christmas decor enthusiasts, holiday hosts, collectors, friends and family.</p></details>\n</div></section><!-- ================= FINAL CTA ================= --><section class=\"we-final\"><div class=\"we-tag\">🎄 BRING HOME A LITTLE CHRISTMAS WHIMSY</div>\n<h2 class=\"we-title\">Give Your Christmas Decor a Playful Little Twist.</h2>\n<p>Curved treetops, festive bows and those charming red boots — a cheerful combination for the spaces you love decorating most.</p>\n<p>Choose your favorite size, or bring both together for a coordinated holiday display.</p>\n<p class=\"we-action\">Select Small, Large or Small+Large, then click “ADD TO CART” to bring the charm home.</p></section>\n</div>\n<!-- ================= FIXED FOOTER ================= --><div>\n<hr>\n<strong> ❤️Thank you very much for visiting our store. Have a nice shopping day❤️ </strong>\n</div>\n<div>\n<p><img class=\"lazyloaded ls-is-cached\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/image_2.png?v=1796016714\"></p>\n<div class=\"product-detail__description rte text-left\">\n<p><strong> Click on “ADD TO CART” to get yours now! </strong></p>\n<p><img class=\"lazyloaded ls-is-cached\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/67b9fca9f673c179e63e8904a0bf4094e4bcb338.webp?v=1796016718\"></p>\n<div>\n<p>🌎 <strong> Europe Shipping </strong> ✈</p>\n<p><strong> 🚚 Insured Europe Shipping: </strong> Each order includes real-time tracking details and insurance coverage in the unlikely event that a package gets lost or stolen in transit.</p>\n<p>✉️ <strong> 24/7 Customer Support: </strong> We have a team of live reps ready to help and answer any questions you have within a 24-hour time frame, 7 days a week.</p>\n<p>🔒 <strong> Safe &amp; Secure Checkouts: </strong> We use state-of-the-art SSL Secure encryption to keep your personal and financial information 100% protected.</p>\n<p>🔒 <strong> 100% Risk-Free Purchase </strong> 🔥</p>\n<p>If you bought it and felt that it is not for you, don't worry. Just hit the Contact us button and send us a message, and we will make it right by offering you a replacement or refund. 100% Simple &amp; Risk-Free process.</p>\n</div>\n<p><img class=\"lazyloaded ls-is-cached\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/536a54f2d4e69dde94cfa4ddfeeca1a1_3.gif?v=1796016721\"></p>\n</div>\n</div>\n</div>"
+  },
+  {
+   "id": "gid://shopify/Product/15521502330968",
+   "handle": "lot-de-6-grandes-d-c3-a9corations-de-no-c3-abl-en-verre-mercure-de-10-2-cm-avec-n-c5-93ud-en-velours-c3-a0-suspendre-d-c3-a9coration-vintage-pour-sapin-de-no-c3-abl-vert-b0fjm1fc13",
+   "title": "Lot de 6 grandes décorations de Noël en verre mercure de 10,2 cm avec nœud en velours à suspendre - Décoration vintage pour sapin de Noël - Vert",
+   "status": "DRAFT",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521502494808",
+   "handle": "mercury-led-crackle-glass-globe-lamp-b0994nhnlg",
+   "title": "Mercury LED Crackle Glass Globe Lamp",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521502625880",
+   "handle": "liliful-15-x-burgundy-velvet-christmas-baubles-b0cltjw3ns",
+   "title": "Liliful 15 x Burgundy Velvet Christmas Baubles",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521502789720",
+   "handle": "wettarn-30-pcs-3cm-clear-acrylic-crystal-christmas-baubles-christmas-decorations-raindrop-shape-with-silver-wire-for-christmas-hanging-decorations-b0ddb62rv2",
+   "title": "Wettarn 30 Pcs 3cm Clear Acrylic Crystal Christmas Baubles Christmas Decorations Raindrop Shape with Silver Wire for Christmas Hanging Decorations",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521502953560",
+   "handle": "festilume-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "title": "Glomyx™ Smart Animated Christmas Balcony Lights",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521503084632",
+   "handle": "gastlyhumidifier-1",
+   "title": "Glomyx Desktop Humidifier",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521503215704",
+   "handle": "gastlyhumidifier",
+   "title": "Glomyx Humidifier",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521503379544",
+   "handle": "jovrel-e2-84-a2motor-scent-66547",
+   "title": "Glomyx™ Red Raptor Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521503543384",
+   "handle": "jovrel-e2-84-a2motor-scent-1-1",
+   "title": "Glomyx™ Red Bull F1 Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521503707224",
+   "handle": "jovrel-e2-84-a2motor-scent-2-1",
+   "title": "Glomyx™ Green M4 Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521503871064",
+   "handle": "jovrel-e2-84-a2motor-scent-3-1",
+   "title": "Glomyx™ Orange Raptor Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521504002136",
+   "handle": "jovrel-e2-84-a2motor-scent-4-1",
+   "title": "Glomyx™ Black C63 AMG Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521504165976",
+   "handle": "jovrel-e2-84-a2motor-scent-5-1",
+   "title": "Glomyx™ Green Aventador SVJ Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521504297048",
+   "handle": "jovrel-e2-84-a2motor-scent-7-1",
+   "title": "Glomyx™ Black C63 AMG Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521504493656",
+   "handle": "jovrel-e2-84-a2motor-scent-90174-1",
+   "title": "Glomyx™ Grey Shelby GT500 Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521504657496",
+   "handle": "jovrel-e2-84-a2motor-scent-49429-1",
+   "title": "Glomyx™ Black 911 GT3 RS Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521504821336",
+   "handle": "jovrel-e2-84-a2motor-scent-6-1",
+   "title": "Glomyx™ Orange Aventador SVJ Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521505017944",
+   "handle": "jovrel-e2-84-a2motor-scent-9-1",
+   "title": "Glomyx™ Silver AMG GT Black Series Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521505149016",
+   "handle": "jovrel-e2-84-a2motor-scent-8-1",
+   "title": "Glomyx™ Black G-Wagon Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521505312856",
+   "handle": "jovrel-e2-84-a2motor-scent-10-1",
+   "title": "Glomyx™ Black Corvette Z06 Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521505476696",
+   "handle": "the-coldstart-supercar-humidifier-2",
+   "title": "The Glomyx™ Supercar Humidifier",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521505607768",
+   "handle": "jovrel-e2-84-a2motor-scent-91698-1",
+   "title": "Glomyx™ Black Ram TRX Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521505738840",
+   "handle": "jovrel-e2-84-a2motor-scent-84547-1",
+   "title": "Glomyx™ Black RS6 Avant Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521505837144",
+   "handle": "jovrel-e2-84-a2motor-scent-43525-1",
+   "title": "Glomyx™ Purple Hellcat Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521505968216",
+   "handle": "motor-scent-1-1",
+   "title": "Glomyx™ X6 M Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521506066520",
+   "handle": "jovrel-e2-84-a2motor-scent-37638-1",
+   "title": "Glomyx™ 911 GT3 RS Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521506164824",
+   "handle": "jovrel-motor-scent-sport-model-mist-diffuser",
+   "title": "Glomyx™ Motor Scent | Sport Model Mist Diffuser",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521506263128",
+   "handle": "mini-jerry-can-diffuser-remote-control-aroma-oil-bundle-2",
+   "title": "Mini Jerry Can Diffuser + Remote Control + Aroma Oil Bundle",
+   "status": "DRAFT",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521506394200",
+   "handle": "mini-jerry-can-diffuser-remote-control-aroma-oil-bundle-1",
+   "title": "Mini Jerry Can Diffuser + Remote Control + Aroma Oil Bundle",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521506558040",
+   "handle": "the-coldstart-supercar-humidifier-1",
+   "title": "Glomyx Supercar Portable Car Air Humidifier",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521506689112",
+   "handle": "the-coldstart-supercar-humidifier",
+   "title": "The Glomyx Supercar Humidifier",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521506885720",
+   "handle": "mistwyrm-the-dragon-that-guards-your-shelf",
+   "title": "Glomyx™ - Dragon Diffuser",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521507016792",
+   "handle": "motor-scent-1",
+   "title": "Glomyx™ Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521507213400",
+   "handle": "jovrelmist-blade-1",
+   "title": "JovrelMist Blade - LED Light-Up Sword with Mist Effect",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521507377240",
+   "handle": "jovrelmist-blade",
+   "title": "JovrelMist Blade - LED Mist Prop Sword",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521507508312",
+   "handle": "jovrel-e2-84-a2motor-scent-7",
+   "title": "Glomyx™ Black C63 AMG Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521507573848",
+   "handle": "jovrel-e2-84-a2motor-scent-8",
+   "title": "Glomyx™ Black G-Wagon Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521507704920",
+   "handle": "jovrel-e2-84-a2motor-scent-9",
+   "title": "Glomyx™ Silver AMG GT Black Series Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521507835992",
+   "handle": "jovrel-e2-84-a2motor-scent-10",
+   "title": "Glomyx™ Black Corvette Z06 Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521507967064",
+   "handle": "jovrel-e2-84-a2motor-scent-90174",
+   "title": "Glomyx™ Grey Shelby GT500 Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521508130904",
+   "handle": "jovrel-e2-84-a2motor-scent-91698",
+   "title": "Glomyx™ Black Ram TRX Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521508261976",
+   "handle": "jovrel-e2-84-a2motor-scent-84547",
+   "title": "Glomyx™ Black RS6 Avant Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521508393048",
+   "handle": "jovrel-e2-84-a2motor-scent-43525",
+   "title": "Glomyx™ Purple Hellcat Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521508524120",
+   "handle": "jovrel-e2-84-a2motor-scent-49429",
+   "title": "Glomyx™ Black 911 GT3 RS Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521508655192",
+   "handle": "jovrel-e2-84-a2motor-scent-6",
+   "title": "Glomyx™ Orange Aventador SVJ Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521508786264",
+   "handle": "jovrel-e2-84-a2motor-scent-5",
+   "title": "Glomyx™ Green Aventador SVJ Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521508917336",
+   "handle": "jovrel-e2-84-a2motor-scent-4",
+   "title": "Glomyx™ Black C63 AMG Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521509048408",
+   "handle": "jovrel-e2-84-a2motor-scent-3",
+   "title": "Glomyx™ Orange Raptor Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521509212248",
+   "handle": "jovrel-e2-84-a2motor-scent-2",
+   "title": "Glomyx™ Green M4 Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521509343320",
+   "handle": "jovrel-e2-84-a2motor-scent-1",
+   "title": "Glomyx™ Red Bull F1 Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521509507160",
+   "handle": "jovrel-e2-84-a2motor-scent",
+   "title": "Glomyx™ Red Raptor Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521509638232",
+   "handle": "motor-scent",
+   "title": "Glomyx™ X6 M Motor Scent",
+   "status": "DRAFT",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521509769304",
+   "handle": "jovrel-e2-84-a2motor-scent-37638",
+   "title": "Glomyx™ 911 GT3 RS Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521509900376",
+   "handle": "lighted-musical-4-tier-rotating-christmas-tree",
+   "title": "18.5-in Lighted Musical Merry Christmas Figurine",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521510031448",
+   "handle": "glomyx-e2-84-a2-motor-scent",
+   "title": "Glomyx™ Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521510260824",
+   "handle": "tailagate-mist-scented-trucks-1",
+   "title": "Glomyx™ Motor Scent",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521510424664",
+   "handle": "tailagate-mist-scented-trucks-1-1",
+   "title": "Truck Cabin Scent Diffuser for Long Drives",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521510621272",
+   "handle": "tailagate-mist-scented-trucks",
+   "title": "Vehicle Mist Air Freshener with Steady Fragrance Release",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521510785112",
+   "handle": "squish-advent-calendar",
+   "title": "🎅Christmas Squishy Dumpling Mystery Countdown Box🎁",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521510916184",
+   "handle": "xlaeta-adventskalender-2026",
+   "title": "🎄🎁2026 Christmas Beauty Advent Calendar✨",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521511145560",
+   "handle": "cozythrone",
+   "title": "Pro Portable Heated Stadium Seat",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521511276632",
+   "handle": "merrymist-diffuser",
+   "title": "Diffuser l A little fire that makes your whole house feel and smell like Christmas",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521511440472",
+   "handle": "led",
+   "title": "Glomyx| Luces LED Inteligentes",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521511571544",
+   "handle": "smart-animated-christmas-balcony-lights-1",
+   "title": "Smart Animated Christmas Balcony Lights",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521511768152",
+   "handle": "ninja-fireside360-outdoor-heater-fire-pit-top-cover",
+   "title": "360° Outdoor Patio Heater & Fire Pit Combo with Protective Top Cover",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521511899224",
+   "handle": "phomemo-p15-bluetooth-label-ribbon-printer",
+   "title": "Christmas Bluetooth Label & Ribbon Printer",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521512063064",
+   "handle": "motocross-advent-calendar-black-red",
+   "title": "24 Window Christmas Advent Calendar Motocross Surprise Gift Set for Motorcycle Enthusiasts",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521512161368",
+   "handle": "stuck-santa-christmas-led-wall-light",
+   "title": "Stuck Santa Christmas LED Wall Light",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521512259672",
+   "handle": "luces-navidad",
+   "title": "Glomyx™: cortina LED de 400 luces Navideña",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521512390744",
+   "handle": "mistletoe-lane-diffuser",
+   "title": "Mistletoe Lane - Diffuser",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521512554584",
+   "handle": "mistletoe-lane-diffuser-1",
+   "title": "Christmas House Aroma Diffuser",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521512685656",
+   "handle": "mistletoe-lane-diffuser-2",
+   "title": "Christmas House Aroma Diffuser",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521512849496",
+   "handle": "essential-oils-mistletoelane",
+   "title": "Essential Oils - MistletoeLane",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521512947800",
+   "handle": "cortina-led-navidena-400-luces",
+   "title": "400-LED RGB Christmas Curtain Lights",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521513078872",
+   "handle": "glomyx-app-controlled-led-christmas-curtain-lights",
+   "title": "Glomyx Smart LED Balcony Christmas Lights",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521513209944",
+   "handle": "latte-art-camera-import-20261016",
+   "title": "3D Printed Latte Art Camera",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521513373784",
+   "handle": "cordless-electric-snow-shovel-1",
+   "title": "13-Inch Cordless Electric Snow Shovel – Powerful & Portable Winter Snow Remover",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521513537624",
+   "handle": "24-day-mini-brick-christmas-ornament-advent-calendar",
+   "title": "24-Day Mini Brick Christmas Ornament Advent Calendar",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521513701464",
+   "handle": "christmas",
+   "title": "Custom LED Car Display",
+   "status": "ACTIVE",
+   "templateSuffix": "1to1-xmas",
+   "descriptionHtml": "<div class=\"gmx-d1to1\"><div style=\"width:100%;max-width:1500px;margin:0 auto;padding:36px 20px;background:#fff;color:#151515;font-family:Arial,Helvetica,sans-serif\">\n<p style=\"margin:0 0 24px;font-size:17px;line-height:1.9\">🎨 <strong>Fully Customizable</strong> — Create Any Design.<br>👀 <strong>Wide &amp; Clear</strong> — Visible From Far Away.<br>📱 <strong>Easy Control</strong> — Control With the App.<br>⚡ <strong>Easy Install</strong> — Peel, Stick &amp; Go.</p>\n<h2 style=\"margin:0 0 30px;text-align:center;font-size:clamp(26px,3vw,40px);font-weight:800;line-height:1.2\">Festive Display Inspiration</h2>\n<div style=\"display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px\">\n<article style=\"display:flex;flex-direction:column;overflow:hidden;border-radius:24px;background:#f5f5f5\"><div style=\"overflow:hidden\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/card-01.png?v=1795877131\" alt=\"Snowman and reindeer Christmas LED display in a car rear window\" style=\"width:100%;aspect-ratio:1/1;object-fit:contain;display:block\" loading=\"lazy\"></div>\n<div style=\"display:flex;flex:1;flex-direction:column;padding:25px 24px 28px;text-align:center\">\n<h3 style=\"margin:0 0 13px;font-size:21px;font-weight:800;line-height:1.35;color:#151515\">Make Your Car Stand Out</h3>\n<p style=\"margin:0;color:#555;font-size:16px;line-height:1.75\">Bring a festive touch to your rear window with colourful Christmas graphics. Switch between playful designs to match your holiday mood.</p>\n<div style=\"margin-top:auto;padding-top:16px;color:#888;font-size:12px\">Christmas display inspiration</div>\n</div></article><article style=\"display:flex;flex-direction:column;overflow:hidden;border-radius:24px;background:#f5f5f5\"><div style=\"overflow:hidden\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/card-02.png?v=1795877138\" alt=\"Santa sleigh Christmas LED display in a car rear window\" style=\"width:100%;aspect-ratio:1/1;object-fit:contain;display:block\" loading=\"lazy\"></div>\n<div style=\"display:flex;flex:1;flex-direction:column;padding:25px 24px 28px;text-align:center\">\n<h3 style=\"margin:0 0 13px;font-size:21px;font-weight:800;line-height:1.35;color:#151515\">So Fun for the Holidays</h3>\n<p style=\"margin:0;color:#555;font-size:16px;line-height:1.75\">From Santa’s sleigh to snowy village scenes, give your car a little Christmas personality with bright, colourful festive designs.</p>\n<div style=\"margin-top:auto;padding-top:16px;color:#888;font-size:12px\">Christmas display inspiration</div>\n</div></article><article style=\"display:flex;flex-direction:column;overflow:hidden;border-radius:24px;background:#f5f5f5\"><div style=\"overflow:hidden\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/card-03.png?v=1795877144\" alt=\"Christmas tree and snowman LED display in a car rear window\" style=\"width:100%;aspect-ratio:1/1;object-fit:contain;display:block\" loading=\"lazy\"></div>\n<div style=\"display:flex;flex:1;flex-direction:column;padding:25px 24px 28px;text-align:center\">\n<h3 style=\"margin:0 0 13px;font-size:21px;font-weight:800;line-height:1.35;color:#151515\">A Little Christmas Magic</h3>\n<p style=\"margin:0;color:#555;font-size:16px;line-height:1.75\">Create a cheerful holiday look with Christmas trees, snowmen and sparkling snowflakes — a colourful finishing touch for your festive setup.</p>\n<div style=\"margin-top:auto;padding-top:16px;color:#888;font-size:12px\">Christmas display inspiration</div>\n</div></article>\n</div>\n<div style=\"display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:6%;margin-top:60px\">\n<div style=\"overflow:hidden;border-radius:22px\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/feature.png?v=1795877151\" alt=\"Festive Santa sleigh LED rear-window display on a Christmas-lit street\" style=\"width:100%;object-fit:contain;display:block\" loading=\"lazy\"></div>\n<div style=\"padding:20px 0\">\n<h2 style=\"margin:0 0 25px;font-size:clamp(28px,3.4vw,46px);font-weight:800;line-height:1.2;letter-spacing:-.7px\">Turn Your Festive Setup<br>Into a Showstopper</h2>\n<p style=\"margin:0;color:#555;font-size:19px;line-height:1.8\">Give your car a look that’s made to be <strong style=\"color:#222\">seen, noticed, and remembered.</strong> Add personality with <strong style=\"color:#222\">custom graphics and festive animations</strong> that bring a little extra Christmas magic to your holiday display. Orders are processed within 48 hours and shipped worldwide. Estimated delivery after dispatch: 9–13 business days for Europe/UK, 9–14 for Canada/USA/EU, 10–18 for Australia/New Zealand, 15–30 for Mexico, Central and South America and the rest of the world. You get a tracking link by email. 30 days. If you are not happy with your order, contact us at support@glomyx.com and we sort it out.</p>\n</div>\n</div>\n<div style=\"max-width:640px;margin:44px auto 0\">\n\n</div>\n</div></div>\n<style>\n/* ===== OPS MOBILE DESC · xmas · 2026-11-28 ===== */\n@media screen and (max-width:767px){\n  .gmx-d1to1 [style*=\"repeat(3,minmax(0,1fr))\"]{grid-template-columns:1fr!important;gap:18px!important}\n  .gmx-d1to1 [style*=\"minmax(0,1fr) minmax(0,1fr)\"]{grid-template-columns:1fr!important;gap:18px!important}\n  .gmx-d1to1 [style*=\"font-size:13px\"]{font-size:16px!important;line-height:1.65!important;letter-spacing:0!important}\n  .gmx-d1to1 [style*=\"font-size:19px\"]{font-size:17px!important;line-height:1.7!important}\n  .gmx-d1to1 h3[style]{font-size:17px!important;line-height:1.4!important}\n  .gmx-d1to1 h2[style]{font-size:22px!important;line-height:1.3!important}\n  .gmx-d1to1 p[style*=\"clamp(\"]{font-size:22px!important}\n}\n</style>\n"
+  },
+  {
+   "id": "gid://shopify/Product/15521513832536",
+   "handle": "cordiess",
+   "title": "🎉𝗧𝗼𝗱𝗮𝘆'𝘀 𝗦𝗽𝗲𝗰𝗶𝗮𝗹𝘀💝Buy 1 Get 1 Free ✨Snow Joe 13.5\" Cordless Directional Snow Thrower Kit w/ Charger",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<div class=\"product__info-description body3 rte sl_custom_stage_tag\"><div class=\"product-desc-accordion-item-content color-body-80 mce-content\"><div class=\"celwidget pd_rd_w-Vy3sg pd_rd_r-XRKN5F48QEA08RF3ET2F pd_rd_wg-IynIm\" data-cel-widget=\"aplus_feature_div\" data-csa-c-asin=\"\" data-csa-c-content-id=\"aplus\" data-csa-c-id=\"cksznx-49mq6d-ukj2hz-q4w3nk\" data-csa-c-is-in-initial-active-row=\"false\" data-csa-c-slot-id=\"aplus_feature_div\" data-csa-c-type=\"widget\" data-feature-name=\"aplus\" id=\"aplus_feature_div\"><div class=\"a-section a-spacing-large bucket\" id=\"aplus\"><div class=\"aplus-v2 desktop celwidget\" data-cel-widget=\"aplus\" data-csa-c-id=\"glsfe2-lw09xx-t70o93-ze9l0w\">\n<div class=\"celwidget aplus-module launchpad-company-logo aplus-standard\" data-cel-widget=\"aplus-launchpad-company-logo\" data-csa-c-id=\"s245wm-87uosw-1a1szt-fqxdtx\"><div class=\"a-section a-text-center launchpad-module launchpad-module-company-logo\" style=\"text-align: center;\">\n<h2 style=\"text-align: left;\"><span style=\"color: #e03e2d;\"><strong>🎉Last Day For Clearance💝Buy 1 Get 1 Free ✨</strong></span></h2>\n<h3 style=\"text-align: left;\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/IMG-3813.png?v=1796016726\"></h3>\n<h3 style=\"text-align: left;\">\n<img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/fc6b4c367ccbeef441245e021b34a229.gif?v=1796016729\"><em style=\"font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;\"><img alt=\"\" data-sizes=\"auto\" data-srcset=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 48w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 180w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 360w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 540w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 720w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 900w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 1024w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 1280w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 1366w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 1440w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 1536w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 1600w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 1920w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 2056w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 2560w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 2732w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 2880w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 3072w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 3200w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 3840w\" sizes=\"480px\" srcset=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 48w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 180w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 360w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 540w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 720w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 900w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 1024w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 1280w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 1366w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 1440w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 1536w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 1600w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 1920w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 2056w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 2560w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 2732w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 2880w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 3072w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 3200w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9dbb3a00575ca35f91db9358c84c0fe8_540.webp?v=1796016811 3840w\"></em>\n</h3>\n<div aria-level=\"3\" role=\"heading\">\n<div aria-level=\"3\" role=\"heading\" style=\"text-align: left;\">\n<ul>\n<li style=\"text-align: left;\"><em>Shipped<strong> <span style=\"color: #c0392b;\">from the USA</span></strong><span style=\"color: #c0392b;\">!</span></em></li>\n<li style=\"text-align: left;\"><em>Ship Within <span style=\"color: #e67e23;\"><strong>48 Hours</strong></span> After Payment!</em></li>\n<li style=\"text-align: left;\"><em>Europe <span style=\"color: #2880b9;\"><strong>Express Shipping</strong></span> is Available!</em></li>\n<li style=\"text-align: left;\"><em>SSL Certificates For <span style=\"color: #8e44ad;\"><strong>100% Security</strong>!、</span></em></li>\n</ul>\n<p style=\"text-align: left;\"><em><span style=\"color: #8e44ad;\">❄️ <strong>Conquer Winter with the Snow Joe Cordless Snow Thrower!</strong> ☃️</span></em></p>\n<p style=\"text-align: left;\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/7e8af6c6f0d9400b998994b60eca8426.png?v=1796016734\"></p>\n<p style=\"text-align: left;\"><strong>Make snow removal effortless this winter with the Snow Joe 13.5\" Cordless Directional Snow Thrower Kit! Say goodbye to shoveling and hello to quick, efficient snow clearing—perfect for driveways, sidewalks, and patios.</strong></p>\n<p style=\"text-align: left;\"><span style=\"font-size: 18px;\"><strong><img alt=\"\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/1-21.gif?v=1796016737\"></strong></span></p>\n<p style=\"text-align: left;\"><strong>Waking up to freshly fallen snow as a kid meant a magical day of sledding and snowball fights followed by a toasty cup of hot chocolate. As an adult, that carefree attitude shifts to \"Ugh, where's the shovel?\"</strong></p>\n<p style=\"text-align: left;\"><span style=\"font-size: 18px;\"><strong><img alt=\"\" src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/02.gif?v=1796016741\"></strong></span></p>\n<p style=\"text-align: left;\"><strong>Throw away winter woes with the cordless rechargeable Snow Joe 24V-SS13.5-XR that quickly clears a wide path on steps, sidewalks, driveways, and decks. No wires, no gas -- just grab-and-go convenience. Powerful enough to plow through layers of snow and throw it up to 21' away, the lightweight machine is equipped with a heavy duty two-blade auger and a durable scraper blade that cleans down to the ground without damaging it. Plus, a dual-handle design means less bending and straining!</strong></p>\n<p style=\"text-align: left;\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/e82656d7aa464b2c8d2b3cdfd1ba9e2c.png?v=1796016745\"></p>\n<strong>✅Cordless Convenience:</strong> Enjoy the freedom to move without being tethered to a power outlet.<br><strong>✅Powerful Performance:</strong> Clears up to 600 lbs of snow per minute with a 13.5-inch clearing width.<br><strong>✅Adjustable Directional Throw:</strong> Easily control the direction and distance of the snow throw with a simple lever.<br><strong>✅Lightweight &amp; Easy to Use:</strong> Designed for effortless maneuverability, making snow removal a breeze.<br><strong>✅Includes Charger:</strong> Get started right away with the included battery charger for quick recharges.<br><br>\n</div>\n<div aria-level=\"3\" role=\"heading\" style=\"text-align: left;\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/ba602d03bb864d80977d36a148d01828.jpg?v=1796016748\"></div>\n<div aria-level=\"3\" role=\"heading\"><ul>\n<li style=\"text-align: left;\"><strong>24V-SS13.5-XR cordless snow thrower, rechargeable 24V 5.Ah lithium battery, and charger</strong></li>\n<li style=\"text-align: left;\"><strong>Lightweight, dual-handle design</strong></li>\n<li style=\"text-align: left;\"><strong>Directional snow throwing function for positioning which way you want snow to go</strong></li>\n<li style=\"text-align: left;\"><strong>Throws snow up to 21'</strong></li>\n<li style=\"text-align: left;\"><strong>Clears 13.5\"W x 6\"D path</strong></li>\n<li style=\"text-align: left;\"><strong>Maximum snow removal capacity 240 lbs per minute</strong></li>\n<li style=\"text-align: left;\"><strong>Maximum battery runtime 48 minutes; maximum battery charge time 2 hours 5 minutes</strong></li>\n<li style=\"text-align: left;\"><strong>Measures approximately 58.3\" x 14.4\" x 9.3\"; weighs approximately 11 lbs, 14.4 oz</strong></li>\n<li style=\"text-align: left;\"><strong>ETL listed</strong></li>\n</ul></div>\n</div>\n</div></div>\n<div class=\"celwidget aplus-module 3p-module-b aplus-standard\" data-cel-widget=\"aplus-3p-module-b\" data-csa-c-id=\"jh14z9-8bmsyc-7ulaj3-r1x3jz\"><div class=\"aplus-module-wrapper aplus-3p-fixed-width\"><div data-sanitized-data-mce-fragment=\"1\">\n<p class=\"style-scope ytd-watch-metadata\"><span style=\"font-size: 24px;\"><strong><em><span style=\"color: #2880b9;\">The 5-year warranty ensures high quality</span></em></strong></span></p>\n<div><div data-node=\"5a2011ef3862b\"><div data-node=\"5a2011ef3862b\">\n<div><img alt=\"\" data-sizes=\"auto\" data-srcset=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 48w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 180w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 540w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 720w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 900w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 1024w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 1280w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 1366w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 1440w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 1536w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 1600w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 1920w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 2056w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 2560w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 2732w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 2880w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 3072w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 3200w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 3840w\" sizes=\"614px\" srcset=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 48w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 180w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 540w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 720w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 900w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 1024w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 1280w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 1366w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 1440w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 1536w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 1600w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 1920w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 2056w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 2560w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 2732w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 2880w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 3072w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 3200w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/2857e7c8bdd55c8d06943c58ada23c18_720.webp?v=1796016815 3840w\"></div>\n<div>\n<div>\n<p><span style=\"font-size: 18px;\">💰 Money Back Guarantee: If the product is damaged or defective, we will replace it or refund your money within 60 days of normal use.</span></p>\n<p><span style=\"font-size: 18px;\">📩 24/7 Customer Service: Our customer support team is online 24/7 to answer all your questions.</span></p>\n<p><span style=\"font-size: 18px;\">🔒 Secure Payments: We use the most advanced SSL encryption technology to ensure 100% protection of your personal and financial data.</span></p>\n<p><span style=\"font-size: 18px;\">🪐 We work directly with manufacturers around the world to ensure the best quality products in the world. We also have a dedicated quality control department to help us deliver on our promises!</span></p>\n<p><span style=\"font-size: 18px;\">🥇 Our prices are competitive from start to finish. We guarantee that we will spend money on product production and quality control.</span></p>\n<p><span style=\"font-size: 18px;\"><strong><img alt=\"2.png\" data-ratio=\"0.2607758620689655\" data-sizes=\"auto\" data-srcset=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 48w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 180w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 360w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 540w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 720w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 900w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 1024w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 1280w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 1366w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 1440w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 1536w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 1600w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 1920w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 2056w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 2560w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 2732w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 2880w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 3072w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 3200w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 3840w\" data-w=\"480\" sizes=\"480px\" srcset=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 48w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 180w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 360w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 540w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 720w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 900w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 1024w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 1280w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 1366w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 1440w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 1536w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 1600w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 1920w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 2056w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 2560w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 2732w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 2880w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 3072w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 3200w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/794f83141613abda4e782fd141187561_540.webp?v=1796016819 3840w\"></strong></span></p>\n<p><span style=\"font-size: 18px;\">🌈 Good motivation</span></p>\n<p><span style=\"font-size: 18px;\">After every order, we give you 10% of the profit to Save the Children.</span></p>\n<p><span style=\"font-size: 18px;\">Save the Children started working in this area in 1932 to support the most isolated and neglected rural children in Europe.</span></p>\n<p><span style=\"font-size: 18px;\"><strong><img alt=\"3.png\" data-ratio=\"0.5\" data-sizes=\"auto\" data-srcset=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 48w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 180w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 360w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 540w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 720w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 900w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 1024w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 1280w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 1366w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 1440w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 1536w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 1600w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 1920w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 2056w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 2560w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 2732w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 2880w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 3072w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 3200w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 3840w\" data-w=\"360\" sizes=\"360px\" srcset=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 48w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 180w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 360w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 540w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 720w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 900w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 1024w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 1280w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 1366w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 1440w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 1536w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 1600w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 1920w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 2056w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 2560w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 2732w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 2880w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 3072w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 3200w, https://cdn.shopify.com/s/files/1/0866/4947/1064/files/9c302620fbc2751b883bf30bd0fbfbd0_540.webp?v=1796016823 3840w\"></strong></span></p>\n</div>\n<div><p><span style=\"font-size: 18px;\"><strong>🔒 Buy 100% risk-free 🔥</strong></span></p></div>\n</div>\n</div></div></div>\n</div></div></div>\n</div></div></div></div></div>"
+  },
+  {
+   "id": "gid://shopify/Product/15521514029144",
+   "handle": "smart-led-christmas-tree-lights",
+   "title": "Smart LED Christmas Tree Lights",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521514160216",
+   "handle": "glowlume-lights",
+   "title": "Glomyx™ Christmas Tree LED Lights",
+   "status": "ACTIVE",
+   "templateSuffix": "1to1-glow",
+   "descriptionHtml": "<div class=\"gmx-d1to1\">\n<section style=\"max-width:900px;margin:0 auto;padding:32px 36px 60px;text-align:center\"><p style=\"margin:0 0 20px;font-family:Georgia,serif;font-size:12px;font-weight:700;letter-spacing:1px;color:#16733c\">SEE IT IN ACTION</p>\n<h2 style=\"margin:0 0 24px;font-size:26px;font-weight:700;line-height:1.4;letter-spacing:.3px;color:#000\">Watch the tree come alive</h2>\n<div style=\"display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px\">\n<div style=\"aspect-ratio:9/16;overflow:hidden;border-radius:14px;background:#211607;box-shadow:0 5px 18px rgba(0,0,0,.13)\"><video src=\"https://cdn.shopify.com/videos/c/vp/e2dbc11fd8a740d4a5d9cc6721748826/e2dbc11fd8a740d4a5d9cc6721748826.SD-480p-1.5Mbps-103109671.mp4\" playsinline controls muted preload=\"metadata\" aria-label=\"Animated Christmas tree with snowflake lights\" style=\"width:100%;height:100%;object-fit:cover;display:block\"></video></div>\n<div style=\"aspect-ratio:9/16;overflow:hidden;border-radius:14px;background:#211607;box-shadow:0 5px 18px rgba(0,0,0,.13)\"><video src=\"https://cdn.shopify.com/videos/c/vp/357e41127e3647529bba4b9016e1d4b7/357e41127e3647529bba4b9016e1d4b7.SD-480p-1.5Mbps-103109691.mp4\" playsinline controls muted preload=\"metadata\" aria-label=\"Animated Christmas tree with star and sleigh lights\" style=\"width:100%;height:100%;object-fit:cover;display:block\"></video></div>\n<div style=\"aspect-ratio:9/16;overflow:hidden;border-radius:14px;background:#211607;box-shadow:0 5px 18px rgba(0,0,0,.13)\"><video src=\"https://cdn.shopify.com/videos/c/vp/bf205f65b35e48bb82a7e56e847e74cb/bf205f65b35e48bb82a7e56e847e74cb.SD-480p-1.5Mbps-103109718.mp4\" playsinline controls muted preload=\"metadata\" aria-label=\"Animated Christmas tree with Santa lights\" style=\"width:100%;height:100%;object-fit:cover;display:block\"></video></div>\n</div></section><div style=\"max-width:900px;margin:0 auto;padding:0 36px 24px\">\n<div style=\"display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f0f0f0;font-size:15px;line-height:1.6;color:#171717\">\n<span style=\"font-size:19px\">📱</span><span>Choose designs <strong>straight from your phone</strong></span>\n</div>\n<div style=\"display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f0f0f0;font-size:15px;line-height:1.6;color:#171717\">\n<span style=\"font-size:19px\">🎅</span><span><strong>12+ magical designs</strong> to choose from</span>\n</div>\n<div style=\"display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f0f0f0;font-size:15px;line-height:1.6;color:#171717\">\n<span style=\"font-size:19px\">🎄</span><span>Transform your tree <strong>in seconds</strong></span>\n</div>\n<div style=\"display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f0f0f0;font-size:15px;line-height:1.6;color:#171717\">\n<span style=\"font-size:19px\">✨</span><span><strong>Animated LED effects</strong> the whole family will love</span>\n</div>\n</div>\n<section style=\"max-width:1000px;margin:0 auto;padding:32px 24px 28px\"><div style=\"display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;text-align:center\">\n<div><h3 style=\"margin:0;font-size:27px;font-weight:800;line-height:1.25;letter-spacing:.5px;color:#171717\">Easy 10-Min<br>Setup</h3></div>\n<div><h3 style=\"margin:0;font-size:27px;font-weight:800;line-height:1.25;letter-spacing:.5px;color:#171717\">App Controlled</h3></div>\n<div><h3 style=\"margin:0;font-size:27px;font-weight:800;line-height:1.25;letter-spacing:.5px;color:#171717\">Fast &amp; Free<br>Shipping</h3></div>\n</div>\n<blockquote style=\"margin:38px 0 0;padding:0;border:0\">\n<p style=\"margin:0 0 8px;font-size:22px;line-height:1.35;letter-spacing:1px;color:#202020\">Set it up in about 10 minutes and my whole family was speechless. The Santa design is unreal 😍 best christmas purchase this year.</p>\n<footer style=\"display:flex;align-items:center;gap:6px;padding-top:10px;border-top:1px solid #ededed;font-size:20px;color:#929292\">Jessica R. — Denver, CO<span style=\"color:#ffc400;font-size:22px;letter-spacing:1px\">★★★★★</span></footer>\n</blockquote></section><section style=\"max-width:1600px;margin:0 auto;padding:24px\"><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6%;align-items:start\">\n<div style=\"aspect-ratio:1.42/1;overflow:hidden;border-radius:18px\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/tree.jpg?v=1795876886\" alt=\"Christmas tree with colourful LED snowman, snowflake and reindeer designs\" style=\"width:100%;height:100%;object-fit:cover;object-position:center 54%;display:block\" loading=\"lazy\"></div>\n<div>\n<h2 style=\"margin:0 0 30px;font-size:clamp(28px,3vw,46px);line-height:1.16;font-weight:800;letter-spacing:-.8px;color:#111\">One tree. Endless magic.</h2>\n<p style=\"margin:0;font-size:clamp(17px,1.45vw,22px);line-height:1.8;letter-spacing:.6px;color:#454545\">Wrap your tree in a dense grid of smart LED lights you control right from your phone. Choose festive designs — glowing Santas, falling snowflakes, reindeer and more — or set a warm classic glow. Bring a little extra Christmas magic into your home.</p>\n</div>\n</div></section><section style=\"max-width:640px;margin:0 auto;padding:8px 22px 24px\"><h2 style=\"margin:0 0 18px;font-size:26px;font-weight:700;line-height:1.35;text-align:center;color:#171717\">Shipping &amp; Returns</h2>\n<p style=\"margin:0 0 12px;font-size:13px;line-height:1.8;letter-spacing:.6px;color:#383838\">Orders are processed within 48 hours and shipped worldwide. Estimated delivery after dispatch: 9–13 business days for Europe/UK, 9–14 for Canada/USA/EU, 10–18 for Australia/New Zealand, 15–30 for Mexico, Central and South America and the rest of the world. You get a tracking link by email.</p>\n<p style=\"margin:0;font-size:13px;line-height:1.8;letter-spacing:.6px;color:#383838\">30 days. If you are not happy with your order, contact us at support@glomyx.com and we sort it out.</p></section>\n</div>\n<style>\n/* ===== OPS MOBILE DESC · glow · 2026-11-28 ===== */\n@media screen and (max-width:767px){\n  .gmx-d1to1 [style*=\"repeat(3,minmax(0,1fr));gap:14px\"]{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important}\n  .gmx-d1to1 [style*=\"repeat(3,minmax(0,1fr))\"]{grid-template-columns:1fr!important;gap:18px!important}\n  .gmx-d1to1 [style*=\"repeat(2,minmax(0,1fr))\"]{grid-template-columns:1fr!important;gap:0!important}\n  .gmx-d1to1 [style*=\"font-size:13px\"]{font-size:16px!important;line-height:1.65!important;letter-spacing:0!important}\n  .gmx-d1to1 [style*=\"font-size:15px\"]{font-size:16px!important}\n  .gmx-d1to1 [style*=\"font-size:22px\"]{font-size:19px!important;line-height:1.5!important}\n  .gmx-d1to1 h3[style]{font-size:19px!important;line-height:1.35!important}\n  .gmx-d1to1 h2[style]{font-size:22px!important;line-height:1.3!important}\n}\n</style>\n"
+  },
+  {
+   "id": "gid://shopify/Product/15521514291288",
+   "handle": "santa-magic-pour-flowing-led-christmas-garden-light",
+   "title": "🎅 Santa’s Magic Pour – Flowing LED Christmas Garden Light🎁",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521514422360",
+   "handle": "treetrack-train",
+   "title": "TreeTrack Train – Elevated Christmas Tree Train Set",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521514553432",
+   "handle": "yitahome-pre-lit-artificial-christmas-tree-11-light-modes",
+   "title": "Pre-Lit Artificial Christmas Tree",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521515044952",
+   "handle": "hoodink-900led-295ft-christmas-fairy-string-lights",
+   "title": "300/900 LED Christmas String Lights – 8 Modes, Remote & Timer",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521515274328",
+   "handle": "glomyx-e2-84-a2-smart-animated-christmas-balcony-lights",
+   "title": "Glomyx™ Smart Animated Christmas Balcony Lights",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521515405400",
+   "handle": "glomyx-e2-84-a2-christmas-light",
+   "title": "Glomyx™ Christmas Light",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521515536472",
+   "handle": "merryglow-christmas-sky-projector-220307684601",
+   "title": "Glomyx™ Christmas Sky Projector",
+   "status": "ACTIVE",
+   "templateSuffix": "1to1-proj",
+   "descriptionHtml": "<p>Bring the Christmas sky home ✨ Turn any room into a magical winter night in seconds. The Glomyx™️ Christmas Sky Projector fills your walls and ceiling with Santa's sleigh flying past a glowing full moon, dancing northern lights, falling snowflakes and a snowy village, all from one small device. 🎅 Immersive Christmas scene – Santa &amp; reindeer, a full moon, aurora lights and drifting snow cover your whole wall and ceiling. 🔄 360° adjustable base – Tilt and rotate the projector to point the Christmas sky exactly where you want it. ❄️ Snow effect &amp; multiple patterns – Switch between scenes to match the mood. ⏱ Remote control &amp; timer – Change scenes from bed and let it switch off on its own. 🔌 USB powered – Plug into any USB charger, laptop or power bank. No batteries needed. 🎁 Compact &amp; gift-ready – Small in size, big on magic, and packed in a premium gift box. Perfect for Kids' bedrooms, Christmas parties, living rooms, movie nights and holiday photos. It also makes an unforgettable Christmas gift. What's in the box 1 × Glomyx™️ Christmas Sky Projector with 360° base 1 × USB power cable 1 × User manual Orders are processed within 48 hours and shipped worldwide. Estimated delivery after dispatch: 9–13 business days for Europe/UK, 9–14 for Canada/USA/EU, 10–18 for Australia/New Zealand, 15–30 for Mexico, Central and South America and the rest of the world. You get a tracking link by email. 30 days. If you are not happy with your order, contact us at support@glomyx.com and we sort it out.</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521515700312",
+   "handle": "swaying-firefly-garden-light-7-color-outdoor-landscape",
+   "title": "Swaying Firefly Garden Light – 7-Color Kinetic Outdoor Landscape Light",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521515831384",
+   "handle": "animated-moving-witch-broom-light-sound",
+   "title": "Animated Moving Witch Broom with Light & Sound",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521515962456",
+   "handle": "solar-tree-lights",
+   "title": "🎄Solar Christmas Trees Lights Outdoor Decoration Waterproof",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521516060760",
+   "handle": "cordless-electric-snow-shovel",
+   "title": "Cordless Electric Snow Shovel – 33 cm Snow Clearing Tool",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521516126296",
+   "handle": "diy-led-pixel-curtain-lights",
+   "title": "DIY LED Pixel Curtain Lights – App-Controlled Animated Christmas Display Screen",
+   "status": "ACTIVE",
+   "templateSuffix": "1to1-curtain",
+   "descriptionHtml": "<div class=\"gmx-d1to1\">\n<section style=\"max-width:1240px;margin:0 auto;padding:8px 20px 24px\"><h2 style=\"margin:0 0 24px;font-size:30px;font-weight:700;line-height:1.35;text-align:center;color:#171717\">\n<span style=\"color:#95b7d7\">★★★</span> Loved by 10,000+ Customers <span style=\"color:#95b7d7\">★★★</span>\n</h2>\n<div style=\"display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px\">\n<article style=\"background:#f5f5f5;border-radius:20px;overflow:hidden;text-align:center\"><div style=\"aspect-ratio:1/1;width:100%\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/rev1.jpg?v=1795876716\" alt=\"Christmas pixel light display outside a home\" style=\"width:100%;height:100%;object-fit:cover;display:block\" loading=\"lazy\"></div>\n<div style=\"padding:9px 16px 16px\">\n<div style=\"color:#ffd700;font-size:18px;letter-spacing:-1px\">★★★★★</div>\n<h3 style=\"margin:6px 0 8px;font-size:14px;font-weight:700;line-height:1.5;color:#171717\">It finally made the wall feel decorated</h3>\n<p style=\"margin:0;font-size:13px;line-height:1.8;letter-spacing:.6px;color:#333\">Our usual lights looked nice but didn’t do much. The moving snow effect made the wall feel like part of the Christmas setup.</p>\n<p style=\"margin:10px 0 0;padding:7px 0;border-top:1px solid #e5e5e5;font-size:12px;font-weight:700;color:#333\">— Olivia R.</p>\n</div></article><article style=\"background:#f5f5f5;border-radius:20px;overflow:hidden;text-align:center\"><div style=\"aspect-ratio:1/1;width:100%\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/rev2.jpg?v=1795876722\" alt=\"Animated Christmas curtain lights on a garage\" style=\"width:100%;height:100%;object-fit:cover;display:block\" loading=\"lazy\"></div>\n<div style=\"padding:9px 16px 16px\">\n<div style=\"color:#ffd700;font-size:18px;letter-spacing:-1px\">★★★★★</div>\n<h3 style=\"margin:6px 0 8px;font-size:14px;font-weight:700;line-height:1.5;color:#171717\">Our garage wall finally stands out</h3>\n<p style=\"margin:0;font-size:13px;line-height:1.8;letter-spacing:.6px;color:#333\">We hung it on the garage wall, and the animated Christmas images are much more noticeable than regular string lights. Santa and falling snow look great from the street.</p>\n<p style=\"margin:10px 0 0;padding:7px 0;border-top:1px solid #e5e5e5;font-size:12px;font-weight:700;color:#333\">— Daniel P.</p>\n</div></article><article style=\"background:#f5f5f5;border-radius:20px;overflow:hidden;text-align:center\"><div style=\"aspect-ratio:1/1;width:100%\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/rev3.jpg?v=1795876727\" alt=\"Colourful Christmas pixel curtain on a house\" style=\"width:100%;height:100%;object-fit:cover;display:block\" loading=\"lazy\"></div>\n<div style=\"padding:9px 16px 16px\">\n<div style=\"color:#ffd700;font-size:18px;letter-spacing:-1px\">★★★★★</div>\n<h3 style=\"margin:6px 0 8px;font-size:14px;font-weight:700;line-height:1.5;color:#171717\">I can change it without standing up</h3>\n<p style=\"margin:0;font-size:13px;line-height:1.8;letter-spacing:.6px;color:#333\">I keep the remote on the coffee table and change the brightness during movie night. It’s a fun display without adding another complicated decoration.</p>\n<p style=\"margin:10px 0 0;padding:7px 0;border-top:1px solid #e5e5e5;font-size:12px;font-weight:700;color:#333\">— Heather C.</p>\n</div></article>\n</div></section><div style=\"max-width:1240px;margin:0 auto;padding:24px 20px\">\n<div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;background:#f7f5f2;border-radius:20px 10px 10px 20px;overflow:hidden\">\n<div style=\"padding:52px 55px;display:flex;flex-direction:column;justify-content:center\">\n<h2 style=\"margin:0 0 14px;font-size:25px;font-weight:700;line-height:1.35;color:#111\">✨ More Than Blinking Lights</h2>\n<p style=\"margin:0;font-size:13px;line-height:1.78;letter-spacing:.6px;color:#111\">Create a festive feature with animated scenes, scrolling greetings and personalised pixel designs. <strong>Choose a moving pattern that suits your space</strong> and refresh the display whenever you want a different look.</p>\n</div>\n<div style=\"aspect-ratio:1/1;background:#171312;border-radius:10px;overflow:hidden\"><video src=\"https://cdn.shopify.com/videos/c/vp/79a430f78fde4d54af98a0c995dde8d5/79a430f78fde4d54af98a0c995dde8d5.SD-480p-0.9Mbps-103109543.mp4\" playsinline controls muted preload=\"metadata\" aria-label=\"Christmas LED curtain video\" style=\"width:100%;height:100%;object-fit:cover;display:block\"></video></div>\n</div>\n<div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;margin-top:72px\">\n<div style=\"aspect-ratio:1/1;background:#171312;border-radius:10px;overflow:hidden\"><video src=\"https://cdn.shopify.com/videos/c/vp/5d825be6c11642deb0645058258ea523/5d825be6c11642deb0645058258ea523.SD-480p-0.9Mbps-103109553.mp4\" playsinline controls muted preload=\"metadata\" aria-label=\"Snowman LED curtain video\" style=\"width:100%;height:100%;object-fit:cover;display:block\"></video></div>\n<div style=\"padding:52px 55px;display:flex;flex-direction:column;justify-content:center\">\n<h2 style=\"margin:0 0 14px;font-size:25px;font-weight:700;line-height:1.35;color:#111\">📱 Your Message In Lights</h2>\n<p style=\"margin:0;font-size:13px;line-height:1.78;letter-spacing:.6px;color:#111\">Personalise your display with a family name, a seasonal greeting or your own artwork. <strong>Use the app to add text, images and animations</strong>, or select a preset for a ready-made festive effect.</p>\n</div>\n</div>\n</div>\n<section style=\"max-width:1240px;margin:0 auto;padding:24px 20px 12px\"><div style=\"display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;background:#f7f5f2;border-radius:20px 10px 10px 20px;overflow:hidden;align-items:stretch\">\n<div style=\"padding:52px 55px;display:flex;flex-direction:column;justify-content:center\">\n<h2 style=\"margin:0 0 14px;font-size:25px;font-weight:700;line-height:1.35;color:#000\">🎄 Set The Mood From The Sofa</h2>\n<p style=\"margin:0;font-size:13px;line-height:1.78;letter-spacing:.6px;color:#222\">The perfect pattern shouldn’t require getting up every few minutes. <strong>Use your phone via Bluetooth or the included remote</strong> to change effects, adjust brightness, and set timers from where you’re sitting. Hang it, plug it in, and turn an ordinary room into a holiday scene.</p>\n</div>\n<div style=\"aspect-ratio:1/1;overflow:hidden\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/sofa.jpg?v=1795876733\" alt=\"Christmas LED curtain lights in a family living room\" style=\"width:100%;height:100%;object-fit:contain;display:block\" loading=\"lazy\"></div>\n</div></section><section style=\"max-width:640px;margin:0 auto;padding:8px 22px 12px\"><h2 style=\"margin:0 0 24px;font-size:30px;font-weight:700;line-height:1.35;text-align:center;color:#171717\">Frequently Asked Questions</h2>\n<details style=\"border-top:1px solid #e7e7e7;padding:11px 2px\"><summary style=\"cursor:pointer;font-size:12px;font-weight:700;line-height:1.6;color:#171717\">What can the pixel curtain display?</summary><div style=\"padding:0 4px 12px;font-size:13px;line-height:1.8;letter-spacing:.6px;color:#383838\">It displays animated images, snowfall, Santa scenes, scrolling messages, and custom pixel designs.</div></details><details style=\"border-top:1px solid #e7e7e7;padding:11px 2px\"><summary style=\"cursor:pointer;font-size:12px;font-weight:700;line-height:1.6;color:#171717\">How do I control the display?</summary><div style=\"padding:0 4px 12px;font-size:13px;line-height:1.8;letter-spacing:.6px;color:#383838\">Use the Bluetooth app or the included remote to change images, brightness, effects, and timers.</div></details><details style=\"border-top:1px solid #e7e7e7;padding:11px 2px\"><summary style=\"cursor:pointer;font-size:12px;font-weight:700;line-height:1.6;color:#171717\">Can I upload my own images or text?</summary><div style=\"padding:0 4px 12px;font-size:13px;line-height:1.8;letter-spacing:.6px;color:#383838\">Yes. The app lets you create or upload custom images, messages, and pixel patterns.</div></details><details style=\"border-top:1px solid #e7e7e7;padding:11px 2px\"><summary style=\"cursor:pointer;font-size:12px;font-weight:700;line-height:1.6;color:#171717\">What sizes are available?</summary><div style=\"padding:0 4px 12px;font-size:13px;line-height:1.8;letter-spacing:.6px;color:#383838\">Choose from:<br>5.25 ft × 5.25 ft — for smaller garage walls and display areas<br>7.87 ft × 7.87 ft — for larger garage walls and outdoor displays</div></details><details style=\"border-top:1px solid #e7e7e7;padding:11px 2px\"><summary style=\"cursor:pointer;font-size:12px;font-weight:700;line-height:1.6;color:#171717\">Can I hang it on a garage wall?</summary><div style=\"padding:0 4px 12px;font-size:13px;line-height:1.8;letter-spacing:.6px;color:#383838\">Yes. It is suitable for garage walls, garage doors, house exteriors, storefronts, and covered outdoor areas. Hang it securely and keep the power connection protected from moisture.</div></details><details style=\"border-top:1px solid #e7e7e7;padding:11px 2px\"><summary style=\"cursor:pointer;font-size:12px;font-weight:700;line-height:1.6;color:#171717\">How long does shipping take?</summary><div style=\"padding:0 4px 12px;font-size:13px;line-height:1.8;letter-spacing:.6px;color:#383838\">Orders are processed within 48 hours and shipped worldwide. Estimated delivery after dispatch: 9–13 business days for Europe/UK, 9–14 for Canada/USA/EU, 10–18 for Australia/New Zealand, 15–30 for Mexico, Central and South America and the rest of the world. You get a tracking link by email.</div></details><details style=\"border-top:1px solid #e7e7e7;padding:11px 2px\"><summary style=\"cursor:pointer;font-size:12px;font-weight:700;line-height:1.6;color:#171717\">What’s the return policy?</summary><div style=\"padding:0 4px 12px;font-size:13px;line-height:1.8;letter-spacing:.6px;color:#383838\">30 days. If you are not happy with your order, contact us at support@glomyx.com and we sort it out.</div></details></section>\n</div>\n<style>\n/* ===== OPS MOBILE DESC · curtain · 2026-11-28 ===== */\n@media screen and (max-width:767px){\n  .gmx-d1to1 [style*=\"repeat(3,minmax(0,1fr))\"]{grid-template-columns:1fr!important;gap:18px!important}\n  .gmx-d1to1 [style*=\"repeat(2,minmax(0,1fr))\"]{grid-template-columns:1fr!important;gap:0!important}\n  .gmx-d1to1 [style*=\"padding:52px 55px\"]{padding:22px 16px!important}\n  .gmx-d1to1 [style*=\"font-size:13px\"]{font-size:16px!important;line-height:1.65!important;letter-spacing:0!important}\n  .gmx-d1to1 [style*=\"font-size:14px\"]{font-size:16px!important}\n  .gmx-d1to1 h3[style]{font-size:17px!important;line-height:1.4!important}\n  .gmx-d1to1 h2[style]{font-size:22px!important;line-height:1.3!important}\n}\n</style>\n"
+  },
+  {
+   "id": "gid://shopify/Product/15521516224600",
+   "handle": "ubesgoo-12ft-giant-spooky-pumpkin-reaper-inflatable",
+   "title": "Ubesgoo 12FT Giant Spooky Ribbed Pumpkin Reaper Inflatable Halloween Decoration",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521516322904",
+   "handle": "smart-christmas-tree-lights",
+   "title": "Smart Christmas Tree Lights",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521516421208",
+   "handle": "brightmas-smart-balcony-lights",
+   "title": "Smart Pixel Curtain Lights with APP Control, Remote & Custom DIY Designs— Buy 1, Get 1 Free",
+   "status": "ACTIVE",
+   "templateSuffix": "1to1",
+   "descriptionHtml": "<style>\n#festive-balcony,#festive-balcony *{box-sizing:border-box;min-width:0}#festive-balcony{max-width:1500px;margin:0 auto;padding:24px 16px;color:#10392c;background:#fff;font-family:Arial,Helvetica,sans-serif;line-height:1.5}#festive-balcony h2,#festive-balcony h3,#festive-balcony p{margin:0}#festive-balcony .fb-head{text-align:center;margin-bottom:28px}#festive-balcony .fb-pill{display:inline-block;padding:8px 17px;border:1px solid #ead4ae;border-radius:99px;background:#fbf4e6;font-size:12px;font-weight:700;letter-spacing:1.4px}#festive-balcony .fb-dot{color:#25a463}#festive-balcony .fb-head h2{font-size:clamp(28px,4.1vw,56px);line-height:1.06;letter-spacing:-1.8px;margin:16px auto 12px;font-weight:800;max-width:900px}#festive-balcony .fb-sub{color:#79766e;font-size:18px;font-weight:600}#festive-balcony .fb-social{display:inline-block;margin-top:16px;padding:7px 15px;background:#fcf6ed;border:1px solid #eddec6;border-radius:99px;font-size:12px;color:#756c60}#festive-balcony .fb-cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}#festive-balcony .fb-card{overflow:hidden;border:1px solid #e8d8bc;border-radius:24px;background:#fff;box-shadow:0 10px 28px #1136280c}#festive-balcony .fb-photo{position:relative;background:#080b09}#festive-balcony .fb-photo img{display:block;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain}#festive-balcony .fb-tag{position:absolute;left:12px;top:12px;border-radius:99px;background:#fffef2ed;padding:6px 11px;font-size:10px;font-weight:800}#festive-balcony .fb-mood{position:absolute;right:12px;bottom:12px;padding:5px 12px;border-radius:99px;background:#103c2e;color:white;font-size:10px;font-weight:800}#festive-balcony .fb-body{padding:18px}#festive-balcony .fb-body h3{font-size:18px;font-weight:800;line-height:1.3;margin:0 0 8px}#festive-balcony .fb-body p{font-size:14px;color:#827c72}#festive-balcony .fb-note{margin-top:14px;padding:10px 12px;border:1px solid #f1dfb8;background:#fcf3df;border-radius:13px;font-size:12px;color:#786f62}#festive-balcony .fb-caption{margin-top:14px;font-size:11px;color:#8f877b}#festive-balcony .fb-proof{background:linear-gradient(110deg,#0b3025,#194c39);padding:22px;border-radius:24px;color:white;margin-top:22px;box-shadow:0 14px 28px #103b2815}#festive-balcony .fb-proof-head{display:flex;align-items:center;gap:14px;margin-bottom:16px}#festive-balcony .fb-icon{display:grid;place-items:center;flex:0 0 52px;height:52px;border-radius:15px;background:#efba43;font-size:26px}#festive-balcony .fb-proof h3{font-size:18px;font-weight:800;margin-bottom:3px}#festive-balcony .fb-proof p{font-size:14px;color:#c5d9ce}#festive-balcony .fb-features{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}#festive-balcony .fb-feature{display:flex;gap:12px;align-items:center;padding:12px 15px;border:1px solid #ffffff20;border-radius:14px;background:#ffffff12}#festive-balcony .fb-feature>span{font-size:24px}#festive-balcony .fb-feature strong,#festive-balcony .fb-benefit strong{display:block;font-size:13px}#festive-balcony .fb-feature small{display:block;font-size:11px;color:#bdd4c7}#festive-balcony .fb-benefits{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:15px}#festive-balcony .fb-benefit{display:flex;align-items:center;gap:10px;padding:12px;background:#fcf7ed;border:1px solid #ecdcc2;border-radius:17px}#festive-balcony .fb-benefit>span{display:grid;place-items:center;flex:0 0 42px;height:42px;border-radius:13px;background:#f4e2bf;font-size:22px}#festive-balcony .fb-benefit small{display:block;font-size:11px;color:#9b9388}#festive-balcony .fb-split{display:grid;grid-template-columns:1fr 1fr;gap:6%;align-items:start;margin-top:56px}#festive-balcony .fb-split img{display:block;width:100%;height:auto;object-fit:contain;border-radius:18px}#festive-balcony .fb-copy{padding:38px 0}#festive-balcony .fb-copy h2{font-size:clamp(28px,3.3vw,48px);line-height:1.15;letter-spacing:-1px;color:#141414;font-weight:800}#festive-balcony .fb-copy p{margin-top:24px;font-size:19px;color:#4a4a47;line-height:1.5}#festive-balcony .fb-shop{display:inline-block;margin-top:28px;padding:16px 34px;border:0;border-radius:11px;color:white;background:#35682b;text-decoration:none;font-size:20px;font-weight:800;cursor:pointer}#festive-balcony .fb-shop:hover{background:#244d1d}#festive-balcony .fb-shop:focus-visible{outline:3px solid #dfb246;outline-offset:4px}\n#festive-balcony .fb-support-team{display:flex;justify-content:center;align-items:flex-start;gap:32px;flex-wrap:wrap;margin-bottom:22px}\n#festive-balcony .fb-support-member{display:flex;flex-direction:column;align-items:center}\n#festive-balcony .fb-support-member img{display:block;width:min(180px,40vw);aspect-ratio:1/1;object-fit:cover;border-radius:18px}\n#festive-balcony .fb-support-member span{margin-top:10px;font-size:13px;font-weight:600;color:#5f5b54;letter-spacing:.2px}\n@media(max-width:760px){#festive-balcony{padding:20px 12px}#festive-balcony .fb-head h2{letter-spacing:-.8px}#festive-balcony .fb-sub{font-size:14px}#festive-balcony .fb-cards{grid-template-columns:1fr;gap:16px}#festive-balcony .fb-photo img{max-height:460px}#festive-balcony .fb-body{padding:16px}#festive-balcony .fb-proof{padding:17px;border-radius:19px}#festive-balcony .fb-proof-head{align-items:flex-start;gap:11px}#festive-balcony .fb-proof h3{font-size:16px}#festive-balcony .fb-proof p{font-size:12px}#festive-balcony .fb-icon{flex-basis:44px;height:44px}#festive-balcony .fb-features{grid-template-columns:1fr;gap:8px}#festive-balcony .fb-benefits{grid-template-columns:1fr 1fr;gap:8px}#festive-balcony .fb-benefit{padding:10px;gap:8px}#festive-balcony .fb-benefit>span{flex-basis:32px;height:34px;font-size:18px}#festive-balcony .fb-benefit strong{font-size:11px}#festive-balcony .fb-benefit small{font-size:10px}#festive-balcony .fb-split{grid-template-columns:1fr;gap:0;margin-top:32px}#festive-balcony .fb-copy{padding:22px 4px 0}#festive-balcony .fb-copy p{font-size:16px;margin-top:14px}#festive-balcony .fb-shop{margin-top:20px;padding:13px 28px;font-size:17px}}\n#festive-balcony .fb-clear{display:block;margin-top:40px;margin-left:calc(50% - 50vw);margin-right:calc(50% - 50vw);width:auto;border:0;border-radius:0;overflow:visible;background:transparent}\n#festive-balcony .fb-clear-media{position:relative;width:100%;overflow:hidden;background:#080b09}\n#festive-balcony .fb-clear-media img{width:100%;height:auto;aspect-ratio:2.35/1;object-fit:cover;object-position:center;display:block}\n#festive-balcony .fb-clear-pill{position:absolute;right:24px;bottom:20px;display:inline-block;background:#1f9d5c;color:#fff;font-size:14px;font-weight:700;line-height:1;letter-spacing:.01em;border-radius:999px;padding:10px 22px;box-shadow:0 4px 14px rgba(0,0,0,.18)}\n#festive-balcony .fb-clear-cards{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:0 0 24px 24px;overflow:hidden}\n#festive-balcony .fb-clear-card{padding:28px;border-left:1px solid #ece7e2}\n#festive-balcony .fb-clear-card:first-child{border-left:0}\n#festive-balcony .fb-clear-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}\n#festive-balcony .fb-clear-head svg{width:40px;height:40px;color:#1f9d5c;flex:none}\n#festive-balcony .fb-clear-num{color:#1f9d5c;font-size:20px;font-weight:800;letter-spacing:.04em}\n#festive-balcony .fb-clear-card h3{margin:0 0 12px;font-size:22px;font-weight:800;letter-spacing:-.4px;color:#141414}\n#festive-balcony .fb-clear-card p{margin:0;font-size:14px;line-height:1.65;color:#6f6f6f}\n\n#festive-balcony .fb-clear img{width:100%;height:100%;object-fit:cover;aspect-ratio:1/1;background:#080b09;display:block}\n#festive-balcony .fb-clear-copy{padding:36px 30px;display:flex;flex-direction:column;justify-content:center;gap:12px}\n#festive-balcony .fb-clear-copy h2{font-size:clamp(22px,2.6vw,34px);letter-spacing:-.8px}\n#festive-balcony .fb-clear-copy p{font-size:14px;color:#827c72}\n#festive-balcony .fb-faq{margin-top:48px}\n#festive-balcony .fb-faq>h2{text-align:center;font-size:clamp(26px,3.4vw,42px);letter-spacing:-1.2px;margin-bottom:24px}\n#festive-balcony .fb-faq-cols{display:grid;grid-template-columns:1fr 1fr;gap:24px}\n#festive-balcony .fb-faq-col{display:flex;flex-direction:column;gap:10px}\n#festive-balcony .fb-faq-col h3{font-size:13px;letter-spacing:1.2px;text-transform:uppercase;color:#79766e;margin-bottom:4px}\n#festive-balcony .fb-q{border:1px solid #e8d8bc;border-radius:14px;background:#fff;padding:14px 16px}\n#festive-balcony .fb-q strong{display:block;font-size:14px;margin-bottom:6px}\n#festive-balcony .fb-q p{font-size:13px;color:#827c72}\n#festive-balcony .fb-support{margin-top:48px;text-align:center;padding:32px 20px;border:1px solid #e8d8bc;border-radius:24px;background:#fbf4e6}\n#festive-balcony .fb-support img{width:min(320px,70%);border-radius:18px;margin-bottom:18px}\n#festive-balcony .fb-support p{font-size:14px;color:#5f5b54;margin-top:8px}\n@media(max-width:760px){#festive-balcony .fb-clear-media img{width:100%;height:auto;aspect-ratio:2.35/1;object-fit:cover;object-position:center;display:block}#festive-balcony .fb-clear-cards{display:grid;grid-template-columns:repeat(3,1fr);background:#fff;border-radius:0 0 24px 24px;overflow:hidden}#festive-balcony .fb-clear-card{padding:28px;border-left:1px solid #ece7e2}#festive-balcony .fb-clear-card:first-child{border-left:0}#festive-balcony .fb-clear-pill{position:absolute;right:24px;bottom:20px;display:inline-block;background:#1f9d5c;color:#fff;font-size:14px;font-weight:700;line-height:1;letter-spacing:.01em;border-radius:999px;padding:10px 22px;box-shadow:0 4px 14px rgba(0,0,0,.18)}#festive-balcony .fb-faq-cols{grid-template-columns:1fr}}\n</style>\r\r\n<section id=\"festive-balcony\"><header class=\"fb-head\"><span class=\"fb-pill\"><span class=\"fb-dot\">●</span> BALCONY CHRISTMAS MAGIC</span>\r\r\n<h2>See Why Everyone’s<br>Lighting Up Their Balcony</h2>\r\r\n<p class=\"fb-sub\">Colourful LEDs. Seriously fun Christmas displays.</p>\r\r\n<span class=\"fb-social\">✨ A little inspiration for your festive balcony</span></header>\r\r\n<div class=\"fb-cards\">\r\r\n<article class=\"fb-card\">\r\r\n<div class=\"fb-photo\">\n<img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bm-clear-01.webp?v=1795878444\" alt=\"Christmas balcony display inspiration\" width=\"400\" height=\"400\" loading=\"lazy\"><span class=\"fb-tag\">✨ REAL SETUP</span><span class=\"fb-mood\">WOW</span>\n</div>\r\r\n<div class=\"fb-body\">\r\r\n<h3>A balcony worth celebrating.</h3>\r\r\n<p>Bring a little Christmas magic outside with colourful lights that turn your balcony into the highlight of the evening.</p>\r\r\n<div class=\"fb-note\">🎅 <strong>Biggest surprise:</strong> the designs bring the whole space to life.</div>\r\r\n<div class=\"fb-caption\">Display inspiration</div>\r\r\n</div>\r\r\n</article>\r\r\n<article class=\"fb-card\">\r\r\n<div class=\"fb-photo\">\n<img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bm-clear-02.webp?v=1795878448\" alt=\"Christmas balcony display inspiration\" width=\"400\" height=\"400\" loading=\"lazy\"><span class=\"fb-tag\">📱 PHONE CONTROLLED</span><span class=\"fb-mood\">EASY</span>\n</div>\r\r\n<div class=\"fb-body\">\r\r\n<h3>Change the magic from your phone.</h3>\r\r\n<p>Choose a festive design and give your balcony a fresh look whenever the mood takes you.</p>\r\r\n<div class=\"fb-note\">⚡ <strong>Easy control:</strong> switch designs without rearranging the lights.</div>\r\r\n<div class=\"fb-caption\">Display inspiration</div>\r\r\n</div>\r\r\n</article>\r\r\n<article class=\"fb-card\">\r\r\n<div class=\"fb-photo\">\n<img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bm-clear-03.webp?v=1795878452\" alt=\"Christmas balcony display inspiration\" width=\"400\" height=\"400\" loading=\"lazy\"><span class=\"fb-tag\">🎄 FAMILY FAVOURITE</span><span class=\"fb-mood\">LOVE</span>\n</div>\r\r\n<div class=\"fb-body\">\r\r\n<h3>A little wonder for the whole family.</h3>\r\r\n<p>Santa, snowmen, reindeer and snowflakes — find a festive look that makes your home feel extra special.</p>\r\r\n<div class=\"fb-note\">🎅 <strong>Favourite part:</strong> a different design for every festive mood.</div>\r\r\n<div class=\"fb-caption\">Display inspiration</div>\r\r\n</div>\r\r\n</article>\r\r\n</div>\r\r\n<div class=\"fb-proof\">\r\r\n<div class=\"fb-proof-head\">\n<span class=\"fb-icon\">✨</span>\r\r\n<div>\r\r\n<h3>Yes — those designs are really made by the lights.</h3>\r\r\n<p>Hundreds of individually controlled LEDs work together to create colourful animated designs directly across your balcony.</p>\r\r\n</div>\r\r\n</div>\r\r\n<div class=\"fb-features\">\r\r\n<div class=\"fb-feature\">📱\r\r\n<div>\n<strong>Phone Controlled</strong><small>Change designs in seconds</small>\n</div>\r\r\n</div>\r\r\n<div class=\"fb-feature\">🎨\r\r\n<div>\n<strong>100s of Designs</strong><small>More than basic lights</small>\n</div>\r\r\n</div>\r\r\n<div class=\"fb-feature\">✨\r\r\n<div>\n<strong>Animated LEDs</strong><small>Real moving displays</small>\n</div>\r\r\n</div>\r\r\n</div>\r\r\n</div>\r\r\n<div class=\"fb-benefits\">\r\r\n<div class=\"fb-benefit\">📦\r\r\n<div>\n<strong>Tracked Shipping</strong><small>Follow it home</small>\n</div>\r\r\n</div>\r\r\n<div class=\"fb-benefit\">📱\r\r\n<div>\n<strong>App Controlled</strong><small>Tap. Change. Wow.</small>\n</div>\r\r\n</div>\r\r\n<div class=\"fb-benefit\">🎄\r\r\n<div>\n<strong>Christmas Ready</strong><small>Loads of designs</small>\n</div>\r\r\n</div>\r\r\n<div class=\"fb-benefit\">🏠\r\r\n<div>\n<strong>Balcony Magic</strong><small>Made to stand out</small>\n</div>\r\r\n</div>\r\r\n</div>\r\r\n<div class=\"fb-split\">\n<img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bm-clear-04.webp?v=1795878456\" alt=\"Christmas light design collection\" width=\"1000\" height=\"1000\" loading=\"lazy\">\r\r\n<div class=\"fb-copy\">\r\r\n<h2>Their Own Little World,<br>Above Yours</h2>\r\r\n<p>Turn your balcony into an animated Christmas display with colourful designs the whole family will love. Control it straight from your phone and change the magic anytime.</p>\r\r\n<button class=\"fb-shop\" type=\"button\">Shop Now</button>\n</div>\r\r\n</div>\r\r\n<div class=\"fb-split\">\n<img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/bm-clear-05.webp?v=1795878461\" alt=\"Festive balcony light display\" width=\"1000\" height=\"1000\" loading=\"lazy\">\r\r\n<div class=\"fb-copy\">\r\r\n<h2>The Best Christmas Decor!</h2>\r\r\n<p>Get Your Very Own Light Set Below!</p>\r\r\n<button class=\"fb-shop\" type=\"button\">Shop Now</button>\n</div>\r\r\n</div>\r\r\n\n<div class=\"fb-clear\">\n<div class=\"fb-clear-media\">\n<img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/warehouse-glomyx-a-2048.jpg?v=1795813637\" alt=\"Glomyx warehouse clearance\" width=\"2048\" height=\"2048\" loading=\"lazy\">\n<span class=\"fb-clear-pill\">Limited Quantity</span>\n</div>\n<div class=\"fb-clear-cards\">\n<div class=\"fb-clear-card\">\n<div class=\"fb-clear-head\">\n<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z\"></path><path d=\"m3.3 7 8.7 5 8.7-5\"></path><path d=\"M12 22V12\"></path></svg><span class=\"fb-clear-num\">01</span>\n</div>\n<h3>Stock Overload</h3>\n<p>This batch is brand new in original packaging. Due to product line adjustments, it is now available at clearance rates.</p>\n</div>\n<div class=\"fb-clear-card\">\n<div class=\"fb-clear-head\">\n<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z\"></path><path d=\"m3.3 7 8.7 5 8.7-5\"></path><path d=\"M12 22V12\"></path></svg><span class=\"fb-clear-num\">02</span>\n</div>\n<h3>Storage Pressure</h3>\n<p>Stored inventory continues to generate fees and occupy valuable warehouse space. Fast clearance helps reduce long-term costs.</p>\n</div>\n<div class=\"fb-clear-card\">\n<div class=\"fb-clear-head\">\n<svg viewbox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.8\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m11 17 2 2a1 1 0 1 0 3-3\"></path><path d=\"m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4\"></path><path d=\"m21 3 1 11h-2\"></path><path d=\"M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3\"></path><path d=\"M3 4h8\"></path></svg><span class=\"fb-clear-num\">03</span>\n</div>\n<h3>Better Value Now</h3>\n<p>Buyers receive new goods at lower pricing, while sellers clear inventory and recover storage space.</p>\n</div>\n</div>\n</div>\n\n<div class=\"fb-faq\">\n<h2>FAQ</h2>\n<div class=\"fb-faq-cols\">\n<div class=\"fb-faq-col\">\n<h3>Before Purchase</h3>\n<div class=\"fb-q\">\n<strong>Q1 Why are your prices so low?</strong><p>This is a warehouse clearance sale. All goods are brand new and supplied in their original packaging.</p>\n</div>\n<div class=\"fb-q\">\n<strong>Q2 Are the products new or used?</strong><p>All products are brand new, unused and supplied in their original packaging. They are clearance or overstock items.</p>\n</div>\n<div class=\"fb-q\">\n<strong>Q3 Which European countries do you ship to?</strong><p>We ship to most European countries. The available destination list is shown at checkout.</p>\n</div>\n<div class=\"fb-q\">\n<strong>Q4 How long does delivery take?</strong><p>Orders are dispatched within 48 hours. Delivery normally takes 9–13 business days to Europe/UK, 9–14 to Canada/USA/EU, 10–18 to Australia/New Zealand and 15–30 elsewhere. We email a tracking number once your parcel leaves the warehouse; you can follow it on 17track.net.</p>\n</div>\n<div class=\"fb-q\">\n<strong>Q5 Can I check the product specifications before buying?</strong><p>Yes. Please review the specifications, dimensions and material information on the product page before ordering.</p>\n</div>\n</div>\n<div class=\"fb-faq-col\">\n<h3>After Purchase</h3>\n<div class=\"fb-q\">\n<strong>Q1 How can I track my order?</strong><p>Once your order has shipped, the tracking number will be sent to the email address used for the order.</p>\n</div>\n<div class=\"fb-q\">\n<strong>Q2 What if my parcel arrives damaged?</strong><p>Please contact us within 48 hours of delivery and include clear photos of the parcel and item. Our support team will review the case and help with the next steps.</p>\n</div>\n<div class=\"fb-q\">\n<strong>Q3 What if I receive the wrong item?</strong><p>Please contact us with your order number and clear photos of the item received. We will review the order and help resolve the issue.</p>\n</div>\n<div class=\"fb-q\">\n<strong>Q4 How long does a refund take?</strong><p>You can return unused items within 30 days of receiving your order. After an approved return is received and checked, the refund is sent to the original payment method, normally within 10 business days. Your bank or payment provider may need additional processing time.</p>\n</div>\n<div class=\"fb-q\">\n<strong>Q5 Tracking shows delivered, but I have not received it. What should I do?</strong><p>Please check with your local post office and neighbours first. If the parcel is still missing, contact our support team with your order number.</p>\n</div>\n</div>\n</div>\n</div>\n<div class=\"fb-support\">\n<div class=\"fb-support-team\">\n<div class=\"fb-support-member\">\n<img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/emma-720.jpg?v=1795805421\" alt=\"Emma, Glomyx customer support\" width=\"720\" height=\"720\" loading=\"lazy\"><span>Emma</span>\n</div>\n<div class=\"fb-support-member\">\n<img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/lucas-720.jpg?v=1795805423\" alt=\"Lucas, Glomyx customer support\" width=\"720\" height=\"720\" loading=\"lazy\"><span>Lucas</span>\n</div>\n</div>\n<p>Mon – Fri : 09:00 AM – 18:00 PM</p>\n<p>Weekend : 09:00 AM – 17:00 PM</p>\n<p>Average response time: 2 hours</p>\n<p>Please email us at <a href=\"mailto:support@glomyx.com\">support@glomyx.com</a></p>\n</div>\n</section>\r\r\n<p>\r\r\n<script>(function(){var root=document.getElementById('festive-balcony');if(!root)return;root.querySelectorAll('.fb-shop').forEach(function(btn){btn.addEventListener('click',function(){var target=document.querySelector('form[action*=\"/cart/add\"]')||document.querySelector('[data-product-info]')||document.querySelector('.product-info')||document.querySelector('.product-form');if(target){target.scrollIntoView({behavior:'smooth',block:'center'});}else{window.scrollTo({top:0,behavior:'smooth'});}});});})();</script>\r\r\n</p>\n<style>\n/* ===== OPS MOBILE DESC · balcony · 2026-11-28 ===== */\n@media screen and (max-width:767px){\n  #festive-balcony .fb-sub{font-size:16px!important;line-height:1.6!important}\n  #festive-balcony .fb-body,#festive-balcony .fb-body p,#festive-balcony .fb-copy p,#festive-balcony .fb-clear-card p{font-size:16px!important;line-height:1.65!important}\n  #festive-balcony .fb-support p{font-size:16px!important;line-height:1.65!important}\n  #festive-balcony .fb-feature small{font-size:12px!important}\n  #festive-balcony .fb-benefit small{font-size:12px!important}\n  #festive-balcony .fb-benefit strong{font-size:16px!important}\n  #festive-balcony .fb-proof p{font-size:12px!important}\n  #festive-balcony .fb-head h2{font-size:22px!important;line-height:1.3!important}\n  #festive-balcony .fb-card{padding:16px!important}\n  #festive-balcony .fb-clear-card{padding:16px!important}\n  #festive-balcony .fb-clear-card h3{font-size:18px!important;line-height:1.3!important}\n  #festive-balcony .fb-q{font-size:16px!important;line-height:1.5!important}\n  #festive-balcony .fb-note,#festive-balcony .fb-caption{font-size:12px!important}\n  #festive-balcony .fb-pill,#festive-balcony .fb-tag{font-size:12px!important}\n  #festive-balcony .fb-shop{min-height:48px!important;font-size:16px!important;display:inline-flex;align-items:center;justify-content:center}\n}\n</style>\n\n<!-- OPS MOBILE FIX2 2026-11-29 -->\n<style>\n@media screen and (max-width:749px){\n  #festive-balcony .fb-clear-cards{grid-template-columns:1fr!important;}\n  #festive-balcony .fb-clear-card{border-left:0!important;border-top:1px solid #e8e8e8!important;}\n  #festive-balcony .fb-clear-card:first-child{border-top:0!important;}\n  #festive-balcony .fb-clear-pill{right:16px!important;bottom:16px!important;font-size:12px!important;padding:7px 12px!important;}\n  #festive-balcony .fb-benefit strong{font-size:12px!important;}\n}\n</style>\n"
+  },
+  {
+   "id": "gid://shopify/Product/15521516585048",
+   "handle": "pine-berry-tree-in-woven-pot-220307683125",
+   "title": "Pine & Berry Tree In Woven Pot",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521516716120",
+   "handle": "echosari-smart-curtain-lights-800-rgbic-led",
+   "title": "echosari Smart Curtain Lights 800 RGBIC LED",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521516879960",
+   "handle": "echosari-smart-curtain-lights-with-app-control",
+   "title": "echosari Smart Curtain Lights",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521517011032",
+   "handle": "thepanefright",
+   "title": "The PaneFright Projector",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521517142104",
+   "handle": "baked-with-love-advent-calendar-220307684355",
+   "title": "baked with love advent calendar",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521517240408",
+   "handle": "shareconn-halloween-giant-10ft-inflatable-pumpkin",
+   "title": "Halloween Giant 10FT Tall PVC Spooky Blow Up Pumpkin Decor, LED-Lit Holiday Decoration, Indoor/Outdoor Halloween Front Porch Lawn Garden Decor, Festive",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521517338712",
+   "handle": "brightmas-smart-balcony-lights-1",
+   "title": "Brightmas Smart Balcony Lights",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521517469784",
+   "handle": "gleehill-10-in-1-steam-mop-with-handheld-steamer-1732416886755398431",
+   "title": "10-in-1 Electric Rotating Steam Mop - Eco-Friendly Antibacterial Cleaning Supplies, 3 Adjustable Steam Levels, 5m Cord, Fast Heat-Up, Attachments for Floors, Kitchen, Tiles, Grease & Grime Remover",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521517600856",
+   "handle": "no-chemicals-vm6-10-in-1-electric-rotating-steam-mop-for-floors-tiles-walls",
+   "title": "🔥No chemicals🔥VM6 8-in-1 Electric Rotating Steam Mop✨for floors, tiles & walls!",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521517699160",
+   "handle": "devoac-vm6-electric-rotating-steam-mop-1731391728885535262",
+   "title": "VM6 Electric Rotating Steam Mop - 8-in-1 Eco-Friendly Antibacterial Cleaning Supplies, 3 Adjustable Steam Levels, 5m Cord, Fast Heat-Up, Attachments for Floors, Kitchen, Tiles, Grease & Grime Remover,sohochic",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521517895768",
+   "handle": "jack-rose-garment-steamer-iron-2-in-1-1729423973358736126",
+   "title": "2-in-1 Handheld Fabric Steamer, Portable Travel Iron",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521518026840",
+   "handle": "cincom-portable-cordless-hand-massager-026h-white-heating-1729674451578163426",
+   "title": "Portable Cordless Hand Massager 026H White Heating",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521518157912",
+   "handle": "cosybay-7-piece-microfiber-comforter-set-1731681474021920848",
+   "title": "7-Piece Microfiber Comforter Set",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521518321752",
+   "handle": "best-choice-products-41in-full-size-beginner-acoustic-guitar-kit-with-case-and-accessories-1730592961784550058",
+   "title": "41\" Acoustic Guitar Starter Bundle with All Accessories",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521518452824",
+   "handle": "sirena-twister-black-water-air-purifier-1729389453329862915",
+   "title": "Water Air Purifier & Aroma Diffuser with 7-Color LED Night Light",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521518616664",
+   "handle": "baby-trend-c2-ae-simply-smart-e2-84-a2-whisper-grey-portable-nursery-center-playard-1731607247253705571",
+   "title": "Portable Baby Playard with Bassinet & Changing Table",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521518846040",
+   "handle": "baby-trend-hybrid-si-3-in-1-booster-car-seat-1730763897643701091",
+   "title": "3-in-1 Booster Car Seat, Side Impact Protection",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521519173720",
+   "handle": "tolife-tz-k2-air-purifier-for-large-rooms-hepa-filter-1729418122293055820",
+   "title": "TZ-K2 H13 Air Purifier, For Large Rooms",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521519304792",
+   "handle": "vevor-pressure-garden-hose-reel-wall-mounted-100ft-1731656978035938269",
+   "title": "Wall Mount Retractable Garden Hose Reel, Heavy Duty 600PSI, 9 Spray Patterns, Slow Rewind",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521519435864",
+   "handle": "vevor-walk-in-tunnel-greenhouse-20x10x7-ft-with-galvanized-steel-frame-1729483159625962548",
+   "title": "Walk-in Tunnel Greenhouse, Portable PE Hot House with Galvanized Steel Frame, Zippered Doors & Mesh Windows",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521519599704",
+   "handle": "o-cedar-h2pro-flat-mop-system-1731078571892511512",
+   "title": "H2prO Flat Spray Mop System, Dual Clean & Dirty Water Tank, Reusable Mop Pad",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521519763544",
+   "handle": "tehanld-portable-sauna-box-home-steam-heater-3-0l-1200w-foldable-tent-1729731342134973087",
+   "title": "Portable Home Steam Sauna Box, Foldable Full Body Sauna Tent with 1200W 3L Steamer",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521519894616",
+   "handle": "aboron-xxl-oversized-rocking-camping-chair-1731259047488361303",
+   "title": "XXL Heated Folding Rocking Camping Chair, Dual-Zone Heating, Built-in Cooler, 400lb Capacity",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521520025688",
+   "handle": "devoac-n3p-cordless-stick-vacuum-cleaner-1729411427801010718",
+   "title": "8-in-1 Cordless Stick Vacuum Cleaner, 26kPa Strong Suction Handheld Vacuum",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521520156760",
+   "handle": "dovety-bc-02-electric-spin-scrubber-for-household-cordless-1729422730210742304-1",
+   "title": "9-in-1 Cordless Electric Spin Scrubber, Power Cleaning Brush with 8 Brush Heads",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521520287832",
+   "handle": "dovety-bc-02-electric-spin-scrubber-for-household-cordless-1729422730210742304",
+   "title": "Dovety BC-02 Electric Spin Scrubber for Household - Cordless",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521520418904",
+   "handle": "f0-9f-94-a5back-to-school-sale-f0-9f-94-a5foldable-lazy-sofa-bed-floor-chair",
+   "title": "🔥Back to School Sale🔥Foldable Lazy Sofa Bed Floor Chair",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521520615512",
+   "handle": "cozy-xl-dog-bed-orthopedic-68x35x14-dark-gray-with-pillow-1731513588373885084",
+   "title": "68\" XL Human Dog Bed for Adults & Pets, Orthopedic Faux Fur Lounge with Pillow & Blanket",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521520746584",
+   "handle": "merach-bluetooth-dance-mat-for-kids-3-12-years-play-learning-1729696919048524479",
+   "title": "Bluetooth Light-up Dance Mat for Kids, 8-Button Electronic Dance Game Pad",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521520877656",
+   "handle": "useluck-22-piece-ceramic-nonstick-cookware-set-with-glass-lids-white-granite-1732026584044245329",
+   "title": "22-Piece Ceramic Nonstick Cookware Set with Glass Lids",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521521041496",
+   "handle": "baby-trend-protect-2-in-1-folding-booster-seat-1731425786136662883",
+   "title": "Baby Trend PROtect 2-in-1 Folding Booster Seat",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521521172568",
+   "handle": "sweetcrispy-3-wheel-pet-stroller-for-dogs-cats-1732216015456866491",
+   "title": "🐱🐶3-Wheel Pet Stroller, Foldable Breathable Pet Carrier for Small & Medium Dogs Cats",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521521303640",
+   "handle": "baby-bassinet-bedside-sleeper-with-storage-basket-1729442374290609057",
+   "title": "Baby Bassinet Bedside Sleeper with Storage Basket",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521521467480",
+   "handle": "feppo-food-warming-mat-35in-x-16in-silicone-buffet-warmer-1730343862044300001",
+   "title": "Food Warming Mat, 19 Temp Levels, 6H Timer, Rollable Design",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521521631320",
+   "handle": "fwti-deal-6-feet-foldable-table-with-carrying-handle-tablecloth-set-white-1729435284165464301",
+   "title": "6 Feet Foldable Table with Carrying Handle & Tablecloth Set",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521521795160",
+   "handle": "baby-walker-5-in-1-adjustable-heights-foldable-1732384870408164256",
+   "title": "5-in-1 Foldable Baby Walker, Adjustable Height, Music & Bouncer",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521521893464",
+   "handle": "friggitrice-ad-aria-23l-a-doppia-zona-doppia-porta-con-finestra-15-programmi-touch-led-parete-rimovibile-2200-w",
+   "title": "23L Dual Zone Air Fryer, 15 Presets, LED Touch Screen, 2200W",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521522024536",
+   "handle": "ukliss-lissvapor-hair-straightener",
+   "title": "Steam Hair Straightener & Curling Tool, Infrared Protection, Frizz Smoothing for All Hair Types",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521522155608",
+   "handle": "telescopic-aluminum-ladder-20-3-23ft-heavy-duty-extension-ladder-with-stabilizers-1730837826450395243",
+   "title": "Aluminum Telescopic Ladder, 330lbs Capacity, With Stabilizers",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521522286680",
+   "handle": "vevor-telescoping-aluminum-ladder-16-7ft-portable-extension-ladder-1729416278401650862",
+   "title": "Sturdy Aluminum Telescoping Ladder, 400 LBS Capacity, Non-Slip Feet",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521522352216",
+   "handle": "folding-steel-ladder-3-4-5-step-non-slip-compact-home-improvement-step-stool-1732391068337344726",
+   "title": "Folding Steel Step Ladder, Non-Slip Pedal, 330lb Capacity",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521522450520",
+   "handle": "kitchenaid-artisan-5-qt-tilt-head-stand-mixer-1730947478927217607",
+   "title": "Artisan Stand Mixer w/ Pastry Beater and Flex Edge",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521522614360",
+   "handle": "shark-flexstyle-ioncurl-hair-styler-lilac-hd840-1732482870530904992",
+   "title": "FlexStyle IonCurl Hair Styler in Lilac - HD840",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521522745432",
+   "handle": "overbed-bedside-table-adjustable-with-wheels-1730956645222159074",
+   "title": "Overbed Bedside Table Adjustable with Wheels, Mobile Standing Stand Up Rolling Laptop PC Desks with Tilting Top Height Tray Side Computer Workstation",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521522909272",
+   "handle": "automatic-bread-maker-machine-12-in-1-2lb-1729637843976163883",
+   "title": "Bread Maker Machine, 12-in-1 Automatic Bread Maker with Auto Fruit Nut Dispenser, 2 LB Large Capacity, Gluten-Free, 13H Delay Timer, 1H Keep Warm, 3 Crust Colors",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521523040344",
+   "handle": "tuumlist-6-5-cold-press-juicer-1729758319342948688",
+   "title": "Cold Pressed Juicer - 6.5 in Extra Large Feed Chute Kitchen Accessories, Knob Control Adjustable Speed, Whole Fruit & Vegetable Compatible, Easy to Clean, High Juice Yield, BPA Free, Ideal for Fitness Routines & Gifting, Meal Prep & Family Meals",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521523171416",
+   "handle": "larex-electric-baby-swing-with-mesh-seat-1729731650716799878",
+   "title": "Electric Baby Swing with Mesh Seat",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521523302488",
+   "handle": "3000-psi-high-pressure-stand-airless-paint-sprayer-650w-efficient-electric-model-with-extended-spray-range-for-home-interior-ceiling-outdoor-furniture-fences-handheld-design-for-fine-even-coats",
+   "title": "3000 PSI High-Pressure Stand Airless Paint Sprayer, 650W Efficient Electric Model with Extended Spray Range, for Home Interior Ceiling, Outdoor Furniture & Fences, Handheld Design for Fine Even Coats",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521523368024",
+   "handle": "spraymaster-pro-pistola-pulverizadora-inalambrica",
+   "title": "SprayMaster PRO™ - Pistola Pulverizadora Inalámbrica Profesional",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521523499096",
+   "handle": "shark-flexstyle-4-in-1-air-styling-drying-system-220092077409",
+   "title": "Shark FlexStyle® 4-in-1 Air Styling & Drying System",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521523597400",
+   "handle": "vevor-stand-airless-paint-sprayer-650w-for-home-interior-1730870280227623086",
+   "title": "3000 PSI High-Pressure Stand Airless Paint Sprayer, 650W Efficient Electric Model with Extended Spray Range, for Home Interior Ceiling, Outdoor Furniture & Fences, Handheld Design for Fine Even Coats",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521523728472",
+   "handle": "dolonx-cloud-sofa-2",
+   "title": "DOLONX Cloud Sofa",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521523957848",
+   "handle": "yoleo-gravity-inversion-table-back-stretcher-1729466056466075914",
+   "title": "Gravity Inversion Table Back Stretcher",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521524121688",
+   "handle": "ask-echo-golf-bag-t-lock-grey",
+   "title": "T-LOCK 2.0 Cart Bag",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521524318296",
+   "handle": "shopping-cart-cover-for-baby-high-chair-grocery-use",
+   "title": "Shopping Cart Cover for Baby, High Chair Cover, Grocery Cart Cover, Cart Seat Cover for Baby, Shopping Cart Seat, Shopping Cart Cover for Baby Girl, Shopping Cart Cover for Baby Boy, Cozy, Cart Cover for Babies",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521524580440",
+   "handle": "pukami-ergonomic-big-tall-gaming-chair-w-footrest-pu-leather-1729566794934948413",
+   "title": "Gaming Chairs for Adults,Ergonomic Video Game Chairs with footrest,Big and Tall Gaming Chair 400lb Weight Capacity, Racing Style Computer Gamer Chair with Headrest and Lumbar Support",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521525039192",
+   "handle": "kabaqoo-diaper-bag-backpack-for-baby-large-capacity-lightweight-waterproof-1730799695638401469",
+   "title": "Kabaqoo Diaper Bag Backpack for Baby - Large Capacity, Lightweight, Waterproof",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521525334104",
+   "handle": "vevor-20l-metal-fuel-jerry-can-2-pack-1729503825602384046",
+   "title": "20L Metal Fuel Jerry Can, 2-Pack",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15521525760088",
+   "handle": "dr-flash-2-in-1-vacuum-garment-steamer-270ml-1732262590629843061",
+   "title": "2-in-1 Vacuum Garment Steamer 270ml",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>None</p>"
+  },
+  {
+   "id": "gid://shopify/Product/15581340008536",
+   "handle": "glomyx-motor-scent",
+   "title": "Glomyx™ Motor-Scent",
+   "status": "ACTIVE",
+   "templateSuffix": "1to1-motor",
+   "descriptionHtml": "<p> </p>\n<!-- MOTOR SCENT - BUILT FOR CAR LOVERS START -->\n<style>\n#motor-scent-feature,\n#motor-scent-feature *{\n  box-sizing:border-box!important;\n}\n\n#motor-scent-feature{\n  width:100%;\n  max-width:1400px;\n  margin:0 auto;\n  padding:24px 28px;\n  background:#fff;\n  color:#303030;\n  font-family:Arial,Helvetica,sans-serif;\n}\n\n/* DESKTOP: IMAGE LEFT, TEXT RIGHT */\n#motor-scent-feature .ms-layout{\n  display:grid;\n  grid-template-columns:minmax(0,1fr) minmax(0,1fr);\n  gap:60px;\n  align-items:center;\n  width:100%;\n}\n\n/* IMAGE */\n#motor-scent-feature .ms-image{\n  display:block;\n  width:100%;\n  min-width:0;\n  aspect-ratio:1/1;\n  margin:0;\n  padding:0;\n  overflow:hidden;\n  border-radius:10px;\n  background:#f4f1ec;\n  line-height:0;\n}\n\n#motor-scent-feature .ms-image img{\n  display:block!important;\n  width:100%!important;\n  height:100%!important;\n  max-width:100%!important;\n  margin:0!important;\n  padding:0!important;\n  border:0!important;\n  object-fit:cover!important;\n  object-position:center;\n}\n\n/* TEXT CONTENT */\n#motor-scent-feature .ms-content{\n  width:100%;\n  min-width:0;\n  padding:0 10px;\n  text-align:left;\n}\n\n#motor-scent-feature .ms-title{\n  margin:0 0 24px!important;\n  padding:0!important;\n  color:#080808!important;\n  font-family:Arial,Helvetica,sans-serif!important;\n  font-size:clamp(30px,3vw,40px)!important;\n  font-weight:800!important;\n  line-height:1.2!important;\n  letter-spacing:-.4px;\n  text-align:left!important;\n}\n\n#motor-scent-feature .ms-subtitle{\n  margin:0 0 12px!important;\n  padding:0!important;\n  color:#303030!important;\n  font-family:Arial,Helvetica,sans-serif!important;\n  font-size:16px!important;\n  font-weight:800!important;\n  line-height:1.5!important;\n  text-align:left!important;\n}\n\n#motor-scent-feature .ms-text{\n  margin:0 0 15px!important;\n  padding:0!important;\n  color:#414141!important;\n  font-family:Arial,Helvetica,sans-serif!important;\n  font-size:16px!important;\n  font-weight:400!important;\n  line-height:1.8!important;\n  letter-spacing:.35px;\n  text-align:left!important;\n}\n\n#motor-scent-feature .ms-text strong{\n  color:#303030!important;\n  font-weight:800!important;\n}\n\n/* TABLET */\n@media(min-width:768px) and (max-width:1050px){\n  #motor-scent-feature{\n    padding:24px 20px;\n  }\n\n  #motor-scent-feature .ms-layout{\n    gap:30px;\n  }\n\n  #motor-scent-feature .ms-content{\n    padding:0 4px;\n  }\n\n  #motor-scent-feature .ms-title{\n    font-size:30px!important;\n    margin-bottom:20px!important;\n  }\n\n  #motor-scent-feature .ms-subtitle,\n  #motor-scent-feature .ms-text{\n    font-size:14px!important;\n  }\n\n  #motor-scent-feature .ms-text{\n    line-height:1.7!important;\n  }\n}\n\n/* MOBILE: IMAGE ABOVE, TEXT BELOW */\n@media(max-width:767px){\n  #motor-scent-feature{\n    width:100%;\n    max-width:100%;\n    padding:0 14px 28px;\n  }\n\n  #motor-scent-feature .ms-layout{\n    display:flex;\n    flex-direction:column;\n    gap:0;\n  }\n\n  #motor-scent-feature .ms-image{\n    order:1;\n    width:100%;\n    aspect-ratio:1/1;\n    border-radius:8px;\n  }\n\n  #motor-scent-feature .ms-content{\n    order:2;\n    width:100%;\n    padding:28px 8px 0;\n  }\n\n  #motor-scent-feature .ms-title{\n    font-size:29px!important;\n    line-height:1.25!important;\n    margin:0 0 22px!important;\n  }\n\n  #motor-scent-feature .ms-subtitle{\n    font-size:15px!important;\n    line-height:1.55!important;\n    margin-bottom:10px!important;\n  }\n\n  #motor-scent-feature .ms-text{\n    font-size:14px!important;\n    line-height:1.75!important;\n    letter-spacing:.2px;\n    margin-bottom:16px!important;\n  }\n\n  #motor-scent-feature .ms-text:last-child{\n    margin-bottom:0!important;\n  }\n}\n</style>\n<section id=\"motor-scent-feature\">\n<div class=\"ms-layout\">\n<!-- LEFT IMAGE ON DESKTOP -->\n<div class=\"ms-image\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/body-01.webp?v=1795876501\" alt=\"Motor Scent Formula 1 car humidifier releasing cool mist\" width=\"1500\" height=\"1500\" loading=\"lazy\"></div>\n<!-- RIGHT TEXT ON DESKTOP -->\n<div class=\"ms-content\">\n<h2 class=\"ms-title\">Built For Car Lovers</h2>\n<h3 class=\"ms-subtitle\">Not Just Another Model On A Shelf</h3>\n<p class=\"ms-text\">Motor Scent is a working humidifier with the body of a sports car, bike or truck. Fill the tank, tap the button, and the headlights come on while cool mist rolls out of the exhaust.</p>\n<h3 class=\"ms-subtitle\">17 Models</h3>\n<p class=\"ms-text\">From a Red Bull F1 car to a GT3 RS, an RS6, a Ram TRX, a G-Wagon or a desert tank. There is one for every garage.</p>\n<h3 class=\"ms-subtitle\">Quiet Enough For The Bedroom</h3>\n<p class=\"ms-text\">Whisper-quiet ultrasonic mist, USB powered, auto shut-off when the tank is empty.</p>\n</div>\n</div>\n</section>\n<!-- MOTOR SCENT - BUILT FOR CAR LOVERS END -->\n<p> </p>\n<!-- MOTOR SCENT REAL MIST NO HEAT START -->\n<style>\n#motor-scent-mist,\n#motor-scent-mist *{\n  box-sizing:border-box!important;\n}\n\n#motor-scent-mist{\n  width:100%;\n  max-width:1400px;\n  margin:0 auto;\n  padding:24px 28px;\n  background:#fff;\n  color:#303030;\n  font-family:Arial,Helvetica,sans-serif;\n}\n\n/* DESKTOP: TEXT LEFT, IMAGE RIGHT */\n#motor-scent-mist .mm-layout{\n  display:grid;\n  grid-template-columns:minmax(0,1fr) minmax(0,1fr);\n  gap:55px;\n  align-items:center;\n  width:100%;\n}\n\n/* TEXT CONTENT */\n#motor-scent-mist .mm-content{\n  order:1;\n  width:100%;\n  min-width:0;\n  padding:0 10px 0 0;\n  text-align:left;\n}\n\n#motor-scent-mist .mm-title{\n  margin:0 0 24px!important;\n  padding:0!important;\n  color:#080808!important;\n  font-family:Arial,Helvetica,sans-serif!important;\n  font-size:clamp(30px,3vw,40px)!important;\n  font-weight:800!important;\n  line-height:1.2!important;\n  letter-spacing:-.4px;\n  text-align:left!important;\n}\n\n#motor-scent-mist .mm-subtitle{\n  margin:0 0 12px!important;\n  padding:0!important;\n  color:#303030!important;\n  font-family:Arial,Helvetica,sans-serif!important;\n  font-size:16px!important;\n  font-weight:800!important;\n  line-height:1.5!important;\n  text-align:left!important;\n}\n\n#motor-scent-mist .mm-text{\n  margin:0 0 14px!important;\n  padding:0!important;\n  color:#414141!important;\n  font-family:Arial,Helvetica,sans-serif!important;\n  font-size:16px!important;\n  font-weight:400!important;\n  line-height:1.8!important;\n  letter-spacing:.35px;\n  text-align:left!important;\n}\n\n#motor-scent-mist .mm-text strong{\n  color:#303030!important;\n  font-weight:800!important;\n}\n\n/* RIGHT IMAGE */\n#motor-scent-mist .mm-image{\n  order:2;\n  display:block;\n  width:100%;\n  min-width:0;\n  aspect-ratio:1/1;\n  margin:0;\n  padding:0;\n  overflow:hidden;\n  border-radius:10px;\n  background:#f4f1ec;\n  line-height:0;\n}\n\n#motor-scent-mist .mm-image img{\n  display:block!important;\n  width:100%!important;\n  height:100%!important;\n  max-width:100%!important;\n  margin:0!important;\n  padding:0!important;\n  border:0!important;\n  object-fit:cover!important;\n  object-position:center;\n}\n\n/* TABLET */\n@media(min-width:768px) and (max-width:1050px){\n  #motor-scent-mist{\n    padding:24px 20px;\n  }\n\n  #motor-scent-mist .mm-layout{\n    gap:30px;\n  }\n\n  #motor-scent-mist .mm-title{\n    font-size:30px!important;\n    margin-bottom:20px!important;\n  }\n\n  #motor-scent-mist .mm-subtitle,\n  #motor-scent-mist .mm-text{\n    font-size:14px!important;\n  }\n\n  #motor-scent-mist .mm-text{\n    line-height:1.7!important;\n  }\n}\n\n/* MOBILE: IMAGE ABOVE, TEXT BELOW */\n@media(max-width:767px){\n  #motor-scent-mist{\n    width:100%;\n    max-width:100%;\n    padding:0 14px 28px;\n  }\n\n  #motor-scent-mist .mm-layout{\n    display:flex;\n    flex-direction:column;\n    gap:0;\n  }\n\n  #motor-scent-mist .mm-image{\n    order:1;\n    width:100%;\n    aspect-ratio:1/1;\n    border-radius:8px;\n  }\n\n  #motor-scent-mist .mm-content{\n    order:2;\n    width:100%;\n    padding:26px 8px 0;\n  }\n\n  #motor-scent-mist .mm-title{\n    font-size:29px!important;\n    line-height:1.25!important;\n    margin:0 0 22px!important;\n  }\n\n  #motor-scent-mist .mm-subtitle{\n    font-size:15px!important;\n    line-height:1.55!important;\n    margin-bottom:10px!important;\n  }\n\n  #motor-scent-mist .mm-text{\n    font-size:14px!important;\n    line-height:1.75!important;\n    letter-spacing:.2px;\n    margin-bottom:16px!important;\n  }\n\n  #motor-scent-mist .mm-text:last-child{\n    margin-bottom:0!important;\n  }\n}\n</style>\n<section id=\"motor-scent-mist\">\n<div class=\"mm-layout\">\n<!-- TEXT: LEFT ON DESKTOP, BOTTOM ON MOBILE -->\n<div class=\"mm-content\">\n<h2 class=\"mm-title\">Real Mist, No Heat</h2>\n<h3 class=\"mm-subtitle\">Fill. Tap. Watch it idle.</h3>\n<p class=\"mm-text\">Pour water into the hidden tank, press the button once and the ultrasonic plate turns it into cool mist that rolls out of the exhaust. No heat, no smell, safe on any desk.</p>\n<p class=\"mm-text\"><strong>Runs for hours.</strong> One fill lasts an evening, and it shuts off by itself when the tank is empty.</p>\n<p class=\"mm-text\"><strong>Add a scent.</strong> A few drops of lavender oil in the tank and the whole room smells like it.</p>\n</div>\n<!-- IMAGE: RIGHT ON DESKTOP, TOP ON MOBILE -->\n<div class=\"mm-image\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/body-02.webp?v=1795876506\" alt=\"Motor Scent sports car humidifier producing cool mist\" width=\"1500\" height=\"1500\" loading=\"lazy\"></div>\n</div>\n</section>\n<!-- MOTOR SCENT REAL MIST NO HEAT END -->\n<p> </p>\n<!-- MOTOR SCENT CUSTOMER REVIEWS CAROUSEL START -->\n<style>\n#motor-reviews,\n#motor-reviews *{\n  box-sizing:border-box!important;\n}\n\n#motor-reviews{\n  width:100%;\n  max-width:1450px;\n  margin:0 auto;\n  padding:30px 16px 36px;\n  background:#fff;\n  color:#171717;\n  font-family:Arial,Helvetica,sans-serif;\n}\n\n/* SECTION HEADER */\n#motor-reviews .mr-heading{\n  margin:0 0 10px!important;\n  padding:0!important;\n  text-align:center!important;\n  font-size:clamp(27px,3vw,38px)!important;\n  line-height:1.2!important;\n  font-weight:800!important;\n  color:#080808!important;\n}\n\n#motor-reviews .mr-subheading{\n  margin:0 0 32px!important;\n  padding:0!important;\n  text-align:center!important;\n  font-size:16px!important;\n  line-height:1.5!important;\n  font-weight:400!important;\n  letter-spacing:.5px;\n  color:#343434!important;\n}\n\n/* CAROUSEL WRAPPER */\n#motor-reviews .mr-carousel{\n  position:relative;\n  width:100%;\n}\n\n/* HORIZONTAL TRACK */\n#motor-reviews .mr-track{\n  display:flex!important;\n  flex-wrap:nowrap!important;\n  align-items:stretch!important;\n  gap:16px!important;\n  width:100%!important;\n  overflow-x:auto!important;\n  overflow-y:hidden!important;\n  padding:0 0 4px!important;\n  margin:0!important;\n  scroll-snap-type:x mandatory;\n  scroll-behavior:smooth;\n  -webkit-overflow-scrolling:touch;\n  scrollbar-width:none!important;\n  overscroll-behavior-x:contain;\n}\n\n#motor-reviews .mr-track::-webkit-scrollbar{\n  display:none!important;\n}\n\n/* FOUR CARDS ON WIDE DESKTOP */\n#motor-reviews .mr-card{\n  display:flex!important;\n  flex-direction:column!important;\n  flex:0 0 calc((100% - 48px)/4)!important;\n  width:calc((100% - 48px)/4)!important;\n  min-width:0!important;\n  max-width:none!important;\n  margin:0!important;\n  padding:0!important;\n  overflow:hidden!important;\n  border-radius:22px!important;\n  background:#f3f3f3!important;\n  scroll-snap-align:start;\n  scroll-snap-stop:always;\n  transition:transform .25s ease,box-shadow .25s ease;\n}\n\n/* IMAGE */\n#motor-reviews .mr-image{\n  display:block!important;\n  width:100%!important;\n  aspect-ratio:1/1!important;\n  overflow:hidden!important;\n  background:#e8e8e8!important;\n  margin:0!important;\n  padding:0!important;\n  line-height:0!important;\n}\n\n#motor-reviews .mr-image img{\n  display:block!important;\n  width:100%!important;\n  height:100%!important;\n  max-width:100%!important;\n  margin:0!important;\n  padding:0!important;\n  border:0!important;\n  object-fit:cover!important;\n  object-position:center!important;\n  transition:transform .35s ease;\n}\n\n/* REVIEW CONTENT */\n#motor-reviews .mr-content{\n  display:flex!important;\n  flex:1 1 auto!important;\n  flex-direction:column!important;\n  align-items:stretch!important;\n  min-width:0!important;\n  padding:14px 19px 16px!important;\n  background:#f3f3f3!important;\n}\n\n/* STARS */\n#motor-reviews .mr-stars{\n  display:block!important;\n  margin:0 0 8px!important;\n  padding:0!important;\n  color:#ffbd00!important;\n  font-size:23px!important;\n  line-height:1.1!important;\n  letter-spacing:0!important;\n  white-space:nowrap!important;\n}\n\n/* REVIEW TITLE */\n#motor-reviews .mr-title{\n  margin:0 0 12px!important;\n  padding:0!important;\n  color:#171717!important;\n  font-size:19px!important;\n  font-weight:800!important;\n  line-height:1.35!important;\n  letter-spacing:.1px;\n  text-align:left!important;\n}\n\n/* REVIEW TEXT */\n#motor-reviews .mr-text{\n  margin:0 0 12px!important;\n  padding:0!important;\n  color:#373737!important;\n  font-size:16px!important;\n  font-weight:400!important;\n  line-height:1.8!important;\n  letter-spacing:.25px;\n  text-align:left!important;\n  overflow-wrap:break-word;\n}\n\n/* CUSTOMER NAME + MODEL */\n#motor-reviews .mr-author{\n  margin:auto 0 0!important;\n  padding:9px 0 0!important;\n  border-top:1px solid #dedede!important;\n  color:#454545!important;\n  font-size:13px!important;\n  line-height:1.5!important;\n  letter-spacing:.3px;\n  text-align:left!important;\n}\n\n#motor-reviews .mr-author strong{\n  color:#292929!important;\n  font-weight:800!important;\n}\n\n/* DESKTOP ARROWS */\n#motor-reviews .mr-arrow{\n  position:absolute;\n  z-index:5;\n  top:43%;\n  transform:translateY(-50%);\n  display:flex;\n  align-items:center;\n  justify-content:center;\n  width:38px;\n  height:48px;\n  border:0;\n  border-radius:20px;\n  background:rgba(255,255,255,.94);\n  color:#555;\n  font-size:30px;\n  line-height:1;\n  box-shadow:0 2px 9px rgba(0,0,0,.10);\n  cursor:pointer;\n}\n\n#motor-reviews .mr-prev{\n  left:-12px;\n}\n\n#motor-reviews .mr-next{\n  right:-12px;\n}\n\n#motor-reviews .mr-arrow:disabled{\n  opacity:.3;\n  cursor:default;\n}\n\n/* HOVER */\n@media(hover:hover) and (pointer:fine){\n  #motor-reviews .mr-card:hover{\n    transform:translateY(-4px);\n    box-shadow:0 10px 22px rgba(0,0,0,.08);\n  }\n\n  #motor-reviews .mr-card:hover .mr-image img{\n    transform:scale(1.025);\n  }\n}\n\n/* MEDIUM DESKTOP: THREE CARDS */\n@media(min-width:768px) and (max-width:1100px){\n  #motor-reviews .mr-card{\n    flex-basis:calc((100% - 32px)/3)!important;\n    width:calc((100% - 32px)/3)!important;\n  }\n\n  #motor-reviews .mr-content{\n    padding:13px 14px 15px!important;\n  }\n\n  #motor-reviews .mr-title{\n    font-size:17px!important;\n  }\n\n  #motor-reviews .mr-text{\n    font-size:14px!important;\n    line-height:1.7!important;\n  }\n}\n\n/* MOBILE: SWIPE LEFT AND RIGHT */\n@media(max-width:767px){\n  #motor-reviews{\n    padding:24px 0 28px;\n    overflow:hidden;\n  }\n\n  #motor-reviews .mr-heading{\n    padding:0 12px!important;\n    font-size:27px!important;\n    margin-bottom:9px!important;\n  }\n\n  #motor-reviews .mr-subheading{\n    padding:0 16px!important;\n    font-size:14px!important;\n    margin-bottom:23px!important;\n  }\n\n  #motor-reviews .mr-carousel{\n    width:100%;\n  }\n\n  #motor-reviews .mr-track{\n    gap:14px!important;\n    padding:0 16px 8px!important;\n    scroll-padding-left:16px;\n  }\n\n  #motor-reviews .mr-card{\n    flex:0 0 86%!important;\n    width:86%!important;\n    min-width:86%!important;\n    max-width:86%!important;\n    border-radius:20px!important;\n    scroll-snap-align:start;\n  }\n\n  #motor-reviews .mr-image{\n    aspect-ratio:1/1!important;\n  }\n\n  #motor-reviews .mr-content{\n    padding:13px 16px 17px!important;\n  }\n\n  #motor-reviews .mr-stars{\n    font-size:22px!important;\n    margin-bottom:8px!important;\n  }\n\n  #motor-reviews .mr-title{\n    font-size:18px!important;\n    line-height:1.4!important;\n    margin-bottom:10px!important;\n  }\n\n  #motor-reviews .mr-text{\n    font-size:14px!important;\n    line-height:1.75!important;\n    margin-bottom:12px!important;\n  }\n\n  #motor-reviews .mr-author{\n    font-size:12px!important;\n    padding-top:9px!important;\n  }\n\n  #motor-reviews .mr-arrow{\n    display:none!important;\n  }\n}\n</style>\n<section id=\"motor-reviews\">\n<h2 class=\"mr-heading\">Real homes, real mist</h2>\n<p class=\"mr-subheading\">Photos from customers across the 17 models.</p>\n<div class=\"mr-carousel\">\n<div class=\"mr-track\">\n<!-- REVIEW 1 -->\n<article class=\"mr-card\">\n<div class=\"mr-image\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/body-03.webp?v=1795876510\" alt=\"Red Bull F1 Motor Scent model\" loading=\"lazy\"></div>\n<div class=\"mr-content\">\n<div class=\"mr-stars\">★★★★★</div>\n<h3 class=\"mr-title\">Desk upgrade</h3>\n<p class=\"mr-text\">Sits next to my keyboard all day. The mist out of the exhaust gets a comment from everyone on video calls.</p>\n<div class=\"mr-author\">\n<strong>Alex M.</strong> · Red Bull F1</div>\n</div>\n</article>\n<!-- REVIEW 2 -->\n<article class=\"mr-card\">\n<div class=\"mr-image\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/body-04.webp?v=1795876514\" alt=\"Black 911 GT3 RS Motor Scent model\" loading=\"lazy\"></div>\n<div class=\"mr-content\">\n<div class=\"mr-stars\">★★★★★</div>\n<h3 class=\"mr-title\">Night light with attitude</h3>\n<p class=\"mr-text\">Runs on my nightstand every evening. The light bar and the mist are honestly calming.</p>\n<div class=\"mr-author\">\n<strong>Jonas K.</strong> · Black 911 GT3 RS</div>\n</div>\n</article>\n<!-- REVIEW 3 -->\n<article class=\"mr-card\">\n<div class=\"mr-image\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/body-05.webp?v=1795876518\" alt=\"Green M4 Motor Scent model\" loading=\"lazy\"></div>\n<div class=\"mr-content\">\n<div class=\"mr-stars\">★★★★★</div>\n<h3 class=\"mr-title\">Looks like a display piece</h3>\n<p class=\"mr-text\">Took the spot between my books. The green paint is exactly like the photos.</p>\n<div class=\"mr-author\">\n<strong>Marcus T.</strong> · Green M4</div>\n</div>\n</article>\n<!-- REVIEW 4 -->\n<article class=\"mr-card\">\n<div class=\"mr-image\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/body-06.webp?v=1795876522\" alt=\"Orange Raptor Motor Scent model\" loading=\"lazy\"></div>\n<div class=\"mr-content\">\n<div class=\"mr-stars\">★★★★★</div>\n<h3 class=\"mr-title\">Kitchen counter truck</h3>\n<p class=\"mr-text\">Bought it as a gift and kept it. Fills the kitchen with a light mist in the morning.</p>\n<div class=\"mr-author\">\n<strong>Tom H.</strong> · Orange Raptor</div>\n</div>\n</article>\n<!-- REVIEW 5 -->\n<article class=\"mr-card\">\n<div class=\"mr-image\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/body-07.webp?v=1795876526\" alt=\"Green Aventador SVJ Motor Scent model\" loading=\"lazy\"></div>\n<div class=\"mr-content\">\n<div class=\"mr-stars\">★★★★★</div>\n<h3 class=\"mr-title\">Better than the TV</h3>\n<p class=\"mr-text\">Parked on the TV stand. Guests ask about it before they ask about the TV.</p>\n<div class=\"mr-author\">\n<strong>Daniel R.</strong> · Green Aventador SVJ</div>\n</div>\n</article>\n<!-- REVIEW 6 -->\n<article class=\"mr-card\">\n<div class=\"mr-image\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/body-08.webp?v=1795876531\" alt=\"Orange Aventador SVJ Motor Scent model\" loading=\"lazy\"></div>\n<div class=\"mr-content\">\n<div class=\"mr-stars\">★★★★★</div>\n<h3 class=\"mr-title\">Windowsill hero</h3>\n<p class=\"mr-text\">Orange against the window light looks unreal. Mist works great with the lavender oil.</p>\n<div class=\"mr-author\">\n<strong>Sarah L.</strong> · Orange Aventador SVJ</div>\n</div>\n</article>\n<!-- REVIEW 7 -->\n<article class=\"mr-card\">\n<div class=\"mr-image\"><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/body-09.webp?v=1795876535\" alt=\"Purple Hellcat Motor Scent model\" loading=\"lazy\"></div>\n<div class=\"mr-content\">\n<div class=\"mr-stars\">★★★★★</div>\n<h3 class=\"mr-title\">Office conversation starter</h3>\n<p class=\"mr-text\">On my desk at work. Three colleagues have ordered one since.</p>\n<div class=\"mr-author\">\n<strong>Chris P.</strong> · Purple Hellcat</div>\n</div>\n</article>\n</div>\n<!-- DESKTOP NAVIGATION --> <button class=\"mr-arrow mr-prev\" type=\"button\" aria-label=\"Previous reviews\">‹</button> <button class=\"mr-arrow mr-next\" type=\"button\" aria-label=\"Next reviews\">›</button>\n</div>\n</section>\n<script>\n(function(){\n  var root=document.getElementById('motor-reviews');\n  if(!root || root.dataset.carouselReady==='1')return;\n  root.dataset.carouselReady='1';\n\n  var track=root.querySelector('.mr-track');\n  var prev=root.querySelector('.mr-prev');\n  var next=root.querySelector('.mr-next');\n\n  if(!track || !prev || !next)return;\n\n  function scrollAmount(){\n    var card=track.querySelector('.mr-card');\n    if(!card)return track.clientWidth;\n\n    var gap=parseFloat(getComputedStyle(track).gap)||0;\n    return card.getBoundingClientRect().width+gap;\n  }\n\n  prev.addEventListener('click',function(){\n    track.scrollBy({\n      left:-scrollAmount(),\n      behavior:'smooth'\n    });\n  });\n\n  next.addEventListener('click',function(){\n    track.scrollBy({\n      left:scrollAmount(),\n      behavior:'smooth'\n    });\n  });\n})();\n</script>\n<!-- MOTOR SCENT CUSTOMER REVIEWS CAROUSEL END -->\n<p> </p>\n<!-- MOTOR SCENT FAQ SECTION START -->\n<style>\n#motor-scent-faq,\n#motor-scent-faq *{\n  box-sizing:border-box!important;\n}\n\n#motor-scent-faq{\n  width:100%;\n  max-width:700px;\n  margin:0 auto;\n  padding:24px 16px 30px;\n  background:#fff;\n  color:#292929;\n  font-family:Arial,Helvetica,sans-serif;\n}\n\n/* MAIN TITLE */\n#motor-scent-faq .faq-title{\n  margin:0 0 27px!important;\n  padding:0!important;\n  color:#151515!important;\n  font-family:Arial,Helvetica,sans-serif!important;\n  font-size:clamp(27px,4vw,36px)!important;\n  font-weight:800!important;\n  line-height:1.25!important;\n  text-align:center!important;\n}\n\n/* FAQ ITEM */\n#motor-scent-faq .faq-item{\n  display:block;\n  width:100%;\n  margin:0!important;\n  padding:0!important;\n  border-top:1px solid #e8e8e8;\n  background:#fff;\n}\n\n#motor-scent-faq .faq-item:last-child{\n  border-bottom:1px solid #e8e8e8;\n}\n\n/* QUESTION */\n#motor-scent-faq .faq-question{\n  display:flex!important;\n  align-items:center!important;\n  justify-content:space-between!important;\n  gap:14px;\n  width:100%;\n  margin:0!important;\n  padding:12px 3px!important;\n  cursor:pointer;\n  list-style:none!important;\n  color:#171717!important;\n  background:#fff;\n  font-family:Arial,Helvetica,sans-serif!important;\n  font-size:15px!important;\n  font-weight:800!important;\n  line-height:1.5!important;\n  text-align:left!important;\n  user-select:none;\n}\n\n#motor-scent-faq .faq-question::-webkit-details-marker{\n  display:none!important;\n}\n\n#motor-scent-faq .faq-question::marker{\n  content:\"\";\n}\n\n/* QUESTION ICON + TEXT */\n#motor-scent-faq .faq-question-left{\n  display:flex;\n  align-items:flex-start;\n  gap:12px;\n  flex:1 1 auto;\n  min-width:0;\n}\n\n/* CHECKBOX ICON */\n#motor-scent-faq .faq-check{\n  position:relative;\n  display:block;\n  flex:0 0 15px;\n  width:15px;\n  height:15px;\n  margin-top:3px;\n  border:1.5px solid #333;\n  border-radius:1px;\n}\n\n#motor-scent-faq .faq-check:after{\n  content:\"\";\n  position:absolute;\n  left:3px;\n  top:0px;\n  width:5px;\n  height:9px;\n  border-right:1.5px solid #222;\n  border-bottom:1.5px solid #222;\n  transform:rotate(42deg);\n}\n\n/* RIGHT ARROW */\n#motor-scent-faq .faq-arrow{\n  display:block;\n  flex:0 0 8px;\n  width:8px;\n  height:8px;\n  margin:4px 5px 0 0;\n  border-right:1.3px solid #222;\n  border-bottom:1.3px solid #222;\n  transform:rotate(45deg);\n  transition:transform .2s ease;\n}\n\n/* OPEN ARROW */\n#motor-scent-faq .faq-item[open] .faq-arrow{\n  transform:rotate(225deg);\n  margin-top:9px;\n}\n\n/* ANSWER */\n#motor-scent-faq .faq-answer{\n  display:block!important;\n  margin:0!important;\n  padding:0 4px 15px 5px!important;\n  color:#3d3d3d!important;\n  font-family:Arial,Helvetica,sans-serif!important;\n  font-size:15px!important;\n  font-weight:400!important;\n  line-height:1.75!important;\n  letter-spacing:.35px;\n  text-align:left!important;\n  overflow-wrap:break-word;\n}\n\n/* HOVER */\n@media(hover:hover) and (pointer:fine){\n  #motor-scent-faq .faq-question:hover{\n    color:#444!important;\n  }\n}\n\n/* MOBILE */\n@media(max-width:767px){\n  #motor-scent-faq{\n    padding:20px 16px 25px;\n  }\n\n  #motor-scent-faq .faq-title{\n    font-size:28px!important;\n    margin-bottom:25px!important;\n  }\n\n  #motor-scent-faq .faq-question{\n    font-size:14px!important;\n    padding:12px 2px!important;\n    gap:10px;\n  }\n\n  #motor-scent-faq .faq-question-left{\n    gap:11px;\n  }\n\n  #motor-scent-faq .faq-check{\n    flex-basis:14px;\n    width:14px;\n    height:14px;\n    margin-top:3px;\n  }\n\n  #motor-scent-faq .faq-check:after{\n    left:3px;\n    top:0;\n    width:4px;\n    height:8px;\n  }\n\n  #motor-scent-faq .faq-answer{\n    font-size:13.5px!important;\n    line-height:1.75!important;\n    letter-spacing:.2px;\n    padding:0 4px 14px 5px!important;\n  }\n}\n\n@media(prefers-reduced-motion:reduce){\n  #motor-scent-faq .faq-arrow{\n    transition:none!important;\n  }\n}\n</style>\n<section id=\"motor-scent-faq\">\n<h2 class=\"faq-title\">Frequently Asked Questions</h2>\n<!-- FAQ 1 --><details class=\"faq-item\">\n<summary class=\"faq-question\"><span class=\"faq-question-left\"> How does it work? </span></summary>\n<p class=\"faq-answer\">Fill the tank with water, plug in the USB cable and press the button. The ultrasonic plate turns the water into cool mist that comes out of the exhaust while the headlights light up.</p>\n</details><!-- FAQ 2 --><details class=\"faq-item\">\n<summary class=\"faq-question\"><span class=\"faq-question-left\"> Is it real smoke? </span></summary>\n<p class=\"faq-answer\">No. It is cool water mist, the same as a regular humidifier. No heat, no smell, safe on any desk or shelf.</p>\n</details><!-- FAQ 3 --><details class=\"faq-item\">\n<summary class=\"faq-question\"><span class=\"faq-question-left\"> Can I add scent? </span></summary>\n<p class=\"faq-answer\">Yes. Add a few drops of the Lavender Oil (or any water-soluble essential oil) to the tank and the mist carries the scent.</p>\n</details><!-- FAQ 4 --><details class=\"faq-item\">\n<summary class=\"faq-question\"><span class=\"faq-question-left\"> How big is it? </span></summary>\n<p class=\"faq-answer\">About the size of a 1:24 scale model car, roughly 20 cm long. It fits on a desk, nightstand or shelf.</p>\n</details><!-- FAQ 5 --><details class=\"faq-item\">\n<summary class=\"faq-question\"><span class=\"faq-question-left\"> How long does shipping take? </span></summary>\n<p class=\"faq-answer\">Orders are processed within 48 hours and shipped worldwide. Estimated delivery after dispatch: 9–13 business days for Europe/UK, 9–14 for Canada/USA/EU, 10–18 for Australia/New Zealand, 15–30 for Mexico, Central and South America and the rest of the world. You get a tracking link by email.</p>\n</details><!-- FAQ 6 --><details class=\"faq-item\">\n<summary class=\"faq-question\"><span class=\"faq-question-left\"> What's the return policy? </span></summary>\n<p class=\"faq-answer\">30 days. If you are not happy with your order, contact us at support@glomyx.com and we sort it out.</p>\n</details></section>\n<!-- MOTOR SCENT FAQ SECTION END -->\n<p> </p>\n<!-- TRUSTPILOT STYLE CUSTOMER REVIEWS START -->\n<style>\n#hlj-trust-reviews,\n#hlj-trust-reviews *{\n  box-sizing:border-box!important;\n}\n\n#hlj-trust-reviews{\n  width:100%;\n  max-width:1250px;\n  margin:0 auto;\n  padding:30px 16px 36px;\n  background:#fff;\n  color:#111;\n  font-family:Arial,Helvetica,sans-serif;\n}\n\n/* HEADER */\n#hlj-trust-reviews .tr-heading{\n  margin:0 0 10px!important;\n  padding:0!important;\n  color:#171717!important;\n  font-family:Arial,Helvetica,sans-serif!important;\n  font-size:clamp(27px,3vw,36px)!important;\n  font-weight:800!important;\n  line-height:1.25!important;\n  text-align:center!important;\n}\n\n#hlj-trust-reviews .tr-rating{\n  display:flex;\n  align-items:center;\n  justify-content:center;\n  flex-wrap:wrap;\n  gap:7px;\n  margin:0 0 32px;\n  color:#202020;\n  font-size:18px;\n  line-height:1.5;\n}\n\n#hlj-trust-reviews .tr-rating strong{\n  font-weight:800;\n}\n\n/* GREEN STAR BOXES */\n#hlj-trust-reviews .tr-stars{\n  display:flex;\n  align-items:center;\n  justify-content:center;\n  gap:2px;\n}\n\n#hlj-trust-reviews .tr-star{\n  display:inline-flex;\n  align-items:center;\n  justify-content:center;\n  flex:0 0 20px;\n  width:20px;\n  height:20px;\n  background:#00b67a;\n  color:#fff;\n  font-family:Arial,Helvetica,sans-serif;\n  font-size:17px;\n  font-weight:700;\n  line-height:1;\n}\n\n/* REVIEW GRID */\n#hlj-trust-reviews .tr-track{\n  display:grid;\n  grid-template-columns:repeat(3,minmax(0,1fr));\n  align-items:stretch;\n  gap:36px;\n  width:100%;\n}\n\n/* CARD */\n#hlj-trust-reviews .tr-card{\n  display:flex;\n  flex-direction:column;\n  min-width:0;\n  width:100%;\n  margin:0;\n  padding:18px 18px 16px;\n  overflow:hidden;\n  background:#f2f2f2;\n  border-radius:16px;\n  text-align:center;\n}\n\n/* CARD STARS */\n#hlj-trust-reviews .tr-card-stars{\n  margin:0 0 14px;\n}\n\n#hlj-trust-reviews .tr-card-stars .tr-star{\n  flex-basis:21px;\n  width:21px;\n  height:21px;\n  font-size:18px;\n}\n\n/* REVIEW TITLE */\n#hlj-trust-reviews .tr-card-title{\n  margin:0 0 16px!important;\n  padding:0!important;\n  color:#111!important;\n  font-family:Arial,Helvetica,sans-serif!important;\n  font-size:17px!important;\n  font-weight:800!important;\n  line-height:1.4!important;\n  text-align:center!important;\n}\n\n/* REVIEW BODY */\n#hlj-trust-reviews .tr-card-text{\n  margin:0 0 10px!important;\n  padding:0!important;\n  color:#111!important;\n  font-family:Arial,Helvetica,sans-serif!important;\n  font-size:15px!important;\n  font-weight:700!important;\n  line-height:1.75!important;\n  letter-spacing:.15px;\n  text-align:center!important;\n}\n\n/* CUSTOMER NAME */\n#hlj-trust-reviews .tr-author{\n  width:100%;\n  margin:auto 0 0!important;\n  padding:9px 0 0!important;\n  border-top:1px solid #dedede;\n  color:#333!important;\n  font-family:Arial,Helvetica,sans-serif!important;\n  font-size:13px!important;\n  font-weight:400!important;\n  line-height:1.4!important;\n  letter-spacing:.2px;\n  text-align:center!important;\n}\n\n/* MOBILE HORIZONTAL SLIDER */\n@media(max-width:767px){\n  #hlj-trust-reviews{\n    padding:25px 0 28px;\n    overflow:hidden;\n  }\n\n  #hlj-trust-reviews .tr-heading{\n    padding:0 12px!important;\n    font-size:27px!important;\n    margin-bottom:9px!important;\n  }\n\n  #hlj-trust-reviews .tr-rating{\n    gap:6px;\n    padding:0 12px;\n    margin-bottom:24px;\n    font-size:16px;\n  }\n\n  #hlj-trust-reviews .tr-rating .tr-star{\n    flex-basis:17px;\n    width:17px;\n    height:17px;\n    font-size:14px;\n  }\n\n  #hlj-trust-reviews .tr-track{\n    display:flex;\n    flex-wrap:nowrap;\n    align-items:stretch;\n    gap:14px;\n    width:100%;\n    overflow-x:auto;\n    overflow-y:hidden;\n    padding:0 16px 8px;\n    scroll-snap-type:x mandatory;\n    scroll-behavior:smooth;\n    -webkit-overflow-scrolling:touch;\n    scrollbar-width:none;\n    overscroll-behavior-x:contain;\n  }\n\n  #hlj-trust-reviews .tr-track::-webkit-scrollbar{\n    display:none;\n  }\n\n  #hlj-trust-reviews .tr-card{\n    flex:0 0 86%;\n    width:86%;\n    min-width:86%;\n    max-width:86%;\n    padding:17px 16px 15px;\n    border-radius:17px;\n    scroll-snap-align:start;\n    scroll-snap-stop:always;\n  }\n\n  #hlj-trust-reviews .tr-card-stars{\n    margin-bottom:12px;\n  }\n\n  #hlj-trust-reviews .tr-card-title{\n    font-size:16px!important;\n    margin-bottom:13px!important;\n  }\n\n  #hlj-trust-reviews .tr-card-text{\n    font-size:14px!important;\n    line-height:1.75!important;\n  }\n\n  #hlj-trust-reviews .tr-author{\n    font-size:12px!important;\n  }\n}\n\n/* REDUCE ANIMATION WHEN REQUESTED */\n@media(prefers-reduced-motion:reduce){\n  #hlj-trust-reviews .tr-track{\n    scroll-behavior:auto;\n  }\n}\n</style>\n<section id=\"hlj-trust-reviews\"><!-- SECTION TITLE -->\n<h2 class=\"tr-heading\">Trustpilot Reviews</h2>\n<!-- OVERALL RATING -->\n<div class=\"tr-rating\">Excellent<strong>4.8 / 5</strong> <span class=\"tr-stars\" aria-label=\"5 stars\"> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> </span>\n</div>\n<!-- REVIEW CARDS -->\n<div class=\"tr-track\">\n<!-- REVIEW 1 -->\n<article class=\"tr-card\">\n<div class=\"tr-stars tr-card-stars\" aria-label=\"5 stars\">\n<span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span>\n</div>\n<h3 class=\"tr-card-title\">Better in person</h3>\n<p class=\"tr-card-text\">Was not sure it would look like the photos. The bodywork is cleaner than I expected and the mist with the lights on is the whole show.</p>\n<div class=\"tr-author\">Alex M.</div>\n</article>\n<!-- REVIEW 2 -->\n<article class=\"tr-card\">\n<div class=\"tr-stars tr-card-stars\" aria-label=\"5 stars\">\n<span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span>\n</div>\n<h3 class=\"tr-card-title\">Looks wild at night</h3>\n<p class=\"tr-card-text\">Got the Black GT. Lights plus exhaust mist on my desk after 9pm is the reason I bought it. Photos do not do it justice.</p>\n<div class=\"tr-author\">Daniel R.</div>\n</article>\n<!-- REVIEW 3 -->\n<article class=\"tr-card\">\n<div class=\"tr-stars tr-card-stars\" aria-label=\"5 stars\">\n<span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span> <span class=\"tr-star\">★</span>\n</div>\n<h3 class=\"tr-card-title\">Perfect gift for car guys</h3>\n<p class=\"tr-card-text\">Bought the Green V12 for my brother. Feels like a display piece, not a toy. Two of his friends already asked where it came from.</p>\n<div class=\"tr-author\">Marcus T.</div>\n</article>\n</div>\n</section>\n<!-- TRUSTPILOT STYLE CUSTOMER REVIEWS END -->\n<p> </p>\n<style>\n/* ===== OPS MOBILE DESC · motor · 2026-11-28 ===== */\n@media screen and (max-width:767px){\n  #motor-scent-feature .ms-title,\n  #motor-scent-mist .mm-title{font-size:22px!important;line-height:1.3!important;margin:0 0 16px!important}\n  #motor-scent-feature .ms-subtitle,\n  #motor-scent-mist .mm-subtitle{font-size:16px!important;line-height:1.5!important;margin-bottom:12px!important}\n  #motor-scent-feature .ms-text,\n  #motor-scent-mist .mm-text{font-size:16px!important;line-height:1.65!important;letter-spacing:0!important;margin-bottom:14px!important}\n  #motor-reviews .mr-heading,\n  #hlj-trust-reviews .tr-heading{font-size:22px!important;line-height:1.3!important}\n  #motor-reviews .mr-subheading{font-size:16px!important;line-height:1.5!important}\n  #motor-reviews .mr-content{padding:16px!important}\n  #motor-reviews .mr-title{font-size:16px!important;line-height:1.4!important;font-weight:700!important}\n  #motor-reviews .mr-text{font-size:14px!important;line-height:1.65!important}\n  #motor-reviews .mr-author{font-size:12px!important}\n  #hlj-trust-reviews .tr-card{padding:16px!important}\n  #hlj-trust-reviews .tr-card-title{font-size:16px!important;line-height:1.4!important}\n  #hlj-trust-reviews .tr-card-text{font-size:14px!important;line-height:1.65!important}\n  #hlj-trust-reviews .tr-author{font-size:12px!important}\n  #motor-scent-faq .faq-title{font-size:22px!important;line-height:1.3!important}\n  #motor-scent-faq .faq-question{font-size:16px!important;line-height:1.5!important;padding:14px 2px!important}\n  #motor-scent-faq .faq-answer{font-size:16px!important;line-height:1.65!important;padding:0 4px 16px 5px!important}\n}\n</style>\n\n\n<!-- OPS MOBILE FIX2 2026-11-29 -->\n<style>\n@media screen and (max-width:749px){\n  #motor-scent-feature .ms-text,#motor-scent-feature .ms-subtitle,\n  #motor-scent-mist .mm-text,#motor-scent-mist .mm-subtitle,\n  #motor-reviews .mr-text,#motor-reviews .mr-subheading,\n  #hlj-trust-reviews .tr-card-text,\n  #motor-scent-faq .faq-question,#motor-scent-faq .faq-answer{\n    font-size:16px!important;line-height:1.75!important;\n  }\n  #motor-reviews .mr-author,#hlj-trust-reviews .tr-author{font-size:12px!important;}\n}\n</style>\n"
+  },
+  {
+   "id": "gid://shopify/Product/15581384867928",
+   "handle": "glomyx-4k-64mp-flip-screen-digital-camera",
+   "title": "Glomyx 4K 64MP Flip-Screen Digital Camera with 32GB Card & 2 Batteries",
+   "status": "ACTIVE",
+   "templateSuffix": "1to1-cam",
+   "descriptionHtml": "<p>Glomyx 4K 64MP Flip-Screen Digital Camera</p>\n<p>Capture everyday moments, travel memories and vlogs with a compact point-and-shoot camera designed for beginners and creators.</p>\n<p><strong>KEY FEATURES</strong></p>\n<ul>\n<li>64MP still-photo resolution and 4K video recording at 30 fps</li>\n<li>3-inch LCD screen that flips 180° for selfies and vlogging</li>\n<li>18X digital zoom, autofocus, built-in flash, microphone and speaker</li>\n<li>Wi-Fi transfer to a smartphone or tablet</li>\n<li>Webcam mode via USB for video calls and live streaming</li>\n<li>Lightweight 390 g travel-friendly design</li>\n</ul>\n<p><strong>COLOR OPTIONS</strong></p>\n<ul>\n<li>Black</li>\n<li>Pink</li>\n<li>White</li>\n</ul>\n<p><strong>IN THE BOX</strong></p>\n<ul>\n<li>Glomyx 4K digital camera</li>\n<li>32GB TF / Micro SD card (pre-installed)</li>\n<li>Two 1150mAh rechargeable batteries</li>\n<li>Type-C cable</li>\n<li>Camera bag</li>\n<li>Lanyard</li>\n<li>User manual</li>\n</ul>\n<p><strong>IMPORTANT BATTERY NOTE</strong></p>\n<p>Install the battery in the correct direction. Incorrect installation may prevent charging and may allow the camera to work only while connected to power.</p>\n<p>A practical starter kit for travel, family events, gifting, vlogging and everyday photography. Product images show the corresponding color and included accessories.</p>\n<p><strong>Color &amp; Accessory Guide</strong></p>\n<p><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-black-no-logo.png?v=1795797525\" alt=\"Black Glomyx 4K 64MP camera with 32GB card, two batteries, Type-C cable, lanyard, manual and camera bag\"></p>\n<p><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-pink-no-logo.png?v=1795797525\" alt=\"Pink Glomyx 4K 64MP camera with complete accessory bundle\"></p>\n<p><img src=\"https://cdn.shopify.com/s/files/1/0866/4947/1064/files/camera-white-no-logo.png?v=1795797525\" alt=\"White Glomyx 4K 64MP camera with complete accessory bundle\"></p>"
+  },
+  {
+   "id": "gid://shopify/Product/15583092113496",
+   "handle": "essential-oil-5-pack",
+   "title": "5 bottles of essential oil",
+   "status": "ACTIVE",
+   "templateSuffix": null,
+   "descriptionHtml": "<p>5 bottles of essential oil. Optional add-on for Motor-Scent — price per set.</p>"
+  }
+ ]
+}

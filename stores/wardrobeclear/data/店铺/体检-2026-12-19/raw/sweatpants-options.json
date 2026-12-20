@@ -1,0 +1,53 @@
+{
+  "product": {
+    "handle": "fall-winter-ultra-soft-wide-leg-breathable-pocket-gym-running-athletic-sweatpants",
+    "title": "(4-Pack) Fall Winter Ultra Soft Wide Leg Breathable Pocket Gym Running Athletic Sweatpants",
+    "options": [
+      {
+        "name": "Color:",
+        "values": [
+          "Rose red + navy blue + light gray + black",
+          "Light gray + White + Black + Dark gray",
+          "Rose red + Apricot + Navy blue + Light gray",
+          "Dark gray + navy blue + light gray + black",
+          "Apricot + Concealed Blue + Light Gray + Black",
+          "Light gray + light gray + black + black",
+          "Navy blue + dark gray + rose red + light gray",
+          "Light gray + Light gray + Black + Dark gray",
+          "Light gray + black + black + dark gray",
+          "Light gray + black + dark gray + dark gray",
+          "White + Navy Blue + Light Gray + Black",
+          "Dark gray + Apricot color + Light gray + Black",
+          "White + Rose Pink + Light Gray + Black",
+          "Dark gray + rose red + light gray + black",
+          "Dark gray + Apricot color + Concealed blue + Light gray",
+          "Black + Light Gray + Concealed Blue + Coffee",
+          "Black + Light Gray + Coffee + Dark Gray",
+          "Black + Light Gray + Coffee + Apricot",
+          "Black + Concealed Blue + Coffee + Dark Gray",
+          "Black + Coffee + Dark Gray + Apricot",
+          "Orange + Navy Blue + Dark Gray + Rose Red",
+          "Orange + Navy Blue + Black + Apricot",
+          "Leopard Print"
+        ]
+      },
+      {
+        "name": "Size:",
+        "values": [
+          "XXS",
+          "XS",
+          "S",
+          "M",
+          "L",
+          "XL",
+          "XXL",
+          "XXXL",
+          "XXXXL"
+        ]
+      }
+    ],
+    "variantsCount": {
+      "count": 207
+    }
+  }
+}

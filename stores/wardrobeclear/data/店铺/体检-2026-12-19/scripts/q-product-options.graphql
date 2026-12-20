@@ -1,0 +1,8 @@
+query ProductOptions($id: ID!) {
+  product(id: $id) {
+    handle
+    title
+    options { name values }
+    variantsCount { count }
+  }
+}
