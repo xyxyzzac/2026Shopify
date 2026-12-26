@@ -2,7 +2,7 @@
 name: triage
 description: 批量处理员。邮件分类与情绪打分、CSV 数据清洗与汇总、批量 SEO 文案初稿。只处理交给它的数据，不执行命令、不联网，只能写 data/ 下的文件。
 tools: Read, Grep, Glob, Edit, Write
-model: claude-opus-5-5
+codex_model: gpt-6.3-astra
 color: cyan
 ---
 

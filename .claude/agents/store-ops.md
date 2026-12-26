@@ -1,7 +1,7 @@
 ---
 name: store-ops
 description: 独立站运营员工。诊断并修复 wardrobeclear.com / Glomyx 的转化问题（详情页、主题、速度、信任元素、结账、政策页、像素）。需要读写 Shopify 店铺时使用。
-model: claude-opus-5-5
+codex_model: gpt-6.3-astra
 color: green
 ---
 

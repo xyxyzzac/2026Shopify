@@ -2,7 +2,7 @@
 // 拒付雷达命令行：读 collect.mjs 产出的原始 JSON，输出分级风险清单（只读，不联网）。
 // 用法：
 //   node tools/risk/chargeback-radar.mjs <collect 输出.json> [--md <输出.md>] [--csv]
-//   --csv：把每店清单写到 stores/<店>/data/售后/拒付风险清单.csv（只含订单号 + 首字母，不含邮箱/地址）
+//   --csv：把每店清单写到 .tools/ops/<店>/拒付风险清单.csv（只含订单号 + 首字母，不含邮箱/地址）
 // 已回复判断 = JSON 里的 IMAP 已发送箱（新版 collect.mjs 才有）+ 本地 stores/<店>/data/售后/sent/ 落档。
 import fs from 'node:fs';
 import path from 'node:path';
@@ -30,7 +30,7 @@ for (const S of raw.stores || []) {
     const rows = radar.items.map((x) => [at.toISOString(), S.label, x.level, x.order, x.initials, x.country, x.reasons.join('；'), x.mails,
       x.lastMailAt ? new Date(new Date(x.lastMailAt).getTime() + 8 * 3600e3).toISOString().slice(0, 16).replace('T', ' ') : '',
       x.mails ? (x.replied ? '是' : '否') : '', x.transitBizDays ?? '', x.promiseMax, x.band ?? '', x.actions.join('；')].map(esc).join(','));
-    const out = path.join(root, 'stores', S.store, 'data', '售后', '拒付风险清单.csv');
+    const out = path.join(root, '.tools', 'ops', S.store, '拒付风险清单.csv');
     fs.mkdirSync(path.dirname(out), { recursive: true });
     fs.writeFileSync(out, '\ufeff' + [csvHead, ...rows].join('\r\n') + '\r\n');
     md.push(`CSV：\`${path.relative(root, out).replace(/\\/g, '/')}\`（${rows.length} 行）`, '');

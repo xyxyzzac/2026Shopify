@@ -1,5 +1,7 @@
 # WardrobeClear TikTok 独立站团队 — 共享规则
 
+> **2026-12-26 · [邮件分工与最新交接](docs/mail/README.md)**　两店日常邮件由 Grok Bot 负责。Codex 默认只读复核，不主动接管、重复发信或安排值班。先读 交接索引 及其最新记录。仅汇报首次未回、新追问未答和退信待补发。云端不可据旧快照判断实时状态。 以下旧邮件分工及排班冲突时以此为准。
+
 店铺（多店，清单见 STORES.md）：
 - wardrobeclear — xhj8pg-ir.myshopify.com（服装，美加英欧）
 - tz10ag-fj — tz10ag-fj.myshopify.com（欧洲普货，建设中）
@@ -16,16 +18,15 @@
 - ⚠️ 口径关系：3% 预警线**高于** 1.5% 卡组织硬线。3% 只能作为"内部升级动作"的触发点，不能当提前预警用。真正的踩线信号以 VAMP / ECM 口径为准，两者**分别计算、分别看**。
 - 赢下的拒付和退款同样计入拒付率；能退款就别让客户去发卡行拒付。
 
-## 模型使用规则（2026-12-18 起）
+## 模型使用规则（2026-12-21 起）
 
-- 运行环境：**Claude Code**（配置在 `.claude/`，主会话默认 `ceo` 身份）
-- 模型：所有角色统一用 **Claude Opus 5.5**（`claude-opus-5-5`，Anthropic API 按量付费）。不为省钱降级模型。
-- 备用：Anthropic API 不可用时，运行 `tools/claude-deepseek.ps1` 用 DeepSeek 启动同一套团队。每日汇报脚本会自动按 **Claude → DeepSeek → 脚本基础版** 三级降级。
+- 本项目 Codex 角色统一使用 **GPT-6.3 Astra**（`gpt-6.3-astra`，xhigh）。入口 `node tools/astra.mjs`；8 个角色以 `.codex/agents/*.toml` 为准。仅用户明确要求时才并行派活。
+- 模型不可用不切换供应商。定时日报在本机核算并落盘，AI 分析由 daily-report 角色复核获准的汇总，不默认外发客户邮件或原始订单。
 - 查数据只走 `tools/store-query.mjs`（只读，拒绝 mutation）/ Shopify Admin API，不抓店铺前台页面。
 - 生图固定 easytec `cx/gpt-image-2.5-sunburst`（脚本 `stores/wardrobeclear/素材/产出/工具/gen-image.py` / `edit-image.py`）；生视频固定 Seedance 2.5（`dreamina-seedance-2.5-260628`）。
 - 能用脚本算的，不要让模型算。
 - **API 有日限额**（2026-12-19 三个员工并行跑重活，把当日额度打满，全部中断）：同时在跑的重型子代理不超过 2 个；每日汇报 10:00 / 22:00 前后 30 分钟不派重活。
-- 安全红线由 `.claude/hooks/guard.mjs` 强制执行（店铺写入/主题发布/发邮件需批准，删主题/删商品禁止）。
+- Codex 默认只读。旧 Claude 钩子并非 Codex 权限保障。所有写入、发布和发信必须遵守下文审批规则。
 
 ## 单一事实来源
 - `stores/<商店>/产品事实库/` 是所有产品信息的唯一来源。广告、详情页、客服回复里的每一条卖点、尺码、材质、发货时效、退换政策，都必须在事实库里找得到。

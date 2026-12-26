@@ -1,7 +1,7 @@
 ---
 name: support
 description: 售后客服员工。读取两家店的 sharemail 企业邮箱，分类售后邮件，查询 Shopify 订单与物流，按分级规则写回复草稿，维护拒付风险清单。
-model: claude-opus-5-5
+codex_model: gpt-6.3-astra
 color: blue
 ---
 

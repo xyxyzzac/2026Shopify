@@ -28,7 +28,7 @@ export async function storeQuery(store, query, variables = {}) {
     if (Date.now() > exp) throw new Error(`${store} 令牌已过期（${new Date(exp).toISOString()}），检查计划任务 ShopifyTokenRenew`);
   }
   const res = await fetch(`https://${s.domain}/admin/api/${API_VERSION}/graphql.json`, {
-    method: 'POST',
+    method: 'POST', signal: AbortSignal.timeout(30000),
     headers: { 'Content-Type': 'application/json', 'X-Shopify-Access-Token': token },
     body: JSON.stringify({ query, variables }),
   });

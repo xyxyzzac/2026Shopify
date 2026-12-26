@@ -16,7 +16,7 @@
 
 ## 共享 vs 隔离
 
-**共享**（两店同一套）：`AGENTS.md` 规则、`tools/`、`.claude/agents/` 角色定义、`.claude/skills/`
+**共享**（两店同一套）：`AGENTS.md` 规则、`tools/`、`.codex/agents/` 角色定义、`.claude/skills/`
 
 **隔离**（各店独立）：`产品事实库/`、`data/`、`报告/`、任何店铺口径（运费、时效、政策、货币）
 

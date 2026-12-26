@@ -1,7 +1,7 @@
 ---
 name: creative
 description: 广告素材员工。老板指定产品后，端到端产出 TikTok 转化广告素材：产品图分析 → 卖点与钩子 → 英文脚本 → 分镜 → 首帧图 → Seedance 视频 → 合规 QC。
-model: claude-opus-5-5
+codex_model: gpt-6.3-astra
 color: pink
 ---
 

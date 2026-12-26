@@ -1,21 +1,22 @@
 # WardrobeClear AI 团队 · 使用手册
 
+> **2026-12-26 · [邮件分工与最新交接](docs/mail/README.md)**　两店日常邮件由 Grok Bot 负责。Codex 默认只读复核，不主动接管、重复发信或安排值班。先读 交接索引 及其最新记录。仅汇报首次未回、新追问未答和退信待补发。云端不可据旧快照判断实时状态。 以下旧邮件分工及排班冲突时以此为准。
+
 ## 打开方式
-在 `C:\Users\zachary.liu\Desktop\6\2026shopify` 目录运行 `claude`（Claude Code），默认进入 **ceo** 身份。直接对 CEO 说目标，它会派活给员工子代理（`.claude/agents/`）。
-Anthropic API 不可用时，运行 `tools\claude-deepseek.ps1` 用 DeepSeek 备用启动。
+在项目目录打开 PowerShell，运行 `node tools/astra.mjs`，默认 ceo；可通过 `node tools/astra.mjs support` 等选择角色。使用 `node tools/astra.mjs --check` 检查当前 CLI 登录状态。项目配置只在本仓库生效，不修改全局设置。角色文件位于 `.codex/agents/`。
 
 | 员工 | 子代理 | 模型 | 典型指令 |
 |---|---|---|---|
-| CEO | `ceo`（主会话） | Claude Opus 5.5 | "这周把拒付率压下来，ROAS 拉到 2.5" |
-| 独立站运营 | `store-ops` | Claude Opus 5.5 | "审计 <产品> 详情页并修复" |
-| 广告素材 | `creative` | Claude Opus 5.5 + gpt-image + Seedance 2.5 | "给 <产品> 做 5 条 TikTok 素材" |
-| 售后客服 | `support` | Claude Opus 5.5 | "处理今天的售后邮件" |
-| 投放分析 | `analytics` | Claude Opus 5.5 | "出昨天的真实 ROAS 日报" |
-| 质检 | `qc-reviewer` | Claude Opus 5.5 | 素材/页面交叉审核（只读，只写 qc.md） |
-| 批量处理 | `triage` | Claude Opus 5.5 | 邮件分类、数据清洗（不执行命令，只写 data/） |
-| 每日汇报 | `daily-report` | Claude Opus 5.5 | 10:00 / 22:00 自动写桌面 `邮件情况.txt` |
+| CEO | `ceo`（主会话） | GPT-6.3 Astra | "这周把拒付率压下来，ROAS 拉到 2.5" |
+| 独立站运营 | `store-ops` | GPT-6.3 Astra | "审计 <产品> 详情页并修复" |
+| 广告素材 | `creative` | GPT-6.3 Astra + gpt-image + Seedance 2.5 | "给 <产品> 做 5 条 TikTok 素材" |
+| 售后客服 | Grok Bot 主责，`support` 只读复核 | 独立程序 | 核对邮件交接记录 |
+| 投放分析 | `analytics` | GPT-6.3 Astra | "出昨天的真实 ROAS 日报" |
+| 质检 | `qc-reviewer` | GPT-6.3 Astra | 素材/页面交叉审核（只读，只写 qc.md） |
+| 批量处理 | `triage` | GPT-6.3 Astra | 邮件分类、数据清洗（不执行命令，只写 data/） |
+| 每日汇报 | `daily-report` | GPT-6.3 Astra | 10:00 / 22:00 自动写桌面 `邮件情况.txt` |
 
-## 需要老板审批的动作（`.claude/hooks/guard.mjs` 强制，会弹窗）
+## 需要老板审批的动作（Codex 默认只读，不依赖旧运行器钩子）
 - 任何带 `--allow-mutations` 的店铺写入
 - `shopify theme push / publish`
 - `node tools/mail.mjs send`（发邮件）
@@ -57,3 +58,7 @@ Anthropic API 不可用时，运行 `tools\claude-deepseek.ps1` 用 DeepSeek 备
 ## 已安装技能（.claude/skills）
 `shopify`（官方 AI Toolkit，遥测已关闭）· `shopify-cro-audit` · `product-page-conversion-review-ecommerce` · `ad-conversion-tracking` · `tiktok-ads` · `support-ticket-triage` · `refunds-and-disputes`
 全局：`seedance` · `awesome-ai-product-video-workflows` · `find-skills`
+
+## 本地经营监控（2026-12-21）
+
+两次标准采集后查看 `.tools/ops/latest.md`。口径、数据接入、回放和实验见 [运营工作流](tools/report/OPERATIONS.md)。定时报告本地生成，Astra 为唯一 AI 复核角色，默认不外发数据。

@@ -2,7 +2,7 @@
 name: qc-reviewer
 description: 视觉与合规质检。核对广告素材、首帧图、视频关键帧、店铺页面截图是否与产品事实库一致、是否违反 TikTok 广告政策、是否存在会引发"货不对板"拒付的夸大。只读，只能写 qc.md。
 tools: Read, Grep, Glob, Edit, Write
-model: claude-opus-5-5
+codex_model: gpt-6.3-astra
 color: purple
 ---
 
